@@ -4,18 +4,17 @@
 
 Inspired by OmniRoute ideas, rebuilt clean and modern as **Nexus AI**.
 
-## Features (v0.3)
+## Features (v0.4)
 
 - OpenAI-compatible API (`/api/v1/chat/completions` + `/api/v1/models`)
 - **12 providers**: OpenAI, Anthropic, Google, Groq, DeepSeek, xAI, Mistral, Together, Fireworks, Perplexity, Cohere, OpenRouter
 - Smart **Auto** modes: `auto`, `auto/fast`, `auto/cheap`, `auto/coding`
-- Routing strategies: priority, round-robin, cost, latency, random, fill-first
-- Circuit breaker + cooldown
-- **Real-time streaming** chat UI
-- Clean dark Chat UI + Dashboard
-- Provider status & free-tier indicators
-- Latency tracking + request counter
-- Stop generation support
+- Routing strategies + Circuit breaker
+- **Real-time streaming** chat UI + Stop button
+- **Key Management UI** (Dashboard se keys add/edit/remove)
+- **Token Usage Tracking** (prompt + completion tokens)
+- **Chat History** auto-save (localStorage)
+- Provider status, free-tier badges, latency
 
 ## Quick Start
 
@@ -23,70 +22,36 @@ Inspired by OmniRoute ideas, rebuilt clean and modern as **Nexus AI**.
 git clone https://github.com/kumarsumit68439-code/nexus-ai.git
 cd nexus-ai
 npm install
-cp .env.example .env.local
-# Add at least one API key
+cp .env.example .env.local   # optional if you use Dashboard keys
 npm run dev
 ```
 
-Open:
 - Chat → http://localhost:3000
-- Dashboard → http://localhost:3000/dashboard
+- Dashboard → http://localhost:3000/dashboard  (keys + usage)
 
-## Environment Variables
+## Adding API Keys
 
+**Option 1 – Dashboard (recommended)**  
+Go to `/dashboard` → API Keys section → Add / Update
+
+**Option 2 – Environment**  
 ```env
 GROQ_API_KEY=
 DEEPSEEK_API_KEY=
 OPENAI_API_KEY=
-ANTHROPIC_API_KEY=
-GOOGLE_API_KEY=
-XAI_API_KEY=
-MISTRAL_API_KEY=
-TOGETHER_API_KEY=
-FIREWORKS_API_KEY=
-PERPLEXITY_API_KEY=
-COHERE_API_KEY=
-OPENROUTER_API_KEY=
+...
 ```
 
-You only need **one** key to start. Auto mode uses whatever is available.
+Dashboard keys take priority over env.
 
-## API Examples
+## API
 
 ```bash
-# Auto routing (streaming)
 curl http://localhost:3000/api/v1/chat/completions \
   -H "Content-Type: application/json" \
-  -d '{
-    "model": "auto",
-    "messages": [{"role": "user", "content": "Hello Nexus AI!"}],
-    "stream": true
-  }'
-
-# List models + provider status
-curl http://localhost:3000/api/v1/models
+  -d '{"model":"auto","messages":[{"role":"user","content":"Hello"}],"stream":true}'
 ```
 
-## Auto Modes
+## License
 
-| Model ID       | Behavior                          |
-|----------------|-----------------------------------|
-| `auto`         | Priority-based smart fallback     |
-| `auto/fast`    | Prefer low-latency providers      |
-| `auto/cheap`   | Prefer free / cheap providers     |
-| `auto/coding`  | Prefer strong coding models       |
-
-## Roadmap
-
-- [x] Streaming chat UI
-- [x] Request counter
-- [ ] Key management UI
-- [ ] Persistent chat history
-- [ ] Token usage tracking
-- [ ] Basic prompt compression
-- [ ] MCP server
-- [ ] Electron desktop app
-
----
-
-**Nexus AI** — Built for developers who want power without complexity.
+MIT
