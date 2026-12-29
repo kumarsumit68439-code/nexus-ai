@@ -803,3 +803,71 @@ html[dir="rtl"] :where(.react-flow) {
     display: none;
   }
 }
+
+
+/* === NEXUS AI v1.0.0 PREMIUM THEME & ANIMATIONS === */
+@keyframes nexusFadeSlide {
+  0% { opacity: 0; transform: translateY(8px) scale(0.99); }
+  100% { opacity: 1; transform: translateY(0) scale(1); }
+}
+
+@keyframes nexusPulseGlow {
+  0%, 100% { box-shadow: 0 0 14px rgba(56, 189, 248, 0.25), 0 0 28px rgba(99, 102, 241, 0.15); }
+  50% { box-shadow: 0 0 22px rgba(56, 189, 248, 0.45), 0 0 40px rgba(236, 72, 153, 0.25); }
+}
+
+:root, .dark {
+  --nexus-bg: #070b14;
+  --nexus-surface: rgba(15, 23, 42, 0.72);
+  --nexus-border: rgba(99, 102, 241, 0.28);
+  --nexus-accent: #38bdf8;
+}
+
+body {
+  background: radial-gradient(circle at top right, #13112b 0%, #070b14 55%, #04060c 100%) !important;
+  color: #f8fafc;
+}
+
+main, section, aside, header, [class*="card"], [class*="panel"] {
+  animation: nexusFadeSlide 0.35s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+[class*="card"], [class*="modal"], [class*="dialog"], [class*="popover"] {
+  background: rgba(15, 23, 42, 0.75) !important;
+  backdrop-filter: blur(16px) !important;
+  -webkit-backdrop-filter: blur(16px) !important;
+  border: 1px solid rgba(99, 102, 241, 0.25) !important;
+  transition: transform 0.2s ease, border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+[class*="card"]:hover {
+  border-color: rgba(56, 189, 248, 0.5) !important;
+  box-shadow: 0 8px 30px -8px rgba(56, 189, 248, 0.2);
+}
+
+/* Chat UI Messages & Input Glow */
+[class*="message"], [class*="chat"] > div {
+  animation: nexusFadeSlide 0.25s ease-out;
+}
+
+textarea:focus, input:focus {
+  border-color: #38bdf8 !important;
+  animation: nexusPulseGlow 2.5s infinite ease-in-out;
+  outline: none !important;
+}
+
+button[type="submit"], [class*="primary"] {
+  background: linear-gradient(135deg, #06b6d4 0%, #6366f1 100%) !important;
+  border: none !important;
+  color: #ffffff !important;
+  transition: all 0.2s ease !important;
+}
+
+button[type="submit"]:hover, [class*="primary"]:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 6px 20px rgba(99, 102, 241, 0.45) !important;
+}
+
+::-webkit-scrollbar { width: 6px; height: 6px; }
+::-webkit-scrollbar-track { background: #070b14; }
+::-webkit-scrollbar-thumb { background: linear-gradient(#38bdf8, #6366f1); border-radius: 9999px; }

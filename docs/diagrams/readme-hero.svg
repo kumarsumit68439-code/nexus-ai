@@ -1,26 +1,22 @@
-<svg xmlns="http://w3.org" width="1200" height="320" viewBox="0 0 1200 320">
+<svg xmlns="http://w3.org" width="1200" height="340" viewBox="0 0 1200 340">
   <defs>
     <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#0f172a"/>
-      <stop offset="50%" stop-color="#1e1b4b"/>
+      <stop offset="0%" stop-color="#060913"/>
+      <stop offset="50%" stop-color="#13112b"/>
       <stop offset="100%" stop-color="#090d16"/>
     </linearGradient>
-    <linearGradient id="accent" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#38bdf8"/>
+    <linearGradient id="neon" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#22d3ee"/>
       <stop offset="50%" stop-color="#818cf8"/>
-      <stop offset="100%" stop-color="#c084fc"/>
+      <stop offset="100%" stop-color="#f472b6"/>
     </linearGradient>
   </defs>
-  <rect width="1200" height="320" rx="16" fill="url(#bg)"/>
-  <rect x="2" y="2" width="1196" height="316" rx="15" fill="none" stroke="#334155" stroke-width="2"/>
-  
-  <rect x="60" y="45" width="145" height="32" rx="16" fill="#1e293b" stroke="#38bdf8" stroke-width="1.5"/>
-  <text x="132" y="66" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="700" fill="#38bdf8" text-anchor="middle">VERSION v1.0.0</text>
-  
-  <text x="60" y="135" font-family="system-ui, -apple-system, sans-serif" font-size="54" font-weight="800" fill="url(#accent)">NexusAI Gateway</text>
-  
-  <text x="60" y="180" font-family="system-ui, -apple-system, sans-serif" font-size="22" fill="#cbd5e1">One Unified Endpoint · 541+ AI Providers · Smart Auto-Fallback · Token Compression</text>
-  
-  <rect x="60" y="220" width="410" height="44" rx="10" fill="#1e293b" stroke="#475569" stroke-width="1"/>
-  <text x="80" y="247" font-family="system-ui, -apple-system, sans-serif" font-size="16" font-weight="600" fill="#f8fafc">🚀 Built by Sumit Jilowa  |  @kumarsumit68439-code</text>
+  <rect width="1200" height="340" rx="20" fill="url(#bg)"/>
+  <rect x="2" y="2" width="1196" height="336" rx="19" fill="none" stroke="#312e81" stroke-width="2"/>
+  <rect x="60" y="45" width="185" height="34" rx="17" fill="#1e1b4b" stroke="#22d3ee" stroke-width="1.5"/>
+  <text x="152" y="67" font-family="system-ui, sans-serif" font-size="14" font-weight="800" fill="#22d3ee" text-anchor="middle">NEXUS AI · v1.0.0</text>
+  <text x="60" y="140" font-family="system-ui, sans-serif" font-size="56" font-weight="900" fill="url(#neon)">NexusAI Gateway</text>
+  <text x="60" y="185" font-family="system-ui, sans-serif" font-size="21" fill="#cbd5e1">One Unified Endpoint · 541+ AI Providers · Smart Auto-Fallback · Token Compression</text>
+  <rect x="60" y="230" width="440" height="48" rx="12" fill="#0f172a" stroke="#6366f1" stroke-width="1.5"/>
+  <text x="82" y="259" font-family="system-ui, sans-serif" font-size="16" font-weight="700" fill="#f8fafc">⚡ Built by Sumit Jilowa  |  @kumarsumit68439-code</text>
 </svg>
