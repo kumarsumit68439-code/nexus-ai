@@ -1,0 +1,19 @@
+apiVersion: v1
+kind: Service
+metadata:
+  name: nexusai
+  labels:
+    app.kubernetes.io/name: nexusai
+spec:
+  type: ClusterIP
+  selector:
+    app.kubernetes.io/name: nexusai
+  ports:
+    - name: http
+      port: 20128
+      targetPort: http
+      protocol: TCP
+    - name: live-ws
+      port: 20132
+      targetPort: live-ws
+      protocol: TCP

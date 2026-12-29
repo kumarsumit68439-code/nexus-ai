@@ -1,0 +1,1 @@
+- **fix(cli):** `nexusai update` reports new versions in the selected language, using the translations the catalogs already had, and `nexusai --help` describes the command instead of showing "Checking for updates..." ([#24064](https://github.com/cheaper-inference/NexusAI/pull/24064))

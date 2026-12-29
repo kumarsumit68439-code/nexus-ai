@@ -1,0 +1,1 @@
+- **fix(cli):** `nexusai cost --group-by day` lists the days again. It looked for the daily rows under names that the server does not send, so the report was always empty with a total of $0.0000 ([#24085](https://github.com/cheaper-inference/NexusAI/pull/24085))

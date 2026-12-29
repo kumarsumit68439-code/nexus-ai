@@ -1,0 +1,3 @@
+module nexusai/antigravity-go-tls
+
+go 1.22

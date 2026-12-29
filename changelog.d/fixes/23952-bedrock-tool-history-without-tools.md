@@ -1,0 +1,1 @@
+- **fix(bedrock):** a request whose history holds tool calls but declares no tools (for example a summary turn) is no longer rejected by Bedrock Converse; NexusAI adds one placeholder tool named `noop`. ([#23952](https://github.com/cheaper-inference/NexusAI/pull/23952))

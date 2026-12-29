@@ -1,0 +1,11 @@
+[Unit]
+Description=Apply NexusAI Serverless Inference config after cloud-init user-data
+After=cloud-init.service nexusai.service
+ConditionPathExists=!/opt/nexusai/.provider-configured
+
+[Service]
+Type=oneshot
+ExecStart=/opt/retry-apply-inference-after-cloud-init.sh
+
+[Install]
+WantedBy=multi-user.target

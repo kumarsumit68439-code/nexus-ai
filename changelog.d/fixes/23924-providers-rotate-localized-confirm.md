@@ -1,0 +1,1 @@
+- **fix(cli):** `nexusai providers rotate` accepts the yes letter its translated prompt shows (`[s/N]` in Brazilian Portuguese, `[o/N]` in French); before, that answer cancelled the rotation and the old key stayed in use ([#23924](https://github.com/cheaper-inference/NexusAI/pull/23924))

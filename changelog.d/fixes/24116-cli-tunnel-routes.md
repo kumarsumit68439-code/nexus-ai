@@ -1,0 +1,1 @@
+- **fix(cli):** `nexusai tunnel list`, `create`, `stop`, `status` and `info` call routes that the server has, and `create` and `stop` report what really happened to the tunnel. Most of them used to end in an HTTP 404. ([#24116](https://github.com/cheaper-inference/NexusAI/pull/24116)) — thanks @adityabrabb

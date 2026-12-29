@@ -1,0 +1,1 @@
+- **fix(skills):** the generated CLI skills no longer name 14 commands that do not exist. For example, `nexusai cloud create` is now `nexusai cloud <agent> task create`, and `nexusai backup restore` is now `nexusai restore`. The database guide had the same wrong restore command. ([#24158](https://github.com/cheaper-inference/NexusAI/pull/24158))

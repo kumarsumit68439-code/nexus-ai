@@ -1,0 +1,164 @@
+# OpenCode Integration (Slovenščina)
+
+🌐 **Languages:** 🇺🇸 [English](../../../../frameworks/OPENCODE.md) · 🇪🇹 [am](../../../am/docs/frameworks/OPENCODE.md) · 🇸🇦 [ar](../../../ar/docs/frameworks/OPENCODE.md) · 🇦🇿 [az](../../../az/docs/frameworks/OPENCODE.md) · 🇧🇬 [bg](../../../bg/docs/frameworks/OPENCODE.md) · 🇧🇩 [bn](../../../bn/docs/frameworks/OPENCODE.md) · 🇧🇦 [bs](../../../bs/docs/frameworks/OPENCODE.md) · 🇨🇿 [cs](../../../cs/docs/frameworks/OPENCODE.md) · 🇩🇰 [da](../../../da/docs/frameworks/OPENCODE.md) · 🇩🇪 [de](../../../de/docs/frameworks/OPENCODE.md) · 🇬🇷 [el](../../../el/docs/frameworks/OPENCODE.md) · 🇪🇸 [es](../../../es/docs/frameworks/OPENCODE.md) · 🇪🇪 [et](../../../et/docs/frameworks/OPENCODE.md) · 🇮🇷 [fa](../../../fa/docs/frameworks/OPENCODE.md) · 🇫🇮 [fi](../../../fi/docs/frameworks/OPENCODE.md) · 🇫🇷 [fr](../../../fr/docs/frameworks/OPENCODE.md) · 🇮🇪 [ga](../../../ga/docs/frameworks/OPENCODE.md) · 🇮🇳 [gu](../../../gu/docs/frameworks/OPENCODE.md) · 🇳🇬 [ha](../../../ha/docs/frameworks/OPENCODE.md) · 🇮🇱 [he](../../../he/docs/frameworks/OPENCODE.md) · 🇮🇳 [hi](../../../hi/docs/frameworks/OPENCODE.md) · 🇭🇷 [hr](../../../hr/docs/frameworks/OPENCODE.md) · 🇭🇺 [hu](../../../hu/docs/frameworks/OPENCODE.md) · 🇦🇲 [hy](../../../hy/docs/frameworks/OPENCODE.md) · 🇮🇩 [id](../../../id/docs/frameworks/OPENCODE.md) · 🇳🇬 [ig](../../../ig/docs/frameworks/OPENCODE.md) · 🇮🇹 [it](../../../it/docs/frameworks/OPENCODE.md) · 🇯🇵 [ja](../../../ja/docs/frameworks/OPENCODE.md) · 🇬🇪 [ka](../../../ka/docs/frameworks/OPENCODE.md) · 🇰🇭 [km](../../../km/docs/frameworks/OPENCODE.md) · 🇮🇳 [kn](../../../kn/docs/frameworks/OPENCODE.md) · 🇰🇷 [ko](../../../ko/docs/frameworks/OPENCODE.md) · 🇱🇹 [lt](../../../lt/docs/frameworks/OPENCODE.md) · 🇱🇻 [lv](../../../lv/docs/frameworks/OPENCODE.md) · 🇮🇳 [ml](../../../ml/docs/frameworks/OPENCODE.md) · 🇮🇳 [mr](../../../mr/docs/frameworks/OPENCODE.md) · 🇲🇾 [ms](../../../ms/docs/frameworks/OPENCODE.md) · 🇲🇹 [mt](../../../mt/docs/frameworks/OPENCODE.md) · 🇲🇲 [my](../../../my/docs/frameworks/OPENCODE.md) · 🇳🇵 [ne](../../../ne/docs/frameworks/OPENCODE.md) · 🇳🇱 [nl](../../../nl/docs/frameworks/OPENCODE.md) · 🇳🇴 [no](../../../no/docs/frameworks/OPENCODE.md) · 🇮🇳 [or](../../../or/docs/frameworks/OPENCODE.md) · 🇮🇳 [pa](../../../pa/docs/frameworks/OPENCODE.md) · 🇵🇭 [phi](../../../phi/docs/frameworks/OPENCODE.md) · 🇵🇱 [pl](../../../pl/docs/frameworks/OPENCODE.md) · 🇵🇹 [pt](../../../pt/docs/frameworks/OPENCODE.md) · 🇧🇷 [pt-BR](../../../pt-BR/docs/frameworks/OPENCODE.md) · 🇷🇴 [ro](../../../ro/docs/frameworks/OPENCODE.md) · 🇷🇺 [ru](../../../ru/docs/frameworks/OPENCODE.md) · 🇱🇰 [si](../../../si/docs/frameworks/OPENCODE.md) · 🇸🇰 [sk](../../../sk/docs/frameworks/OPENCODE.md) · 🇷🇸 [sr](../../../sr/docs/frameworks/OPENCODE.md) · 🇸🇪 [sv](../../../sv/docs/frameworks/OPENCODE.md) · 🇰🇪 [sw](../../../sw/docs/frameworks/OPENCODE.md) · 🇮🇳 [ta](../../../ta/docs/frameworks/OPENCODE.md) · 🇮🇳 [te](../../../te/docs/frameworks/OPENCODE.md) · 🇹🇭 [th](../../../th/docs/frameworks/OPENCODE.md) · 🇹🇷 [tr](../../../tr/docs/frameworks/OPENCODE.md) · 🇺🇦 [uk-UA](../../../uk-UA/docs/frameworks/OPENCODE.md) · 🇵🇰 [ur](../../../ur/docs/frameworks/OPENCODE.md) · 🇺🇿 [uz](../../../uz/docs/frameworks/OPENCODE.md) · 🇻🇳 [vi](../../../vi/docs/frameworks/OPENCODE.md) · 🇳🇬 [yo](../../../yo/docs/frameworks/OPENCODE.md) · 🇨🇳 [zh-CN](../../../zh-CN/docs/frameworks/OPENCODE.md) · 🇹🇼 [zh-TW](../../../zh-TW/docs/frameworks/OPENCODE.md)
+
+---
+
+> **status:** Splošno na voljo.** Občinstvo:** Operaterji povezujejo OpenCode z uvedbo NexusAI.** Vir resnice (konfiguracijska shema):** `src/shared/services/opencodeConfig.ts`** Priporočeni paketi npm:** `@nexusai/opencode-plugin/` (OpenCode v1, namestil `nexusai setup opencode`) in `@nexusai/opencode-plugin-v2/` (OpenCode v2). Starejši paket `@nexusai/opencode-provider/` je** zastarel** (glej pot 2).
+
+[OpenCode](https://opencode.ai) je agentski odjemalec CLI/desktop AI. Prebere svoj katalog ponudnika iz `~/.config/opencode/opencode.json` (ali `opencode.jsonc`) in sledi shemi na `https://opencode.ai/config.json`. NexusAI se izpostavlja OpenCode kot enemu od tistih ponudnikov — vsaka zahteva teče skozi NexusAI-jevo standardno površino `/v1`, združljivo z OpenAI, tako da OpenCode samodejno izkoristi usmerjanje Auto-Combo, odklopnike, ključne politike, opazljivost itd.
+
+Ta stran dokumentira dve spodnji poti statične konfiguracije; oba ustvarita isto konfiguracijo. Za seznam modelov, ki sledi vašemu katalogu v živo, namesto tega uporabite vtičnik: `nexusai setup opencode` namesti `@nexusai/opencode-plugin` (OpenCode v1), `@nexusai/opencode-plugin-v2` pa cilja OpenCode v2 (glejte [integracije CLI](../guides/CLI-INTEGRATIONS.md) in [vodnik za vtičnik OpenCode v2](../guides/OPENCODE-V2-PLUGIN.md) ).
+
+---
+
+## Pot 1 — CLI generator (brez namestitve npm)
+
+Priporočljivo za končne uporabnike. Pošilja se z NexusAI. Piše `opencode.json` na mestu.
+
+```bash
+# After installing NexusAI (npm i -g nexusai or local clone)
+nexusai config opencode \
+  --base-url http://localhost:20128 \
+  --api-key "$NEXUSAI_API_KEY"
+```
+
+V zakulisju CLI kliče `mergeOpenCodeConfigText()` (`src/shared/services/opencodeConfig.ts:104`), tako da obstoječi `opencode.json` ohrani svoje druge ponudnike in komentarje. Vnos NexusAI je atomsko added/replaced.
+
+Končna datoteka (privzeti katalog modelov):
+
+```jsonc
+{
+  "$schema": "https://opencode.ai/config.json",
+  "provider": {
+    "nexusai": {
+      "npm": "@ai-sdk/openai-compatible",
+      "name": "NexusAI",
+      "options": {
+        "baseURL": "http://localhost:20128/v1",
+        "apiKey": "<your-key>",
+      },
+      "models": {
+        "claude-opus-4-5-thinking": { "name": "claude-opus-4-5-thinking" },
+        "claude-sonnet-4-5-thinking": { "name": "claude-sonnet-4-5-thinking" },
+        "gemini-3.1-pro-high": { "name": "gemini-3.1-pro-high" },
+        "gemini-3-flash": { "name": "gemini-3-flash" },
+      },
+    },
+  },
+}
+```
+
+---
+
+## Pot 2 — npm paket `@nexusai/opencode-provider` (zastarelo)
+
+> **Zastarelo.** Paket napiše statični seznam modelov, ki se premika za vašim živim katalogom NexusAI. Njegov README priporoča prehod na `@nexusai/opencode-plugin` (ali `@nexusai/opencode-plugin-v2` na OpenCode v2). Spodnji API se hrani samo za obstoječe skripte.
+
+Uporablja se pri skriptiranju konfiguracije iz Node/TS (cevovodi CI, monorepos, tokovi namestitvenega programa po meri).
+
+```bash
+npm install --save-dev @nexusai/opencode-provider
+```
+
+```ts
+import { writeFileSync } from "node:fs";
+import { buildNexusAIOpenCodeConfig } from "@nexusai/opencode-provider";
+
+const config = buildNexusAIOpenCodeConfig({
+  baseURL: "http://localhost:20128",
+  apiKey: process.env.NEXUSAI_API_KEY ?? "sk_nexusai",
+  // Optional: override the model catalog exposed to OpenCode
+  models: ["auto", "claude-opus-4-7", "gpt-5.5"],
+  modelLabels: { auto: "Auto-Combo" },
+});
+
+writeFileSync("opencode.json", JSON.stringify(config, null, 2));
+```
+
+Za nedestruktivno spajanje z obstoječo datoteko podvojite `mergeOpenCodeConfigText()` iz `opencodeConfig.ts` ali pokličite generator CLI.
+
+Oglejte si [paket README](../../@nexusai/opencode-provider/README.md) za celoten API.
+
+---
+
+## Kaj izvajalno okolje dejansko počne
+
+Obe poti ustvarita enak vnos `provider.nexusai.npm: "@ai-sdk/openai-compatible"`. Med izvajanjem OpenCode naloži `@ai-sdk/openai-compatible` (ki je že prehodna odvisnost sistema OpenCode) in ga konfigurira z `baseURL` + `apiKey`. Nato poteka tako:
+
+```
+Uporabniški vmesnik/agent OpenCode
+   → @ai-sdk/openai-compatible
+      → HTTP POST {baseURL}/chat/completions          (vmesnik NexusAI za OpenAI)
+         → obravnavalnik NexusAI /v1/chat/completions     (open-sse/handlers/chatCore.ts)
+            → kombinirano usmerjanje / Auto-Combo / izvajalnik
+               → nadrejeni ponudnik
+```
+
+Vtičnik nikoli ne uporablja HTTP. Ustvari samo konfiguracijo.
+
+---
+
+## Privzete nastavitve kataloga modelov
+
+```ts
+export const NEXUSAI_DEFAULT_OPENCODE_MODELS = [
+  "claude-opus-4-5-thinking",
+  "claude-sonnet-4-5-thinking",
+  "gemini-3.1-pro-high",
+  "gemini-3-flash",
+] as const;
+```
+
+Nastavitev lahko preglasite z `models: [...]`. Priporočeni dodatki:
+
+- `"auto"` — omogoči NexusAIov brezkonfiguracijski usmerjevalnik [Auto-Combo](../routing/AUTO-COMBO.md). OpenCode lahko tako izbere »najboljši razpoložljivi model«, ne da bi morali katalog določiti neposredno v kodi.
+- `"<combo-name>"` — katera koli kombinacija, ki ste jo opredelili na nadzorni plošči; NexusAI jo razreši pregledno.
+
+---
+
+## Normalizacija URL-ja
+
+Pomožna funkcija sprejema obe obliki in vedno ustvari natanko en `/v1`:
+
+| Vhod                           | Izhod (`options.baseURL`)   |
+| ------------------------------ | --------------------------- |
+| `http://localhost:20128`       | `http://localhost:20128/v1` |
+| `http://localhost:20128/`      | `http://localhost:20128/v1` |
+| `http://localhost:20128/v1`    | `http://localhost:20128/v1` |
+| `http://localhost:20128/v1///` | `http://localhost:20128/v1` |
+
+To odstranjevanje podvojitev je **najpogostejši vzrok za nedelovanje** pri starejših konfiguracijah. Če imate datoteko `opencode.json` iz različice pred v3.8.0, ki kaže na `/v1/v1/...`, znova zaženite generator ali ponovno pokličite `createNexusAIProvider`.
+
+---
+
+## Načini preverjanja pristnosti
+
+| Nastavitev NexusAI                                 | Priporočena vrednost `apiKey`                             |
+| ---------------------------------------------------- | --------------------------------------------------------- |
+| `REQUIRE_API_KEY=false` (privzeto za lokalno okolje) | `sk_nexusai` (dobesedna nadomestna vrednost)            |
+| `REQUIRE_API_KEY=true`                               | Pravi uporabniški ključ API z nadzorne plošče → API Keys. |
+
+Pri odjemalcih v slogu Anthropic, ki pošiljajo `x-api-key` + `anthropic-version`, NexusAIova funkcija `extractApiKey` upošteva tudi ključ iz `x-api-key`. OpenCode uporablja vmesnik OpenAI, zato bo vedno poslal `Authorization: Bearer ${apiKey}` — posebna obravnava za Anthropic tukaj ne velja.
+
+---
+
+## Odpravljanje težav
+
+| Simptom                                                   | Vzrok                                                                                        | Rešitev                                                                                                              |
+| --------------------------------------------------------- | -------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------------------- |
+| `404` pri vsaki zahtevi z URL-jem, ki vsebuje `/v1/v1/`   | Zastarela konfiguracija vtičnika iz različice pred v3.8, ki je dvakrat dodala pripono `/v1`. | Znova jo ustvarite po 1. ali 2. postopku.                                                                            |
+| `401 Invalid API key`                                     | NexusAI ima nastavljeno `REQUIRE_API_KEY=true`, ključ pa ni znan.                          | Ustvarite ključ na nadzorni plošči ali nastavite `REQUIRE_API_KEY=false` (samo lokalno) in uporabite `sk_nexusai`. |
+| Seznam modelov v uporabniškem vmesniku OpenCode je prazen | Vsi 4 privzeti modeli so skriti v nastavitvah vidnosti ponudnika NexusAI.                  | Podajte `models: ["auto", ...]`, da prikažete tiste, ki ste jih omogočili.                                           |
+| Napaka OpenCode 500 z `cannot read property 'models'`     | Starejši OpenCode (< 0.1.x) ni sprejemal neposredno vstavljenega `models`.                   | Nadgradite OpenCode na različico, ki upošteva shemo v1 (`opencode.ai/config.json`).                                  |
+
+---
+
+## Glej tudi
+
+- [API referenca](../reference/API_REFERENCE.md) — polna površina NexusAI REST
+- [Auto-Combo](../routing/AUTO-COMBO.md) — kaj pomeni `model: "auto"`
+- [`@nexusai/opencode-plugin` README](../../@nexusai/opencode-plugin/README.md) (priporočeno)
+- [`@nexusai/opencode-plugin-v2` README](../../@nexusai/opencode-plugin-v2/README.md)
+- [`@nexusai/opencode-provider` README](../../@nexusai/opencode-provider/README.md) (zastarelo)
+- Vir: `src/shared/services/opencodeConfig.ts`, `src/lib/cli-helper/config-generator/opencode.ts`, `@nexusai/opencode-provider/src/index.ts`

@@ -1,0 +1,1 @@
+- **fix(cli):** `nexusai cache clear` clears the cache. It called a route that does not exist and always failed. `nexusai cache status` prints the hits, misses, hit rate and entries that the server counts, in place of two values that were always 0.

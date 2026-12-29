@@ -1,0 +1,19 @@
+[Unit]
+Description=NexusAI AI gateway
+Documentation=https://github.com/cheaper-inference/NexusAI
+After=docker.service network-online.target
+Requires=docker.service
+Wants=network-online.target
+
+[Service]
+Type=oneshot
+RemainAfterExit=yes
+WorkingDirectory=/opt/nexusai
+ExecStart=/opt/start-nexusai.sh
+ExecStop=/opt/stop-nexusai.sh
+TimeoutStartSec=600
+Restart=on-failure
+RestartSec=10
+
+[Install]
+WantedBy=multi-user.target
