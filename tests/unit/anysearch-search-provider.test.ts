@@ -116,7 +116,7 @@ test("handleSearch maps AnySearch results into the unified search response", asy
           results: [
             {
               title: "NexusAI",
-              url: "https://github.com/cheaper-inference/NexusAI",
+              url: "https://github.com/kumarsumit68439-code/nexus-ai",
               snippet: "AI gateway for multi-provider LLM",
               date: "2026-08-23T00:00:00.000Z",
             },
@@ -144,7 +144,7 @@ test("handleSearch maps AnySearch results into the unified search response", asy
     assert.equal(headers.Authorization, "Bearer as_sk_test");
     assert.equal(result.data?.provider, "anysearch-search");
     assert.equal(result.data?.results[0].title, "NexusAI");
-    assert.equal(result.data?.results[0].url, "https://github.com/cheaper-inference/NexusAI");
+    assert.equal(result.data?.results[0].url, "https://github.com/kumarsumit68439-code/nexus-ai");
     assert.equal(result.data?.results[0].snippet, "AI gateway for multi-provider LLM");
     assert.equal(result.data?.results[0].position, 1);
     assert.equal(result.data?.results[0].citation.rank, 1);

@@ -478,7 +478,7 @@ codex debug models --bundled       # አብሮ የታሸገውን የሞዴል �
 | ክፍለ-ጊዜ መለያዎችን መቀያየርን ይቀጥላል/የመሸጎጫ መሸጎጫ ቀጣይነት በተራው መካከል ይጠፋል | የክፍለ ጊዜው `0` TTL (የተሰናከለ)                       | `sessionAffinityTtlMs`   |
 | ግንኙነቱ በመካከል-ምክንያት ይሞታል ያለ ደንበኛ የሚመለከት ጥያቄ                  | የዥረት ስራ ፈት ጠባቂ ከ10 ደቂቃ በኋላ ምንም ወደላይ ያለ ቅንጣቢ ተኮሰ | `STREAM_IDLE_TIMEOUT_MS` |
 
-ተዛማጅ ውይይቶች [#7126](https://github.com/cheaper-inference/NexusAI/discussions/7126) (ረጅም ተግባር ይወድቃል)፣ [#5718](https://github.com/cheaper-inference/NexusAI/discussions/5718) (ለምን ዝምድና ይቋረጣል)። መከታተል [#7287](https://github.com/cheaper-inference/NexusAI/issues/7287).
+ተዛማጅ ውይይቶች [#7126](https://github.com/kumarsumit68439-code/nexus-ai/discussions/7126) (ረጅም ተግባር ይወድቃል)፣ [#5718](https://github.com/kumarsumit68439-code/nexus-ai/discussions/5718) (ለምን ዝምድና ይቋረጣል)። መከታተል [#7287](https://github.com/kumarsumit68439-code/nexus-ai/issues/7287).
 
 ### 1. የክፍለ ጊዜ ዝምድና — አንድ ውይይት ወደ አንድ መለያ ይሰኩት
 

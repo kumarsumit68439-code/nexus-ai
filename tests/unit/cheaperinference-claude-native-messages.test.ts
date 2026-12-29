@@ -19,8 +19,8 @@ const { waitForCallLogSaves } = await import("../../src/lib/usage/callLogs.ts");
 const { handleChatCore } = await import("../../open-sse/handlers/chatCore.ts");
 const { getModelTargetFormat } = await import("../../open-sse/config/providerModels.ts");
 const { CHEAPERINFERENCE_MODELS } =
-  await import("../../open-sse/config/providers/registry/cheaperinference/index.ts");
-const { CheaperInferenceExecutor } = await import("../../open-sse/executors/cheaperinference.ts");
+  await import("../../open-sse/config/providers/registry/kumarsumit68439-code/index.ts");
+const { CheaperInferenceExecutor } = await import("../../open-sse/executors/kumarsumit68439-code.ts");
 
 const CLAUDE_MODEL = "claude-sonnet-4.5";
 const CUSTOM_CLAUDE_MODEL = "claude-custom";
@@ -92,7 +92,7 @@ test("Claude ids missing from the seed catalog still use the native Claude forma
       id
     );
     assert.equal(getModelTargetFormat("cinf", id), "claude", id);
-    assert.equal(getModelTargetFormat("cheaperinference", `cinf/${id}`), "claude", id);
+    assert.equal(getModelTargetFormat("kumarsumit68439-code", `cinf/${id}`), "claude", id);
   }
   // Batch variants are served only by the batch endpoint, never by /v1/messages.
   assert.equal(getModelTargetFormat("cinf", "claude-opus-5.5-batch"), null);
@@ -208,7 +208,7 @@ test("chatCore sends Claude Code breakpoints to the native Messages endpoint", a
   const body = claudeBody();
   const result = await handleChatCore({
     body: structuredClone(body),
-    modelInfo: { provider: "cheaperinference", model: CLAUDE_MODEL, extendedContext: false },
+    modelInfo: { provider: "kumarsumit68439-code", model: CLAUDE_MODEL, extendedContext: false },
     credentials: { ...CREDENTIALS, providerSpecificData: {} },
     log: { debug() {}, info() {}, warn() {}, error() {} },
     clientRawRequest: {
@@ -265,7 +265,7 @@ test("chatCore sends the resolved Claude payload to Messages despite a conflicti
         { role: "user", content: "Hello" },
       ],
     },
-    modelInfo: { provider: "cheaperinference", model: CLAUDE_MODEL, extendedContext: false },
+    modelInfo: { provider: "kumarsumit68439-code", model: CLAUDE_MODEL, extendedContext: false },
     credentials,
     log: { debug() {}, info() {}, warn() {}, error() {} },
   } as Parameters<typeof handleChatCore>[0]);
@@ -311,7 +311,7 @@ test(
       });
     });
     const modelInfo = {
-      provider: "cheaperinference",
+      provider: "kumarsumit68439-code",
       model,
       resolvedThinkingEffort: "high",
       extendedContext: false,

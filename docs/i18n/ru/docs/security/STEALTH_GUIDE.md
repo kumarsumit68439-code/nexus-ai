@@ -203,7 +203,7 @@ Please submit an appeal to continue using this product.
 
 - `open-sse/executors/antigravity.ts` — читает `process.env.ANTIGRAVITY_CREDITS`
 - `src/lib/oauth/providers/antigravity.ts` — удостоверение сантехники
-- Исходный отчет об инциденте: Обсуждение [#1183](https://github.com/cheaper-inference/NexusAI/discussions/1183)
+- Исходный отчет об инциденте: Обсуждение [#1183](https://github.com/kumarsumit68439-code/nexus-ai/discussions/1183)
 
 ### Дополнительный сайдкар Go TLS для профиля `cli`
 

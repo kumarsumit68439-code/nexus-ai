@@ -222,7 +222,7 @@ Avast and AVG run a heuristic that flags plain-text/Markdown files containing ma
      [System.IO.File]::ReadAllBytes("$PWD\NexusAI.Setup.<version>.exe"))
    [Convert]::ToBase64String($b)
    ```
-   வெளியீடு `latest.yml` → `sha512` உடன் பொருந்த வேண்டும். இல்லையெனில், கோப்பை நீக்கிவிட்டு, [GitHub வெளியீடுகள் பக்கத்திலிருந்து](https://github.com/cheaper-inference/NexusAI/releases) மட்டும் மீண்டும் பதிவிறக்கவும்.
+   வெளியீடு `latest.yml` → `sha512` உடன் பொருந்த வேண்டும். இல்லையெனில், கோப்பை நீக்கிவிட்டு, [GitHub வெளியீடுகள் பக்கத்திலிருந்து](https://github.com/kumarsumit68439-code/nexus-ai/releases) மட்டும் மீண்டும் பதிவிறக்கவும்.
 2. **+ விலக்கு மீட்டமை** — தனிமைப்படுத்தலில் இருந்து உருட்டப்பட்ட உருப்படிகளை மீட்டமைத்து, `%LOCALAPPDATA%\Programs\NexusAI` க்கான விலக்கைச் சேர்க்கவும் (Kaspersky → அமைப்புகள் → அச்சுறுத்தல்கள் மற்றும் விலக்குகள்), பின்னர் மீண்டும் நிறுவவும்.
 3. **தவறான நேர்மறையைப் புகாரளிக்கவும்** — <https://opentip.kaspersky.com/>. பயனர் சமர்ப்பித்த FP அறிக்கைகள் அனுமதிப்பட்டியலை உண்மையாகவே துரிதப்படுத்துகின்றன.
 
@@ -406,7 +406,7 @@ v3.8.0 க்கு _முன்_ இறக்குமதி செய்ய�
 2. **நிரந்தரத் தீர்வு:** உங்கள் `docker run` கட்டளையில் `-p 127.0.0.1:20128:20128`-ஐப் பயன்படுத்தி IPv4-க்கு வெளிப்படையாகப் பிணைக்கவும்:
    ```bash
    docker run -d --name nexusai --restart unless-stopped --stop-timeout 40 \
-     -p 127.0.0.1:20128:20128 -v nexusai-data:/app/data cheaperinference/nexusai:latest
+     -p 127.0.0.1:20128:20128 -v nexusai-data:/app/data kumarsumit68439-code/nexusai:latest
    ```
    இது IPv4 பிணைப்பைக் கட்டாயப்படுத்துவதுடன், அனைத்து ஹோஸ்ட் இடைமுகங்களிலும் ப்ராக்ஸி வெளிப்படுத்தப்படுவதையும் தவிர்க்கிறது.
 
@@ -808,7 +808,7 @@ nexusai serve --ready-timeout 180000
 
 ## இன்னும் சிக்கியுள்ளதா?
 
-- **GitHub சிக்கல்கள்** : [github.com/cheaper-inference/NexusAI/issues](https://github.com/cheaper-inference/NexusAI/issues)
+- **GitHub சிக்கல்கள்** : [github.com/kumarsumit68439-code/nexus-ai/issues](https://github.com/kumarsumit68439-code/nexus-ai/issues)
 - **கட்டிடக்கலை** உள் விவரங்களுக்கு [`docs/architecture/ARCHITECTURE.md`](../architecture/ARCHITECTURE.md) பார்க்கவும்
 - **API குறிப்பு** : அனைத்து முடிவுப்புள்ளிகளுக்கும் [`docs/reference/API_REFERENCE.md`](../reference/API_REFERENCE.md) பார்க்கவும்
 - **சுகாதார டாஷ்போர்டு** : சரிபார்க்கவும்** டாஷ்போர்டு → ஆரோக்கியம்** நிகழ்நேர அமைப்பு நிலைக்கு

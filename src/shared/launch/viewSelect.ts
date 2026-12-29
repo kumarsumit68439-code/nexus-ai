@@ -13,7 +13,7 @@
  * happens BEFORE this function, server side; selectView can only drop rows, never add.
  *
  * Mirror dedupe: a row whose catalog `parent` is itself a row of the same filtered view is a
- * mirror (`cheaperinference/x` of `cinf/x`) and is dropped; the parent stays. A mirror whose
+ * mirror (`kumarsumit68439-code/x` of `cinf/x`) and is dropped; the parent stays. A mirror whose
  * parent was filtered out stays. A `no-think/` row's parent is read in its `no-think/` form,
  * because the catalog copies the base row's `parent` onto the variant.
  *

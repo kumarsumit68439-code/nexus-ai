@@ -90,7 +90,7 @@ Combo (за пріоритетом / циклічним перебором) і f
 
 ## 4. Однопроцесовий довгий `/v1/responses` (здоровий запас)
 
-[#10437](https://github.com/cheaper-inference/NexusAI/pull/10437) додав `tryAcquireHealthyHeadroom`, тому другий структурно важкий запит приймається, коли купа нижче `NEXUSAI_CHAT_ADMISSION_HEAP_SHED_RATIO`. Шлях BYTE який використовує `admitChatRequest` (тіла ≥ `NEXUSAI_CHAT_LARGE_BODY_BYTES`, за замовчуванням 256 KiB, включаючи `POST /v1/responses`), використовує** те саме** втеча.
+[#10437](https://github.com/kumarsumit68439-code/nexus-ai/pull/10437) додав `tryAcquireHealthyHeadroom`, тому другий структурно важкий запит приймається, коли купа нижче `NEXUSAI_CHAT_ADMISSION_HEAP_SHED_RATIO`. Шлях BYTE який використовує `admitChatRequest` (тіла ≥ `NEXUSAI_CHAT_LARGE_BODY_BYTES`, за замовчуванням 256 KiB, включаючи `POST /v1/responses`), використовує** те саме** втеча.
 
 Це підтримується** однопроцесний** рецепт для більш ніж двох одночасних довгих SSE `/v1/responses`: підвищуйте основний + -стабільний запас лише настільки, наскільки це дозволяє купа та байтовий бюджет для всього процесу (`NEXUSAI_CHAT_MAX_INFLIGHT_BYTES` / #10110). Десятки довгих клієнтів SSE (40–50) — це питання бюджету пам’яті, а не жорстке обмеження «макс. 2» продукту. Натиснута купа все ще скидається за допомогою `503` який можна повторити, тому #7849 не повертається.
 

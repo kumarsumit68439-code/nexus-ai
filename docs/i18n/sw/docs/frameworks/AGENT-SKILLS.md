@@ -17,7 +17,7 @@ Katalogi ina** 45 Ujuzi wa Wakala** (23 REST API + 21 CLI + 1 mtiririko wa kazi 
 - A** ID kisheria** (`omni-auth`, `cli-serve`, n.k.)
 - A**SKILL.md** faili katika `skills/{id}/SKILL.md` na YAML frontmatter (`name`, `description`) + tajiri wa alama mwili
 - **REST mwisho** (ujuzi wa API ) au** amri ndogo CLI** (ujuzi wa CLI ) unaotokana na sajili ya OpenAPI spec na CLI
-- A**GitHub mbichi URL** kwa kuleta moja kwa moja: `https://raw.githubusercontent.com/cheaper-inference/NexusAI/refs/heads/main/skills/{id}/SKILL.md`
+- A**GitHub mbichi URL** kwa kuleta moja kwa moja: `https://raw.githubusercontent.com/kumarsumit68439-code/nexus-ai/refs/heads/main/skills/{id}/SKILL.md`
 
 ---
 
@@ -243,7 +243,7 @@ table = resp.json()["result"]["artifacts"][0]["content"]
 ### 4. Uletaji mbichi wa GitHub moja kwa moja (hakuna seva inayohitajika)
 
 ```bash
-BASE="https://raw.githubusercontent.com/cheaper-inference/NexusAI/refs/heads/main/skills"
+BASE="https://raw.githubusercontent.com/kumarsumit68439-code/nexus-ai/refs/heads/main/skills"
 curl "${BASE}/omni-providers/SKILL.md"
 ```
 

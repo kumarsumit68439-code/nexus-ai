@@ -10,18 +10,18 @@
  * ids. parseImageModel() resolves a bare id by first-match over IMAGE_PROVIDERS
  * iteration order, so this entry is spread into that object AFTER adobe-firefly:
  * bare `nano-banana-2` keeps routing to Firefly (pre-existing behaviour) and these
- * models are reachable only as `cheaperinference/<id>` / `cinf/<id>`. Do NOT add
+ * models are reachable only as `kumarsumit68439-code/<id>` / `cinf/<id>`. Do NOT add
  * IMAGE_MODEL_ALIASES entries for them — that would silently re-route Firefly
- * users. Guarded by tests/unit/cheaperinference-image-models.test.ts.
+ * users. Guarded by tests/unit/kumarsumit68439-code-image-models.test.ts.
  *
  * The endpoint ignores `response_format:"url"` and always returns `b64_json`
  * (measured twice). The OpenAI image path already handles b64_json; this is not a
  * bug to "fix". /v1/images/edits returns 404 upstream, so no edit support.
  */
 export const CHEAPERINFERENCE_IMAGE_PROVIDER = {
-  id: "cheaperinference",
+  id: "kumarsumit68439-code",
   alias: "cinf",
-  baseUrl: "https://api.cheaperinference.com/v1/images/generations",
+  baseUrl: "https://api.kumarsumit68439-code.com/v1/images/generations",
   authType: "apikey",
   authHeader: "bearer",
   format: "openai",

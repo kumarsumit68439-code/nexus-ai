@@ -970,7 +970,7 @@
       "notRequired": "雷達目前不需要GitHub星。",
       "forgotten": "雷達星授權已清除。",
       "not_starred": "我們尚未找到您的星星。為儲存庫加註星標，然後再次檢查。",
-      "recheckHint": "訪問https://github.com/cheaper-inference/NexusAI,然後運行全向雷達 star --recheck。",
+      "recheckHint": "訪問https://github.com/kumarsumit68439-code/nexus-ai,然後運行全向雷達 star --recheck。",
       "expired": "GitHub授權已過期。再次運行命令。",
       "denied": "GitHub授權被拒絕。",
       "tryLater": "雷達星驗證暫時無法使用。稍後再試。",

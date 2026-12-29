@@ -168,14 +168,14 @@ Kombo yang `name`-nya sama dengan id model mentah (contohnya, kombo bernama
 `gpt-5.5`) ialah **corak yang disengajakan dan disokong**, bukannya pepijat: ia
 merupakan mekanisme untuk fallback penyedia bagi setiap id model yang
 didokumenkan dalam
-[#6940](https://github.com/cheaper-inference/NexusAI/issues/6940). Oleh sebab
+[#6940](https://github.com/kumarsumit68439-code/nexus-ai/issues/6940). Oleh sebab
 resolusi kombo disemak sebelum resolusi id model mentah
 (`getComboForModel()` dalam `src/sse/services/model.ts`), permintaan untuk id
 mentah `gpt-5.5` dialihkan melalui sasaran kombo (contohnya,
 `acme-responses/gpt-5.5`, `backup-responses/gpt-5.5`) dan bukannya terus kepada
 satu penyedia — ini menggunakan semula keutamaan kombo-sebelum-penulisan semula
 yang dibina untuk
-[#3227/#3233](https://github.com/cheaper-inference/NexusAI/issues/3227) dan
+[#3227/#3233](https://github.com/kumarsumit68439-code/nexus-ai/issues/3227) dan
 diuji regresi oleh `tests/unit/responses-combo-resolution-3227.test.ts` serta
 `tests/unit/combo-name-codex-responses-rewrite.test.ts`.
 
@@ -216,7 +216,7 @@ Dua perangkap umum:
 - **`auto` tidak menggunakan combo anda.** `auto`/`auto/*` membina kumpulan calon sifar konfigurasi sendiri dan hanya merujuk combo yang disimpan jika combo benar-benar dinamakan `auto` (tidak disyorkan). Untuk menghalakan permintaan melalui combo, hantar nama tepatnya — bukan `auto`.
 - **`openrouter/auto` ialah produk OpenRouter berbayar yang sebenar** ("Auto Best Available"), bukannya alias NexusAI. Ia ialah satu-satunya entri model statik dalam daftar OpenRouter (`open-sse/config/providers/registry/openrouter/index.ts`) dan dibilkan secara berasingan. Gunakan Settings → Routing → Hide paid models untuk mengecualikannya daripada kumpulan `auto`.
 
-Lihat [#7992](https://github.com/cheaper-inference/NexusAI/issues/7992) dan [#7111](https://github.com/cheaper-inference/NexusAI/issues/7111) untuk kekeliruan asal yang didokumenkan di sini.
+Lihat [#7992](https://github.com/kumarsumit68439-code/nexus-ai/issues/7992) dan [#7111](https://github.com/kumarsumit68439-code/nexus-ai/issues/7111) untuk kekeliruan asal yang didokumenkan di sini.
 
 <a id="how-it-works-persisted-auto-combos"></a>
 

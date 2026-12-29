@@ -1,1 +1,1 @@
-- **fix(dashboard):** After restoring the default DNS of an agent, Agent Bridge shows the instruction to quit and reopen the app, where it showed the raw key `agentBridge.resetDone`. ([#23923](https://github.com/cheaper-inference/NexusAI/pull/23923))
+- **fix(dashboard):** After restoring the default DNS of an agent, Agent Bridge shows the instruction to quit and reopen the app, where it showed the raw key `agentBridge.resetDone`. ([#23923](https://github.com/kumarsumit68439-code/nexus-ai/pull/23923))

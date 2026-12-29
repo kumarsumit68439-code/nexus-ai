@@ -970,7 +970,7 @@
       "notRequired": "Radar obecnie nie wymaga gwiazdy GitHub.",
       "forgotten": "Autoryzacja gwiazdy radarowej wyczyszczona.",
       "not_starred": "Nie udało nam się jeszcze znaleźć Twojej gwiazdy. Oznacz repozytorium gwiazdką i sprawdź ponownie.",
-      "recheckHint": "Odwiedź https://github.com/cheaper-inference/NexusAI, a następnie uruchom nexusai radar star --recheck.",
+      "recheckHint": "Odwiedź https://github.com/kumarsumit68439-code/nexus-ai, a następnie uruchom nexusai radar star --recheck.",
       "expired": "Autoryzacja GitHub wygasła. Uruchom polecenie ponownie.",
       "denied": "Autoryzacja GitHub została odrzucona.",
       "tryLater": "Weryfikacja gwiazd radarowych jest tymczasowo niedostępna. Spróbuj ponownie później.",

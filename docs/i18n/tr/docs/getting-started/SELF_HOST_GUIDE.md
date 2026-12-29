@@ -10,7 +10,7 @@
 
 ```bash
 mkdir nexusai && cd nexusai
-BASE=https://raw.githubusercontent.com/cheaper-inference/NexusAI/v3.8.56
+BASE=https://raw.githubusercontent.com/kumarsumit68439-code/nexus-ai/v1.0.0
 curl -fsSLO "$BASE/docker-compose.selfhost.yml"
 curl -fsSLO "$BASE/.env.selfhost.example"
 cp .env.selfhost.example .env      # then edit the 2 lines marked "EDIT ME"
@@ -51,7 +51,7 @@ Derleme araç zinciri yok, Düğüm yok, git klonu gerekmiyor: iki dosya indirir
 
 ```bash
 mkdir nexusai && cd nexusai
-BASE=https://raw.githubusercontent.com/cheaper-inference/NexusAI/v3.8.56
+BASE=https://raw.githubusercontent.com/kumarsumit68439-code/nexus-ai/v1.0.0
 curl -fsSLO "$BASE/docker-compose.selfhost.yml"
 curl -fsSLO "$BASE/.env.selfhost.example"
 cp .env.selfhost.example .env
@@ -84,7 +84,7 @@ Diğer değişkenler (`DASHBOARD_PORT`, `API_PORT`, `LIVE_WS_PORT`, `NEXUSAI_MEM
 docker compose -f docker-compose.selfhost.yml up -d
 ```
 
-`cheaperinference/nexusai:latest` (çoklu kemer AMD64 + ARM64, ~ 530 MB sıkıştırılmış) ve `redis:8.8.5-alpine` çeker, her ikisini de başlatır ve uygulama önyüklenmeden önce Redis sağlıklı olmasını bekler.
+`kumarsumit68439-code/nexusai:latest` (çoklu kemer AMD64 + ARM64, ~ 530 MB sıkıştırılmış) ve `redis:8.8.5-alpine` çeker, her ikisini de başlatır ve uygulama önyüklenmeden önce Redis sağlıklı olmasını bekler.
 
 ### Adım 3 — Doğrulama (30 sn)
 
@@ -134,7 +134,7 @@ Sağlayıcı seçimi için [Ücretsiz Katmanlar Kılavuzu'na](./FREE-TIERS-GUIDE
 
 ## Konteynerin boyutlandırılması
 
-Görüntü `NEXUSAI_MEMORY_MB=1024` sabitler. Bu, kontrol paneli ve hafif sohbet için yeterlidir.** Kodlama ajanları** ( Claude Code'dan `POST /v1/responses`, Codex, Grok, …) sıkıştırma sırasında birden fazla büyük bağlam grafiğini korur ve çakışan iki uzun bağlam ( [#7849](https://github.com/cheaper-inference/NexusAI/issues/7849) ) altında ~ 12 GiB eski alanda V8'i iptal edebilir.
+Görüntü `NEXUSAI_MEMORY_MB=1024` sabitler. Bu, kontrol paneli ve hafif sohbet için yeterlidir.** Kodlama ajanları** ( Claude Code'dan `POST /v1/responses`, Codex, Grok, …) sıkıştırma sırasında birden fazla büyük bağlam grafiğini korur ve çakışan iki uzun bağlam ( [#7849](https://github.com/kumarsumit68439-code/nexus-ai/issues/7849) ) altında ~ 12 GiB eski alanda V8'i iptal edebilir.
 
 `.env.selfhost.example` varsayılan olarak kodlama aracılarını çalıştıran tek bir kullanıcı için güvenli bir kat olan `NEXUSAI_MEMORY_MB=2048` — kullanır. Birçok modeli paralel olarak genişletirseniz (füzyon kombinasyonları) veya `FATAL ERROR: Reached heap limit` tuşuna basarsanız yükseltin:
 
@@ -160,7 +160,7 @@ Bu, Next.js bağımsız sunucusunu doğrudan ana makinenizde, aynı bağlantı n
 Kaynaktan (yalnızca geliştirme — dağıtım yolu değil):
 
 ```bash
-git clone https://github.com/cheaper-inference/NexusAI.git
+git clone https://github.com/kumarsumit68439-code/nexus-ai.git
 cd NexusAI
 npm install
 npm run build && npm start

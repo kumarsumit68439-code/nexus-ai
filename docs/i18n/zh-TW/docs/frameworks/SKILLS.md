@@ -133,7 +133,7 @@ enum SkillStatus {
 - **標記關閉（預設）。** NexusAI運行技能並將結果添加到回應中，如[工具呼叫攔截](#tool-call-interception)中所述，但它不會再次呼叫模型，因此模型永遠看不到結果。在聊天完成時，回應仍然以模型的工具呼叫 (`finish_reason: "tool_calls"`) 結束，並在`tool_results`中攜帶輸出。要繼續，客戶端必須將結果傳回自己。
 - **旗幟開啟。**對於聊天完成 (`/v1/chat/completions`) 和Anthropic訊息 (`/v1/messages`)， NexusAI將技能結果傳回模型並傳回模型的下一個答案 (`src/lib/skills/serverOwnedToolLoop.ts`)。它在 120 秒預算 (`LOOP_BUDGET_MS`) 內最多進行 3 次後續呼叫 (`MAX_FOLLOW_UPS`)。當模型也呼叫客戶端聲明的工具時，當工具輸出達到其大小限制時，或當後續計數或時間預算用完時，循環會提前停止，並且回應會攜帶到目前為止收集的技能結果。
 
-此循環僅針對這兩個APIs運行。它永遠不會針對串流請求或回應API (`/v1/responses`) 運行，無論標誌顯示什麼 (`open-sse/handlers/chatCore/serverOwnedToolLoopGate.ts`)。在[#22478](https://github.com/cheaper-inference/NexusAI/issues/22478)中追蹤在流請求上運行它。
+此循環僅針對這兩個APIs運行。它永遠不會針對串流請求或回應API (`/v1/responses`) 運行，無論標誌顯示什麼 (`open-sse/handlers/chatCore/serverOwnedToolLoopGate.ts`)。在[#22478](https://github.com/kumarsumit68439-code/nexus-ai/issues/22478)中追蹤在流請求上運行它。
 
 ---
 

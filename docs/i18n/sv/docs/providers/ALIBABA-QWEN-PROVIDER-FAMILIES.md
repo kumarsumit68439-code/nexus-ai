@@ -4,7 +4,7 @@
 
 ---
 
-Detta dokument registrerar genomförandebeslutet för [Issue #7854](https://github.com/cheaper-inference/NexusAI/issues/7854). De offentliga produkterna representeras som fyra leverantörsfamiljer. Region är anslutningsdata, inte en separat produkt.
+Detta dokument registrerar genomförandebeslutet för [Issue #7854](https://github.com/kumarsumit68439-code/nexus-ai/issues/7854). De offentliga produkterna representeras som fyra leverantörsfamiljer. Region är anslutningsdata, inte en separat produkt.
 
 ## Beslut
 

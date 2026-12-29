@@ -39,7 +39,7 @@
 | `electron-builder` | `^26.18.0`                                                                 |
 | `electron-updater` | `^6.8.11`                                                                  |
 | `better-sqlite3`   | الجذر `^13.0.3` (الإنشاءات المسبقة لـ Node-API — ولا إعادة بناء Electron ) |
-| نسخة التطبيق       | `3.8.56`                                                                   |
+| نسخة التطبيق       | `1.0.0`                                                                   |
 | معرف التطبيق       | `online.nexusai.desktop`                                                 |
 | اسم المنتج         | `NexusAI`                                                                |
 
@@ -208,7 +208,7 @@ spawn(process.execPath, [serverScript], {
 
 ## التحديث التلقائي
 
-يستخدم `electron-updater` مع موفر GitHub (`cheaper-inference/NexusAI`).
+يستخدم `electron-updater` مع موفر GitHub (`kumarsumit68439-code/nexus-ai`).
 
 - `autoDownload = false`, `autoInstallOnAppQuit = true`
 - الأحداث المُعاد توجيهها إلى العارض عبر `update-status` IPC: `checking`, `available`, `not-available`, `downloading` (مع `percent`), `downloaded`, `error`
@@ -327,7 +327,7 @@ npm run electron:build:win
 - `NexusAI-X.Y.Z-mac.dmg`, `NexusAI-X.Y.Z-arm64-mac.dmg` (macOS)
 - `NexusAI-X.Y.Z.AppImage`, `nexusai-desktop_X.Y.Z_amd64.deb` (Linux)
 
-يتم نشر الإصدارات في GitHub Releases (`cheaper-inference/NexusAI`)، وهو المكان الذي يتحقق فيه `electron-updater` أيضًا من الإصدارات الجديدة.
+يتم نشر الإصدارات في GitHub Releases (`kumarsumit68439-code/nexus-ai`)، وهو المكان الذي يتحقق فيه `electron-updater` أيضًا من الإصدارات الجديدة.
 
 ## استكشاف الأخطاء وإصلاحها
 

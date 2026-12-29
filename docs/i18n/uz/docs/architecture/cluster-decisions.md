@@ -4,7 +4,7 @@
 
 ---
 
-**Holati:** taklif (@diegosouzapw ko'rib chiqilishini kutmoqda)** Sana:** 2026-06-20** Reflar:** [#3932](https://github.com/cheaper-inference/NexusAI/issues/3932), PR #4381
+**Holati:** taklif (@kumarsumit68439-code ko'rib chiqilishini kutmoqda)** Sana:** 2026-06-20** Reflar:** [#3932](https://github.com/kumarsumit68439-code/nexus-ai/issues/3932), PR #4381
 
 ## Qisqacha
 

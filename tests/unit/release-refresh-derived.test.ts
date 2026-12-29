@@ -197,7 +197,7 @@ describe("mirror propagation (conservative)", () => {
       changes: [{ label: "Package version", from: "3.8.54", to: "3.8.55", index: 0 }],
       mirrorText: README_PT,
     });
-    assert.ok(r.content.includes("NexusAI v3.8.55"));
+    assert.ok(r.content.includes("NexusAI v1.0.0"));
     assert.equal(r.replaced, 1);
   });
 
@@ -305,8 +305,8 @@ describe("refreshDerived on a temporary tree", () => {
     assert.equal(refreshExitCode(r, { check: false }), 0);
     const readme = read(root, "README.md")!;
     const mirror = read(root, "docs/i18n/pt-BR/README.md")!;
-    assert.equal(readme, "# NexusAI\n\n395 providers. NexusAI v3.8.55 · one endpoint.\n");
-    assert.equal(mirror, "# NexusAI\n\n395 provedores. NexusAI v3.8.55 · um endpoint.\n");
+    assert.equal(readme, "# NexusAI\n\n395 providers. NexusAI v1.0.0 · one endpoint.\n");
+    assert.equal(mirror, "# NexusAI\n\n395 provedores. NexusAI v1.0.0 · um endpoint.\n");
     assert.equal(read(root, "docs/guides/GUIDE.md"), "Routes across 395 providers.\n");
     assert.equal(
       read(root, "docs/i18n/pt-BR/docs/guides/GUIDE.md"),
@@ -711,7 +711,7 @@ describe("refreshDerived with the real gate plan (README + mirrors + state)", ()
   // The README database row (better-sqlite3 + LowDB, untranslated in every mirror) carries the
   // migrations claim the gate rewrites; fa writes the count in Persian digits. Any OTHER line that
   // happens to show the same number makes the mirror carry ambiguous, and the refresh then
-  // correctly asks for a manual edit (v3.8.55 cut, 2026-11-16: "240 migrations" next to
+  // correctly asks for a manual edit (v1.0.0 cut, 2026-11-16: "240 migrations" next to
   // "240 by Dependabot" in the PR census). Those coincidental lines are left out, so the outcome
   // depends on the carry logic, not on what else the live docs happen to say.
   // Same identity as the production locator (scripts/check/lib/readmeMigrationCount.mjs: the one

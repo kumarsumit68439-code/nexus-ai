@@ -970,7 +970,7 @@
       "notRequired": "Atualmente, o radar não requer uma estrela GitHub.",
       "forgotten": "Autorização de estrela de radar cancelada.",
       "not_starred": "Ainda não conseguimos encontrar a sua estrela. Marque o repositório com uma estrela e verifique novamente.",
-      "recheckHint": "Visite https://github.com/cheaper-inference/NexusAI, e execute nexusai radar star --recheck.",
+      "recheckHint": "Visite https://github.com/kumarsumit68439-code/nexus-ai, e execute nexusai radar star --recheck.",
       "expired": "A autorização GitHub expirou. Execute novamente o comando.",
       "denied": "A autorização GitHub foi negada.",
       "tryLater": "A verificação de estrelas do radar está temporariamente indisponível. Tente novamente mais tarde.",

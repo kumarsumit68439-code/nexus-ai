@@ -36,7 +36,7 @@ npm run test:e2e           # không bắt buộc nhưng được khuyến nghị
 
 `npm-publish.yml` xuất bản thông qua** npm Xuất bản đáng tin cậy (OIDC)** theo mặc định: công việc `stage-npm` (được lưu trữ trên github) trao đổi mã thông báo id của GitHub để lấy thông tin xác thực npm tồn tại trong thời gian ngắn cho lần chạy đó — không có mã thông báo npm tồn tại lâu trong bí mật kho lưu trữ, không có lời nhắc 2FA, xuất xứ kèm theo. Đó là biện pháp trừng phạt bỏ qua npm hiện nay khi các mã thông báo bỏ qua 2FA đang bị ngừng hoạt động; nó khôi phục luồng hoàn toàn tự động mà dự án có lên tới v3.8.48 trong khi vẫn đảm bảo WS1.3 (mã thông báo bị rò rỉ không thể xuất bản một mình — vì không có mã thông báo).
 
-**Thiết lập một lần (chủ sở hữu):** npmjs.com gói → `nexusai` → Cài đặt → _Nhà xuất bản đáng tin cậy_ → GitHub: chủ sở hữu `diegosouzapw`, repo `NexusAI`, quy trình làm việc `npm-publish.yml` (môi trường: không có). Cho đến khi điều đó tồn tại, bước tự động không thành công với `ENEEDAUTH`: gửi lại với `publish_mode=staged` (bên dưới) hoặc `direct`.
+**Thiết lập một lần (chủ sở hữu):** npmjs.com gói → `nexusai` → Cài đặt → _Nhà xuất bản đáng tin cậy_ → GitHub: chủ sở hữu `kumarsumit68439-code`, repo `NexusAI`, quy trình làm việc `npm-publish.yml` (môi trường: không có). Cho đến khi điều đó tồn tại, bước tự động không thành công với `ENEEDAUTH`: gửi lại với `publish_mode=staged` (bên dưới) hoặc `direct`.
 
 Gửi `npm-publish.yml` trên giới thiệu ứng viên bằng `dry_run=true` để xác thực tarball của nó và ma trận cài đặt mà không xuất bản. Bản tóm tắt lần chạy ghi lại SHA-256.
 
@@ -59,9 +59,9 @@ Quy trình công việc npm-publish không còn xuất bản trực tiếp nữa
 
 **Docker Hub `latest` (bắt buộc trên mỗi lần xuất bản SemVer ổn định):** quy trình làm việc `docker-publish` phải gắn thẻ** cả hai** `X.Y.Z` và khi `should-promote-latest.sh` đồng ý thì đây là SemVer ổn định cao nhất, `:latest` với** cùng một thông báo** . Sau công việc: Thông báo Hub `latest` bằng thông báo SemVer mới và `last_updated` đã được di chuyển. Đừng để `:latest` trên bản dựng cũ hơn trong khi ghi chú phát hành nói về các bản sửa lỗi chỉ tồn tại trên git. Soạn khởi động nhanh sử dụng `:latest`; GitOps nên tiếp tục ghim `X.Y.Z`. Xem [các kênh phát hành Docker](../guides/DOCKER_GUIDE.md#release-channels) và #10317.
 
-**Kho lưu trữ tổ chức Docker Hub (`cheaperinference/nexusai`):** Docker Hub không thể di chuyển kho lưu trữ giữa các không gian tên, vì vậy `diegosouzapw/nexusai` giữ lịch sử kéo và mọi bản phát hành, đồng thời công việc `mirror-org-dockerhub` của `docker-publish` sao chép từng phiên bản đã phát hành (và `:latest` khi được quảng bá) từ `ghcr.io/cheaper-inference/nexusai` sang kho lưu trữ của tổ chức. Nó cần những bí mật `DOCKERHUB_ORG_USERNAME` / `DOCKERHUB_ORG_TOKEN` ; không có chúng, công việc vẫn xanh với cảnh báo "Docker Hub org mirror bị bỏ qua" và các cơ quan đăng ký khác xuất bản bình thường. Để xuất bản phiên bản đã phát hành sau đó, hãy chạy** Hành động → Phản chiếu hình ảnh Docker tới Docker Hub org → Run quy trình làm việc** với `version=X.Y.Z` (và `promote_latest` cho phiên bản ổn định cao nhất): nó sao chép các hình ảnh hiện có, không xây dựng lại. Tổng quan về Docker Hub của kho lưu trữ đó được thiết lập bằng tay: API chỉnh sửa nó sẽ từ chối Mã thông báo truy cập của tổ chức. Dán nội dung của `deploy/dockerhub/README.md`, cùng một tệp mà quy trình xuất bản gửi tới `diegosouzapw/nexusai`.
+**Kho lưu trữ tổ chức Docker Hub (`kumarsumit68439-code/nexusai`):** Docker Hub không thể di chuyển kho lưu trữ giữa các không gian tên, vì vậy `kumarsumit68439-code/nexusai` giữ lịch sử kéo và mọi bản phát hành, đồng thời công việc `mirror-org-dockerhub` của `docker-publish` sao chép từng phiên bản đã phát hành (và `:latest` khi được quảng bá) từ `ghcr.io/cheaper-inference/nexusai` sang kho lưu trữ của tổ chức. Nó cần những bí mật `DOCKERHUB_ORG_USERNAME` / `DOCKERHUB_ORG_TOKEN` ; không có chúng, công việc vẫn xanh với cảnh báo "Docker Hub org mirror bị bỏ qua" và các cơ quan đăng ký khác xuất bản bình thường. Để xuất bản phiên bản đã phát hành sau đó, hãy chạy** Hành động → Phản chiếu hình ảnh Docker tới Docker Hub org → Run quy trình làm việc** với `version=X.Y.Z` (và `promote_latest` cho phiên bản ổn định cao nhất): nó sao chép các hình ảnh hiện có, không xây dựng lại. Tổng quan về Docker Hub của kho lưu trữ đó được thiết lập bằng tay: API chỉnh sửa nó sẽ từ chối Mã thông báo truy cập của tổ chức. Dán nội dung của `deploy/dockerhub/README.md`, cùng một tệp mà quy trình xuất bản gửi tới `kumarsumit68439-code/nexusai`.
 
-Quy trình làm việc tương tự cũng sao chép mọi bản phát hành vào gói GHCR cũ `ghcr.io/diegosouzapw/nexusai` cho đến ngày 30 tháng 6 năm 2027, do đó, các lượt cài đặt vẫn được ghim vào gói đó sẽ tiếp tục cập nhật; chỉ mục của nó mang mô tả "đã chuyển đến `ghcr.io/cheaper-inference/nexusai`". Nó cần bí mật `GHCR_LEGACY_TOKEN` (mã thông báo truy cập cá nhân cổ điển của `diegosouzapw` với `write:packages`); không có nó thì công việc đó sẽ bị bỏ qua với cảnh báo "Đã bỏ qua gương GHCR kế thừa".
+Quy trình làm việc tương tự cũng sao chép mọi bản phát hành vào gói GHCR cũ `ghcr.io/kumarsumit68439-code/nexusai` cho đến ngày 30 tháng 6 năm 2027, do đó, các lượt cài đặt vẫn được ghim vào gói đó sẽ tiếp tục cập nhật; chỉ mục của nó mang mô tả "đã chuyển đến `ghcr.io/cheaper-inference/nexusai`". Nó cần bí mật `GHCR_LEGACY_TOKEN` (mã thông báo truy cập cá nhân cổ điển của `kumarsumit68439-code` với `write:packages`); không có nó thì công việc đó sẽ bị bỏ qua với cảnh báo "Đã bỏ qua gương GHCR kế thừa".
 
 ### Hình ảnh ứng cử viên cho đợt phát hành đông lạnh
 
@@ -71,7 +71,7 @@ Quy trình làm việc tương tự cũng sao chép mọi bản phát hành vào
 
 Khi quy trình làm việc đến nhánh mặc định, [quy trình làm việc hình ảnh DigitalOcean Marketplace](../../.github/workflows/digitalocean-marketplace.yml) có thể tiếp tục thành công** Xuất bản lên Docker Hub** chạy cho một thẻ ổn định. Biến kho lưu trữ `DO_MARKETPLACE_AUTO` mặc định chỉ được gửi thủ công khi không được đặt hoặc `off`. Sử dụng `build` để chụp nhanh và kiểm tra khói HTTPS hoặc `submit` để gửi ảnh chụp nhanh đã kiểm tra để xem xét. Tự động chạy bỏ qua các phiên bản có ảnh chụp nhanh hiện có.
 
-Gửi thủ công với phiên bản phát hành để xây dựng lại. Bản dựng `submit=false` mặc định và thử nghiệm khói; `submit=true` cũng gửi. Cả hai trình kích hoạt đều yêu cầu thông báo tóm tắt phù hợp cho thẻ phát hành và `cheaperinference/nexusai:latest`. Xem [bộ hình ảnh](../../deploy/digitalocean/README.md) để biết thông tin xác thực và xác minh danh sách.
+Gửi thủ công với phiên bản phát hành để xây dựng lại. Bản dựng `submit=false` mặc định và thử nghiệm khói; `submit=true` cũng gửi. Cả hai trình kích hoạt đều yêu cầu thông báo tóm tắt phù hợp cho thẻ phát hành và `kumarsumit68439-code/nexusai:latest`. Xem [bộ hình ảnh](../../deploy/digitalocean/README.md) để biết thông tin xác thực và xác minh danh sách.
 
 ## Luồng Nhanh Hotfix (nhãn `hotfix`)
 
@@ -385,19 +385,19 @@ Chạy thử phần cắt thực trong khi bản đóng băng của bản phát 
 
 ```bash
 # 1. Dry-run on the current tip with rehearsal parameters
-npm run release:dry-run-lts-cut -- --target-version 3.8.58 --previous-tag v3.8.57 \
+npm run release:dry-run-lts-cut -- --target-version 3.8.58 --previous-tag v1.0.0 \
   --advisory freeze,base-green
 
 # 2. Execute against a FORK remote (origin, or any remote whose URL is the canonical
 #    repository, is refused; every step asks for confirmation on the terminal)
 git remote add rehearsal https://github.com/<you>/NexusAI.git
 node scripts/release/dry-run-lts-cut.mjs --execute --remote rehearsal \
-  --target-version 3.8.58 --previous-tag v3.8.57 --advisory freeze,base-green
+  --target-version 3.8.58 --previous-tag v1.0.0 --advisory freeze,base-green
 
 # 3. Exercise the dormant workflows in the fork (workflow_dispatch where the dry-run
 #    reports a canonical-repository pin), then roll back
 node scripts/release/dry-run-lts-cut.mjs --execute --rollback --remote rehearsal \
-  --target-version 3.8.58 --previous-tag v3.8.57 --advisory freeze,base-green
+  --target-version 3.8.58 --previous-tag v1.0.0 --advisory freeze,base-green
 ```
 
 Cam kết phát triển được xây dựng bằng hệ thống ống nước git (không có cây làm việc nào được chạm vào) và va chạm năm tệp giống như một cam kết mở chu kỳ: `package.json`, `open-sse/package.json`, `electron/package.json`, `package-lock.json` và `docs/openapi.yaml`. Phần `[4.0.0]` CHANGELOG và các gương i18n của nó được mở vào `develop` sau đó, trước PR đầu tiên của nó. Tập lệnh không bao giờ thay đổi npm dist-tags — diễn tập những tập lệnh đó trên gói đầu.
@@ -410,7 +410,7 @@ Cam kết phát triển được xây dựng bằng hệ thống ống nước g
 gh workflow run preview-artifact.yml -f pr_number=<N>   # or add the `preview-artifact` label
 gh run download <run-id> --name preview-artifact-pr<N>-<sha7> --dir preview
 cd preview && sha256sum -c SHA256SUMS
-gh attestation verify nexusai-*.tgz --repo cheaper-inference/NexusAI
+gh attestation verify nexusai-*.tgz --repo kumarsumit68439-code/nexus-ai
 npm install -g ./nexusai-*.tgz                          # preview install
 ```
 

@@ -123,7 +123,7 @@ lòdì sí ọ̀nà ayálégbé ti **òbí**.
 
 ## 4. Ilana-ilana gigun `/v1/responses` (yara-ilera-ori)
 
-[#10437](https://github.com/cheaper-inference/NexusAI/pull/10437) ṣafikun `tryAcquireHealthyHeadroom` nitoribẹẹ ibeere igbekalẹ-eru keji ni a gba wọle nigbati òkiti ba wa ni isalẹ `NEXUSAI_CHAT_ADMISSION_HEAP_SHED_RATIO`. Ona BYTE ti `admitChatRequest` nlo (awọn ara ≥ `NEXUSAI_CHAT_LARGE_BODY_BYTES`, aiyipada 256 KiB, pẹlu `POST /v1/responses`) nlo awọn** kanna** ona abayo.
+[#10437](https://github.com/kumarsumit68439-code/nexus-ai/pull/10437) ṣafikun `tryAcquireHealthyHeadroom` nitoribẹẹ ibeere igbekalẹ-eru keji ni a gba wọle nigbati òkiti ba wa ni isalẹ `NEXUSAI_CHAT_ADMISSION_HEAP_SHED_RATIO`. Ona BYTE ti `admitChatRequest` nlo (awọn ara ≥ `NEXUSAI_CHAT_LARGE_BODY_BYTES`, aiyipada 256 KiB, pẹlu `POST /v1/responses`) nlo awọn** kanna** ona abayo.
 
 Eyi ni atilẹyin** ọkan-ilana** ohunelo fun diẹ ẹ sii ju meji akoko gigun SSE `/v1/responses`: gbe + jc ni ilera-headroom nikan titi de okiti ati ilana-jakejado inflight-baiti isuna (`NEXUSAI_CHAT_MAX_INFLIGHT_BYTES` / #10110) gba laaye. Mewa ti gun SSE ibara (40-50) ni wipe iranti-isuna ibeere, ko kan lile “max 2” ọja aropin. Òkiti tí a tẹ̀ mọ́lẹ̀ ṣì ń ta sílẹ̀ pẹ̀lú `503` tí a tún lè gbìyànjú kí #7849 má baà padà.
 

@@ -4,7 +4,7 @@
 
 ---
 
-Bu belge, [Issue #7854](https://github.com/cheaper-inference/NexusAI/issues/7854) ilişkin uygulama kararını kaydeder. Kamu ürünleri dört sağlayıcı ailesi olarak temsil edilmektedir. Bölge bağlantı verileridir, ayrı bir ürün değildir.
+Bu belge, [Issue #7854](https://github.com/kumarsumit68439-code/nexus-ai/issues/7854) ilişkin uygulama kararını kaydeder. Kamu ürünleri dört sağlayıcı ailesi olarak temsil edilmektedir. Bölge bağlantı verileridir, ayrı bir ürün değildir.
 
 ## Karar
 

@@ -4,7 +4,7 @@
 
 ---
 
-> **Ipo:** Ti gba ·** Ọrọ:** [#5670](https://github.com/cheaper-inference/NexusAI/issues/5670), [#5603](https://github.com/cheaper-inference/NexusAI/issues/5603) ·** Adehun:** `domain/routing/routerBackends.ts` (ti tẹ awọn ilẹ koodu — iforukọsilẹ pẹlu [#5868](https://github.com/cheaper-inference/NexusAI/pull/5868) )
+> **Ipo:** Ti gba ·** Ọrọ:** [#5670](https://github.com/kumarsumit68439-code/nexus-ai/issues/5670), [#5603](https://github.com/kumarsumit68439-code/nexus-ai/issues/5603) ·** Adehun:** `domain/routing/routerBackends.ts` (ti tẹ awọn ilẹ koodu — iforukọsilẹ pẹlu [#5868](https://github.com/kumarsumit68439-code/nexus-ai/pull/5868) )
 
 Eleyi ADR pin si isalẹ bi `ts` (abinibi), `bifrost`, `cliproxy`, `9router`, ati VibeProxy-ibaramu enjini relation si kọọkan miiran, ki awọn olùkópa da confating ohun meji ti o wa ni ayaworan pato. O ṣe akosile iforukọsilẹ titẹ ti a ṣafihan nipasẹ iṣẹ iforukọsilẹ olulana-backend-bi orisun nikan ti otitọ fun awoṣe yẹn.
 
@@ -32,7 +32,7 @@ jẹ́ `external` nìkan.
 
 ## Awọn iforukọsilẹ — nikan orisun ti otitọ
 
-Iwe adehun `domain/routing/routerBackends.ts` (awọn ilẹ koodu pẹlu [#5868](https://github.com/cheaper-inference/NexusAI/pull/5868) ) n kede gbogbo ẹrọ ni ẹẹkan, pẹlu igbesi aye rẹ, awọn agbara, idanimọ iṣẹ, ibudo aiyipada, atunto ilera, ati atilẹyin telemetry. Awọn onibara wo awọn enjini soke nipasẹ `getRouterBackend(id)`, `listRouterBackends()`, ati `listRouterBackendsByCapability(cap)` dipo ti pataki-casing kọọkan sidecar.
+Iwe adehun `domain/routing/routerBackends.ts` (awọn ilẹ koodu pẹlu [#5868](https://github.com/kumarsumit68439-code/nexus-ai/pull/5868) ) n kede gbogbo ẹrọ ni ẹẹkan, pẹlu igbesi aye rẹ, awọn agbara, idanimọ iṣẹ, ibudo aiyipada, atunto ilera, ati atilẹyin telemetry. Awọn onibara wo awọn enjini soke nipasẹ `getRouterBackend(id)`, `listRouterBackends()`, ati `listRouterBackendsByCapability(cap)` dipo ti pataki-casing kọọkan sidecar.
 
 | Igbẹhin     | Igba aye     | Iṣẹ (apa A) | Yipada sẹhin (apa B)            | Ilera         | Ibudo aiyipada |
 | ----------- | ------------ | ----------- | ------------------------------- | ------------- | -------------- |
@@ -42,7 +42,7 @@ Iwe adehun `domain/routing/routerBackends.ts` (awọn ilẹ koodu pẹlu [#5868]
 | `9router`   | `supervised` | `9router`   | — (olupese)                     | `/api/health` | 20130          |
 | `vibeproxy` | `external`   | —           | — (olupese ohun ti nmu badọgba) | `/v1/models`  | —              |
 
-¹ Igbega Bifrost si iṣẹ ifibọ `supervised` (installable/startable lati `/api/services/bifrost/`) ni a tọpa ni [#5817](https://github.com/cheaper-inference/NexusAI/pull/5817) ; titi yoo fi dapọ, Bifrost jẹ `external` -only (ti o le de ọdọ nikan nipasẹ `BIFROST_BASE_URL`).
+¹ Igbega Bifrost si iṣẹ ifibọ `supervised` (installable/startable lati `/api/services/bifrost/`) ni a tọpa ni [#5817](https://github.com/kumarsumit68439-code/nexus-ai/pull/5817) ; titi yoo fi dapọ, Bifrost jẹ `external` -only (ti o le de ọdọ nikan nipasẹ `BIFROST_BASE_URL`).
 
 `capabilities` (`chat`, `responses`, `streaming`, `tools`, `vision`, `oauth-backed`, `dashboard-embed`, `model-sync`, `native-hot-path`) jẹ ki awọn olupe ṣe àlẹmọ nipasẹ ohun ti engine le ṣe ni otitọ ju awọn ẹka-idi-lile fun awọn ẹka id.
 
@@ -100,7 +100,7 @@ Nikan ọna aṣoju yii `/api/v1/relay/chat/completions` yan ẹhin ifiranšẹ;
   - `ts` / post-fallback: abinibi `open-sse` translator/executor opo gigun ti epo.
 - **Fara bale:** per-`baseUrl` ikuna itutu ni `bifrostCooldown.ts`.
 
-Aṣayan jẹ** gbogbo-tabi-ohunkohun ni ipele yii loni** — ko si fun olupese tabi ẹrọ iyipada fun ibeere lori `release/v3.8.43`. Ẹnu-ọna fun-ibeere ti wa ni afikun nipasẹ iṣẹ sidecar-manifest ( [#5869](https://github.com/cheaper-inference/NexusAI/pull/5869) manifest + [#5870](https://github.com/cheaper-inference/NexusAI/pull/5870) `shouldTryBifrostForRequest`), eyiti o jẹ ki ọna `auto` jẹ ki awọn olupese ti o ni ẹtọ han nikan nipasẹ Bifrost.
+Aṣayan jẹ** gbogbo-tabi-ohunkohun ni ipele yii loni** — ko si fun olupese tabi ẹrọ iyipada fun ibeere lori `release/v3.8.43`. Ẹnu-ọna fun-ibeere ti wa ni afikun nipasẹ iṣẹ sidecar-manifest ( [#5869](https://github.com/kumarsumit68439-code/nexus-ai/pull/5869) manifest + [#5870](https://github.com/kumarsumit68439-code/nexus-ai/pull/5870) `shouldTryBifrostForRequest`), eyiti o jẹ ki ọna `auto` jẹ ki awọn olupese ti o ni ẹtọ han nikan nipasẹ Bifrost.
 
 ## Ìsopọ̀ pẹ̀lú pátákó ìṣàkóso
 

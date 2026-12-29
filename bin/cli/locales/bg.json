@@ -970,7 +970,7 @@
       "notRequired": "Понастоящем радарът не изисква GitHub звезда.",
       "forgotten": "Упълномощаването на радарната звезда е изчистено.",
       "not_starred": "Все още не можахме да намерим вашата звезда. Поставете звезда на хранилището, след което проверете отново.",
-      "recheckHint": "Посетете https://github.com/cheaper-inference/NexusAI,, след което стартирайте nexusai radar star --recheck.",
+      "recheckHint": "Посетете https://github.com/kumarsumit68439-code/nexus-ai,, след което стартирайте nexusai radar star --recheck.",
       "expired": "GitHub разрешението е изтекло. Изпълнете командата отново.",
       "denied": "GitHub разрешението беше отказано.",
       "tryLater": "Временно не е налице проверката с радарни звезди. Опитайте отново по-късно.",

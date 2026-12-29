@@ -17,7 +17,7 @@ Katalog zawiera** 45 Umiejętności agenta** (23 REST API + 21 CLI + 1 przepływ
 - A** kanoniczny ID** (`omni-auth`, `cli-serve` itp.)
 - A**SKILL.md** plik w `skills/{id}/SKILL.md` z frontmatterem YAML (`name`, `description`) + bogata treść przeceny
 - **punkty końcowe REST** (umiejętności API ) lub** podkomendy CLI** (umiejętności CLI ) pochodzące ze specyfikacji OpenAPI i rejestru CLI
-- A**GitHub surowe URL** do pobierania na żywo: `https://raw.githubusercontent.com/cheaper-inference/NexusAI/refs/heads/main/skills/{id}/SKILL.md`
+- A**GitHub surowe URL** do pobierania na żywo: `https://raw.githubusercontent.com/kumarsumit68439-code/nexus-ai/refs/heads/main/skills/{id}/SKILL.md`
 
 ---
 
@@ -243,7 +243,7 @@ table = resp.json()["result"]["artifacts"][0]["content"]
 ### 4. Bezpośrednie pobieranie surowego GitHub (nie jest wymagany serwer)
 
 ```bash
-BASE="https://raw.githubusercontent.com/cheaper-inference/NexusAI/refs/heads/main/skills"
+BASE="https://raw.githubusercontent.com/kumarsumit68439-code/nexus-ai/refs/heads/main/skills"
 curl "${BASE}/omni-providers/SKILL.md"
 ```
 

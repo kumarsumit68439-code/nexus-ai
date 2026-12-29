@@ -226,7 +226,7 @@ Các tệp mà nó gắn cờ là các phần gốc của các phần phụ thu�
      [System.IO.File]::ReadAllBytes("$PWD\NexusAI.Setup.<version>.exe"))
    [Convert]::ToBase64String($b)
    ```
-   Đầu ra phải khớp với `latest.yml` → `sha512`. Nếu không, hãy xóa tệp và chỉ tải xuống lại từ [trang phát hành GitHub](https://github.com/cheaper-inference/NexusAI/releases).
+   Đầu ra phải khớp với `latest.yml` → `sha512`. Nếu không, hãy xóa tệp và chỉ tải xuống lại từ [trang phát hành GitHub](https://github.com/kumarsumit68439-code/nexus-ai/releases).
 2. **Khôi phục + loại trừ** — khôi phục các mục được khôi phục khỏi vùng cách ly và thêm một loại trừ cho `%LOCALAPPDATA%\Programs\NexusAI` (Kaspersky → Cài đặt → Các mối đe dọa và loại trừ), sau đó cài đặt lại.
 3. **Báo cáo dương tính giả** — <https://opentip.kaspersky.com/>. Báo cáo FP do người dùng gửi thực sự giúp tăng tốc độ đưa vào danh sách cho phép.
 
@@ -410,7 +410,7 @@ hãy xem [`docs/guides/KIRO_SETUP.md`](./KIRO_SETUP.md).
 2. **Cách khắc phục lâu dài:** Liên kết rõ ràng với IPv4 bằng cách sử dụng `-p 127.0.0.1:20128:20128` trong lệnh `docker run`:
    ```bash
    docker run -d --name nexusai --restart unless-stopped --stop-timeout 40 \
-     -p 127.0.0.1:20128:20128 -v nexusai-data:/app/data cheaperinference/nexusai:latest
+     -p 127.0.0.1:20128:20128 -v nexusai-data:/app/data kumarsumit68439-code/nexusai:latest
    ```
    Điều này buộc liên kết IPv4 và cũng tránh công khai proxy trên tất cả các giao diện mạng của máy chủ.
 
@@ -815,7 +815,7 @@ Thêm triệu chứng:
 
 ## Vẫn bị mắc kẹt?
 
-- **vấn đề về GitHub** : [github.com/cheaper-inference/NexusAI/issues](https://github.com/cheaper-inference/NexusAI/issues)
+- **vấn đề về GitHub** : [github.com/kumarsumit68439-code/nexus-ai/issues](https://github.com/kumarsumit68439-code/nexus-ai/issues)
 - **Ngành kiến trúc** : Xem [`docs/architecture/ARCHITECTURE.md`](../architecture/ARCHITECTURE.md) để biết chi tiết nội bộ
 - **tham khảo API** : Xem [`docs/reference/API_REFERENCE.md`](../reference/API_REFERENCE.md) để biết tất cả các điểm cuối
 - **Trang tổng quan về sức khỏe** : Kiểm tra** Bảng điều khiển → Sức khỏe** để biết trạng thái hệ thống thời gian thực

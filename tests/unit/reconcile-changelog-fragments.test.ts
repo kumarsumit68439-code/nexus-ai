@@ -7,7 +7,7 @@ import path from "node:path";
 
 const mod = await import("../../scripts/release/reconcile-changelog.mjs");
 const { readFragments, fragmentOrigins } = mod;
-const REPO = "cheaper-inference/NexusAI";
+const REPO = "kumarsumit68439-code/nexus-ai";
 
 function git(cwd: string, ...args: string[]): string {
   return execFileSync("git", args, {
@@ -327,7 +327,7 @@ test("reconcile: stacked PRs get titled, credited entries only when they landed 
         headRefOid: second,
         mergeCommit: { oid: second },
         title: "fix(b): fix the stacked result",
-        author: { login: "diegosouzapw" },
+        author: { login: "kumarsumit68439-code" },
       },
       { number: 704, mergeCommit: { oid: base }, title: "fix: previous cycle" },
       { number: 705, title: "fix: legacy cache without a merge OID" },
@@ -341,7 +341,7 @@ test("reconcile: stacked PRs get titled, credited entries only when they landed 
       changelog,
       /Bug Fixes\n\n- \*\*fix\(b\):\*\* fix the stacked result \(\[#703\][^\n]*/
     );
-    assert.doesNotMatch(changelog, /pull\/(?:704|705)\)|thanks @diegosouzapw/);
+    assert.doesNotMatch(changelog, /pull\/(?:704|705)\)|thanks @kumarsumit68439-code/);
     assert.match(changelog, /Changelog entries \| \*\*3\*\*/);
     assert.match(changelog, /Pull requests referenced \| \*\*3\*\*/);
     assert.match(changelog, /Contributors credited in entries \| \*\*1\*\*/);

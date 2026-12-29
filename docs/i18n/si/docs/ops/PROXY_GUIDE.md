@@ -276,7 +276,7 @@ Legacy key_value store → proxy_registry + proxy_assignments
 
 ## 1ප්‍රොක්සි නොමිලේ ප්‍රොක්සි වෙළඳපොළ
 
-> 🆕** [@oyi77](https://github.com/oyi77) විසින් දායක විය** — PR [#1847](https://github.com/cheaper-inference/NexusAI/pull/1847) (නිකුතුව [#1788](https://github.com/cheaper-inference/NexusAI/issues/1788) )
+> 🆕** [@oyi77](https://github.com/oyi77) විසින් දායක විය** — PR [#1847](https://github.com/kumarsumit68439-code/nexus-ai/pull/1847) (නිකුතුව [#1788](https://github.com/kumarsumit68439-code/nexus-ai/issues/1788) )
 
 NexusAI සමඟ ඒකාබද්ධ වේ** [1ප්රොක්සි](https://1proxy-api.aitradepulse.com)** ප්‍රවේශය ලබා දීම සඳහා ප්‍රජා වේදිකාව** නොමිලේ වලංගු ප්‍රොක්සි සිය ගණනක්** ලොව පුරා සිට. මෙය ඔවුන්ගේම ප්‍රොක්සි යටිතල පහසුකම් නොමැති පරිශීලකයින් සඳහා පරිපූර්ණ වේ.
 

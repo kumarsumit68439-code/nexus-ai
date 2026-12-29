@@ -33,7 +33,7 @@ docker buildx imagetools inspect ghcr.io/cheaper-inference/nexusai:<version> --f
 docker buildx imagetools inspect ghcr.io/cheaper-inference/nexusai:<version> --format '{{ json .Provenance }}'
 ```
 
-Perintah yang sama berfungsi dengan akhiran teg `-web`, `-bun` dan `-web-bun` serta dengan imej `diegosouzapw/nexusai` pada Docker Hub.
+Perintah yang sama berfungsi dengan akhiran teg `-web`, `-bun` dan `-web-bun` serta dengan imej `kumarsumit68439-code/nexusai` pada Docker Hub.
 
 ## ⚠️ Varians CVE (gerbang osv/Trivy yang menghalang)
 

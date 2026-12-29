@@ -71,7 +71,7 @@ claude -p "say hello"
 
 > [கிளையன்ட் உள்ளமைவை முதலில் மாற்றவும்](#revert-client-configuration), NexusAI இன்னும் இயங்கும் போது.
 
-உலகளாவிய npm நிறுவலில் `nexusai uninstall` கட்டளை உள்ளது (v3.8.56 +). இது `nexusai` PM2 செயல்முறை இருந்தால், அதை நீக்குகிறது மற்றும் உலகளாவிய npm தொகுப்பை நீக்குகிறது. மூல செக் அவுட்டில் இருந்து, அதே நிறுவல் நீக்கி `npm run uninstall` மற்றும் `npm run uninstall:full` ஆக இயங்குகிறது. `npm run uninstall` உலகளாவிய தொகுப்பைத் தவிர்க்கிறது, எனவே `npm uninstall -g nexusai` உடன் ஒன்றை அகற்றவும்.
+உலகளாவிய npm நிறுவலில் `nexusai uninstall` கட்டளை உள்ளது (v1.0.0 +). இது `nexusai` PM2 செயல்முறை இருந்தால், அதை நீக்குகிறது மற்றும் உலகளாவிய npm தொகுப்பை நீக்குகிறது. மூல செக் அவுட்டில் இருந்து, அதே நிறுவல் நீக்கி `npm run uninstall` மற்றும் `npm run uninstall:full` ஆக இயங்குகிறது. `npm run uninstall` உலகளாவிய தொகுப்பைத் தவிர்க்கிறது, எனவே `npm uninstall -g nexusai` உடன் ஒன்றை அகற்றவும்.
 
 ### உங்கள் தரவை வைத்திருங்கள்
 
@@ -139,9 +139,9 @@ docker rm nexusai
 docker volume rm nexusai-data
 
 # (Optional) Remove the image
-docker rmi cheaperinference/nexusai:latest
+docker rmi kumarsumit68439-code/nexusai:latest
 # Older installs pulled the legacy name:
-docker rmi diegosouzapw/nexusai:latest
+docker rmi kumarsumit68439-code/nexusai:latest
 ```
 
 ### Docker எழுது

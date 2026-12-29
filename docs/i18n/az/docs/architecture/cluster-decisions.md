@@ -4,7 +4,7 @@
 
 ---
 
-**Vəziyyət:** təklif (@diegosouzapw nəzərdən keçirilməsini gözləyir)** Tarix:** 20-06-2026** Referanslar:** [#3932](https://github.com/cheaper-inference/NexusAI/issues/3932), PR #4381
+**Vəziyyət:** təklif (@kumarsumit68439-code nəzərdən keçirilməsini gözləyir)** Tarix:** 20-06-2026** Referanslar:** [#3932](https://github.com/kumarsumit68439-code/nexus-ai/issues/3932), PR #4381
 
 ## Qısa xülasə
 

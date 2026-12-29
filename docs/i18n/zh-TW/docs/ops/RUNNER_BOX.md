@@ -64,7 +64,7 @@ worker 會將任務回報為已取消，而 listener 會自行恢復上線。
 Runner 的預設 `KillMode=process` 會在單元停止或重新啟動後，留下仍在執行的
 `Runner.Worker → npm → next-build`——孤立的建置程序會在未連結任何任務的情況下，
 持續消耗 RAM 與 CPU。每個 NexusAI 單元都包含一個 drop-in
-(`/etc/systemd/system/actions.runner.diegosouzapw-NexusAI.<name>.service.d/10-killmode.conf`)，
+(`/etc/systemd/system/actions.runner.kumarsumit68439-code-NexusAI.<name>.service.d/10-killmode.conf`)，
 其中設定了 `KillMode=mixed`：先向 listener 傳送 SIGTERM，並在達到
 `TimeoutStop` 時向整個 cgroup 傳送 SIGKILL。此設定會在單元下次重新啟動時生效——
 每次僅重新啟動**一個 runner，且只能在其閒置時執行**，並將閒置檢查與重新啟動放在

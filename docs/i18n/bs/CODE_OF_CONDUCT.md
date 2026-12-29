@@ -41,8 +41,8 @@ Ovaj Kodeks ponašanja primjenjuje se u svim prostorima zajednice, te se takođe
 ## Izvršenje
 
 Slučajevi zlostavljanja, uznemiravanja ili na neki drugi način neprihvatljivog ponašanja mogu se prijaviti vođama zajednice odgovornim za provedbu tako što će otvoriti privatno savjetovalište za sigurnost na adresi
-<https://github.com/cheaper-inference/NexusAI/security/advisories/new>
-ili slanjem e-pošte održavaču na diegosouza.pw@outlook.com. Za sigurnosno osjetljive incidente pogledajte [`SECURITY.md`](SECURITY.md). Sve žalbe će biti razmotrene i istražene brzo i pošteno.
+<https://github.com/kumarsumit68439-code/nexus-ai/security/advisories/new>
+ili slanjem e-pošte održavaču na sumitjilowa34@gmail.com. Za sigurnosno osjetljive incidente pogledajte [`SECURITY.md`](SECURITY.md). Sve žalbe će biti razmotrene i istražene brzo i pošteno.
 
 Svi lideri zajednice dužni su da poštuju privatnost i sigurnost izvještača o bilo kojem incidentu.
 

@@ -125,7 +125,7 @@ voor een andere") wordt onvoorwaardelijk afgedwongen door systeem 1 en door syst
 
 ## 4. Lange `/v1/responses` in één proces (gezonde speelruimte)
 
-[#10437](https://github.com/cheaper-inference/NexusAI/pull/10437) heeft `tryAcquireHealthyHeadroom` toegevoegd zodat een tweede structureel zwaar verzoek wordt toegelaten wanneer de heap lager is dan `NEXUSAI_CHAT_ADMISSION_HEAP_SHED_RATIO`. Het BYTE pad dat door `admitChatRequest` wordt gebruikt (bodies ≥ `NEXUSAI_CHAT_LARGE_BODY_BYTES`, standaard 256 KiB, inclusief `POST /v1/responses`) gebruikt de** dezelfde** ontsnappen.
+[#10437](https://github.com/kumarsumit68439-code/nexus-ai/pull/10437) heeft `tryAcquireHealthyHeadroom` toegevoegd zodat een tweede structureel zwaar verzoek wordt toegelaten wanneer de heap lager is dan `NEXUSAI_CHAT_ADMISSION_HEAP_SHED_RATIO`. Het BYTE pad dat door `admitChatRequest` wordt gebruikt (bodies ≥ `NEXUSAI_CHAT_LARGE_BODY_BYTES`, standaard 256 KiB, inclusief `POST /v1/responses`) gebruikt de** dezelfde** ontsnappen.
 
 Dit is de ondersteunde** één proces** recept voor meer dan twee gelijktijdige lange SSE `/v1/responses`: verhoog de primaire + gezonde hoofdruimte alleen voor zover de heap en het procesbrede inflight-bytebudget (`NEXUSAI_CHAT_MAX_INFLIGHT_BYTES` / #10110) dit toelaten. Tientallen lange SSE clients (40-50) is die geheugenbudgetvraag, geen harde “max 2” productlimiet. Een onder druk staande heap verliest nog steeds met opnieuw te proberen `503` zodat #7849 niet terugkeert.
 

@@ -63,7 +63,7 @@ worker រាយការណ៍ថា job ត្រូវបានលុបច�
 `KillMode=process` លំនាំដើមរបស់ runner ទុកឱ្យ `Runner.Worker → npm → next-build`
 បន្តដំណើរការ នៅពេល unit ត្រូវបានបញ្ឈប់ ឬចាប់ផ្តើមឡើងវិញ — build កំព្រាមួយបន្តប្រើប្រាស់ RAM និង
 CPU ដោយគ្មាន job ភ្ជាប់ជាមួយ។ រាល់ unit របស់ NexusAI មាន drop-in មួយ
-(`/etc/systemd/system/actions.runner.diegosouzapw-NexusAI.<name>.service.d/10-killmode.conf`)
+(`/etc/systemd/system/actions.runner.kumarsumit68439-code-NexusAI.<name>.service.d/10-killmode.conf`)
 ដែលមាន `KillMode=mixed`៖ SIGTERM ទៅកាន់ listener ជាមុន បន្ទាប់មក SIGKILL ទៅកាន់ cgroup ទាំងមូលនៅ
 `TimeoutStop`។ វានឹងមានប្រសិទ្ធភាពនៅពេល unit ចាប់ផ្តើមឡើងវិញលើកក្រោយ — ចាប់ផ្តើមឡើងវិញ **មួយ runner
 ម្តងៗ តែនៅពេលទំនេរ** ដោយដាក់ការពិនិត្យថាទំនេរ និងការចាប់ផ្តើមឡើងវិញក្នុង command តែមួយ។

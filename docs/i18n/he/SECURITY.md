@@ -9,7 +9,7 @@
 אם אתה מגלה פגיעות אבטחה ב- NexusAI, אנא דווח על כך באחריות:
 
 1. **DO NOT** לפתוח בעיית GitHub ציבורית
-2. השתמש [בעצות אבטחה GitHub](https://github.com/cheaper-inference/NexusAI/security/advisories/new)
+2. השתמש [בעצות אבטחה GitHub](https://github.com/kumarsumit68439-code/nexus-ai/security/advisories/new)
 3. כלול: תיאור, שלבי רפרודוקציה והשפעה אפשרית
 
 ## לוח זמנים לתגובה
@@ -37,7 +37,7 @@
 
 - **מה ש- `stable/v3` מקבל:** תיקוני באגים, תיקוני אבטחה ועדכוני ספקים. תכונות חדשות עוברות לערוץ v4; קו LTS הוא יציבות ראשון. `npm install nexusai` (ה- `latest` dist-tag) נשאר על v3 במהלך כל מחזור v4.
 - **משך החלון:** `stable/v3` מקבל** תיקוני אבטחה ורגרסיות קריטיות למשך 12 חודשים לאחר חיתוך 3.9.0, או עד 90 יום לאחר פרסום v4.0.0 כ- `latest` — לפי המאוחר מביניהם** . תאריך הסיום המתקבל מתועד בהערות הגרסה 3.9.0 וב- [`ROADMAP.md`](../../../ROADMAP.md) כאשר החיתוך מתרחש.
-- **דיווח על פגיעות בקו LTS :** אותו ערוץ כמו כל גרסה אחרת — a private [GitHub Security Advisory](https://github.com/cheaper-inference/NexusAI/security/advisories/new), אף פעם לא בעיה ציבורית. אמור איזו גרסה בדקת (לדוגמה `3.9.2`); תיקונים נוחתים על `stable/v3` ומועברים קדימה ל-v4.
+- **דיווח על פגיעות בקו LTS :** אותו ערוץ כמו כל גרסה אחרת — a private [GitHub Security Advisory](https://github.com/kumarsumit68439-code/nexus-ai/security/advisories/new), אף פעם לא בעיה ציבורית. אמור איזו גרסה בדקת (לדוגמה `3.9.2`); תיקונים נוחתים על `stable/v3` ומועברים קדימה ל-v4.
 - **קו בסיס אבטחה בחתך LTS :** מצב סורק מדוד, שמירה על נתיב והוכחות ציבוריות נרשמות ב- [`docs/security/LTS_SECURITY_BASELINE.md`](../../security/LTS_SECURITY_BASELINE.md).
 
 ---
@@ -202,7 +202,7 @@ docker run -d \
   -e JWT_SECRET="$(openssl rand -base64 48)" \
   -e API_KEY_SECRET="$(openssl rand -hex 32)" \
   -e STORAGE_ENCRYPTION_KEY="$(openssl rand -hex 32)" \
-  cheaperinference/nexusai:latest
+  kumarsumit68439-code/nexusai:latest
 ```
 
 ---

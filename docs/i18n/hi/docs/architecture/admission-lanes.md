@@ -92,7 +92,7 @@ Combo (प्राथमिकता / राउंड-रॉबिन) और 
 
 ## 4. एक-प्रक्रिया लंबी `/v1/responses` (स्वस्थ-हेडरूम)
 
-[#10437](https://github.com/cheaper-inference/NexusAI/pull/10437) `tryAcquireHealthyHeadroom` जोड़ा ताकि ढेर `NEXUSAI_CHAT_ADMISSION_HEAP_SHED_RATIO` नीचे होने पर दूसरा संरचनात्मक रूप से भारी अनुरोध स्वीकार किया जाए। `admitChatRequest` द्वारा प्रयुक्त BYTE पथ (निकायों ≥ `NEXUSAI_CHAT_LARGE_BODY_BYTES`, डिफ़ॉल्ट 256 KiB, `POST /v1/responses` सहित) का उपयोग करता है** वही** पलायन।
+[#10437](https://github.com/kumarsumit68439-code/nexus-ai/pull/10437) `tryAcquireHealthyHeadroom` जोड़ा ताकि ढेर `NEXUSAI_CHAT_ADMISSION_HEAP_SHED_RATIO` नीचे होने पर दूसरा संरचनात्मक रूप से भारी अनुरोध स्वीकार किया जाए। `admitChatRequest` द्वारा प्रयुक्त BYTE पथ (निकायों ≥ `NEXUSAI_CHAT_LARGE_BODY_BYTES`, डिफ़ॉल्ट 256 KiB, `POST /v1/responses` सहित) का उपयोग करता है** वही** पलायन।
 
 यह समर्थित है** एक-प्रक्रिया** दो से अधिक समवर्ती लंबे SSE `/v1/responses` के लिए नुस्खा: प्राथमिक + स्वस्थ-हेडरूम को केवल उतना ही बढ़ाएं जितना ढेर और प्रक्रिया-व्यापी इनफ्लाइट-बाइट बजट (`NEXUSAI_CHAT_MAX_INFLIGHT_BYTES` / #10110) अनुमति देता है। दसियों लंबे SSE क्लाइंट (40-50) मेमोरी-बजट प्रश्न है, न कि कठिन "अधिकतम 2" उत्पाद सीमा। एक दबावयुक्त ढेर अभी भी पुनः प्रयास योग्य `503` के साथ बहाया जाता है इसलिए #7849 वापस नहीं आता है।
 

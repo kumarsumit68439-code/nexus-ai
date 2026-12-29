@@ -1,1 +1,1 @@
-- **chore(quality):** Remove obsolete file-repository and CLI skill test ESLint suppressions without changing lint rules ([#24575](https://github.com/cheaper-inference/NexusAI/pull/24575)) — thanks @fabioKoruja00
+- **chore(quality):** Remove obsolete file-repository and CLI skill test ESLint suppressions without changing lint rules ([#24575](https://github.com/kumarsumit68439-code/nexus-ai/pull/24575)) — thanks @fabioKoruja00

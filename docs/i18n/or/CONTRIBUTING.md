@@ -27,7 +27,7 @@ UI/UX, i18n, CLI, database, ଏବଂ build/deploy ପରିବର୍ତ୍ତ�
 ### କ୍ଲୋନ୍ ଏବଂ ସଂସ୍ଥାପନ କରନ୍ତୁ।
 
 ```bash
-git clone https://github.com/cheaper-inference/NexusAI.git
+git clone https://github.com/kumarsumit68439-code/nexus-ai.git
 cd NexusAI
 npm ci --ignore-scripts
 npm run setup:dev
@@ -412,7 +412,7 @@ docs/
 
 6. PR ଖୋଲ ଏବଂ ଏହାର ବର୍ଣ୍ଣନାରେ `Closes #<issue>` ଯୋଗ କର।
 
-[ଏକ ମାଗଣା ଯୋଜନାରେ ପରିବର୍ତ୍ତନ ରିପୋର୍ଟ କରନ୍ତୁ](https://github.com/cheaper-inference/NexusAI/issues/new?template=free_tier_change.yml)। ଯେତେବେଳେ ଇସୁ ଲେଖା ସକ୍ଷମ ହୁଏ, ଦ daily ନିକ ଡିଟେକ୍ଟର `catalog-drift` ଇସୁ ଖୋଲିଥାଏ ଯାହାକୁ କେହି ଉଠାଇ ପାରିବେ।
+[ଏକ ମାଗଣା ଯୋଜନାରେ ପରିବର୍ତ୍ତନ ରିପୋର୍ଟ କରନ୍ତୁ](https://github.com/kumarsumit68439-code/nexus-ai/issues/new?template=free_tier_change.yml)। ଯେତେବେଳେ ଇସୁ ଲେଖା ସକ୍ଷମ ହୁଏ, ଦ daily ନିକ ଡିଟେକ୍ଟର `catalog-drift` ଇସୁ ଖୋଲିଥାଏ ଯାହାକୁ କେହି ଉଠାଇ ପାରିବେ।
 
 ---
 
@@ -451,4 +451,4 @@ VPS ଡିପ୍ଲୟମେଣ୍ଟ ପାଇଁ, `npm run build` ପରିବ
 - **API ସନ୍ଦର୍ଭ** : [`docs/reference/API_REFERENCE.md`](docs/reference/API_REFERENCE.md) ଦେଖନ୍ତୁ।
 - **ସୁରକ୍ଷା ଡକସ୍** : [`docs/security/CLI_TOKEN.md`](docs/security/CLI_TOKEN.md), [`docs/security/ROUTE_GUARD_TIERS.md`](docs/security/ROUTE_GUARD_TIERS.md), [`docs/security/ERROR_SANITIZATION.md`](docs/security/ERROR_SANITIZATION.md), [`docs/security/PUBLIC_CREDS.md`](docs/security/PUBLIC_CREDS.md)
 - **ଓପ୍ସ ଡକସ୍।** : [`docs/ops/SQLITE_RUNTIME.md`](docs/ops/SQLITE_RUNTIME.md)
-- **ସମସ୍ୟାଗୁଡିକ** : [github.com/cheaper-inference/NexusAI/issues](https://github.com/cheaper-inference/NexusAI/issues)
+- **ସମସ୍ୟାଗୁଡିକ** : [github.com/kumarsumit68439-code/nexus-ai/issues](https://github.com/kumarsumit68439-code/nexus-ai/issues)

@@ -4,7 +4,7 @@
 
 ---
 
-> **Statuss:** Pieņemts ·** Konteksts:** [#5670](https://github.com/cheaper-inference/NexusAI/issues/5670), [#5603](https://github.com/cheaper-inference/NexusAI/issues/5603) ·** Līgums:** `domain/routing/routerBackends.ts` (ierakstītais reģistra — kods nonāk kopā ar [#5868](https://github.com/cheaper-inference/NexusAI/pull/5868) )
+> **Statuss:** Pieņemts ·** Konteksts:** [#5670](https://github.com/kumarsumit68439-code/nexus-ai/issues/5670), [#5603](https://github.com/kumarsumit68439-code/nexus-ai/issues/5603) ·** Līgums:** `domain/routing/routerBackends.ts` (ierakstītais reģistra — kods nonāk kopā ar [#5868](https://github.com/kumarsumit68439-code/nexus-ai/pull/5868) )
 
 Šis ADR parāda, kā `ts` (vietējais), `bifrost`, `cliproxy`, `9router` un ar VibeProxy saderīgie dzinēji ir saistīti viens ar otru, tāpēc autori pārstāj sajaukt divas arhitektoniski atšķirīgas lietas. Tas dokumentē drukāto reģistru, ko ieviesis maršrutētāja aizmugursistēmas reģistrs, kā vienoto patiesības avotu šim modelim.
 
@@ -32,7 +32,7 @@ bija tikai `external`.
 
 ## Reģistrs — viens patiesības avots
 
-`domain/routing/routerBackends.ts` līgumā (kods tiek reģistrēts ar [#5868](https://github.com/cheaper-inference/NexusAI/pull/5868) ) tiek deklarēts katrs dzinējs vienreiz, norādot tā dzīves ciklu, iespējas, pakalpojuma identitāti, noklusējuma portu, veselības konfigurāciju un telemetrijas atbalstu. Patērētāji meklē dzinējus, izmantojot `getRouterBackend(id)`, `listRouterBackends()` un `listRouterBackendsByCapability(cap)` nevis katrai blakusvāģim īpašu korpusu.
+`domain/routing/routerBackends.ts` līgumā (kods tiek reģistrēts ar [#5868](https://github.com/kumarsumit68439-code/nexus-ai/pull/5868) ) tiek deklarēts katrs dzinējs vienreiz, norādot tā dzīves ciklu, iespējas, pakalpojuma identitāti, noklusējuma portu, veselības konfigurāciju un telemetrijas atbalstu. Patērētāji meklē dzinējus, izmantojot `getRouterBackend(id)`, `listRouterBackends()` un `listRouterBackendsByCapability(cap)` nevis katrai blakusvāģim īpašu korpusu.
 
 | Aizmugursistēma | Dzīves cikls | Pakalpojums (A ass) | Releja aizmugursistēma (ass B)      | Veselība      | Noklusējuma ports |
 | --------------- | ------------ | ------------------- | ----------------------------------- | ------------- | ----------------- |
@@ -42,7 +42,7 @@ bija tikai `external`.
 | `9router`       | `supervised` | `9router`           | — (nodrošinātājs)                   | `/api/health` | 20130             |
 | `vibeproxy`     | `external`   | —                   | — (pakalpojumu sniedzēja adapteris) | `/v1/models`  | —                 |
 
-¹ Bifrost paaugstināšana uz `supervised` iegulto pakalpojumu (installable/startable no `/api/services/bifrost/`) tiek izsekota [#5817](https://github.com/cheaper-inference/NexusAI/pull/5817) ; līdz saplūst, Bifrost ir `external` -only (sasniedzams tikai caur `BIFROST_BASE_URL`).
+¹ Bifrost paaugstināšana uz `supervised` iegulto pakalpojumu (installable/startable no `/api/services/bifrost/`) tiek izsekota [#5817](https://github.com/kumarsumit68439-code/nexus-ai/pull/5817) ; līdz saplūst, Bifrost ir `external` -only (sasniedzams tikai caur `BIFROST_BASE_URL`).
 
 `capabilities` (`chat`, `responses`, `streaming`, `tools`, `vision`, `oauth-backed`, `dashboard-embed`, `model-sync`, `native-hot-path`) ļaujiet zvanītājiem filtrēt pēc tā, ko dzinējs faktiski var paveikt, nevis pēc stingras kodēšanas pa ID zariem.
 
@@ -83,7 +83,7 @@ Tikai releja starpniekservera ceļš `/api/v1/relay/chat/completions` atlasa nos
   - `ts` / post-atkāpšanās: vietējais `open-sse` translator/executor cauruļvads.
 - **Atdzesēšana:** per-`baseUrl` atteices dzesēšana `bifrostCooldown.ts`.
 
-Atlase ir** šodien stafetes līmenī visu vai neko** — vietnē `release/v3.8.43` nav pieejama dzinēja maiņa atkarībā no pakalpojumu sniedzēja vai pieprasījuma. Pieprasījuma vārti tiek pievienoti blakusvāģa manifesta darbā ( [#5869](https://github.com/cheaper-inference/NexusAI/pull/5869) manifests + [#5870](https://github.com/cheaper-inference/NexusAI/pull/5870) `shouldTryBifrostForRequest`), kas ļauj `auto` maršrutēt tikai manifestam piemērotos pakalpojumu sniedzējus caur Bifrost.
+Atlase ir** šodien stafetes līmenī visu vai neko** — vietnē `release/v3.8.43` nav pieejama dzinēja maiņa atkarībā no pakalpojumu sniedzēja vai pieprasījuma. Pieprasījuma vārti tiek pievienoti blakusvāģa manifesta darbā ( [#5869](https://github.com/kumarsumit68439-code/nexus-ai/pull/5869) manifests + [#5870](https://github.com/kumarsumit68439-code/nexus-ai/pull/5870) `shouldTryBifrostForRequest`), kas ļauj `auto` maršrutēt tikai manifestam piemērotos pakalpojumu sniedzējus caur Bifrost.
 
 ## Informācijas paneļa integrācija
 

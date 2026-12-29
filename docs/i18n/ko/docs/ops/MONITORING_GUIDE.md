@@ -215,7 +215,7 @@ livenessProbe:
 
 **하지 마십시오** 포인트 쿠블렛** 활력** `/api/monitoring/health` 에서. 해당 경로는 실제 DB/monitoring 작업을 수행하며 로드 시 거짓 긍정이 발생합니다.
 
-관련 항목: [#10052](https://github.com/cheaper-inference/NexusAI/issues/10052) (이벤트 루프가 바쁜 동안 프로브), [#9685](https://github.com/cheaper-inference/NexusAI/issues/9685) / [#10055](https://github.com/cheaper-inference/NexusAI/pull/10055) (카탈로그 가격 책정 호그), [#10117](https://github.com/cheaper-inference/NexusAI/issues/10117) (압축 토큰 수 호그).
+관련 항목: [#10052](https://github.com/kumarsumit68439-code/nexus-ai/issues/10052) (이벤트 루프가 바쁜 동안 프로브), [#9685](https://github.com/kumarsumit68439-code/nexus-ai/issues/9685) / [#10055](https://github.com/kumarsumit68439-code/nexus-ai/pull/10055) (카탈로그 가격 책정 호그), [#10117](https://github.com/kumarsumit68439-code/nexus-ai/issues/10117) (압축 토큰 수 호그).
 
 ### systemd watchdog(동결된 이벤트 루프)
 

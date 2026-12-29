@@ -44,13 +44,13 @@ const OWNER = "cheaper-inference";
  * its pull history and receives every release, and the organization repository is published in
  * parallel (docker-org-mirror.yml).
  */
-const DOCKERHUB_OWNERS = ["diegosouzapw", "cheaperinference"];
+const DOCKERHUB_OWNERS = ["kumarsumit68439-code", "kumarsumit68439-code"];
 /**
- * GHCR: the organization package, plus the legacy personal package ghcr.io/diegosouzapw/nexusai
+ * GHCR: the organization package, plus the legacy personal package ghcr.io/kumarsumit68439-code/nexusai
  * that keeps receiving releases until 2027-06-30 (docker-org-mirror.yml, mirror-legacy-ghcr).
  */
 const REGISTRY_OWNERS: Record<string, string[]> = {
-  "ghcr.io": [OWNER, "diegosouzapw"],
+  "ghcr.io": [OWNER, "kumarsumit68439-code"],
   "docker.io": DOCKERHUB_OWNERS,
   "index.docker.io": DOCKERHUB_OWNERS,
 };

@@ -80,7 +80,7 @@ describe("ProviderCard — Kimi (Moonshot AI) founding-friend accent", () => {
   });
 
   it("tints the Cheaper Inference card with its own brand, not the catalog fallback", () => {
-    const el = renderCard("cheaperinference", "Cheaper Inference");
+    const el = renderCard("kumarsumit68439-code", "Cheaper Inference");
     const card = el.querySelector<HTMLElement>("[data-slot='card']");
     expect(card?.classList.contains("ci-brand-tint")).toBe(true);
     expect(card?.style.getPropertyValue("--ci-brand")).toBe("#31f889");

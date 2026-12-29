@@ -8,7 +8,7 @@ import { loadConfig } from "../../../scripts/merge-queue/config.mjs";
 import { initialState, validateState } from "../../../scripts/merge-queue/contracts.mjs";
 import { renderDashboard } from "../../../scripts/merge-queue/dashboard.mjs";
 
-const BASE = "release/v3.8.55";
+const BASE = "release/v1.0.0";
 const NOW = "2026-11-29T10:00:00Z";
 const config = { ...loadConfig(), mode: "live" };
 const DOCS_LINT = "Docs Lint (prose — advisory)";

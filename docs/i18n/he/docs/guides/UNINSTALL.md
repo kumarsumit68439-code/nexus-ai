@@ -71,7 +71,7 @@ claude -p "say hello"
 
 > תחילה [החזר את תצורת הלקוח](#revert-client-configuration), כאשר NexusAI עדיין פועל.
 
-להתקנה גלובלית של npm יש את הפקודה `nexusai uninstall` (v3.8.56 +). הוא מוחק את תהליך `nexusai` PM2, אם יש כזה, ומסיר את חבילת npm הגלובלית. מתשלום מקור, אותו מסיר התקנה פועל כמו `npm run uninstall` ו- `npm run uninstall:full`. `npm run uninstall` מדלג על החבילה הגלובלית, אז הסר אחת עם `npm uninstall -g nexusai`.
+להתקנה גלובלית של npm יש את הפקודה `nexusai uninstall` (v1.0.0 +). הוא מוחק את תהליך `nexusai` PM2, אם יש כזה, ומסיר את חבילת npm הגלובלית. מתשלום מקור, אותו מסיר התקנה פועל כמו `npm run uninstall` ו- `npm run uninstall:full`. `npm run uninstall` מדלג על החבילה הגלובלית, אז הסר אחת עם `npm uninstall -g nexusai`.
 
 ### שמור את הנתונים שלך
 
@@ -139,9 +139,9 @@ docker rm nexusai
 docker volume rm nexusai-data
 
 # (Optional) Remove the image
-docker rmi cheaperinference/nexusai:latest
+docker rmi kumarsumit68439-code/nexusai:latest
 # Older installs pulled the legacy name:
-docker rmi diegosouzapw/nexusai:latest
+docker rmi kumarsumit68439-code/nexusai:latest
 ```
 
 ### Docker Compose

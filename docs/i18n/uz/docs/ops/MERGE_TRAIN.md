@@ -22,7 +22,7 @@ Har bir qo'nish egasining ruxsatini va tegishli tekshiruvlarni talab qiladi. `om
 2. Poyezd filiali uchun bitta tortish so‘rovini oching. Ushbu PR joriy asosiy uchida o'zining to'liq CI bilan tasdiqlang. Qo'nishdan oldin taglik uchini va tasdiqlangan element boshlarini qayta tekshiring. Tasdiqlangan nomzod o'zgarganda poezdni va uning CI yangilang.
 3. Tegishli navbat rejimida birlashma majburiyati bilan PR qo‘shing. Jonli rejimda navbatning `merge-ff` qo'nish usuli birlashma majburiyatlarini saqlab qoladi. Asl a'zo boshlariga reliz bo'limidan kirish mumkin bo'ladi. GitHub PRs a'zosini birlashtirilgan deb belgilaydi va majburiyatlar o'z mualliflarini saqlab qoladi.
 
-Ommaviy misol [PR #21071](https://github.com/cheaper-inference/NexusAI/pull/21071). U 18 a'zo PRs birlashtirdi va 2026-11-24 da birlashish majburiyati bilan qo'ndi.
+Ommaviy misol [PR #21071](https://github.com/kumarsumit68439-code/nexus-ai/pull/21071). U 18 a'zo PRs birlashtirdi va 2026-11-24 da birlashish majburiyati bilan qo'ndi.
 
 `main` dan keyingi reliz filialiga sinxronlash ham birlashma majburiyati orqali amalga oshiriladi. Keyingi sinxronlashlar uchun `main` nasl-nasabini saqlab qolish talab qilinadi. [Ish daraxti izolyatsiyasiga](WORKTREE_ISOLATION.md#sync-back-landings-are-merge-commits-never-squash) qarang.
 

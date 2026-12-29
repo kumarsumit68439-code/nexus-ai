@@ -4,7 +4,7 @@
 
 ---
 
-Hati hii inarekodi uamuzi wa utekelezaji wa [Toleo #7854](https://github.com/cheaper-inference/NexusAI/issues/7854). Bidhaa za umma zinawakilishwa kama familia nne za watoa huduma. Eneo ni data ya muunganisho, si bidhaa tofauti.
+Hati hii inarekodi uamuzi wa utekelezaji wa [Toleo #7854](https://github.com/kumarsumit68439-code/nexus-ai/issues/7854). Bidhaa za umma zinawakilishwa kama familia nne za watoa huduma. Eneo ni data ya muunganisho, si bidhaa tofauti.
 
 ## Uamuzi
 

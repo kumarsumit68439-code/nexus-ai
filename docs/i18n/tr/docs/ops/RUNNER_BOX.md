@@ -69,7 +69,7 @@ yeniden başlatıldığında `Runner.Worker → npm → next-build` süreçlerin
 durumda bırakır — yetim bir derleme, bağlı bir iş olmadan RAM ve CPU tüketmeye
 devam eder. Her NexusAI birimi, `KillMode=mixed` ayarını içeren bir ek
 yapılandırmaya
-(`/etc/systemd/system/actions.runner.diegosouzapw-NexusAI.<name>.service.d/10-killmode.conf`)
+(`/etc/systemd/system/actions.runner.kumarsumit68439-code-NexusAI.<name>.service.d/10-killmode.conf`)
 sahiptir: önce dinleyiciye SIGTERM, `TimeoutStop` anında ise tüm cgroup'a SIGKILL
 gönderilir. Bu ayar, birimin bir sonraki yeniden başlatılmasında etkinleşir —
 boşta olma denetimiyle yeniden başlatmayı aynı komutta gerçekleştirerek,

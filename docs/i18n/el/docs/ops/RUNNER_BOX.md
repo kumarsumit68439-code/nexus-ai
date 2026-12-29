@@ -63,7 +63,7 @@ worker αναφέρει την εργασία ως ακυρωμένη και τ�
 Η προεπιλεγμένη ρύθμιση `KillMode=process` του runner αφήνει τα `Runner.Worker → npm → next-build`
 ενεργά όταν μια μονάδα σταματά ή επανεκκινείται — ένα ορφανό build συνεχίζει να καταναλώνει RAM και
 CPU χωρίς συνδεδεμένη εργασία. Κάθε μονάδα NexusAI διαθέτει ένα drop-in
-(`/etc/systemd/system/actions.runner.diegosouzapw-NexusAI.<name>.service.d/10-killmode.conf`)
+(`/etc/systemd/system/actions.runner.kumarsumit68439-code-NexusAI.<name>.service.d/10-killmode.conf`)
 με `KillMode=mixed`: SIGTERM πρώτα στο listener και έπειτα SIGKILL σε ολόκληρο το cgroup κατά το
 `TimeoutStop`. Ενεργοποιείται στην επόμενη επανεκκίνηση της μονάδας — επανεκκινείτε **έναν runner κάθε
 φορά, μόνο όταν είναι ανενεργός**, με τον έλεγχο αδράνειας και την επανεκκίνηση στην ίδια εντολή.

@@ -125,7 +125,7 @@ rajoittavat välityskustannuksia vuokralaista kohden. Ongelman #9654 kriteeri 1 
 
 ## 4. Yhden prosessin pitkä `/v1/responses` (terveellinen pääntila)
 
-[#10437](https://github.com/cheaper-inference/NexusAI/pull/10437) lisäsi `tryAcquireHealthyHeadroom`, joten toinen rakenteellisesti raskas pyyntö hyväksytään, kun kasa on `NEXUSAI_CHAT_ADMISSION_HEAP_SHED_RATIO` alapuolella. `admitChatRequest` :n käyttämä BYTE polku (kappaleet ≥ `NEXUSAI_CHAT_LARGE_BODY_BYTES`, oletusarvo 256 KiB, mukaan lukien `POST /v1/responses`) käyttää** sama** paeta.
+[#10437](https://github.com/kumarsumit68439-code/nexus-ai/pull/10437) lisäsi `tryAcquireHealthyHeadroom`, joten toinen rakenteellisesti raskas pyyntö hyväksytään, kun kasa on `NEXUSAI_CHAT_ADMISSION_HEAP_SHED_RATIO` alapuolella. `admitChatRequest` :n käyttämä BYTE polku (kappaleet ≥ `NEXUSAI_CHAT_LARGE_BODY_BYTES`, oletusarvo 256 KiB, mukaan lukien `POST /v1/responses`) käyttää** sama** paeta.
 
 Tämä on tuettu** yksi prosessi** resepti useammalle kuin kahdelle samanaikaiselle pitkälle SSE `/v1/responses`: nosta ensisijaista + tervettä päävaraa vain niin pitkälle kuin pino ja koko prosessin lennon tavubudjetti (`NEXUSAI_CHAT_MAX_INFLIGHT_BYTES` / #10110) sallivat. Kymmenet pitkät SSE asiakkaat (40–50) on se muistibudjettikysymys, ei kova "max 2" -tuoteraja. Painettu kasa irtoaa edelleen uudelleenyritettävästä `503`, joten #7849 ei palaa.
 

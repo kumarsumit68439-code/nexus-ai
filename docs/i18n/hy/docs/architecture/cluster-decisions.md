@@ -4,7 +4,7 @@
 
 ---
 
-**Կարգավիճակը:** առաջարկ (սպասում է @diegosouzapw վերանայմանը)** Ամսաթիվ:** 2026-06-20** Հղումներ:** [#3932](https://github.com/cheaper-inference/NexusAI/issues/3932), PR #4381
+**Կարգավիճակը:** առաջարկ (սպասում է @kumarsumit68439-code վերանայմանը)** Ամսաթիվ:** 2026-06-20** Հղումներ:** [#3932](https://github.com/kumarsumit68439-code/nexus-ai/issues/3932), PR #4381
 
 ## Կարճ ամփոփում
 

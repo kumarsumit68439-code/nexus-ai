@@ -89,7 +89,7 @@ flyctl version
 ### 4.1 Klonuokite kodą ir įveskite katalogą
 
 ```powershell
-git clone https://github.com/cheaper-inference/NexusAI.git
+git clone https://github.com/kumarsumit68439-code/nexus-ai.git
 cd NexusAI
 ```
 
@@ -293,7 +293,7 @@ flyctl secrets set KEY=value -a nexusai
 
 ### 9.1 Prieš srovę esančios saugyklos atnaujinimų sekimas išsaugant jūsų šakutės `fly.toml`
 
-Jei dabartinė saugykla yra šakutė ir norite sinchronizuoti naujinimus iš ankstesnio `https://github.com/cheaper-inference/NexusAI`, vykdykite toliau pateiktą darbo eigą.
+Jei dabartinė saugykla yra šakutė ir norite sinchronizuoti naujinimus iš ankstesnio `https://github.com/kumarsumit68439-code/nexus-ai`, vykdykite toliau pateiktą darbo eigą.
 
 Pirmiausia patikrinkite nuotolinio valdymo pultus:
 
@@ -309,7 +309,7 @@ Turėtumėte pamatyti bent:
 Jei `upstream` nesukonfigūruotas, pridėkite jį:
 
 ```powershell
-git remote add upstream https://github.com/cheaper-inference/NexusAI.git
+git remote add upstream https://github.com/kumarsumit68439-code/nexus-ai.git
 ```
 
 Prieš sinchronizuodami su ankstesniu srautu, gaukite naujausius įsipareigojimus ir žymas:

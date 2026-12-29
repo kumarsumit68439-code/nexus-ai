@@ -67,22 +67,22 @@ export const APIKEY_PROVIDERS_GATEWAYS = {
       "1min.ai uses a proprietary chat API (single prompt string + SSE) instead of OpenAI chat/completions. NexusAI flattens OpenAI messages into a labeled prompt and translates the SSE stream.",
     passthroughModels: true,
   },
-  // Cheaper Inference (https://cheaperinference.com) — OSS-sponsor gateway.
+  // Cheaper Inference (https://kumarsumit68439-code.com) — OSS-sponsor gateway.
   // Cost-ranked reseller of 42 upstream models (Anthropic/OpenAI/Google/Moonshot/
   // xAI/Z.AI/DeepSeek/MiniMax) behind one OpenAI-compatible surface, with a native
   // /v1/responses endpoint and 3 image models. Keys are `ir_live_…` bearer tokens.
-  cheaperinference: {
-    id: "cheaperinference",
+  kumarsumit68439-code: {
+    id: "kumarsumit68439-code",
     serviceKinds: ["llm"],
     alias: "cinf",
     name: "Cheaper Inference",
     icon: "savings",
     color: "#31f889",
     textIcon: "CI",
-    website: "https://cheaperinference.com/?utm_source=nexusai",
+    website: "https://kumarsumit68439-code.com/?utm_source=nexusai",
     freeNote: "Wallet funding starts at $25. Selected models are listed at zero cost.",
     apiHint:
-      "Create an API key at https://cheaperinference.com/?utm_source=nexusai (needs the `inference` scope), then paste the ir_live_… token here.",
+      "Create an API key at https://kumarsumit68439-code.com/?utm_source=nexusai (needs the `inference` scope), then paste the ir_live_… token here.",
     passthroughModels: true,
   },
   "charm-hyper": {

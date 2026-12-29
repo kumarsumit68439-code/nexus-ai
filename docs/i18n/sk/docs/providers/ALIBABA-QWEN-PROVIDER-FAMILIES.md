@@ -4,7 +4,7 @@
 
 ---
 
-Tento dokument zaznamenáva implementačné rozhodnutie pre [vydanie #7854](https://github.com/cheaper-inference/NexusAI/issues/7854). Verejné produkty sú zastúpené ako štyri rodiny poskytovateľov. Región sú údaje o pripojení, nie samostatný produkt.
+Tento dokument zaznamenáva implementačné rozhodnutie pre [vydanie #7854](https://github.com/kumarsumit68439-code/nexus-ai/issues/7854). Verejné produkty sú zastúpené ako štyri rodiny poskytovateľov. Región sú údaje o pripojení, nie samostatný produkt.
 
 ## Rozhodnutie
 

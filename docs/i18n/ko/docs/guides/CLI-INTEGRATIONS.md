@@ -242,7 +242,7 @@ nexusai setup-5dive --model failover-demo --auth-profile nexusai --agent worker1
 
 API 키는 5dive에 전달됩니다.** 표준입력** (`--api-key=-`)이므로 `ps` 출력에는 나타나지 않습니다.
 
-프로필을 NexusAI 로 가리키기** 콤보** 단일 모델이 아니라 플릿 제공자 장애 조치를 가져오는 것입니다. 기본 엔드포인트가 [#11578](https://github.com/cheaper-inference/NexusAI/issues/11578) 에 기록된 실행 도중에 하드다운되면 에이전트는 대체에 대한 나머지 단계를 완료하고 중단을 표면화하지 않았습니다.
+프로필을 NexusAI 로 가리키기** 콤보** 단일 모델이 아니라 플릿 제공자 장애 조치를 가져오는 것입니다. 기본 엔드포인트가 [#11578](https://github.com/kumarsumit68439-code/nexus-ai/issues/11578) 에 기록된 실행 도중에 하드다운되면 에이전트는 대체에 대한 나머지 단계를 완료하고 중단을 표면화하지 않았습니다.
 
 ---
 

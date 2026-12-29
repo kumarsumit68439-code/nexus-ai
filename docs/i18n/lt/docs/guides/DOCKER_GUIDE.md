@@ -39,7 +39,7 @@ docker run -d \
   --stop-timeout 40 \
   -p 20128:20128 \
   -v nexusai-data:/app/data \
-  cheaperinference/nexusai:latest
+  kumarsumit68439-code/nexusai:latest
 ```
 
 ## Su aplinkos failu
@@ -55,7 +55,7 @@ docker run -d \
   --env-file .env \
   -p 20128:20128 \
   -v nexusai-data:/app/data \
-  cheaperinference/nexusai:latest
+  kumarsumit68439-code/nexusai:latest
 ```
 
 ## Docker Compose
@@ -322,7 +322,7 @@ Atminties elgsena Docker:
 
 ### Kodavimo agentų vykdymo laikas RAM
 
-Numatytasis 1 GiB Docker yra dashboard/light-chat grindys, o ne gamybos dydis. Ilgi `POST /v1/responses` korpusai (šimtai pranešimų, dešimtys įrankių) suspaudimo metu išsaugo kelis atmintyje esančius grafikus. Dvi persidengiančios ~ 3 MiB / ~ 750 000 atpažinimo užklausos nutraukė V8** 12 GiB** old-space (`FATAL ERROR: Reached heap limit`) ir taip pat pataikė į 16 GiB cgroup OOM. Žiūrėkite [#7849](https://github.com/cheaper-inference/NexusAI/issues/7849).
+Numatytasis 1 GiB Docker yra dashboard/light-chat grindys, o ne gamybos dydis. Ilgi `POST /v1/responses` korpusai (šimtai pranešimų, dešimtys įrankių) suspaudimo metu išsaugo kelis atmintyje esančius grafikus. Dvi persidengiančios ~ 3 MiB / ~ 750 000 atpažinimo užklausos nutraukė V8** 12 GiB** old-space (`FATAL ERROR: Reached heap limit`) ir taip pat pataikė į 16 GiB cgroup OOM. Žiūrėkite [#7849](https://github.com/kumarsumit68439-code/nexus-ai/issues/7849).
 
 Dydis** cgroup `--memory` virš krūvos** — vietiniai buferiai, SQLite ir suspaudimo tarpiniai elementai yra už V8 ribų.
 
@@ -338,7 +338,7 @@ Dydis** cgroup `--memory` virš krūvos** — vietiniai buferiai, SQLite ir susp
 ```bash
 docker run -d --name nexusai --restart unless-stopped --stop-timeout 40 \
   -e NEXUSAI_MEMORY_MB=8192 --memory=10g \
-  -p 127.0.0.1:20128:20128 -v nexusai-data:/app/data cheaperinference/nexusai:latest
+  -p 127.0.0.1:20128:20128 -v nexusai-data:/app/data kumarsumit68439-code/nexusai:latest
 ```
 
 ## Kritiniai aplinkos kintamieji
@@ -384,12 +384,12 @@ docker compose --profile base up -d --build
 
 ### Iš anksto sukurtas šakninis vaizdas + vykdymo laikas
 
-Paskelbti `cheaperinference/nexusai:*` vaizdai yra sukurti domeno šaknims. Vis tiek galite nustatyti `NEXUSAI_BASE_PATH` vykdymo metu; konteineris vieną kartą užtaiso paketą paleidžiant. Susiekite jį su atitinkama viešąja kilme:
+Paskelbti `kumarsumit68439-code/nexusai:*` vaizdai yra sukurti domeno šaknims. Vis tiek galite nustatyti `NEXUSAI_BASE_PATH` vykdymo metu; konteineris vieną kartą užtaiso paketą paleidžiant. Susiekite jį su atitinkama viešąja kilme:
 
 ```yaml
 services:
   nexusai:
-    image: cheaperinference/nexusai:latest
+    image: kumarsumit68439-code/nexusai:latest
     environment:
       NEXUSAI_BASE_PATH: /nexusai
       NEXT_PUBLIC_BASE_URL: https://myhostname.example.com/nexusai
@@ -416,7 +416,7 @@ NexusAI galima saugiai atskleisti naudojant Caddy automatinį SSL aprūpinimą. 
 ```yaml
 services:
   nexusai:
-    image: cheaperinference/nexusai:latest
+    image: kumarsumit68439-code/nexusai:latest
     container_name: nexusai
     restart: unless-stopped
     volumes:
@@ -463,10 +463,10 @@ Galinių taškų tunelių skydelius (Cloudflare, Tailscale, ngrok) galima rodyti
 
 | Vaizdas                      | Žyma     | Dydis               | Aprašymas                                                  |
 | ---------------------------- | -------- | ------------------- | ---------------------------------------------------------- |
-| `cheaperinference/nexusai` | `latest` | ~ 530 MB suspaustas | Aukščiausias** paskelbta** stabilus SemVer (ne git `main`) |
-| `cheaperinference/nexusai` | `3.8.54` | ~ 530 MB suspaustas | Prisekite šios klasės GitOps žymą                          |
+| `kumarsumit68439-code/nexusai` | `latest` | ~ 530 MB suspaustas | Aukščiausias** paskelbta** stabilus SemVer (ne git `main`) |
+| `kumarsumit68439-code/nexusai` | `3.8.54` | ~ 530 MB suspaustas | Prisekite šios klasės GitOps žymą                          |
 
-Tie patys vaizdai skelbiami trijose saugyklose su tomis pačiomis architektūrinėmis santraukomis: `cheaperinference/nexusai` (Docker Hub, pigesnių išvadų organizacija, nuo 3.8.53), `ghcr.io/cheaper-inference/nexusai` ir senoji `diegosouzapw/nexusai`, kuri saugo savo ištraukimo istoriją ir vis tiek gauna kiekvieną leidimą. Esami `diegosouzapw/nexusai` diegimai nuolat atnaujinami; pakeisti vaizdo pavadinimą yra neprivaloma. Toliau pateiktas `:next` / `:next-web` išankstinio leidimo kanalas skelbiamas tik `diegosouzapw/nexusai` ir GHCR.
+Tie patys vaizdai skelbiami trijose saugyklose su tomis pačiomis architektūrinėmis santraukomis: `kumarsumit68439-code/nexusai` (Docker Hub, pigesnių išvadų organizacija, nuo 3.8.53), `ghcr.io/cheaper-inference/nexusai` ir senoji `kumarsumit68439-code/nexusai`, kuri saugo savo ištraukimo istoriją ir vis tiek gauna kiekvieną leidimą. Esami `kumarsumit68439-code/nexusai` diegimai nuolat atnaujinami; pakeisti vaizdo pavadinimą yra neprivaloma. Toliau pateiktas `:next` / `:next-web` išankstinio leidimo kanalas skelbiamas tik `kumarsumit68439-code/nexusai` ir GHCR.
 
 Kelių platformų manifestas: `linux/amd64` + `linux/arm64` native („Apple Silicon“, AWS Graviton“, „Raspberry Pi“). Docker automatiškai parenka atitinkamą architektūrą; perduoti `--platform linux/amd64` jei reikia priverstinai AMD64 emuliaciją ARM pagrindiniuose kompiuteriuose.
 
@@ -501,8 +501,8 @@ Jei naudojate tuos teikėjus, ištraukite kanalo `-web` žymą, kurioje jau esat
 `next` kanalas atkuriamas kiekvieną kartą paspaudus į dabartinę numatytąją `release/v*` šaką ir skelbiamas tiek AMD64, tiek ARM64. Senesnės priežiūros šakos negali jos perrašyti. Kanalas pateikia ištraukiamą vaizdą pataisymams, kurie susiliejo į aktyvaus leidimo šaką prieš išpjaunant kitą stabilią žymą.
 
 ```bash
-docker pull diegosouzapw/nexusai:next
-docker pull diegosouzapw/nexusai:next-web
+docker pull kumarsumit68439-code/nexusai:next
+docker pull kumarsumit68439-code/nexusai:next-web
 ```
 
 Jei naudojate Docker Compose, nepaisykite vaizdo žymos, kurią naudoja pasirinktas profilis, tada patraukite ir iš naujo sukurkite paslaugą:
@@ -510,7 +510,7 @@ Jei naudojate Docker Compose, nepaisykite vaizdo žymos, kurią naudoja pasirink
 ```yaml
 services:
   nexusai:
-    image: diegosouzapw/nexusai:next
+    image: kumarsumit68439-code/nexusai:next
 ```
 
 ```bash
@@ -523,14 +523,14 @@ docker compose up -d
 `next` yra plaukiojantis išankstinio leidimo kanalas. Jis gali pasikeisti bet kuriuo paspaudus aktyvaus atleidimo šaką ir yra** nepalaikomas gamybiniam naudojimui** . Prisekite vaizdo santrauką vertindami konkrečią versiją:
 
 ```bash
-docker pull diegosouzapw/nexusai:next
-docker image inspect diegosouzapw/nexusai:next --format '{{index .RepoDigests 0}}'
+docker pull kumarsumit68439-code/nexusai:next
+docker image inspect kumarsumit68439-code/nexusai:next --format '{{index .RepoDigests 0}}'
 ```
 
 Prieš bandydami sukurkite atsarginę NexusAI duomenų apimties arba įrišimo būdu prijungtų duomenų katalogo kopiją. Norėdami atšaukti, atkurkite anksčiau naudotą stabilią versiją arba sutraukite ir iš naujo sukurkite sudėtinį rodinį:
 
 ```bash
-docker pull cheaperinference/nexusai:<stable-version>
+docker pull kumarsumit68439-code/nexusai:<stable-version>
 docker compose up -d
 ```
 
@@ -667,7 +667,7 @@ spec:
 
 `preStop` sleep“ leidžia „kube“ atsisakyti paslaugų galinių taškų prieš SIGTERM.** naujas** eismas nustoja smogti mirštančiam procesui. Skrydžio metu `/v1/responses` SSE išleidžiamas iki `SHUTDOWN_TIMEOUT_MS` (numatytasis 30 s) pagal sunkiasvorių įleidimo nuomos sutartis (#11015). Naujos užklausos, kurios vis dar pasiekia procesą, gauna `503` + `Retry-After: 5`. Atkurti tuščio galinio taško tarpą, kol pakeitimas bus paruoštas, išlieka sunkiu gedimu — kuris yra SQLite topologija, o ne zondo klaidinga konfigūracija.
 
-Išorinis Postgres / multi-writer HA yra** ne** dokumentais patvirtintas atsargų kelias. Jei jums reikia HA, pasilikite vieną kopiją arba paleiskite topologiją, kurią projektas išbandė ir dokumentavo atskirai. Postgres/MySQL darbas gyvena [#8075](https://github.com/cheaper-inference/NexusAI/issues/8075). Iki to laiko vienintelis palaikomas būdas daugintis** didelis** `/v1/responses` talpa yra N nepriklausomų procesų (kitas skyrius), o ne `replicas > 1` viename tome.
+Išorinis Postgres / multi-writer HA yra** ne** dokumentais patvirtintas atsargų kelias. Jei jums reikia HA, pasilikite vieną kopiją arba paleiskite topologiją, kurią projektas išbandė ir dokumentavo atskirai. Postgres/MySQL darbas gyvena [#8075](https://github.com/kumarsumit68439-code/nexus-ai/issues/8075). Iki to laiko vienintelis palaikomas būdas daugintis** didelis** `/v1/responses` talpa yra N nepriklausomų procesų (kitas skyrius), o ne `replicas > 1` viename tome.
 
 ## Padidinimas: N nepriklausomų procesų
 
@@ -677,11 +677,11 @@ Vienos Codex paskyros kopijos negali atskirai sunaudoti jos vienkartinio atnauji
 
 Pasyvus egzempliorius perskaito ryšį, kai reikia atnaujinti, ir priima tik kitą, nepasibaigusį prieigos raktą. Kitu atveju atnaujinimas išjungiamas nenutrūkus ar neišaktyvinus ryšio arba neįskaičiuojant atnaujinimo pertraukiklio gedimo. Tikrosios tiekėjų autentifikavimo nesėkmės vis dar naudoja įprastą gedimų apskaitą, eksponentinį atšalimą ir įprastą kliento klaidą; paskyros išjungimas išlieka visam laikui. Sinchronizuokite savininko pasuktus prieigos raktus prieš pasibaigiant prieigos prieigos raktų galiojimo laikui (numatytasis aktyvus atnaujinimas yra penkios minutės) arba iš naujo importuokite Codex auth failą. Pasyvus importavimas saugo pateiktus prieigos raktus nepatvirtindamas jų prieigos rakto galutiniame taške. Rankinis dashboard/API atnaujinimas grąžina `409 refresh_disabled`; nauji OAuth prisijungimai nepakitę. Žr. [aplinkos nuorodą](../reference/ENVIRONMENT.md#passive-codex-token-refresh).
 
-„One Node“ procesas yra** viena V8 krūva** . Du persidengiantys ~ 3 MiB / ~ 750k žetonų kodavimo agentas `POST /v1/responses` (RTK + Caveman) nutraukia tą krūvą esant ~ 12 Gi (`FATAL ERROR: Reached heap limit`) ir gali OOM 16 Gi cgrupę. Žiūrėkite [#7849](https://github.com/cheaper-inference/NexusAI/issues/7849). Tas matavimas yra a** atmintis-biudžetas** įspėjimas, o ne produktas hard-max iš dviejų vienu metu vykstančių ilgų `/v1/responses`. Sunkusis pokalbių priėmimas yra apribotas automatiškai gaunamu apdorojimo baitų biudžetu (`NEXUSAI_CHAT_MAX_INFLIGHT_BYTES`, `src/shared/middleware/admissionBudget.ts`), kurio dydis yra tas pats V8/cgroup lubos — nepaisydamas jo aukštyn (arba nustačius seną `NEXUSAI_CHAT_MAX_HEAVY_IN_FLIGHT` užklausų skaičiaus ribą) jau tokio dydžio procese, vėl įvedamas nutraukimas. Maži pokalbiai, `/healthz`, `/v1/models` ir MCP yra** ne** toje kepure.
+„One Node“ procesas yra** viena V8 krūva** . Du persidengiantys ~ 3 MiB / ~ 750k žetonų kodavimo agentas `POST /v1/responses` (RTK + Caveman) nutraukia tą krūvą esant ~ 12 Gi (`FATAL ERROR: Reached heap limit`) ir gali OOM 16 Gi cgrupę. Žiūrėkite [#7849](https://github.com/kumarsumit68439-code/nexus-ai/issues/7849). Tas matavimas yra a** atmintis-biudžetas** įspėjimas, o ne produktas hard-max iš dviejų vienu metu vykstančių ilgų `/v1/responses`. Sunkusis pokalbių priėmimas yra apribotas automatiškai gaunamu apdorojimo baitų biudžetu (`NEXUSAI_CHAT_MAX_INFLIGHT_BYTES`, `src/shared/middleware/admissionBudget.ts`), kurio dydis yra tas pats V8/cgroup lubos — nepaisydamas jo aukštyn (arba nustačius seną `NEXUSAI_CHAT_MAX_HEAVY_IN_FLIGHT` užklausų skaičiaus ribą) jau tokio dydžio procese, vėl įvedamas nutraukimas. Maži pokalbiai, `/healthz`, `/v1/models` ir MCP yra** ne** toje kepure.
 
 ### Vienas procesas: daugiau nei du ilgi `/v1/responses`
 
-A** sveikas** procesas (krūva žemiau `NEXUSAI_CHAT_ADMISSION_HEAP_SHED_RATIO`, numatytasis `0.75`)** gali** paleiskite daugiau nei du ilgus `POST /v1/responses` vienu metu, kai viso proceso skrydžio baitų biudžete (`NEXUSAI_CHAT_MAX_INFLIGHT_BYTES` / #10110) dar yra vietos. Korpusai, esantys arba didesni už `NEXUSAI_CHAT_LARGE_BODY_BYTES` (numatytasis 256 KiB), nuomojami taip pat, kaip ir sudėtingos struktūros užklausos, ir naudoja tą patį [#10437](https://github.com/cheaper-inference/NexusAI/pull/10437) `tryAcquireHealthyHeadroom` pabėgimą (`NEXUSAI_CHAT_ADMISSION_HEALTHY_HEADROOM`). Dešimtys vienu metu veikiančių ilgų SSE klientų (operatoriams dažnai reikia 40–50) yra a** atmintis-biudžetas** klausimas — dydžio krūva + primary/headroom lizdai + `NEXUSAI_CHAT_MAX_INFLIGHT_BYTES` — nėra griežta „max 2“ produkto riba. Slėgio krūva vis tiek išsilieja su pakartotinai bandomu `503`, todėl #7849 negrįžta.
+A** sveikas** procesas (krūva žemiau `NEXUSAI_CHAT_ADMISSION_HEAP_SHED_RATIO`, numatytasis `0.75`)** gali** paleiskite daugiau nei du ilgus `POST /v1/responses` vienu metu, kai viso proceso skrydžio baitų biudžete (`NEXUSAI_CHAT_MAX_INFLIGHT_BYTES` / #10110) dar yra vietos. Korpusai, esantys arba didesni už `NEXUSAI_CHAT_LARGE_BODY_BYTES` (numatytasis 256 KiB), nuomojami taip pat, kaip ir sudėtingos struktūros užklausos, ir naudoja tą patį [#10437](https://github.com/kumarsumit68439-code/nexus-ai/pull/10437) `tryAcquireHealthyHeadroom` pabėgimą (`NEXUSAI_CHAT_ADMISSION_HEALTHY_HEADROOM`). Dešimtys vienu metu veikiančių ilgų SSE klientų (operatoriams dažnai reikia 40–50) yra a** atmintis-biudžetas** klausimas — dydžio krūva + primary/headroom lizdai + `NEXUSAI_CHAT_MAX_INFLIGHT_BYTES` — nėra griežta „max 2“ produkto riba. Slėgio krūva vis tiek išsilieja su pakartotinai bandomu `503`, todėl #7849 negrįžta.
 
 Į** dauginti krūvas** (nepriklausomos V8 senosios erdvės)** šiandien** :
 
@@ -702,7 +702,7 @@ Sukurkite eskizą (dvi krūvos, du tomai — ne `deploy.replicas: 2`):
 ```yaml
 services:
   nexusai-a:
-    image: diegosouzapw/nexusai:3.8.49
+    image: kumarsumit68439-code/nexusai:3.8.49
     environment:
       DATA_DIR: /app/data
       NEXUSAI_MEMORY_MB: "12288"
@@ -711,7 +711,7 @@ services:
     volumes: [nexusai-a-data:/app/data]
     ports: ["20128:20128"]
   nexusai-b:
-    image: diegosouzapw/nexusai:3.8.49
+    image: kumarsumit68439-code/nexusai:3.8.49
     environment:
       DATA_DIR: /app/data
       NEXUSAI_MEMORY_MB: "12288"
@@ -724,7 +724,7 @@ volumes:
   nexusai-b-data:
 ```
 
-Proceso tankis (suspaudimas nuo HTTP izoliato) yra [#11023](https://github.com/cheaper-inference/NexusAI/issues/11023). Vienas loginis klasteris bendroje patvarioje būsenoje yra [#8075](https://github.com/cheaper-inference/NexusAI/issues/8075).
+Proceso tankis (suspaudimas nuo HTTP izoliato) yra [#11023](https://github.com/kumarsumit68439-code/nexus-ai/issues/11023). Vienas loginis klasteris bendroje patvarioje būsenoje yra [#8075](https://github.com/kumarsumit68439-code/nexus-ai/issues/8075).
 
 ## Gemini regioninės klaidos Docker viduje
 
@@ -747,7 +747,7 @@ Pakeiskite `nexusai` į jūsų vykdomą paslaugą (pvz., `nexusai-web`). Šios k
 
 ### Alternatyva prieglobos lygyje: veikianti IPv6 ir sprendiklio politika
 
-[#12762](https://github.com/cheaper-inference/NexusAI/issues/12762) reporteris atkūrė prieigą prie savo aplinkos, įjungdamas konteinerį IPv6 ir pakeisdamas „glibc“ adreso pasirinkimą. Laikykite tai kaip su aplinka susijusią alternatyvą. Patvirtinkite veikiančio pagrindinio kompiuterio IPv6, konteinerio egress/routing ir ugniasienės taisykles prieš koreguodami sprendiklio nuostatas. Pats privatus ULA adresas nesukuria viešojo IPv6 ryšio.
+[#12762](https://github.com/kumarsumit68439-code/nexus-ai/issues/12762) reporteris atkūrė prieigą prie savo aplinkos, įjungdamas konteinerį IPv6 ir pakeisdamas „glibc“ adreso pasirinkimą. Laikykite tai kaip su aplinka susijusią alternatyvą. Patvirtinkite veikiančio pagrindinio kompiuterio IPv6, konteinerio egress/routing ir ugniasienės taisykles prieš koreguodami sprendiklio nuostatas. Pats privatus ULA adresas nesukuria viešojo IPv6 ryšio.
 
 Paslaugoms, kurios jau prijungtos prie numatytojo „Compose“ tinklo, šis fragmentas įgalina IPv6 tame tinkle; išlaikyti likusią paslaugą, prievadus, apimtis ir konfigūraciją:
 

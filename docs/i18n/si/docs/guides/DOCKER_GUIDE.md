@@ -39,7 +39,7 @@ docker run -d \
   --stop-timeout 40 \
   -p 20128:20128 \
   -v nexusai-data:/app/data \
-  cheaperinference/nexusai:latest
+  kumarsumit68439-code/nexusai:latest
 ```
 
 ## පරිසර ගොනුව සමඟ
@@ -55,7 +55,7 @@ docker run -d \
   --env-file .env \
   -p 20128:20128 \
   -v nexusai-data:/app/data \
-  cheaperinference/nexusai:latest
+  kumarsumit68439-code/nexusai:latest
 ```
 
 ## Docker Compose
@@ -324,7 +324,7 @@ Docker හි මතක හැසිරීම:
 
 ### කේතීකරණ නියෝජිතයන් සඳහා ධාවන කාලය RAM
 
-1 GiB Docker පෙරනිමිය dashboard/light-chat තට්ටුවකි, නිෂ්පාදන ප්‍රමාණය නොවේ. දිගු `POST /v1/responses` සිරුරු (පණිවිඩ සිය ගණනක්, මෙවලම් දස ගණනක්) සම්පීඩනය අතරතුර බහු-මතක ප්‍රස්ථාර රඳවා ගනී. අතිච්ඡාදනය වන ~ 3 MiB / ~ 750k-ටෝකන් ඉල්ලීම් දෙකක් V8 ගබ්සා කර ඇත** 12 GiB** පැරණි අවකාශය (`FATAL ERROR: Reached heap limit`) සහ 16 GiB cgroup OOM. [#7849](https://github.com/cheaper-inference/NexusAI/issues/7849) බලන්න.
+1 GiB Docker පෙරනිමිය dashboard/light-chat තට්ටුවකි, නිෂ්පාදන ප්‍රමාණය නොවේ. දිගු `POST /v1/responses` සිරුරු (පණිවිඩ සිය ගණනක්, මෙවලම් දස ගණනක්) සම්පීඩනය අතරතුර බහු-මතක ප්‍රස්ථාර රඳවා ගනී. අතිච්ඡාදනය වන ~ 3 MiB / ~ 750k-ටෝකන් ඉල්ලීම් දෙකක් V8 ගබ්සා කර ඇත** 12 GiB** පැරණි අවකාශය (`FATAL ERROR: Reached heap limit`) සහ 16 GiB cgroup OOM. [#7849](https://github.com/kumarsumit68439-code/nexus-ai/issues/7849) බලන්න.
 
 ප්රමාණය** cgroup `--memory` ගොඩට ඉහළින්** — ස්වදේශීය බෆර, SQLite, සහ සම්පීඩන අතරමැදි V8 ට පිටතින් පිහිටා ඇත.
 
@@ -340,7 +340,7 @@ Docker හි මතක හැසිරීම:
 ```bash
 docker run -d --name nexusai --restart unless-stopped --stop-timeout 40 \
   -e NEXUSAI_MEMORY_MB=8192 --memory=10g \
-  -p 127.0.0.1:20128:20128 -v nexusai-data:/app/data cheaperinference/nexusai:latest
+  -p 127.0.0.1:20128:20128 -v nexusai-data:/app/data kumarsumit68439-code/nexusai:latest
 ```
 
 ## තීරණාත්මක පරිසර විචල්ය
@@ -386,12 +386,12 @@ docker compose --profile base up -d --build
 
 ### පෙර-සාදන ලද මූල රූපය + ධාවන කාල උපපථය
 
-ප්‍රකාශිත `cheaperinference/nexusai:*` පින්තූර වසම් මූල සඳහා ගොඩනගා ඇත. ඔබට තවමත් ධාවන වේලාවේදී `NEXUSAI_BASE_PATH` සැකසිය හැක; කන්ටේනරය ආරම්භයේදී වරක් බණ්ඩලය පැච් කරයි. ගැළපෙන පොදු සම්භවය සමඟ එය යුගල කරන්න:
+ප්‍රකාශිත `kumarsumit68439-code/nexusai:*` පින්තූර වසම් මූල සඳහා ගොඩනගා ඇත. ඔබට තවමත් ධාවන වේලාවේදී `NEXUSAI_BASE_PATH` සැකසිය හැක; කන්ටේනරය ආරම්භයේදී වරක් බණ්ඩලය පැච් කරයි. ගැළපෙන පොදු සම්භවය සමඟ එය යුගල කරන්න:
 
 ```yaml
 services:
   nexusai:
-    image: cheaperinference/nexusai:latest
+    image: kumarsumit68439-code/nexusai:latest
     environment:
       NEXUSAI_BASE_PATH: /nexusai
       NEXT_PUBLIC_BASE_URL: https://myhostname.example.com/nexusai
@@ -418,7 +418,7 @@ Caddy හි ස්වයංක්‍රීය SSL ප්‍රතිපාද�
 ```yaml
 services:
   nexusai:
-    image: cheaperinference/nexusai:latest
+    image: kumarsumit68439-code/nexusai:latest
     container_name: nexusai
     restart: unless-stopped
     volumes:
@@ -465,10 +465,10 @@ Docker යෙදවීම් සඳහා වන උපකරණ පුවරු
 
 | රූපය                          | ටැග් කරන්න | ප්රමාණය         | විස්තරය                                          |
 | ---------------------------- | -------- | -------------- | ---------------------------------------------- |
-| `cheaperinference/nexusai` | `latest` | ~ 530 MB සම්පීඩිත | ඉහළම** පළ කළා** ස්ථාවර SemVer (git `main` නොවේ) |
-| `cheaperinference/nexusai` | `3.8.54` | ~ 530 MB සම්පීඩිත | GitOps සඳහා මෙම ටැග් පන්තිය අමුණන්න                 |
+| `kumarsumit68439-code/nexusai` | `latest` | ~ 530 MB සම්පීඩිත | ඉහළම** පළ කළා** ස්ථාවර SemVer (git `main` නොවේ) |
+| `kumarsumit68439-code/nexusai` | `3.8.54` | ~ 530 MB සම්පීඩිත | GitOps සඳහා මෙම ටැග් පන්තිය අමුණන්න                 |
 
-එකම රූප නිධි තුනකට ප්‍රකාශනය කරනු ලැබේ, එක් ගෘහ නිර්මාණ ශිල්පයට සමාන සංග්‍රහයන් ඇත: `cheaperinference/nexusai` (Docker Hub, ලාභ අනුමාන සංවිධානය, 3.8.53 සිට), `ghcr.io/cheaper-inference/nexusai` සහ ලෙගසි `diegosouzapw/nexusai`, එහි ඇදීමේ ඉතිහාසය තබා ගන්නා අතර තවමත් සෑම නිකුතුවක්ම ලබා ගනී. පවතින `diegosouzapw/nexusai` යෙදවීම් යාවත්කාලීන වෙමින් පවතී; රූපයේ නම මාරු කිරීම විකල්ප වේ. පහත `:next` / `:next-web` පූර්ව නිකුතු නාලිකාව `diegosouzapw/nexusai` සහ GHCR වෙත පමණක් ප්‍රකාශනය කෙරේ.
+එකම රූප නිධි තුනකට ප්‍රකාශනය කරනු ලැබේ, එක් ගෘහ නිර්මාණ ශිල්පයට සමාන සංග්‍රහයන් ඇත: `kumarsumit68439-code/nexusai` (Docker Hub, ලාභ අනුමාන සංවිධානය, 3.8.53 සිට), `ghcr.io/cheaper-inference/nexusai` සහ ලෙගසි `kumarsumit68439-code/nexusai`, එහි ඇදීමේ ඉතිහාසය තබා ගන්නා අතර තවමත් සෑම නිකුතුවක්ම ලබා ගනී. පවතින `kumarsumit68439-code/nexusai` යෙදවීම් යාවත්කාලීන වෙමින් පවතී; රූපයේ නම මාරු කිරීම විකල්ප වේ. පහත `:next` / `:next-web` පූර්ව නිකුතු නාලිකාව `kumarsumit68439-code/nexusai` සහ GHCR වෙත පමණක් ප්‍රකාශනය කෙරේ.
 
 බහු-වේදිකා මැනිෆෙස්ටය: `linux/amd64` + `linux/arm64` ස්වදේශික (Apple Silicon, AWS Graviton, Raspberry Pi). Docker ගැලපෙන ගෘහ නිර්මාණ ශිල්පය ස්වයංක්‍රීයව තෝරා ගනී; ඔබට ARM ධාරක මත AMD64 අනුකරණය බල කිරීමට අවශ්‍ය නම් `--platform linux/amd64` සමත් වන්න.
 
@@ -503,8 +503,8 @@ NexusAI ස්ථාවර නිකුතු සඳහා වෙනම Docker �
 `next` නාලිකාව වත්මන් පෙරනිමි `release/v*` ශාඛාව වෙත සෑම තල්ලුවක් මත නැවත ගොඩනඟා ඇති අතර AMD64 සහ ARM64 යන දෙකටම ප්‍රකාශනය කෙරේ. පැරණි නඩත්තු ශාඛාවලට එය නැවත ලිවිය නොහැක. මීළඟ ස්ථායී ටැගය කැපීමට පෙර සක්‍රිය මුදා හැරීමේ ශාඛාවට ඒකාබද්ධ වී ඇති නිවැරදි කිරීම් සඳහා නාලිකාව අදින්න හැකි රූපයක් සපයයි.
 
 ```bash
-docker pull diegosouzapw/nexusai:next
-docker pull diegosouzapw/nexusai:next-web
+docker pull kumarsumit68439-code/nexusai:next
+docker pull kumarsumit68439-code/nexusai:next-web
 ```
 
 Docker Compose සඳහා, තෝරාගත් පැතිකඩ විසින් භාවිතා කරන ලද රූප ටැගය අභිබවා යන්න, ඉන්පසු සේවාව අදින්න සහ ප්‍රතිනිර්මාණය කරන්න:
@@ -512,7 +512,7 @@ Docker Compose සඳහා, තෝරාගත් පැතිකඩ විස�
 ```yaml
 services:
   nexusai:
-    image: diegosouzapw/nexusai:next
+    image: kumarsumit68439-code/nexusai:next
 ```
 
 ```bash
@@ -525,14 +525,14 @@ docker compose up -d
 `next` යනු පාවෙන පූර්ව මුදා හැරීමේ නාලිකාවකි. සක්‍රීය මුදා හැරීමේ ශාඛාව වෙත ඕනෑම තල්ලුවක් මත එය වෙනස් විය හැක** නිෂ්පාදන භාවිතය සඳහා සහාය නොදක්වයි** . නිශ්චිත ගොඩනැගීමක් තක්සේරු කරන අතරතුර රූප ජීර්ණය අමුණන්න:
 
 ```bash
-docker pull diegosouzapw/nexusai:next
-docker image inspect diegosouzapw/nexusai:next --format '{{index .RepoDigests 0}}'
+docker pull kumarsumit68439-code/nexusai:next
+docker image inspect kumarsumit68439-code/nexusai:next --format '{{index .RepoDigests 0}}'
 ```
 
 පරීක්ෂා කිරීමට පෙර, NexusAI දත්ත පරිමාව හෝ බන්ධන සවිකර ඇති දත්ත නාමාවලිය උපස්ථ කරන්න. ආපසු පෙරළීමට, කලින් භාවිත කළ ස්ථායී අනුවාදය ප්‍රතිසාධනය කරන්න හෝ බහාලුම දිරවා ප්‍රතිනිර්මාණය කරන්න:
 
 ```bash
-docker pull cheaperinference/nexusai:<stable-version>
+docker pull kumarsumit68439-code/nexusai:<stable-version>
 docker compose up -d
 ```
 
@@ -657,7 +657,7 @@ spec:
 
 `preStop` නින්ද SIGTERM පෙර සේවා අන්ත ලක්ෂ්‍ය අතහැරීමට kube හට ඉඩ දෙයි** අලුත්** ගමනාගමනය මිය යන ක්‍රියාවලියට බාධා කරයි. ගුවන් යානය තුළ `/v1/responses` SSE හෙවිවේට් ඇතුළත් කිරීමේ ලීසිං (#11015) හරහා `SHUTDOWN_TIMEOUT_MS` (පෙරනිමි 30s) දක්වා ජලය බැස යයි. තවමත් ක්‍රියාවලියට ළඟා වන නව ඉල්ලීම් `503` + `Retry-After: 5` ලබා ගනී. ප්‍රතිස්ථාපනය සූදානම් වන තෙක් හිස් අන්ත ලක්ෂ්‍ය පරතරය ප්‍රතිනිර්මාණය කිරීම — SQLite වන දැඩි ඇනහිටීමක් ලෙස පවතී, එය පරීක්ෂණ වැරදි වින්‍යාස කිරීමක් නොවේ.
 
-බාහිර Postgres / බහු ලේඛක HA වේ** නැත** ලේඛනගත කොටස් මාර්ගයක්. ඔබට HA අවශ්‍ය නම්, තනි අනුරුවක් තබා ගන්න හෝ ව්‍යාපෘතිය විසින් වෙන වෙනම පරීක්ෂා කර ලේඛනගත කර ඇති ස්ථලකයක් ක්‍රියාත්මක කරන්න. Postgres/MySQL වැඩ [#8075](https://github.com/cheaper-inference/NexusAI/issues/8075) හි ජීවත් වේ. එය නැව්ගත වන තුරු, ගුණ කිරීමට ඇති එකම සහය දක්වන මාර්ගය** විශාල** `/v1/responses` ධාරිතාව N ස්වාධීන ක්රියාවලි (ඊළඟ කොටස), එක් පරිමාවක් මත `replicas > 1` නොවේ.
+බාහිර Postgres / බහු ලේඛක HA වේ** නැත** ලේඛනගත කොටස් මාර්ගයක්. ඔබට HA අවශ්‍ය නම්, තනි අනුරුවක් තබා ගන්න හෝ ව්‍යාපෘතිය විසින් වෙන වෙනම පරීක්ෂා කර ලේඛනගත කර ඇති ස්ථලකයක් ක්‍රියාත්මක කරන්න. Postgres/MySQL වැඩ [#8075](https://github.com/kumarsumit68439-code/nexus-ai/issues/8075) හි ජීවත් වේ. එය නැව්ගත වන තුරු, ගුණ කිරීමට ඇති එකම සහය දක්වන මාර්ගය** විශාල** `/v1/responses` ධාරිතාව N ස්වාධීන ක්රියාවලි (ඊළඟ කොටස), එක් පරිමාවක් මත `replicas > 1` නොවේ.
 
 ## පරිමාණය: N ස්වාධීන ක්රියාවලි
 
@@ -667,11 +667,11 @@ spec:
 
 උදාසීන අවස්ථාව නැවුම් කිරීමක් අවශ්‍ය වූ විට සම්බන්ධතාවය නැවත කියවන අතර වෙනස්, කල් ඉකුත් නොවූ ප්‍රවේශ ටෝකනයක් පමණක් භාවිතා කරයි. එසේ නොමැති නම්, සම්බන්ධතාවය කල් ඉකුත්වීම හෝ අක්‍රිය කිරීම හෝ නැවුම්-බ්‍රේකර් අසාර්ථක වීමක් ගණනය කිරීමකින් තොරව නැවුම් කිරීම අක්‍රිය වේ. සැබෑ upstream සත්‍යාපනය අසාර්ථක වීම තවමත් සාමාන්‍ය අසාර්ථක ගිණුම්කරණය, ඝාතීය සිසිල්වීම සහ සාමාන්‍ය සේවාදායක දෝෂය භාවිතා කරයි; ගිණුම අක්රිය කිරීම ස්ථිරව පවතී. ප්‍රවේශ ටෝකන කල් ඉකුත් වීමට පෙර හිමිකරුගේ කරකවන ලද ටෝකන සමමුහුර්ත කරන්න (පෙරනිමි ප්‍රතික්‍රියාශීලී නැවුම් ඊයම් මිනිත්තු පහකි), නැතහොත් Codex auth ගොනුව නැවත ආයාත කරන්න. නිෂ්ක්‍රීය ආයාත මගින් සපයන ලද ටෝකන ටෝකන් අන්ත ලක්ෂ්‍යයේ වලංගු නොකර ගබඩා කරයි. අතින් dashboard/API refresh returns `409 refresh_disabled`; නව OAuth පිවිසුම් වෙනස් නොවේ. [පරිසරය යොමුව](../reference/ENVIRONMENT.md#passive-codex-token-refresh) බලන්න.
 
-එක් නෝඩ් ක්‍රියාවලියකි** එක් V8 ගොඩ** . අතිච්ඡාදනය වන ~ 3 MiB / ~ 750k-ටෝකන කේතීකරණ නියෝජිත `POST /v1/responses` (RTK + Caveman) දෙකක් ~ 12 Gi (`FATAL ERROR: Reached heap limit`) දී එම ගොඩ ඉවත් කරන අතර 16 Gi cgroup OOM කළ හැක. [#7849](https://github.com/cheaper-inference/NexusAI/issues/7849) බලන්න. එම මිනුම a** මතක අයවැය** අනතුරු ඇඟවීම, සමගාමී දිගු `/v1/responses` දෙකක දෘඪ-උපරිම නිෂ්පාදනයක් නොවේ. හෙවිවේට් චැට් ප්‍රවේශය ස්වයංක්‍රීය ව්‍යුත්පන්න ඉන්ජෙස්ට් බයිට් බජට් (`NEXUSAI_CHAT_MAX_INFLIGHT_BYTES`, `src/shared/middleware/admissionBudget.ts`) මඟින් එම V8/cgroup සිවිලිමේ — ප්‍රමාණයෙන් ප්‍රමාණයෙන් ඉහළට (හෝ ලෙගසි `NEXUSAI_CHAT_MAX_HEAVY_IN_FLIGHT` ඉල්ලීම්-ගණන තොප්පිය සැකසීම) දැනටමත් ප්‍රමාණයේ ක්‍රියාවලියකින් නැවත හඳුන්වා දෙයි. කුඩා කතාබස්, `/healthz`, `/v1/models`, සහ MCP වේ** නැත** එම තොප්පිය තුළ.
+එක් නෝඩ් ක්‍රියාවලියකි** එක් V8 ගොඩ** . අතිච්ඡාදනය වන ~ 3 MiB / ~ 750k-ටෝකන කේතීකරණ නියෝජිත `POST /v1/responses` (RTK + Caveman) දෙකක් ~ 12 Gi (`FATAL ERROR: Reached heap limit`) දී එම ගොඩ ඉවත් කරන අතර 16 Gi cgroup OOM කළ හැක. [#7849](https://github.com/kumarsumit68439-code/nexus-ai/issues/7849) බලන්න. එම මිනුම a** මතක අයවැය** අනතුරු ඇඟවීම, සමගාමී දිගු `/v1/responses` දෙකක දෘඪ-උපරිම නිෂ්පාදනයක් නොවේ. හෙවිවේට් චැට් ප්‍රවේශය ස්වයංක්‍රීය ව්‍යුත්පන්න ඉන්ජෙස්ට් බයිට් බජට් (`NEXUSAI_CHAT_MAX_INFLIGHT_BYTES`, `src/shared/middleware/admissionBudget.ts`) මඟින් එම V8/cgroup සිවිලිමේ — ප්‍රමාණයෙන් ප්‍රමාණයෙන් ඉහළට (හෝ ලෙගසි `NEXUSAI_CHAT_MAX_HEAVY_IN_FLIGHT` ඉල්ලීම්-ගණන තොප්පිය සැකසීම) දැනටමත් ප්‍රමාණයේ ක්‍රියාවලියකින් නැවත හඳුන්වා දෙයි. කුඩා කතාබස්, `/healthz`, `/v1/models`, සහ MCP වේ** නැත** එම තොප්පිය තුළ.
 
 ### එක් ක්‍රියාවලියක්: දිගු `/v1/responses` දෙකකට වඩා
 
-ඒ** සෞඛ්ය සම්පන්න** ක්‍රියාවලිය ( `NEXUSAI_CHAT_ADMISSION_HEAP_SHED_RATIO` ට පහළ ගොඩ , පෙරනිමි `0.75`)** විය හැක** ක්‍රියාවලිය-පුළුල් ගුවන් ගමන්-බයිට් අයවැය (`NEXUSAI_CHAT_MAX_INFLIGHT_BYTES` / #10110) තවමත් ඉඩ ඇති විට සමගාමී දිගු `POST /v1/responses` දෙකකට වඩා ධාවනය කරන්න. `NEXUSAI_CHAT_LARGE_BODY_BYTES` හෝ ඊට වැඩි ශරීර (පෙරනිමි 256 KiB) ව්‍යුහය-බර ඉල්ලීම් ලෙස එකම හෙවිවේට් බදු ගෙන එම [#10437](https://github.com/cheaper-inference/NexusAI/pull/10437) `tryAcquireHealthyHeadroom` පැනීම (`NEXUSAI_CHAT_ADMISSION_HEALTHY_HEADROOM`) භාවිතා කරයි. සමගාමී දිගු SSE සේවාලාභීන් දස (ක්‍රියාකරුවන්ට බොහෝ විට 40-50 අවශ්‍ය වේ) a** මතක අයවැය** ප්‍රශ්නය — ප්‍රමාණය ගොඩ + primary/headroom තව් + `NEXUSAI_CHAT_MAX_INFLIGHT_BYTES` — දෘඩ "උපරිම 2" නිෂ්පාදන සීමාවක් නොවේ. නැවත උත්සාහ කළ හැකි `503` සමඟ පීඩන ගොඩක් තවමත් වැගිරෙන නිසා #7849 නැවත පැමිණෙන්නේ නැත.
+ඒ** සෞඛ්ය සම්පන්න** ක්‍රියාවලිය ( `NEXUSAI_CHAT_ADMISSION_HEAP_SHED_RATIO` ට පහළ ගොඩ , පෙරනිමි `0.75`)** විය හැක** ක්‍රියාවලිය-පුළුල් ගුවන් ගමන්-බයිට් අයවැය (`NEXUSAI_CHAT_MAX_INFLIGHT_BYTES` / #10110) තවමත් ඉඩ ඇති විට සමගාමී දිගු `POST /v1/responses` දෙකකට වඩා ධාවනය කරන්න. `NEXUSAI_CHAT_LARGE_BODY_BYTES` හෝ ඊට වැඩි ශරීර (පෙරනිමි 256 KiB) ව්‍යුහය-බර ඉල්ලීම් ලෙස එකම හෙවිවේට් බදු ගෙන එම [#10437](https://github.com/kumarsumit68439-code/nexus-ai/pull/10437) `tryAcquireHealthyHeadroom` පැනීම (`NEXUSAI_CHAT_ADMISSION_HEALTHY_HEADROOM`) භාවිතා කරයි. සමගාමී දිගු SSE සේවාලාභීන් දස (ක්‍රියාකරුවන්ට බොහෝ විට 40-50 අවශ්‍ය වේ) a** මතක අයවැය** ප්‍රශ්නය — ප්‍රමාණය ගොඩ + primary/headroom තව් + `NEXUSAI_CHAT_MAX_INFLIGHT_BYTES` — දෘඩ "උපරිම 2" නිෂ්පාදන සීමාවක් නොවේ. නැවත උත්සාහ කළ හැකි `503` සමඟ පීඩන ගොඩක් තවමත් වැගිරෙන නිසා #7849 නැවත පැමිණෙන්නේ නැත.
 
 වෙත** ගොඩවල් ගුණ කරන්න** (ස්වාධීන V8 පැරණි-අවකාශ)** අද** :
 
@@ -692,7 +692,7 @@ spec:
 ```yaml
 services:
   nexusai-a:
-    image: diegosouzapw/nexusai:3.8.49
+    image: kumarsumit68439-code/nexusai:3.8.49
     environment:
       DATA_DIR: /app/data
       NEXUSAI_MEMORY_MB: "12288"
@@ -701,7 +701,7 @@ services:
     volumes: [nexusai-a-data:/app/data]
     ports: ["20128:20128"]
   nexusai-b:
-    image: diegosouzapw/nexusai:3.8.49
+    image: kumarsumit68439-code/nexusai:3.8.49
     environment:
       DATA_DIR: /app/data
       NEXUSAI_MEMORY_MB: "12288"
@@ -714,7 +714,7 @@ volumes:
   nexusai-b-data:
 ```
 
-ක්‍රියාවලියේ ඝනත්වය ( HTTP හුදකලාවේ සම්පීඩනය) [#11023](https://github.com/cheaper-inference/NexusAI/issues/11023) වේ. බෙදාගත් කල් පවතින තත්වයේ එක් තාර්කික පොකුරක් [#8075](https://github.com/cheaper-inference/NexusAI/issues/8075) වේ.
+ක්‍රියාවලියේ ඝනත්වය ( HTTP හුදකලාවේ සම්පීඩනය) [#11023](https://github.com/kumarsumit68439-code/nexus-ai/issues/11023) වේ. බෙදාගත් කල් පවතින තත්වයේ එක් තාර්කික පොකුරක් [#8075](https://github.com/kumarsumit68439-code/nexus-ai/issues/8075) වේ.
 
 ## Gemini කලාපීය දෝෂ Docker ඇතුළත
 
@@ -737,7 +737,7 @@ docker compose exec nexusai node -e 'require("node:dns").lookup("generativelangu
 
 ### ධාරක මට්ටමේ විකල්පය: වැඩ කරන IPv6 සහ විසදුම් ප්‍රතිපත්තිය
 
-[#12762](https://github.com/cheaper-inference/NexusAI/issues/12762) හි වාර්තාකරු බහාලුම් IPv6 සක්‍රීය කිරීමෙන් සහ glibc ලිපින තේරීම වෙනස් කිරීමෙන් ඔවුන්ගේ පරිසරයට ප්‍රවේශය ප්‍රතිසාධනය කළේය. මෙය පරිසරයට විශේෂිත විකල්පයක් ලෙස සලකන්න. විසදුම් මනාප සීරුමාරු කිරීමට පෙර වැඩ කරන සත්කාරක IPv6, බහාලුම් egress/routing සහ ෆයර්වෝල් රීති තහවුරු කරන්න. පුද්ගලික ULA ලිපිනයක් විසින්ම පොදු IPv6 සම්බන්ධතාවයක් ස්ථාපිත නොවේ.
+[#12762](https://github.com/kumarsumit68439-code/nexus-ai/issues/12762) හි වාර්තාකරු බහාලුම් IPv6 සක්‍රීය කිරීමෙන් සහ glibc ලිපින තේරීම වෙනස් කිරීමෙන් ඔවුන්ගේ පරිසරයට ප්‍රවේශය ප්‍රතිසාධනය කළේය. මෙය පරිසරයට විශේෂිත විකල්පයක් ලෙස සලකන්න. විසදුම් මනාප සීරුමාරු කිරීමට පෙර වැඩ කරන සත්කාරක IPv6, බහාලුම් egress/routing සහ ෆයර්වෝල් රීති තහවුරු කරන්න. පුද්ගලික ULA ලිපිනයක් විසින්ම පොදු IPv6 සම්බන්ධතාවයක් ස්ථාපිත නොවේ.
 
 Compose හි පෙරනිමි ජාලයට දැනටමත් අමුණා ඇති සේවාවන් සඳහා, මෙම කොටස එම ජාලයේ IPv6 සබල කරයි; ඔබගේ ඉතිරි සේවාව, වරායන්, වෙළුම් සහ වින්‍යාසය තබා ගන්න:
 

@@ -71,7 +71,7 @@ Codex (`<environment_context><cwd>`) ו- OpenCode (`x-opencode-session`) מזו�
 | כּוֹתֶרֶת                  | עֵרֶך                                                     |
 | -------------------------- | --------------------------------------------------------- |
 | `x-nexusai-project`      | שם הפרויקט, למשל `nexusai`                              |
-| `x-nexusai-project-repo` | שלט מנורמל, למשל `github.com/cheaper-inference/NexusAI` |
+| `x-nexusai-project-repo` | שלט מנורמל, למשל `github.com/kumarsumit68439-code/nexus-ai` |
 
 שניהם נקראים רק לצורך ייחוס; הם לעולם לא מועברים לספק במעלה הזרם.
 

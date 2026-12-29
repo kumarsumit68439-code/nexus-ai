@@ -27,7 +27,7 @@ pokrivenost i korake usklađivanja.
 ### Kloniraj i instaliraj
 
 ```bash
-git clone https://github.com/cheaper-inference/NexusAI.git
+git clone https://github.com/kumarsumit68439-code/nexus-ai.git
 cd NexusAI
 npm ci --ignore-scripts
 npm run setup:dev
@@ -408,7 +408,7 @@ Napišite unit testove u `tests/unit/` koji pokrivaju najmanje:
 
 6. Otvorite PR i dodajte `Closes #<issue>` u njegov opis.
 
-[Prijavite promjenu besplatnog plana](https://github.com/cheaper-inference/NexusAI/issues/new?template=free_tier_change.yml). Kada je pisanje problema omogućeno, dnevni detektor otvara `catalog-drift` probleme koje svako može otkriti.
+[Prijavite promjenu besplatnog plana](https://github.com/kumarsumit68439-code/nexus-ai/issues/new?template=free_tier_change.yml). Kada je pisanje problema omogućeno, dnevni detektor otvara `catalog-drift` probleme koje svako može otkriti.
 
 ---
 
@@ -446,4 +446,4 @@ Zatim koristite `/deploy-vps-*-cc` skill-ove koji rsync-uju `dist/` u udaljeni `
 - **API Reference** : Vidi [`docs/reference/API_REFERENCE.md`](docs/reference/API_REFERENCE.md)
 - **Sigurnosni dokumenti** : [`docs/security/CLI_TOKEN.md`](docs/security/CLI_TOKEN.md), [`docs/security/ROUTE_GUARD_TIERS.md`](docs/security/ROUTE_GUARD_TIERS.md), [`docs/security/ERROR_SANITIZATION.md`](docs/security/ERROR_SANITIZATION.md), [`docs/security/PUBLIC_CREDS.md`](docs/security/PUBLIC_CREDS.md)
 - **Ops docs** : [`docs/ops/SQLITE_RUNTIME.md`](docs/ops/SQLITE_RUNTIME.md)
-- **Problemi** : [github.com/cheaper-inference/NexusAI/issues](https://github.com/cheaper-inference/NexusAI/issues)
+- **Problemi** : [github.com/kumarsumit68439-code/nexus-ai/issues](https://github.com/kumarsumit68439-code/nexus-ai/issues)

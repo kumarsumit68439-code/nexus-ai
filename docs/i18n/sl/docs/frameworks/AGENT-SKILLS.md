@@ -17,7 +17,7 @@ Katalog vsebuje** 45 Veščine agenta** (23 REST API + 21 CLI + 1 konfiguracijsk
 - A** kanonična ID** (`omni-auth`, `cli-serve` itd.)
 - A**SKILL.md** datoteka v `skills/{id}/SKILL.md` z YAML frontmatter (`name`, `description`) + rich markdown body
 - **končne točke REST** (API spretnosti) oz** podukazi CLI** (CLI spretnosti), ki izhaja iz registra OpenAPI spec in CLI
-- A**GitHub surov URL** za prenos v živo: `https://raw.githubusercontent.com/cheaper-inference/NexusAI/refs/heads/main/skills/{id}/SKILL.md`
+- A**GitHub surov URL** za prenos v živo: `https://raw.githubusercontent.com/kumarsumit68439-code/nexus-ai/refs/heads/main/skills/{id}/SKILL.md`
 
 ---
 
@@ -243,7 +243,7 @@ table = resp.json()["result"]["artifacts"][0]["content"]
 ### 4. Neposredni neobdelani vir GitHub (strežnik ni potreben)
 
 ```bash
-BASE="https://raw.githubusercontent.com/cheaper-inference/NexusAI/refs/heads/main/skills"
+BASE="https://raw.githubusercontent.com/kumarsumit68439-code/nexus-ai/refs/heads/main/skills"
 curl "${BASE}/omni-providers/SKILL.md"
 ```
 

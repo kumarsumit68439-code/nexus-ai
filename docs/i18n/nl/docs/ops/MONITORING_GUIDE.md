@@ -215,7 +215,7 @@ livenessProbe:
 
 **Niet doen** punt kubelet** levendigheid** bij `/api/monitoring/health`. Dat pad doet echt DB/monitoring -werk en zal onder belasting vals-positief zijn.
 
-Gerelateerd: [#10052](https://github.com/cheaper-inference/NexusAI/issues/10052) (probes terwijl de gebeurtenislus bezig is), [#9685](https://github.com/cheaper-inference/NexusAI/issues/9685) / [#10055](https://github.com/cheaper-inference/NexusAI/pull/10055) (catalogusprijshog), [#10117](https://github.com/cheaper-inference/NexusAI/issues/10117) (compressietokentellinghog).
+Gerelateerd: [#10052](https://github.com/kumarsumit68439-code/nexus-ai/issues/10052) (probes terwijl de gebeurtenislus bezig is), [#9685](https://github.com/kumarsumit68439-code/nexus-ai/issues/9685) / [#10055](https://github.com/kumarsumit68439-code/nexus-ai/pull/10055) (catalogusprijshog), [#10117](https://github.com/kumarsumit68439-code/nexus-ai/issues/10117) (compressietokentellinghog).
 
 ### systemd watchdog (bevroren gebeurtenislus)
 

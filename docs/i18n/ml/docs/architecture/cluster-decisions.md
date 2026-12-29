@@ -4,7 +4,7 @@
 
 ---
 
-**നില:** നിർദ്ദേശം (@diegosouzapw അവലോകനത്തിനായി കാത്തിരിക്കുന്നു)** തീയതി:** 2026-06-20** റഫറൻസ്:** [#3932](https://github.com/cheaper-inference/NexusAI/issues/3932), PR #4381
+**നില:** നിർദ്ദേശം (@kumarsumit68439-code അവലോകനത്തിനായി കാത്തിരിക്കുന്നു)** തീയതി:** 2026-06-20** റഫറൻസ്:** [#3932](https://github.com/kumarsumit68439-code/nexus-ai/issues/3932), PR #4381
 
 ## ചുരുക്കത്തിൽ
 

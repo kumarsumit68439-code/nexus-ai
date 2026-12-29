@@ -4,7 +4,7 @@
 
 ---
 
-> **நிலை:** ஏற்றுக்கொள்ளப்பட்டது ·** சூழல்:** [#5670](https://github.com/cheaper-inference/NexusAI/issues/5670), [#5603](https://github.com/cheaper-inference/NexusAI/issues/5603) ·** ஒப்பந்தம்:** `domain/routing/routerBackends.ts` ( [#5868](https://github.com/cheaper-inference/NexusAI/pull/5868) உடன் தட்டச்சு செய்யப்பட்ட பதிவேட்டில் — குறியீடு நிலங்கள்)
+> **நிலை:** ஏற்றுக்கொள்ளப்பட்டது ·** சூழல்:** [#5670](https://github.com/kumarsumit68439-code/nexus-ai/issues/5670), [#5603](https://github.com/kumarsumit68439-code/nexus-ai/issues/5603) ·** ஒப்பந்தம்:** `domain/routing/routerBackends.ts` ( [#5868](https://github.com/kumarsumit68439-code/nexus-ai/pull/5868) உடன் தட்டச்சு செய்யப்பட்ட பதிவேட்டில் — குறியீடு நிலங்கள்)
 
 இந்த ADR `ts` (சொந்தம்), `bifrost`, `cliproxy`, `9router` மற்றும் VibeProxy-இணக்கமான என்ஜின்கள் எவ்வாறு ஒன்றோடொன்று தொடர்பு கொள்கின்றன என்பதைக் குறிப்பிடுகிறது, எனவே பங்களிப்பாளர்கள் கட்டடக்கலை ரீதியாக வேறுபட்ட இரண்டு விஷயங்களை ஒன்றிணைப்பதை நிறுத்துகிறார்கள். அந்த மாதிரிக்கான உண்மையின் ஒற்றை ஆதாரமாக, திசைவி-பின்தளத்தில்-பதிவுப் பணியால் அறிமுகப்படுத்தப்பட்ட தட்டச்சு பதிவேட்டை இது ஆவணப்படுத்துகிறது.
 
@@ -32,7 +32,7 @@
 
 ## பதிவேட்டில் — உண்மையின் ஒற்றை ஆதாரம்
 
-`domain/routing/routerBackends.ts` ஒப்பந்தம் ( [#5868](https://github.com/cheaper-inference/NexusAI/pull/5868) உடன் குறியீடு நிலங்கள்) ஒவ்வொரு இயந்திரத்தையும் அதன் வாழ்க்கைச் சுழற்சி, திறன்கள், சேவை அடையாளம், இயல்புநிலை போர்ட், சுகாதார கட்டமைப்பு மற்றும் டெலிமெட்ரி ஆதரவு ஆகியவற்றுடன் ஒருமுறை அறிவிக்கிறது. ஒவ்வொரு பக்கவாட்டிலும் ஸ்பெஷல் கேசிங் செய்வதற்குப் பதிலாக `getRouterBackend(id)`, `listRouterBackends()`, மற்றும் `listRouterBackendsByCapability(cap)` வழியாக என்ஜின்களை நுகர்வோர் பார்க்கிறார்கள்.
+`domain/routing/routerBackends.ts` ஒப்பந்தம் ( [#5868](https://github.com/kumarsumit68439-code/nexus-ai/pull/5868) உடன் குறியீடு நிலங்கள்) ஒவ்வொரு இயந்திரத்தையும் அதன் வாழ்க்கைச் சுழற்சி, திறன்கள், சேவை அடையாளம், இயல்புநிலை போர்ட், சுகாதார கட்டமைப்பு மற்றும் டெலிமெட்ரி ஆதரவு ஆகியவற்றுடன் ஒருமுறை அறிவிக்கிறது. ஒவ்வொரு பக்கவாட்டிலும் ஸ்பெஷல் கேசிங் செய்வதற்குப் பதிலாக `getRouterBackend(id)`, `listRouterBackends()`, மற்றும் `listRouterBackendsByCapability(cap)` வழியாக என்ஜின்களை நுகர்வோர் பார்க்கிறார்கள்.
 
 | பின்தளம்    | வாழ்க்கைச் சுழற்சி | சேவை (அச்சு A) | ரிலே பின்தளம் (அச்சு B) | ஆரோக்கியம்    | இயல்புநிலை போர்ட் |
 | ----------- | ------------------ | -------------- | ----------------------- | ------------- | ----------------- |
@@ -42,7 +42,7 @@
 | `9router`   | `supervised`       | `9router`      | — (வழங்குபவர்)          | `/api/health` | 20130             |
 | `vibeproxy` | `external`         | —              | — (வழங்குபவர் அடாப்டர்) | `/v1/models`  | —                 |
 
-¹ `supervised` உட்பொதிக்கப்பட்ட சேவைக்கான Bifrost இன் பதவி உயர்வு ( `/api/services/bifrost/` இலிருந்துinstallable/startable ) [#5817](https://github.com/cheaper-inference/NexusAI/pull/5817) இல் கண்காணிக்கப்படுகிறது; அது ஒன்றிணைக்கும் வரை, Bifrost `external` -only ( `BIFROST_BASE_URL` வழியாக மட்டுமே அடையக்கூடியது).
+¹ `supervised` உட்பொதிக்கப்பட்ட சேவைக்கான Bifrost இன் பதவி உயர்வு ( `/api/services/bifrost/` இலிருந்துinstallable/startable ) [#5817](https://github.com/kumarsumit68439-code/nexus-ai/pull/5817) இல் கண்காணிக்கப்படுகிறது; அது ஒன்றிணைக்கும் வரை, Bifrost `external` -only ( `BIFROST_BASE_URL` வழியாக மட்டுமே அடையக்கூடியது).
 
 `capabilities` (`chat`, `responses`, `streaming`, `tools`, `vision`, `oauth-backed`, `dashboard-embed`, `model-sync`, `native-hot-path`) ஒரு ஐடி கிளைகளை கடின குறியிடுவதை விட ஒரு இயந்திரம் உண்மையில் என்ன செய்ய முடியும் என்பதன் மூலம் அழைப்பாளர்களை வடிகட்ட அனுமதிக்கவும்.
 
@@ -100,7 +100,7 @@
   - `ts` / பிந்தைய வீழ்ச்சி: சொந்த `open-sse` translator/executor பைப்லைன்.
 - **கூல்டவுன்:** `bifrostCooldown.ts` இல் per-`baseUrl` தோல்வி கூல்டவுன்.
 
-தேர்வு ஆகும்** இன்று ரிலே அளவில் எல்லாம் அல்லது எதுவும் இல்லை** — `release/v3.8.43` இல் ஒவ்வொரு வழங்குநரும் அல்லது ஒரு கோரிக்கைக்கான இயந்திர பரிமாற்றமும் இல்லை. சைட்கார் மேனிஃபெஸ்ட் வேலை ( [#5869](https://github.com/cheaper-inference/NexusAI/pull/5869) மெனிஃபெஸ்ட் + [#5870](https://github.com/cheaper-inference/NexusAI/pull/5870) `shouldTryBifrostForRequest`) மூலம் ஒரு கோரிக்கை வாயில் சேர்க்கப்படுகிறது, இது `auto` பிஃப்ரோஸ்ட் மூலம் மேனிஃபெஸ்ட்-தகுதியுள்ள வழங்குநர்களை மட்டுமே வழிநடத்த அனுமதிக்கிறது.
+தேர்வு ஆகும்** இன்று ரிலே அளவில் எல்லாம் அல்லது எதுவும் இல்லை** — `release/v3.8.43` இல் ஒவ்வொரு வழங்குநரும் அல்லது ஒரு கோரிக்கைக்கான இயந்திர பரிமாற்றமும் இல்லை. சைட்கார் மேனிஃபெஸ்ட் வேலை ( [#5869](https://github.com/kumarsumit68439-code/nexus-ai/pull/5869) மெனிஃபெஸ்ட் + [#5870](https://github.com/kumarsumit68439-code/nexus-ai/pull/5870) `shouldTryBifrostForRequest`) மூலம் ஒரு கோரிக்கை வாயில் சேர்க்கப்படுகிறது, இது `auto` பிஃப்ரோஸ்ட் மூலம் மேனிஃபெஸ்ட்-தகுதியுள்ள வழங்குநர்களை மட்டுமே வழிநடத்த அனுமதிக்கிறது.
 
 ## டாஷ்போர்டு ஒருங்கிணைப்பு
 

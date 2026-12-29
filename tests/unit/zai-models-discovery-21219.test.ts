@@ -110,7 +110,7 @@ test("provider models route imports the live z.ai catalog instead of the local f
 test("a partial live catalog keeps the omitted glm-4.7-flash available with its registry-declared format", async () => {
   // Snapshot returned by /api/paas/v4/models on 2026-11-25. The list omits
   // glm-4.7-flash although the provider serves it; #22258 (in the base since
-  // v3.8.56) routes the free Flash models through the standard Chat
+  // v1.0.0) routes the free Flash models through the standard Chat
   // Completions API with targetFormat "openai".
   const ids = [
     "glm-4.5",

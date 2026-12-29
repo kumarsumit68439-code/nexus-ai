@@ -194,7 +194,7 @@ Please submit an appeal to continue using this product.
 
 - `open-sse/executors/antigravity.ts` — `process.env.ANTIGRAVITY_CREDITS` ಓದುತ್ತದೆ
 - `src/lib/oauth/providers/antigravity.ts` — ರುಜುವಾತು ಕೊಳಾಯಿ
-- ಮೂಲ ಘಟನೆ ವರದಿ: ಚರ್ಚೆ [#1183](https://github.com/cheaper-inference/NexusAI/discussions/1183)
+- ಮೂಲ ಘಟನೆ ವರದಿ: ಚರ್ಚೆ [#1183](https://github.com/kumarsumit68439-code/nexus-ai/discussions/1183)
 
 ### `cli` ಪ್ರೊಫೈಲ್ಗಾಗಿ ಐಚ್ಛಿಕ Go TLS ಸೈಡ್ಕಾರ್
 

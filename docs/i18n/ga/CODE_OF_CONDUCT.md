@@ -42,8 +42,8 @@ Samplaí d'ionadaíocht ar ár bpobal áirítear úsáid seoladh ríomhphoist oi
 ## Forfheidhmiú
 
 Féadfar cásanna d’iompar maslach, ciapadh nó do-ghlactha ar shlí eile a thuairisciú do na ceannairí pobail atá freagrach as forghníomhú trí chomhairleoir slándála príobháidí a oscailt ag
-<https://github.com/cheaper-inference/NexusAI/security/advisories/new>
-nó trí ríomhphost a sheoladh chuig an cothaitheoir ag diegosouza.pw@outlook.com. Le haghaidh teagmhais atá íogair ó thaobh slándála de, féach [`SECURITY.md`](SECURITY.md). Déanfar gach gearán a athbhreithniú agus a imscrúdú go pras agus go cothrom.
+<https://github.com/kumarsumit68439-code/nexus-ai/security/advisories/new>
+nó trí ríomhphost a sheoladh chuig an cothaitheoir ag sumitjilowa34@gmail.com. Le haghaidh teagmhais atá íogair ó thaobh slándála de, féach [`SECURITY.md`](SECURITY.md). Déanfar gach gearán a athbhreithniú agus a imscrúdú go pras agus go cothrom.
 
 Tá sé de dhualgas ar gach ceannaire pobail meas a léiriú ar phríobháideachas agus ar shlándáil an tuairisceora ar aon eachtra.
 

@@ -8,13 +8,13 @@
 
 |                    |                                                                                                                          |
 | ------------------ | ------------------------------------------------------------------------------------------------------------------------ |
-| **התקן (קוד VS )** | [Marketplace → `diegosouzapw.omnicopilot`](https://marketplace.visualstudio.com/items?itemName=diegosouzapw.omnicopilot) |
-| **התקן (פתח VSX)** | [Open VSX](https://open-vsx.org/extension/diegosouzapw/omnicopilot) — דורש ספק מודל שפה תואם וצ'אט APIs                  |
+| **התקן (קוד VS )** | [Marketplace → `kumarsumit68439-code.omnicopilot`](https://marketplace.visualstudio.com/items?itemName=kumarsumit68439-code.omnicopilot) |
+| **התקן (פתח VSX)** | [Open VSX](https://open-vsx.org/extension/kumarsumit68439-code/omnicopilot) — דורש ספק מודל שפה תואם וצ'אט APIs                  |
 | **מקור / בעיות**   | [github.com/cheaper-inference/OmniCopilot](https://github.com/cheaper-inference/OmniCopilot) (MIT)                       |
 | **דורש**           | קוד VS 1.104 + (1.122 + כדי להשתמש בו ללא כניסה של GitHub או תוכנית Copilot )                                            |
 | **שחרור נוכחי**    | OmniCopilot v1.5.5 בשתי החנויות (פורסם ב-2026-12-13)                                                                     |
 
-אחסן את תמונת המצב** 2026-12-02 (13:25 UTC)** , מהדורה נוכחית:** 54,469 התקנות ב-Marketplace** ו** 23,856 הורדות VSX פתוחות** . אלו מדדי חנות שונים, לא ספירת משתמשים משולבת. מקורות: [Marketplace](https://marketplace.visualstudio.com/items?itemName=diegosouzapw.omnicopilot) ו- [Open VSX API](https://open-vsx.org/api/diegosouzapw/omnicopilot/latest).
+אחסן את תמונת המצב** 2026-12-02 (13:25 UTC)** , מהדורה נוכחית:** 54,469 התקנות ב-Marketplace** ו** 23,856 הורדות VSX פתוחות** . אלו מדדי חנות שונים, לא ספירת משתמשים משולבת. מקורות: [Marketplace](https://marketplace.visualstudio.com/items?itemName=kumarsumit68439-code.omnicopilot) ו- [Open VSX API](https://open-vsx.org/api/kumarsumit68439-code/omnicopilot/latest).
 
 זמינות VSX פתוחה אינה כשלעצמה מייצרת תאימות לכל עורך המשתמש ברישום זה. בדוק את הצ'אט של העורך ואת תמיכת API במודל השפה.
 
@@ -90,7 +90,7 @@ npm start
 | `npm install -g nexusai` | החבילה שפורסמה שולחת במקום זאת חבילת — בנויה מראש מהמקור                                                                    |
 | תמונת Docker               | `docker build --build-arg DASHBOARD_ALLOW_EMBED=vscode -t nexusai:embed .` — התמונה הבנויה מראש ב- Docker Hub אינה מופעלת |
 
-ללא מבנה התומך ב-Embed העמוד מסרב לבצע מסגרת, התוסף מזהה שמכותרות התגובה ונופל חזרה לדפדפן החיצוני — שום דבר לא נשבר, והוא אומר זאת פעם אחת. ראה [`ENVIRONMENT.md`](../reference/ENVIRONMENT.md) והנפקת [#10273](https://github.com/cheaper-inference/NexusAI/issues/10273).
+ללא מבנה התומך ב-Embed העמוד מסרב לבצע מסגרת, התוסף מזהה שמכותרות התגובה ונופל חזרה לדפדפן החיצוני — שום דבר לא נשבר, והוא אומר זאת פעם אחת. ראה [`ENVIRONMENT.md`](../reference/ENVIRONMENT.md) והנפקת [#10273](https://github.com/kumarsumit68439-code/nexus-ai/issues/10273).
 
 ---
 

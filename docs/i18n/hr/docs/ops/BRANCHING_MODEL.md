@@ -48,7 +48,7 @@ Kada se izdanje usklađuje, otvara se problem markera s oznakom `release-freeze`
 Provjerite postoji li otvoreno zamrzavanje prije nego što pretpostavite da se grana koju želite može spojiti:
 
 ```bash
-gh issue list --repo cheaper-inference/NexusAI --label release-freeze --state open
+gh issue list --repo kumarsumit68439-code/nexus-ai --label release-freeze --state open
 ```
 
 Mehanika spajanja (vlasnička oznaka `queue` → Mergify) dokumentirana je u [MERGE_TRAIN.md](./MERGE_TRAIN.md).

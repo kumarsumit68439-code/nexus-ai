@@ -168,8 +168,8 @@ Pastikan `copilot-m365-web` didayakan dalam** Pembekal → papan pemuka** . Pemb
 
 ## Rujukan
 
-- Isu: [#12779](https://github.com/cheaper-inference/NexusAI/issues/12779)
-- Perbincangan: [#12756](https://github.com/cheaper-inference/NexusAI/discussions/12756)
+- Isu: [#12779](https://github.com/kumarsumit68439-code/nexus-ai/issues/12779)
+- Perbincangan: [#12756](https://github.com/kumarsumit68439-code/nexus-ai/discussions/12756)
 - Sumber: `src/shared/constants/providers/web-cookie.ts` (definisi pembekal)
 - HAR import: `src/shared/utils/m365HarImport.ts`
 - Medan kelayakan: `src/shared/providers/webSessionCredentials.ts`

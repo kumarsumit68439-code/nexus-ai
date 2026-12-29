@@ -63,7 +63,7 @@ worker nahlási úlohu ako zrušenú a listener sa sám vráti online.
 Predvolený režim runnera `KillMode=process` ponechá procesy `Runner.Worker → npm → next-build`
 spustené aj po zastavení alebo reštartovaní jednotky — osirelé zostavenie naďalej spotrebúva RAM a
 CPU bez pripojenej úlohy. Každá jednotka NexusAI obsahuje doplnkovú konfiguráciu
-(`/etc/systemd/system/actions.runner.diegosouzapw-NexusAI.<name>.service.d/10-killmode.conf`)
+(`/etc/systemd/system/actions.runner.kumarsumit68439-code-NexusAI.<name>.service.d/10-killmode.conf`)
 s nastavením `KillMode=mixed`: najprv odošle SIGTERM listeneru a pri
 `TimeoutStop` odošle SIGKILL celej cgroup. Nastavenie sa prejaví pri nasledujúcom reštarte jednotky — reštartujte **vždy iba jeden runner,
 a len keď je nečinný**, pričom kontrola nečinnosti a reštart musia byť v tom istom príkaze.

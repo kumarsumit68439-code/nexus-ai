@@ -64,8 +64,8 @@ renginyje.
 ## Vykdymas
 
 Apie piktnaudžiavimo, priekabiavimo ar kitokio nepriimtino elgesio atvejus galima pranešti bendruomenės vadovams, atsakingiems už vykdymą, atidarius privatų saugumo patarimą adresu
-<https://github.com/cheaper-inference/NexusAI/security/advisories/new>
-arba el. paštu prižiūrėtojui adresu diegosouza.pw@outlook.com. Apie su saugumu susijusius incidentus žr. [`SECURITY.md`](SECURITY.md). Visi skundai bus peržiūrėti ir išnagrinėti greitai ir sąžiningai.
+<https://github.com/kumarsumit68439-code/nexus-ai/security/advisories/new>
+arba el. paštu prižiūrėtojui adresu sumitjilowa34@gmail.com. Apie su saugumu susijusius incidentus žr. [`SECURITY.md`](SECURITY.md). Visi skundai bus peržiūrėti ir išnagrinėti greitai ir sąžiningai.
 
 Visi bendruomenės vadovai privalo gerbti bet kokio incidento pranešėjo privatumą ir saugumą.
 

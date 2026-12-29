@@ -276,7 +276,7 @@ Dette sker én gang ved første opstart efter opgradering. Brug `migrateLegacyPr
 
 ## 1proxy gratis proxy markedsplads
 
-> 🆕** Bidraget af [@oyi77](https://github.com/oyi77)** — PR [#1847](https://github.com/cheaper-inference/NexusAI/pull/1847) (udgave [#1788](https://github.com/cheaper-inference/NexusAI/issues/1788) )
+> 🆕** Bidraget af [@oyi77](https://github.com/oyi77)** — PR [#1847](https://github.com/kumarsumit68439-code/nexus-ai/pull/1847) (udgave [#1788](https://github.com/kumarsumit68439-code/nexus-ai/issues/1788) )
 
 NexusAI integreres med** [1 proxy](https://1proxy-api.aitradepulse.com)** fællesskabsplatform at give adgang til** hundredvis af gratis, validerede fuldmagter** fra hele verden. Dette er perfekt til brugere, der ikke har deres egen proxy-infrastruktur.
 

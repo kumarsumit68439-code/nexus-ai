@@ -6,7 +6,7 @@ import { scorePool } from "@nexusai/open-sse/services/autoCombo/scoring.ts";
 
 import { assertProviderIdInvariance, makeMatchedCandidates } from "./_invariance.ts";
 
-const sponsor = "cheaperinference";
+const sponsor = "kumarsumit68439-code";
 const candidates = makeMatchedCandidates(sponsor);
 
 test("the real Auto-Combo scorer passes the provider ID invariance guard", () => {
@@ -26,7 +26,7 @@ test("the invariance guard catches a Cheaper Inference score bonus", () => {
         candidates,
         sponsor
       ),
-    { name: "AssertionError", message: /Score changed.*cheaperinference/ }
+    { name: "AssertionError", message: /Score changed.*kumarsumit68439-code/ }
   );
 });
 
@@ -42,6 +42,6 @@ test("the invariance guard catches a Cheaper Inference tiebreaker with identical
         candidates,
         sponsor
       ),
-    { name: "AssertionError", message: /Rank order changed.*cheaperinference/ }
+    { name: "AssertionError", message: /Rank order changed.*kumarsumit68439-code/ }
   );
 });

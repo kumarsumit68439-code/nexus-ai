@@ -133,7 +133,7 @@ Pri nepretočni zahtevi je, kaj se zgodi po tem, ko model pokliče vstavljeno sp
 - **Označi izklopljeno (privzeto).** NexusAI zažene veščino in odgovoru doda rezultat, kot je opisano v [Prestrezanje klica orodja](#tool-call-interception), vendar modela ne pokliče znova, zato model nikoli ne vidi rezultata. Pri dokončanju klepeta se odgovor še vedno konča s klicem orodja modela (`finish_reason: "tool_calls"`) in prenaša izhod v `tool_results`. Za nadaljevanje mora stranka sama poslati rezultat nazaj.
 - **Označi.** Za zaključke klepeta (`/v1/chat/completions`) in sporočila Anthropic (`/v1/messages`) NexusAI pošlje rezultate spretnosti nazaj modelu in vrne naslednji odgovor modela (`src/lib/skills/serverOwnedToolLoop.ts`). Opravi največ 3 nadaljnje klice (`MAX_FOLLOW_UPS`) v 120-sekundnem proračunu (`LOOP_BUDGET_MS`). Zanka se zgodaj ustavi in odziv nosi do sedaj zbrane rezultate spretnosti, ko model pokliče tudi orodje, ki ga je prijavil odjemalec, ko rezultat orodja doseže svojo omejitev velikosti ali ko se izteče število nadaljnjih dejanj ali časovni proračun.
 
-Zanka teče samo za ta dva APIs. Nikoli se ne izvaja za zahteve za pretakanje ali za odzive API (`/v1/responses`), ne glede na to, kar piše zastavica (`open-sse/handlers/chatCore/serverOwnedToolLoopGate.ts`). Njegovo izvajanje pri zahtevah za pretakanje se spremlja v [#22478](https://github.com/cheaper-inference/NexusAI/issues/22478).
+Zanka teče samo za ta dva APIs. Nikoli se ne izvaja za zahteve za pretakanje ali za odzive API (`/v1/responses`), ne glede na to, kar piše zastavica (`open-sse/handlers/chatCore/serverOwnedToolLoopGate.ts`). Njegovo izvajanje pri zahtevah za pretakanje se spremlja v [#22478](https://github.com/kumarsumit68439-code/nexus-ai/issues/22478).
 
 ---
 

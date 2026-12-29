@@ -20,8 +20,8 @@ const { calculateCostDetailed } = await import("../../src/lib/usage/costCalculat
 const { handleChatCore } = await import("../../open-sse/handlers/chatCore.ts");
 
 const MODEL = "claude-haiku-4.5";
-const PROVIDER = "cheaperinference";
-const UPSTREAM_URL = "https://api.cheaperinference.com/v1/messages";
+const PROVIDER = "kumarsumit68439-code";
+const UPSTREAM_URL = "https://api.kumarsumit68439-code.com/v1/messages";
 
 type UpstreamUsage = { input_tokens?: number; output_tokens?: number };
 

@@ -226,7 +226,7 @@ Avast и AVG используют эвристику, которая помеч�
      [System.IO.File]::ReadAllBytes("$PWD\NexusAI.Setup.<version>.exe"))
    [Convert]::ToBase64String($b)
    ```
-   Вывод должен соответствовать `latest.yml` → `sha512`. Если это не так, удалите файл и загрузите заново только со [страницы выпусков GitHub](https://github.com/cheaper-inference/NexusAI/releases).
+   Вывод должен соответствовать `latest.yml` → `sha512`. Если это не так, удалите файл и загрузите заново только со [страницы выпусков GitHub](https://github.com/kumarsumit68439-code/nexus-ai/releases).
 2. **Восстановить + исключить** — восстановит откатированные элементы из карантина и добавит исключение для `%LOCALAPPDATA%\Programs\NexusAI` (Kaspersky → Settings → Threats and Exclusions), затем переустановит.
 3. **Сообщить о ложном срабатывании** — <https://opentip.kaspersky.com/>. Отчеты FP, отправляемые пользователями, действительно ускоряют процесс внесения в белый список.
 
@@ -410,7 +410,7 @@ NexusAI автоматически обновляет токены. Если п�
 2. **Постоянное исправление:** Выполните явную привязку к IPv4, используя `-p 127.0.0.1:20128:20128` в команде `docker run`:
    ```bash
    docker run -d --name nexusai --restart unless-stopped --stop-timeout 40 \
-     -p 127.0.0.1:20128:20128 -v nexusai-data:/app/data cheaperinference/nexusai:latest
+     -p 127.0.0.1:20128:20128 -v nexusai-data:/app/data kumarsumit68439-code/nexusai:latest
    ```
    Это принудительно устанавливает привязку к IPv4, а также предотвращает доступ к прокси через все интерфейсы хоста.
 
@@ -825,7 +825,7 @@ nexusai serve --ready-timeout 180000
 
 ## Все еще застрял?
 
-- **Проблемы GitHub** : [github.com/cheaper-inference/NexusAI/issues](https://github.com/cheaper-inference/NexusAI/issues)
+- **Проблемы GitHub** : [github.com/kumarsumit68439-code/nexus-ai/issues](https://github.com/kumarsumit68439-code/nexus-ai/issues)
 - **Архитектура** : Внутреннюю информацию см. в [`docs/architecture/ARCHITECTURE.md`](../architecture/ARCHITECTURE.md)
 - **Ссылка API** : См. [`docs/reference/API_REFERENCE.md`](../reference/API_REFERENCE.md) для всех конечных точек.
 - **Панель управления здоровьем** : Проверять** Панель управления → Health** для статуса системы в реальном времени

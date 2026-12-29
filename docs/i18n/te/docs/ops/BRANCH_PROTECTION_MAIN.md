@@ -7,7 +7,7 @@
 యజమాని చర్య. సెట్టింగ్ల → బ్రాంచ్ల ద్వారా దరఖాస్తు చేయండి → నియమాన్ని జోడించండి, లేదా:
 
 ```bash
-gh api -X PUT repos/cheaper-inference/NexusAI/branches/main/protection \
+gh api -X PUT repos/kumarsumit68439-code/nexus-ai/branches/main/protection \
   --input - <<'JSON'
 { "required_status_checks": { "strict": true, "contexts": ["Quality Ratchet", "Quality Gates (Extended)", "Fast Quality Gates"] },
   "enforce_admins": false,

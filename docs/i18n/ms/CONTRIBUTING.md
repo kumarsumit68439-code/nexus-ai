@@ -22,7 +22,7 @@ Thank you for your interest in contributing! This guide covers everything you ne
 ### Klon & Pasang
 
 ```bash
-git clone https://github.com/cheaper-inference/NexusAI.git
+git clone https://github.com/kumarsumit68439-code/nexus-ai.git
 cd NexusAI
 npm ci --ignore-scripts
 npm run setup:dev
@@ -407,7 +407,7 @@ Tulis ujian unit dalam `tests/unit/` yang sekurang-kurangnya merangkumi:
 
 6. Buka PR dan tambah `Closes #<issue>` pada keterangannya.
 
-[Laporkan perubahan kepada pelan percuma](https://github.com/cheaper-inference/NexusAI/issues/new?template=free_tier_change.yml). Apabila penulisan isu didayakan, pengesan harian membuka isu `catalog-drift` yang boleh diambil oleh sesiapa sahaja.
+[Laporkan perubahan kepada pelan percuma](https://github.com/kumarsumit68439-code/nexus-ai/issues/new?template=free_tier_change.yml). Apabila penulisan isu didayakan, pengesan harian membuka isu `catalog-drift` yang boleh diambil oleh sesiapa sahaja.
 
 ---
 
@@ -445,4 +445,4 @@ Kemudian gunakan kemahiran `/deploy-vps-*-cc` yang menyegerakkan `dist/` melalui
 - **API Rujukan** : Lihat [`docs/reference/API_REFERENCE.md`](docs/reference/API_REFERENCE.md)
 - **Dokumen keselamatan** : [`docs/security/CLI_TOKEN.md`](docs/security/CLI_TOKEN.md), [`docs/security/ROUTE_GUARD_TIERS.md`](docs/security/ROUTE_GUARD_TIERS.md), [`docs/security/ERROR_SANITIZATION.md`](docs/security/ERROR_SANITIZATION.md), [`docs/security/PUBLIC_CREDS.md`](docs/security/PUBLIC_CREDS.md)
 - **Ops docs** : [`docs/ops/SQLITE_RUNTIME.md`](docs/ops/SQLITE_RUNTIME.md)
-- **Isu** : [github.com/cheaper-inference/NexusAI/issues](https://github.com/cheaper-inference/NexusAI/issues)
+- **Isu** : [github.com/kumarsumit68439-code/nexus-ai/issues](https://github.com/kumarsumit68439-code/nexus-ai/issues)

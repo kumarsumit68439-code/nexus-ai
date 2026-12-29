@@ -38,7 +38,7 @@ npm run test:e2e           # 선택 사항이지만 권장
 
 `npm-publish.yml` 다음을 통해 게시합니다.** npm 신뢰할 수 있는 게시(OIDC)** 기본적으로 `stage-npm` 작업(github 호스팅)은 GitHub 의 id-token을 해당 실행에 대한 단기 npm 자격 증명으로 교환합니다. — 저장소 비밀에 장기 npm 토큰이 없고 2FA 프롬프트가 없으며 출처가 첨부되어 있습니다. 이는 이제 2FA를 건너뛰는 토큰이 폐기됨에 따라 npm 제재를 우회하는 것입니다. 이는 WS1.3 보장을 유지하면서 프로젝트가 최대 v3.8.48까지 가졌던 완전 자동 흐름을 복원합니다(유출된 토큰은 — 토큰 없이 단독으로 게시할 수 없습니다).
 
-**일회성 설정(소유자):** npmjs.com → 패키지 `nexusai` → 설정 → _Trusted Publisher_ → GitHub: 소유자 `diegosouzapw`, repo `NexusAI`, 워크플로 `npm-publish.yml` (환경: 없음). 그것이 존재할 때까지 자동 단계는 `ENEEDAUTH` 로 실패합니다: `publish_mode=staged` (아래) 또는 `direct` 로 다시 디스패치합니다.
+**일회성 설정(소유자):** npmjs.com → 패키지 `nexusai` → 설정 → _Trusted Publisher_ → GitHub: 소유자 `kumarsumit68439-code`, repo `NexusAI`, 워크플로 `npm-publish.yml` (환경: 없음). 그것이 존재할 때까지 자동 단계는 `ENEEDAUTH` 로 실패합니다: `publish_mode=staged` (아래) 또는 `direct` 로 다시 디스패치합니다.
 
 `dry_run=true` 로 후보 참조에 `npm-publish.yml` 전달하여 해당 tarball의 유효성을 검사하고 게시하지 않고 매트릭스를 설치합니다. 실행 요약은 SHA-256 를 기록합니다.
 
@@ -61,9 +61,9 @@ npm-publish 워크플로는 더 이상 직접 게시하지 않습니다. 압축�
 
 **Docker Hub `latest` (모든 안정적인 SemVer 게시에 필요함):** `docker-publish` 작업 흐름은 태그를 지정해야 합니다.** 둘 다** `X.Y.Z` 그리고 `should-promote-latest.sh` 동의하면 이것이 가장 안정적인 SemVer 이며 `:latest` 는** 동일한 다이제스트** . 작업 후: Hub `latest` 다이제스트는 새로운 SemVer 다이제스트와 동일하며 `last_updated` 이동되었습니다. 릴리스 노트에서 git에만 존재하는 수정 사항에 대해 설명하는 동안 `:latest` 이전 빌드에 두지 마십시오. Compose 빠른 시작에서는 `:latest` 사용합니다. GitOps `X.Y.Z` 계속 고정해야 합니다. [Docker 릴리스 채널](../guides/DOCKER_GUIDE.md#release-channels) 및 #10317 를 참조하세요.
 
-**Docker 허브 조직 저장소(`cheaperinference/nexusai`):** Docker Hub는 네임스페이스 간에 저장소를 이동할 수 없으므로 `diegosouzapw/nexusai` 풀 기록과 모든 릴리스를 유지하며 `docker-publish` 의 `mirror-org-dockerhub` 작업은 릴리스된 각 버전(및 승격된 경우 `:latest` )을 `ghcr.io/cheaper-inference/nexusai` 에서 조직 저장소로 복사합니다. `DOCKERHUB_ORG_USERNAME` / `DOCKERHUB_ORG_TOKEN` 비밀이 필요합니다. 그것들이 없으면 작업은 "Docker Hub org 미러 건너뛰기" 경고와 함께 녹색으로 유지되고 다른 레지스트리는 정상적으로 게시됩니다. 나중에 릴리스된 버전을 게시하려면 다음을 실행하세요.** 조치 → Docker 이미지를 Docker Hub 조직으로 미러링 → 워크플로우 실행** `version=X.Y.Z` 사용(그리고 가장 안정적인 버전의 경우 `promote_latest` ): 재구축 없이 기존 이미지를 복사합니다. 해당 저장소의 Docker Hub 개요는 수동으로 설정됩니다. 이를 편집하는 API 는 조직 액세스 토큰을 거부합니다. 게시 워크플로가 `diegosouzapw/nexusai` 로 전송하는 것과 동일한 파일인 `deploy/dockerhub/README.md` 의 내용을 붙여넣습니다.
+**Docker 허브 조직 저장소(`kumarsumit68439-code/nexusai`):** Docker Hub는 네임스페이스 간에 저장소를 이동할 수 없으므로 `kumarsumit68439-code/nexusai` 풀 기록과 모든 릴리스를 유지하며 `docker-publish` 의 `mirror-org-dockerhub` 작업은 릴리스된 각 버전(및 승격된 경우 `:latest` )을 `ghcr.io/cheaper-inference/nexusai` 에서 조직 저장소로 복사합니다. `DOCKERHUB_ORG_USERNAME` / `DOCKERHUB_ORG_TOKEN` 비밀이 필요합니다. 그것들이 없으면 작업은 "Docker Hub org 미러 건너뛰기" 경고와 함께 녹색으로 유지되고 다른 레지스트리는 정상적으로 게시됩니다. 나중에 릴리스된 버전을 게시하려면 다음을 실행하세요.** 조치 → Docker 이미지를 Docker Hub 조직으로 미러링 → 워크플로우 실행** `version=X.Y.Z` 사용(그리고 가장 안정적인 버전의 경우 `promote_latest` ): 재구축 없이 기존 이미지를 복사합니다. 해당 저장소의 Docker Hub 개요는 수동으로 설정됩니다. 이를 편집하는 API 는 조직 액세스 토큰을 거부합니다. 게시 워크플로가 `kumarsumit68439-code/nexusai` 로 전송하는 것과 동일한 파일인 `deploy/dockerhub/README.md` 의 내용을 붙여넣습니다.
 
-또한 동일한 워크플로는 2027년 6월 30일까지 모든 릴리스를 레거시 GHCR 패키지 `ghcr.io/diegosouzapw/nexusai` 에 복사하므로 고정된 설치는 계속 업데이트됩니다. 해당 인덱스에는 " `ghcr.io/cheaper-inference/nexusai` 로 이동됨" 설명이 포함되어 있습니다. `GHCR_LEGACY_TOKEN` 비밀( `write:packages` 가 포함된 `diegosouzapw` 의 고전적인 개인 액세스 토큰)이 필요합니다. 이것이 없으면 해당 작업은 "레거시 GHCR 미러 건너뛰기" 경고와 함께 건너뜁니다.
+또한 동일한 워크플로는 2027년 6월 30일까지 모든 릴리스를 레거시 GHCR 패키지 `ghcr.io/kumarsumit68439-code/nexusai` 에 복사하므로 고정된 설치는 계속 업데이트됩니다. 해당 인덱스에는 " `ghcr.io/cheaper-inference/nexusai` 로 이동됨" 설명이 포함되어 있습니다. `GHCR_LEGACY_TOKEN` 비밀( `write:packages` 가 포함된 `kumarsumit68439-code` 의 고전적인 개인 액세스 토큰)이 필요합니다. 이것이 없으면 해당 작업은 "레거시 GHCR 미러 건너뛰기" 경고와 함께 건너뜁니다.
 
 ### 동결된 릴리스의 후보 이미지
 
@@ -73,7 +73,7 @@ npm-publish 워크플로는 더 이상 직접 게시하지 않습니다. 압축�
 
 워크플로우가 기본 브랜치에 도달하면 [DigitalOcean Marketplace 이미지 워크플로우는](../../.github/workflows/digitalocean-marketplace.yml) 성공적인 결과를 따를 수 있습니다.** Docker 허브에 게시** 안정적인 태그를 위해 실행하세요. 저장소 변수 `DO_MARKETPLACE_AUTO` 설정되지 않거나 `off` 때만 수동 디스패치로 기본 설정됩니다. 스냅샷에는 `build` 사용하고 검토를 위해 테스트된 스냅샷을 보내려면 HTTPS 스모크 테스트나 `submit` 사용하세요. 자동 실행은 기존 스냅샷이 있는 버전을 건너뜁니다.
 
-다시 빌드할 릴리스 버전을 수동으로 디스패치합니다. 기본 `submit=false` 빌드 및 연기 테스트; `submit=true` 도 제출합니다. 두 트리거 모두 릴리스 태그와 `cheaperinference/nexusai:latest` 에 대해 일치하는 다이제스트가 필요합니다. 자격 증명 및 목록 확인은 [이미지 키트를](../../deploy/digitalocean/README.md) 참조하세요.
+다시 빌드할 릴리스 버전을 수동으로 디스패치합니다. 기본 `submit=false` 빌드 및 연기 테스트; `submit=true` 도 제출합니다. 두 트리거 모두 릴리스 태그와 `kumarsumit68439-code/nexusai:latest` 에 대해 일치하는 다이제스트가 필요합니다. 자격 증명 및 목록 확인은 [이미지 키트를](../../deploy/digitalocean/README.md) 참조하세요.
 
 ## Hotfix 빠른 경로 (레이블 `hotfix`)
 
@@ -413,19 +413,19 @@ npm run release:dry-run-lts-cut -- --from <3.9.0-tip> # 소스 커밋 고정
 
 ```bash
 # 1. 리허설 매개변수를 사용하여 현재 끝점에서 드라이 런
-npm run release:dry-run-lts-cut -- --target-version 3.8.58 --previous-tag v3.8.57 \
+npm run release:dry-run-lts-cut -- --target-version 3.8.58 --previous-tag v1.0.0 \
   --advisory freeze,base-green
 
 # 2. FORK 원격 저장소를 대상으로 실행 (origin 또는 URL이 정식 저장소인 모든 원격 저장소는
 #    거부됨; 각 단계에서 터미널을 통해 확인을 요청함)
 git remote add rehearsal https://github.com/<you>/NexusAI.git
 node scripts/release/dry-run-lts-cut.mjs --execute --remote rehearsal \
-  --target-version 3.8.58 --previous-tag v3.8.57 --advisory freeze,base-green
+  --target-version 3.8.58 --previous-tag v1.0.0 --advisory freeze,base-green
 
 # 3. 포크에서 dormant workflow를 실행 (드라이 런에서 정식 저장소 고정이 보고된 경우
 #    workflow_dispatch 사용), 그런 다음 롤백
 node scripts/release/dry-run-lts-cut.mjs --execute --rollback --remote rehearsal \
-  --target-version 3.8.58 --previous-tag v3.8.57 --advisory freeze,base-green
+  --target-version 3.8.58 --previous-tag v1.0.0 --advisory freeze,base-green
 ```
 
 develop 증가 커밋은 git plumbing을 사용하여 생성되며(working tree에는 아무런 변경도
@@ -446,7 +446,7 @@ CHANGELOG 섹션과 해당 i18n 미러는 이후 `develop`에서 첫 번째 PR�
 gh workflow run preview-artifact.yml -f pr_number=<N>   # 또는 preview-artifact 레이블 추가
 gh run download <run-id> --name preview-artifact-pr<N>-<sha7> --dir preview
 cd preview && sha256sum -c SHA256SUMS
-gh attestation verify nexusai-*.tgz --repo cheaper-inference/NexusAI
+gh attestation verify nexusai-*.tgz --repo kumarsumit68439-code/nexus-ai
 npm install -g ./nexusai-*.tgz                          # 미리 보기 설치
 ```
 

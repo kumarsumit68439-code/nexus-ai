@@ -60,7 +60,7 @@ export function buildWikipediaSearchRequest(
       headers: {
         Accept: "application/json",
         // https://foundation.wikimedia.org/wiki/Policy:Wikimedia_Foundation_User-Agent_Policy
-        "User-Agent": `NexusAI/${pkg.version} (https://github.com/cheaper-inference/NexusAI)`,
+        "User-Agent": `NexusAI/${pkg.version} (https://github.com/kumarsumit68439-code/nexus-ai)`,
       },
     },
   };

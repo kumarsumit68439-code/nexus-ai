@@ -172,14 +172,14 @@ Konfigureeritud eelistused kasutavad kontoteadlikku automaatset teed: sidumata k
 
 Kombinatsioon, mille `name` on identne palja mudeli ID-ga (nt kombinatsioon nimega
 `gpt-5.5`), on **tahtlikult toetatud muster**, mitte viga: see on mehhanism mudeli-ID-põhiseks teenusepakkuja varuvalikuks, mida on kirjeldatud
-[#6940](https://github.com/cheaper-inference/NexusAI/issues/6940). Kuna kombinatsiooni
+[#6940](https://github.com/kumarsumit68439-code/nexus-ai/issues/6940). Kuna kombinatsiooni
 lahendus kontrollitakse enne palja mudeli-ID lahendust
 (`getComboForModel()` failis `src/sse/services/model.ts`), suunatakse palja ID-ga
 `gpt-5.5` päring kombinatsiooni sihtmärkide kaudu (nt
 `acme-responses/gpt-5.5`, `backup-responses/gpt-5.5`), mitte otse
 ühe teenusepakkujani — see taaskasutab kombinatsioon-enne-ümberkirjutamist
 prioriteeti, mis loodi
-[#3227/#3233](https://github.com/cheaper-inference/NexusAI/issues/3227) jaoks, ning selle regressioonitestid on
+[#3227/#3233](https://github.com/kumarsumit68439-code/nexus-ai/issues/3227) jaoks, ning selle regressioonitestid on
 `tests/unit/responses-combo-resolution-3227.test.ts` ja
 `tests/unit/combo-name-codex-responses-rewrite.test.ts`.
 
@@ -213,7 +213,7 @@ Kaks levinud komistuskivi:
 - **`auto` ei kasuta teie combosi.** `auto`/`auto/*` koostab oma nullkonfiguratsiooniga kandidaatide kogumi ja pöördub püsivate combode poole ainult siis, kui combo nimi on sõna-sõnalt `auto` (ei ole soovitatav). Combo kaudu suunamiseks saatke selle täpne nimi — mitte `auto`.
 - **`openrouter/auto` on päris tasuline OpenRouteri toode** („Auto Best Available”), mitte NexusAI'i alias. See on OpenRouteri registri ainus staatiline mudelikirje (`open-sse/config/providers/registry/openrouter/index.ts`) ja selle eest esitatakse eraldi arve. Kasutage Seaded → Marsruutimine → Tasuliste mudelite peitmine, et see `auto` kogumitest välja jätta.
 
-Algse segaduse kohta, mida see dokument kirjeldab, vaadake [#7992](https://github.com/cheaper-inference/NexusAI/issues/7992) ja [#7111](https://github.com/cheaper-inference/NexusAI/issues/7111).
+Algse segaduse kohta, mida see dokument kirjeldab, vaadake [#7992](https://github.com/kumarsumit68439-code/nexus-ai/issues/7992) ja [#7111](https://github.com/kumarsumit68439-code/nexus-ai/issues/7111).
 
 <a id="how-it-works-persisted-auto-combos"></a>
 

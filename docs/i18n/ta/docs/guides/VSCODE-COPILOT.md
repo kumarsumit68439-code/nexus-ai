@@ -8,13 +8,13 @@
 
 |                          |                                                                                                                                 |
 | ------------------------ | ------------------------------------------------------------------------------------------------------------------------------- |
-| **நிறுவு (VS குறியீடு)** | [சந்தை → `diegosouzapw.omnicopilot`](https://marketplace.visualstudio.com/items?itemName=diegosouzapw.omnicopilot)              |
-| **நிறுவு ( VSX ஐ திற)**  | [திறந்த VSX](https://open-vsx.org/extension/diegosouzapw/omnicopilot) — இணக்கமான மொழி மாதிரி வழங்குநர் மற்றும் அரட்டை APIs தேவை |
+| **நிறுவு (VS குறியீடு)** | [சந்தை → `kumarsumit68439-code.omnicopilot`](https://marketplace.visualstudio.com/items?itemName=kumarsumit68439-code.omnicopilot)              |
+| **நிறுவு ( VSX ஐ திற)**  | [திறந்த VSX](https://open-vsx.org/extension/kumarsumit68439-code/omnicopilot) — இணக்கமான மொழி மாதிரி வழங்குநர் மற்றும் அரட்டை APIs தேவை |
 | **ஆதாரம் / சிக்கல்கள்**  | [github.com/cheaper-inference/OmniCopilot](https://github.com/cheaper-inference/OmniCopilot) (MIT)                              |
 | **தேவை**                 | VS குறியீடு 1.104 + ( GitHub உள்நுழைவு அல்லது Copilot திட்டம் இல்லாமல் இதைப் பயன்படுத்த 1.122 + )                               |
 | **தற்போதைய வெளியீடு**    | இரண்டு கடைகளிலும்OmniCopilot v1.5.5 (2026-12-13 இல் வெளியிடப்பட்டது)                                                            |
 
-ஸ்னாப்ஷாட்டை இயக்கவும்** 2026-12-02 (13:25 UTC)** , தற்போதைய வெளியீடு:** 54,469 சந்தை நிறுவல்கள்** மற்றும்** 23,856 திறந்த VSX பதிவிறக்கங்கள்** . இவை வெவ்வேறு கடை அளவீடுகள், ஒருங்கிணைந்த பயனர் எண்ணிக்கை அல்ல. ஆதாரங்கள்: [சந்தை](https://marketplace.visualstudio.com/items?itemName=diegosouzapw.omnicopilot) மற்றும் [திறந்த VSX API](https://open-vsx.org/api/diegosouzapw/omnicopilot/latest).
+ஸ்னாப்ஷாட்டை இயக்கவும்** 2026-12-02 (13:25 UTC)** , தற்போதைய வெளியீடு:** 54,469 சந்தை நிறுவல்கள்** மற்றும்** 23,856 திறந்த VSX பதிவிறக்கங்கள்** . இவை வெவ்வேறு கடை அளவீடுகள், ஒருங்கிணைந்த பயனர் எண்ணிக்கை அல்ல. ஆதாரங்கள்: [சந்தை](https://marketplace.visualstudio.com/items?itemName=kumarsumit68439-code.omnicopilot) மற்றும் [திறந்த VSX API](https://open-vsx.org/api/kumarsumit68439-code/omnicopilot/latest).
 
 திறந்த VSX கிடைப்பது, அந்த பதிவேட்டைப் பயன்படுத்தும் ஒவ்வொரு எடிட்டருடனும் பொருந்தக்கூடிய தன்மையை ஏற்படுத்தாது. எடிட்டரின் அரட்டை மற்றும் மொழி மாதிரி API ஆதரவைச் சரிபார்க்கவும்.
 
@@ -90,7 +90,7 @@ npm start
 | `npm install -g nexusai`   | வெளியிடப்பட்ட தொகுப்பு, அதற்குப் பதிலாக மூலத்திலிருந்து ஒரு முன் கட்டப்பட்ட மூட்டை — உருவாக்கத்தை அனுப்புகிறது                               |
 | Docker படம்                  | `docker build --build-arg DASHBOARD_ALLOW_EMBED=vscode -t nexusai:embed .` — Docker Hub இல் உள்ள முன் கட்டப்பட்ட படம் உட்பொதிக்கப்படவில்லை |
 
-உட்பொதிக்கப்பட்ட-செயல்படுத்தப்பட்ட உருவாக்கம் இல்லாமல், பக்கத்தை சட்டமாக்க மறுக்கிறது, நீட்டிப்பு மறுமொழி தலைப்புகளில் இருந்து வெளிப்புற உலாவி — க்கு திரும்புவதைக் கண்டறிந்து, எதுவும் உடைக்கப்படாது, அது ஒருமுறை கூறுகிறது. [`ENVIRONMENT.md`](../reference/ENVIRONMENT.md) மற்றும் வெளியீடு [#10273](https://github.com/cheaper-inference/NexusAI/issues/10273) ஐப் பார்க்கவும்.
+உட்பொதிக்கப்பட்ட-செயல்படுத்தப்பட்ட உருவாக்கம் இல்லாமல், பக்கத்தை சட்டமாக்க மறுக்கிறது, நீட்டிப்பு மறுமொழி தலைப்புகளில் இருந்து வெளிப்புற உலாவி — க்கு திரும்புவதைக் கண்டறிந்து, எதுவும் உடைக்கப்படாது, அது ஒருமுறை கூறுகிறது. [`ENVIRONMENT.md`](../reference/ENVIRONMENT.md) மற்றும் வெளியீடு [#10273](https://github.com/kumarsumit68439-code/nexus-ai/issues/10273) ஐப் பார்க்கவும்.
 
 ---
 

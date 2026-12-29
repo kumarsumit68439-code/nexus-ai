@@ -17,7 +17,7 @@
 - କ** କାନୋନିକାଲ୍ ID** (`omni-auth`, `cli-serve`, ଇତ୍ୟାଦି)
 - କ**SKILL.md** `skills/{id}/SKILL.md` ରେ YAML ଫ୍ରଣ୍ଟମାଟର୍ (`name`, `description`) + ରିଚ୍ ମାର୍କଡାଉନ୍ ବଡି ସହିତ ଫାଇଲ୍।
 - **REST ଶେଷ ବିନ୍ଦୁ।** (API କ skills ଶଳ) କିମ୍ବା**CLI ଉପକମାଣ୍ଡ।** (CLI skills ଶଳ) OpenAPI spec ଏବଂ CLI ରେଜିଷ୍ଟ୍ରିରୁ ଉତ୍ପନ୍ନ।
-- କ**GitHub କଞ୍ଚା URL** ଜୀବନ୍ତ ଆଣିବା ପାଇଁ: `https://raw.githubusercontent.com/cheaper-inference/NexusAI/refs/heads/main/skills/{id}/SKILL.md`
+- କ**GitHub କଞ୍ଚା URL** ଜୀବନ୍ତ ଆଣିବା ପାଇଁ: `https://raw.githubusercontent.com/kumarsumit68439-code/nexus-ai/refs/heads/main/skills/{id}/SKILL.md`
 
 ---
 
@@ -243,7 +243,7 @@ table = resp.json()["result"]["artifacts"][0]["content"]
 ### 4। ସିଧାସଳଖ GitHub କଞ୍ଚା ଫେଚ୍ (କ server ଣସି ସର୍ଭର ଆବଶ୍ୟକ ନାହିଁ)।
 
 ```bash
-BASE="https://raw.githubusercontent.com/cheaper-inference/NexusAI/refs/heads/main/skills"
+BASE="https://raw.githubusercontent.com/kumarsumit68439-code/nexus-ai/refs/heads/main/skills"
 curl "${BASE}/omni-providers/SKILL.md"
 ```
 

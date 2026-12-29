@@ -4,7 +4,7 @@
 
 ---
 
-Šajā dokumentā ir ierakstīts [#7854 jautājuma](https://github.com/cheaper-inference/NexusAI/issues/7854) īstenošanas lēmums. Publiskie produkti ir pārstāvēti kā četras pakalpojumu sniedzēju ģimenes. Reģions ir savienojuma dati, nevis atsevišķs produkts.
+Šajā dokumentā ir ierakstīts [#7854 jautājuma](https://github.com/kumarsumit68439-code/nexus-ai/issues/7854) īstenošanas lēmums. Publiskie produkti ir pārstāvēti kā četras pakalpojumu sniedzēju ģimenes. Reģions ir savienojuma dati, nevis atsevišķs produkts.
 
 ## Lēmums
 

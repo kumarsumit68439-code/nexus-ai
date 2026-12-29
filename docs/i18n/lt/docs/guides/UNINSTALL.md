@@ -71,7 +71,7 @@ Claude kodas turėtų atsakyti naudodamas atkurtą konfigūraciją. Jei jis vis 
 
 > Pirmiausia [grąžinkite kliento konfigūraciją](#revert-client-configuration), kol NexusAI vis dar veikia.
 
-Visuotinis npm diegimas turi `nexusai uninstall` komandą (v3.8.56 +). Jis ištrina `nexusai` PM2 procesą, jei toks yra, ir pašalina visuotinį npm paketą. Iš šaltinio kasos veikia ta pati pašalinimo programa kaip `npm run uninstall` ir `npm run uninstall:full`. `npm run uninstall` praleidžia visuotinį paketą, todėl pašalinkite jį naudodami `npm uninstall -g nexusai`.
+Visuotinis npm diegimas turi `nexusai uninstall` komandą (v1.0.0 +). Jis ištrina `nexusai` PM2 procesą, jei toks yra, ir pašalina visuotinį npm paketą. Iš šaltinio kasos veikia ta pati pašalinimo programa kaip `npm run uninstall` ir `npm run uninstall:full`. `npm run uninstall` praleidžia visuotinį paketą, todėl pašalinkite jį naudodami `npm uninstall -g nexusai`.
 
 ### Išsaugokite savo duomenis
 
@@ -139,9 +139,9 @@ docker rm nexusai
 docker volume rm nexusai-data
 
 # (Optional) Remove the image
-docker rmi cheaperinference/nexusai:latest
+docker rmi kumarsumit68439-code/nexusai:latest
 # Older installs pulled the legacy name:
-docker rmi diegosouzapw/nexusai:latest
+docker rmi kumarsumit68439-code/nexusai:latest
 ```
 
 ### Docker Sukurti

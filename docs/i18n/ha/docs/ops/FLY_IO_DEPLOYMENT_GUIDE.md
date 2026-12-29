@@ -89,7 +89,7 @@ flyctl version
 ### 4.1 Kulle lambar kuma Shigar da Directory
 
 ```powershell
-git clone https://github.com/cheaper-inference/NexusAI.git
+git clone https://github.com/kumarsumit68439-code/nexus-ai.git
 cd NexusAI
 ```
 
@@ -293,7 +293,7 @@ Fly zai aiwatar da sabuntawar injuna ta atomatik.
 
 ### 9.1 Bibiyar Sabunta Ma'ajiyar Ma'ajiyar Sama Yayin Kiyaye `fly.toml` na cokali mai yatsu
 
-Idan ma'ajin na yanzu cokali mai yatsa ne kuma kuna son daidaita sabuntawa daga `https://github.com/cheaper-inference/NexusAI` na sama, bi tsarin aikin da ke ƙasa.
+Idan ma'ajin na yanzu cokali mai yatsa ne kuma kuna son daidaita sabuntawa daga `https://github.com/kumarsumit68439-code/nexus-ai` na sama, bi tsarin aikin da ke ƙasa.
 
 Da farko, tabbatar da abubuwan nesa na ku:
 
@@ -309,7 +309,7 @@ Ya kamata ku gani aƙalla:
 Idan ba a saita `upstream` ba, ƙara shi:
 
 ```powershell
-git remote add upstream https://github.com/cheaper-inference/NexusAI.git
+git remote add upstream https://github.com/kumarsumit68439-code/nexus-ai.git
 ```
 
 Kafin yin aiki tare da na sama, ɗebo sabbin ayyuka da alamun:

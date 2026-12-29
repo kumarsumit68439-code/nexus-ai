@@ -168,8 +168,8 @@ Microsoft 365 공급자의 경우** 연결 추가** 또는** 연결 수정** 대
 
 ## 참고자료
 
-- 문제: [#12779](https://github.com/cheaper-inference/NexusAI/issues/12779)
-- 토론: [#12756](https://github.com/cheaper-inference/NexusAI/discussions/12756)
+- 문제: [#12779](https://github.com/kumarsumit68439-code/nexus-ai/issues/12779)
+- 토론: [#12756](https://github.com/kumarsumit68439-code/nexus-ai/discussions/12756)
 - 출처: `src/shared/constants/providers/web-cookie.ts` (공급자 정의)
 - HAR 가져오기: `src/shared/utils/m365HarImport.ts`
 - 자격 증명 필드: `src/shared/providers/webSessionCredentials.ts`

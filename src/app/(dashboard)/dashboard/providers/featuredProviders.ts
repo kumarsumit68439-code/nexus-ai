@@ -46,8 +46,8 @@ const KIMI_PROVIDER_IDS: readonly string[] = [
   "moonshot",
 ];
 
-/** Cheaper Inference (api.cheaperinference.com) — apikey category, single id. */
-const CHEAPERINFERENCE_PROVIDER_IDS: readonly string[] = ["cheaperinference"];
+/** Cheaper Inference (api.kumarsumit68439-code.com) — apikey category, single id. */
+const CHEAPERINFERENCE_PROVIDER_IDS: readonly string[] = ["kumarsumit68439-code"];
 
 /**
  * Explicit sponsor ordering for the dashboard provider grids.

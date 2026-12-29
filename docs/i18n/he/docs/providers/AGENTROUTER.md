@@ -47,7 +47,7 @@ docker run -d --name nexusai \
   -p 20128:20128 \
   -v nexusai-data:/app/data \
   -e ENABLE_CC_COMPATIBLE_PROVIDER=true \
-  cheaperinference/nexusai:latest
+  kumarsumit68439-code/nexusai:latest
 ```
 
 לאחר ההפעלה מחדש, לוח הבקרה יציג אפשרות **הוספת ספק תואם Claude Code**, בנוסף לתהליכים הקיימים עבור ספקים תואמי OpenAI ותואמי Anthropic.

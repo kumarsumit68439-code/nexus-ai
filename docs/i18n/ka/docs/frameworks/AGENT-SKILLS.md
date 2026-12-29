@@ -17,7 +17,7 @@ Agent Skills არის სტრუქტურირებული SKILL.md
 - ა** კანონიკური ID** (`omni-auth`, `cli-serve` და ა.შ.)
 - ა**SKILL.md** ფაილი `skills/{id}/SKILL.md` ში YAML frontmatter-ით (`name`, `description`) + rich markdown body
 - **REST ბოლო წერტილები** (API უნარები) ან**CLI ქვებრძანებები** (CLI უნარები) მიღებული OpenAPI spec და CLI რეესტრიდან
-- ა**GitHub ნედლი URL** ცოცხალი მისაღებად: `https://raw.githubusercontent.com/cheaper-inference/NexusAI/refs/heads/main/skills/{id}/SKILL.md`
+- ა**GitHub ნედლი URL** ცოცხალი მისაღებად: `https://raw.githubusercontent.com/kumarsumit68439-code/nexus-ai/refs/heads/main/skills/{id}/SKILL.md`
 
 ---
 
@@ -243,7 +243,7 @@ table = resp.json()["result"]["artifacts"][0]["content"]
 ### 4. პირდაპირი GitHub ნედლეულის მიღება (სერვერი არ არის საჭირო)
 
 ```bash
-BASE="https://raw.githubusercontent.com/cheaper-inference/NexusAI/refs/heads/main/skills"
+BASE="https://raw.githubusercontent.com/kumarsumit68439-code/nexus-ai/refs/heads/main/skills"
 curl "${BASE}/omni-providers/SKILL.md"
 ```
 

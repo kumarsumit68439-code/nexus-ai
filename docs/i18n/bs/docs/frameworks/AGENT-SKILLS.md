@@ -17,7 +17,7 @@ Katalog sadrži** 45 Vještine agenta** (23 REST API + 21 CLI + 1 radni tok konf
 - A** kanonski ID** (`omni-auth`, `cli-serve`, itd.)
 - A**SKILL.md** datoteka u `skills/{id}/SKILL.md` sa YAML frontmatterom (`name`, `description`) + bogatim tijelom mardowna
 - **REST krajnje tačke** (API vještine) ili**CLI podnaredbe** (CLI vještine) izvedeno iz OpenAPI specifikacije i CLI registra
-- A**GitHub sirovo URL** za preuzimanje uživo: `https://raw.githubusercontent.com/cheaper-inference/NexusAI/refs/heads/main/skills/{id}/SKILL.md`
+- A**GitHub sirovo URL** za preuzimanje uživo: `https://raw.githubusercontent.com/kumarsumit68439-code/nexus-ai/refs/heads/main/skills/{id}/SKILL.md`
 
 ---
 
@@ -241,7 +241,7 @@ table = resp.json()["result"]["artifacts"][0]["content"]
 ### 4. Direktno GitHub sirovo preuzimanje (nije potreban server)
 
 ```bash
-BASE="https://raw.githubusercontent.com/cheaper-inference/NexusAI/refs/heads/main/skills"
+BASE="https://raw.githubusercontent.com/kumarsumit68439-code/nexus-ai/refs/heads/main/skills"
 curl "${BASE}/omni-providers/SKILL.md"
 ```
 

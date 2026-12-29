@@ -96,7 +96,7 @@ Combo (priority / round-robin) आणि fusion एका पॅरेंट व
 
 ## 4. एक-प्रक्रिया लांब `/v1/responses` (निरोगी-हेडरूम)
 
-[#10437](https://github.com/cheaper-inference/NexusAI/pull/10437) ने `tryAcquireHealthyHeadroom` जोडले म्हणून जेव्हा हीप `NEXUSAI_CHAT_ADMISSION_HEAP_SHED_RATIO` खाली असेल तेव्हा दुसरी संरचनात्मक-भारी विनंती स्वीकारली जाते. `admitChatRequest` द्वारे वापरलेला BYTE मार्ग (बॉडीज ≥ `NEXUSAI_CHAT_LARGE_BODY_BYTES`, डीफॉल्ट 256 KiB, `POST /v1/responses` सह) वापरतो** समान** सुटणे
+[#10437](https://github.com/kumarsumit68439-code/nexus-ai/pull/10437) ने `tryAcquireHealthyHeadroom` जोडले म्हणून जेव्हा हीप `NEXUSAI_CHAT_ADMISSION_HEAP_SHED_RATIO` खाली असेल तेव्हा दुसरी संरचनात्मक-भारी विनंती स्वीकारली जाते. `admitChatRequest` द्वारे वापरलेला BYTE मार्ग (बॉडीज ≥ `NEXUSAI_CHAT_LARGE_BODY_BYTES`, डीफॉल्ट 256 KiB, `POST /v1/responses` सह) वापरतो** समान** सुटणे
 
 हे समर्थित आहे** एक-प्रक्रिया** दोन पेक्षा जास्त समवर्ती लांब SSE `/v1/responses` साठी रेसिपी : प्राथमिक + हेल्दी-हेडरूम फक्त ढीग पर्यंत वाढवा आणि प्रक्रिया-व्यापी इनफ्लाइट-बाइट बजेट (`NEXUSAI_CHAT_MAX_INFLIGHT_BYTES` / #10110) परवानगी देते. दहापट लांब SSE क्लायंट (40-50) हा मेमरी-बजेट प्रश्न आहे, कठोर "कमाल 2" उत्पादन मर्यादा नाही. दबाव असलेला ढीग अजूनही पुन्हा प्रयत्न करण्यायोग्य `503` सह शेड करतो त्यामुळे #7849 परत येत नाही.
 

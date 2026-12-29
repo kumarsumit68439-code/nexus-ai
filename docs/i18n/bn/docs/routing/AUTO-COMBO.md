@@ -140,7 +140,7 @@ Auto-scoring selects best provider/model per request
 
 ## কম্বো নাম যা একটি বাস্তব মডেল আইডির সাথে মেলে
 
-একটি কম্বো যার `name` একটি বেয়ার মডেল আইডির (যেমন `gpt-5.5` নামে একটি কম্বো) একটি** ইচ্ছাকৃত, সমর্থিত প্যাটার্ন** , একটি বাগ নয়: এটি [#6940](https://github.com/cheaper-inference/NexusAI/issues/6940) তে নথিভুক্ত প্রতি-মডেল-আইডি প্রদানকারীর ফলব্যাকের প্রক্রিয়া। যেহেতু বেয়ার-মডেল-আইডি রেজোলিউশনের আগে কম্বো রেজোলিউশন চেক করা হয় ( `src/sse/services/model.ts` তে`getComboForModel()` ), বেয়ার আইডি `gpt-5.5` জন্য একটি অনুরোধ কম্বোর লক্ষ্যগুলির (যেমন `acme-responses/gpt-5.5`, `backup-responses/gpt-5.5`) মাধ্যমে সরাসরি একটি একক প্রদানকারী — এর পরিবর্তে রুট করা হয়, এটি [#3227-পূর্বে-#3233 জন্য পুনরায় ব্যবহার করে এবং পূর্বে তৈরি করা হয়।](https://github.com/cheaper-inference/NexusAI/issues/3227) `tests/unit/responses-combo-resolution-3227.test.ts` এবং `tests/unit/combo-name-codex-responses-rewrite.test.ts`।
+একটি কম্বো যার `name` একটি বেয়ার মডেল আইডির (যেমন `gpt-5.5` নামে একটি কম্বো) একটি** ইচ্ছাকৃত, সমর্থিত প্যাটার্ন** , একটি বাগ নয়: এটি [#6940](https://github.com/kumarsumit68439-code/nexus-ai/issues/6940) তে নথিভুক্ত প্রতি-মডেল-আইডি প্রদানকারীর ফলব্যাকের প্রক্রিয়া। যেহেতু বেয়ার-মডেল-আইডি রেজোলিউশনের আগে কম্বো রেজোলিউশন চেক করা হয় ( `src/sse/services/model.ts` তে`getComboForModel()` ), বেয়ার আইডি `gpt-5.5` জন্য একটি অনুরোধ কম্বোর লক্ষ্যগুলির (যেমন `acme-responses/gpt-5.5`, `backup-responses/gpt-5.5`) মাধ্যমে সরাসরি একটি একক প্রদানকারী — এর পরিবর্তে রুট করা হয়, এটি [#3227-পূর্বে-#3233 জন্য পুনরায় ব্যবহার করে এবং পূর্বে তৈরি করা হয়।](https://github.com/kumarsumit68439-code/nexus-ai/issues/3227) `tests/unit/responses-combo-resolution-3227.test.ts` এবং `tests/unit/combo-name-codex-responses-rewrite.test.ts`।
 
 একটি কম্বো তৈরি করা বা এমন একটি নাম পরিবর্তন করা যা একটি আসল মডেল আইডিকে ছায়া দেয়৷** কখনো প্রত্যাখ্যান করেননি** — তা করলে এই নথিভুক্ত কর্মপ্রবাহ ভেঙ্গে যাবে। পরিবর্তে (#8530), `POST /api/combos` এবং `PUT /api/combos/[id]` প্রতিক্রিয়ার সাথে একটি নন-ব্লকিং `warning` ক্ষেত্র সংযুক্ত করে যখন (নতুন) নামটি একটি বাস্তব মডেল আইডির সাথে সংঘর্ষ হয়:
 
@@ -170,7 +170,7 @@ curl -X POST http://localhost:20128/v1/chat/completions \
 - **`auto` আপনার কম্বোস ব্যবহার করে না।** `auto`/`auto/*` তার নিজস্ব শূন্য-কনফিগ প্রার্থী পুল তৈরি করে এবং শুধুমাত্র স্থায়ী কম্বোগুলির সাথে পরামর্শ করে যদি একটি কম্বোকে আক্ষরিক অর্থে `auto` (প্রস্তাবিত নয়) নাম দেওয়া হয়। একটি কম্বোর মাধ্যমে রুট করতে, এর সঠিক নাম — পাঠান `auto` নয়।
 - **`openrouter/auto` একটি প্রকৃত অর্থপ্রদত্ত OpenRouter পণ্য** ("স্বয়ংক্রিয়ভাবে সেরা উপলব্ধ"), একটি NexusAI উপনাম নয়৷ এটি OpenRouter রেজিস্ট্রির একক স্ট্যাটিক মডেল এন্ট্রি (`open-sse/config/providers/registry/openrouter/index.ts`) এবং আলাদাভাবে বিল করা হয়। সেটিংস ব্যবহার করুন → রাউটিং → লুকান প্রদত্ত মডেলগুলিকে `auto` পুল থেকে বাদ দিতে।
 
-এই নথির মূল বিভ্রান্তির জন্য [#7992](https://github.com/cheaper-inference/NexusAI/issues/7992) এবং [#7111](https://github.com/cheaper-inference/NexusAI/issues/7111) দেখুন।
+এই নথির মূল বিভ্রান্তির জন্য [#7992](https://github.com/kumarsumit68439-code/nexus-ai/issues/7992) এবং [#7111](https://github.com/kumarsumit68439-code/nexus-ai/issues/7111) দেখুন।
 
 <a id="how-it-works-persisted-auto-combos"></a>
 

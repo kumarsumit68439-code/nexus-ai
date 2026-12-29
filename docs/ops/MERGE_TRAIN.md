@@ -42,7 +42,7 @@ See [Hard Rule 22](HARD_RULES_DETAIL.md).
    member heads become reachable from the release branch. GitHub marks the member PRs
    as merged and the commits retain their authors.
 
-A public example is [PR #21071](https://github.com/cheaper-inference/NexusAI/pull/21071).
+A public example is [PR #21071](https://github.com/kumarsumit68439-code/nexus-ai/pull/21071).
 It combined 18 member PRs and landed with a merge commit on 2026-11-24.
 
 A sync-back from `main` to the next release branch also lands through a merge commit.

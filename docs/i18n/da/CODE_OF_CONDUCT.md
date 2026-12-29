@@ -63,8 +63,8 @@ repræsentant ved et online- eller offlinearrangement.
 ## Håndhævelse
 
 Tilfælde af krænkende, chikanerende eller på anden måde uacceptabel adfærd kan rapporteres til de samfundsledere, der er ansvarlige for håndhævelse ved at åbne en privat sikkerhedsrådgivning på
-<https://github.com/cheaper-inference/NexusAI/security/advisories/new>
-eller ved at sende en e-mail til vedligeholderen på diegosouza.pw@outlook.com. For sikkerhedsfølsomme hændelser, se [`SECURITY.md`](SECURITY.md). Alle klager vil blive gennemgået og undersøgt hurtigt og retfærdigt.
+<https://github.com/kumarsumit68439-code/nexus-ai/security/advisories/new>
+eller ved at sende en e-mail til vedligeholderen på sumitjilowa34@gmail.com. For sikkerhedsfølsomme hændelser, se [`SECURITY.md`](SECURITY.md). Alle klager vil blive gennemgået og undersøgt hurtigt og retfærdigt.
 
 Alle samfundsledere er forpligtet til at respektere privatlivets fred og sikkerhed for reporteren af enhver hændelse.
 

@@ -168,8 +168,8 @@ Microsoft 365 პროვაიდერში** კავშირის დ�
 
 ## ცნობები
 
-- გამოცემა: [#12779](https://github.com/cheaper-inference/NexusAI/issues/12779)
-- დისკუსია: [#12756](https://github.com/cheaper-inference/NexusAI/discussions/12756)
+- გამოცემა: [#12779](https://github.com/kumarsumit68439-code/nexus-ai/issues/12779)
+- დისკუსია: [#12756](https://github.com/kumarsumit68439-code/nexus-ai/discussions/12756)
 - წყარო: `src/shared/constants/providers/web-cookie.ts` (პროვაიდერის განმარტება)
 - HAR იმპორტი: `src/shared/utils/m365HarImport.ts`
 - საკრედიტო ველები: `src/shared/providers/webSessionCredentials.ts`

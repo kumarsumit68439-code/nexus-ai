@@ -27,7 +27,7 @@ ar to līgumiem, mērķētiem testiem, CI pārklājumu un saskaņošanas darbīb
 ### Klonēt un instalēt
 
 ```bash
-git clone https://github.com/cheaper-inference/NexusAI.git
+git clone https://github.com/kumarsumit68439-code/nexus-ai.git
 cd NexusAI
 npm ci --ignore-scripts
 npm run setup:dev
@@ -408,7 +408,7 @@ Uzrakstiet vienību testus direktorijā `tests/unit/`, kas aptver vismaz:
 
 6. Atveriet PR un pievienojiet `Closes #<issue>` tā aprakstam.
 
-[Ziņot par izmaiņām bezmaksas plānā](https://github.com/cheaper-inference/NexusAI/issues/new?template=free_tier_change.yml). Kad problēmu rakstīšana ir iespējota, ikdienas detektors atklāj `catalog-drift` problēmas, kuras var uztvert ikviens.
+[Ziņot par izmaiņām bezmaksas plānā](https://github.com/kumarsumit68439-code/nexus-ai/issues/new?template=free_tier_change.yml). Kad problēmu rakstīšana ir iespējota, ikdienas detektors atklāj `catalog-drift` problēmas, kuras var uztvert ikviens.
 
 ---
 
@@ -447,4 +447,4 @@ Pēc tam izmantojiet `/deploy-vps-*-cc` prasmes, kas ar rsync sinhronizē `dist/
 - **API atsauce** : Skatiet [`docs/reference/API_REFERENCE.md`](docs/reference/API_REFERENCE.md)
 - **Drošības dokumenti** : [`docs/security/CLI_TOKEN.md`](docs/security/CLI_TOKEN.md), [`docs/security/ROUTE_GUARD_TIERS.md`](docs/security/ROUTE_GUARD_TIERS.md), [`docs/security/ERROR_SANITIZATION.md`](docs/security/ERROR_SANITIZATION.md), [`docs/security/PUBLIC_CREDS.md`](docs/security/PUBLIC_CREDS.md)
 - **Ops dokumenti** : [`docs/ops/SQLITE_RUNTIME.md`](docs/ops/SQLITE_RUNTIME.md)
-- **problēmas** : [github.com/cheaper-inference/NexusAI/issues](https://github.com/cheaper-inference/NexusAI/issues)
+- **problēmas** : [github.com/kumarsumit68439-code/nexus-ai/issues](https://github.com/kumarsumit68439-code/nexus-ai/issues)

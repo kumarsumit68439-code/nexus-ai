@@ -20,7 +20,7 @@ test("the star invitation opens the repo directly without any GitHub API or trac
   }
 
   const { NEXUSAI_REPO_URL } = await import("../../src/shared/constants/projectLinks.ts");
-  assert.equal(NEXUSAI_REPO_URL, "https://github.com/cheaper-inference/NexusAI");
+  assert.equal(NEXUSAI_REPO_URL, "https://github.com/kumarsumit68439-code/nexus-ai");
   const radarPage = readFileSync("src/app/(dashboard)/dashboard/radar/page.tsx", "utf8");
   assert.match(radarPage, /export default function RadarPage\b/);
   assert.doesNotMatch(radarPage, /github\.com/i);

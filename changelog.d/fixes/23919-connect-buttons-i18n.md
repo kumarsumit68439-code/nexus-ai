@@ -1,1 +1,1 @@
-- **fix(dashboard):** The connect, manual API key, PAT and Grok Build import buttons of a provider without connections now follow the chosen language ([#23919](https://github.com/cheaper-inference/NexusAI/pull/23919))
+- **fix(dashboard):** The connect, manual API key, PAT and Grok Build import buttons of a provider without connections now follow the chosen language ([#23919](https://github.com/kumarsumit68439-code/nexus-ai/pull/23919))

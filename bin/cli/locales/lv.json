@@ -970,7 +970,7 @@
       "notRequired": "Pašlaik radaram nav nepieciešama GitHub zvaigzne.",
       "forgotten": "Radara zvaigznes autorizācija ir notīrīta.",
       "not_starred": "Mēs vēl nevarējām atrast jūsu zvaigzni. Atzīmējiet repozitoriju ar zvaigznīti un pēc tam pārbaudiet vēlreiz.",
-      "recheckHint": "Apmeklējiet vietni https://github.com/cheaper-inference/NexusAI, pēc tam palaidiet nexusai radar star --recheck.",
+      "recheckHint": "Apmeklējiet vietni https://github.com/kumarsumit68439-code/nexus-ai, pēc tam palaidiet nexusai radar star --recheck.",
       "expired": "GitHub pilnvaras termiņš ir beidzies. Palaidiet komandu vēlreiz.",
       "denied": "GitHub atļauja tika liegta.",
       "tryLater": "Radara zvaigznes verifikācija īslaicīgi nav pieejama. Vēlāk mēģiniet vēlreiz.",

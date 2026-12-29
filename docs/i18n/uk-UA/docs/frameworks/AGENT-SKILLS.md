@@ -17,7 +17,7 @@
 - А** канонічний ID** (`omni-auth`, `cli-serve` тощо)
 - А**SKILL.md** файл у `skills/{id}/SKILL.md` із YAML frontmatter (`name`, `description`) + rich markdown body
 - **кінцеві точки REST** (навички API ) або** підкоманди CLI** (навички CLI ), отримані з реєстру OpenAPI spec і CLI
-- А**GitHub raw URL** для отримання в реальному часі: `https://raw.githubusercontent.com/cheaper-inference/NexusAI/refs/heads/main/skills/{id}/SKILL.md`
+- А**GitHub raw URL** для отримання в реальному часі: `https://raw.githubusercontent.com/kumarsumit68439-code/nexus-ai/refs/heads/main/skills/{id}/SKILL.md`
 
 ---
 
@@ -243,7 +243,7 @@ table = resp.json()["result"]["artifacts"][0]["content"]
 ### 4. Пряма необроблена вибірка GitHub (сервер не потрібен)
 
 ```bash
-BASE="https://raw.githubusercontent.com/cheaper-inference/NexusAI/refs/heads/main/skills"
+BASE="https://raw.githubusercontent.com/kumarsumit68439-code/nexus-ai/refs/heads/main/skills"
 curl "${BASE}/omni-providers/SKILL.md"
 ```
 

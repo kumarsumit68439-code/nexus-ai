@@ -220,7 +220,7 @@ livenessProbe:
 
 **Մի՛** կետ kubelet** աշխուժություն** ժամը `/api/monitoring/health`. Այդ ուղին իրական DB/monitoring աշխատանք է կատարում և բեռի տակ կեղծ դրական կլինի:
 
-Առնչվող՝ [#10052](https://github.com/cheaper-inference/NexusAI/issues/10052) (զոնդեր, երբ իրադարձության հանգույցը զբաղված է), [#9685](https://github.com/cheaper-inference/NexusAI/issues/9685) / [#10055](https://github.com/cheaper-inference/NexusAI/pull/10055) (կատալոգի գնագոյացման խոզ), [#10117](https://github.com/cheaper-inference/NexusAI/issues/10117) (սեղմման նշանի հաշվարկի խոզ):
+Առնչվող՝ [#10052](https://github.com/kumarsumit68439-code/nexus-ai/issues/10052) (զոնդեր, երբ իրադարձության հանգույցը զբաղված է), [#9685](https://github.com/kumarsumit68439-code/nexus-ai/issues/9685) / [#10055](https://github.com/kumarsumit68439-code/nexus-ai/pull/10055) (կատալոգի գնագոյացման խոզ), [#10117](https://github.com/kumarsumit68439-code/nexus-ai/issues/10117) (սեղմման նշանի հաշվարկի խոզ):
 
 ### systemd watchdog (սառեցված իրադարձությունների հանգույց)
 

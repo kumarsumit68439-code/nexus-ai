@@ -140,7 +140,7 @@ Coinníonn léarscáil fágtha ar lár nó léarscáil folamh an ródú atá ann
 
 ## Ainmneacha Teaglama a Meaitseálann le Fíor-Aitheantas Múnla
 
-Is teaglama a bhfuil `name` comhionann le haitheantas múnla lom (m.sh. teaglama darb ainm `gpt-5.5`) ina** patrún tacaithe d'aon ghnó** , ní fabht: is é an mheicníocht le haghaidh aisíocaíocht in aghaidh an tsoláthraí id samhail atá doiciméadaithe in [#6940](https://github.com/cheaper-inference/NexusAI/issues/6940). Toisc go ndéantar taifeach teaglama a sheiceáil roimh thaifeach lom-mhúnla-id (`getComboForModel()` in `src/sse/services/model.ts`), cuirtear iarratas ar an id lom `gpt-5.5` trí spriocanna an teaglama (m.sh. `acme-responses/gpt-5.5`, `backup-responses/gpt-5.5`) in ionad díreach chuig soláthraí amháin — athúsáideann sé seo an tosaíocht teaglama-roimh-athscríobh a tógadh le haghaidh [#3227/#3233](https://github.com/cheaper-inference/NexusAI/issues/3227) -rewrite agus `tests/unit/responses-combo-resolution-3227.test.ts` -test agus é `tests/unit/combo-name-codex-responses-rewrite.test.ts`.
+Is teaglama a bhfuil `name` comhionann le haitheantas múnla lom (m.sh. teaglama darb ainm `gpt-5.5`) ina** patrún tacaithe d'aon ghnó** , ní fabht: is é an mheicníocht le haghaidh aisíocaíocht in aghaidh an tsoláthraí id samhail atá doiciméadaithe in [#6940](https://github.com/kumarsumit68439-code/nexus-ai/issues/6940). Toisc go ndéantar taifeach teaglama a sheiceáil roimh thaifeach lom-mhúnla-id (`getComboForModel()` in `src/sse/services/model.ts`), cuirtear iarratas ar an id lom `gpt-5.5` trí spriocanna an teaglama (m.sh. `acme-responses/gpt-5.5`, `backup-responses/gpt-5.5`) in ionad díreach chuig soláthraí amháin — athúsáideann sé seo an tosaíocht teaglama-roimh-athscríobh a tógadh le haghaidh [#3227/#3233](https://github.com/kumarsumit68439-code/nexus-ai/issues/3227) -rewrite agus `tests/unit/responses-combo-resolution-3227.test.ts` -test agus é `tests/unit/combo-name-codex-responses-rewrite.test.ts`.
 
 Is éard atá i gceist le teaglama a chruthú nó a athainmniú go hainm a scáthaíonn fíoraitheantas eiseamláireach** riamh diúltaithe** bhrisfeadh — an sreabhadh oibre doiciméadaithe seo. Ina áit sin (#8530) , ceanglaíonn `POST /api/combos` agus `PUT /api/combos/[id]` réimse `warning` neamh-blocála leis an bhfreagra nuair a imbhuaileann an t-ainm (nua) le fíoraitheantas samhail:
 
@@ -170,7 +170,7 @@ Dhá ghort coitianta:
 - **Ní úsáideann `auto` do combos.** Tógann `auto`/`auto/*` a chomhthiomsú iarrthóirí náid-config féin agus ní théann sé i gcomhairle le combos marthanacha ach amháin má tá teaglama ainmnithe go litriúil mar `auto` (ní mholtar). Chun bealach trí teaglama, seol a ainm beacht — not `auto`.
 - **Is táirge OpenRouter fíor-íoctha `openrouter/auto`** ("Auto Best Available"), ní ailias NexusAI. Is é an tsamhail iontráil aonair statach den chlár OpenRouter (`open-sse/config/providers/registry/openrouter/index.ts`) agus déantar é a bhilleáil ar leithligh. Úsáid Socruithe → Routing → Folaigh samhlacha íoctha chun é a eisiamh ó linnte `auto`.
 
-Féach [#7992](https://github.com/cheaper-inference/NexusAI/issues/7992) agus [#7111](https://github.com/cheaper-inference/NexusAI/issues/7111) le haghaidh bunmhearbhall na gcáipéisí seo.
+Féach [#7992](https://github.com/kumarsumit68439-code/nexus-ai/issues/7992) agus [#7111](https://github.com/kumarsumit68439-code/nexus-ai/issues/7111) le haghaidh bunmhearbhall na gcáipéisí seo.
 
 <a id="how-it-works-persisted-auto-combos"></a>
 

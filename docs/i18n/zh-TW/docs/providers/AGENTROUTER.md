@@ -47,7 +47,7 @@ docker run -d --name nexusai \
   -p 20128:20128 \
   -v nexusai-data:/app/data \
   -e ENABLE_CC_COMPATIBLE_PROVIDER=true \
-  cheaperinference/nexusai:latest
+  kumarsumit68439-code/nexusai:latest
 ```
 
 重新啟動後，除了現有的 OpenAI 相容與 Anthropic 相容流程之外，儀表板還會顯示**新增 Claude Code 相容提供者**選項。

@@ -36,7 +36,7 @@ npm run test:e2e           # ixtiyoriy, ammo tavsiya etiladi
 
 `npm-publish.yml` orqali nashr etadi** npm ishonchli nashriyot (OIDC)** sukut bo'yicha: `stage-npm` ishi (github-hostlangan) GitHub id-tokenini o'sha ishga tushirish uchun qisqa muddatli npm hisob ma'lumotlariga almashtiradi —, ombor sirlarida uzoq muddatli npm tokeni yo'q, 2FA so'rovi, kelib chiqishi biriktirilmagan. Bu npm sanktsiyalarini chetlab o'tish, endi 2FAni o'tkazib yuboradigan tokenlar bekor qilinmoqda; u WS1.3 kafolatini saqlagan holda loyihaning v3.8.48gacha bo'lgan to'liq avtomatik oqimini tiklaydi (sizib ketgan token yolg'iz nashr eta olmaydi — hech qanday token yo'q).
 
-**Bir martalik sozlash (egasi):** npmjs.com → paketi `nexusai` → Sozlamalar → _Ishonchli nashriyot_ → GitHub: egasi `diegosouzapw`, repo `NexusAI`, ish jarayoni `npm-publish.yml` (atrof-muhit: yo‘q). Bu mavjud bo'lgunga qadar, avtomatik qadam `ENEEDAUTH` bilan bajarilmaydi: `publish_mode=staged` (pastda) yoki `direct` bilan qayta yuborish.
+**Bir martalik sozlash (egasi):** npmjs.com → paketi `nexusai` → Sozlamalar → _Ishonchli nashriyot_ → GitHub: egasi `kumarsumit68439-code`, repo `NexusAI`, ish jarayoni `npm-publish.yml` (atrof-muhit: yo‘q). Bu mavjud bo'lgunga qadar, avtomatik qadam `ENEEDAUTH` bilan bajarilmaydi: `publish_mode=staged` (pastda) yoki `direct` bilan qayta yuborish.
 
 Tarballni tasdiqlash va nashr etmasdan matritsani oʻrnatish uchun nomzodga `dry_run=true` bilan `npm-publish.yml` yuboring. Ishlash sarhisobi SHA-256 ni qayd etadi.
 
@@ -59,9 +59,9 @@ Npm-publish ish jarayoni endi to'g'ridan-to'g'ri nashr etmaydi: u to'plangan tar
 
 **Docker Hub `latest` (har bir barqaror SemVer nashrida talab qilinadi):** `docker-publish` ish jarayoni tegi kerak** ikkalasi ham** `X.Y.Z` va `should-promote-latest.sh` mos kelsa, bu eng yuqori barqaror SemVer, `:latest` bilan** bir xil hazm** . Ishdan so'ng: Hub `latest` dayjest yangi SemVer dayjestiga teng va `last_updated` ko'chirildi. Chiqarilgan yozuvlar faqat git-da mavjud tuzatishlar haqida gapirganda, `:latest` eski versiyada qoldirmang. Tezkor ishga tushirishni yaratish `:latest` dan foydalaning; GitOps `X.Y.Z` ni mahkamlashda davom etishi kerak. [Docker chiqarish kanallari](../guides/DOCKER_GUIDE.md#release-channels) va #10317 qarang.
 
-**Docker Hub organization repository (`cheaperinference/nexusai`):** Docker Hub cannot move a repository between namespaces, so `diegosouzapw/nexusai` keeps its pull history and every release, and the `mirror-org-dockerhub` job of `docker-publish` copies each released version (and `:latest` when promoted) from `ghcr.io/cheaper-inference/nexusai` to the organization repository. It needs the `DOCKERHUB_ORG_USERNAME` / `DOCKERHUB_ORG_TOKEN` secrets; without them the job stays green with a "Docker Hub org mirror skipped" warning and the other registries publish normally. To publish a released version there later, run **Actions → Mirror Docker image to the Docker Hub org → Run workflow** with `version=X.Y.Z` (and `promote_latest` for the highest stable version): it copies the existing images, no rebuild. That repository's Docker Hub overview is set by hand: the API that edits it rejects Organization Access Tokens. Paste the contents of `deploy/dockerhub/README.md`, the same file the publish workflow sends to `diegosouzapw/nexusai`.
+**Docker Hub organization repository (`kumarsumit68439-code/nexusai`):** Docker Hub cannot move a repository between namespaces, so `kumarsumit68439-code/nexusai` keeps its pull history and every release, and the `mirror-org-dockerhub` job of `docker-publish` copies each released version (and `:latest` when promoted) from `ghcr.io/cheaper-inference/nexusai` to the organization repository. It needs the `DOCKERHUB_ORG_USERNAME` / `DOCKERHUB_ORG_TOKEN` secrets; without them the job stays green with a "Docker Hub org mirror skipped" warning and the other registries publish normally. To publish a released version there later, run **Actions → Mirror Docker image to the Docker Hub org → Run workflow** with `version=X.Y.Z` (and `promote_latest` for the highest stable version): it copies the existing images, no rebuild. That repository's Docker Hub overview is set by hand: the API that edits it rejects Organization Access Tokens. Paste the contents of `deploy/dockerhub/README.md`, the same file the publish workflow sends to `kumarsumit68439-code/nexusai`.
 
-Xuddi shu ish jarayoni 2027-06-30 gacha har bir nashrni GHCR to‘plami `ghcr.io/diegosouzapw/nexusai` ko‘chiradi, shuning uchun unga mahkamlangan o‘rnatishlar hali ham yangilanib turadi; uning indeksi " `ghcr.io/cheaper-inference/nexusai` ga ko'chirildi" tavsifiga ega. Bunga `GHCR_LEGACY_TOKEN` siri kerak ( `write:packages` bilan `diegosouzapw` ning klassik shaxsiy kirish tokeni); busiz bu ish "Legacy GHCR oynasi o'tkazib yuborildi" ogohlantirishi bilan o'tkazib yuboriladi.
+Xuddi shu ish jarayoni 2027-06-30 gacha har bir nashrni GHCR to‘plami `ghcr.io/kumarsumit68439-code/nexusai` ko‘chiradi, shuning uchun unga mahkamlangan o‘rnatishlar hali ham yangilanib turadi; uning indeksi " `ghcr.io/cheaper-inference/nexusai` ga ko'chirildi" tavsifiga ega. Bunga `GHCR_LEGACY_TOKEN` siri kerak ( `write:packages` bilan `kumarsumit68439-code` ning klassik shaxsiy kirish tokeni); busiz bu ish "Legacy GHCR oynasi o'tkazib yuborildi" ogohlantirishi bilan o'tkazib yuboriladi.
 
 ### Muzlatilgan nashrga nomzod rasm
 
@@ -71,7 +71,7 @@ Xuddi shu ish jarayoni 2027-06-30 gacha har bir nashrni GHCR to‘plami `ghcr.io
 
 Ish oqimi standart bo'limga yetgandan so'ng, [DigitalOcean Marketplace tasvir ish jarayoni](../../.github/workflows/digitalocean-marketplace.yml) muvaffaqiyatli bo'lishi mumkin** Docker Hubda nashr qilish** barqaror teg uchun yugurish. Ombor oʻzgaruvchisi `DO_MARKETPLACE_AUTO` sukut boʻyicha qoʻlda joʻnatish uchun faqat sozlanmagan yoki `off` boʻlsa. Snapshot uchun `build` va HTTPS tutun testi yoki `submit` testdan o‘tgan suratni ko‘rib chiqish uchun yuborish uchun ham foydalaning. Mavjud suratga ega versiyalarni o'tkazib yuborish avtomatik ishlaydi.
 
-Qayta tiklash uchun versiya versiyasini qo'lda yuboring. Standart `submit=false` quradi va tutun sinovlari; `submit=true` ham taqdim etadi. Ikkala trigger ham chiqarish yorlig'i va `cheaperinference/nexusai:latest` uchun mos keladigan dayjestlarni talab qiladi. Hisob maʼlumotlari va roʻyxatni tekshirish uchun [rasm toʻplamiga](../../deploy/digitalocean/README.md) qarang.
+Qayta tiklash uchun versiya versiyasini qo'lda yuboring. Standart `submit=false` quradi va tutun sinovlari; `submit=true` ham taqdim etadi. Ikkala trigger ham chiqarish yorlig'i va `kumarsumit68439-code/nexusai:latest` uchun mos keladigan dayjestlarni talab qiladi. Hisob maʼlumotlari va roʻyxatni tekshirish uchun [rasm toʻplamiga](../../deploy/digitalocean/README.md) qarang.
 
 ## Hotfix tezkor yoʻlagi (`hotfix` yorligʻi)
 
@@ -385,19 +385,19 @@ npm run release:dry-run-lts-cut -- --from <3.9.0-tip> # pin the source commit
 
 ```bash
 # 1. Dry-run on the current tip with rehearsal parameters
-npm run release:dry-run-lts-cut -- --target-version 3.8.58 --previous-tag v3.8.57 \
+npm run release:dry-run-lts-cut -- --target-version 3.8.58 --previous-tag v1.0.0 \
   --advisory freeze,base-green
 
 # 2. Execute against a FORK remote (origin, or any remote whose URL is the canonical
 #    repository, is refused; every step asks for confirmation on the terminal)
 git remote add rehearsal https://github.com/<you>/NexusAI.git
 node scripts/release/dry-run-lts-cut.mjs --execute --remote rehearsal \
-  --target-version 3.8.58 --previous-tag v3.8.57 --advisory freeze,base-green
+  --target-version 3.8.58 --previous-tag v1.0.0 --advisory freeze,base-green
 
 # 3. Exercise the dormant workflows in the fork (workflow_dispatch where the dry-run
 #    reports a canonical-repository pin), then roll back
 node scripts/release/dry-run-lts-cut.mjs --execute --rollback --remote rehearsal \
-  --target-version 3.8.58 --previous-tag v3.8.57 --advisory freeze,base-green
+  --target-version 3.8.58 --previous-tag v1.0.0 --advisory freeze,base-green
 ```
 
 Rivojlanish bump commit git plumbing bilan qurilgan (hech qanday ishlaydigan daraxtga tegilmaydi) va bir xil beshta faylni sikl-ochiq commitga aylantiradi: `package.json`, `open-sse/package.json`, `electron/package.json`, `package-lock.json` va `docs/openapi.yaml`. `[4.0.0]` CHANGELOG kesimi va uning i18n oynalari `develop` da keyin birinchi PR dan oldin ochiladi. Skript hech qachon npm dist-teglarini o'zgartirmaydi — skretch paketidagilarni takrorlaydi.
@@ -410,7 +410,7 @@ Rivojlanish bump commit git plumbing bilan qurilgan (hech qanday ishlaydigan dar
 gh workflow run preview-artifact.yml -f pr_number=<N>   # or add the `preview-artifact` label
 gh run download <run-id> --name preview-artifact-pr<N>-<sha7> --dir preview
 cd preview && sha256sum -c SHA256SUMS
-gh attestation verify nexusai-*.tgz --repo cheaper-inference/NexusAI
+gh attestation verify nexusai-*.tgz --repo kumarsumit68439-code/nexus-ai
 npm install -g ./nexusai-*.tgz                          # preview install
 ```
 

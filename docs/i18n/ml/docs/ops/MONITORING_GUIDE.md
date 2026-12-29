@@ -215,7 +215,7 @@ livenessProbe:
 
 **ചെയ്യരുത്** പോയിൻ്റ് kubelet** സജീവത** `/api/monitoring/health` യിൽ. ആ പാത യഥാർത്ഥ DB/monitoring വർക്ക് ചെയ്യുന്നു, അത് ലോഡിൽ തെറ്റായ പോസിറ്റീവ് ആയിരിക്കും.
 
-ബന്ധപ്പെട്ടത്: [#10052](https://github.com/cheaper-inference/NexusAI/issues/10052) (ഇവൻ്റ് ലൂപ്പ് തിരക്കിലായിരിക്കുമ്പോൾ അന്വേഷണം), [#9685](https://github.com/cheaper-inference/NexusAI/issues/9685) / [#10055](https://github.com/cheaper-inference/NexusAI/pull/10055) (കാറ്റലോഗ് പ്രൈസിംഗ് ഹോഗ്), [#10117](https://github.com/cheaper-inference/NexusAI/issues/10117) (കംപ്രഷൻ ടോക്കൺ-കൗണ്ട് ഹോഗ്).
+ബന്ധപ്പെട്ടത്: [#10052](https://github.com/kumarsumit68439-code/nexus-ai/issues/10052) (ഇവൻ്റ് ലൂപ്പ് തിരക്കിലായിരിക്കുമ്പോൾ അന്വേഷണം), [#9685](https://github.com/kumarsumit68439-code/nexus-ai/issues/9685) / [#10055](https://github.com/kumarsumit68439-code/nexus-ai/pull/10055) (കാറ്റലോഗ് പ്രൈസിംഗ് ഹോഗ്), [#10117](https://github.com/kumarsumit68439-code/nexus-ai/issues/10117) (കംപ്രഷൻ ടോക്കൺ-കൗണ്ട് ഹോഗ്).
 
 ### systemd വാച്ച്ഡോഗ് (ഫ്രോസൺ ഇവൻ്റ് ലൂപ്പ്)
 

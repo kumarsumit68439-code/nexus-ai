@@ -87,7 +87,7 @@ test("empty install lists no providers", async () => {
 
 test("active, inactive, terminal, noAuth, blocked and compatible-node connections", async () => {
   const key = await newKey("mixed");
-  await connect("cheaperinference");
+  await connect("kumarsumit68439-code");
   await connect("openai", { isActive: false });
   await connect("deepseek", { testStatus: "expired" });
   await connect("duckduckgo-web");
@@ -105,10 +105,10 @@ test("active, inactive, terminal, noAuth, blocked and compatible-node connection
 
   const { res, text, body } = await list(key);
   assert.equal(res.status, 200);
-  assert.deepEqual(ids(body), ["cheaperinference", "mynode"]);
+  assert.deepEqual(ids(body), ["kumarsumit68439-code", "mynode"]);
 
-  const cinf = body.providers.find((p) => p.id === "cheaperinference");
-  assert.ok(cinf?.prefixes.includes("cheaperinference"));
+  const cinf = body.providers.find((p) => p.id === "kumarsumit68439-code");
+  assert.ok(cinf?.prefixes.includes("kumarsumit68439-code"));
   assert.ok(cinf?.prefixes.includes("cinf"));
   assert.deepEqual(cinf?.prefixes, [...cinf!.prefixes].sort());
   assert.deepEqual(body.providers.find((p) => p.id === "mynode")?.prefixes, ["mynode"]);
@@ -146,7 +146,7 @@ test("a launch session token (olx_) is accepted", async () => {
   assert.match(token, /^olx_/);
   const { res, body } = await list(token);
   assert.equal(res.status, 200);
-  assert.ok(ids(body).includes("cheaperinference"));
+  assert.ok(ids(body).includes("kumarsumit68439-code"));
 });
 
 test("capabilities advertise connected providers; route is PUBLIC class", async () => {

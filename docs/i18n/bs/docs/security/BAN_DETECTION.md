@@ -37,7 +37,7 @@ this service has been disabled in this account                  (Antigravity)
 
 Google Cloud Code / Antigravity vraća ga kao `403 VALIDATION_REQUIRED`. Jeste** prolazan i pali na zdrave, potpuno kvotirane račune** — mjereno pri implementaciji uživo (2026-09-25, `proxy_logs`): jedna Antigravity veza vratila je 33 od ovih 403 unutar 10 minuta i ostala `active`, dok je srodna veza koja drži 100% svoje kvote na svih 17 prozora trajno zabranjena od strane** single** jedan. Jedina razlika je bila koji je pokušaj serviran.
 
-The distinction matters because a terminal match is `permanent: true` (1-year cooldown, never auto-recovers), whereas the operator clears a verification prompt in a browser. Keeping the phrase in the ban list also made the recoverable cloud-code 403 branch in `classifyProviderError` unreachable for this wording, because `accountDeactivated` is evaluated first — so the project-route recovery added for Gemini Code Assist in [#868](https://github.com/cheaper-inference/NexusAI/pull/868) and [#6452](https://github.com/cheaper-inference/NexusAI/pull/6452) could never run.
+The distinction matters because a terminal match is `permanent: true` (1-year cooldown, never auto-recovers), whereas the operator clears a verification prompt in a browser. Keeping the phrase in the ban list also made the recoverable cloud-code 403 branch in `classifyProviderError` unreachable for this wording, because `accountDeactivated` is evaluated first — so the project-route recovery added for Gemini Code Assist in [#868](https://github.com/kumarsumit68439-code/nexus-ai/pull/868) and [#6452](https://github.com/kumarsumit68439-code/nexus-ai/pull/6452) could never run.
 
 tri susedna,** odvojeno** signalne tablice _nisu_ dio detekcije zabranjenih ključnih riječi:
 

@@ -71,7 +71,7 @@ O diretório de trabalho difere entre máquinas, pelo que o mesmo repositório p
 | Cabeçalho                  | Valor                                                                     |
 | -------------------------- | ------------------------------------------------------------------------- |
 | `x-nexusai-project`      | Nome do projeto, por exemplo, `nexusai`                                 |
-| `x-nexusai-project-repo` | Remoto normalizado, por exemplo, `github.com/cheaper-inference/NexusAI` |
+| `x-nexusai-project-repo` | Remoto normalizado, por exemplo, `github.com/kumarsumit68439-code/nexus-ai` |
 
 Ambos são lidos apenas para atribuição; nunca são encaminhados para o fornecedor upstream.
 

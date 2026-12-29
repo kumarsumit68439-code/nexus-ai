@@ -168,8 +168,8 @@ Rii daju pe `copilot-m365-web` ti ṣiṣẹ ni** Dasibodu → Awọn olupese** 
 
 ## Awọn itọkasi
 
-- Oro: [#12779](https://github.com/cheaper-inference/NexusAI/issues/12779)
-- Ifọrọwọrọ: [#12756](https://github.com/cheaper-inference/NexusAI/discussions/12756)
+- Oro: [#12779](https://github.com/kumarsumit68439-code/nexus-ai/issues/12779)
+- Ifọrọwọrọ: [#12756](https://github.com/kumarsumit68439-code/nexus-ai/discussions/12756)
 - Orisun: `src/shared/constants/providers/web-cookie.ts` (itumọ ti olupese)
 - HAR gbe wọle: `src/shared/utils/m365HarImport.ts`
 - Awọn aaye iwe-ẹri: `src/shared/providers/webSessionCredentials.ts`

@@ -71,7 +71,7 @@ Claude කේතය ප්‍රතිසාධන වින්‍යාසය �
 
 > NexusAI තවමත් ක්‍රියාත්මක වන අතරතුර, ප්‍රථමයෙන් [සේවාදායක වින්‍යාසය ප්‍රතිවර්තනය කරන්න](#revert-client-configuration).
 
-ගෝලීය npm ස්ථාපනයකට `nexusai uninstall` විධානය ඇත (v3.8.56 +). එය `nexusai` PM2 ක්‍රියාවලියක් තිබේ නම් එය මකා දමා ගෝලීය npm පැකේජය ඉවත් කරයි. මූලාශ්‍ර පිටවීමකින්, එකම අස්ථාපනය කරන්නා `npm run uninstall` සහ `npm run uninstall:full` ලෙස ක්‍රියාත්මක වේ. `npm run uninstall` ගෝලීය පැකේජය මඟ හරියි, එබැවින් `npm uninstall -g nexusai` සමඟ එකක් ඉවත් කරන්න.
+ගෝලීය npm ස්ථාපනයකට `nexusai uninstall` විධානය ඇත (v1.0.0 +). එය `nexusai` PM2 ක්‍රියාවලියක් තිබේ නම් එය මකා දමා ගෝලීය npm පැකේජය ඉවත් කරයි. මූලාශ්‍ර පිටවීමකින්, එකම අස්ථාපනය කරන්නා `npm run uninstall` සහ `npm run uninstall:full` ලෙස ක්‍රියාත්මක වේ. `npm run uninstall` ගෝලීය පැකේජය මඟ හරියි, එබැවින් `npm uninstall -g nexusai` සමඟ එකක් ඉවත් කරන්න.
 
 ### ඔබගේ දත්ත තබා ගන්න
 
@@ -139,9 +139,9 @@ docker rm nexusai
 docker volume rm nexusai-data
 
 # (Optional) Remove the image
-docker rmi cheaperinference/nexusai:latest
+docker rmi kumarsumit68439-code/nexusai:latest
 # Older installs pulled the legacy name:
-docker rmi diegosouzapw/nexusai:latest
+docker rmi kumarsumit68439-code/nexusai:latest
 ```
 
 ### Docker රචනා කරන්න

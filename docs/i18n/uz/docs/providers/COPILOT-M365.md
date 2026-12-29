@@ -168,8 +168,8 @@ Joylashtirilgan hisob ma’lumotlari uchun Test ulanishi hisob ma’lumotlari sh
 
 ## Ma'lumotnomalar
 
-- Muammo: [#12779](https://github.com/cheaper-inference/NexusAI/issues/12779)
-- Munozara: [#12756](https://github.com/cheaper-inference/NexusAI/discussions/12756)
+- Muammo: [#12779](https://github.com/kumarsumit68439-code/nexus-ai/issues/12779)
+- Munozara: [#12756](https://github.com/kumarsumit68439-code/nexus-ai/discussions/12756)
 - Manba: `src/shared/constants/providers/web-cookie.ts` (provayder ta'rifi)
 - HAR importi: `src/shared/utils/m365HarImport.ts`
 - Hisob ma'lumotlari maydonlari: `src/shared/providers/webSessionCredentials.ts`

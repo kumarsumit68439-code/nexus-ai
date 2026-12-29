@@ -71,7 +71,7 @@ La directory di lavoro differisce tra le macchine, quindi lo stesso repository p
 | Intestazione               | Valore                                                                        |
 | -------------------------- | ----------------------------------------------------------------------------- |
 | `x-nexusai-project`      | Nome del progetto, ad esempio `nexusai`                                     |
-| `x-nexusai-project-repo` | Telecomando normalizzato, ad esempio `github.com/cheaper-inference/NexusAI` |
+| `x-nexusai-project-repo` | Telecomando normalizzato, ad esempio `github.com/kumarsumit68439-code/nexus-ai` |
 
 Entrambi vengono letti solo per l'attribuzione; non vengono mai inoltrati al fornitore a monte.
 

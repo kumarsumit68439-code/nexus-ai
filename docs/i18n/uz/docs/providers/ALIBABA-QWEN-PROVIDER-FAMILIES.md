@@ -4,7 +4,7 @@
 
 ---
 
-Ushbu hujjat [#7854 soni](https://github.com/cheaper-inference/NexusAI/issues/7854) bo'yicha qarorni amalga oshirishni qayd etadi. Jamoat mahsulotlari to'rtta provayder oilasi sifatida taqdim etiladi. Hudud alohida mahsulot emas, ulanish ma'lumotlaridir.
+Ushbu hujjat [#7854 soni](https://github.com/kumarsumit68439-code/nexus-ai/issues/7854) bo'yicha qarorni amalga oshirishni qayd etadi. Jamoat mahsulotlari to'rtta provayder oilasi sifatida taqdim etiladi. Hudud alohida mahsulot emas, ulanish ma'lumotlaridir.
 
 ## Qaror
 

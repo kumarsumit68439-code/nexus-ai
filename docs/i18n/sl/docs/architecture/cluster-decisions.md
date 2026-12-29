@@ -4,7 +4,7 @@
 
 ---
 
-**status:** predlog (čaka na pregled @diegosouzapw)** Datum:** 2026-06-20** Ref.:** [#3932](https://github.com/cheaper-inference/NexusAI/issues/3932), PR #4381
+**status:** predlog (čaka na pregled @kumarsumit68439-code)** Datum:** 2026-06-20** Ref.:** [#3932](https://github.com/kumarsumit68439-code/nexus-ai/issues/3932), PR #4381
 
 ## Na kratko
 

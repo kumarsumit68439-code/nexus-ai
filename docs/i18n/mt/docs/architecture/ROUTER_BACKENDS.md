@@ -4,7 +4,7 @@
 
 ---
 
-> **Status:** Aċċettati ·** Kuntest:** [#5670](https://github.com/cheaper-inference/NexusAI/issues/5670), [#5603](https://github.com/cheaper-inference/NexusAI/issues/5603) ·** Kuntratt:** `domain/routing/routerBackends.ts` (il-kodiċi — tar-reġistru ittajpjat jinżel [#5868](https://github.com/cheaper-inference/NexusAI/pull/5868) )
+> **Status:** Aċċettati ·** Kuntest:** [#5670](https://github.com/kumarsumit68439-code/nexus-ai/issues/5670), [#5603](https://github.com/kumarsumit68439-code/nexus-ai/issues/5603) ·** Kuntratt:** `domain/routing/routerBackends.ts` (il-kodiċi — tar-reġistru ittajpjat jinżel [#5868](https://github.com/kumarsumit68439-code/nexus-ai/pull/5868) )
 
 Din ADR tindika kif `ts` (nattivi), `bifrost`, `cliproxy`, `9router`, u magni kompatibbli ma 'VibeProxy jirrelataw ma' xulxin, sabiex il-kontributuri jieqfu jgħaqqdu żewġ affarijiet li huma arkitettonikament distinti. Jiddokumenta r-reġistru ittajpjat introdott mix-xogħol tar-router-backend-reġistru bħala s-sors uniku tal-verità għal dak il-mudell.
 
@@ -32,7 +32,7 @@ kien `external` biss.
 
 ## Ir-reġistru — sors wieħed tal-verità
 
-Il-kuntratt `domain/routing/routerBackends.ts` (code lands with [#5868](https://github.com/cheaper-inference/NexusAI/pull/5868) ) jiddikjara kull magna darba, biċ-ċiklu tal-ħajja, il-kapaċitajiet, l-identità tas-servizz, il-port default, il-konfigurazzjoni tas-saħħa, u l-appoġġ tat-telemetrija tagħha. Il-konsumaturi jfittxu l-magni permezz ta' `getRouterBackend(id)`, `listRouterBackends()`, u `listRouterBackendsByCapability(cap)` minflok ma jġorru speċjali għal kull sidecar.
+Il-kuntratt `domain/routing/routerBackends.ts` (code lands with [#5868](https://github.com/kumarsumit68439-code/nexus-ai/pull/5868) ) jiddikjara kull magna darba, biċ-ċiklu tal-ħajja, il-kapaċitajiet, l-identità tas-servizz, il-port default, il-konfigurazzjoni tas-saħħa, u l-appoġġ tat-telemetrija tagħha. Il-konsumaturi jfittxu l-magni permezz ta' `getRouterBackend(id)`, `listRouterBackends()`, u `listRouterBackendsByCapability(cap)` minflok ma jġorru speċjali għal kull sidecar.
 
 | Backend     | Ċiklu tal-ħajja | Servizz (assi A) | Backend tar-relay (assi B) | Saħħa         | Port default |
 | ----------- | --------------- | ---------------- | -------------------------- | ------------- | ------------ |
@@ -42,7 +42,7 @@ Il-kuntratt `domain/routing/routerBackends.ts` (code lands with [#5868](https://
 | `9router`   | `supervised`    | `9router`        | — (fornitur)               | `/api/health` | 20130        |
 | `vibeproxy` | `external`      | —                | — (adapter tal-fornitur)   | `/v1/models`  | —            |
 
-¹ Il-promozzjoni ta' Bifrost għal servizz inkorporat `supervised` (installable/startable minn `/api/services/bifrost/`) tiġi ssorveljata [#5817](https://github.com/cheaper-inference/NexusAI/pull/5817) ; sakemm jingħaqad, Bifrost huwa `external` -only (li jista' jintlaħaq biss permezz ta' `BIFROST_BASE_URL`).
+¹ Il-promozzjoni ta' Bifrost għal servizz inkorporat `supervised` (installable/startable minn `/api/services/bifrost/`) tiġi ssorveljata [#5817](https://github.com/kumarsumit68439-code/nexus-ai/pull/5817) ; sakemm jingħaqad, Bifrost huwa `external` -only (li jista' jintlaħaq biss permezz ta' `BIFROST_BASE_URL`).
 
 `capabilities` (`chat`, `responses`, `streaming`, `tools`, `vision`, `oauth-backed`, `dashboard-embed`, `model-sync`, `native-hot-path`) ħalli lil min iċempel jiffiltra minn dak li magna tista' attwalment tagħmel aktar milli hard-coding fergħat per-id.
 
@@ -102,7 +102,7 @@ Ir-relay proxy path `/api/v1/relay/chat/completions` biss jagħżel backend tad-
   - `ts` / post-fallback: il-pipeline nattiv `open-sse` translator/executor.
 - **Tkessiħ:** per-`baseUrl` failure cooldown `bifrostCooldown.ts`.
 
-L-għażla hija** kollox jew xejn fil-livell tar-relay illum** — m'hemm l-ebda tpartit tal-magna għal kull fornitur jew għal kull talba fuq `release/v3.8.43`. Il-bieb għal kull talba qed jiġi miżjud mix-xogħol sidecar-manifest ( [#5869](https://github.com/cheaper-inference/NexusAI/pull/5869) manifest + [#5870](https://github.com/cheaper-inference/NexusAI/pull/5870) `shouldTryBifrostForRequest`), li jippermetti `auto` imur biss fornituri eliġibbli għall-manifest permezz ta' Bifrost.
+L-għażla hija** kollox jew xejn fil-livell tar-relay illum** — m'hemm l-ebda tpartit tal-magna għal kull fornitur jew għal kull talba fuq `release/v3.8.43`. Il-bieb għal kull talba qed jiġi miżjud mix-xogħol sidecar-manifest ( [#5869](https://github.com/kumarsumit68439-code/nexus-ai/pull/5869) manifest + [#5870](https://github.com/kumarsumit68439-code/nexus-ai/pull/5870) `shouldTryBifrostForRequest`), li jippermetti `auto` imur biss fornituri eliġibbli għall-manifest permezz ta' Bifrost.
 
 ## Integrazzjoni tad-dashboard
 

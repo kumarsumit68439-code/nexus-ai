@@ -4,7 +4,7 @@
 
 ---
 
-In dit document is het uitvoeringsbesluit voor [Issue #7854](https://github.com/cheaper-inference/NexusAI/issues/7854) vastgelegd. De publieke producten worden weergegeven als vier aanbiedersfamilies. Regio zijn verbindingsgegevens, geen afzonderlijk product.
+In dit document is het uitvoeringsbesluit voor [Issue #7854](https://github.com/kumarsumit68439-code/nexus-ai/issues/7854) vastgelegd. De publieke producten worden weergegeven als vier aanbiedersfamilies. Regio zijn verbindingsgegevens, geen afzonderlijk product.
 
 ## Beslissing
 

@@ -224,7 +224,7 @@ Avast and AVG run a heuristic that flags plain-text/Markdown files containing ma
      [System.IO.File]::ReadAllBytes("$PWD\NexusAI.Setup.<version>.exe"))
    [Convert]::ToBase64String($b)
    ```
-   आउटपुट `latest.yml` → `sha512` शी जुळले पाहिजे. तसे न झाल्यास, फाइल हटवा आणि फक्त [GitHub प्रकाशन पृष्ठावरून](https://github.com/cheaper-inference/NexusAI/releases) पुन्हा डाउनलोड करा.
+   आउटपुट `latest.yml` → `sha512` शी जुळले पाहिजे. तसे न झाल्यास, फाइल हटवा आणि फक्त [GitHub प्रकाशन पृष्ठावरून](https://github.com/kumarsumit68439-code/nexus-ai/releases) पुन्हा डाउनलोड करा.
 2. **+ वगळून पुनर्संचयित करा** — क्वारंटाइनमधून रोल-बॅक आयटम पुनर्संचयित करा आणि `%LOCALAPPDATA%\Programs\NexusAI` साठी एक अपवाद जोडा (कॅस्परस्की → सेटिंग्ज → धमकी आणि बहिष्कार), नंतर पुन्हा स्थापित करा.
 3. **खोट्या सकारात्मक अहवाल द्या** — <https://opentip.kaspersky.com/> वापरकर्ता-सबमिट केलेले FP अहवाल खरोखर अनुमत सूची वाढवतात.
 
@@ -408,7 +408,7 @@ v3.8.0 _पूर्वी_ इंपोर्ट केलेल्या क�
 2. **कायमस्वरूपी उपाय:** तुमच्या `docker run` कमांडमध्ये `-p 127.0.0.1:20128:20128` वापरून स्पष्टपणे IPv4 शी बाइंड करा:
    ```bash
    docker run -d --name nexusai --restart unless-stopped --stop-timeout 40 \
-     -p 127.0.0.1:20128:20128 -v nexusai-data:/app/data cheaperinference/nexusai:latest
+     -p 127.0.0.1:20128:20128 -v nexusai-data:/app/data kumarsumit68439-code/nexusai:latest
    ```
    यामुळे IPv4 बाइंड सक्तीने वापरला जातो आणि सर्व होस्ट इंटरफेसवर प्रॉक्सी उघडी पडणेही टाळले जाते.
 
@@ -814,7 +814,7 @@ nexusai serve --ready-timeout 180000
 
 ## तरीही अडकले?
 
-- **GitHub समस्या** : [github.com/cheaper-inference/NexusAI/issues](https://github.com/cheaper-inference/NexusAI/issues)
+- **GitHub समस्या** : [github.com/kumarsumit68439-code/nexus-ai/issues](https://github.com/kumarsumit68439-code/nexus-ai/issues)
 - **आर्किटेक्चर** : अंतर्गत तपशीलांसाठी [`docs/architecture/ARCHITECTURE.md`](../architecture/ARCHITECTURE.md) पहा
 - **API संदर्भ** : सर्व एंडपॉइंट्ससाठी [`docs/reference/API_REFERENCE.md`](../reference/API_REFERENCE.md) पहा
 - **आरोग्य डॅशबोर्ड** : तपासा** डॅशबोर्ड → आरोग्य** रिअल-टाइम सिस्टम स्थितीसाठी

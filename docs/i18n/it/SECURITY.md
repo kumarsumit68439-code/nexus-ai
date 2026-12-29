@@ -9,7 +9,7 @@
 Se scopri una vulnerabilità di sicurezza in NexusAI, segnalala in modo responsabile:
 
 1. **DO NOT** aprire un problema pubblico GitHub
-2. Utilizza [gli avvisi di sicurezza GitHub](https://github.com/cheaper-inference/NexusAI/security/advisories/new)
+2. Utilizza [gli avvisi di sicurezza GitHub](https://github.com/kumarsumit68439-code/nexus-ai/security/advisories/new)
 3. Includere: descrizione, passaggi di riproduzione e potenziale impatto
 
 ## Tempistiche di risposta
@@ -37,7 +37,7 @@ Dopo la 3.8.59 la versione successiva è** 3.9.0** , che apre la linea di suppor
 
 - **Cosa riceve `stable/v3` :** correzioni di bug, patch di sicurezza e aggiornamenti del provider. Le nuove funzionalità vanno al canale v4; la linea LTS è incentrata sulla stabilità. `npm install nexusai` (il tag dist `latest` ) rimane su v3 durante l'intero ciclo v4.
 - **Durata della finestra:** `stable/v3` riceve** correzioni di sicurezza e regressioni critiche per 12 mesi dopo il taglio 3.9.0 o fino a 90 giorni dopo la pubblicazione della v4.0.0 come `latest` — a seconda di quale evento sia successivo** . La data di fine risultante viene registrata nelle note di rilascio della versione 3.9.0 e in [`ROADMAP.md`](../../../ROADMAP.md) quando avviene il taglio.
-- **Segnalazione di una vulnerabilità nella linea LTS :** stesso canale di qualsiasi altra versione — un [avviso di sicurezza GitHub](https://github.com/cheaper-inference/NexusAI/security/advisories/new) privato, mai un problema pubblico. Di' quale versione hai testato (ad esempio `3.9.2`); le correzioni arrivano su `stable/v3` e vengono inoltrate alla v4.
+- **Segnalazione di una vulnerabilità nella linea LTS :** stesso canale di qualsiasi altra versione — un [avviso di sicurezza GitHub](https://github.com/kumarsumit68439-code/nexus-ai/security/advisories/new) privato, mai un problema pubblico. Di' quale versione hai testato (ad esempio `3.9.2`); le correzioni arrivano su `stable/v3` e vengono inoltrate alla v4.
 - **Base di sicurezza al taglio LTS :** lo stato misurato dello scanner, la protezione del percorso e le prove delle credenziali pubbliche sono registrati in [`docs/security/LTS_SECURITY_BASELINE.md`](../../security/LTS_SECURITY_BASELINE.md).
 
 ---
@@ -202,7 +202,7 @@ docker run -d \
   -e JWT_SECRET="$(openssl rand -base64 48)" \
   -e API_KEY_SECRET="$(openssl rand -hex 32)" \
   -e STORAGE_ENCRYPTION_KEY="$(openssl rand -hex 32)" \
-  cheaperinference/nexusai:latest
+  kumarsumit68439-code/nexusai:latest
 ```
 
 ---

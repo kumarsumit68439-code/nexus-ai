@@ -33,7 +33,7 @@ docker buildx imagetools inspect ghcr.io/cheaper-inference/nexusai:<version> --f
 docker buildx imagetools inspect ghcr.io/cheaper-inference/nexusai:<version> --format '{{ json .Provenance }}'
 ```
 
-Նույն հրամաններն աշխատում են `-web`, `-bun` և `-web-bun` պիտակների վերջածանցների և Docker Hub-ի `diegosouzapw/nexusai` պատկերի հետ:
+Նույն հրամաններն աշխատում են `-web`, `-bun` և `-web-bun` պիտակների վերջածանցների և Docker Hub-ի `kumarsumit68439-code/nexusai` պատկերի հետ:
 
 ## ⚠️ CVE Տարբերություն (արգելափակող osv/Trivy դարպասներ)
 

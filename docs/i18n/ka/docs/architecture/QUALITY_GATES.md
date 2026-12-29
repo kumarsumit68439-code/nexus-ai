@@ -518,7 +518,7 @@ base ვერ განისაზღვრა. გამოსვლის �
   `syncE2eTimings` არ იქნება), `ui-keys` (წაშლის `en.json`-იდან ამოღებულ key-ებს და, `--rewritten-since=<ref>`-თან ერთად — ნაგულისხმევად `origin/main` — ხელახლა რიგში აყენებს ბოლო release-ის შემდეგ გადაწერილ ინგლისურ მნიშვნელობებს; მნიშვნელობები ითარგმნება იმავე გაშვებაში environment-ში ან `.env`-ში კონფიგურირებული backend-ით (`NEXUSAI_TRANSLATION_*`, იკითხება მხოლოდ ეს key-ები) ან Google engine-ით. Backend-ის გარეშე ის არასოდეს წერს `__MISSING__` marker-ებს: release profile ვერ გადის, nightly გამოტოვებს key-ებს, ხოლო `--allow-untranslated` მათ განზრახ წერს), `llm-mirrors` და `verify-generated` (ჩაწერის შემდეგ release რეჟიმში `check:generated-artifacts`
   და `check:agent-skills-sync` უნდა გავიდეს წარმატებით; გამოტოვებულია `--check`-ში და მაშინ, როდესაც
   `--only` მას არ მოიცავს; შეცდომა არის exit 2). `changelog` step არჩევითია (`--with-changelog`, მხოლოდ release profile-ში). `--profile=nightly`
-  არასოდეს ეხება version claim-ს. `-- --check`-თან ერთად ის არაფერს წერს და აბრუნებს exit 1-ს, როდესაც რომელიმე ფაილი შეიცვლებოდა ან managed მნიშვნელობას ხელით რედაქტირება სჭირდება (ჩამოთვლის ორივეს); infrastructure failure-ისას აბრუნებს exit 2-ს. `--json` შედეგს JSON-ის სახით ბეჭდავს. `docker-pulls` step Docker Hub-ზე `diegosouzapw/nexusai`-ისა და `cheaperinference/nexusai`-ის pull count-ებს აჯამებს და formatted badge-ს `docs/badges/docker-pulls.json`-ში წერს. Step გამოტოვებულია `--check`-ში და refresh გრძელდება არსებული badge file-ის უცვლელად შენარჩუნებით, თუ Docker Hub-ის request ვერ შესრულდა.
+  არასოდეს ეხება version claim-ს. `-- --check`-თან ერთად ის არაფერს წერს და აბრუნებს exit 1-ს, როდესაც რომელიმე ფაილი შეიცვლებოდა ან managed მნიშვნელობას ხელით რედაქტირება სჭირდება (ჩამოთვლის ორივეს); infrastructure failure-ისას აბრუნებს exit 2-ს. `--json` შედეგს JSON-ის სახით ბეჭდავს. `docker-pulls` step Docker Hub-ზე `kumarsumit68439-code/nexusai`-ისა და `kumarsumit68439-code/nexusai`-ის pull count-ებს აჯამებს და formatted badge-ს `docs/badges/docker-pulls.json`-ში წერს. Step გამოტოვებულია `--check`-ში და refresh გრძელდება არსებული badge file-ის უცვლელად შენარჩუნებით, თუ Docker Hub-ის request ვერ შესრულდა.
 - `docs/reference/derived-facts.json` არის facts-ის snapshot, რომელიც ბოლო refresh-მა გამოიყენა. მას მხოლოდ refresh წერს. README SVG generator-ები მას კითხულობენ, ხოლო PR-time unit test-ები commit-ებულ docs-სა და generated file-ებს მას ადარებენ — არასოდეს live code-ს. Suite-ის ერთადერთი live comparison არის „release refresh ხურავს ციკლს“ `tests/unit/check-docs-counts-sync.test.ts`-ში: live facts-ით refresh-ის rewrite plan-ის მეხსიერებაში გამოყენებისას აღარ რჩება არცერთი STRICT drift, რომელსაც ის არ აცნობებს, და ხელახლა დაგეგმვა არაფერს ცვლის.
 
 ლოკალურად გასამეორებლად (ლოკალური გაშვება ნაგულისხმევად `release`-ზე მუშაობს):
@@ -804,7 +804,7 @@ base-red issue, რომელიც merge-ებს აჩერებს. გ
 "not measured".
 
 რელიზის ფარგლები კითხულობს **რეპოზიტორიის მდგომარეობას, რომელიც განრიგის მიხედვით ახლდება — არა თითოეული PR-ის მიხედვით.**
-`gh api repos/cheaper-inference/NexusAI/code-scanning/default-setup` აბრუნებს
+`gh api repos/kumarsumit68439-code/nexus-ai/code-scanning/default-setup` აბრუნებს
 `state: configured`, `schedule: weekly`: ეს GitHub-ის default-setup სკანირებაა და არა თითოეულ
 push-ზე შესრულებული ანალიზი. შედეგად, მას შემდეგ, რაც გაფრთხილებების **გამომსწორებელი** PR
 დამერჯდება, რელიზის ფარგლები კვლავ ძველ, უფრო მაღალ რაოდენობას კითხულობს, სანამ შემდეგი

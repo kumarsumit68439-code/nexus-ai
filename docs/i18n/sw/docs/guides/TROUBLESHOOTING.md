@@ -226,7 +226,7 @@ Faili inazoripoti ni sehemu za hisa za utegemezi uliotangazwa, wa chanzo-wazi ul
      [System.IO.File]::ReadAllBytes("$PWD\NexusAI.Setup.<version>.exe"))
    [Convert]::ToBase64String($b)
    ```
-   Matokeo lazima yalingane `latest.yml` → `sha512`. Ikiwa haifanyi hivyo, futa faili na upakue tena kutoka kwa [ukurasa wa matoleo ya GitHub](https://github.com/cheaper-inference/NexusAI/releases) pekee .
+   Matokeo lazima yalingane `latest.yml` → `sha512`. Ikiwa haifanyi hivyo, futa faili na upakue tena kutoka kwa [ukurasa wa matoleo ya GitHub](https://github.com/kumarsumit68439-code/nexus-ai/releases) pekee .
 2. **Rejesha + kuwatenga** — kurejesha vipengee vilivyoviringishwa kutoka kwa karantini na uongeze kutengwa kwa `%LOCALAPPDATA%\Programs\NexusAI` (Mipangilio ya Kaspersky → → Vitisho na Vighairi), kisha usakinishe upya.
 3. **Ripoti chanya ya uwongo** — <https://opentip.kaspersky.com/>. Ripoti za FP zilizowasilishwa na mtumiaji zinaharakisha kikweli uorodheshaji wa viingilio.
 
@@ -410,7 +410,7 @@ angalia [`docs/guides/KIRO_SETUP.md`](./KIRO_SETUP.md).
 2. **Suluhisho la kudumu:** Fanya bind kwa IPv4 moja kwa moja kwa kutumia `-p 127.0.0.1:20128:20128` kwenye amri yako ya `docker run`:
    ```bash
    docker run -d --name nexusai --restart unless-stopped --stop-timeout 40 \
-     -p 127.0.0.1:20128:20128 -v nexusai-data:/app/data cheaperinference/nexusai:latest
+     -p 127.0.0.1:20128:20128 -v nexusai-data:/app/data kumarsumit68439-code/nexusai:latest
    ```
    Hii hulazimisha bind ya IPv4 na pia huepuka kufichua proxy kwenye interface zote za host.
 
@@ -816,7 +816,7 @@ Dalili zaidi:
 
 ## Bado Umekwama?
 
-- **GitHub Masuala** : [github.com/cheaper-inference/NexusAI/issues](https://github.com/cheaper-inference/NexusAI/issues)
+- **GitHub Masuala** : [github.com/kumarsumit68439-code/nexus-ai/issues](https://github.com/kumarsumit68439-code/nexus-ai/issues)
 - **Usanifu** : Tazama [`docs/architecture/ARCHITECTURE.md`](../architecture/ARCHITECTURE.md) kwa maelezo ya ndani
 - **API Rejea** : Tazama [`docs/reference/API_REFERENCE.md`](../reference/API_REFERENCE.md) kwa miisho yote
 - **Dashibodi ya Afya** : Angalia** Dashibodi → Afya** kwa hali ya mfumo wa wakati halisi

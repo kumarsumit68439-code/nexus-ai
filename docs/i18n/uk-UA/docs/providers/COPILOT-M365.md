@@ -168,8 +168,8 @@ NexusAI сканує HAR на Chathub WebSocket URL, витягує `access_toke
 
 ## Список літератури
 
-- Випуск: [#12779](https://github.com/cheaper-inference/NexusAI/issues/12779)
-- Обговорення: [#12756](https://github.com/cheaper-inference/NexusAI/discussions/12756)
+- Випуск: [#12779](https://github.com/kumarsumit68439-code/nexus-ai/issues/12779)
+- Обговорення: [#12756](https://github.com/kumarsumit68439-code/nexus-ai/discussions/12756)
 - Джерело: `src/shared/constants/providers/web-cookie.ts` (визначення постачальника)
 - Імпорт HAR : `src/shared/utils/m365HarImport.ts`
 - Поля облікових даних: `src/shared/providers/webSessionCredentials.ts`

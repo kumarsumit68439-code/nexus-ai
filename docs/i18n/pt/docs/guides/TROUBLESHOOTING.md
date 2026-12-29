@@ -219,7 +219,7 @@ Os ficheiros sinalizados são partes de stock de dependências de código aberto
      [System.IO.File]::ReadAllBytes("$PWD\NexusAI.Setup.<version>.exe"))
    [Convert]::ToBase64String($b)
    ```
-   A saída deve corresponder `latest.yml` → `sha512`. Caso contrário, exclua o arquivo e baixe novamente apenas na [página de lançamentos GitHub](https://github.com/cheaper-inference/NexusAI/releases).
+   A saída deve corresponder `latest.yml` → `sha512`. Caso contrário, exclua o arquivo e baixe novamente apenas na [página de lançamentos GitHub](https://github.com/kumarsumit68439-code/nexus-ai/releases).
 2. **Restaurar eliminação +** — restaura os itens revertidos da quarentena e adiciona uma exclusão para `%LOCALAPPDATA%\Programs\NexusAI` (Kaspersky → Configurações → Ameaças e Exclusões) e, em seguida, reinstale.
 3. **Reportar o falso positivo** — <https://opentip.kaspersky.com/>. Os relatórios FP enviados pelo usuário aceleram genuinamente a inclusão na lista de permissões.
 
@@ -403,7 +403,7 @@ consulte [`docs/guides/KIRO_SETUP.md`](./KIRO_SETUP.md).
 2. **Correção permanente:** Associe explicitamente ao IPv4 utilizando `-p 127.0.0.1:20128:20128` no comando `docker run`:
    ```bash
    docker run -d --name nexusai --restart unless-stopped --stop-timeout 40 \
-     -p 127.0.0.1:20128:20128 -v nexusai-data:/app/data cheaperinference/nexusai:latest
+     -p 127.0.0.1:20128:20128 -v nexusai-data:/app/data kumarsumit68439-code/nexusai:latest
    ```
    Isto força a associação ao IPv4 e também evita expor o proxy em todas as interfaces do host.
 
@@ -809,7 +809,7 @@ Mais sintomas:
 
 ## Ainda preso?
 
-- **Problemas GitHub** : [github.com/cheaper-inference/NexusAI/issues](https://github.com/cheaper-inference/NexusAI/issues)
+- **Problemas GitHub** : [github.com/kumarsumit68439-code/nexus-ai/issues](https://github.com/kumarsumit68439-code/nexus-ai/issues)
 - **Arquitetura** : Consulte [`docs/architecture/ARCHITECTURE.md`](../architecture/ARCHITECTURE.md) para obter detalhes internos
 - **Referência API** : Consulte [`docs/reference/API_REFERENCE.md`](../reference/API_REFERENCE.md) para todos os endpoints
 - **Painel de saúde** : Verificação** Painel → Saúde** para o estado do sistema em tempo real

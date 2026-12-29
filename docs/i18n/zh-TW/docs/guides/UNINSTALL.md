@@ -71,7 +71,7 @@ Claude代碼應使用復原的配置進行回應。如果它仍然指向已停�
 
 > 首先在NexusAI仍在運行時[恢復客戶端配置](#revert-client-configuration)。
 
-全域 npm 安裝具有`nexusai uninstall`指令 (v3.8.56 +)。它會刪除`nexusai` PM2進程（如果有），並刪除全域 npm 套件。從來源檢查中，相同的卸載程式以`npm run uninstall`和`npm run uninstall:full`運行。 `npm run uninstall`會跳過全域包，因此使用`npm uninstall -g nexusai`刪除一個包。
+全域 npm 安裝具有`nexusai uninstall`指令 (v1.0.0 +)。它會刪除`nexusai` PM2進程（如果有），並刪除全域 npm 套件。從來源檢查中，相同的卸載程式以`npm run uninstall`和`npm run uninstall:full`運行。 `npm run uninstall`會跳過全域包，因此使用`npm uninstall -g nexusai`刪除一個包。
 
 ### 保留您的數據
 
@@ -139,9 +139,9 @@ docker rm nexusai
 docker volume rm nexusai-data
 
 # (Optional) Remove the image
-docker rmi cheaperinference/nexusai:latest
+docker rmi kumarsumit68439-code/nexusai:latest
 # Older installs pulled the legacy name:
-docker rmi diegosouzapw/nexusai:latest
+docker rmi kumarsumit68439-code/nexusai:latest
 ```
 
 ### Docker撰寫

@@ -195,7 +195,7 @@ Please submit an appeal to continue using this product.
 
 - `open-sse/executors/antigravity.ts` — อ่าน `process.env.ANTIGRAVITY_CREDITS`
 - ประปาข้อมูลรับรอง `src/lib/oauth/providers/antigravity.ts` —
-- รายงานเหตุการณ์ดั้งเดิม: การสนทนา [#1183](https://github.com/cheaper-inference/NexusAI/discussions/1183)
+- รายงานเหตุการณ์ดั้งเดิม: การสนทนา [#1183](https://github.com/kumarsumit68439-code/nexus-ai/discussions/1183)
 
 ### รถเทียมข้างรถจักรยานยนต์ Go TLS ที่เป็นอุปกรณ์เสริมสำหรับโปรไฟล์ `cli`
 

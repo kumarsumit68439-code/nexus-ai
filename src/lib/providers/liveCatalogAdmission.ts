@@ -9,7 +9,7 @@
  * model ids and admission metadata from `GET /api/synced-available-models` (`liveCatalog`).
  */
 
-import { isUnverifiedCheaperInferenceBatchVariant } from "@nexusai/open-sse/config/providers/registry/cheaperinference/modelPolicy";
+import { isUnverifiedCheaperInferenceBatchVariant } from "@nexusai/open-sse/config/providers/registry/kumarsumit68439-code/modelPolicy";
 import {
   claudeEffortLevelsFor,
   shouldExposeClaudeEffortVariants,

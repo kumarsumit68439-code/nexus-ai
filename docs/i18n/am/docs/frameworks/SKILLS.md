@@ -133,7 +133,7 @@ enum SkillStatus {
 - **ባንዲራ አጥፋ (ነባሪ)።** NexusAI ክህሎትን ያካሂዳል እና ውጤቱን ወደ ምላሹ ያክላል, [በመሳሪያ ጥሪ መጥለፍ](#tool-call-interception) ውስጥ እንደተገለጸው, ነገር ግን ሞዴሉን እንደገና አይጠራውም, ስለዚህ ሞዴሉ ውጤቱን ፈጽሞ አያየውም. በውይይት ሲጠናቀቅ ምላሹ አሁንም በአምሳያው የመሳሪያ ጥሪ (`finish_reason: "tool_calls"`) ያበቃል እና ውጤቱን በ `tool_results` ውስጥ ይይዛል። ለመቀጠል ደንበኛው ውጤቱን ወደ ራሱ መላክ አለበት.
 - **ጠቁም።** ለቻት ማጠናቀቂያዎች (`/v1/chat/completions`) እና Anthropic መልእክቶች (`/v1/messages`)፣ NexusAI የክህሎት ውጤቱን ወደ ሞዴሉ ይልካል እና የአምሳያው ቀጣዩን መልስ (`src/lib/skills/serverOwnedToolLoop.ts`) ይመልሳል። በ120 ሰከንድ ባጀት (`LOOP_BUDGET_MS`) ውስጥ ቢበዛ 3 ተከታታይ ጥሪዎችን ያደርጋል (`MAX_FOLLOW_UPS`)። ምልክቱ ቀደም ብሎ ይቆማል፣ እና ምላሹ እስካሁን የተሰበሰበውን የችሎታ ውጤት ይይዛል፣ ሞዴሉ እንዲሁ ደንበኛው ያሳወቀውን መሳሪያ ሲጠራ፣ የመሳሪያው ውጤት የመጠን ገደቡ ላይ ሲደርስ ወይም የክትትል ቆጠራው ወይም የበጀት ጊዜው ሲያልቅ።
 
-ምልክቱ የሚሄደው ለእነዚያ ሁለት APIs ብቻ ነው። ለዥረት ጥያቄዎች ወይም ለ ምላሾች API (`/v1/responses`)፣ ባንዲራ ምንም ቢልም (`open-sse/handlers/chatCore/serverOwnedToolLoopGate.ts`) በጭራሽ አይሰራም። በዥረት መልቀቅ ጥያቄዎች ላይ ማስኬድ በ [#22478](https://github.com/cheaper-inference/NexusAI/issues/22478) ውስጥ ክትትል ይደረግበታል።
+ምልክቱ የሚሄደው ለእነዚያ ሁለት APIs ብቻ ነው። ለዥረት ጥያቄዎች ወይም ለ ምላሾች API (`/v1/responses`)፣ ባንዲራ ምንም ቢልም (`open-sse/handlers/chatCore/serverOwnedToolLoopGate.ts`) በጭራሽ አይሰራም። በዥረት መልቀቅ ጥያቄዎች ላይ ማስኬድ በ [#22478](https://github.com/kumarsumit68439-code/nexus-ai/issues/22478) ውስጥ ክትትል ይደረግበታል።
 
 ---
 

@@ -1,1 +1,1 @@
-- **feat(cli-tools):** AtomCode has a setup card on the CLI Code page, with install detection and a status that shows whether its `config.toml` points at NexusAI ([#24288](https://github.com/cheaper-inference/NexusAI/pull/24288) — thanks @TheoCui-Saulcy).
+- **feat(cli-tools):** AtomCode has a setup card on the CLI Code page, with install detection and a status that shows whether its `config.toml` points at NexusAI ([#24288](https://github.com/kumarsumit68439-code/nexus-ai/pull/24288) — thanks @TheoCui-Saulcy).

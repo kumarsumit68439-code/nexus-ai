@@ -1,1 +1,1 @@
-- **fix(providers):** OpenRouter image generation and edit combos now recognize the full OpenRouter image catalog instead of dropping valid image models as unusable targets ([#24350](https://github.com/cheaper-inference/NexusAI/pull/24350)) — thanks @tiangao88, @djaffer
+- **fix(providers):** OpenRouter image generation and edit combos now recognize the full OpenRouter image catalog instead of dropping valid image models as unusable targets ([#24350](https://github.com/kumarsumit68439-code/nexus-ai/pull/24350)) — thanks @tiangao88, @djaffer

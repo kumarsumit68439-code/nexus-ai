@@ -585,7 +585,7 @@ The commands behind it:
   never touches a version claim. With `-- --check` it writes nothing and exits 1 when any file
   would change or a managed value needs a manual edit (listing both); exit 2 on an
   infrastructure failure. `--json` prints the result as JSON. The `docker-pulls` step sums the
-  pull counts of `diegosouzapw/nexusai` and `cheaperinference/nexusai` on Docker Hub and writes
+  pull counts of `kumarsumit68439-code/nexusai` and `kumarsumit68439-code/nexusai` on Docker Hub and writes
   the formatted badge to `docs/badges/docker-pulls.json`. The step is skipped in `--check`, and
   the refresh continues with any existing badge file intact if a Docker Hub request fails.
 - `docs/reference/derived-facts.json` is the snapshot of the facts the last refresh used. Only
@@ -927,7 +927,7 @@ DRIFT. Turning it on in `nightly-release-green.yml` also needs `security-events:
 measured".
 
 The release scope reads **repo state, refreshed on a schedule — not per PR.**
-`gh api repos/cheaper-inference/NexusAI/code-scanning/default-setup` reports
+`gh api repos/kumarsumit68439-code/nexus-ai/code-scanning/default-setup` reports
 `state: configured`, `schedule: weekly`: GitHub's default-setup scan, not a per-push
 analysis. Consequence: after a PR that FIXES alerts merges, the release scope keeps reading
 the old, higher count until the next scheduled scan runs. Open PRs are judged in the PR

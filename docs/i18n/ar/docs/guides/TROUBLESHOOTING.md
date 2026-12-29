@@ -225,7 +225,7 @@ npx playwright install chromium
      [System.IO.File]::ReadAllBytes("$PWD\NexusAI.Setup.<version>.exe"))
    [Convert]::ToBase64String($b)
    ```
-   يجب أن يتطابق الإخراج مع `latest.yml` → `sha512`. إذا لم يحدث ذلك، فاحذف الملف وأعد تنزيله فقط من [صفحة إصدارات GitHub](https://github.com/cheaper-inference/NexusAI/releases).
+   يجب أن يتطابق الإخراج مع `latest.yml` → `sha512`. إذا لم يحدث ذلك، فاحذف الملف وأعد تنزيله فقط من [صفحة إصدارات GitHub](https://github.com/kumarsumit68439-code/nexus-ai/releases).
 2. **استعادة استبعاد +** — قم باستعادة العناصر التي تم إرجاعها من العزل وإضافة استثناء لـ `%LOCALAPPDATA%\Programs\NexusAI` (إعدادات Kaspersky → → التهديدات والاستثناءات)، ثم أعد التثبيت.
 3. **الإبلاغ عن النتيجة الإيجابية الكاذبة** — <https://opentip.kaspersky.com/>. تعمل تقارير FP المقدمة من المستخدم على تسريع القائمة المسموح بها بشكل حقيقي.
 
@@ -409,7 +409,7 @@ OIDC مخصصًا له. وبذلك يكون الاتصال معزولًا بال
 2. **إصلاح دائم:** اربط بـ IPv4 صراحةً باستخدام `-p 127.0.0.1:20128:20128` في أمر `docker run`:
    ```bash
    docker run -d --name nexusai --restart unless-stopped --stop-timeout 40 \
-     -p 127.0.0.1:20128:20128 -v nexusai-data:/app/data cheaperinference/nexusai:latest
+     -p 127.0.0.1:20128:20128 -v nexusai-data:/app/data kumarsumit68439-code/nexusai:latest
    ```
    يفرض هذا الربط عبر IPv4، كما يمنع تعريض الوكيل على جميع واجهات المضيف.
 
@@ -814,7 +814,7 @@ nexusai serve --ready-timeout 180000
 
 ## لا تزال عالقة؟
 
-- **قضايا GitHub** : [github.com/cheaper-inference/NexusAI/issues](https://github.com/cheaper-inference/NexusAI/issues)
+- **قضايا GitHub** : [github.com/kumarsumit68439-code/nexus-ai/issues](https://github.com/kumarsumit68439-code/nexus-ai/issues)
 - **بنيان** : انظر [`docs/architecture/ARCHITECTURE.md`](../architecture/ARCHITECTURE.md) للحصول على التفاصيل الداخلية
 - **مرجع API** : انظر [`docs/reference/API_REFERENCE.md`](../reference/API_REFERENCE.md) لجميع نقاط النهاية
 - **لوحة المعلومات الصحية** : يفحص** لوحة القيادة → الصحة** لحالة النظام في الوقت الحقيقي

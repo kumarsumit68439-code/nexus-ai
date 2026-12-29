@@ -71,7 +71,7 @@ Directorul de lucru diferă între mașini, astfel încât același depozit poat
 | Antet                      | Valoare                                                                      |
 | -------------------------- | ---------------------------------------------------------------------------- |
 | `x-nexusai-project`      | Numele proiectului, de exemplu `nexusai`                                   |
-| `x-nexusai-project-repo` | Telecomanda normalizată, de exemplu `github.com/cheaper-inference/NexusAI` |
+| `x-nexusai-project-repo` | Telecomanda normalizată, de exemplu `github.com/kumarsumit68439-code/nexus-ai` |
 
 Ambele sunt citite doar pentru atribuire; nu sunt niciodată redirecționate către furnizorul din amonte.
 

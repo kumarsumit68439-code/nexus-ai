@@ -33,7 +33,7 @@ docker buildx imagetools inspect ghcr.io/cheaper-inference/nexusai:<version> --f
 docker buildx imagetools inspect ghcr.io/cheaper-inference/nexusai:<version> --format '{{ json .Provenance }}'
 ```
 
-একই কমান্ড `-web`, `-bun`, এবং `-web-bun` ট্যাগ প্রত্যয় এবং Docker হাবের `diegosouzapw/nexusai` চিত্রের সাথে কাজ করে।
+একই কমান্ড `-web`, `-bun`, এবং `-web-bun` ট্যাগ প্রত্যয় এবং Docker হাবের `kumarsumit68439-code/nexusai` চিত্রের সাথে কাজ করে।
 
 ## ⚠️ CVE বৈচিত্র্য (osv/Trivy গেট ব্লক করা)
 

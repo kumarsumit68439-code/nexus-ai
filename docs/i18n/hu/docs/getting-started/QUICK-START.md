@@ -21,15 +21,15 @@ npm install -g nexusai
 ### B lehetőség: Docker
 
 ```bash
-docker run -d --name nexusai -p 20128:20128 cheaperinference/nexusai:latest
+docker run -d --name nexusai -p 20128:20128 kumarsumit68439-code/nexusai:latest
 ```
 
-`:latest` a legmagasabb** közzétett** stabil SemVer. Ez igen** nem** track git `main`. A `cheaperinference/nexusai:X.Y.Z` rögzítése GitOps számára. Lásd: [Képcímkék/Kiadási csatornák](../guides/DOCKER_GUIDE.md#release-channels).
+`:latest` a legmagasabb** közzétett** stabil SemVer. Ez igen** nem** track git `main`. A `kumarsumit68439-code/nexusai:X.Y.Z` rögzítése GitOps számára. Lásd: [Képcímkék/Kiadási csatornák](../guides/DOCKER_GUIDE.md#release-channels).
 
 ### C lehetőség: Forrásból
 
 ```bash
-git clone https://github.com/cheaper-inference/NexusAI.git
+git clone https://github.com/kumarsumit68439-code/nexus-ai.git
 cd NexusAI
 npm install
 npm run dev
@@ -164,4 +164,4 @@ Az NexusAI automatikusan kihagyja a hibás szolgáltatókat, és megpróbálkozi
 
 - **[Hibaelhárítás](../guides/TROUBLESHOOTING.md)** — Gyakori problémák és javítások
 - **[Discord](https://discord.gg/U47eFqAXCn)** — közösségi támogatás
-- **[GitHub problémák](https://github.com/cheaper-inference/NexusAI/issues)** — Hibák jelentése
+- **[GitHub problémák](https://github.com/kumarsumit68439-code/nexus-ai/issues)** — Hibák jelentése

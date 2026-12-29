@@ -25,7 +25,7 @@ after(async () => {
   fs.rmSync(testDir, { recursive: true, force: true });
 });
 
-const provider = "cheaperinference";
+const provider = "kumarsumit68439-code";
 const pricing = { input: 2, cached: 0.2, cache_creation: 2.5, output: 10, reasoning: 20 };
 const cases = [
   { endpoint: "/v1/messages", model: "claude-haiku-4.5", format: "message" },
@@ -49,7 +49,7 @@ for (const { endpoint, model, format } of cases) {
     }
     const upstream = t.mock.method(globalThis, "fetch", async (url: string | URL | Request) => {
       if (useAnthropicUpstream) {
-        assert.equal(String(url), "https://api.cheaperinference.com/v1/messages");
+        assert.equal(String(url), "https://api.kumarsumit68439-code.com/v1/messages");
         return Response.json({
           id: "msg_kea_9624",
           type: "message",
@@ -66,7 +66,7 @@ for (const { endpoint, model, format } of cases) {
           },
         });
       }
-      assert.equal(String(url), "https://api.cheaperinference.com/v1/chat/completions");
+      assert.equal(String(url), "https://api.kumarsumit68439-code.com/v1/chat/completions");
       return Response.json({
         id: "chatcmpl-kea-9624",
         object: "chat.completion",

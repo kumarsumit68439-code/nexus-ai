@@ -14,7 +14,7 @@ import { useBannerDismissal } from "./useBannerDismissal";
 // This used to go through our own link.nexusai.online shortener for click
 // metrics, but that domain no longer resolves after the move to omniskill.online.
 const MARKETPLACE_URL =
-  "https://marketplace.visualstudio.com/items?itemName=diegosouzapw.omnicopilot";
+  "https://marketplace.visualstudio.com/items?itemName=kumarsumit68439-code.omnicopilot";
 
 // VS Code's brand blue, the banner's tint.
 const VSCODE_BRAND_COLOR = "#007ACC";

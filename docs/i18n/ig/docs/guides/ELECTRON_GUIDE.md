@@ -39,7 +39,7 @@ Ekwenyere na `electron/package.json`:
 | `electron-builder` | `^26.18.0`                                                     |
 | `electron-updater` | `^6.8.11`                                                      |
 | `better-sqlite3`   | mgbọrọgwụ `^13.0.3` (Node-API prebuilds — no Electron rebuild) |
-| Ụdị ngwa           | `3.8.56`                                                       |
+| Ụdị ngwa           | `1.0.0`                                                       |
 | Ngwa id            | `online.nexusai.desktop`                                     |
 | Aha ngwaahịa       | `NexusAI`                                                    |
 
@@ -208,7 +208,7 @@ Tọọ site na `session.defaultSession.webRequest.onHeadersReceived`. Ntuziaka 
 
 ## Melite onwe ya
 
-Na-eji `electron-updater` na onye na-eweta GitHub (`cheaper-inference/NexusAI`).
+Na-eji `electron-updater` na onye na-eweta GitHub (`kumarsumit68439-code/nexus-ai`).
 
 - `autoDownload = false`, `autoInstallOnAppQuit = true`
 - Ihe omume ezigara onye nrụpụta site na `update-status` IPC: `checking`, `available`, `not-available`, `downloading` (ya na `percent`), `downloaded`, `error`
@@ -327,7 +327,7 @@ Ihe eji eme ihe na `electron/dist-electron/`:
 - `NexusAI-X.Y.Z-mac.dmg`, `NexusAI-X.Y.Z-arm64-mac.dmg` (macOS)
 - `NexusAI-X.Y.Z.AppImage`, `nexusai-desktop_X.Y.Z_amd64.deb` (Linux)
 
-A na-ebipụta mwepụta na GitHub Releases (`cheaper-inference/NexusAI`), nke bụkwa ebe `electron-updater` na-enyocha nsụgharị ọhụrụ.
+A na-ebipụta mwepụta na GitHub Releases (`kumarsumit68439-code/nexus-ai`), nke bụkwa ebe `electron-updater` na-enyocha nsụgharị ọhụrụ.
 
 ## Nchọpụta nsogbu
 

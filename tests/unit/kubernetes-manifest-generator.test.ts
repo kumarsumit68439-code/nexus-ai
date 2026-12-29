@@ -239,26 +239,26 @@ test("generated ConfigMap keeps the MiniMax Code sign-in on the data volume", ()
 
 // The default image is the Cheaper Inference Docker Hub repository; the Helm chart and the
 // static base manifest point at the same name, so the three ways to deploy agree.
-// diegosouzapw/nexusai still receives every release (legacy name, same digests).
-test("default image is cheaperinference/nexusai in the generator, the Helm chart and the base manifest", () => {
+// kumarsumit68439-code/nexusai still receives every release (legacy name, same digests).
+test("default image is kumarsumit68439-code/nexusai in the generator, the Helm chart and the base manifest", () => {
   for (const target of ["local", "vps"] as const) {
     const spec = defaultSpec(target);
-    assert.equal(spec.image.repository, "cheaperinference/nexusai");
+    assert.equal(spec.image.repository, "kumarsumit68439-code/nexusai");
     const deployment = ofKind(docsFor(spec), "Deployment") as {
       spec?: { template?: { spec?: { containers?: { image?: string }[] } } };
     };
     assert.equal(
       deployment.spec?.template?.spec?.containers?.[0]?.image,
-      `cheaperinference/nexusai:${spec.image.tag}`
+      `kumarsumit68439-code/nexusai:${spec.image.tag}`
     );
   }
   const values = yamlLoad(
     fs.readFileSync(path.join(REPO_ROOT, "deploy/helm/nexusai/values.yaml"), "utf8")
   ) as { image?: { repository?: string } };
-  assert.equal(values.image?.repository, "cheaperinference/nexusai");
+  assert.equal(values.image?.repository, "kumarsumit68439-code/nexusai");
   const base = fs.readFileSync(
     path.join(REPO_ROOT, "deploy/kubernetes/base/deployment.yaml"),
     "utf8"
   );
-  assert.match(base, /image: cheaperinference\/nexusai:latest/);
+  assert.match(base, /image: kumarsumit68439-code\/nexusai:latest/);
 });

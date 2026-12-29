@@ -42,8 +42,8 @@
 ## 執行
 
 虐待、嫌がらせ、またはその他の容認できない行為の事例は、次のプライベート セキュリティ勧告を開くことで、執行を担当するコミュニティ リーダーに報告できます。
-<https://github.com/cheaper-inference/NexusAI/security/advisories/new>
-または、管理者 (diegosouza.pw@outlook.com) に電子メールを送信してください。セキュリティ上重要なインシデントについては、 [`SECURITY.md`](SECURITY.md)参照してください。すべての苦情は迅速かつ公正に検討および調査されます。
+<https://github.com/kumarsumit68439-code/nexus-ai/security/advisories/new>
+または、管理者 (sumitjilowa34@gmail.com) に電子メールを送信してください。セキュリティ上重要なインシデントについては、 [`SECURITY.md`](SECURITY.md)参照してください。すべての苦情は迅速かつ公正に検討および調査されます。
 
 すべてのコミュニティのリーダーは、あらゆる事件の報告者のプライバシーと安全を尊重する義務があります。
 

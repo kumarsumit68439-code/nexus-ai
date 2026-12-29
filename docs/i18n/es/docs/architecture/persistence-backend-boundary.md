@@ -5,7 +5,7 @@
 ---
 
 - **Estado:** — propuesto requiere la aprobación del mantenedor antes de que comience el trabajo en tiempo de ejecución
-- **Problema de seguimiento:** [#8075](https://github.com/cheaper-inference/NexusAI/issues/8075)
+- **Problema de seguimiento:** [#8075](https://github.com/kumarsumit68439-code/nexus-ai/issues/8075)
 - **Alcance:** Sólo arquitectura de persistencia; esta decisión no agrega ni selecciona una base de datos externa
 
 ## Contexto

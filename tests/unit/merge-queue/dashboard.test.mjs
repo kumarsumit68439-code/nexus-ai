@@ -852,7 +852,7 @@ test("upsertDashboard creates once, updates only on change, ignores look-alikes"
   assert.equal(fake.issues.get(n).body, "v2");
   assert.equal(fake.requests.filter((r) => r.method === "POST" && r.path === "/issues").length, 1);
 
-  const other = await upsertDashboard({ gh, base: "release/v3.8.55", body: "x" });
+  const other = await upsertDashboard({ gh, base: "release/v1.0.0", body: "x" });
   assert.notEqual(other, n, "one dashboard per base");
 });
 

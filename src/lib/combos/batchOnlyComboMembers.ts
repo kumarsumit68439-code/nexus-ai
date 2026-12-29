@@ -1,6 +1,6 @@
 /** Read-time marks that follow the batch-only rule in isChatAvailable. Combos are never written. */
 
-import { isCheaperInferenceBatchVariant } from "@nexusai/open-sse/config/providers/registry/cheaperinference/modelPolicy.ts";
+import { isCheaperInferenceBatchVariant } from "@nexusai/open-sse/config/providers/registry/kumarsumit68439-code/modelPolicy.ts";
 import { getActiveSyncedCatalog } from "@/lib/db/models/activeSyncedCatalog";
 import { isExplicitModelStep } from "./staleModelRefs";
 import { getComboModelProvider, getComboModelString } from "./steps";

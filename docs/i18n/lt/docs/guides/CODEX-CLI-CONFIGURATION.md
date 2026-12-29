@@ -478,7 +478,7 @@ Du numatytieji NexusAI nustatymai gali tyliai sabotuoti kelių valandų trukmės
 | Sesijos metu nuolat perjungiamos paskyros / tarp posūkių prarandamas greitosios talpyklos tęstinumas | Seanso bendrumas TTL yra `0` (išjungtas)                                         | `sessionAffinityTtlMs`   |
 | Ryšys nutrūksta įpusėjus samprotavimui, nesant kliento raginimo                                      | Neveikiantis srauto sargybinis šuo paleistas po 10 minučių be priešsrovės gabalo | `STREAM_IDLE_TIMEOUT_MS` |
 
-Susijusios diskusijos: [#7126](https://github.com/cheaper-inference/NexusAI/discussions/7126) (ilgi užduočių kritimai), [#5718](https://github.com/cheaper-inference/NexusAI/discussions/5718) (kodėl giminingumas išjungtas pagal nutylėjimą). Stebėjimas: [#7287](https://github.com/cheaper-inference/NexusAI/issues/7287).
+Susijusios diskusijos: [#7126](https://github.com/kumarsumit68439-code/nexus-ai/discussions/7126) (ilgi užduočių kritimai), [#5718](https://github.com/kumarsumit68439-code/nexus-ai/discussions/5718) (kodėl giminingumas išjungtas pagal nutylėjimą). Stebėjimas: [#7287](https://github.com/kumarsumit68439-code/nexus-ai/issues/7287).
 
 ### 1. Seanso giminingumas — prisegti vieną pokalbį prie vienos paskyros
 

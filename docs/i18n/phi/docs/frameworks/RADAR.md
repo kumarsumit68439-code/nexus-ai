@@ -291,7 +291,7 @@ Ang mga promosyon ay nangangailangan `live` sa header at ibalik `wrong_tier` par
 
 Ang `GET /health` ng feed ay nag-uulat ng `starGate` na may `mode` (`off` o `enforce`) at `enforceAfter` (isang timestamp o `null`). Nagbabago lang ang access kapag itinakda ng feed server `mode` sa `enforce` at naabot na ang anumang `enforceAfter` timestamp. Kapag nakatakda ang `enforceAfter` sa `null`, magsisimula kaagad ang pagpapatupad.
 
-Kapag nagsimula na ang pagpapatupad, ang mga live na update sa catalog, promosyon, alok, at Intel ay nangangailangan ng star sa [NexusAI GitHub repository](https://github.com/cheaper-inference/NexusAI). Ang mga pampublikong pahina, mga kabuuan ng catalog at pamamaraan, mga referral, at kalusugan ng feed ay bukas nang walang bituin. Mananatiling available din ang release catalog. Ang pagruruta, `/v1/models`, at `auto` ay gumagamit ng release catalog.
+Kapag nagsimula na ang pagpapatupad, ang mga live na update sa catalog, promosyon, alok, at Intel ay nangangailangan ng star sa [NexusAI GitHub repository](https://github.com/kumarsumit68439-code/nexus-ai). Ang mga pampublikong pahina, mga kabuuan ng catalog at pamamaraan, mga referral, at kalusugan ng feed ay bukas nang walang bituin. Mananatiling available din ang release catalog. Ang pagruruta, `/v1/models`, at `auto` ay gumagamit ng release catalog.
 
 ### Pahintulutan at i-verify
 
@@ -456,7 +456,7 @@ Inihahain `GET /api/free-tier/summary` ang free-tier catalog na ginagamit ng das
 
 ### Paano magpadala ng lead sa pag-promote
 
-Gamitin ang [Radar promotion lead form sa GitHub](https://github.com/cheaper-inference/NexusAI/issues/new?template=promotion_lead.yml) para sabihin sa amin ang tungkol sa isang alok ng provider. Ilagay ang pangalan ng provider, ang link ng alok sa sarili nitong site, at kung ano ang kasama sa alok. Kung walang page ng alok ang provider, mag-link sa homepage nito at ipaliwanag kung saan mo nakita ang alok sa mga detalye.
+Gamitin ang [Radar promotion lead form sa GitHub](https://github.com/kumarsumit68439-code/nexus-ai/issues/new?template=promotion_lead.yml) para sabihin sa amin ang tungkol sa isang alok ng provider. Ilagay ang pangalan ng provider, ang link ng alok sa sarili nitong site, at kung ano ang kasama sa alok. Kung walang page ng alok ang provider, mag-link sa homepage nito at ipaliwanag kung saan mo nakita ang alok sa mga detalye.
 
 Idagdag ang petsa ng pagtatapos kung alam mo ito, kung saan mo nakita ang alok, at isang hiwalay na link ng pinagmulan kung mayroon ka nito. Kumpletuhin ang parehong kumpirmasyon. Opsyonal ang checkbox ng reward. Ang referral link at referral program terms fields ay parehong opsyonal at pampubliko.
 

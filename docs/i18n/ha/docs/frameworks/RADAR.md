@@ -278,7 +278,7 @@ Don kasidar da masu ba da izini, `parseServedTierHeader()` tana karɓar `communi
 
 `GET /health` na ciyarwar yana ba da rahoton `starGate` tare da `mode` (`off` ko `enforce`) da `enforceAfter` (tambarin lokaci ko `null`). Samun shiga yana canzawa kawai lokacin da uwar garken ciyarwar ta saita `mode` zuwa `enforce` kuma an kai kowane tambarin lokaci `enforceAfter`. Tare da saita `enforceAfter` zuwa `null`, aiwatarwa yana farawa nan da nan.
 
-Da zarar an fara aiwatarwa, sabuntawar kasidar kai tsaye, talla, tayi, da Intel suna buƙatar tauraro akan [ma'ajiyar NexusAI GitHub](https://github.com/cheaper-inference/NexusAI). Shafukan jama'a, jimillar kasidar da dabaru, masu ba da shawara, da lafiyar ciyarwa a buɗe suke ba tare da tauraro ba. Kas ɗin sakin kuma yana nan. Hanyar hanya, `/v1/models`, da `auto` suna amfani da kasida ta saki.
+Da zarar an fara aiwatarwa, sabuntawar kasidar kai tsaye, talla, tayi, da Intel suna buƙatar tauraro akan [ma'ajiyar NexusAI GitHub](https://github.com/kumarsumit68439-code/nexus-ai). Shafukan jama'a, jimillar kasidar da dabaru, masu ba da shawara, da lafiyar ciyarwa a buɗe suke ba tare da tauraro ba. Kas ɗin sakin kuma yana nan. Hanyar hanya, `/v1/models`, da `auto` suna amfani da kasida ta saki.
 
 ### Yi izini kuma tabbatarwa
 
@@ -455,7 +455,7 @@ Duk wuraren ƙarshen Radar suna buƙatar tantancewa ta hanyar `isAuthenticated()
 
 ### Yadda ake aika jagorar talla
 
-Yi amfani da [fam ɗin jagorar gabatarwa na Radar akan GitHub](https://github.com/cheaper-inference/NexusAI/issues/new?template=promotion_lead.yml) don gaya mana game da tayin mai bayarwa. Shigar da sunan mai bada, hanyar haɗin tayin akan rukunin yanar gizon sa, da abin da tayin ya haɗa. Idan mai bayarwa ba shi da shafi na tayin, haɗa zuwa shafin gidan sa kuma bayyana inda kuka ga tayin a cikin cikakkun bayanai.
+Yi amfani da [fam ɗin jagorar gabatarwa na Radar akan GitHub](https://github.com/kumarsumit68439-code/nexus-ai/issues/new?template=promotion_lead.yml) don gaya mana game da tayin mai bayarwa. Shigar da sunan mai bada, hanyar haɗin tayin akan rukunin yanar gizon sa, da abin da tayin ya haɗa. Idan mai bayarwa ba shi da shafi na tayin, haɗa zuwa shafin gidan sa kuma bayyana inda kuka ga tayin a cikin cikakkun bayanai.
 
 Ƙara ranar ƙarshe idan kun san shi, inda kuka ga tayin, da kuma hanyar haɗin yanar gizo daban idan kuna da ɗaya. Kammala duka tabbaci. Akwatin ladan zaɓin zaɓi ne. Hanyoyin haɗin kai da filayen sharuɗɗan shirye-shirye duka na zaɓi ne kuma na jama'a.
 

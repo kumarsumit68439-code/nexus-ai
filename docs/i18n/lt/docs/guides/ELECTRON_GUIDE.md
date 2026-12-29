@@ -39,7 +39,7 @@ Patvirtinta iš `electron/package.json`:
 | `electron-builder`   | `^26.18.0`                                                           |
 | `electron-updater`   | `^6.8.11`                                                            |
 | `better-sqlite3`     | root `^13.0.3` (mazgas API iš anksto sukuria — be Electron atkūrimo) |
-| Programos versija    | `3.8.56`                                                             |
+| Programos versija    | `1.0.0`                                                             |
 | Programos ID         | `online.nexusai.desktop`                                           |
 | Produkto pavadinimas | `NexusAI`                                                          |
 
@@ -208,7 +208,7 @@ Nustatyti per `session.defaultSession.webRequest.onHeadersReceived`. Svarbios in
 
 ## Automatinis atnaujinimas
 
-Naudoja `electron-updater` su GitHub teikėju (`cheaper-inference/NexusAI`).
+Naudoja `electron-updater` su GitHub teikėju (`kumarsumit68439-code/nexus-ai`).
 
 - `autoDownload = false`, `autoInstallOnAppQuit = true`
 - Įvykiai, persiųsti į atvaizduotoją per `update-status` IPC: `checking`, `available`, `not-available`, `downloading` (su `percent`), `downloaded`, `error`
@@ -327,7 +327,7 @@ Artefaktai patenka į `electron/dist-electron/`:
 - `NexusAI-X.Y.Z-mac.dmg`, `NexusAI-X.Y.Z-arm64-mac.dmg` (macOS)
 - `NexusAI-X.Y.Z.AppImage`, `nexusai-desktop_X.Y.Z_amd64.deb` (Linux)
 
-Leidimai skelbiami GitHub Releases (`cheaper-inference/NexusAI`), kur `electron-updater` taip pat tikrina, ar nėra naujų versijų.
+Leidimai skelbiami GitHub Releases (`kumarsumit68439-code/nexus-ai`), kur `electron-updater` taip pat tikrina, ar nėra naujų versijų.
 
 ## Trikčių šalinimas
 

@@ -21,15 +21,15 @@ npm install -g nexusai
 ### オプション B: Docker
 
 ```bash
-docker run -d --name nexusai -p 20128:20128 cheaperinference/nexusai:latest
+docker run -d --name nexusai -p 20128:20128 kumarsumit68439-code/nexusai:latest
 ```
 
-`:latest`が一番高い**出版された**安定したSemVer。それはあります**ない**git `main`をトラックします。 `cheaperinference/nexusai:X.Y.Z` GitOpsにピン留めします。 [「イメージ タグ/リリース チャネル」](../guides/DOCKER_GUIDE.md#release-channels)を参照してください。
+`:latest`が一番高い**出版された**安定したSemVer。それはあります**ない**git `main`をトラックします。 `kumarsumit68439-code/nexusai:X.Y.Z` GitOpsにピン留めします。 [「イメージ タグ/リリース チャネル」](../guides/DOCKER_GUIDE.md#release-channels)を参照してください。
 
 ### オプション C: ソースから
 
 ```bash
-git clone https://github.com/cheaper-inference/NexusAI.git
+git clone https://github.com/kumarsumit68439-code/nexus-ai.git
 cd NexusAI
 npm install
 npm run dev
@@ -164,4 +164,4 @@ NexusAI は、障害が発生したプロバイダーを自動的にスキップ
 
 - **[トラブルシューティング](../guides/TROUBLESHOOTING.md)**—一般的な問題と修正
 - **[Discord](https://discord.gg/U47eFqAXCn)** —コミュニティサポート
-- **[GitHub問題](https://github.com/cheaper-inference/NexusAI/issues)**—を報告する
+- **[GitHub問題](https://github.com/kumarsumit68439-code/nexus-ai/issues)**—を報告する

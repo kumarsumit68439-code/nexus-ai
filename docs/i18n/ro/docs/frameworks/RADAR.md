@@ -281,7 +281,7 @@ Promoțiile necesită `live` în antet și returnează `wrong_tier` pentru orice
 
 `GET /health` al feedului raportează `starGate` cu `mode` (`off` sau `enforce`) și `enforceAfter` (un marcaj temporal sau `null`). Accesul se modifică numai atunci când serverul de feed setează `mode` la `enforce` și a fost atins orice marcaj de timp `enforceAfter`. Cu `enforceAfter` setat la `null`, aplicarea începe imediat.
 
-Odată ce începe aplicarea, actualizările live ale catalogului, promoțiile, ofertele și Intel necesită o stea în [depozitul NexusAI GitHub](https://github.com/cheaper-inference/NexusAI). Paginile publice, totalurile catalogului și metodologia, recomandările și sănătatea hranei sunt deschise fără o stea. Catalogul de lansări rămâne, de asemenea, disponibil. Routing, `/v1/models` și `auto` folosesc catalogul de lansări.
+Odată ce începe aplicarea, actualizările live ale catalogului, promoțiile, ofertele și Intel necesită o stea în [depozitul NexusAI GitHub](https://github.com/kumarsumit68439-code/nexus-ai). Paginile publice, totalurile catalogului și metodologia, recomandările și sănătatea hranei sunt deschise fără o stea. Catalogul de lansări rămâne, de asemenea, disponibil. Routing, `/v1/models` și `auto` folosesc catalogul de lansări.
 
 ### Autorizați și verificați
 
@@ -451,7 +451,7 @@ Toate punctele finale Radar necesită autentificare prin `isAuthenticated()` (`s
 
 ### Cum să trimiteți un prospect de promovare
 
-Folosiți [formularul de promoție Radar pe GitHub](https://github.com/cheaper-inference/NexusAI/issues/new?template=promotion_lead.yml) pentru a ne spune despre o ofertă de furnizor. Introduceți numele furnizorului, linkul ofertei de pe propriul site și ce include oferta. Dacă furnizorul nu are nicio pagină de ofertă, trimiteți un link către pagina sa de pornire și explicați unde ați văzut oferta în detalii.
+Folosiți [formularul de promoție Radar pe GitHub](https://github.com/kumarsumit68439-code/nexus-ai/issues/new?template=promotion_lead.yml) pentru a ne spune despre o ofertă de furnizor. Introduceți numele furnizorului, linkul ofertei de pe propriul site și ce include oferta. Dacă furnizorul nu are nicio pagină de ofertă, trimiteți un link către pagina sa de pornire și explicați unde ați văzut oferta în detalii.
 
 Adăugați data de încheiere, dacă o cunoașteți, unde ați văzut oferta și un link de sursă separat, dacă aveți unul. Completați ambele confirmări. Caseta de selectare a recompensei este opțională. Câmpurile pentru linkul de recomandare și termenii programului de recomandare sunt atât opționale, cât și publice.
 

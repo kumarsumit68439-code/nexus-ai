@@ -17,7 +17,7 @@ Agent Skills са структурирани SKILL.md файлове, които
 - А** каноничен ID** (`omni-auth`, `cli-serve` и т.н.)
 - А**SKILL.md** файл в `skills/{id}/SKILL.md` с YAML frontmatter (`name`, `description`) + rich markdown body
 - **REST крайни точки** (API умения) или**CLI подкоманди** (CLI умения), получени от OpenAPI spec и CLI регистър
-- А**GitHub суров URL** за извличане на живо: `https://raw.githubusercontent.com/cheaper-inference/NexusAI/refs/heads/main/skills/{id}/SKILL.md`
+- А**GitHub суров URL** за извличане на живо: `https://raw.githubusercontent.com/kumarsumit68439-code/nexus-ai/refs/heads/main/skills/{id}/SKILL.md`
 
 ---
 
@@ -243,7 +243,7 @@ table = resp.json()["result"]["artifacts"][0]["content"]
 ### 4. Директно извличане GitHub raw (не е необходим сървър)
 
 ```bash
-BASE="https://raw.githubusercontent.com/cheaper-inference/NexusAI/refs/heads/main/skills"
+BASE="https://raw.githubusercontent.com/kumarsumit68439-code/nexus-ai/refs/heads/main/skills"
 curl "${BASE}/omni-providers/SKILL.md"
 ```
 

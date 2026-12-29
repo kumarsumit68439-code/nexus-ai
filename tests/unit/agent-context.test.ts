@@ -72,11 +72,11 @@ test("explicit project headers win over the prompt-derived project", () => {
   const context = extractAgentContext(claudeCodeBody("/Users/dev/work/acme"), {
     ...claudeHeaders,
     "x-nexusai-project": "nexusai",
-    "X-NexusAI-Project-Repo": "github.com/cheaper-inference/NexusAI",
+    "X-NexusAI-Project-Repo": "github.com/kumarsumit68439-code/nexus-ai",
   });
   assert.equal(context.projectName, "nexusai");
   assert.equal(context.projectSource, "header");
-  assert.equal(context.projectRepo, "github.com/cheaper-inference/NexusAI");
+  assert.equal(context.projectRepo, "github.com/kumarsumit68439-code/nexus-ai");
   assert.equal(context.projectPath, "/Users/dev/work/acme");
 });
 

@@ -21,15 +21,15 @@ npm install -g nexusai
 ### Variant B: Docker
 
 ```bash
-docker run -d --name nexusai -p 20128:20128 cheaperinference/nexusai:latest
+docker run -d --name nexusai -p 20128:20128 kumarsumit68439-code/nexusai:latest
 ```
 
-`:latest` on kõrgeim** avaldatud** stabiilne SemVer. On küll** mitte** jälgi git `main`. Kinnitage `cheaperinference/nexusai:X.Y.Z` GitOps jaoks. Vt [Pildisildid / Väljalaskekanalid](../guides/DOCKER_GUIDE.md#release-channels).
+`:latest` on kõrgeim** avaldatud** stabiilne SemVer. On küll** mitte** jälgi git `main`. Kinnitage `kumarsumit68439-code/nexusai:X.Y.Z` GitOps jaoks. Vt [Pildisildid / Väljalaskekanalid](../guides/DOCKER_GUIDE.md#release-channels).
 
 ### Valik C: allikast
 
 ```bash
-git clone https://github.com/cheaper-inference/NexusAI.git
+git clone https://github.com/kumarsumit68439-code/nexus-ai.git
 cd NexusAI
 npm install
 npm run dev
@@ -164,4 +164,4 @@ NexusAI jätab tõrkunud teenusepakkujad automaatselt vahele ja proovib järgmis
 
 - **[Veaotsing](../guides/TROUBLESHOOTING.md)** — Levinud probleemid ja parandused
 - **[Discord](https://discord.gg/U47eFqAXCn)** — kogukonna toetus
-- **[GitHub probleemid](https://github.com/cheaper-inference/NexusAI/issues)** — Teatage vigadest
+- **[GitHub probleemid](https://github.com/kumarsumit68439-code/nexus-ai/issues)** — Teatage vigadest

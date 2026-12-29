@@ -10,7 +10,7 @@
 
 # NexusAI — უფასო AI Gateway
 
-**შექმნა [Diego Souza-მ](https://github.com/diegosouzapw)**
+**შექმნა [Sumit Jilowa-მ](https://github.com/kumarsumit68439-code)**
 
 <img src="../../diagrams/readme-hero.svg" width="100%" alt="NexusAI — არასოდეს შეწყვიტოთ კოდის წერა. ყოველი AI ინსტრუმენტი → 541 პროვაიდერი — 140+-ს უფასო შეთავაზებით — ერთი endpoint-ის მეშვეობით. Claude Code, Codex, Cursor, Cline, Copilot და Antigravity → FREE Claude / GPT / Gemini-ზე ავტომატური fallback-ით. RTK + Caveman-ის საფეხუროვანი შეკუმშვა ზოგავს 15–95% ტოკენებს (საშუალოდ ~89%) — ლიმიტებს არასოდეს გადააჭარბებთ. 541 AI პროვაიდერი · 140+-ს უფასო შეთავაზებით · მარშრუტიზაციის 22 სტრატეგია · დასაწყებად $0. თვეში ~11.8B უფასო ტოკენი, კატალოგის ყოველი მწკრივის ჯამის მიხედვით, დასრულებული შეთავაზებების ჩათვლით"/>
 
@@ -31,19 +31,19 @@ NexusAI ათობით AI პროვაიდერის უფასო 
 
 [![npm-ის ვერსია](https://img.shields.io/npm/v/nexusai?logo=npm&color=e5ac82&labelColor=20211c)](https://www.npmjs.com/package/nexusai)
 [![npm-ის ჩამოტვირთვები თვეში](https://img.shields.io/npm/dm/nexusai?label=npm%2Fmonth&logo=npm&color=e5ac82&labelColor=20211c)](https://www.npmjs.com/package/nexusai)
-[![Docker Hub](https://img.shields.io/docker/v/cheaperinference/nexusai?label=Docker%20Hub&logo=docker&color=e5ac82&labelColor=20211c)](https://hub.docker.com/r/cheaperinference/nexusai)
-[![Docker-ის ჩამოტვირთვები](https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2Fcheaper-inference%2FNexusAI%2FHEAD%2Fdocs%2Fbadges%2Fdocker-pulls.json&color=e5ac82&labelColor=20211c)](https://hub.docker.com/r/cheaperinference/nexusai)
-[![უახლესი გამოშვება](https://img.shields.io/github/v/release/cheaper-inference/NexusAI?label=latest%20release&logo=github&color=e5ac82&labelColor=20211c)](https://github.com/cheaper-inference/NexusAI/releases/latest)
-[![გამოშვების არტეფაქტების ჩამოტვირთვები](https://img.shields.io/github/downloads/cheaper-inference/NexusAI/total?style=flat&label=release%20asset%20downloads&logo=github&color=e5ac82&labelColor=20211c)](https://github.com/cheaper-inference/NexusAI/releases)
-[![ვარსკვლავები](https://img.shields.io/github/stars/cheaper-inference/NexusAI?style=flat&logo=github&logoColor=white&label=Stars&color=e5ac82&labelColor=20211c)](https://github.com/cheaper-inference/NexusAI)
+[![Docker Hub](https://img.shields.io/docker/v/kumarsumit68439-code/nexusai?label=Docker%20Hub&logo=docker&color=e5ac82&labelColor=20211c)](https://hub.docker.com/r/kumarsumit68439-code/nexusai)
+[![Docker-ის ჩამოტვირთვები](https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2Fcheaper-inference%2FNexusAI%2FHEAD%2Fdocs%2Fbadges%2Fdocker-pulls.json&color=e5ac82&labelColor=20211c)](https://hub.docker.com/r/kumarsumit68439-code/nexusai)
+[![უახლესი გამოშვება](https://img.shields.io/github/v/release/kumarsumit68439-code/nexus-ai?label=latest%20release&logo=github&color=e5ac82&labelColor=20211c)](https://github.com/kumarsumit68439-code/nexus-ai/releases/latest)
+[![გამოშვების არტეფაქტების ჩამოტვირთვები](https://img.shields.io/github/downloads/kumarsumit68439-code/nexus-ai/total?style=flat&label=release%20asset%20downloads&logo=github&color=e5ac82&labelColor=20211c)](https://github.com/kumarsumit68439-code/nexus-ai/releases)
+[![ვარსკვლავები](https://img.shields.io/github/stars/kumarsumit68439-code/nexus-ai?style=flat&logo=github&logoColor=white&label=Stars&color=e5ac82&labelColor=20211c)](https://github.com/kumarsumit68439-code/nexus-ai)
 [![ლიცენზია: MIT](https://img.shields.io/badge/License-MIT-yellow.svg?style=flat-square&color=e5ac82&labelColor=20211c)](../../../LICENSE)
 
 <p align="center">
   <a href="https://www.npmjs.com/package/nexusai"><img src="../../assets/badges/npm.svg" height="48" alt="დააინსტალირეთ NexusAI npm-ით"/></a>
-  <a href="https://hub.docker.com/r/cheaperinference/nexusai"><img src="../../assets/badges/docker.svg" height="48" alt="გაუშვით NexusAI Docker-ით"/></a>
-  <a href="https://github.com/cheaper-inference/NexusAI/releases/latest"><img src="../../assets/badges/macos.svg" height="48" alt="ჩამოტვირთეთ NexusAI macOS-ისთვის"/></a>
-  <a href="https://github.com/cheaper-inference/NexusAI/releases/latest"><img src="../../assets/badges/windows.svg" height="48" alt="ჩამოტვირთეთ NexusAI Windows-ისთვის"/></a>
-  <a href="https://github.com/cheaper-inference/NexusAI/releases/latest"><img src="../../assets/badges/linux.svg" height="48" alt="ჩამოტვირთეთ NexusAI Linux-ისთვის"/></a>
+  <a href="https://hub.docker.com/r/kumarsumit68439-code/nexusai"><img src="../../assets/badges/docker.svg" height="48" alt="გაუშვით NexusAI Docker-ით"/></a>
+  <a href="https://github.com/kumarsumit68439-code/nexus-ai/releases/latest"><img src="../../assets/badges/macos.svg" height="48" alt="ჩამოტვირთეთ NexusAI macOS-ისთვის"/></a>
+  <a href="https://github.com/kumarsumit68439-code/nexus-ai/releases/latest"><img src="../../assets/badges/windows.svg" height="48" alt="ჩამოტვირთეთ NexusAI Windows-ისთვის"/></a>
+  <a href="https://github.com/kumarsumit68439-code/nexus-ai/releases/latest"><img src="../../assets/badges/linux.svg" height="48" alt="ჩამოტვირთეთ NexusAI Linux-ისთვის"/></a>
 </p>
 
 <br/>
@@ -151,8 +151,8 @@ NexusAI ათობით AI პროვაიდერის უფასო 
 
 **👋 გამოიწერე maintainer — პირველმა მიიღე ინფორმაცია ახალი პროვაიდერების, რელიზებისა და რჩევების შესახებ:**
 
-[![გამოიწერე Diego LinkedIn-ზე](https://img.shields.io/badge/Follow_Diego_on-LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white&color=e5ac82&labelColor=20211c)](https://www.linkedin.com/in/diegosouzapw/)
-[![გამოიწერე @diegosouzapw GitHub-ზე](https://img.shields.io/github/followers/diegosouzapw?style=for-the-badge&logo=github&logoColor=white&label=Follow%20on%20GitHub&color=e5ac82&labelColor=20211c)](https://github.com/diegosouzapw)
+[![გამოიწერე Diego LinkedIn-ზე](https://img.shields.io/badge/Follow_Diego_on-LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white&color=e5ac82&labelColor=20211c)](https://www.linkedin.com/in/kumarsumit68439-code/)
+[![გამოიწერე @kumarsumit68439-code GitHub-ზე](https://img.shields.io/github/followers/kumarsumit68439-code?style=for-the-badge&logo=github&logoColor=white&label=Follow%20on%20GitHub&color=e5ac82&labelColor=20211c)](https://github.com/kumarsumit68439-code)
 
 [![Discord](https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white&color=e5ac82&labelColor=20211c)](https://discord.gg/U47eFqAXCn)
 [![Telegram](https://img.shields.io/badge/Telegram-26A5E4?style=for-the-badge&logo=telegram&logoColor=white&color=e5ac82&labelColor=20211c)](https://t.me/nexusaiOficial)
@@ -162,10 +162,10 @@ NexusAI ათობით AI პროვაიდერის უფასო 
 
 **კითხვები, პროვაიდერების შესახებ რჩევები, roadmap და მხარდაჭერა → [Discord](https://discord.gg/U47eFqAXCn) · [Telegram](https://t.me/nexusaiOficial) · WhatsApp [🌍 გლობალური](https://chat.whatsapp.com/FvuCbrpZmQ6I85n2vW5QIC?s=cl&p=a&mlu=4) / [🇧🇷 Brasil](https://chat.whatsapp.com/KWgatljAjmbELQory59Oti?s=cl&p=a&mlu=4) / [📢 ოფიციალური არხი](https://whatsapp.com/channel/0029VbDwC7A3wtb5PN6a5t2R) / [პორტალი](https://portal.sthub.com.br/communities/groups/st-hub/channels/Nexusai-World-8kRjmK)**
 
-[![ვარსკვლავები](https://img.shields.io/github/stars/cheaper-inference/NexusAI?style=flat&logo=github&logoColor=white&label=Stars&color=e5ac82&labelColor=20211c)](https://github.com/cheaper-inference/NexusAI)
+[![ვარსკვლავები](https://img.shields.io/github/stars/kumarsumit68439-code/nexus-ai?style=flat&logo=github&logoColor=white&label=Stars&color=e5ac82&labelColor=20211c)](https://github.com/kumarsumit68439-code/nexus-ai)
 <a href="https://trendshift.io/repositories/23589" target="_blank"><img src="https://trendshift.io/api/badge/repositories/23589" alt="cheaper-inference%2FNexusAI | Trendshift" style="width: 250px; height: 55px;" width="250" height="55"/></a>
-[![ვარსკვლავების ისტორიის რეიტინგი](https://api.star-history.com/badge?repo=cheaper-inference/NexusAI&theme=dark)](https://www.star-history.com/cheaper-inference/nexusai)
-[![olud.ai](https://olud.ai/badge.php?tool=diegosouzapw-nexusai)](https://olud.ai/project/diegosouzapw-nexusai.html)
+[![ვარსკვლავების ისტორიის რეიტინგი](https://api.star-history.com/badge?repo=kumarsumit68439-code/nexus-ai&theme=dark)](https://www.star-history.com/cheaper-inference/nexusai)
+[![olud.ai](https://olud.ai/badge.php?tool=kumarsumit68439-code-nexusai)](https://olud.ai/project/kumarsumit68439-code-nexusai.html)
 [![GitHub-ის რეიტინგი](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fwww.nexusai.online%2Fdata%2Franking-badges.json&query=%24.values.globalRank&label=GitHub%20rank&logo=github&logoColor=white&color=e5ac82&labelColor=20211c)](https://www.nexusai.online/community/#ranking)
 [![ღია კოდის LLM კარიბჭეები](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fwww.nexusai.online%2Fdata%2Franking-badges.json&query=%24.values.nichePosition&label=Open-source%20LLM%20gateways&color=e5ac82&labelColor=20211c)](https://www.nexusai.online/community/#ranking)
 
@@ -179,7 +179,7 @@ NexusAI ათობით AI პროვაიდერის უფასო 
 
 ## Gateway იზრდება
 
-<img src="../../diagrams/readme-lts-rail.svg" width="100%" alt="NexusAI-ის რელიზების ხაზი. მომზადების ფანჯარა: v3.8.50-დან v3.8.53-მდე (registry, decomposition, headless mode) და v3.8.54 (რელიზის ინფრასტრუქტურა, ბოლო მოსამზადებელი რელიზი). ვალიდაციის ფანჯარა — ჯერ შესწორებები, გაუმჯობესებები კი კვლავ ემატება: v3.8.55-ის characterization ტესტები და საზღვრები, v3.8.56-ის canary და წარმადობის baseline, v3.8.57-ის უსაფრთხოებისა და შესაბამისობის შემოწმება, v3.8.58-ის 3.9.0-ის cut-ის საცდელი გაშვება, v3.8.59-ის საბოლოო freeze და GO/NO-GO. შემდეგ v3.9.0 LTS: stable/v3 ხაზი, ხოლო v4 იხსნება develop-ში. v3.8.60 არ არსებობს."/>
+<img src="../../diagrams/readme-lts-rail.svg" width="100%" alt="NexusAI-ის რელიზების ხაზი. მომზადების ფანჯარა: v3.8.50-დან v3.8.53-მდე (registry, decomposition, headless mode) და v3.8.54 (რელიზის ინფრასტრუქტურა, ბოლო მოსამზადებელი რელიზი). ვალიდაციის ფანჯარა — ჯერ შესწორებები, გაუმჯობესებები კი კვლავ ემატება: v1.0.0-ის characterization ტესტები და საზღვრები, v1.0.0-ის canary და წარმადობის baseline, v1.0.0-ის უსაფრთხოებისა და შესაბამისობის შემოწმება, v3.8.58-ის 3.9.0-ის cut-ის საცდელი გაშვება, v3.8.59-ის საბოლოო freeze და GO/NO-GO. შემდეგ v3.9.0 LTS: stable/v3 ხაზი, ხოლო v4 იხსნება develop-ში. v3.8.60 არ არსებობს."/>
 
 <p align="center"><b><a href="../../../ROADMAP.md">გზამკვლევი</a></b> · <a href="../../ops/RELEASE_STRATEGY.md">გამოშვების სტრატეგია</a> · <a href="../../ops/LTS_GO_NO_GO.md">LTS GO/NO-GO საკონტროლო სია</a> · <a href="SECURITY.md#lts-support-window-v39x">LTS-ის მხარდაჭერის ფანჯარა</a></p>
 
@@ -386,7 +386,7 @@ CLI იღებს 22 სტრატეგიიდან 15-ს. საინ
   </a>
 </p>
 
-> **გსურთ შემოგვიერთდეთ, როგორც Open Source მეგობარი?** ეს ის კომპანიებია, რომლებიც მხარს უჭერენ open source-ს და NexusAI-ის განვითარებაში გვეხმარებიან — ჩვენ კი საჯაროდ ვაცხადებთ, თუ რაში იხარჯება მათ მიერ გაღებული თითოეული ტოკენი. დაგვიკავშირდით: [diegosouza.pw@outlook.com](mailto:diegosouza.pw@outlook.com)
+> **გსურთ შემოგვიერთდეთ, როგორც Open Source მეგობარი?** ეს ის კომპანიებია, რომლებიც მხარს უჭერენ open source-ს და NexusAI-ის განვითარებაში გვეხმარებიან — ჩვენ კი საჯაროდ ვაცხადებთ, თუ რაში იხარჯება მათ მიერ გაღებული თითოეული ტოკენი. დაგვიკავშირდით: [sumitjilowa34@gmail.com](mailto:sumitjilowa34@gmail.com)
 
 <table>
   <tr>
@@ -408,16 +408,16 @@ CLI იღებს 22 სტრატეგიიდან 15-ს. საინ
   </tr>
   <tr>
     <td align="center" width="150">
-      <a href="https://cheaperinference.com/?utm_source=nexusai">
+      <a href="https://kumarsumit68439-code.com/?utm_source=nexusai">
         <img src="../../../public/providers/cli-generic.svg" width="64" alt="Cheaper Inference"/>
       </a>
-      <br/><b>Cheaper Inference</b><br/><sub>cheaperinference.com</sub><br/><br/>
+      <br/><b>Cheaper Inference</b><br/><sub>kumarsumit68439-code.com</sub><br/><br/>
       <img src="https://img.shields.io/badge/Open_Source_Friend-31f889?style=flat-square&labelColor=04170d" alt="Open Source-ის მეგობარი"/>
     </td>
     <td>
       მადლობა <b>Cheaper Inference-ს</b>, NexusAI-ის Open Source მეგობარს, ამ პროექტის მხარდაჭერისთვის! Cheaper Inference არის ღირებულების მიხედვით დალაგებული gateway, რომელიც ხელახლა ყიდის 42 frontier მოდელს — Claude-ს, GPT-5.x-ს, Gemini-ს, Kimi K3-ს, GLM-ს, DeepSeek-ს, Grok-სა და MiniMax-ს — ერთი OpenAI-სთან თავსებადი endpoint-ის მიღმა და თითოეულ მოთხოვნას ყველაზე იაფ შესაბამის პროვაიდერთან გადაამისამართებს ისე, რომ არასდროს ჩამოგაჭრით მოდელის შემქმნელის საჯარო ფასზე მეტს.
       <br/><br/>
-      <b>NexusAI-ში სრულფასოვანი მხარდაჭერა:</b> Chat Completions, native <code>/v1/responses</code> endpoint, ხედვა, ხელსაწყოების გამოძახება და 3 გამოსახულების მოდელი (<code>grok-imagine</code>, <code>nano-banana-pro</code>, <code>nano-banana-2</code>, რომლებზეც წვდომა მიიღება როგორც <code>cheaperinference/&lt;model&gt;</code>). <a href="https://cheaperinference.com/?utm_source=nexusai"><b>მიიღეთ API-ის გასაღები →</b></a>
+      <b>NexusAI-ში სრულფასოვანი მხარდაჭერა:</b> Chat Completions, native <code>/v1/responses</code> endpoint, ხედვა, ხელსაწყოების გამოძახება და 3 გამოსახულების მოდელი (<code>grok-imagine</code>, <code>nano-banana-pro</code>, <code>nano-banana-2</code>, რომლებზეც წვდომა მიიღება როგორც <code>kumarsumit68439-code/&lt;model&gt;</code>). <a href="https://kumarsumit68439-code.com/?utm_source=nexusai"><b>მიიღეთ API-ის გასაღები →</b></a>
     </td>
   </tr>
 </table>
@@ -464,11 +464,11 @@ NexusAI ლიცენზირებულია MIT ლიცენზიი�
 
 <table>
   <tr><th align="left">მეთოდი</th><th align="left">საუკეთესოა</th><th align="left">ბმული</th></tr>
-  <tr><td nowrap><b>დაასტარეთ რეპოზიტორიას</b></td><td>უფასოა და ხილვადობას ზრდის</td><td><a href="https://github.com/cheaper-inference/NexusAI">NexusAI-ის დასტარი</a></td></tr>
-  <tr><td nowrap><b>GitHub Sponsors</b></td><td>ერთჯერადი ან ყოველთვიური მხარდაჭერა. პირადი ანგარიშებიდან განხორციელებულ სპონსორობაზე პლატფორმის საკომისიო არ ვრცელდება</td><td><a href="https://github.com/sponsors/diegosouzapw">github.com/sponsors/diegosouzapw</a></td></tr>
-  <tr><td nowrap><b>Ko-fi</b></td><td>სწრაფი ერთჯერადი შემოწირულობა, შემომწირველს რეგისტრაცია არ სჭირდება</td><td><a href="https://ko-fi.com/diegosouzapw">ko-fi.com/diegosouzapw</a></td></tr>
-  <tr><td nowrap><b>Buy Me a Coffee</b></td><td>მცირე, არაფორმალური ჟესტი</td><td><a href="https://www.buymeacoffee.com/diegosouzapw">buymeacoffee.com/diegosouzapw</a></td></tr>
-  <tr><td nowrap><b>Liberapay</b></td><td>განმეორებადი მხარდაჭერა, რომელსაც არაკომერციული ორგანიზაცია მართავს</td><td><a href="https://liberapay.com/diegosouzapw">liberapay.com/diegosouzapw</a></td></tr>
+  <tr><td nowrap><b>დაასტარეთ რეპოზიტორიას</b></td><td>უფასოა და ხილვადობას ზრდის</td><td><a href="https://github.com/kumarsumit68439-code/nexus-ai">NexusAI-ის დასტარი</a></td></tr>
+  <tr><td nowrap><b>GitHub Sponsors</b></td><td>ერთჯერადი ან ყოველთვიური მხარდაჭერა. პირადი ანგარიშებიდან განხორციელებულ სპონსორობაზე პლატფორმის საკომისიო არ ვრცელდება</td><td><a href="https://github.com/sponsors/kumarsumit68439-code">github.com/sponsors/kumarsumit68439-code</a></td></tr>
+  <tr><td nowrap><b>Ko-fi</b></td><td>სწრაფი ერთჯერადი შემოწირულობა, შემომწირველს რეგისტრაცია არ სჭირდება</td><td><a href="https://ko-fi.com/kumarsumit68439-code">ko-fi.com/kumarsumit68439-code</a></td></tr>
+  <tr><td nowrap><b>Buy Me a Coffee</b></td><td>მცირე, არაფორმალური ჟესტი</td><td><a href="https://www.buymeacoffee.com/kumarsumit68439-code">buymeacoffee.com/kumarsumit68439-code</a></td></tr>
+  <tr><td nowrap><b>Liberapay</b></td><td>განმეორებადი მხარდაჭერა, რომელსაც არაკომერციული ორგანიზაცია მართავს</td><td><a href="https://liberapay.com/kumarsumit68439-code">liberapay.com/kumarsumit68439-code</a></td></tr>
   <tr><td nowrap><b>Open Collective</b><br/><sub>კომპანიები, ინვოისები</sub></td><td>მალე გაიხსნება: კოლექტივი ელოდება ფისკალური მასპინძლის დამტკიცებას და ამჟამად შენატანებს არ იღებს</td><td><a href="https://opencollective.com/nexusai">opencollective.com/nexusai</a></td></tr>
   <tr><td nowrap><b>PIX</b> (ბრაზილია)</td><td>მყისიერი, საკომისიოს გარეშე</td><td>გასაღები და QR-კოდი ქვემოთ</td></tr>
   <tr><td nowrap><b>კრიპტოვალუტა</b></td><td>BTC, ETH, USDT-TRC20, USDC-Solana (Monero მალე დაემატება)</td><td>მისამართები ქვემოთ</td></tr>
@@ -506,7 +506,7 @@ Pix-ის კოპირება-ჩასმა:
 > [!IMPORTANT]
 > თითოეული მონეტა მხოლოდ მითითებულ ქსელში გაგზავნეთ. არასწორ ქსელში განხორციელებულმა გადარიცხვამ შესაძლოა თანხების დაკარგვა გამოიწვიოს.
 
-იპოვეთ შეცდომა ან გაქვთ უკუკავშირი? გახსენით [დისკუსია](https://github.com/cheaper-inference/NexusAI/discussions).
+იპოვეთ შეცდომა ან გაქვთ უკუკავშირი? გახსენით [დისკუსია](https://github.com/kumarsumit68439-code/nexus-ai/discussions).
 
 <br/>
 
@@ -528,53 +528,53 @@ Radar გამოშვებებს შორის ხელმოწერ
 
 <a id="v3856"></a>
 
-### v3.8.56 (2026-12-24)
+### v1.0.0 (2026-12-24)
 
-უახლესი რელიზი. [რელიზის შენიშვნები](https://github.com/cheaper-inference/NexusAI/releases/tag/v3.8.56).
+უახლესი რელიზი. [რელიზის შენიშვნები](https://github.com/kumarsumit68439-code/nexus-ai/releases/tag/v1.0.0).
 
-- **ბიუჯეტის წესები.** დააყენეთ ხარჯვის ლიმიტები თითოეული პირისთვის API-გასაღებების ჯგუფებზე, გაზიარებული ფონდებითა და პირადი გადაფარვებით. არაფერი შეიცვლება, სანამ წესს არ შექმნით. [ბიუჯეტის წესები](../../guides/BUDGET_RULES.md) · [PR #22334](https://github.com/cheaper-inference/NexusAI/pull/22334)
-- **Claude 5.6-ის მოდელები.** Claude Opus 5.6 და Claude Sonnet 5.6 ხელმისაწვდომია Anthropic-ზე, Claude Code-ში, Amazon Bedrock-სა და Vertex AI-ში. ნაგულისხმევი მოდელები იგივე რჩება. [PR #23794](https://github.com/cheaper-inference/NexusAI/pull/23794)
-- **მუდმივი მსჯელობა.** ჩართეთ Persistent რეჟიმი `/v1/responses`-ზე Codex app-server-ისა და OpenAI API-key კავშირებისთვის, რათა ერთმა მოთხოვნამ მსჯელობა 24 საათამდე ხნით შეინარჩუნოს. ამ ვერსიაში გამოიყენეთ სტრიმინგი. [PR #23118](https://github.com/cheaper-inference/NexusAI/pull/23118)
-- **Oh My Pi.** CLI-დან დააყენეთ და გაუშვით `omp`, ხოლო დაფაზე მისი თითოეული როლისთვის აირჩიეთ მოდელი. [CLI ინტეგრაციები](docs/guides/CLI-INTEGRATIONS.md) · [PR #12816](https://github.com/cheaper-inference/NexusAI/pull/12816)
-- **ძიება და OCR.** გამოიყენეთ DeepSeek Search-ისა და Fetch-ის API-ები, ან გაუგზავნეთ დოკუმენტები OCR.space-ს, LlamaParse-ს, Datalab-ს, Unstructured-სა და Nutrient-ს. [ძიების ხელსაწყოების სტუდია](docs/frameworks/SEARCH_TOOLS_STUDIO.md#deepseek-search-and-fetch) · [PR #22790](https://github.com/cheaper-inference/NexusAI/pull/22790)
-- **ხმა და ლოკალური მოდელები.** ტექსტიდან მეტყველებაში დაემატა Azure AI Speech, Vercel AI Gateway და ლოკალური Ollama. Jan, KoboldCpp, GPT4All, SGLang და TabbyAPI ლოკალური ჩატ-გაშვების გარემოების სახით შეუერთდნენ. [PR #18786](https://github.com/cheaper-inference/NexusAI/pull/18786) · [PR #22465](https://github.com/cheaper-inference/NexusAI/pull/22465)
-- **ოპერაციები.** ვებჰუკი ასახელებს ანგარიშს, რომლის ავთენტიკაციაც ვერ მოხერხდა. როდესაც სერვერს რესურსები აკლია, ფონური მოთხოვნები ინტერაქტიულ მოთხოვნებამდე უარყოფილია. [ვებჰუკები](docs/frameworks/WEBHOOKS.md#connectionauth_failed) · [PR #22647](https://github.com/cheaper-inference/NexusAI/pull/22647)
+- **ბიუჯეტის წესები.** დააყენეთ ხარჯვის ლიმიტები თითოეული პირისთვის API-გასაღებების ჯგუფებზე, გაზიარებული ფონდებითა და პირადი გადაფარვებით. არაფერი შეიცვლება, სანამ წესს არ შექმნით. [ბიუჯეტის წესები](../../guides/BUDGET_RULES.md) · [PR #22334](https://github.com/kumarsumit68439-code/nexus-ai/pull/22334)
+- **Claude 5.6-ის მოდელები.** Claude Opus 5.6 და Claude Sonnet 5.6 ხელმისაწვდომია Anthropic-ზე, Claude Code-ში, Amazon Bedrock-სა და Vertex AI-ში. ნაგულისხმევი მოდელები იგივე რჩება. [PR #23794](https://github.com/kumarsumit68439-code/nexus-ai/pull/23794)
+- **მუდმივი მსჯელობა.** ჩართეთ Persistent რეჟიმი `/v1/responses`-ზე Codex app-server-ისა და OpenAI API-key კავშირებისთვის, რათა ერთმა მოთხოვნამ მსჯელობა 24 საათამდე ხნით შეინარჩუნოს. ამ ვერსიაში გამოიყენეთ სტრიმინგი. [PR #23118](https://github.com/kumarsumit68439-code/nexus-ai/pull/23118)
+- **Oh My Pi.** CLI-დან დააყენეთ და გაუშვით `omp`, ხოლო დაფაზე მისი თითოეული როლისთვის აირჩიეთ მოდელი. [CLI ინტეგრაციები](docs/guides/CLI-INTEGRATIONS.md) · [PR #12816](https://github.com/kumarsumit68439-code/nexus-ai/pull/12816)
+- **ძიება და OCR.** გამოიყენეთ DeepSeek Search-ისა და Fetch-ის API-ები, ან გაუგზავნეთ დოკუმენტები OCR.space-ს, LlamaParse-ს, Datalab-ს, Unstructured-სა და Nutrient-ს. [ძიების ხელსაწყოების სტუდია](docs/frameworks/SEARCH_TOOLS_STUDIO.md#deepseek-search-and-fetch) · [PR #22790](https://github.com/kumarsumit68439-code/nexus-ai/pull/22790)
+- **ხმა და ლოკალური მოდელები.** ტექსტიდან მეტყველებაში დაემატა Azure AI Speech, Vercel AI Gateway და ლოკალური Ollama. Jan, KoboldCpp, GPT4All, SGLang და TabbyAPI ლოკალური ჩატ-გაშვების გარემოების სახით შეუერთდნენ. [PR #18786](https://github.com/kumarsumit68439-code/nexus-ai/pull/18786) · [PR #22465](https://github.com/kumarsumit68439-code/nexus-ai/pull/22465)
+- **ოპერაციები.** ვებჰუკი ასახელებს ანგარიშს, რომლის ავთენტიკაციაც ვერ მოხერხდა. როდესაც სერვერს რესურსები აკლია, ფონური მოთხოვნები ინტერაქტიულ მოთხოვნებამდე უარყოფილია. [ვებჰუკები](docs/frameworks/WEBHOOKS.md#connectionauth_failed) · [PR #22647](https://github.com/kumarsumit68439-code/nexus-ai/pull/22647)
 
 <a id="v3855"></a>
 
-### v3.8.55 (2026-12-06)
+### v1.0.0 (2026-12-06)
 
-`nexusai launch` კოდირების ხელსაწყოებისთვის, ხარჯისა და ტოკენების ლიმიტები თითოეულ API-გასაღებზე, პაროლგასაღებით შესვლის ნებაყოფლობითი მხარდაჭერა, გასაღებების მფლობელებისთვის კვოტების ნებაყოფლობითი გვერდი, დროზე დაფუძნებული კომბინაციების განრიგები და Radar, რომელსაც მხარდამჭერის გასაღები აღარ სჭირდება. [გამოშვების შენიშვნები](https://github.com/cheaper-inference/NexusAI/releases/tag/v3.8.55).
+`nexusai launch` კოდირების ხელსაწყოებისთვის, ხარჯისა და ტოკენების ლიმიტები თითოეულ API-გასაღებზე, პაროლგასაღებით შესვლის ნებაყოფლობითი მხარდაჭერა, გასაღებების მფლობელებისთვის კვოტების ნებაყოფლობითი გვერდი, დროზე დაფუძნებული კომბინაციების განრიგები და Radar, რომელსაც მხარდამჭერის გასაღები აღარ სჭირდება. [გამოშვების შენიშვნები](https://github.com/kumarsumit68439-code/nexus-ai/releases/tag/v1.0.0).
 
 <a id="v3854"></a>
 
 ### v3.8.54 (2026-11-17)
 
-ანგარიშის პარამეტრები Auto კომბინაციებისთვის, `expiry-first` და `jev` სტრატეგიები, კომბინაციები endpoint-ების მიხედვით, მრავალჯერადი გამოყენების API-გასაღების პოლიტიკები და ChatGPT-ით ან Microsoft 365 Copilot-ით შესვლა. [გამოშვების შენიშვნები](https://github.com/cheaper-inference/NexusAI/releases/tag/v3.8.54).
+ანგარიშის პარამეტრები Auto კომბინაციებისთვის, `expiry-first` და `jev` სტრატეგიები, კომბინაციები endpoint-ების მიხედვით, მრავალჯერადი გამოყენების API-გასაღების პოლიტიკები და ChatGPT-ით ან Microsoft 365 Copilot-ით შესვლა. [გამოშვების შენიშვნები](https://github.com/kumarsumit68439-code/nexus-ai/releases/tag/v3.8.54).
 
 <a id="v3853"></a>
 
 ### v3.8.53 (2026-11-06)
 
-გადაკეთებული დეშბორდი, გუნდის ხარჯების ცენტრები, API-წვდომისთვის Entra ID, დეშბორდში შესვლის ორფაქტორიანი ავთენტიფიკაცია და Kubernetes-ის მანიფესტები. [რელიზის შენიშვნები](https://github.com/cheaper-inference/NexusAI/releases/tag/v3.8.53).
+გადაკეთებული დეშბორდი, გუნდის ხარჯების ცენტრები, API-წვდომისთვის Entra ID, დეშბორდში შესვლის ორფაქტორიანი ავთენტიფიკაცია და Kubernetes-ის მანიფესტები. [რელიზის შენიშვნები](https://github.com/kumarsumit68439-code/nexus-ai/releases/tag/v3.8.53).
 
 <a id="v3852"></a>
 
 ### v3.8.52 (2026-10-19)
 
-Headless რეჟიმი, მოდელების აღმოჩენის ფილტრები, მოდელების თითოეულ გასაღებზე მიბმა, Nadir როუტერი და LLMLingua-ს კომპრესიის sidecar. [რელიზის შენიშვნები](https://github.com/cheaper-inference/NexusAI/releases/tag/v3.8.52).
+Headless რეჟიმი, მოდელების აღმოჩენის ფილტრები, მოდელების თითოეულ გასაღებზე მიბმა, Nadir როუტერი და LLMLingua-ს კომპრესიის sidecar. [რელიზის შენიშვნები](https://github.com/kumarsumit68439-code/nexus-ai/releases/tag/v3.8.52).
 
 <a id="v3851"></a>
 
 ### v3.8.51 (2026-09-30)
 
-გამოწერაზე დაფუძნებული მარშრუტიზაცია, `quota-weighted` სტრატეგია, ორკესტრირების დეშბორდი, ენის გაფართოებული მხარდაჭერა და OpenCode v2-ის პლაგინი. [რელიზის შენიშვნები](https://github.com/cheaper-inference/NexusAI/releases/tag/v3.8.51).
+გამოწერაზე დაფუძნებული მარშრუტიზაცია, `quota-weighted` სტრატეგია, ორკესტრირების დეშბორდი, ენის გაფართოებული მხარდაჭერა და OpenCode v2-ის პლაგინი. [რელიზის შენიშვნები](https://github.com/kumarsumit68439-code/nexus-ai/releases/tag/v3.8.51).
 
 <a id="v3850"></a>
 
 ### v3.8.50 (2026-08-26)
 
-Modality Bridge, ჩასართავი Radar-ის კატალოგი, OmniConductor-ის ფლოტის დელეგირება და დესკტოპის აპის გაშვებულ სერვერთან დაკავშირების მხარდაჭერა. [რელიზის შენიშვნები](https://github.com/cheaper-inference/NexusAI/releases/tag/v3.8.50).
+Modality Bridge, ჩასართავი Radar-ის კატალოგი, OmniConductor-ის ფლოტის დელეგირება და დესკტოპის აპის გაშვებულ სერვერთან დაკავშირების მხარდაჭერა. [რელიზის შენიშვნები](https://github.com/kumarsumit68439-code/nexus-ai/releases/tag/v3.8.50).
 
 ყველა ცვლილებისთვის იხილეთ [CHANGELOG.md](CHANGELOG.md), ხოლო დაგეგმილი სამუშაოებისთვის — [ROADMAP.md](../../../ROADMAP.md).
 
@@ -825,9 +825,9 @@ deyin.ai და Zoo Code კატალოგში ან CLI მანიფ�
 
 <p align="center">
   <a href="https://www.npmjs.com/package/nexusai"><img src="https://img.shields.io/npm/dm/nexusai?logo=npm&label=npm%20downloads&color=e5ac82&labelColor=20211c" alt="npm-ის ჩამოტვირთვები თვეში"/></a>
-  <a href="https://hub.docker.com/r/cheaperinference/nexusai"><img src="https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2Fcheaper-inference%2FNexusAI%2FHEAD%2Fdocs%2Fbadges%2Fdocker-pulls.json&color=e5ac82&labelColor=20211c" alt="diegosouzapw/nexusai-ისა და cheaperinference/nexusai-ის Docker-ჩამოტვირთვები ჯამში"/></a>
-  <a href="https://github.com/cheaper-inference/NexusAI/releases"><img src="https://img.shields.io/github/downloads/cheaper-inference/NexusAI/total?logo=github&label=release%20asset%20downloads&color=e5ac82&labelColor=20211c" alt="GitHub-ის რელიზის არტეფაქტების ჩამოტვირთვები"/></a>
-  <a href="https://open-vsx.org/extension/diegosouzapw/omnicopilot"><img src="https://img.shields.io/open-vsx/v/diegosouzapw/omnicopilot?label=OmniCopilot%20on%20Open%20VSX&color=e5ac82&labelColor=20211c" alt="OmniCopilot-ის ვერსია Open VSX-ზე"/></a>
+  <a href="https://hub.docker.com/r/kumarsumit68439-code/nexusai"><img src="https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2Fcheaper-inference%2FNexusAI%2FHEAD%2Fdocs%2Fbadges%2Fdocker-pulls.json&color=e5ac82&labelColor=20211c" alt="kumarsumit68439-code/nexusai-ისა და kumarsumit68439-code/nexusai-ის Docker-ჩამოტვირთვები ჯამში"/></a>
+  <a href="https://github.com/kumarsumit68439-code/nexus-ai/releases"><img src="https://img.shields.io/github/downloads/kumarsumit68439-code/nexus-ai/total?logo=github&label=release%20asset%20downloads&color=e5ac82&labelColor=20211c" alt="GitHub-ის რელიზის არტეფაქტების ჩამოტვირთვები"/></a>
+  <a href="https://open-vsx.org/extension/kumarsumit68439-code/omnicopilot"><img src="https://img.shields.io/open-vsx/v/kumarsumit68439-code/omnicopilot?label=OmniCopilot%20on%20Open%20VSX&color=e5ac82&labelColor=20211c" alt="OmniCopilot-ის ვერსია Open VSX-ზე"/></a>
   <a href="https://github.com/zoispag/nexusai-tray/releases"><img src="https://img.shields.io/github/downloads/zoispag/nexusai-tray/total?logo=apple&label=NexusAITray%20downloads&color=e5ac82&labelColor=20211c" alt="NexusAITray-ის DMG-ჩამოტვირთვები"/></a>
 </p>
 
@@ -836,10 +836,10 @@ deyin.ai და Zoo Code კატალოგში ან CLI მანიფ�
 <table>
   <tr><th align="left">პლატფორმა</th><th align="left">ინსტალაცია</th><th align="left">შენიშვნები</th></tr>
   <tr><td align="left" nowrap><b>npm (Node.js)</b></td><td align="left" nowrap><code>npm install -g --ignore-scripts --include=optional nexusai</code> → <code>nexusai</code></td><td align="left">Windows, macOS და Linux. Node.js <code>&gt;=22.22.2 &lt;23</code> ან <code>&gt;=24 &lt;27</code></td></tr>
-  <tr><td align="left" nowrap><b>Docker</b></td><td align="left"><code>docker run -d -p 20128:20128 -v nexusai-data:/app/data cheaperinference/nexusai:latest</code></td><td align="left"><code>linux/amd64</code> და <code>linux/arm64</code>. ძველი იმიჯები და <code>next</code> არხი კვლავ <code>diegosouzapw/nexusai</code>-ზე რჩება</td></tr>
+  <tr><td align="left" nowrap><b>Docker</b></td><td align="left"><code>docker run -d -p 20128:20128 -v nexusai-data:/app/data kumarsumit68439-code/nexusai:latest</code></td><td align="left"><code>linux/amd64</code> და <code>linux/arm64</code>. ძველი იმიჯები და <code>next</code> არხი კვლავ <code>kumarsumit68439-code/nexusai</code>-ზე რჩება</td></tr>
   <tr><td align="left" nowrap><b>Podman</b></td><td align="left" nowrap><code>podman compose</code> ან Quadlet</td><td align="left">მზა ერთეულები იხილეთ აქ: <a href="../../../contrib/podman/README.md"><code>contrib/podman</code></a></td></tr>
   <tr><td align="left" nowrap><b>Headless სერვერი / VPS</b></td><td align="left" nowrap><code>nexusai serve --headless</code></td><td align="left">მხოლოდ API, dashboard გამორთულია. გამაგრებული Compose-პაკეტი იხილეთ აქ: <a href="../../../contrib/vps/README.md"><code>contrib/vps</code></a></td></tr>
-  <tr><td align="left" nowrap><b>დესკტოპის აპი (Electron)</b></td><td align="left" nowrap><a href="https://github.com/cheaper-inference/NexusAI/releases/latest">ჩამოტვირთეთ Releases-იდან</a></td><td align="left">Windows <code>.exe</code>, macOS <code>.dmg</code> (Intel და Apple Silicon), Linux <code>.AppImage</code> და <code>.deb</code> (x64 და arm64)</td></tr>
+  <tr><td align="left" nowrap><b>დესკტოპის აპი (Electron)</b></td><td align="left" nowrap><a href="https://github.com/kumarsumit68439-code/nexus-ai/releases/latest">ჩამოტვირთეთ Releases-იდან</a></td><td align="left">Windows <code>.exe</code>, macOS <code>.dmg</code> (Intel და Apple Silicon), Linux <code>.AppImage</code> და <code>.deb</code> (x64 და arm64)</td></tr>
   <tr><td align="left" nowrap><b>სისტემის tray CLI-დან</b></td><td align="left" nowrap><code>nexusai serve --tray</code></td><td align="left">macOS, Windows და გრაფიკული Linux. Tray-ის მენიუ ხსნის dashboard-სა და ჟურნალებს, რთავს/თიშავს ავტომატურ გაშვებას და აჩერებს სერვერს</td></tr>
   <tr><td align="left" nowrap><b>macOS-ის მენიუს ზოლი (NexusAITray)</b></td><td align="left" nowrap><code>brew install --cask zoispag/tap/nexusai-tray</code></td><td align="left">საზოგადოების მიერ შექმნილი აპი. ზედამხედველობას უწევს სერვერს და ავტომატურად აახლებს მას. Apple Silicon, macOS 13+. <a href="#nexusaitray">დეტალები ქვემოთ</a></td></tr>
   <tr><td align="left" nowrap><b>Linux tray (nexusai-tray-linux)</b></td><td align="left" nowrap><a href="https://github.com/Susanthakuri92/nexusai-tray-linux">დააინსტალირეთ მისი რეპოზიტორიიდან</a></td><td align="left">საზოგადოების მიერ შექმნილი აპი. KDE Plasma 6-ის ვიჯეტი, ასევე Qt tray GNOME-ისთვის, XFCE-ისთვის და მოზაიკური ფანჯრების მმართველებისთვის. აკონტროლებს სერვერს და აჩვენებს კვოტებსა და ჟურნალებს. ავტორის მიერ გამოცდილია KDE Plasma 6-ზე</td></tr>
@@ -866,14 +866,14 @@ deyin.ai და Zoo Code კატალოგში ან CLI მანიფ�
 | საზომი                                       |  რაოდენობა | მოცულობა                                                                                                                |
 | -------------------------------------------- | ---------: | ----------------------------------------------------------------------------------------------------------------------- |
 | npm-ის ჩამოტვირთვები, ბოლო 30 დღე            |   249,000+ | `nexusai`, შეგროვების თარიღამდე წინა 30 დღე                                                                           |
-| Docker-ის pull-ები, ორივე image              | 2,688,000+ | `diegosouzapw/nexusai` და `cheaperinference/nexusai`, 2026 წლის თებერვლიდან                                         |
+| Docker-ის pull-ები, ორივე image              | 2,688,000+ | `kumarsumit68439-code/nexusai` და `kumarsumit68439-code/nexusai`, 2026 წლის თებერვლიდან                                         |
 | GitHub-ის ყველა release asset-ის ჩამოტვირთვა |   775,000+ | ინსტალერები, განახლების მანიფესტები, წყაროს არქივები, SBOM-ები და არასავალდებულო პაკეტები                               |
 | Discord-ის წევრები                           |      2,578 | პროექტის Discord სერვერის წევრები                                                                                       |
 | Telegram-ის წევრები                          |      2,414 | პროექტის Telegram ჯგუფის წევრები                                                                                        |
 | WhatsApp-ის გამომწერები                      |        379 | პროექტის WhatsApp არხის გამომწერები                                                                                     |
 | npm-ის ჩამოტვირთვები პირველი გამოქვეყნებიდან | 1,450,000+ | `nexusai`, 14 თებერვალი – 15 ნოემბერი 2026                                                                            |
-| Docker-ის pull-ები, ისტორიული image          |  2,167,893 | `diegosouzapw/nexusai`, თებერვალი – 29 ნოემბერი 2026                                                                  |
-| Docker-ის pull-ები, ორგანიზაციის image       |      7,906 | `cheaperinference/nexusai`, ოფიციალური image, 16 – 29 ნოემბერი 2026                                                   |
+| Docker-ის pull-ები, ისტორიული image          |  2,167,893 | `kumarsumit68439-code/nexusai`, თებერვალი – 29 ნოემბერი 2026                                                                  |
+| Docker-ის pull-ები, ორგანიზაციის image       |      7,906 | `kumarsumit68439-code/nexusai`, ოფიციალური image, 16 – 29 ნოემბერი 2026                                                   |
 | დესკტოპის ინსტალერის ჩამოტვირთვები           |   201,000+ | `.exe`, `.dmg`, `.AppImage` ან `.deb`-ით დასრულებული release asset-ები, 283 release, 2026 წლის 16 ნოემბრის მდგომარეობით |
 | OmniCopilot, VS Code Marketplace             |    54,400+ | Marketplace-ის `install` სტატისტიკა, 2026 წლის 2 დეკემბრის მდგომარეობით                                                 |
 | OmniCopilot, Open VSX                        |    23,800+ | Open VSX-ის `downloadCount`, 2026 წლის 2 დეკემბრის მდგომარეობით                                                         |
@@ -897,8 +897,8 @@ deyin.ai და Zoo Code კატალოგში ან CLI მანიფ�
 
 <table>
   <tr><th align="left">მაღაზია</th><th align="left">ინსტალაცია</th><th align="left">რედაქტორები</th><th align="right">სურათი, 2 დეკემბერი 2026</th></tr>
-  <tr><td align="left" nowrap><b>VS Code Marketplace</b></td><td align="left"><a href="https://marketplace.visualstudio.com/items?itemName=diegosouzapw.omnicopilot">diegosouzapw.omnicopilot</a></td><td align="left">VS Code stable და Insiders</td><td align="right">54,400+ ინსტალაცია</td></tr>
-  <tr><td align="left" nowrap><b>Open VSX Registry</b></td><td align="left"><a href="https://open-vsx.org/extension/diegosouzapw/omnicopilot">diegosouzapw/omnicopilot</a></td><td align="left">Cursor, Windsurf, VSCodium, Theia, code-server, Gitpod, Antigravity, Kiro</td><td align="right">23,800+ ჩამოტვირთვა</td></tr>
+  <tr><td align="left" nowrap><b>VS Code Marketplace</b></td><td align="left"><a href="https://marketplace.visualstudio.com/items?itemName=kumarsumit68439-code.omnicopilot">kumarsumit68439-code.omnicopilot</a></td><td align="left">VS Code stable და Insiders</td><td align="right">54,400+ ინსტალაცია</td></tr>
+  <tr><td align="left" nowrap><b>Open VSX Registry</b></td><td align="left"><a href="https://open-vsx.org/extension/kumarsumit68439-code/omnicopilot">kumarsumit68439-code/omnicopilot</a></td><td align="left">Cursor, Windsurf, VSCodium, Theia, code-server, Gitpod, Antigravity, Kiro</td><td align="right">23,800+ ჩამოტვირთვა</td></tr>
 </table>
 
 <sub>ორივე მაღაზიაში მიმდინარე რელიზი: <b>1.5.5</b> (გამოქვეყნდა 13 დეკემბერს, 2026). Marketplace-ის ინსტალაციები და Open VSX-ის ჩამოტვირთვები სხვადასხვა მეტრიკაა და ერთმანეთთან არ ჯამდება. fork-მა უნდა განახორციელოს VS Code-ის chat-provider API, რათა მოდელები გამოჩნდეს.</sub>
@@ -1258,7 +1258,7 @@ Ollama tags:      http://localhost:20128/vscode/YOUR_KEY/api/tags
 
 ```bash
 docker run -d --name nexusai --restart unless-stopped --stop-timeout 40 \
-  -p 127.0.0.1:20128:20128 -v nexusai-data:/app/data cheaperinference/nexusai:latest
+  -p 127.0.0.1:20128:20128 -v nexusai-data:/app/data kumarsumit68439-code/nexusai:latest
 ```
 
 `:latest` მიჰყვება უმაღლეს **გამოქვეყნებულ** სტაბილურ SemVer ვერსიას. ის არ მიჰყვება git-ის `main`-ს. GitOps-ისთვის მიუთითეთ `:X.Y.Z`. იხილეთ [Docker-ის რელიზის არხები](docs/guides/DOCKER_GUIDE.md#release-channels). იმიჯში ფიქსირებულია **`NEXUSAI_MEMORY_MB=1024`**. ეს საკმარისია დეშბორდისა და მსუბუქი ჩატისთვის. **კოდირების აგენტებს** (`POST /v1/responses` Claude Code-იდან, Codex-იდან, Grok-იდან, …) გაცილებით დიდი V8 heap სჭირდებათ, წინააღმდეგ შემთხვევაში პროცესი `FATAL ERROR`-ით სრულდება დაახლოებით 12 GiB-ზე, ორი გადაფარული გრძელი კონტექსტის პირობებში. კონტეინერის ზომა heap-ზე მეტი უნდა იყოს (ნატიური ბუფერები V8-ის გარეთაა):
@@ -1272,13 +1272,13 @@ docker run -d --name nexusai --restart unless-stopped --stop-timeout 40 \
 ```bash
 docker run -d --name nexusai --restart unless-stopped --stop-timeout 40 \
   -e NEXUSAI_MEMORY_MB=8192 --memory=10g \
-  -p 127.0.0.1:20128:20128 -v nexusai-data:/app/data cheaperinference/nexusai:latest
+  -p 127.0.0.1:20128:20128 -v nexusai-data:/app/data kumarsumit68439-code/nexusai:latest
 ```
 
 სრული ცხრილი: [Docker-ის სახელმძღვანელო — RAM-ის გამოყენება გაშვებისას](docs/guides/DOCKER_GUIDE.md#runtime-ram-for-coding-agents).
 
-> **Docker-ის წინასწარი რელიზის არხი:** `diegosouzapw/nexusai:next` და
-> `diegosouzapw/nexusai:next-web` მიჰყვებიან მიმდინარე ნაგულისხმევ `release/v*`
+> **Docker-ის წინასწარი რელიზის არხი:** `kumarsumit68439-code/nexusai:next` და
+> `kumarsumit68439-code/nexusai:next-web` მიჰყვებიან მიმდინარე ნაგულისხმევ `release/v*`
 > ბრანჩს. ეს ცვალებადი ტეგები განკუთვნილია მხოლოდ გამოუშვებელი შესწორებების
 > სატესტოდ და **არ არის მხარდაჭერილი საწარმოო გამოყენებისთვის**. იხილეთ
 > [Docker-ის რელიზის არხები](docs/guides/DOCKER_GUIDE.md#release-channels).
@@ -1436,7 +1436,7 @@ Linux/systemd Quadlet-ის დაყენება.
 
 ### თუ ვიდეო გადაიღეთ
 
-**გადაიღეთ ვიდეო NexusAI-ის შესახებ?** გახსენით [issue](https://github.com/cheaper-inference/NexusAI/issues/new) ან [დისკუსია](https://github.com/cheaper-inference/NexusAI/discussions) ბმულით და მას აქ დავამატებთ.
+**გადაიღეთ ვიდეო NexusAI-ის შესახებ?** გახსენით [issue](https://github.com/kumarsumit68439-code/nexus-ai/issues/new) ან [დისკუსია](https://github.com/kumarsumit68439-code/nexus-ai/discussions) ბმულით და მას აქ დავამატებთ.
 
 <br/>
 
@@ -1452,18 +1452,18 @@ Linux/systemd Quadlet-ის დაყენება.
 
 | არხი                                                      | სად / როგორ                                                                                                                     |
 | --------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------- |
-| 💼 **LinkedIn** — თვალი ადევნეთ maintainer-ს              | [linkedin.com/in/diegosouzapw](https://www.linkedin.com/in/diegosouzapw/)                                                       |
-| 🐙 **GitHub** — თვალი ადევნეთ სიახლეებისა და რჩევებისთვის | [@diegosouzapw](https://github.com/diegosouzapw)                                                                                |
+| 💼 **LinkedIn** — თვალი ადევნეთ maintainer-ს              | [linkedin.com/in/kumarsumit68439-code](https://www.linkedin.com/in/kumarsumit68439-code/)                                                       |
+| 🐙 **GitHub** — თვალი ადევნეთ სიახლეებისა და რჩევებისთვის | [@kumarsumit68439-code](https://github.com/kumarsumit68439-code)                                                                                |
 | 💬 **Discord**                                            | [discord.gg/U47eFqAXCn](https://discord.gg/U47eFqAXCn)                                                                          |
 | ✈️ **Telegram**                                           | [t.me/nexusaiOficial](https://t.me/nexusaiOficial)                                                                          |
 | 🟢 **WhatsApp — 🌍 Global**                               | [შეუერთდით ჯგუფს](https://chat.whatsapp.com/FvuCbrpZmQ6I85n2vW5QIC?s=cl&p=a&mlu=4)                                              |
 | 🟢 **WhatsApp — 🇧🇷 Brasil**                               | [შეუერთდით ჯგუფს](https://chat.whatsapp.com/KWgatljAjmbELQory59Oti?s=cl&p=a&mlu=4)                                              |
 | 🌍 **Website**                                            | [nexusai.online](https://nexusai.online)                                                                                    |
 | 🌍 **🌍StHub NexusAI Community (free)**                 | [sthბ-ის პორტალი](https://portal.sthub.com.br/communities/groups/st-hub/channels/Nexusai-World-8kRjmK)                        |
-| 📦 **Source code**                                        | [github.com/cheaper-inference/NexusAI](https://github.com/cheaper-inference/NexusAI)                                        |
-| 🐛 **შეცდომის შეტყობინება**                               | [გახსენით issue](https://github.com/cheaper-inference/NexusAI/issues) — დაურთეთ `npm run system-info`-ის შედეგი               |
+| 📦 **Source code**                                        | [github.com/kumarsumit68439-code/nexus-ai](https://github.com/kumarsumit68439-code/nexus-ai)                                        |
+| 🐛 **შეცდომის შეტყობინება**                               | [გახსენით issue](https://github.com/kumarsumit68439-code/nexus-ai/issues) — დაურთეთ `npm run system-info`-ის შედეგი               |
 | 🤝 **წვლილის შეტანა**                                     | [CONTRIBUTING.md](CONTRIBUTING.md) · [ბრანჩებისა და რელიზების მოდელი](docs/ops/BRANCHING_MODEL.md) · აირჩიეთ `good first issue` |
-| 💚 **პროექტის მხარდაჭერა**                                | [მხარდაჭერის გზები ↑](#-support-nexusai) · [GitHub Sponsors](https://github.com/sponsors/diegosouzapw)                        |
+| 💚 **პროექტის მხარდაჭერა**                                | [მხარდაჭერის გზები ↑](#-support-nexusai) · [GitHub Sponsors](https://github.com/sponsors/kumarsumit68439-code)                        |
 
 </div>
 
@@ -1476,7 +1476,7 @@ Linux/systemd Quadlet-ის დაყენება.
 
 ## ტექნოლოგიური სტეკი
 
-რის საფუძველზეა აგებული NexusAI, როგორც მითითებულია [`package.json`](../../../package.json)-ში `release/v3.8.56`-ზე.
+რის საფუძველზეა აგებული NexusAI, როგორც მითითებულია [`package.json`](../../../package.json)-ში `release/v1.0.0`-ზე.
 
 <table>
   <tr><th align="left">ფენა</th><th align="left">ტექნოლოგია</th></tr>
@@ -1496,7 +1496,7 @@ Linux/systemd Quadlet-ის დაყენება.
   <tr><td nowrap><b>ტესტირება</b></td><td>Node.js-ის test runner + Vitest + Playwright — 9,500-ზე მეტი სატესტო ფაილი <code>tests/</code>-ში (ერთეულოვანი, ინტეგრაციის, E2E, უსაფრთხოების, ეკოსისტემის)</td></tr>
   <tr><td nowrap><b>პლატფორმები</b></td><td>npm (Windows / macOS / Linux) · Docker (linux/amd64, linux/arm64) · Kubernetes (Kustomize + Helm) · Desktop (Electron) · Android (Termux) · PWA</td></tr>
   <tr><td nowrap><b>CI/CD</b></td><td>GitHub Actions — npm-ის გამოქვეყნება Trusted Publishing-ის (OIDC) მეშვეობით და Docker Hub-ის იმიჯები რელიზისას</td></tr>
-  <tr><td nowrap><b>ბმულები</b></td><td><a href="https://nexusai.online">ვებსაიტი</a> · <a href="https://www.npmjs.com/package/nexusai">npm</a> · <a href="https://hub.docker.com/r/cheaperinference/nexusai">Docker Hub</a></td></tr>
+  <tr><td nowrap><b>ბმულები</b></td><td><a href="https://nexusai.online">ვებსაიტი</a> · <a href="https://www.npmjs.com/package/nexusai">npm</a> · <a href="https://hub.docker.com/r/kumarsumit68439-code/nexusai">Docker Hub</a></td></tr>
 </table>
 
 <br/>
@@ -2204,7 +2204,7 @@ HTTP API, OpenAPI, MCP, A2A, ACP და ღრუბლოვანი აგე
 
 <sub>საჯარო GitHub Sponsors-ის მონაცემები ხელახლა დადასტურდა 2026-11-17-ს GitHub Sponsors GraphQL API-ის მეშვეობით: სულ 17-დან 13 საჯარო სპონსორობა (4 აქტიური, 9 წარსული). ზემოთ მოცემულ აქტიურ იარლიყებს GitHub-ის <code>isActive</code> სტატუსი განსაზღვრავს; წარსულ საჯარო ერთჯერად მხარდამჭერებს მადლობას კვლავ ვუხდით, ხოლო პირადი სპონსორები ანონიმურად რჩებიან. Ko-fi-ის, Buy Me a Coffee-ის, Liberapay-ის, PIX-ისა და კრიპტოვალუტის შემოწირულობები ჩამონათვალში არ არის, რადგან მათ საჯარო სპონსორის ჩანაწერი არ აქვთ.</sub>
 
-<b><a href="https://github.com/sponsors/diegosouzapw">💖 გახდი სპონსორი →</a></b> — ყოველი დოლარი NexusAI-ს უფასოსა და დამოუკიდებელს ინარჩუნებს.
+<b><a href="https://github.com/sponsors/kumarsumit68439-code">💖 გახდი სპონსორი →</a></b> — ყოველი დოლარი NexusAI-ს უფასოსა და დამოუკიდებელს ინარჩუნებს.
 
 </div>
 
@@ -2218,7 +2218,7 @@ HTTP API, OpenAPI, MCP, A2A, ACP და ღრუბლოვანი აგე
 
 </div>
 
-[![კონტრიბუტორები](https://contrib.rocks/image?repo=cheaper-inference/NexusAI&max=1317&columns=20&anon=1)](https://github.com/cheaper-inference/NexusAI/graphs/contributors)
+[![კონტრიბუტორები](https://contrib.rocks/image?repo=kumarsumit68439-code/nexus-ai&max=1317&columns=20&anon=1)](https://github.com/kumarsumit68439-code/nexus-ai/graphs/contributors)
 
 <sub>აუდიტი ჩატარდა 2026-11-17-ს, <code>release/v3.8.54</code> კომიტზე <code>a9539085bd</code> (13,520 კომიტი, სრული ისტორია): <b>1,317 ნორმალიზებული ადამიანური Git-იდენტობა</b> — 943 ჩანს კომიტების ავტორებად (მაინტეინერის ჩათვლით), ხოლო 374 მხოლოდ მითითებულია <code>Co-authored-by</code> თრეილერებში. აღწერა იყენებს <code>.mailmap</code>-ს, ელფოსტის მისამართებს ადარებს რეგისტრის გაუთვალისწინებლად, აერთიანებს ციფრულ და ჩვეულებრივ GitHub noreply მისამართებს მხოლოდ მაშინ, როცა ისინი ერთსა და იმავე ჰენდლს კოდირებს, გამორიცხავს 138 ბოტის/აგენტის/სერვისის/შაბლონის იდენტობასა და თრეილერის მნიშვნელობებს, რომლებიც ელფოსტის მისამართები არ არის, და ჩვეულებრივ ელფოსტის მისამართებს არ აერთიანებს მხოლოდ იმიტომ, რომ მათი საჩვენებელი სახელები ემთხვევა. წინა მაჩვენებელი (1,074 <code>1c7135e0fb</code>-ზე) დათვლილი იყო ისტორიაზე, რომელიც ამ კომიტის 12,041 კომიტიდან მხოლოდ 7,972-ს შეიცავდა; ამ მეთოდის ხელახლა გაშვება <code>1c7135e0fb</code>-ის სრულ ისტორიაზე იძლევა 1,235-ს, ამიტომ მას შემდეგ ზრდა ახალი კონტრიბუტორებითაა განპირობებული და არა უფრო ლიბერალური მეთოდით. ზემოთ მოცემული სურათი შექმნილია GitHub Contributors API-დან (944 იდენტობა) და Git-ის აღწერაზე ნაკლებ სახეს აჩვენებს.</sub>
 
@@ -2255,9 +2255,9 @@ gh release create "v${VERSION}" --title "v${VERSION}" --generate-notes
 
 <a href="https://www.star-history.com/?repos=cheaper-inference%2FNexusAI&type=date&legend=top-left">
  <picture>
-   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=cheaper-inference/NexusAI&type=date&theme=dark&legend=top-left" />
-   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=cheaper-inference/NexusAI&type=date&legend=top-left" />
-   <img alt="ვარსკვლავების ისტორიის დიაგრამა" src="https://api.star-history.com/chart?repos=cheaper-inference/NexusAI&type=date&legend=top-left" />
+   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=kumarsumit68439-code/nexus-ai&type=date&theme=dark&legend=top-left" />
+   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=kumarsumit68439-code/nexus-ai&type=date&legend=top-left" />
+   <img alt="ვარსკვლავების ისტორიის დიაგრამა" src="https://api.star-history.com/chart?repos=kumarsumit68439-code/nexus-ai&type=date&legend=top-left" />
  </picture>
 </a>
 
@@ -2269,11 +2269,11 @@ gh release create "v${VERSION}" --title "v${VERSION}" --generate-notes
 
 ## StarMapper
 
-<a href="https://starmapper.bruniaux.com/diegosouzapw/nexusai">
+<a href="https://starmapper.bruniaux.com/kumarsumit68439-code/nexusai">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://starmapper.bruniaux.com/api/map-image/diegosouzapw/nexusai?theme=dark" />
-    <source media="(prefers-color-scheme: light)" srcset="https://starmapper.bruniaux.com/api/map-image/diegosouzapw/nexusai?theme=light" />
-    <img alt="StarMapper" src="https://starmapper.bruniaux.com/api/map-image/diegosouzapw/nexusai" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://starmapper.bruniaux.com/api/map-image/kumarsumit68439-code/nexusai?theme=dark" />
+    <source media="(prefers-color-scheme: light)" srcset="https://starmapper.bruniaux.com/api/map-image/kumarsumit68439-code/nexusai?theme=light" />
+    <img alt="StarMapper" src="https://starmapper.bruniaux.com/api/map-image/kumarsumit68439-code/nexusai" />
   </picture>
 </a>
 </div>
@@ -2417,7 +2417,7 @@ MIT ლიცენზია — დეტალებისთვის იხ�
 
 **[⬆ ზემოთ დაბრუნება](#nexusai--the-free-ai-gateway)** · შექმნილია ❤️-ით ღია კოდის AI-საზოგადოებისთვის.
 
-<sub>შექმნა <a href="https://github.com/diegosouzapw">Diego Souza</a> · NexusAI v3.8.57 · Node ≥22.22.2 · MIT License · <a href="https://nexusai.online">nexusai.online</a></sub>
+<sub>შექმნა <a href="https://github.com/kumarsumit68439-code">Sumit Jilowa</a> · NexusAI v1.0.0 · Node ≥22.22.2 · MIT License · <a href="https://nexusai.online">nexusai.online</a></sub>
 
 </div>
 <!-- GitHub Discussions ჩართულია საზოგადოებისთვის კითხვა-პასუხის მიზნით -->

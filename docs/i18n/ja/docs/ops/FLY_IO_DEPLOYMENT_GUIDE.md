@@ -89,7 +89,7 @@ flyctl version
 ### 4.1 コードを複製してディレクトリに入る
 
 ```powershell
-git clone https://github.com/cheaper-inference/NexusAI.git
+git clone https://github.com/kumarsumit68439-code/nexus-ai.git
 cd NexusAI
 ```
 
@@ -293,7 +293,7 @@ Fly はマシンのローリング アップデートを自動的に実行しま
 
 ### 9.1 フォークの`fly.toml`を保持しながら上流リポジトリの更新を追跡する
 
-現在のリポジトリがフォークであり、上流の`https://github.com/cheaper-inference/NexusAI`から更新を同期したい場合は、以下のワークフローに従います。
+現在のリポジトリがフォークであり、上流の`https://github.com/kumarsumit68439-code/nexus-ai`から更新を同期したい場合は、以下のワークフローに従います。
 
 まず、リモコンを確認します。
 
@@ -309,7 +309,7 @@ git remote -v
 `upstream`が構成されていない場合は、追加します。
 
 ```powershell
-git remote add upstream https://github.com/cheaper-inference/NexusAI.git
+git remote add upstream https://github.com/kumarsumit68439-code/nexus-ai.git
 ```
 
 アップストリームと同期する前に、最新のコミットとタグをフェッチします。

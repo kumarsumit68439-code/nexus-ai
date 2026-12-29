@@ -33,7 +33,7 @@
     {
       "id": "docker-pulls-badge",
       "paths": ["docs/badges/docker-pulls.json"],
-      "why": "shields.io endpoint payload for the README docker pulls badge: the pull counts of diegosouzapw/nexusai (legacy, keeps the history) and cheaperinference/nexusai (organization), which Docker Hub counts separately, summed by the docker-pulls step. It stores only the formatted message, so it changes only when the displayed number does.",
+      "why": "shields.io endpoint payload for the README docker pulls badge: the pull counts of kumarsumit68439-code/nexusai (legacy, keeps the history) and kumarsumit68439-code/nexusai (organization), which Docker Hub counts separately, summed by the docker-pulls step. It stores only the formatted message, so it changes only when the displayed number does.",
       "refreshedBy": "npm run release:refresh-derived (step docker-pulls)"
     },
     {

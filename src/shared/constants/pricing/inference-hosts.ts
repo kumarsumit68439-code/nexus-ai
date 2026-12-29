@@ -87,7 +87,7 @@ export const DEFAULT_PRICING_INFERENCE = {
   // USD per 1M tokens. `reasoning` mirrors `output`: the gateway bills reasoning
   // tokens at the output rate. Live drift is available via GET /v1/pricing/changes,
   // which is intentionally not auto-synced.
-  cheaperinference: {
+  kumarsumit68439-code: {
     "aion-labs.aion-2-0": {
       input: 0.56,
       output: 1.12,

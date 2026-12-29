@@ -4,7 +4,7 @@
 
 ---
 
-**حیثیت:** تجویز (@diegosouzapw جائزہ کے منتظر)** تاریخ:** 20-06-2026** حوالہ جات:** [#3932](https://github.com/cheaper-inference/NexusAI/issues/3932) ، PR #4381
+**حیثیت:** تجویز (@kumarsumit68439-code جائزہ کے منتظر)** تاریخ:** 20-06-2026** حوالہ جات:** [#3932](https://github.com/kumarsumit68439-code/nexus-ai/issues/3932) ، PR #4381
 
 ## خلاصہ
 

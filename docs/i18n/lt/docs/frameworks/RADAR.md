@@ -270,7 +270,7 @@ Reklamose antraštėje reikia `live`, o bet kuriai kitai vertei grąžinti `wron
 
 Sklaidos kanalo `GET /health` praneša `starGate` su `mode` (`off` arba `enforce`) ir `enforceAfter` (laiko žyma arba `null`). Prieiga pasikeičia tik tada, kai tiekimo serveris nustato `mode` į `enforce` ir pasiekiama bet kokia `enforceAfter` laiko žyma. Kai `enforceAfter` nustatyta į `null`, vykdymas pradedamas nedelsiant.
 
-Pradėjus vykdyti, tiesioginiams katalogo naujiniams, reklamoms, pasiūlymams ir „Intel“ reikia pažymėti žvaigždutę [NexusAI GitHub saugykloje](https://github.com/cheaper-inference/NexusAI). Viešieji puslapiai, katalogų sumos ir metodika, persiuntimai ir sklaidos kanalo sveikata yra atviri be žvaigždutės. Išleidimo katalogas taip pat lieka prieinamas. Maršrutas, `/v1/models` ir `auto` naudoja leidimų katalogą.
+Pradėjus vykdyti, tiesioginiams katalogo naujiniams, reklamoms, pasiūlymams ir „Intel“ reikia pažymėti žvaigždutę [NexusAI GitHub saugykloje](https://github.com/kumarsumit68439-code/nexus-ai). Viešieji puslapiai, katalogų sumos ir metodika, persiuntimai ir sklaidos kanalo sveikata yra atviri be žvaigždutės. Išleidimo katalogas taip pat lieka prieinamas. Maršrutas, `/v1/models` ir `auto` naudoja leidimų katalogą.
 
 ### Įgalioti ir patvirtinti
 
@@ -430,7 +430,7 @@ Visiems radaro galutiniams taškams reikalingas autentifikavimas naudojant `isAu
 
 ### Kaip išsiųsti reklaminį klientą
 
-Norėdami pranešti apie teikėjo pasiūlymą, naudokite [„ GitHub pateiktą „Radaro“ reklamos potencialių klientų formą](https://github.com/cheaper-inference/NexusAI/issues/new?template=promotion_lead.yml). Įveskite teikėjo pavadinimą, pasiūlymo nuorodą savo svetainėje ir ką pasiūlymas apima. Jei paslaugų teikėjas neturi pasiūlymo puslapio, pateikite nuorodą į jo pagrindinį puslapį ir paaiškinkite, kur matėte pasiūlymą.
+Norėdami pranešti apie teikėjo pasiūlymą, naudokite [„ GitHub pateiktą „Radaro“ reklamos potencialių klientų formą](https://github.com/kumarsumit68439-code/nexus-ai/issues/new?template=promotion_lead.yml). Įveskite teikėjo pavadinimą, pasiūlymo nuorodą savo svetainėje ir ką pasiūlymas apima. Jei paslaugų teikėjas neturi pasiūlymo puslapio, pateikite nuorodą į jo pagrindinį puslapį ir paaiškinkite, kur matėte pasiūlymą.
 
 Pridėkite pabaigos datą, jei ją žinote, kur matėte pasiūlymą ir atskirą šaltinio nuorodą, jei tokią turite. Užpildykite abu patvirtinimus. Atlygio žymimasis laukelis yra neprivalomas. Siuntimo nuorodos ir persiuntimo programos terminų laukai yra neprivalomi ir vieši.
 

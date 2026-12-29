@@ -21,15 +21,15 @@ npm install -g nexusai
 ### Rogha B: Docker
 
 ```bash
-docker run -d --name nexusai -p 20128:20128 cheaperinference/nexusai:latest
+docker run -d --name nexusai -p 20128:20128 kumarsumit68439-code/nexusai:latest
 ```
 
-Is é `:latest` an líon is airde** foilsithe** SemVer cobhsaí . Déanann sé** nach bhfuil** rian git `main`. Pin `cheaperinference/nexusai:X.Y.Z` le haghaidh GitOps. Féach [Clibeanna Íomhá / Cainéil Eisiúna](../guides/DOCKER_GUIDE.md#release-channels).
+Is é `:latest` an líon is airde** foilsithe** SemVer cobhsaí . Déanann sé** nach bhfuil** rian git `main`. Pin `kumarsumit68439-code/nexusai:X.Y.Z` le haghaidh GitOps. Féach [Clibeanna Íomhá / Cainéil Eisiúna](../guides/DOCKER_GUIDE.md#release-channels).
 
 ### Rogha C: Ón bhFoinse
 
 ```bash
-git clone https://github.com/cheaper-inference/NexusAI.git
+git clone https://github.com/kumarsumit68439-code/nexus-ai.git
 cd NexusAI
 npm install
 npm run dev
@@ -164,4 +164,4 @@ Scipeálann NexusAI soláthraithe ar theip orthu go huathoibríoch agus baineann
 
 - **[Fabhtcheartú](../guides/TROUBLESHOOTING.md)** — Saincheisteanna agus réitigh choitianta
 - **[Discord](https://discord.gg/U47eFqAXCn)** — Tacaíocht pobail
-- **[GitHub Saincheisteanna](https://github.com/cheaper-inference/NexusAI/issues)** — Tuairiscigh fabhtanna
+- **[GitHub Saincheisteanna](https://github.com/kumarsumit68439-code/nexus-ai/issues)** — Tuairiscigh fabhtanna

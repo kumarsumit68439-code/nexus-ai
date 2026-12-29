@@ -10,7 +10,7 @@
 
 ```bash
 mkdir nexusai && cd nexusai
-BASE=https://raw.githubusercontent.com/cheaper-inference/NexusAI/v3.8.56
+BASE=https://raw.githubusercontent.com/kumarsumit68439-code/nexus-ai/v1.0.0
 curl -fsSLO "$BASE/docker-compose.selfhost.yml"
 curl -fsSLO "$BASE/.env.selfhost.example"
 cp .env.selfhost.example .env      # then edit the 2 lines marked "EDIT ME"
@@ -51,7 +51,7 @@ NexusAI प्रोफाइल (`base`, `web`, `cli`, `host`, `cliproxyapi`, `
 
 ```bash
 mkdir nexusai && cd nexusai
-BASE=https://raw.githubusercontent.com/cheaper-inference/NexusAI/v3.8.56
+BASE=https://raw.githubusercontent.com/kumarsumit68439-code/nexus-ai/v1.0.0
 curl -fsSLO "$BASE/docker-compose.selfhost.yml"
 curl -fsSLO "$BASE/.env.selfhost.example"
 cp .env.selfhost.example .env
@@ -84,7 +84,7 @@ docker logs nexusai | grep BOOTSTRAP
 docker compose -f docker-compose.selfhost.yml up -d
 ```
 
-`cheaperinference/nexusai:latest` (मल्टी-आर्क AMD64 + ARM64, ~ 530 MB संपीड़ित) और `redis:8.8.5-alpine` खींचता है, दोनों को शुरू करता है, और ऐप बूट होने से पहले Redis के स्वस्थ होने की प्रतीक्षा करता है।
+`kumarsumit68439-code/nexusai:latest` (मल्टी-आर्क AMD64 + ARM64, ~ 530 MB संपीड़ित) और `redis:8.8.5-alpine` खींचता है, दोनों को शुरू करता है, और ऐप बूट होने से पहले Redis के स्वस्थ होने की प्रतीक्षा करता है।
 
 ### चरण 3 — सत्यापित करें (30 सेकंड)
 
@@ -134,7 +134,7 @@ http://127.0.0.1:20128/v1
 
 ## कंटेनर का आकार बदलना
 
-छवि पिन `NEXUSAI_MEMORY_MB=1024`. यह डैशबोर्ड और हल्की चैट के लिए पर्याप्त है।** कोडिंग एजेंट** (`POST /v1/responses` Claude कोड, Codex, Grok,… से) संपीड़न के दौरान कई बड़े संदर्भ ग्राफ़ बनाए रखता है और दो ओवरलैपिंग लंबे संदर्भों ( [#7849](https://github.com/cheaper-inference/NexusAI/issues/7849) ) के तहत ~ 12 GiB पुराने-स्थान पर V8 को निरस्त कर सकता है।
+छवि पिन `NEXUSAI_MEMORY_MB=1024`. यह डैशबोर्ड और हल्की चैट के लिए पर्याप्त है।** कोडिंग एजेंट** (`POST /v1/responses` Claude कोड, Codex, Grok,… से) संपीड़न के दौरान कई बड़े संदर्भ ग्राफ़ बनाए रखता है और दो ओवरलैपिंग लंबे संदर्भों ( [#7849](https://github.com/kumarsumit68439-code/nexus-ai/issues/7849) ) के तहत ~ 12 GiB पुराने-स्थान पर V8 को निरस्त कर सकता है।
 
 `.env.selfhost.example` डिफ़ॉल्ट रूप से `NEXUSAI_MEMORY_MB=2048` — कोडिंग एजेंट चलाने वाले एकल उपयोगकर्ता के लिए एक सुरक्षित मंजिल है। यदि आप समानांतर (फ्यूजन कॉम्बो) में कई मॉडलों को फैन करते हैं या `FATAL ERROR: Reached heap limit` दबाते हैं तो इसे बढ़ाएं:
 
@@ -160,7 +160,7 @@ nexusai
 स्रोत से (केवल विकास — परिनियोजन पथ नहीं):
 
 ```bash
-git clone https://github.com/cheaper-inference/NexusAI.git
+git clone https://github.com/kumarsumit68439-code/nexus-ai.git
 cd NexusAI
 npm install
 npm run build && npm start

@@ -22,7 +22,7 @@ Regeluppsättningen "Kräv gröna grindar på den aktiva utgåvan" kräver grön
 2. Öppna en pull-förfrågan för tåggrenen. Validera den PR med sin egen fullständiga CI på den aktuella basspetsen. Kontrollera igen basspetsen och de godkända medlemshuvudena innan landning. Uppdatera tåget och dess CI när den validerade kandidaten ändras.
 3. Landa tåget PR med en merge commit i tillämpligt köläge. I live-läge bevarar köns `merge-ff` landningsmetod sammanslagningsbekräftelserna. De ursprungliga medlemshuvudena blir nåbara från frigöringsgrenen. GitHub markerar medlemmen PRs som sammanfogad och commits behåller sina författare.
 
-Ett offentligt exempel är [PR #21071](https://github.com/cheaper-inference/NexusAI/pull/21071). Den kombinerade 18 medlemmar PRs och landade med ett sammanslagningsåtagande 2026-11-24.
+Ett offentligt exempel är [PR #21071](https://github.com/kumarsumit68439-code/nexus-ai/pull/21071). Den kombinerade 18 medlemmar PRs och landade med ett sammanslagningsåtagande 2026-11-24.
 
 En sync-back från `main` till nästa release-gren landar också genom en merge-commit. Att bevara `main` -anor krävs för senare synkroniseringar. Se [Worktree Isolation](WORKTREE_ISOLATION.md#sync-back-landings-are-merge-commits-never-squash).
 

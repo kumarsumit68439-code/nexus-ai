@@ -39,7 +39,7 @@ NexusAI จัดส่งแอปเดสก์ท็อปข้ามแพ
 | `electron-builder` | `^26.18.0`                                                            |
 | `electron-updater` | `^6.8.11`                                                             |
 | `better-sqlite3`   | root `^13.0.3` (Node-API สร้างไว้ล่วงหน้า — ไม่มี Electron สร้างใหม่) |
-| เวอร์ชันแอป        | `3.8.56`                                                              |
+| เวอร์ชันแอป        | `1.0.0`                                                              |
 | รหัสแอป            | `online.nexusai.desktop`                                            |
 | ชื่อสินค้า         | `NexusAI`                                                           |
 
@@ -208,7 +208,7 @@ spawn(process.execPath, [serverScript], {
 
 ## อัปเดตอัตโนมัติ
 
-ใช้ `electron-updater` กับผู้ให้บริการ GitHub (`cheaper-inference/NexusAI`)
+ใช้ `electron-updater` กับผู้ให้บริการ GitHub (`kumarsumit68439-code/nexus-ai`)
 
 - `autoDownload = false`, `autoInstallOnAppQuit = true`
 - เหตุการณ์ที่ส่งต่อไปยัง renderer ผ่าน `update-status` IPC: `checking`, `available`, `not-available`, `downloading` (กับ `percent`), `downloaded`, `error`
@@ -327,7 +327,7 @@ npm run electron:build:win
 - `NexusAI-X.Y.Z-mac.dmg`, `NexusAI-X.Y.Z-arm64-mac.dmg` (macOS)
 - `NexusAI-X.Y.Z.AppImage`, `nexusai-desktop_X.Y.Z_amd64.deb` (Linux)
 
-มีการเผยแพร่การเผยแพร่ไปยัง GitHub Releases (`cheaper-inference/NexusAI`) ซึ่งเป็นที่ที่ `electron-updater` ตรวจสอบเวอร์ชันใหม่
+มีการเผยแพร่การเผยแพร่ไปยัง GitHub Releases (`kumarsumit68439-code/nexus-ai`) ซึ่งเป็นที่ที่ `electron-updater` ตรวจสอบเวอร์ชันใหม่
 
 ## การแก้ไขปัญหา
 

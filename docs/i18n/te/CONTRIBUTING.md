@@ -22,7 +22,7 @@ Thank you for your interest in contributing! This guide covers everything you ne
 ### క్లోన్ & ఇన్స్టాల్ చేయండి
 
 ```bash
-git clone https://github.com/cheaper-inference/NexusAI.git
+git clone https://github.com/kumarsumit68439-code/nexus-ai.git
 cd NexusAI
 npm ci --ignore-scripts
 npm run setup:dev
@@ -402,7 +402,7 @@ docs/
 
 6. PR తెరిచి దాని వివరణకు `Closes #<issue>` జోడించండి.
 
-[ఉచిత ప్లాన్కి మార్పును నివేదించండి](https://github.com/cheaper-inference/NexusAI/issues/new?template=free_tier_change.yml). సమస్య రాయడం ప్రారంభించబడినప్పుడు, రోజువారీ డిటెక్టర్ ఎవరైనా తీయగల `catalog-drift` సమస్యలను తెరుస్తుంది.
+[ఉచిత ప్లాన్కి మార్పును నివేదించండి](https://github.com/kumarsumit68439-code/nexus-ai/issues/new?template=free_tier_change.yml). సమస్య రాయడం ప్రారంభించబడినప్పుడు, రోజువారీ డిటెక్టర్ ఎవరైనా తీయగల `catalog-drift` సమస్యలను తెరుస్తుంది.
 
 ---
 
@@ -441,4 +441,4 @@ VPS డిప్లాయ్మెంట్ల కోసం, `npm run build` క
 - **API సూచన** : [`docs/reference/API_REFERENCE.md`](docs/reference/API_REFERENCE.md) చూడండి
 - **భద్రతా పత్రాలు** : [`docs/security/CLI_TOKEN.md`](docs/security/CLI_TOKEN.md), [`docs/security/ROUTE_GUARD_TIERS.md`](docs/security/ROUTE_GUARD_TIERS.md), [`docs/security/ERROR_SANITIZATION.md`](docs/security/ERROR_SANITIZATION.md), [`docs/security/PUBLIC_CREDS.md`](docs/security/PUBLIC_CREDS.md)
 - **Ops డాక్స్** : [`docs/ops/SQLITE_RUNTIME.md`](docs/ops/SQLITE_RUNTIME.md)
-- **సమస్యలు** : [github.com/cheaper-inference/NexusAI/issues](https://github.com/cheaper-inference/NexusAI/issues)
+- **సమస్యలు** : [github.com/kumarsumit68439-code/nexus-ai/issues](https://github.com/kumarsumit68439-code/nexus-ai/issues)

@@ -17,7 +17,7 @@ Kataloqda var** 45 Agent Bacarıqları** (23 REST API + 21 CLI + 1 konfiqurasiya
 - A** kanonik ID** (`omni-auth`, `cli-serve` və s.)
 - A**SKILL.md** YAML frontmatter (`name`, `description`) + zəngin markdown gövdəsi ilə `skills/{id}/SKILL.md` də fayl
 - **REST son nöqtələri** (API bacarıqları) və ya**CLI alt əmrləri** (CLI bacarıqları) OpenAPI spec və CLI reyestrindən əldə edilir
-- A**GitHub xam URL** canlı gətirmə üçün: `https://raw.githubusercontent.com/cheaper-inference/NexusAI/refs/heads/main/skills/{id}/SKILL.md`
+- A**GitHub xam URL** canlı gətirmə üçün: `https://raw.githubusercontent.com/kumarsumit68439-code/nexus-ai/refs/heads/main/skills/{id}/SKILL.md`
 
 ---
 
@@ -243,7 +243,7 @@ table = resp.json()["result"]["artifacts"][0]["content"]
 ### 4. Birbaşa GitHub xam gətirmə (server tələb olunmur)
 
 ```bash
-BASE="https://raw.githubusercontent.com/cheaper-inference/NexusAI/refs/heads/main/skills"
+BASE="https://raw.githubusercontent.com/kumarsumit68439-code/nexus-ai/refs/heads/main/skills"
 curl "${BASE}/omni-providers/SKILL.md"
 ```
 

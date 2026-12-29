@@ -1,7 +1,7 @@
 /**
  * #15675 — `auto/claude-*` must restrict the candidate pool to the matching Claude family.
  * It used to map to a flat weight-pack variant, so the pool was unfiltered and a
- * non-Claude model (cheaperinference/aion-3.0) could win on score.
+ * non-Claude model (kumarsumit68439-code/aion-3.0) could win on score.
  */
 import { describe, it, expect } from "vitest";
 import { resolveBuiltinAutoSpec } from "../../../open-sse/services/autoCombo/builtinCatalog";
@@ -10,7 +10,7 @@ import {
   type ModelFamily,
 } from "../../../open-sse/services/autoCombo/modelFamily";
 
-const AION = { provider: "cheaperinference", model: "aion-3.0" };
+const AION = { provider: "kumarsumit68439-code", model: "aion-3.0" };
 
 describe("auto/claude-* aliases pin the model family (#15675)", () => {
   for (const [id, suffix, keep, drop] of [

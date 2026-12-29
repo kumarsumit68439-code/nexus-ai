@@ -478,7 +478,7 @@ codex debug models --bundled       # سرد كتالوج النماذج المض
 | تستمر الجلسة في تبديل الحسابات / يتم فقدان استمرارية ذاكرة التخزين المؤقت السريعة بين الدورات | تقارب الجلسة TTL هو `0` (معطل)                               | `sessionAffinityTtlMs`   |
 | يموت الاتصال في منتصف التفكير مع عدم وجود مطالبة تواجه العميل                                 | تم إطلاق مراقب الخمول للبث بعد 10 دقائق دون أي جزء من المنبع | `STREAM_IDLE_TIMEOUT_MS` |
 
-المناقشات ذات الصلة: [#7126](https://github.com/cheaper-inference/NexusAI/discussions/7126) (إسقاط المهام الطويلة)، [#5718](https://github.com/cheaper-inference/NexusAI/discussions/5718) (لماذا يتم إيقاف تشغيل التقارب الافتراضي). التتبع: [#7287](https://github.com/cheaper-inference/NexusAI/issues/7287).
+المناقشات ذات الصلة: [#7126](https://github.com/kumarsumit68439-code/nexus-ai/discussions/7126) (إسقاط المهام الطويلة)، [#5718](https://github.com/kumarsumit68439-code/nexus-ai/discussions/5718) (لماذا يتم إيقاف تشغيل التقارب الافتراضي). التتبع: [#7287](https://github.com/kumarsumit68439-code/nexus-ai/issues/7287).
 
 ### 1. جلسة تقارب — دبوس محادثة واحدة بحساب واحد
 

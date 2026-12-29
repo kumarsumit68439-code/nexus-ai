@@ -242,7 +242,7 @@ Har ikkala shaklda bittadan 5 sho'ng'in yoziladi** avtorizatsiya profili** , va 
 
 API kaliti 5dive-ga beriladi** stdin** (`--api-key=-`), shuning uchun u hech qachon `ps` chiqishida ko'rinmaydi.
 
-Profilni NexusAI qaratish** kombinatsiya** Filo provayderining oʻz ishdan chiqishiga yagona modeldan koʻra, nima sabab boʻladi: [#11578](https://github.com/cheaper-inference/NexusAI/issues/11578) da qayd etilgan ishga tushirishda asosiy soʻnggi nuqta oʻrtada qattiq pastga tushganda, agent zaxirada qolgan qadamlarini tugatdi va hech qachon uzilishga duch kelmadi.
+Profilni NexusAI qaratish** kombinatsiya** Filo provayderining oʻz ishdan chiqishiga yagona modeldan koʻra, nima sabab boʻladi: [#11578](https://github.com/kumarsumit68439-code/nexus-ai/issues/11578) da qayd etilgan ishga tushirishda asosiy soʻnggi nuqta oʻrtada qattiq pastga tushganda, agent zaxirada qolgan qadamlarini tugatdi va hech qachon uzilishga duch kelmadi.
 
 ---
 

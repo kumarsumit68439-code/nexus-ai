@@ -18,9 +18,9 @@ const { getModelsByProviderId } = await import("@nexusai/open-sse/config/provide
 const { POST } = await import("@/app/api/v1/chat/completions/route");
 
 const affordable = {
-  provider: "cheaperinference",
+  provider: "kumarsumit68439-code",
   model: "deepseek-v4-flash",
-  url: "https://api.cheaperinference.com/v1/chat/completions",
+  url: "https://api.kumarsumit68439-code.com/v1/chat/completions",
 };
 const expensive = {
   provider: "openai",

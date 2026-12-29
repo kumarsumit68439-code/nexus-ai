@@ -2,7 +2,7 @@
 set -euo pipefail
 
 APP_VERSION="${application_version:-latest}"
-NEXUSAI_IMAGE="cheaperinference/nexusai:${APP_VERSION}"
+NEXUSAI_IMAGE="kumarsumit68439-code/nexusai:${APP_VERSION}"
 
 export DEBIAN_FRONTEND=noninteractive
 

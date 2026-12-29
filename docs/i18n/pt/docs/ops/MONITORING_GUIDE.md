@@ -215,7 +215,7 @@ livenessProbe:
 
 **Não** ponto kubelet** vivacidade** em `/api/monitoring/health`. Este caminho faz um trabalho real DB/monitoring e será falso positivo sob carga.
 
-Relacionado: [#10052](https://github.com/cheaper-inference/NexusAI/issues/10052) (sonda enquanto o ciclo de eventos está ocupado), [#9685](https://github.com/cheaper-inference/NexusAI/issues/9685) / [#10055](https://github.com/cheaper-inference/NexusAI/pull/10055) (consumidor de preços de catálogo), [#10117](https://github.com/cheaper-inference/NexusAI/issues/10117) (consumidor de contagem de tokens de compressão).
+Relacionado: [#10052](https://github.com/kumarsumit68439-code/nexus-ai/issues/10052) (sonda enquanto o ciclo de eventos está ocupado), [#9685](https://github.com/kumarsumit68439-code/nexus-ai/issues/9685) / [#10055](https://github.com/kumarsumit68439-code/nexus-ai/pull/10055) (consumidor de preços de catálogo), [#10117](https://github.com/kumarsumit68439-code/nexus-ai/issues/10117) (consumidor de contagem de tokens de compressão).
 
 ### watchdog do systemd (loop de eventos congelados)
 

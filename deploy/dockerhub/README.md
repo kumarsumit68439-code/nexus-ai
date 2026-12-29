@@ -11,7 +11,7 @@ docker run -d \
   --stop-timeout 40 \
   -p 20128:20128 \
   -v nexusai-data:/app/data \
-  cheaperinference/nexusai:latest
+  kumarsumit68439-code/nexusai:latest
 ```
 
 Open the dashboard at `http://localhost:20128`.
@@ -35,14 +35,14 @@ The Bun variants are a best-effort compatibility build, not a supported runtime;
 
 The same stable release images are published to these three repositories.
 
-- Docker Hub `cheaperinference/nexusai`
-- Docker Hub `diegosouzapw/nexusai`
+- Docker Hub `kumarsumit68439-code/nexusai`
+- Docker Hub `kumarsumit68439-code/nexusai`
 - GitHub Container Registry `ghcr.io/cheaper-inference/nexusai`
 
 ## Links
 
-- [Docker guide](https://github.com/cheaper-inference/NexusAI/blob/main/docs/guides/DOCKER_GUIDE.md)
-- [Environment reference](https://github.com/cheaper-inference/NexusAI/blob/main/docs/reference/ENVIRONMENT.md)
-- [Source code](https://github.com/cheaper-inference/NexusAI)
-- [Issues](https://github.com/cheaper-inference/NexusAI/issues)
-- [MIT license](https://github.com/cheaper-inference/NexusAI/blob/main/LICENSE)
+- [Docker guide](https://github.com/kumarsumit68439-code/nexus-ai/blob/main/docs/guides/DOCKER_GUIDE.md)
+- [Environment reference](https://github.com/kumarsumit68439-code/nexus-ai/blob/main/docs/reference/ENVIRONMENT.md)
+- [Source code](https://github.com/kumarsumit68439-code/nexus-ai)
+- [Issues](https://github.com/kumarsumit68439-code/nexus-ai/issues)
+- [MIT license](https://github.com/kumarsumit68439-code/nexus-ai/blob/main/LICENSE)

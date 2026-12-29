@@ -9,7 +9,7 @@
 Ha a NexusAI biztonsági rését fedezi fel, kérjük, felelősségteljesen jelentse:
 
 1. **DO NOT** nyisson meg egy nyilvános GitHub kiadást
-2. Használja [GitHub biztonsági figyelmeztetéseket](https://github.com/cheaper-inference/NexusAI/security/advisories/new)
+2. Használja [GitHub biztonsági figyelmeztetéseket](https://github.com/kumarsumit68439-code/nexus-ai/security/advisories/new)
 3. Tartalmazza: leírás, reprodukálási lépések és lehetséges hatás
 
 ## Válaszadási ütemezés
@@ -37,7 +37,7 @@ Ha a NexusAI biztonsági rését fedezi fel, kérjük, felelősségteljesen jele
 
 - **Amit `stable/v3` kap:** hibajavítások, biztonsági javítások és szolgáltatói frissítések. Az új funkciók a v4 csatornához kerülnek; a LTS sor a stabilitás az első. `npm install nexusai` (a `latest` dist-tag) a v3-on marad a teljes v4 ciklus alatt.
 - **Ablak időtartama:** `stable/v3` kap** biztonsági javítások és kritikus regressziók 12 hónapig a 3.9.0 vágás után, vagy a v4.0.0 `latest` — néven történő közzététele után 90 napig, attól függően, hogy melyik a későbbi** . Az eredményül kapott befejezési dátum a 3.9.0 kiadási megjegyzésekben és [`ROADMAP.md`](../../../ROADMAP.md) ben rögzítésre kerül, amikor a vágás megtörténik.
-- **A LTS sor sérülékenységének jelentése:** ugyanaz a csatorna, mint bármely más verzió — privát [GitHub biztonsági tanácsadó](https://github.com/cheaper-inference/NexusAI/security/advisories/new), soha nem nyilvános probléma. Mondja meg, melyik verziót tesztelte (például `3.9.2`); javítások landolnak `stable/v3`, és előre portolják a v4-re.
+- **A LTS sor sérülékenységének jelentése:** ugyanaz a csatorna, mint bármely más verzió — privát [GitHub biztonsági tanácsadó](https://github.com/kumarsumit68439-code/nexus-ai/security/advisories/new), soha nem nyilvános probléma. Mondja meg, melyik verziót tesztelte (például `3.9.2`); javítások landolnak `stable/v3`, és előre portolják a v4-re.
 - **Biztonsági alapvonal a LTS vágásnál:** A mért szkenner állapot, az útvonal-őrzés és a nyilvános hitelesítő adatok [`docs/security/LTS_SECURITY_BASELINE.md`](../../security/LTS_SECURITY_BASELINE.md) -ben vannak rögzítve.
 
 ---
@@ -202,7 +202,7 @@ docker run -d \
   -e JWT_SECRET="$(openssl rand -base64 48)" \
   -e API_KEY_SECRET="$(openssl rand -hex 32)" \
   -e STORAGE_ENCRYPTION_KEY="$(openssl rand -hex 32)" \
-  cheaperinference/nexusai:latest
+  kumarsumit68439-code/nexusai:latest
 ```
 
 ---

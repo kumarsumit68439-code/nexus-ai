@@ -292,7 +292,7 @@ Kampanjer kräver `live` i rubriken och returnerar `wrong_tier` för något anna
 
 Flödets `GET /health` rapporterar `starGate` med `mode` (`off` eller `enforce`) och `enforceAfter` (en tidsstämpel eller `null`). Åtkomsten ändras endast när flödesservern ställer in `mode` till `enforce` och någon tidsstämpel `enforceAfter` har uppnåtts. Med `enforceAfter` inställt på `null` startar verkställigheten omedelbart.
 
-När verkställigheten startar kräver livekataloguppdateringar, kampanjer, erbjudanden och Intel en stjärna på [NexusAI GitHub förrådet](https://github.com/cheaper-inference/NexusAI). De offentliga sidorna, katalogsummor och metodik, hänvisningar och foderhälsa är öppna utan stjärna. Releasekatalogen förblir också tillgänglig. Routing, `/v1/models` och `auto` använder releasekatalogen.
+När verkställigheten startar kräver livekataloguppdateringar, kampanjer, erbjudanden och Intel en stjärna på [NexusAI GitHub förrådet](https://github.com/kumarsumit68439-code/nexus-ai). De offentliga sidorna, katalogsummor och metodik, hänvisningar och foderhälsa är öppna utan stjärna. Releasekatalogen förblir också tillgänglig. Routing, `/v1/models` och `auto` använder releasekatalogen.
 
 ### Auktorisera och verifiera
 
@@ -461,7 +461,7 @@ Alla Radar-slutpunkter kräver autentisering via `isAuthenticated()` (`src/share
 
 ### Hur man skickar en kampanjledning
 
-Använd [formuläret för potentiella kunder för Radar-kampanj på GitHub](https://github.com/cheaper-inference/NexusAI/issues/new?template=promotion_lead.yml) för att berätta om ett leverantörserbjudande. Ange leverantörens namn, erbjudandelänken på den egna webbplatsen och vad erbjudandet innehåller. Om leverantören inte har någon erbjudandesida, länka till dess hemsida och förklara var du såg erbjudandet i detaljerna.
+Använd [formuläret för potentiella kunder för Radar-kampanj på GitHub](https://github.com/kumarsumit68439-code/nexus-ai/issues/new?template=promotion_lead.yml) för att berätta om ett leverantörserbjudande. Ange leverantörens namn, erbjudandelänken på den egna webbplatsen och vad erbjudandet innehåller. Om leverantören inte har någon erbjudandesida, länka till dess hemsida och förklara var du såg erbjudandet i detaljerna.
 
 Lägg till slutdatumet om du vet det, var du såg erbjudandet och en separat källlänk om du har en. Fyll i båda bekräftelserna. Kryssrutan för belöning är valfri. Fälten för hänvisningslänk och villkor för hänvisningsprogram är både valfria och offentliga.
 

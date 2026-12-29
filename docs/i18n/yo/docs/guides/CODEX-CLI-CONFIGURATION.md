@@ -467,7 +467,7 @@ Awọn aiyipada NexusAI meji le ṣe ipalọlọ ipalọlọ awọn akoko Codex 
 | Ikoni ntọju iyipada awọn iroyin / itesiwaju kaṣe-kiakia ti sọnu laarin awọn iyipada | Ibaṣepọ igba TTL jẹ `0` (alaabo)                                    | `sessionAffinityTtlMs`   |
 | Asopọ ku aarin-idi pẹlu ko si onibara-ti nkọju si tọ                                | Abojuto ṣiṣan ṣiṣan ṣiṣẹ lẹhin awọn iṣẹju mẹwa 10 laisi ipin ti oke | `STREAM_IDLE_TIMEOUT_MS` |
 
-Awọn ijiroro ti o jọmọ: [#7126](https://github.com/cheaper-inference/NexusAI/discussions/7126) (iṣẹ-ṣiṣe gigun ju silẹ), [#5718](https://github.com/cheaper-inference/NexusAI/discussions/5718) (kilode ti awọn aseku ijora kuro). Ipasẹ: [#7287](https://github.com/cheaper-inference/NexusAI/issues/7287).
+Awọn ijiroro ti o jọmọ: [#7126](https://github.com/kumarsumit68439-code/nexus-ai/discussions/7126) (iṣẹ-ṣiṣe gigun ju silẹ), [#5718](https://github.com/kumarsumit68439-code/nexus-ai/discussions/5718) (kilode ti awọn aseku ijora kuro). Ipasẹ: [#7287](https://github.com/kumarsumit68439-code/nexus-ai/issues/7287).
 
 ### 1. Igba ijora — pin ibaraẹnisọrọ kan si akọọlẹ kan
 

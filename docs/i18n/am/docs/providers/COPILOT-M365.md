@@ -168,8 +168,8 @@ NexusAI ለ Chathub WebSocket URLHAR ይቃኛል፣ `access_token` እና `chat
 
 ## ዋቢዎች
 
-- ጉዳይ [#12779](https://github.com/cheaper-inference/NexusAI/issues/12779)
-- ውይይት [#12756](https://github.com/cheaper-inference/NexusAI/discussions/12756)
+- ጉዳይ [#12779](https://github.com/kumarsumit68439-code/nexus-ai/issues/12779)
+- ውይይት [#12756](https://github.com/kumarsumit68439-code/nexus-ai/discussions/12756)
 - ምንጭ `src/shared/constants/providers/web-cookie.ts` (የአቅራቢ ትርጉም)
 - HAR ማስመጣት `src/shared/utils/m365HarImport.ts`
 - የማረጋገጫ ቦታዎች `src/shared/providers/webSessionCredentials.ts`

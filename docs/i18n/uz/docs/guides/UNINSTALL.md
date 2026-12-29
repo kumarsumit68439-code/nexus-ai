@@ -71,7 +71,7 @@ Claude Code qayta tiklangan konfiguratsiya yordamida javob berishi kerak. Agar u
 
 > NexusAI ishlayotganda avval [mijoz konfiguratsiyasini qaytaring](#revert-client-configuration).
 
-Global npm o'rnatish `nexusai uninstall` buyrug'iga ega (v3.8.56 +). `nexusai` PM2 jarayonini, agar mavjud bo'lsa, o'chiradi va global npm paketini o'chiradi. Manba tekshiruvidan bir xil o'chirish dasturi `npm run uninstall` va `npm run uninstall:full` kabi ishlaydi. `npm run uninstall` global paketni o'tkazib yuboradi, shuning uchun `npm uninstall -g nexusai` bilan birini olib tashlang.
+Global npm o'rnatish `nexusai uninstall` buyrug'iga ega (v1.0.0 +). `nexusai` PM2 jarayonini, agar mavjud bo'lsa, o'chiradi va global npm paketini o'chiradi. Manba tekshiruvidan bir xil o'chirish dasturi `npm run uninstall` va `npm run uninstall:full` kabi ishlaydi. `npm run uninstall` global paketni o'tkazib yuboradi, shuning uchun `npm uninstall -g nexusai` bilan birini olib tashlang.
 
 ### Ma'lumotlaringizni saqlang
 
@@ -139,9 +139,9 @@ docker rm nexusai
 docker volume rm nexusai-data
 
 # (Optional) Remove the image
-docker rmi cheaperinference/nexusai:latest
+docker rmi kumarsumit68439-code/nexusai:latest
 # Older installs pulled the legacy name:
-docker rmi diegosouzapw/nexusai:latest
+docker rmi kumarsumit68439-code/nexusai:latest
 ```
 
 ### Docker Yozish

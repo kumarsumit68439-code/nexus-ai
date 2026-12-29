@@ -140,7 +140,7 @@ Konfigurerede præferencer bruger den kontobevidste Auto-sti: ubundet kontekst-c
 
 ## Kombinationsnavne, der matcher et rigtigt model-id
 
-En kombination, hvis `name` er identisk med et blottet model-id (f.eks. en kombination ved navn `gpt-5.5`) er en** tilsigtet, understøttet mønster** , ikke en fejl: det er mekanismen for per-model-id udbyder fallback dokumenteret i [#6940](https://github.com/cheaper-inference/NexusAI/issues/6940). Fordi kombinationsopløsning kontrolleres før bare-model-id-opløsning (`getComboForModel()` i `src/sse/services/model.ts`), bliver en anmodning om det blotte id `gpt-5.5` dirigeret gennem kombinationens mål (f.eks. `acme-responses/gpt-5.5`, `backup-responses/gpt-5.5`) i stedet for direkte til en enkelt udbyder — dette genbruger combo-before-rewrite-præcedensen bygget til [#3227/#3233](https://github.com/cheaper-inference/NexusAI/issues/3227) og `tests/unit/responses-combo-resolution-3227.test.ts` / `tests/unit/combo-name-codex-responses-rewrite.test.ts`.
+En kombination, hvis `name` er identisk med et blottet model-id (f.eks. en kombination ved navn `gpt-5.5`) er en** tilsigtet, understøttet mønster** , ikke en fejl: det er mekanismen for per-model-id udbyder fallback dokumenteret i [#6940](https://github.com/kumarsumit68439-code/nexus-ai/issues/6940). Fordi kombinationsopløsning kontrolleres før bare-model-id-opløsning (`getComboForModel()` i `src/sse/services/model.ts`), bliver en anmodning om det blotte id `gpt-5.5` dirigeret gennem kombinationens mål (f.eks. `acme-responses/gpt-5.5`, `backup-responses/gpt-5.5`) i stedet for direkte til en enkelt udbyder — dette genbruger combo-before-rewrite-præcedensen bygget til [#3227/#3233](https://github.com/kumarsumit68439-code/nexus-ai/issues/3227) og `tests/unit/responses-combo-resolution-3227.test.ts` / `tests/unit/combo-name-codex-responses-rewrite.test.ts`.
 
 Oprettelse eller omdøbning af en kombination til et navn, der skygger for et rigtigt model-id** aldrig afvist** — at gøre det ville bryde denne dokumenterede arbejdsgang. I stedet for (#8530), vedhæfter `POST /api/combos` og `PUT /api/combos/[id]` et ikke-blokerende `warning` felt til svaret, når det (nye) navn kolliderer med et rigtigt model-id:
 
@@ -170,7 +170,7 @@ To almindelige faldgruber:
 - **`auto` bruger ikke dine kombinationer.** `auto`/`auto/*` bygger sin egen nul-config-kandidatpulje og konsulterer kun vedvarende kombinationer, hvis en kombination bogstaveligt hedder `auto` (anbefales ikke). For at rute gennem en kombination skal du sende dens nøjagtige navn — ikke `auto`.
 - **`openrouter/auto` er et rigtigt betalt OpenRouter produkt** ("Auto Best Available"), ikke et NexusAI alias. Det er den enkelte statiske modelpost i OpenRouter -registret (`open-sse/config/providers/registry/openrouter/index.ts`) og faktureres separat. Brug Indstillinger → Routing → Skjul betalte modeller for at ekskludere det fra `auto` puljer.
 
-Se [#7992](https://github.com/cheaper-inference/NexusAI/issues/7992) og [#7111](https://github.com/cheaper-inference/NexusAI/issues/7111) for den originale forvirring, som dette dokumenterer.
+Se [#7992](https://github.com/kumarsumit68439-code/nexus-ai/issues/7992) og [#7111](https://github.com/kumarsumit68439-code/nexus-ai/issues/7111) for den originale forvirring, som dette dokumenterer.
 
 <a id="how-it-works-persisted-auto-combos"></a>
 

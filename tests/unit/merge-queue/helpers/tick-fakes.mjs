@@ -1268,7 +1268,7 @@ export function createHarness({
           ? [
               {
                 event: "labeled",
-                actor: "diegosouzapw",
+                actor: "kumarsumit68439-code",
                 label: config.label,
                 createdAt: new Date(
                   Date.parse("2026-11-13T11:00:00.000Z") + minute * 60_000
@@ -1284,7 +1284,7 @@ export function createHarness({
      * #n, applied by `actor` (default: the approver) `minute` minutes after start (default:
      * one minute after its queue label).
      */
-    addLane(n, label, { actor = "diegosouzapw", minute = n + 1 } = {}) {
+    addLane(n, label, { actor = "kumarsumit68439-code", minute = n + 1 } = {}) {
       const pull = gh.pulls.get(n);
       pull.labels = [...pull.labels, label];
       gh.timelines.get(n).push({

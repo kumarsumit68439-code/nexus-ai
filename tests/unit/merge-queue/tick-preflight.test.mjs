@@ -631,7 +631,7 @@ function relabel(h, n) {
   const at = h.clock.now();
   h.gh.timelines
     .get(n)
-    .push({ event: "labeled", actor: "diegosouzapw", label: h.config.label, createdAt: at });
+    .push({ event: "labeled", actor: "kumarsumit68439-code", label: h.config.label, createdAt: at });
   return at;
 }
 

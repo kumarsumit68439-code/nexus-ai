@@ -5,7 +5,7 @@
 ---
 
 - **Katayuan:** Ang iminungkahing — ay nangangailangan ng pag-apruba ng maintainer bago magsimula ang runtime na trabaho
-- **Isyu sa pagsubaybay:** [#8075](https://github.com/cheaper-inference/NexusAI/issues/8075)
+- **Isyu sa pagsubaybay:** [#8075](https://github.com/kumarsumit68439-code/nexus-ai/issues/8075)
 - **Saklaw:** Pagtitiyaga na arkitektura lamang; ang desisyong ito ay hindi nagdaragdag o pumili ng panlabas na database
 
 ## Konteksto

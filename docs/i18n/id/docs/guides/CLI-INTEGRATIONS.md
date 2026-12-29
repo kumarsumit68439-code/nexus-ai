@@ -244,7 +244,7 @@ Kedua bentuk menulis satu 5dive** profil autentikasi** , dan setiap kursi `claud
 
 Kunci API diserahkan ke 5dive** stdin** (`--api-key=-`), sehingga tidak pernah muncul di keluaran `ps`.
 
-Menunjuk profil ke NexusAI** kombo** alih-alih model tunggal, itulah yang menyebabkan kegagalan penyedia armada: ketika titik akhir utama mengalami penurunan drastis di tengah putaran proses yang dicatat di [#11578](https://github.com/cheaper-inference/NexusAI/issues/11578), agen menyelesaikan langkah-langkah yang tersisa pada fallback dan tidak pernah memunculkan pemadaman.
+Menunjuk profil ke NexusAI** kombo** alih-alih model tunggal, itulah yang menyebabkan kegagalan penyedia armada: ketika titik akhir utama mengalami penurunan drastis di tengah putaran proses yang dicatat di [#11578](https://github.com/kumarsumit68439-code/nexus-ai/issues/11578), agen menyelesaikan langkah-langkah yang tersisa pada fallback dan tidak pernah memunculkan pemadaman.
 
 ---
 

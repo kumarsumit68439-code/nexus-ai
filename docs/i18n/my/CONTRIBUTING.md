@@ -27,7 +27,7 @@ UI/UX၊ i18n၊ CLI၊ database နှင့် build/deploy ပြောင်
 ### Clone & Install လုပ်ပါ။
 
 ```bash
-git clone https://github.com/cheaper-inference/NexusAI.git
+git clone https://github.com/kumarsumit68439-code/nexus-ai.git
 cd NexusAI
 npm ci --ignore-scripts
 npm run setup:dev
@@ -414,7 +414,7 @@ Model definition များကို `open-sse/config/providerRegistry.ts` တ
 
 6. PR ကိုဖွင့်ပြီး ၎င်း၏ဖော်ပြချက်သို့ `Closes #<issue>` ထည့်ပါ။
 
-[အခမဲ့အစီအစဉ်တစ်ခုသို့ ပြောင်းလဲမှုကို သတင်းပို့ပါ](https://github.com/cheaper-inference/NexusAI/issues/new?template=free_tier_change.yml) ။ စာစောင်ရေးသားခြင်းကို ဖွင့်ထားသောအခါတွင်၊ မည်သူမဆို ကောက်ယူနိုင်သည့် `catalog-drift` ပြဿနာများကို နေ့စဉ်ရှာဖွေပေးပါသည်။
+[အခမဲ့အစီအစဉ်တစ်ခုသို့ ပြောင်းလဲမှုကို သတင်းပို့ပါ](https://github.com/kumarsumit68439-code/nexus-ai/issues/new?template=free_tier_change.yml) ။ စာစောင်ရေးသားခြင်းကို ဖွင့်ထားသောအခါတွင်၊ မည်သူမဆို ကောက်ယူနိုင်သည့် `catalog-drift` ပြဿနာများကို နေ့စဉ်ရှာဖွေပေးပါသည်။
 
 ---
 
@@ -452,4 +452,4 @@ VPS deploy များအတွက် `npm run build` အစား `npm run bui
 - **API အကား** : [`docs/reference/API_REFERENCE.md`](docs/reference/API_REFERENCE.md) ကြည့်ပါ။
 - **လုံခြုံရေးစာရွက်စာတမ်းများ** : [`docs/security/CLI_TOKEN.md`](docs/security/CLI_TOKEN.md), [`docs/security/ROUTE_GUARD_TIERS.md`](docs/security/ROUTE_GUARD_TIERS.md), [`docs/security/ERROR_SANITIZATION.md`](docs/security/ERROR_SANITIZATION.md), [`docs/security/PUBLIC_CREDS.md`](docs/security/PUBLIC_CREDS.md)
 - **Ops docs** : [`docs/ops/SQLITE_RUNTIME.md`](docs/ops/SQLITE_RUNTIME.md)
-- **ကိစ္စများ** : [github.com/cheaper-inference/NexusAI/issues](https://github.com/cheaper-inference/NexusAI/issues)
+- **ကိစ္စများ** : [github.com/kumarsumit68439-code/nexus-ai/issues](https://github.com/kumarsumit68439-code/nexus-ai/issues)

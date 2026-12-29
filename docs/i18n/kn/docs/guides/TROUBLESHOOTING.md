@@ -219,7 +219,7 @@ Avast and AVG run a heuristic that flags plain-text/Markdown files containing ma
      [System.IO.File]::ReadAllBytes("$PWD\NexusAI.Setup.<version>.exe"))
    [Convert]::ToBase64String($b)
    ```
-   ಔಟ್ಪುಟ್ `latest.yml` → `sha512` ಗೆ ಹೊಂದಿಕೆಯಾಗಬೇಕು. ಅದು ಆಗದಿದ್ದರೆ, ಫೈಲ್ ಅನ್ನು ಅಳಿಸಿ ಮತ್ತು [GitHub ಬಿಡುಗಡೆಗಳ ಪುಟದಿಂದ](https://github.com/cheaper-inference/NexusAI/releases) ಮಾತ್ರ ಮರು-ಡೌನ್ಲೋಡ್ ಮಾಡಿ.
+   ಔಟ್ಪುಟ್ `latest.yml` → `sha512` ಗೆ ಹೊಂದಿಕೆಯಾಗಬೇಕು. ಅದು ಆಗದಿದ್ದರೆ, ಫೈಲ್ ಅನ್ನು ಅಳಿಸಿ ಮತ್ತು [GitHub ಬಿಡುಗಡೆಗಳ ಪುಟದಿಂದ](https://github.com/kumarsumit68439-code/nexus-ai/releases) ಮಾತ್ರ ಮರು-ಡೌನ್ಲೋಡ್ ಮಾಡಿ.
 2. **+ ಹೊರತುಪಡಿಸಿ ಮರುಸ್ಥಾಪಿಸಿ** — ಕ್ವಾರಂಟೈನ್ನಿಂದ ರೋಲ್ಡ್-ಬ್ಯಾಕ್ ಐಟಂಗಳನ್ನು ಮರುಸ್ಥಾಪಿಸಿ ಮತ್ತು `%LOCALAPPDATA%\Programs\NexusAI` ಗಾಗಿ ಹೊರಗಿಡುವಿಕೆಯನ್ನು ಸೇರಿಸಿ (ಕ್ಯಾಸ್ಪರ್ಸ್ಕಿ → ಸೆಟ್ಟಿಂಗ್ಗಳು → ಬೆದರಿಕೆಗಳು ಮತ್ತು ಹೊರಗಿಡುವಿಕೆಗಳು), ನಂತರ ಮರುಸ್ಥಾಪಿಸಿ.
 3. **ತಪ್ಪು ಧನಾತ್ಮಕ ವರದಿ ಮಾಡಿ** — <https://opentip.kaspersky.com/>. ಬಳಕೆದಾರ ಸಲ್ಲಿಸಿದ FP ವರದಿಗಳು ಅನುಮತಿಸುವ ಪಟ್ಟಿಯನ್ನು ಪ್ರಾಮಾಣಿಕವಾಗಿ ವೇಗಗೊಳಿಸುತ್ತವೆ.
 
@@ -403,7 +403,7 @@ v3.8.0 ಕ್ಕಿಂತ _ಮೊದಲು_ ಆಮದು ಮಾಡಲಾದ ಸ�
 2. **ಶಾಶ್ವತ ಸರಿಪಡಿಸುವಿಕೆ:** ನಿಮ್ಮ `docker run` ಕಮಾಂಡ್ನಲ್ಲಿ `-p 127.0.0.1:20128:20128` ಬಳಸುವ ಮೂಲಕ IPv4 ಗೆ ಸ್ಪಷ್ಟವಾಗಿ ಬೈಂಡ್ ಮಾಡಿ:
    ```bash
    docker run -d --name nexusai --restart unless-stopped --stop-timeout 40 \
-     -p 127.0.0.1:20128:20128 -v nexusai-data:/app/data cheaperinference/nexusai:latest
+     -p 127.0.0.1:20128:20128 -v nexusai-data:/app/data kumarsumit68439-code/nexusai:latest
    ```
    ಇದು IPv4 ಬೈಂಡ್ ಅನ್ನು ಕಡ್ಡಾಯಗೊಳಿಸುತ್ತದೆ ಮತ್ತು ಎಲ್ಲಾ ಹೋಸ್ಟ್ ಇಂಟರ್ಫೇಸ್ಗಳಲ್ಲಿ ಪ್ರಾಕ್ಸಿಯನ್ನು ಬಹಿರಂಗಪಡಿಸುವುದನ್ನೂ ತಪ್ಪಿಸುತ್ತದೆ.
 
@@ -812,7 +812,7 @@ nexusai serve --ready-timeout 180000
 
 ## ಇನ್ನೂ ಅಂಟಿಕೊಂಡಿದೆಯೇ?
 
-- **GitHub ಸಮಸ್ಯೆಗಳು** : [github.com/cheaper-inference/NexusAI/issues](https://github.com/cheaper-inference/NexusAI/issues)
+- **GitHub ಸಮಸ್ಯೆಗಳು** : [github.com/kumarsumit68439-code/nexus-ai/issues](https://github.com/kumarsumit68439-code/nexus-ai/issues)
 - **ವಾಸ್ತುಶಿಲ್ಪ** : ಆಂತರಿಕ ವಿವರಗಳಿಗಾಗಿ [`docs/architecture/ARCHITECTURE.md`](../architecture/ARCHITECTURE.md) ನೋಡಿ
 - **API ಉಲ್ಲೇಖ** : ಎಲ್ಲಾ ಅಂತಿಮ ಬಿಂದುಗಳಿಗಾಗಿ [`docs/reference/API_REFERENCE.md`](../reference/API_REFERENCE.md) ನೋಡಿ
 - **ಆರೋಗ್ಯ ಡ್ಯಾಶ್ಬೋರ್ಡ್** : ಪರಿಶೀಲಿಸಿ** ಡ್ಯಾಶ್ಬೋರ್ಡ್ → ಆರೋಗ್ಯ** ನೈಜ-ಸಮಯದ ಸಿಸ್ಟಮ್ ಸ್ಥಿತಿಗಾಗಿ

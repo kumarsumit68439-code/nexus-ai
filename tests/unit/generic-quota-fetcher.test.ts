@@ -167,7 +167,7 @@ test("registerGenericQuotaFetchers registers Claude, GLM, and OpenCode Go via th
 
 test("Cheaper Inference balance remains outside inference quota preflight", () => {
   registerGenericQuotaFetchers();
-  assert.equal(getQuotaFetcher("cheaperinference"), undefined);
+  assert.equal(getQuotaFetcher("kumarsumit68439-code"), undefined);
 });
 
 test("convertUsageToQuotaInfo skips Antigravity quota entries with an unknown fraction", () => {

@@ -41,8 +41,8 @@ Le présent Code de conduite s’applique dans tous les espaces communautaires, 
 ## Application
 
 Les cas de comportement abusif, de harcèlement ou autrement inacceptable peuvent être signalés aux dirigeants communautaires responsables de l'application en ouvrant un avis de sécurité privé à l'adresse suivante :
-<https://github.com/cheaper-inference/NexusAI/security/advisories/new>
-ou en envoyant un e-mail au responsable à diegosouza.pw@outlook.com. Pour les incidents sensibles en matière de sécurité, consultez [`SECURITY.md`](SECURITY.md). Toutes les plaintes seront examinées et feront l’objet d’une enquête rapide et équitable.
+<https://github.com/kumarsumit68439-code/nexus-ai/security/advisories/new>
+ou en envoyant un e-mail au responsable à sumitjilowa34@gmail.com. Pour les incidents sensibles en matière de sécurité, consultez [`SECURITY.md`](SECURITY.md). Toutes les plaintes seront examinées et feront l’objet d’une enquête rapide et équitable.
 
 Tous les dirigeants communautaires sont tenus de respecter la vie privée et la sécurité de la personne qui signale tout incident.
 

@@ -21,15 +21,15 @@ npm install -g nexusai
 ### Għażla B: Docker
 
 ```bash
-docker run -d --name nexusai -p 20128:20128 cheaperinference/nexusai:latest
+docker run -d --name nexusai -p 20128:20128 kumarsumit68439-code/nexusai:latest
 ```
 
-`:latest` hija l-oghla** ippubblikat** SemVer stabbli . Jagħmel** le** track git `main`. Pin `cheaperinference/nexusai:X.Y.Z` għal GitOps. Ara [Tikketti tal-Immaġni/Kanali tar-Rilaxx](../guides/DOCKER_GUIDE.md#release-channels).
+`:latest` hija l-oghla** ippubblikat** SemVer stabbli . Jagħmel** le** track git `main`. Pin `kumarsumit68439-code/nexusai:X.Y.Z` għal GitOps. Ara [Tikketti tal-Immaġni/Kanali tar-Rilaxx](../guides/DOCKER_GUIDE.md#release-channels).
 
 ### Għażla Ċ: Mis-Sors
 
 ```bash
-git clone https://github.com/cheaper-inference/NexusAI.git
+git clone https://github.com/kumarsumit68439-code/nexus-ai.git
 cd NexusAI
 npm install
 npm run dev
@@ -164,4 +164,4 @@ NexusAI awtomatikament jaqbeż lill-fornituri li ma jaħdmux u jipprova lil dak 
 
 - **[Issolvi l-problemi](../guides/TROUBLESHOOTING.md)** — Kwistjonijiet u soluzzjonijiet komuni
 - **[Discord](https://discord.gg/U47eFqAXCn)** — Appoġġ tal-Komunità
-- **[GitHub Kwistjonijiet](https://github.com/cheaper-inference/NexusAI/issues)** — Irrapporta bugs
+- **[GitHub Kwistjonijiet](https://github.com/kumarsumit68439-code/nexus-ai/issues)** — Irrapporta bugs

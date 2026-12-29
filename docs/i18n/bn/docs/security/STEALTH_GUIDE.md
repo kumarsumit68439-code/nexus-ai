@@ -192,7 +192,7 @@ Please submit an appeal to continue using this product.
 
 - `open-sse/executors/antigravity.ts` — `process.env.ANTIGRAVITY_CREDITS`
 - `src/lib/oauth/providers/antigravity.ts` — শংসাপত্রের প্লাম্বিং
-- মূল ঘটনা রিপোর্ট: আলোচনা [#1183](https://github.com/cheaper-inference/NexusAI/discussions/1183)
+- মূল ঘটনা রিপোর্ট: আলোচনা [#1183](https://github.com/kumarsumit68439-code/nexus-ai/discussions/1183)
 
 ### `cli` প্রোফাইলের জন্য ঐচ্ছিক Go TLS সাইডকার
 

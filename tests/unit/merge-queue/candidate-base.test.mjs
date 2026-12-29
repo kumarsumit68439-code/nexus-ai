@@ -215,7 +215,7 @@ test("a preflight ref is held to the rules of a batch ref", () => {
       resolveCandidateBase({
         message,
         headSha: HEAD,
-        ref: candidateRef("release/v3.8.55", id, HEAD),
+        ref: candidateRef("release/v1.0.0", id, HEAD),
       }),
     /does not belong to base release\/v3\.8\.54/
   );
@@ -246,7 +246,7 @@ test("inconsistent or malformed inputs are rejected", () => {
       resolveCandidateBase({
         message: mergeMessage(SHA_B),
         headSha: HEAD,
-        ref: candidateRef("release/v3.8.55", "b1", HEAD),
+        ref: candidateRef("release/v1.0.0", "b1", HEAD),
       }),
     /does not belong to base release\/v3\.8\.54/
   );
@@ -457,7 +457,7 @@ test("PREFLIGHT is printed only when the checks of the ref pass", (t) => {
   refused(pre, ["--ref", candidateRef(BASE, id, SHA_A)], /does not name head/);
   refused(
     pre,
-    ["--ref", candidateRef("release/v3.8.55", id, pre.candidate)],
+    ["--ref", candidateRef("release/v1.0.0", id, pre.candidate)],
     /does not belong to base/
   );
   // The PR's own head carries no trailer: a preflight ref fails closed on it, like a batch ref.

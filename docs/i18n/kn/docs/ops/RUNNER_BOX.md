@@ -68,7 +68,7 @@ SIGTERM ಕಳುಹಿಸಿ — `next-build`, `npm run build`, `build-next-iso
 `Runner.Worker → npm → next-build` ಅನ್ನು ಚಾಲನೆಯಲ್ಲೇ ಬಿಡುತ್ತದೆ — ಲಗತ್ತಿಸಲಾದ ಜಾಬ್ ಇಲ್ಲದ
 ಅನಾಥ ಬಿಲ್ಡ್ RAM ಮತ್ತು CPU ಅನ್ನು ಬಳಸುತ್ತಲೇ ಇರುತ್ತದೆ. ಪ್ರತಿಯೊಂದು NexusAI ಯೂನಿಟ್
 `KillMode=mixed` ಹೊಂದಿರುವ ಡ್ರಾಪ್-ಇನ್
-(`/etc/systemd/system/actions.runner.diegosouzapw-NexusAI.<name>.service.d/10-killmode.conf`)
+(`/etc/systemd/system/actions.runner.kumarsumit68439-code-NexusAI.<name>.service.d/10-killmode.conf`)
 ಅನ್ನು ಹೊಂದಿದೆ: ಮೊದಲು ಲಿಸನರ್ಗೆ SIGTERM, ನಂತರ `TimeoutStop` ನಲ್ಲಿ ಸಂಪೂರ್ಣ cgroup ಗೆ
 SIGKILL. ಯೂನಿಟ್ನ ಮುಂದಿನ ಮರುಪ್ರಾರಂಭದಲ್ಲಿ ಇದು ಜಾರಿಗೆ ಬರುತ್ತದೆ — **ಒಮ್ಮೆಗೆ ಒಂದು ರನ್ನರ್ ಅನ್ನು
 ಮಾತ್ರ, ಅದು ನಿಷ್ಕ್ರಿಯವಾಗಿರುವಾಗ ಮಾತ್ರ** ಮರುಪ್ರಾರಂಭಿಸಿ; ನಿಷ್ಕ್ರಿಯತೆ ಪರಿಶೀಲನೆ ಮತ್ತು ಮರುಪ್ರಾರಂಭವನ್ನು

@@ -8,13 +8,13 @@
 
 |                               |                                                                                                                                   |
 | ----------------------------- | --------------------------------------------------------------------------------------------------------------------------------- |
-| **Εγκατάσταση (κωδικός VS )** | [Αγορά → `diegosouzapw.omnicopilot`](https://marketplace.visualstudio.com/items?itemName=diegosouzapw.omnicopilot)                |
-| **Εγκατάσταση (Άνοιγμα VSX)** | [Το άνοιγμα VSX](https://open-vsx.org/extension/diegosouzapw/omnicopilot) — απαιτεί συμβατό πάροχο μοντέλου γλώσσας και chat APIs |
+| **Εγκατάσταση (κωδικός VS )** | [Αγορά → `kumarsumit68439-code.omnicopilot`](https://marketplace.visualstudio.com/items?itemName=kumarsumit68439-code.omnicopilot)                |
+| **Εγκατάσταση (Άνοιγμα VSX)** | [Το άνοιγμα VSX](https://open-vsx.org/extension/kumarsumit68439-code/omnicopilot) — απαιτεί συμβατό πάροχο μοντέλου γλώσσας και chat APIs |
 | **Πηγή / θέματα**             | [github.com/cheaper-inference/OmniCopilot](https://github.com/cheaper-inference/OmniCopilot) (MIT)                                |
 | **Απαιτεί**                   | VS Code 1.104 + (1.122 + για χρήση χωρίς σύνδεση GitHub ή σχέδιο Copilot )                                                        |
 | **Τρέχουσα έκδοση**           | OmniCopilot v1.5.5 και στα δύο καταστήματα (κυκλοφόρησε 13-12-2026)                                                               |
 
-Στιγμιότυπο αποθήκευσης ενεργοποιημένο** 2026-12-02 (13:25 UTC)** , τρέχουσα έκδοση:** 54.469 εγκαταστάσεις στο Marketplace** και** 23.856 Ανοίξτε λήψεις VSX** . Πρόκειται για διαφορετικές μετρήσεις καταστήματος και όχι για συνδυασμένο αριθμό χρηστών. Πηγές: [Marketplace](https://marketplace.visualstudio.com/items?itemName=diegosouzapw.omnicopilot) και [Open VSX API](https://open-vsx.org/api/diegosouzapw/omnicopilot/latest).
+Στιγμιότυπο αποθήκευσης ενεργοποιημένο** 2026-12-02 (13:25 UTC)** , τρέχουσα έκδοση:** 54.469 εγκαταστάσεις στο Marketplace** και** 23.856 Ανοίξτε λήψεις VSX** . Πρόκειται για διαφορετικές μετρήσεις καταστήματος και όχι για συνδυασμένο αριθμό χρηστών. Πηγές: [Marketplace](https://marketplace.visualstudio.com/items?itemName=kumarsumit68439-code.omnicopilot) και [Open VSX API](https://open-vsx.org/api/kumarsumit68439-code/omnicopilot/latest).
 
 Η ανοιχτή διαθεσιμότητα VSX δεν δημιουργεί από μόνη της συμβατότητα με κάθε πρόγραμμα επεξεργασίας που χρησιμοποιεί αυτό το μητρώο. Ελέγξτε τη συνομιλία του συντάκτη και την υποστήριξη του μοντέλου γλώσσας API.
 
@@ -90,7 +90,7 @@ npm start
 | `npm install -g nexusai` | Το δημοσιευμένο πακέτο αποστέλλει ένα προκατασκευασμένο πακέτο — build από την πηγή                                                                             |
 | εικόνα Docker              | `docker build --build-arg DASHBOARD_ALLOW_EMBED=vscode -t nexusai:embed .` — η προκατασκευασμένη εικόνα στο Docker Hub δεν είναι ενεργοποιημένη με ενσωμάτωση |
 
-Χωρίς μια κατασκευή με δυνατότητα ενσωμάτωσης, η σελίδα αρνείται να πλαισιώσει, η επέκταση εντοπίζει ότι από τις κεφαλίδες απόκρισης και επιστρέφει στο εξωτερικό πρόγραμμα περιήγησης — τίποτα δεν σπάει και το λέει μια φορά. Δείτε [`ENVIRONMENT.md`](../reference/ENVIRONMENT.md) και εκδώστε [#10273](https://github.com/cheaper-inference/NexusAI/issues/10273).
+Χωρίς μια κατασκευή με δυνατότητα ενσωμάτωσης, η σελίδα αρνείται να πλαισιώσει, η επέκταση εντοπίζει ότι από τις κεφαλίδες απόκρισης και επιστρέφει στο εξωτερικό πρόγραμμα περιήγησης — τίποτα δεν σπάει και το λέει μια φορά. Δείτε [`ENVIRONMENT.md`](../reference/ENVIRONMENT.md) και εκδώστε [#10273](https://github.com/kumarsumit68439-code/nexus-ai/issues/10273).
 
 ---
 

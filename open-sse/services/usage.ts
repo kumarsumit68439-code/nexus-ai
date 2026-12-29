@@ -276,7 +276,7 @@ export async function getUsageForProvider(
       return await getNanUsage(apiKey || "");
     case "apmix":
       return await getApmixUsage(apiKey || "");
-    case "cheaperinference":
+    case "kumarsumit68439-code":
       return await getCheaperInferenceUsage(apiKey || "");
     case "deepseek":
       return await getDeepseekUsage(id || "", apiKey || "");

@@ -39,7 +39,7 @@ NexusAI ಕ್ರಾಸ್-ಪ್ಲಾಟ್ಫಾರ್ಮ್ ಡೆಸ್ಕ�
 | `electron-builder` | `^26.18.0`                                                        |
 | `electron-updater` | `^6.8.11`                                                         |
 | `better-sqlite3`   | ರೂಟ್ `^13.0.3` (ನೋಡ್-API ಪ್ರಿಬಿಲ್ಡ್ಸ್ — ಇಲ್ಲ Electron ಮರುನಿರ್ಮಾಣ) |
-| ಅಪ್ಲಿಕೇಶನ್ ಆವೃತ್ತಿ | `3.8.56`                                                          |
+| ಅಪ್ಲಿಕೇಶನ್ ಆವೃತ್ತಿ | `1.0.0`                                                          |
 | ಅಪ್ಲಿಕೇಶನ್ ಐಡಿ     | `online.nexusai.desktop`                                        |
 | ಉತ್ಪನ್ನದ ಹೆಸರು     | `NexusAI`                                                       |
 
@@ -208,7 +208,7 @@ spawn(process.execPath, [serverScript], {
 
 ## ಸ್ವಯಂ-ನವೀಕರಣ
 
-GitHub ಪೂರೈಕೆದಾರರೊಂದಿಗೆ (`cheaper-inference/NexusAI`) `electron-updater` ಬಳಸುತ್ತದೆ.
+GitHub ಪೂರೈಕೆದಾರರೊಂದಿಗೆ (`kumarsumit68439-code/nexus-ai`) `electron-updater` ಬಳಸುತ್ತದೆ.
 
 - `autoDownload = false`, `autoInstallOnAppQuit = true`
 - ಈವೆಂಟ್ಗಳನ್ನು `update-status` IPC ಮೂಲಕ ರೆಂಡರರ್ಗೆ ಫಾರ್ವರ್ಡ್ ಮಾಡಲಾಗಿದೆ: `checking`, `available`, `not-available`, `downloading` ( `percent` ನೊಂದಿಗೆ), `downloaded`, `error`
@@ -327,7 +327,7 @@ npm run electron:build:win
 - `NexusAI-X.Y.Z-mac.dmg`, `NexusAI-X.Y.Z-arm64-mac.dmg` (macOS)
 - `NexusAI-X.Y.Z.AppImage`, `nexusai-desktop_X.Y.Z_amd64.deb` (Linux)
 
-ಬಿಡುಗಡೆಗಳನ್ನು GitHub ಬಿಡುಗಡೆಗಳಿಗೆ ಪ್ರಕಟಿಸಲಾಗಿದೆ (`cheaper-inference/NexusAI`), ಇದು `electron-updater` ಹೊಸ ಆವೃತ್ತಿಗಳಿಗಾಗಿ ಪರಿಶೀಲಿಸುತ್ತದೆ.
+ಬಿಡುಗಡೆಗಳನ್ನು GitHub ಬಿಡುಗಡೆಗಳಿಗೆ ಪ್ರಕಟಿಸಲಾಗಿದೆ (`kumarsumit68439-code/nexus-ai`), ಇದು `electron-updater` ಹೊಸ ಆವೃತ್ತಿಗಳಿಗಾಗಿ ಪರಿಶೀಲಿಸುತ್ತದೆ.
 
 ## ದೋಷನಿವಾರಣೆ
 

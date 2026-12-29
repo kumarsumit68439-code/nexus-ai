@@ -48,7 +48,7 @@ Når en udgivelse er ved at blive afstemt, åbnes et markørproblem mærket `rel
 Tjek for en åben frysning, før du antager, at den gren, du ønsker, kan flettes:
 
 ```bash
-gh issue list --repo cheaper-inference/NexusAI --label release-freeze --state open
+gh issue list --repo kumarsumit68439-code/nexus-ai --label release-freeze --state open
 ```
 
 Merge mekanik (ejer `queue` label → Mergify) er dokumenteret i [MERGE_TRAIN.md](./MERGE_TRAIN.md).

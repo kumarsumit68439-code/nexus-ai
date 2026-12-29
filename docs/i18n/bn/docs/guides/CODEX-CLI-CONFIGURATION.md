@@ -478,7 +478,7 @@ codex debug models --bundled       # বান্ডেল করা মডে�
 | সেশন অ্যাকাউন্ট স্যুইচ করতে থাকে / প্রম্পট-ক্যাশের ধারাবাহিকতা মোড়ের মধ্যে হারিয়ে যায় | সেশন অ্যাফিনিটি TTL হল `0` (অক্ষম)                                                      | `sessionAffinityTtlMs`   |
 | ক্লায়েন্ট-মুখোমুখী প্রম্পট ছাড়াই সংযোগটি মধ্য-যুক্তিগতভাবে মারা যায়                   | স্ট্রীম নিষ্ক্রিয় ওয়াচডগ 10 মিনিটের পরে কোন আপস্ট্রিম খণ্ড ছাড়া বহিস্কার করা হয়েছে৷ | `STREAM_IDLE_TIMEOUT_MS` |
 
-সম্পর্কিত আলোচনা: [#7126](https://github.com/cheaper-inference/NexusAI/discussions/7126) (লং টাস্ক ড্রপস), [#5718](https://github.com/cheaper-inference/NexusAI/discussions/5718) (কেন অ্যাফিনিটি ডিফল্ট বন্ধ)। ট্র্যাকিং: [#7287](https://github.com/cheaper-inference/NexusAI/issues/7287) ।
+সম্পর্কিত আলোচনা: [#7126](https://github.com/kumarsumit68439-code/nexus-ai/discussions/7126) (লং টাস্ক ড্রপস), [#5718](https://github.com/kumarsumit68439-code/nexus-ai/discussions/5718) (কেন অ্যাফিনিটি ডিফল্ট বন্ধ)। ট্র্যাকিং: [#7287](https://github.com/kumarsumit68439-code/nexus-ai/issues/7287) ।
 
 ### 1. সেশন অ্যাফিনিটি — একটি কথোপকথন একটি অ্যাকাউন্টে পিন করুন৷
 

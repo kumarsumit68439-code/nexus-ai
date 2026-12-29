@@ -970,7 +970,7 @@
       "notRequired": "Radar trenutno ne zahtijeva GitHub zvijezdu.",
       "forgotten": "Autorizacija radarske zvijezde izbrisana.",
       "not_starred": "Još nismo mogli pronaći vašu zvijezdu. Označite spremište zvjezdicom, a zatim ponovno provjerite.",
-      "recheckHint": "Posjetite https://github.com/cheaper-inference/NexusAI, zatim pokrenite nexusai radar star --recheck.",
+      "recheckHint": "Posjetite https://github.com/kumarsumit68439-code/nexus-ai, zatim pokrenite nexusai radar star --recheck.",
       "expired": "GitHub autorizacija istekla. Ponovno pokrenite naredbu.",
       "denied": "GitHub autorizacija je odbijena.",
       "tryLater": "Radarska provjera zvjezdice privremeno nije dostupna. Pokušajte ponovno kasnije.",

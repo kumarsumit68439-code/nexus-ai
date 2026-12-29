@@ -50,8 +50,8 @@
 ## اجرا
 
 مواردی از رفتار توهین آمیز، آزاردهنده یا غیرقابل قبول ممکن است با باز کردن یک مشاوره امنیتی خصوصی به رهبران جامعه که مسئول اجرای آن هستند گزارش شود.
-<https://github.com/cheaper-inference/NexusAI/security/advisories/new>
-یا از طریق ایمیل به نگهدارنده در diegosouza.pw@outlook.com. برای حوادث حساس امنیتی، [`SECURITY.md`](SECURITY.md) ببینید. همه شکایات به سرعت و منصفانه بررسی و بررسی خواهند شد.
+<https://github.com/kumarsumit68439-code/nexus-ai/security/advisories/new>
+یا از طریق ایمیل به نگهدارنده در sumitjilowa34@gmail.com. برای حوادث حساس امنیتی، [`SECURITY.md`](SECURITY.md) ببینید. همه شکایات به سرعت و منصفانه بررسی و بررسی خواهند شد.
 
 همه رهبران جامعه موظف به رعایت حریم خصوصی و امنیت گزارشگر هر حادثه هستند.
 

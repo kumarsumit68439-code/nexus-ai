@@ -17,7 +17,7 @@ const log = createLogger("docs/i18n-remote");
 // The host, repository and path layout are fixed here; a request only picks a locale and a page,
 // both validated before any URL is built.
 const MIRROR_ORIGIN = "https://raw.githubusercontent.com";
-const MIRROR_REPOSITORY = "cheaper-inference/NexusAI";
+const MIRROR_REPOSITORY = "kumarsumit68439-code/nexus-ai";
 
 export const DOCS_I18N_REMOTE_TIMEOUT_MS = 5_000;
 export const DOCS_I18N_REMOTE_MAX_BYTES = 2 * 1024 * 1024;

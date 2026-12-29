@@ -10,10 +10,10 @@ import { DEFAULT_PRICING_INFERENCE } from "@/shared/constants/pricing/inference-
 import { makeMatchedCandidates, SYNTHETIC_PROVIDER_ID } from "./_invariance.ts";
 
 test("equal published token prices give the sponsor and its peer equal cost factors and scores", () => {
-  const sponsor = "cheaperinference";
+  const sponsor = "kumarsumit68439-code";
   const model = "aion-labs.aion-2-0";
   const price = resolveVirtualCost(sponsor, model);
-  assert.equal(price, DEFAULT_PRICING_INFERENCE.cheaperinference[model].input);
+  assert.equal(price, DEFAULT_PRICING_INFERENCE.kumarsumit68439-code[model].input);
   assert.ok(price > 0);
 
   const [peer, sponsored] = makeMatchedCandidates(sponsor, price).map((candidate) => ({

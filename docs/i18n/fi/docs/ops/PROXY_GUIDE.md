@@ -276,7 +276,7 @@ Tämä tapahtuu kerran ensimmäisellä käynnistyksellä päivityksen jälkeen. 
 
 ## 1proxy Ilmainen välityspalvelinmarkkinapaikka
 
-> 🆕** Kirjoittaja [@oyi77](https://github.com/oyi77)** — PR [#1847](https://github.com/cheaper-inference/NexusAI/pull/1847) (ongelma [#1788](https://github.com/cheaper-inference/NexusAI/issues/1788) )
+> 🆕** Kirjoittaja [@oyi77](https://github.com/oyi77)** — PR [#1847](https://github.com/kumarsumit68439-code/nexus-ai/pull/1847) (ongelma [#1788](https://github.com/kumarsumit68439-code/nexus-ai/issues/1788) )
 
 NexusAI integroituu** [1 välityspalvelin](https://1proxy-api.aitradepulse.com)** yhteisön alusta, johon pääsy on mahdollista** satoja ilmaisia, vahvistettuja välityspalvelimia** ympäri maailmaa. Tämä on täydellinen käyttäjille, joilla ei ole omaa välityspalvelininfrastruktuuria.
 

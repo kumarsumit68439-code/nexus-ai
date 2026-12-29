@@ -187,7 +187,7 @@ Please submit an appeal to continue using this product.
 
 - `open-sse/executors/antigravity.ts` — `process.env.ANTIGRAVITY_CREDITS` വായിക്കുന്നു
 - `src/lib/oauth/providers/antigravity.ts` — ക്രെഡൻഷ്യൽ പ്ലംബിംഗ്
-- യഥാർത്ഥ സംഭവ റിപ്പോർട്ട്: ചർച്ച [#1183](https://github.com/cheaper-inference/NexusAI/discussions/1183)
+- യഥാർത്ഥ സംഭവ റിപ്പോർട്ട്: ചർച്ച [#1183](https://github.com/kumarsumit68439-code/nexus-ai/discussions/1183)
 
 ### `cli` പ്രൊഫൈലിനായി ഓപ്ഷണൽ Go TLS സൈഡ്കാർ
 

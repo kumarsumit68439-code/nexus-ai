@@ -72,7 +72,7 @@ Das standardmäßige `KillMode=process` des Runners lässt
 `Runner.Worker → npm → next-build` weiterlaufen, wenn eine Unit gestoppt oder neu
 gestartet wird — ein verwaister Build verbraucht weiterhin RAM und CPU, obwohl ihm
 kein Job zugeordnet ist. Jede NexusAI-Unit besitzt eine Drop-in-Datei
-(`/etc/systemd/system/actions.runner.diegosouzapw-NexusAI.<name>.service.d/10-killmode.conf`)
+(`/etc/systemd/system/actions.runner.kumarsumit68439-code-NexusAI.<name>.service.d/10-killmode.conf`)
 mit `KillMode=mixed`: zuerst SIGTERM an den Listener, bei `TimeoutStop` dann SIGKILL
 an die gesamte cgroup. Die Einstellung wird beim nächsten Neustart der Unit wirksam
 — starten Sie **jeweils nur einen Runner und nur im inaktiven Zustand** neu, wobei

@@ -4,7 +4,7 @@
 
 ---
 
-Itinatala ng dokumentong ito ang desisyon sa pagpapatupad para sa [Isyu #7854](https://github.com/cheaper-inference/NexusAI/issues/7854). Ang mga pampublikong produkto ay kinakatawan bilang apat na pamilya ng provider. Ang rehiyon ay data ng koneksyon, hindi isang hiwalay na produkto.
+Itinatala ng dokumentong ito ang desisyon sa pagpapatupad para sa [Isyu #7854](https://github.com/kumarsumit68439-code/nexus-ai/issues/7854). Ang mga pampublikong produkto ay kinakatawan bilang apat na pamilya ng provider. Ang rehiyon ay data ng koneksyon, hindi isang hiwalay na produkto.
 
 ## Desisyon
 

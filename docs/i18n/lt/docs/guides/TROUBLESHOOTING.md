@@ -226,7 +226,7 @@ Failai, kuriuos ji pažymi, yra deklaruotų atvirojo kodo priklausomybių atsarg
      [System.IO.File]::ReadAllBytes("$PWD\NexusAI.Setup.<version>.exe"))
    [Convert]::ToBase64String($b)
    ```
-   Išvestis turi atitikti `latest.yml` → `sha512`. Jei ne, ištrinkite failą ir iš naujo atsisiųskite tik iš [GitHub leidimų puslapio](https://github.com/cheaper-inference/NexusAI/releases).
+   Išvestis turi atitikti `latest.yml` → `sha512`. Jei ne, ištrinkite failą ir iš naujo atsisiųskite tik iš [GitHub leidimų puslapio](https://github.com/kumarsumit68439-code/nexus-ai/releases).
 2. **Atkurti + išskirti** — atkurkite atšauktus elementus iš karantino ir pridėkite `%LOCALAPPDATA%\Programs\NexusAI` išskyrimą (Kaspersky → Settings → Threats and Exclusions), tada įdiekite iš naujo.
 3. **Praneškite apie klaidingą teigiamą rezultatą** — <https://opentip.kaspersky.com/>. Vartotojų pateiktos FP ataskaitos tikrai pagreitina įtraukimą į leidžiamus sąrašus.
 
@@ -410,7 +410,7 @@ rasite [`docs/guides/KIRO_SETUP.md`](./KIRO_SETUP.md).
 2. **Nuolatinis sprendimas:** aiškiai susiekite su IPv4, `docker run` komandoje naudodami `-p 127.0.0.1:20128:20128`:
    ```bash
    docker run -d --name nexusai --restart unless-stopped --stop-timeout 40 \
-     -p 127.0.0.1:20128:20128 -v nexusai-data:/app/data cheaperinference/nexusai:latest
+     -p 127.0.0.1:20128:20128 -v nexusai-data:/app/data kumarsumit68439-code/nexusai:latest
    ```
    Tai priverstinai susieja su IPv4 ir neleidžia tarpinio serverio pasiekti per visas pagrindinio kompiuterio sąsajas.
 
@@ -812,7 +812,7 @@ Daugiau simptomų:
 
 ## Vis dar įstrigo?
 
-- **GitHub problemos** : [github.com/cheaper-inference/NexusAI/issues](https://github.com/cheaper-inference/NexusAI/issues)
+- **GitHub problemos** : [github.com/kumarsumit68439-code/nexus-ai/issues](https://github.com/kumarsumit68439-code/nexus-ai/issues)
 - **Architektūra** : Vidinės informacijos ieškokite [`docs/architecture/ARCHITECTURE.md`](../architecture/ARCHITECTURE.md)
 - **API nuoroda** : Žr. [`docs/reference/API_REFERENCE.md`](../reference/API_REFERENCE.md) apie visus galutinius taškus
 - **Sveikatos prietaisų skydelis** : Patikrinkite** Prietaisų skydelis → Health** sistemos būsenai realiuoju laiku

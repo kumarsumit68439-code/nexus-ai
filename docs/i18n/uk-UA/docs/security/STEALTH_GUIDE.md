@@ -196,7 +196,7 @@ Please submit an appeal to continue using this product.
 
 - `open-sse/executors/antigravity.ts` — читається `process.env.ANTIGRAVITY_CREDITS`
 - `src/lib/oauth/providers/antigravity.ts` — облікові дані сантехніка
-- Оригінальний звіт про інцидент: Обговорення [#1183](https://github.com/cheaper-inference/NexusAI/discussions/1183)
+- Оригінальний звіт про інцидент: Обговорення [#1183](https://github.com/kumarsumit68439-code/nexus-ai/discussions/1183)
 
 ### Додаткова коляска Go TLS для профілю `cli`
 

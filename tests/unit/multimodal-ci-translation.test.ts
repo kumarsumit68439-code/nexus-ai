@@ -29,7 +29,7 @@ const content = [
 ];
 
 test("Chat and Responses conversions preserve CI image/audio/video/PDF carriers", () => {
-  for (const provider of ["cheaperinference", "cinf"]) {
+  for (const provider of ["kumarsumit68439-code", "cinf"]) {
     const chat = translateRequest(
       FORMATS.OPENAI,
       FORMATS.OPENAI,
@@ -101,7 +101,7 @@ test("video URLs and embedded PDFs reach native Gemini as video and PDF, rather 
 });
 
 test("CI translation fails explicitly if a compatibility override would discard an attachment", () => {
-  writeCompatList("cheaperinference", [{ id: "gemini-4-argon", preserveVideoUrl: false }]);
+  writeCompatList("kumarsumit68439-code", [{ id: "gemini-4-argon", preserveVideoUrl: false }]);
   try {
     assert.throws(
       () =>
@@ -112,13 +112,13 @@ test("CI translation fails explicitly if a compatibility override would discard 
           { messages: [{ role: "user", content: structuredClone(content) }] },
           false,
           null,
-          "cheaperinference"
+          "kumarsumit68439-code"
         ),
       (error: unknown) =>
         error instanceof Error && "statusCode" in error && error.statusCode === 400
     );
   } finally {
-    writeCompatList("cheaperinference", []);
+    writeCompatList("kumarsumit68439-code", []);
   }
 });
 
@@ -160,7 +160,7 @@ test("PDF URLs remain resolvable file parts across Chat, Responses and Anthropic
       request.body,
       false,
       null,
-      "cheaperinference"
+      "kumarsumit68439-code"
     );
     assert.equal(result.messages[0].content[0].type, "file");
     assert.equal(result.messages[0].content[0].file.file_data, url);

@@ -22,7 +22,7 @@ Teastaíonn údarú an úinéara agus na seiceálacha riachtanacha is infheidhme
 2. Oscail iarratas tarraingthe amháin don bhrainse traenach. Bailíochtaigh an PR sin lena CI iomlán féin ar an mbunleid reatha. Seiceáil an barr bun agus cinn na mball formheasta arís sula dtagann tú i dtír. Athnuaigh an traein agus a CI nuair a athraíonn an t-iarrthóir bailíochtaithe.
 3. Cuir PR na traenach i dtír le ceangal cumaisc faoin modh scuaine is infheidhme. I mód beo, caomhnaíonn modh tuirlingthe `merge-ff` na scuaine na gealltanais chumaisc. Is féidir teacht ar na baill bhunaidh ón bhrainse scaoileadh. Marcálann GitHub an ball PRs mar chumasc agus coinníonn na gealltanais a n-údair.
 
-Sampla poiblí is [PR #21071](https://github.com/cheaper-inference/NexusAI/pull/21071). Chomhcheangail sé 18 ball PRs agus tháinig i dtír le gealltanas cumaisc ar 2026-11-24.
+Sampla poiblí is [PR #21071](https://github.com/kumarsumit68439-code/nexus-ai/pull/21071). Chomhcheangail sé 18 ball PRs agus tháinig i dtír le gealltanas cumaisc ar 2026-11-24.
 
 Tagann sioncronú ar ais ó `main` go dtí an chéad bhrainse scaoilte eile trí ghealltanas cumaisc freisin. Is gá sinnsearacht `main` a chaomhnú le haghaidh sioncrónaithe níos déanaí. Féach [Leithlisiú Worktree](WORKTREE_ISOLATION.md#sync-back-landings-are-merge-commits-never-squash).
 

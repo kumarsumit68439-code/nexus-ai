@@ -23,7 +23,7 @@ The integration rule requires all of these conditions:
 | --------------------- | ------------------------------------------ |
 | Base                  | `release/v3.8.52`                          |
 | Head branch           | `fix/relay-integration-candidate-20261015` |
-| PR author             | `diegosouzapw`                             |
+| PR author             | `kumarsumit68439-code`                             |
 | Owner approval labels | Both `queue` and `integration-reviewed`    |
 | PR state              | Non-draft and conflict-free                |
 | Merge/update methods  | `merge`, preserving original commits       |

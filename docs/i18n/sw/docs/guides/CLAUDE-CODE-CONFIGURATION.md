@@ -71,7 +71,7 @@ Saraka ya kufanya kazi inatofautiana kati ya mashine, kwa hivyo hazina hiyo hiyo
 | Kijajuu                    | Thamani                                                                             |
 | -------------------------- | ----------------------------------------------------------------------------------- |
 | `x-nexusai-project`      | Jina la mradi, kwa mfano `nexusai`                                                |
-| `x-nexusai-project-repo` | Kidhibiti cha mbali cha kawaida, kwa mfano `github.com/cheaper-inference/NexusAI` |
+| `x-nexusai-project-repo` | Kidhibiti cha mbali cha kawaida, kwa mfano `github.com/kumarsumit68439-code/nexus-ai` |
 
 Zote mbili zinasomwa tu kwa maelezo; kamwe hazitumiwi kwa mtoaji huduma za juu.
 

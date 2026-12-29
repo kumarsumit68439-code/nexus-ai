@@ -276,7 +276,7 @@ Nke a na-eme otu ugboro na mmalite mbụ mgbe nkwalite. Jiri `migrateLegacyProxy
 
 ## 1proxy Free Proxy Market
 
-> 🆕** Ọ bụ [@oyi77](https://github.com/oyi77) nyere aka** — PR [#1847](https://github.com/cheaper-inference/NexusAI/pull/1847) (Isi okwu [#1788](https://github.com/cheaper-inference/NexusAI/issues/1788) )
+> 🆕** Ọ bụ [@oyi77](https://github.com/oyi77) nyere aka** — PR [#1847](https://github.com/kumarsumit68439-code/nexus-ai/pull/1847) (Isi okwu [#1788](https://github.com/kumarsumit68439-code/nexus-ai/issues/1788) )
 
 NexusAI integrates na** [1 proxy](https://1proxy-api.aitradepulse.com)** ikpo okwu obodo iji nye ohere** narị narị proxies efu, kwadoro** si gburugburu ụwa. Nke a zuru oke maka ndị ọrụ na-enweghị akụrụngwa proxy nke ha.
 

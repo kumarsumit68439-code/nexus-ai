@@ -196,7 +196,7 @@ Berøringspunkter:
 
 - `open-sse/executors/antigravity.ts` — leser `process.env.ANTIGRAVITY_CREDITS`
 - `src/lib/oauth/providers/antigravity.ts` — legitimasjon rørleggerarbeid
-- Original hendelsesrapport: Diskusjon [#1183](https://github.com/cheaper-inference/NexusAI/discussions/1183)
+- Original hendelsesrapport: Diskusjon [#1183](https://github.com/kumarsumit68439-code/nexus-ai/discussions/1183)
 
 ### Valgfri Go TLS sidevogn for `cli` profilen
 

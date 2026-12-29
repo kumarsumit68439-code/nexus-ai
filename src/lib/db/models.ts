@@ -11,7 +11,7 @@ import { resolveProviderModelAlias } from "@nexusai/open-sse/services/modelCanon
 import {
   isCheaperInferenceBatchVariant,
   isUnverifiedCheaperInferenceBatchVariant,
-} from "@nexusai/open-sse/config/providers/registry/cheaperinference/modelPolicy.ts";
+} from "@nexusai/open-sse/config/providers/registry/kumarsumit68439-code/modelPolicy.ts";
 
 import { getDbInstance } from "./core";
 import { getQuotaProviderSync } from "@/lib/quota/quotaComboBridge";
@@ -140,7 +140,7 @@ function notifyQuotaCombosForProvider(providerId: string): void {
 
 function parseCustomModels(providerId: string, value: string) {
   const models = JSON.parse(value);
-  if ((providerId !== "cheaperinference" && providerId !== "cinf") || !Array.isArray(models)) {
+  if ((providerId !== "kumarsumit68439-code" && providerId !== "cinf") || !Array.isArray(models)) {
     return models;
   }
   return models.filter(
@@ -192,7 +192,7 @@ export async function getSelectableModelAliases() {
   }
   if (batchAliases.size === 0) return aliases;
 
-  const byConnection = await getSyncedAvailableModelsByConnection("cheaperinference");
+  const byConnection = await getSyncedAvailableModelsByConnection("kumarsumit68439-code");
   const supportedIds = new Set(
     Object.values(byConnection)
       .flat()

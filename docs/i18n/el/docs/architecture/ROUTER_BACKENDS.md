@@ -4,7 +4,7 @@
 
 ---
 
-> **Κατάσταση:** Αποδεκτό ·** Συμφραζόμενα:** [#5670](https://github.com/cheaper-inference/NexusAI/issues/5670), [#5603](https://github.com/cheaper-inference/NexusAI/issues/5603) ·** Σύμβαση:** `domain/routing/routerBackends.ts` (ο πληκτρολογημένος κωδικός — μητρώου προσγειώνεται με [#5868](https://github.com/cheaper-inference/NexusAI/pull/5868) )
+> **Κατάσταση:** Αποδεκτό ·** Συμφραζόμενα:** [#5670](https://github.com/kumarsumit68439-code/nexus-ai/issues/5670), [#5603](https://github.com/kumarsumit68439-code/nexus-ai/issues/5603) ·** Σύμβαση:** `domain/routing/routerBackends.ts` (ο πληκτρολογημένος κωδικός — μητρώου προσγειώνεται με [#5868](https://github.com/kumarsumit68439-code/nexus-ai/pull/5868) )
 
 Αυτό ADR καταγράφει πώς σχετίζονται μεταξύ τους οι μηχανές `ts` (εγγενής), `bifrost`, `cliproxy`, `9router` και VibeProxy, επομένως οι συνεισφέροντες σταματούν να συγχέουν δύο πράγματα που είναι αρχιτεκτονικά διακριτά. Τεκμηριώνει το πληκτρολογημένο μητρώο που εισήχθη από το έργο του router-backend-registry ως η μοναδική πηγή αλήθειας για αυτό το μοντέλο.
 
@@ -25,7 +25,7 @@
 
 ## Το μητρώο — μοναδική πηγή αλήθειας
 
-Το συμβόλαιο `domain/routing/routerBackends.ts` (code lands with [#5868](https://github.com/cheaper-inference/NexusAI/pull/5868) ) δηλώνει κάθε κινητήρα μία φορά, με τον κύκλο ζωής του, τις δυνατότητές του, την ταυτότητα υπηρεσίας, την προεπιλεγμένη θύρα, τις ρυθμίσεις υγείας και την υποστήριξη τηλεμετρίας. Οι καταναλωτές αναζητούν τους κινητήρες μέσω `getRouterBackend(id)`, `listRouterBackends()` και `listRouterBackendsByCapability(cap)` αντί για κάθε πλαϊνό καρέ με ειδικό περίβλημα.
+Το συμβόλαιο `domain/routing/routerBackends.ts` (code lands with [#5868](https://github.com/kumarsumit68439-code/nexus-ai/pull/5868) ) δηλώνει κάθε κινητήρα μία φορά, με τον κύκλο ζωής του, τις δυνατότητές του, την ταυτότητα υπηρεσίας, την προεπιλεγμένη θύρα, τις ρυθμίσεις υγείας και την υποστήριξη τηλεμετρίας. Οι καταναλωτές αναζητούν τους κινητήρες μέσω `getRouterBackend(id)`, `listRouterBackends()` και `listRouterBackendsByCapability(cap)` αντί για κάθε πλαϊνό καρέ με ειδικό περίβλημα.
 
 | Backend     | Κύκλος ζωής  | Υπηρεσία (άξονας Α) | Backend ρελέ (άξονας Β)  | Υγεία         | Προεπιλεγμένη θύρα |
 | ----------- | ------------ | ------------------- | ------------------------ | ------------- | ------------------ |
@@ -35,7 +35,7 @@
 | `9router`   | `supervised` | `9router`           | — (πάροχος)              | `/api/health` | 20130              |
 | `vibeproxy` | `external`   | —                   | — (προσαρμογέας παρόχου) | `/v1/models`  | —                  |
 
-¹ Η προώθηση της Bifrost σε μια ενσωματωμένη υπηρεσία `supervised` (installable/startable από `/api/services/bifrost/`) παρακολουθείται σε [#5817](https://github.com/cheaper-inference/NexusAI/pull/5817). μέχρι να συγχωνευθεί, το Bifrost είναι `external` -only (προσβάσιμο μόνο μέσω `BIFROST_BASE_URL`).
+¹ Η προώθηση της Bifrost σε μια ενσωματωμένη υπηρεσία `supervised` (installable/startable από `/api/services/bifrost/`) παρακολουθείται σε [#5817](https://github.com/kumarsumit68439-code/nexus-ai/pull/5817). μέχρι να συγχωνευθεί, το Bifrost είναι `external` -only (προσβάσιμο μόνο μέσω `BIFROST_BASE_URL`).
 
 `capabilities` (`chat`, `responses`, `streaming`, `tools`, `vision`, `oauth-backed`, `dashboard-embed`, `model-sync`, `native-hot-path`) επιτρέπει στους καλούντες να φιλτράρουν με βάση το τι μπορεί πραγματικά να κάνει ένας κινητήρας και όχι με σκληρή κωδικοποίηση διακλαδώσεων ανά id.
 
@@ -93,7 +93,7 @@
   - `ts` / post-fallback: ο εγγενής αγωγός `open-sse` translator/executor.
 - **Ψύξη:** per-`baseUrl` αποτυχία ψύξης στο `bifrostCooldown.ts`.
 
-Η επιλογή είναι** Όλα ή τίποτα σε επίπεδο ρελέ σήμερα** — δεν υπάρχει ανταλλαγή κινητήρα ανά πάροχο ή ανά αίτημα στο `release/v3.8.43`. Η πύλη ανά αίτημα προστίθεται από την εργασία δήλωσης sidecar ( [#5869](https://github.com/cheaper-inference/NexusAI/pull/5869) manifest + [#5870](https://github.com/cheaper-inference/NexusAI/pull/5870) `shouldTryBifrostForRequest`), η οποία επιτρέπει `auto` να δρομολογεί μόνο παρόχους που πληρούν τις προϋποθέσεις για δήλωση μέσω του Bifrost.
+Η επιλογή είναι** Όλα ή τίποτα σε επίπεδο ρελέ σήμερα** — δεν υπάρχει ανταλλαγή κινητήρα ανά πάροχο ή ανά αίτημα στο `release/v3.8.43`. Η πύλη ανά αίτημα προστίθεται από την εργασία δήλωσης sidecar ( [#5869](https://github.com/kumarsumit68439-code/nexus-ai/pull/5869) manifest + [#5870](https://github.com/kumarsumit68439-code/nexus-ai/pull/5870) `shouldTryBifrostForRequest`), η οποία επιτρέπει `auto` να δρομολογεί μόνο παρόχους που πληρούν τις προϋποθέσεις για δήλωση μέσω του Bifrost.
 
 ## Ενσωμάτωση στον πίνακα ελέγχου
 

@@ -5,7 +5,7 @@
 ---
 
 - **Status:** — yang dicadangkan memerlukan kelulusan penyelenggara sebelum kerja masa jalan bermula
-- **Isu penjejakan:** [#8075](https://github.com/cheaper-inference/NexusAI/issues/8075)
+- **Isu penjejakan:** [#8075](https://github.com/kumarsumit68439-code/nexus-ai/issues/8075)
 - **Skop:** Seni bina kegigihan sahaja; keputusan ini tidak menambah atau memilih pangkalan data luaran
 
 ## Konteks

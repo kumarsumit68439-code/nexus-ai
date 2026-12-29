@@ -87,7 +87,7 @@ test("in process: a healthy target is swapped, proven ready, and the snapshot co
 
 test("in process: a target that migrates the data and then dies is rolled back, data restored", async () => {
   await withService(async (env) => {
-    const { outcome, state } = await inProcess(env, "3.8.56");
+    const { outcome, state } = await inProcess(env, "1.0.0");
     assert.equal(outcome.status, "rolled-back");
     assert.equal(outcome.reason, "target-not-ready");
     assert.equal(outcome.runningVersion, "3.8.54");
@@ -97,7 +97,7 @@ test("in process: a target that migrates the data and then dies is rolled back, 
     const opDir = tx.operationDir(env.dataDir, OPERATION_ID);
     assert.equal(
       fs.readFileSync(path.join(opDir, "candidate-data", "storage.sqlite"), "utf8"),
-      "MIGRATED-BY-3.8.56"
+      "MIGRATED-BY-1.0.0"
     );
     assert.equal(state.status, "rolled-back");
     assert.equal(state.reason, "target-not-ready");
@@ -106,7 +106,7 @@ test("in process: a target that migrates the data and then dies is rolled back, 
 
 test("in process: a partial npm install error restores the package and restarts the previous version", async () => {
   await withService(async (env) => {
-    const { outcome } = await inProcess(env, "3.8.57");
+    const { outcome } = await inProcess(env, "1.0.0");
     assert.equal(outcome.status, "rolled-back");
     assert.equal(outcome.reason, "install-failed");
     assert.equal(installedVersion(env), "3.8.54");
@@ -177,7 +177,7 @@ test("in process: an installed version that moved since the pre-flight is refuse
 test("in process: a lost package copy makes the restoration fail and keeps the snapshot for manual recovery", async () => {
   await withService(async (env) => {
     const opDir = tx.operationDir(env.dataDir, OPERATION_ID);
-    const { outcome, state } = await inProcess(env, "3.8.57", {
+    const { outcome, state } = await inProcess(env, "1.0.0", {
       readinessTimeoutMs: 3_000,
       tweak: (deps) => {
         const install = deps.installTarget;

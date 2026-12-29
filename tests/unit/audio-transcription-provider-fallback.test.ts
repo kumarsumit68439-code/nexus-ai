@@ -24,7 +24,7 @@ test.after(() => {
 const HOSTS = {
   openai: "api.openai.com",
   openrouter: "openrouter.ai",
-  cheaperinference: "api.cheaperinference.com",
+  kumarsumit68439-code: "api.kumarsumit68439-code.com",
 };
 type Provider = keyof typeof HOSTS;
 
@@ -60,18 +60,18 @@ async function transcribe(t: test.TestContext, model: string, apiKey?: string) {
 }
 
 const CASES: { model: string; connected: Provider[]; servedBy: Provider }[] = [
-  { model: "openai/whisper-1", connected: ["cheaperinference"], servedBy: "cheaperinference" },
+  { model: "openai/whisper-1", connected: ["kumarsumit68439-code"], servedBy: "kumarsumit68439-code" },
   {
     model: "openai/gpt-transcribe",
-    connected: ["cheaperinference"],
-    servedBy: "cheaperinference",
+    connected: ["kumarsumit68439-code"],
+    servedBy: "kumarsumit68439-code",
   },
   { model: "openai/gpt-transcribe", connected: ["openrouter"], servedBy: "openrouter" },
   { model: "gpt-transcribe", connected: ["openai"], servedBy: "openai" },
   {
     model: "gpt-transcribe",
-    connected: ["openai", "cheaperinference"],
-    servedBy: "cheaperinference",
+    connected: ["openai", "kumarsumit68439-code"],
+    servedBy: "kumarsumit68439-code",
   },
 ];
 
@@ -84,10 +84,10 @@ for (const { model, connected, servedBy } of CASES) {
 
 test("a provider whose only account is out of credit is skipped", async (t) => {
   await connect(t, "openrouter", "credits_exhausted");
-  await connect(t, "cheaperinference");
+  await connect(t, "kumarsumit68439-code");
   assert.deepEqual(await transcribe(t, "openai/gpt-transcribe"), {
     status: 200,
-    hosts: [HOSTS.cheaperinference],
+    hosts: [HOSTS.kumarsumit68439-code],
   });
 });
 
@@ -101,18 +101,18 @@ test("a bearer that is not an NexusAI key still reaches another provider", async
 
 test("a provider the API key blocks is skipped", async (t) => {
   await connect(t, "openrouter");
-  await connect(t, "cheaperinference");
+  await connect(t, "kumarsumit68439-code");
   const { id, key } = await createApiKey("no openrouter", "fixture-machine");
   await updateApiKeyPermissions(id, { blockedModels: ["openrouter/*"] });
   assert.deepEqual(await transcribe(t, "openai/gpt-transcribe", key), {
     status: 200,
-    hosts: [HOSTS.cheaperinference],
+    hosts: [HOSTS.kumarsumit68439-code],
   });
 });
 
 test("a combo named on the API key does not let a stand-in provider past its blocks", async (t) => {
   await connect(t, "openrouter");
-  await connect(t, "cheaperinference");
+  await connect(t, "kumarsumit68439-code");
   await createCombo({
     name: "voice",
     strategy: "priority",
@@ -122,7 +122,7 @@ test("a combo named on the API key does not let a stand-in provider past its blo
   await updateApiKeyPermissions(id, { allowedCombos: ["voice"], blockedModels: ["openrouter/*"] });
   assert.deepEqual(await transcribe(t, "voice", key), {
     status: 200,
-    hosts: [HOSTS.cheaperinference],
+    hosts: [HOSTS.kumarsumit68439-code],
   });
 });
 
@@ -136,6 +136,6 @@ test("audio for a custom provider without a key goes nowhere else", async (t) =>
     baseUrl: "https://stt.example.com/v1",
   });
   await connect(t, "openai");
-  await connect(t, "cheaperinference");
+  await connect(t, "kumarsumit68439-code");
   assert.deepEqual(await transcribe(t, "studio/whisper-1"), { status: 400, hosts: [] });
 });

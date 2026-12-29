@@ -39,7 +39,7 @@ Vahvistettu `electron/package.json`:
 | `electron-builder` | `^26.18.0`                                               |
 | `electron-updater` | `^6.8.11`                                                |
 | `better-sqlite3`   | root `^13.0.3` (Node-API esibuild — no Electron rebuild) |
-| Sovelluksen versio | `3.8.56`                                                 |
+| Sovelluksen versio | `1.0.0`                                                 |
 | Sovelluksen tunnus | `online.nexusai.desktop`                               |
 | Tuotteen nimi      | `NexusAI`                                              |
 
@@ -208,7 +208,7 @@ Aseta `session.defaultSession.webRequest.onHeadersReceived` kautta. Huomattavia 
 
 ## Automaattinen päivitys
 
-Käyttää `electron-updater` GitHub -palveluntarjoajan (`cheaper-inference/NexusAI`) kanssa.
+Käyttää `electron-updater` GitHub -palveluntarjoajan (`kumarsumit68439-code/nexus-ai`) kanssa.
 
 - `autoDownload = false`, `autoInstallOnAppQuit = true`
 - Tapahtumat, jotka on välitetty renderöijälle `update-status` IPC kautta: `checking`, `available`, `not-available`, `downloading` (ja `percent`), `downloaded`, `error`
@@ -327,7 +327,7 @@ Artefaktit laskeutuvat `electron/dist-electron/`:
 - `NexusAI-X.Y.Z-mac.dmg`, `NexusAI-X.Y.Z-arm64-mac.dmg` (macOS)
 - `NexusAI-X.Y.Z.AppImage`, `nexusai-desktop_X.Y.Z_amd64.deb` (Linux)
 
-Julkaisut julkaistaan GitHub Releases (`cheaper-inference/NexusAI`) -sivustolle, josta `electron-updater` tarkistaa myös uudet versiot.
+Julkaisut julkaistaan GitHub Releases (`kumarsumit68439-code/nexus-ai`) -sivustolle, josta `electron-updater` tarkistaa myös uudet versiot.
 
 ## Vianetsintä
 

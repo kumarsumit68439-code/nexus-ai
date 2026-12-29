@@ -20,7 +20,7 @@ import { createHarness } from "./helpers/tick-fakes.mjs";
 
 const config = loadConfig();
 const onConfig = { ...config, mode: "live", protectedSurfaceFromBase: true };
-const BASE = "release/v3.8.55";
+const BASE = "release/v1.0.0";
 const APPROVER = config.approvers[0];
 const NOW = "2026-11-30T12:00:00.000Z";
 const iso = (minutesAgo) => new Date(Date.parse(NOW) - minutesAgo * 60000).toISOString();
@@ -91,7 +91,7 @@ function makePr(files, landingFiles) {
     baseRef: BASE,
     headSha: HEAD,
     title: "chore(docs): refresh derived numbers",
-    author: "diegosouzapw",
+    author: "kumarsumit68439-code",
     labels: [config.label],
     mergeable: true,
     mergeableState: "clean",

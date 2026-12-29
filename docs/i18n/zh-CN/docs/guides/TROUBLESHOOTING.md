@@ -219,7 +219,7 @@ Avast 和AVG运行启发式方法，标记包含许多 HTTP 请求链接的plain
      [System.IO.File]::ReadAllBytes("$PWD\NexusAI.Setup.<version>.exe"))
    [Convert]::ToBase64String($b)
    ```
-   输出必须匹配`latest.yml` → `sha512`。如果没有，请删除该文件并仅从[GitHub发布页面](https://github.com/cheaper-inference/NexusAI/releases)重新下载。
+   输出必须匹配`latest.yml` → `sha512`。如果没有，请删除该文件并仅从[GitHub发布页面](https://github.com/kumarsumit68439-code/nexus-ai/releases)重新下载。
 2. **恢复+排除**—从隔离区恢复回滚的项目并添加`%LOCALAPPDATA%\Programs\NexusAI`的排除项（Kaspersky →设置→威胁和排除项），然后重新安装。
 3. **报告误报**— <https://opentip.kaspersky.com/>。用户提交的FP报告真正加快了白名单的速度。
 
@@ -403,7 +403,7 @@ NexusAI 会自动刷新令牌。如果问题仍然存在：
 2. **永久修复：** 在 `docker run` 命令中使用 `-p 127.0.0.1:20128:20128`，显式绑定到 IPv4：
    ```bash
    docker run -d --name nexusai --restart unless-stopped --stop-timeout 40 \
-     -p 127.0.0.1:20128:20128 -v nexusai-data:/app/data cheaperinference/nexusai:latest
+     -p 127.0.0.1:20128:20128 -v nexusai-data:/app/data kumarsumit68439-code/nexusai:latest
    ```
    这会强制使用 IPv4 绑定，同时避免将代理暴露在主机的所有网络接口上。
 
@@ -800,7 +800,7 @@ nexusai serve --ready-timeout 180000
 
 ## 还卡住了吗？
 
-- **GitHub问题**： [github.com/cheaper-inference/NexusAI/issues](https://github.com/cheaper-inference/NexusAI/issues)
+- **GitHub问题**： [github.com/kumarsumit68439-code/nexus-ai/issues](https://github.com/kumarsumit68439-code/nexus-ai/issues)
 - **建筑学**: See [`docs/architecture/ARCHITECTURE.md`](../architecture/ARCHITECTURE.md) for internal details
 - **API参考**: See [`docs/reference/API_REFERENCE.md`](../reference/API_REFERENCE.md) for all endpoints
 - **健康仪表板**： 查看**仪表板→健康**for real-time system status

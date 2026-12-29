@@ -17,7 +17,7 @@ Catalogul contine** 45 de aptitudini de agent** (23 REST API + 21 CLI + 1 flux d
 - O** ID canonic** (`omni-auth`, `cli-serve`, etc.)
 - O**SKILL.md** fișier în `skills/{id}/SKILL.md` cu YAML frontmatter (`name`, `description`) + rich markdown body
 - **puncte finale REST** ( abilități API ) sau** subcomenzile CLI** (CLI skills ) derivat din spec. OpenAPI și registrul CLI
-- O**GitHub raw URL** pentru preluare live: `https://raw.githubusercontent.com/cheaper-inference/NexusAI/refs/heads/main/skills/{id}/SKILL.md`
+- O**GitHub raw URL** pentru preluare live: `https://raw.githubusercontent.com/kumarsumit68439-code/nexus-ai/refs/heads/main/skills/{id}/SKILL.md`
 
 ---
 
@@ -243,7 +243,7 @@ table = resp.json()["result"]["artifacts"][0]["content"]
 ### 4. Preluare brută GitHub directă (nu este necesar un server)
 
 ```bash
-BASE="https://raw.githubusercontent.com/cheaper-inference/NexusAI/refs/heads/main/skills"
+BASE="https://raw.githubusercontent.com/kumarsumit68439-code/nexus-ai/refs/heads/main/skills"
 curl "${BASE}/omni-providers/SKILL.md"
 ```
 

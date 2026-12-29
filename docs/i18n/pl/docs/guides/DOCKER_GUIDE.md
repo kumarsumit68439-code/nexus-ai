@@ -39,7 +39,7 @@ docker run -d \
   --stop-timeout 40 \
   -p 20128:20128 \
   -v nexusai-data:/app/data \
-  cheaperinference/nexusai:latest
+  kumarsumit68439-code/nexusai:latest
 ```
 
 ## Z plikiem środowiska
@@ -55,7 +55,7 @@ docker run -d \
   --env-file .env \
   -p 20128:20128 \
   -v nexusai-data:/app/data \
-  cheaperinference/nexusai:latest
+  kumarsumit68439-code/nexusai:latest
 ```
 
 ## Docker Compose
@@ -323,7 +323,7 @@ Zachowanie pamięci w Docker:
 
 ### Runtime RAM dla agentów kodujących
 
-Wartość domyślna 1 GiB Docker to podłoga dashboard/light-chat, a nie wielkość produkcyjna. Długie treści `POST /v1/responses` (setki wiadomości, dziesiątki narzędzi) zachowują podczas kompresji wiele wykresów w pamięci. Dwa nakładające się żądania ~ 3 MiB / ~ 750 tys. tokenów przerwały V8 w pewnym momencie** 12 GiB** old-space (`FATAL ERROR: Reached heap limit`), a także uderzył 16 GiB cgroup OOM. Zobacz [#7849](https://github.com/cheaper-inference/NexusAI/issues/7849).
+Wartość domyślna 1 GiB Docker to podłoga dashboard/light-chat, a nie wielkość produkcyjna. Długie treści `POST /v1/responses` (setki wiadomości, dziesiątki narzędzi) zachowują podczas kompresji wiele wykresów w pamięci. Dwa nakładające się żądania ~ 3 MiB / ~ 750 tys. tokenów przerwały V8 w pewnym momencie** 12 GiB** old-space (`FATAL ERROR: Reached heap limit`), a także uderzył 16 GiB cgroup OOM. Zobacz [#7849](https://github.com/kumarsumit68439-code/nexus-ai/issues/7849).
 
 Rozmiar** cgroup `--memory` nad stertą** Bufory natywne —, SQLite i pośrednie kompresje znajdują się poza V8.
 
@@ -339,7 +339,7 @@ Rozmiar** cgroup `--memory` nad stertą** Bufory natywne —, SQLite i pośredni
 ```bash
 docker run -d --name nexusai --restart unless-stopped --stop-timeout 40 \
   -e NEXUSAI_MEMORY_MB=8192 --memory=10g \
-  -p 127.0.0.1:20128:20128 -v nexusai-data:/app/data cheaperinference/nexusai:latest
+  -p 127.0.0.1:20128:20128 -v nexusai-data:/app/data kumarsumit68439-code/nexusai:latest
 ```
 
 ## Krytyczne zmienne środowiskowe
@@ -385,12 +385,12 @@ docker compose --profile base up -d --build
 
 ### Wstępnie zbudowana podścieżka środowiska wykonawczego + obrazu głównego
 
-Opublikowane obrazy `cheaperinference/nexusai:*` są tworzone dla katalogu głównego domeny. Nadal możesz ustawić `NEXUSAI_BASE_PATH` w czasie wykonywania; kontener łata pakiet raz podczas uruchamiania. Połącz go z pasującym źródłem publicznym:
+Opublikowane obrazy `kumarsumit68439-code/nexusai:*` są tworzone dla katalogu głównego domeny. Nadal możesz ustawić `NEXUSAI_BASE_PATH` w czasie wykonywania; kontener łata pakiet raz podczas uruchamiania. Połącz go z pasującym źródłem publicznym:
 
 ```yaml
 services:
   nexusai:
-    image: cheaperinference/nexusai:latest
+    image: kumarsumit68439-code/nexusai:latest
     environment:
       NEXUSAI_BASE_PATH: /nexusai
       NEXT_PUBLIC_BASE_URL: https://myhostname.example.com/nexusai
@@ -417,7 +417,7 @@ NexusAI można bezpiecznie ujawnić za pomocą automatycznego udostępniania SSL
 ```yaml
 services:
   nexusai:
-    image: cheaperinference/nexusai:latest
+    image: kumarsumit68439-code/nexusai:latest
     container_name: nexusai
     restart: unless-stopped
     volumes:
@@ -464,10 +464,10 @@ Panele tuneli punktów końcowych (Cloudflare, Tailscale, ngrok) można pokazywa
 
 | Obraz                        | Etykietka | Rozmiar                | Opis                                                        |
 | ---------------------------- | --------- | ---------------------- | ----------------------------------------------------------- |
-| `cheaperinference/nexusai` | `latest`  | ~ 530 MB skompresowany | Najwyższy** opublikowany** stabilny SemVer (nie git `main`) |
-| `cheaperinference/nexusai` | `3.8.54`  | ~ 530 MB skompresowany | Przypnij tę klasę tagu dla GitOps                           |
+| `kumarsumit68439-code/nexusai` | `latest`  | ~ 530 MB skompresowany | Najwyższy** opublikowany** stabilny SemVer (nie git `main`) |
+| `kumarsumit68439-code/nexusai` | `3.8.54`  | ~ 530 MB skompresowany | Przypnij tę klasę tagu dla GitOps                           |
 
-Te same obrazy są publikowane w trzech repozytoriach z tymi samymi skrótami dla poszczególnych architektur: `cheaperinference/nexusai` (Docker Hub, organizacja Cheaper Inference, od wersji 3.8.53), `ghcr.io/cheaper-inference/nexusai` i starsze `diegosouzapw/nexusai`, które przechowuje historię ściągania i nadal otrzymuje każdą wersję. Istniejące wdrożenia `diegosouzapw/nexusai` są stale aktualizowane; zmiana nazwy obrazu jest opcjonalna. Poniższy kanał przedpremierowy `:next` / `:next-web` jest opublikowany tylko dla `diegosouzapw/nexusai` i GHCR.
+Te same obrazy są publikowane w trzech repozytoriach z tymi samymi skrótami dla poszczególnych architektur: `kumarsumit68439-code/nexusai` (Docker Hub, organizacja Cheaper Inference, od wersji 3.8.53), `ghcr.io/cheaper-inference/nexusai` i starsze `kumarsumit68439-code/nexusai`, które przechowuje historię ściągania i nadal otrzymuje każdą wersję. Istniejące wdrożenia `kumarsumit68439-code/nexusai` są stale aktualizowane; zmiana nazwy obrazu jest opcjonalna. Poniższy kanał przedpremierowy `:next` / `:next-web` jest opublikowany tylko dla `kumarsumit68439-code/nexusai` i GHCR.
 
 Manifest wieloplatformowy: natywny `linux/amd64` + `linux/arm64` (Apple Silicon, AWS Graviton, Raspberry Pi). Docker automatycznie wybiera pasującą architekturę; przekaż `--platform linux/amd64` jeśli chcesz wymusić emulację AMD64 na hostach ARM.
 
@@ -502,8 +502,8 @@ Jeśli korzystasz z usług tych dostawców, ściągnij tag `-web` kanału, na kt
 Kanał `next` jest przebudowywany przy każdym wypchnięciu do bieżącej domyślnej gałęzi `release/v*` i publikowany zarówno dla AMD64 jak i ARM64. Starsze gałęzie konserwacji nie mogą go zastąpić. Kanał udostępnia obraz do ściągnięcia dla poprawek, które zostały scalone z gałęzią aktywnego wydania przed wycięciem kolejnego stabilnego znacznika.
 
 ```bash
-docker pull diegosouzapw/nexusai:next
-docker pull diegosouzapw/nexusai:next-web
+docker pull kumarsumit68439-code/nexusai:next
+docker pull kumarsumit68439-code/nexusai:next-web
 ```
 
 W przypadku Docker Compose zastąp znacznik obrazu używany przez wybrany profil, a następnie pobierz i utwórz ponownie usługę:
@@ -511,7 +511,7 @@ W przypadku Docker Compose zastąp znacznik obrazu używany przez wybrany profil
 ```yaml
 services:
   nexusai:
-    image: diegosouzapw/nexusai:next
+    image: kumarsumit68439-code/nexusai:next
 ```
 
 ```bash
@@ -524,14 +524,14 @@ docker compose up -d
 `next` to pływający kanał przedpremierowy. Może się zmienić po każdym wypchnięciu do gałęzi aktywnego wydania i tak jest** nie jest obsługiwany do użytku produkcyjnego** . Przypnij podsumowanie obrazu podczas oceniania konkretnej kompilacji:
 
 ```bash
-docker pull diegosouzapw/nexusai:next
-docker image inspect diegosouzapw/nexusai:next --format '{{index .RepoDigests 0}}'
+docker pull kumarsumit68439-code/nexusai:next
+docker image inspect kumarsumit68439-code/nexusai:next --format '{{index .RepoDigests 0}}'
 ```
 
 Przed testowaniem wykonaj kopię zapasową woluminu danych NexusAI lub katalogu danych zamontowanego w powiązaniu. Aby cofnąć, przywróć poprzednio używaną wersję stabilną lub przeanalizuj i utwórz ponownie kontener:
 
 ```bash
-docker pull cheaperinference/nexusai:<stable-version>
+docker pull kumarsumit68439-code/nexusai:<stable-version>
 docker compose up -d
 ```
 
@@ -668,7 +668,7 @@ spec:
 
 `preStop` Sleep pozwala Kube upuścić punkty końcowe usługi przed SIGTERM więc** nowy** ruch przestaje uderzać w proces umierania. W locie `/v1/responses` SSE jest zużywane do `SHUTDOWN_TIMEOUT_MS` (domyślnie 30 s) poprzez umowy najmu wstępu dla wagi ciężkiej (#11015). Nowe żądania, które nadal docierają do procesu, otrzymują `503` + `Retry-After: 5`. Opcja Odtwórz lukę pustego punktu końcowego do czasu, aż wymiana będzie gotowa, pozostaje poważną awarią — czyli topologią SQLite, a nie błędną konfiguracją sondy.
 
-Zewnętrzny Postgres / multi-writer HA to** nie** udokumentowana ścieżka zapasów. Jeśli potrzebujesz HA, zachowaj pojedynczą replikę lub uruchom topologię, którą projekt przetestował i udokumentował osobno. Praca Postgres/MySQL mieszka w [#8075](https://github.com/cheaper-inference/NexusAI/issues/8075). Do tego czasu jest to jedyny obsługiwany sposób rozmnażania** duży** pojemność `/v1/responses` to N niezależnych procesów (następna sekcja), a nie `replicas > 1` na jednym woluminie.
+Zewnętrzny Postgres / multi-writer HA to** nie** udokumentowana ścieżka zapasów. Jeśli potrzebujesz HA, zachowaj pojedynczą replikę lub uruchom topologię, którą projekt przetestował i udokumentował osobno. Praca Postgres/MySQL mieszka w [#8075](https://github.com/kumarsumit68439-code/nexus-ai/issues/8075). Do tego czasu jest to jedyny obsługiwany sposób rozmnażania** duży** pojemność `/v1/responses` to N niezależnych procesów (następna sekcja), a nie `replicas > 1` na jednym woluminie.
 
 ## Skalowanie w poziomie: N niezależnych procesów
 
@@ -678,11 +678,11 @@ Kopie jednego konta Codex nie mogą niezależnie zużywać jego jednorazowego to
 
 Instancja pasywna ponownie odczytuje połączenie, gdy potrzebne jest odświeżenie i przyjmuje tylko inny, niewygasły token dostępu. W przeciwnym razie odświeżanie jest wyłączone bez wygaśnięcia lub dezaktywacji połączenia lub zliczenia awarii przerywacza odświeżania. Prawdziwe błędy uwierzytelniania nadrzędnego w dalszym ciągu korzystają z normalnego rozliczania błędów, wykładniczego czasu oczekiwania i normalnego błędu klienta; dezaktywacja konta pozostaje trwała. Zsynchronizuj obrócone tokeny właściciela przed wygaśnięciem tokenów dostępu (domyślny czas proaktywnego odświeżania wynosi pięć minut) lub ponownie zaimportuj plik uwierzytelniający Codex. Importy pasywne przechowują dostarczone tokeny bez sprawdzania ich poprawności w punkcie końcowym tokenu. Ręczne odświeżanie dashboard/API zwraca `409 refresh_disabled`; nowe loginy OAuth pozostają niezmienione. Zobacz [informacje o środowisku](../reference/ENVIRONMENT.md#passive-codex-token-refresh).
 
-Proces jednego węzła to** jedna sterta V8** . Dwa nakładające się ~ 3 MiB / ~ 750k-token-agent kodujący `POST /v1/responses` (RTK + Caveman) przerywają tę stertę w ~ 12 Gi (`FATAL ERROR: Reached heap limit`) i mogą OOM a 16 Gi cgroup. Zobacz [#7849](https://github.com/cheaper-inference/NexusAI/issues/7849). Ten pomiar to a** budżet pamięci** ostrzeżenie, a nie produkt typu hard-max dwóch równoczesnych długich `/v1/responses`. Wstęp na czat o dużej wadze jest bramkowany przez automatycznie wyprowadzany budżet bajtów spożycia (`NEXUSAI_CHAT_MAX_INFLIGHT_BYTES`, `src/shared/middleware/admissionBudget.ts`) o rozmiarze odpowiadającym temu samemu pułapowi V8/cgroup — zastąpienie go w górę (lub ustawienie starszego limitu liczby żądań `NEXUSAI_CHAT_MAX_HEAVY_IN_FLIGHT` ) w procesie o już ustalonym rozmiarze ponownie wprowadza przerwanie. Małe czaty, `/healthz`, `/v1/models` i MCP są** nie** w tej czapce.
+Proces jednego węzła to** jedna sterta V8** . Dwa nakładające się ~ 3 MiB / ~ 750k-token-agent kodujący `POST /v1/responses` (RTK + Caveman) przerywają tę stertę w ~ 12 Gi (`FATAL ERROR: Reached heap limit`) i mogą OOM a 16 Gi cgroup. Zobacz [#7849](https://github.com/kumarsumit68439-code/nexus-ai/issues/7849). Ten pomiar to a** budżet pamięci** ostrzeżenie, a nie produkt typu hard-max dwóch równoczesnych długich `/v1/responses`. Wstęp na czat o dużej wadze jest bramkowany przez automatycznie wyprowadzany budżet bajtów spożycia (`NEXUSAI_CHAT_MAX_INFLIGHT_BYTES`, `src/shared/middleware/admissionBudget.ts`) o rozmiarze odpowiadającym temu samemu pułapowi V8/cgroup — zastąpienie go w górę (lub ustawienie starszego limitu liczby żądań `NEXUSAI_CHAT_MAX_HEAVY_IN_FLIGHT` ) w procesie o już ustalonym rozmiarze ponownie wprowadza przerwanie. Małe czaty, `/healthz`, `/v1/models` i MCP są** nie** w tej czapce.
 
 ### Jeden proces: więcej niż dwa długie `/v1/responses`
 
-A** zdrowy** proces (sterta poniżej `NEXUSAI_CHAT_ADMISSION_HEAP_SHED_RATIO`, domyślnie `0.75`)** móc** uruchom więcej niż dwa równoczesne długie `POST /v1/responses` gdy budżet bajtów obejmujący cały proces (`NEXUSAI_CHAT_MAX_INFLIGHT_BYTES` / #10110) wciąż jest wolny. Obiekty na poziomie `NEXUSAI_CHAT_LARGE_BODY_BYTES` lub wyższym (domyślnie 256 KiB) pobierają tę samą dzierżawę wagi ciężkiej, co żądania wymagające dużej struktury i używają tej samej ucieczki [#10437](https://github.com/cheaper-inference/NexusAI/pull/10437) `tryAcquireHealthyHeadroom` (`NEXUSAI_CHAT_ADMISSION_HEALTHY_HEADROOM`). Dziesiątki jednoczesnych długich klientów SSE (operatorzy często potrzebują 40–50) to a** budżet pamięci** pytanie — rozmiar sterty + primary/headroom sloty + `NEXUSAI_CHAT_MAX_INFLIGHT_BYTES` — nie jest to sztywny limit produktów „max 2”. Sterta pod ciśnieniem nadal się rozładowuje z możliwością ponownej próby `503`, więc #7849 nie powraca.
+A** zdrowy** proces (sterta poniżej `NEXUSAI_CHAT_ADMISSION_HEAP_SHED_RATIO`, domyślnie `0.75`)** móc** uruchom więcej niż dwa równoczesne długie `POST /v1/responses` gdy budżet bajtów obejmujący cały proces (`NEXUSAI_CHAT_MAX_INFLIGHT_BYTES` / #10110) wciąż jest wolny. Obiekty na poziomie `NEXUSAI_CHAT_LARGE_BODY_BYTES` lub wyższym (domyślnie 256 KiB) pobierają tę samą dzierżawę wagi ciężkiej, co żądania wymagające dużej struktury i używają tej samej ucieczki [#10437](https://github.com/kumarsumit68439-code/nexus-ai/pull/10437) `tryAcquireHealthyHeadroom` (`NEXUSAI_CHAT_ADMISSION_HEALTHY_HEADROOM`). Dziesiątki jednoczesnych długich klientów SSE (operatorzy często potrzebują 40–50) to a** budżet pamięci** pytanie — rozmiar sterty + primary/headroom sloty + `NEXUSAI_CHAT_MAX_INFLIGHT_BYTES` — nie jest to sztywny limit produktów „max 2”. Sterta pod ciśnieniem nadal się rozładowuje z możliwością ponownej próby `503`, więc #7849 nie powraca.
 
 Do** pomnożyć stosy** (niezależne stare przestrzenie V8)** Dzisiaj** :
 
@@ -703,7 +703,7 @@ Utwórz szkic (dwa stosy, dwa tomy — a nie `deploy.replicas: 2`):
 ```yaml
 services:
   nexusai-a:
-    image: diegosouzapw/nexusai:3.8.49
+    image: kumarsumit68439-code/nexusai:3.8.49
     environment:
       DATA_DIR: /app/data
       NEXUSAI_MEMORY_MB: "12288"
@@ -712,7 +712,7 @@ services:
     volumes: [nexusai-a-data:/app/data]
     ports: ["20128:20128"]
   nexusai-b:
-    image: diegosouzapw/nexusai:3.8.49
+    image: kumarsumit68439-code/nexusai:3.8.49
     environment:
       DATA_DIR: /app/data
       NEXUSAI_MEMORY_MB: "12288"
@@ -725,7 +725,7 @@ volumes:
   nexusai-b-data:
 ```
 
-Gęstość w procesie (kompresja izolatu HTTP ) wynosi [#11023](https://github.com/cheaper-inference/NexusAI/issues/11023). Jednym logicznym klastrem we współdzielonym trwałym stanie jest [#8075](https://github.com/cheaper-inference/NexusAI/issues/8075).
+Gęstość w procesie (kompresja izolatu HTTP ) wynosi [#11023](https://github.com/kumarsumit68439-code/nexus-ai/issues/11023). Jednym logicznym klastrem we współdzielonym trwałym stanie jest [#8075](https://github.com/kumarsumit68439-code/nexus-ai/issues/8075).
 
 ## błędy regionalne Gemini wewnątrz Docker
 
@@ -748,7 +748,7 @@ Zamień `nexusai` na uruchomioną usługę (na przykład `nexusai-web`). Te pole
 
 ### Alternatywa na poziomie hosta: działająca polityka IPv6 i programu rozpoznawania nazw
 
-Reporter [#12762](https://github.com/cheaper-inference/NexusAI/issues/12762) przywrócił dostęp w swoim środowisku, włączając kontener IPv6 i zmieniając wybór adresu glibc. Traktuj to jako alternatywę specyficzną dla środowiska. Potwierdź działające reguły hosta IPv6, kontenera egress/routing i zapory ogniowej przed dostosowaniem preferencji mechanizmu rozpoznawania nazw. Prywatny adres ULA sam w sobie nie ustanawia publicznej łączności IPv6.
+Reporter [#12762](https://github.com/kumarsumit68439-code/nexus-ai/issues/12762) przywrócił dostęp w swoim środowisku, włączając kontener IPv6 i zmieniając wybór adresu glibc. Traktuj to jako alternatywę specyficzną dla środowiska. Potwierdź działające reguły hosta IPv6, kontenera egress/routing i zapory ogniowej przed dostosowaniem preferencji mechanizmu rozpoznawania nazw. Prywatny adres ULA sam w sobie nie ustanawia publicznej łączności IPv6.
 
 W przypadku usług już podłączonych do domyślnej sieci Compose ten fragment włącza IPv6 w tej sieci; zachowaj resztę usług, portów, wolumenów i konfiguracji:
 

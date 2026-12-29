@@ -523,7 +523,7 @@ Mergify, `omni-queue/**`) δεν αξιολογούνται ξανά: αθροί
   δεν αγγίζει ποτέ μια δήλωση έκδοσης. Με το `-- --check` δεν γράφει τίποτα και επιστρέφει 1 όταν οποιοδήποτε αρχείο
   θα άλλαζε ή όταν μια διαχειριζόμενη τιμή χρειάζεται χειροκίνητη επεξεργασία (παραθέτοντας και τα δύο)· επιστρέφει 2 σε
   αποτυχία υποδομής. Το `--json` εκτυπώνει το αποτέλεσμα ως JSON. Το βήμα `docker-pulls` αθροίζει
-  τις μετρήσεις pull των `diegosouzapw/nexusai` και `cheaperinference/nexusai` στο Docker Hub και γράφει
+  τις μετρήσεις pull των `kumarsumit68439-code/nexusai` και `kumarsumit68439-code/nexusai` στο Docker Hub και γράφει
   το μορφοποιημένο badge στο `docs/badges/docker-pulls.json`. Το βήμα παραλείπεται στο `--check` και
   η ανανέωση συνεχίζεται με οποιοδήποτε υπάρχον αρχείο badge ανέπαφο, αν αποτύχει ένα αίτημα προς το Docker Hub.
 - Το `docs/reference/derived-facts.json` είναι το snapshot των facts που χρησιμοποίησε η τελευταία ανανέωση. Μόνο
@@ -832,7 +832,7 @@ DRIFT, το οποίο δεν ανοίγει ποτέ base-red. Επομένως
 
 Η εμβέλεια release διαβάζει την **κατάσταση του αποθετηρίου, η οποία ανανεώνεται βάσει
 χρονοδιαγράμματος — όχι ανά PR.**
-Το `gh api repos/cheaper-inference/NexusAI/code-scanning/default-setup` αναφέρει
+Το `gh api repos/kumarsumit68439-code/nexus-ai/code-scanning/default-setup` αναφέρει
 `state: configured`, `schedule: weekly`: σάρωση default-setup του GitHub και όχι ανάλυση ανά push.
 Συνέπεια: μετά τη συγχώνευση ενός PR που **διορθώνει** ειδοποιήσεις, η εμβέλεια release συνεχίζει να
 διαβάζει το παλιό, υψηλότερο πλήθος μέχρι να εκτελεστεί η επόμενη προγραμματισμένη σάρωση. Τα ανοιχτά

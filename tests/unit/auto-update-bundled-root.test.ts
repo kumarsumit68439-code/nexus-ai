@@ -36,7 +36,7 @@ function updateFixture(entryDir: string, compiledDir: string, entryName = "serve
       const validation = await validateAutoUpdateRuntime(config);
       let script = null;
       if (process.argv[3] === "launch") {
-        await launchAutoUpdate({ latest: "3.8.56", runtime, spawnImpl: (_command, args) => {
+        await launchAutoUpdate({ latest: "1.0.0", runtime, spawnImpl: (_command, args) => {
           script = args[1];
           return { unref() {} };
         } });

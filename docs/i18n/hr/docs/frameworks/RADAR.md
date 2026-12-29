@@ -290,7 +290,7 @@ Promocije zahtijevaju `live` u zaglavlju i vraćaju `wrong_tier` za bilo koju dr
 
 `GET /health` feeda izvještava `starGate` sa `mode` (`off` ili `enforce`) i `enforceAfter` (vremenska oznaka ili `null`). Pristup se mijenja samo kada poslužitelj feeda postavi `mode` na `enforce` i dosegne se bilo koja `enforceAfter` vremenska oznaka. S `enforceAfter` postavljenim na `null`, provedba počinje odmah.
 
-Nakon što provedba započne, ažuriranja kataloga uživo, promocije, ponude i Intel zahtijevaju zvjezdicu na [NexusAI GitHub repozitoriju](https://github.com/cheaper-inference/NexusAI). Javne stranice, ukupni iznosi kataloga i metodologija, preporuke i zdravstveno stanje hrane otvoreni su bez zvjezdice. Katalog izdanja također ostaje dostupan. Routing, `/v1/models` i `auto` koriste katalog izdanja.
+Nakon što provedba započne, ažuriranja kataloga uživo, promocije, ponude i Intel zahtijevaju zvjezdicu na [NexusAI GitHub repozitoriju](https://github.com/kumarsumit68439-code/nexus-ai). Javne stranice, ukupni iznosi kataloga i metodologija, preporuke i zdravstveno stanje hrane otvoreni su bez zvjezdice. Katalog izdanja također ostaje dostupan. Routing, `/v1/models` i `auto` koriste katalog izdanja.
 
 ### Autorizirati i verificirati
 
@@ -433,7 +433,7 @@ Sve Radarske krajnje točke zahtijevaju autentifikaciju putem `isAuthenticated()
 
 ### Kako poslati potencijalni klijent za promociju
 
-Upotrijebite [Radar promotivni obrazac za potencijalne klijente na GitHub](https://github.com/cheaper-inference/NexusAI/issues/new?template=promotion_lead.yml) da nas obavijestite o ponudi pružatelja usluga. Unesite naziv pružatelja usluge, vezu ponude na vlastitoj stranici i što ponuda uključuje. Ako pružatelj usluga nema stranicu s ponudama, povežite se s njegovom početnom stranicom i u detaljima objasnite gdje ste vidjeli ponudu.
+Upotrijebite [Radar promotivni obrazac za potencijalne klijente na GitHub](https://github.com/kumarsumit68439-code/nexus-ai/issues/new?template=promotion_lead.yml) da nas obavijestite o ponudi pružatelja usluga. Unesite naziv pružatelja usluge, vezu ponude na vlastitoj stranici i što ponuda uključuje. Ako pružatelj usluga nema stranicu s ponudama, povežite se s njegovom početnom stranicom i u detaljima objasnite gdje ste vidjeli ponudu.
 
 Dodajte datum završetka ako ga znate, gdje ste vidjeli ponudu i zasebnu poveznicu na izvor ako je imate. Ispunite obje potvrde. Potvrdni okvir za nagradu nije obavezan. Polja veza za preporuku i uvjeti programa preporuke su izborna i javna.
 

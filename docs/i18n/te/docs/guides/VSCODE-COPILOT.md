@@ -8,13 +8,13 @@
 
 |                                     |                                                                                                                                 |
 | ----------------------------------- | ------------------------------------------------------------------------------------------------------------------------------- |
-| **ఇన్స్టాల్ చేయండి (VS కోడ్)**      | [మార్కెట్ ప్లేస్ → `diegosouzapw.omnicopilot`](https://marketplace.visualstudio.com/items?itemName=diegosouzapw.omnicopilot)    |
-| **ఇన్స్టాల్ చేయండి ( VSX తెరవండి)** | [VSX](https://open-vsx.org/extension/diegosouzapw/omnicopilot) — ని తెరవడానికి అనుకూల భాష-మోడల్ ప్రొవైడర్ మరియు చాట్ APIs అవసరం |
+| **ఇన్స్టాల్ చేయండి (VS కోడ్)**      | [మార్కెట్ ప్లేస్ → `kumarsumit68439-code.omnicopilot`](https://marketplace.visualstudio.com/items?itemName=kumarsumit68439-code.omnicopilot)    |
+| **ఇన్స్టాల్ చేయండి ( VSX తెరవండి)** | [VSX](https://open-vsx.org/extension/kumarsumit68439-code/omnicopilot) — ని తెరవడానికి అనుకూల భాష-మోడల్ ప్రొవైడర్ మరియు చాట్ APIs అవసరం |
 | **మూలం / సమస్యలు**                  | [github.com/cheaper-inference/OmniCopilot](https://github.com/cheaper-inference/OmniCopilot) (MIT)                              |
 | **అవసరం**                           | VS కోడ్ 1.104 + ( GitHub సైన్-ఇన్ లేదా Copilot ప్లాన్ లేకుండా దీన్ని ఉపయోగించడానికి 1.122 + )                                   |
 | **ప్రస్తుత విడుదల**                 | రెండు స్టోర్లలోOmniCopilot v1.5.5 (2026-12-13న విడుదలైంది)                                                                      |
 
-స్నాప్షాట్ని స్టోర్ ఆన్ చేయండి** 2026-12-02 (13:25 UTC)** , ప్రస్తుత విడుదల:** 54,469 మార్కెట్ప్లేస్ ఇన్స్టాల్ చేయబడింది** మరియు** 23,856 ఓపెన్ VSX డౌన్లోడ్లు** . ఇవి వేర్వేరు స్టోర్ మెట్రిక్లు, కలిపి వినియోగదారు సంఖ్య కాదు. మూలాధారాలు: [మార్కెట్ప్లేస్](https://marketplace.visualstudio.com/items?itemName=diegosouzapw.omnicopilot) మరియు [ఓపెన్ VSX API](https://open-vsx.org/api/diegosouzapw/omnicopilot/latest).
+స్నాప్షాట్ని స్టోర్ ఆన్ చేయండి** 2026-12-02 (13:25 UTC)** , ప్రస్తుత విడుదల:** 54,469 మార్కెట్ప్లేస్ ఇన్స్టాల్ చేయబడింది** మరియు** 23,856 ఓపెన్ VSX డౌన్లోడ్లు** . ఇవి వేర్వేరు స్టోర్ మెట్రిక్లు, కలిపి వినియోగదారు సంఖ్య కాదు. మూలాధారాలు: [మార్కెట్ప్లేస్](https://marketplace.visualstudio.com/items?itemName=kumarsumit68439-code.omnicopilot) మరియు [ఓపెన్ VSX API](https://open-vsx.org/api/kumarsumit68439-code/omnicopilot/latest).
 
 ఓపెన్ VSX లభ్యత ఆ రిజిస్ట్రీని ఉపయోగించే ప్రతి ఎడిటర్తో అనుకూలతను ఏర్పరచదు. ఎడిటర్ యొక్క చాట్ మరియు భాష-మోడల్ API మద్దతును తనిఖీ చేయండి.
 
@@ -90,7 +90,7 @@ npm start
 | `npm install -g nexusai` | ప్రచురించబడిన ప్యాకేజీ బదులుగా మూలం నుండి ముందుగా నిర్మించిన బండిల్ — బిల్డ్ను పంపుతుంది                                           |
 | Docker చిత్రం              | `docker build --build-arg DASHBOARD_ALLOW_EMBED=vscode -t nexusai:embed .` — Docker హబ్లో ముందుగా నిర్మించిన చిత్రం పొందుపరచబడదు |
 
-పొందుపరచబడిన బిల్డ్ లేకుండా, పేజీ ఫ్రేమ్కి నిరాకరిస్తుంది, ప్రతిస్పందన హెడర్ల నుండి ఎక్స్టెన్షన్ గుర్తిస్తుంది మరియు బాహ్య బ్రౌజర్ — కి తిరిగి వస్తుంది ఏమీ విచ్ఛిన్నం కాదు మరియు అది ఒకసారి చెప్పింది. [`ENVIRONMENT.md`](../reference/ENVIRONMENT.md) చూడండి మరియు [#10273](https://github.com/cheaper-inference/NexusAI/issues/10273) ని జారీ చేయండి.
+పొందుపరచబడిన బిల్డ్ లేకుండా, పేజీ ఫ్రేమ్కి నిరాకరిస్తుంది, ప్రతిస్పందన హెడర్ల నుండి ఎక్స్టెన్షన్ గుర్తిస్తుంది మరియు బాహ్య బ్రౌజర్ — కి తిరిగి వస్తుంది ఏమీ విచ్ఛిన్నం కాదు మరియు అది ఒకసారి చెప్పింది. [`ENVIRONMENT.md`](../reference/ENVIRONMENT.md) చూడండి మరియు [#10273](https://github.com/kumarsumit68439-code/nexus-ai/issues/10273) ని జారీ చేయండి.
 
 ---
 

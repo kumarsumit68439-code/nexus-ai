@@ -4,7 +4,7 @@
 
 ---
 
-> **ሁኔታ፡** ተቀባይነት ያለው ·** አውድ፡-** [#5670](https://github.com/cheaper-inference/NexusAI/issues/5670), [#5603](https://github.com/cheaper-inference/NexusAI/issues/5603) ·** ውል፡-** `domain/routing/routerBackends.ts` (የተተየበው መዝገብ — ኮድ መሬቶች ከ [#5868](https://github.com/cheaper-inference/NexusAI/pull/5868) ጋር)
+> **ሁኔታ፡** ተቀባይነት ያለው ·** አውድ፡-** [#5670](https://github.com/kumarsumit68439-code/nexus-ai/issues/5670), [#5603](https://github.com/kumarsumit68439-code/nexus-ai/issues/5603) ·** ውል፡-** `domain/routing/routerBackends.ts` (የተተየበው መዝገብ — ኮድ መሬቶች ከ [#5868](https://github.com/kumarsumit68439-code/nexus-ai/pull/5868) ጋር)
 
 ይህ ADR `ts` (ቤተኛ)፣ `bifrost`፣ `cliproxy`፣ `9router` እና VibeProxy-ተኳሃኝ ሞተሮች እንዴት እርስበርስ እንደሚገናኙ ይጠቁማል፣ ስለዚህ አስተዋጽዖ አበርካቾች በሥነ ሕንፃ የተለዩ ሁለት ነገሮችን ማጣመር ያቆማሉ። በራውተር-backend-registry ሥራ የተዋወቀውን የተተየበው መዝገብ ለዚያ ሞዴል ነጠላ የእውነት ምንጭ አድርጎ ያስቀምጣል።
 
@@ -30,7 +30,7 @@ backend አይደለም። `bifrost` ደግሞ ተቃራኒው ነው — (በ�
 
 ## መዝገቡ — ነጠላ የእውነት ምንጭ
 
-`domain/routing/routerBackends.ts` ኮንትራት (ኮድ መሬቶች ከ [#5868](https://github.com/cheaper-inference/NexusAI/pull/5868) ጋር) እያንዳንዱን ሞተር በህይወት ዑደቱ፣ በችሎታው፣ በአገልግሎት መለያው፣ በነባሪ ወደብ፣ በጤና አወቃቀሩ እና በቴሌሜትሪ ድጋፍ አንድ ጊዜ ያውጃል። ሸማቾች እያንዳንዱን የጎን መኪና ልዩ መያዣ ከማድረግ ይልቅ በ `getRouterBackend(id)`፣ `listRouterBackends()` እና `listRouterBackendsByCapability(cap)` በኩል ሞተሮችን ይመለከታሉ።
+`domain/routing/routerBackends.ts` ኮንትራት (ኮድ መሬቶች ከ [#5868](https://github.com/kumarsumit68439-code/nexus-ai/pull/5868) ጋር) እያንዳንዱን ሞተር በህይወት ዑደቱ፣ በችሎታው፣ በአገልግሎት መለያው፣ በነባሪ ወደብ፣ በጤና አወቃቀሩ እና በቴሌሜትሪ ድጋፍ አንድ ጊዜ ያውጃል። ሸማቾች እያንዳንዱን የጎን መኪና ልዩ መያዣ ከማድረግ ይልቅ በ `getRouterBackend(id)`፣ `listRouterBackends()` እና `listRouterBackendsByCapability(cap)` በኩል ሞተሮችን ይመለከታሉ።
 
 | ጀርባ         | የሕይወት ዑደት    | አገልግሎት (ዘንግ A) | የማስተላለፊያ ጀርባ (ዘንግ ለ) | ጤና            | ነባሪ ወደብ |
 | ----------- | ------------ | -------------- | -------------------- | ------------- | ------- |
@@ -40,7 +40,7 @@ backend አይደለም። `bifrost` ደግሞ ተቃራኒው ነው — (በ�
 | `9router`   | `supervised` | `9router`      | — (አቅራቢ)             | `/api/health` | 20130   |
 | `vibeproxy` | `external`   | —              | — (የአቅራቢ አስማሚ)       | `/v1/models`  | —       |
 
-¹ የቢፍሮስት ወደ `supervised` የተካተተ አገልግሎት ማስተዋወቅ (installable/startable ከ `/api/services/bifrost/`) በ [#5817](https://github.com/cheaper-inference/NexusAI/pull/5817) ውስጥ ተከታትሏል፤ እስኪዋሃድ ድረስ፣ ቢፍሮስት `external` -only ነው (በ `BIFROST_BASE_URL` በኩል ብቻ የሚደረስ)።
+¹ የቢፍሮስት ወደ `supervised` የተካተተ አገልግሎት ማስተዋወቅ (installable/startable ከ `/api/services/bifrost/`) በ [#5817](https://github.com/kumarsumit68439-code/nexus-ai/pull/5817) ውስጥ ተከታትሏል፤ እስኪዋሃድ ድረስ፣ ቢፍሮስት `external` -only ነው (በ `BIFROST_BASE_URL` በኩል ብቻ የሚደረስ)።
 
 `capabilities` (`chat`, `responses`, `streaming`, `tools`, `vision`, `oauth-backed`, `dashboard-embed`, `model-sync`, `native-hot-path`) ደዋዮች አንድ ሞተር በተጨባጭ ሊሰራ በሚችለው በመታወቂያ ቅርንጫፍ ላይ ሳይሆን በጠንካራ ኮድ ከሚሰራው ጋር ያጣሩ።
 
@@ -99,7 +99,7 @@ backend አይደለም። `bifrost` ደግሞ ተቃራኒው ነው — (በ�
   - `ts` / ድህረ-ውድቀት፡ ቤተኛ `open-sse` translator/executor ቧንቧ።
 - **ረጋ በይ፥** per-`baseUrl` አለመሳካት ቀዝቀዝ በ `bifrostCooldown.ts`.
 
-ምርጫው ነው።** ዛሬ በሪሌይ ደረጃ ሁሉም-ወይም-ምንም** — በ `release/v3.8.43` ላይ የአንዱ አቅራቢ ወይም የጥያቄ ሞተር መለዋወጥ የለም። የጥያቄው በር እየተጨመረ ያለው በጎን መኪና-አንጸባራቂ ስራ ( [#5869](https://github.com/cheaper-inference/NexusAI/pull/5869) manifest + [#5870](https://github.com/cheaper-inference/NexusAI/pull/5870) `shouldTryBifrostForRequest`) ሲሆን ይህም `auto` በBifrost በኩል ግልጽ-ብቁ አቅራቢዎችን ብቻ እንዲመራ ያስችለዋል።
+ምርጫው ነው።** ዛሬ በሪሌይ ደረጃ ሁሉም-ወይም-ምንም** — በ `release/v3.8.43` ላይ የአንዱ አቅራቢ ወይም የጥያቄ ሞተር መለዋወጥ የለም። የጥያቄው በር እየተጨመረ ያለው በጎን መኪና-አንጸባራቂ ስራ ( [#5869](https://github.com/kumarsumit68439-code/nexus-ai/pull/5869) manifest + [#5870](https://github.com/kumarsumit68439-code/nexus-ai/pull/5870) `shouldTryBifrostForRequest`) ሲሆን ይህም `auto` በBifrost በኩል ግልጽ-ብቁ አቅራቢዎችን ብቻ እንዲመራ ያስችለዋል።
 
 ## የዳሽቦርድ ውህደት
 

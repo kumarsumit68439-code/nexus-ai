@@ -8,13 +8,13 @@
 
 |                       |                                                                                                                                     |
 | --------------------- | ----------------------------------------------------------------------------------------------------------------------------------- |
-| **Pasang ( Kod VS )** | [Pasaran → `diegosouzapw.omnicopilot`](https://marketplace.visualstudio.com/items?itemName=diegosouzapw.omnicopilot)                |
-| **Pasang (Buka VSX)** | [Buka VSX](https://open-vsx.org/extension/diegosouzapw/omnicopilot) — memerlukan pembekal model bahasa yang serasi dan APIs sembang |
+| **Pasang ( Kod VS )** | [Pasaran → `kumarsumit68439-code.omnicopilot`](https://marketplace.visualstudio.com/items?itemName=kumarsumit68439-code.omnicopilot)                |
+| **Pasang (Buka VSX)** | [Buka VSX](https://open-vsx.org/extension/kumarsumit68439-code/omnicopilot) — memerlukan pembekal model bahasa yang serasi dan APIs sembang |
 | **Sumber / isu**      | [github.com/cheaper-inference/OmniCopilot](https://github.com/cheaper-inference/OmniCopilot) (MIT)                                  |
 | **Memerlukan**        | Kod VS 1.104 + (1.122 + untuk menggunakannya tanpa log masuk GitHub atau pelan Copilot )                                            |
 | **Keluaran semasa**   | OmniCopilot v1.5.5 pada kedua-dua kedai (dikeluarkan 2026-12-13)                                                                    |
 
-Simpan syot kilat hidup** 2026-12-02 (13:25 UTC)** , keluaran semasa:** 54,469 pemasangan Marketplace** dan** 23,856 Buka muat turun VSX** . Ini adalah metrik kedai yang berbeza, bukan gabungan kiraan pengguna. Sumber: [Marketplace](https://marketplace.visualstudio.com/items?itemName=diegosouzapw.omnicopilot) dan [Open VSX API](https://open-vsx.org/api/diegosouzapw/omnicopilot/latest).
+Simpan syot kilat hidup** 2026-12-02 (13:25 UTC)** , keluaran semasa:** 54,469 pemasangan Marketplace** dan** 23,856 Buka muat turun VSX** . Ini adalah metrik kedai yang berbeza, bukan gabungan kiraan pengguna. Sumber: [Marketplace](https://marketplace.visualstudio.com/items?itemName=kumarsumit68439-code.omnicopilot) dan [Open VSX API](https://open-vsx.org/api/kumarsumit68439-code/omnicopilot/latest).
 
 Ketersediaan VSX terbuka tidak dengan sendirinya mewujudkan keserasian dengan setiap editor yang menggunakan pendaftaran itu. Semak sembang editor dan sokongan API model bahasa.
 
@@ -90,7 +90,7 @@ npm start
 | `npm install -g nexusai` | Pakej yang diterbitkan menghantar pakej — binaan prabina daripada sumber sebaliknya                                               |
 | gambar Docker              | `docker build --build-arg DASHBOARD_ALLOW_EMBED=vscode -t nexusai:embed .` — imej prabina pada Docker Hub tidak didayakan benam |
 
-Tanpa binaan yang didayakan benam, halaman enggan membingkaikan, sambungan mengesan itu daripada pengepala respons dan kembali ke penyemak imbas luaran — tiada apa-apa yang pecah dan ia berkata begitu sekali. Lihat [`ENVIRONMENT.md`](../reference/ENVIRONMENT.md) dan keluarkan [#10273](https://github.com/cheaper-inference/NexusAI/issues/10273).
+Tanpa binaan yang didayakan benam, halaman enggan membingkaikan, sambungan mengesan itu daripada pengepala respons dan kembali ke penyemak imbas luaran — tiada apa-apa yang pecah dan ia berkata begitu sekali. Lihat [`ENVIRONMENT.md`](../reference/ENVIRONMENT.md) dan keluarkan [#10273](https://github.com/kumarsumit68439-code/nexus-ai/issues/10273).
 
 ---
 

@@ -71,7 +71,7 @@ Claude -koodin pitäisi vastata palautetulla kokoonpanolla. Jos se edelleen osoi
 
 > [Palauta ensin asiakkaan asetukset](#revert-client-configuration), kun NexusAI on edelleen käynnissä.
 
-Yleisessä npm-asennuksessa on `nexusai uninstall` -komento (v3.8.56 +). Se poistaa `nexusai` PM2 -prosessin, jos sellainen on, ja globaalin npm-paketin. Lähteen kassalla sama asennuksen poistoohjelma toimii kuin `npm run uninstall` ja `npm run uninstall:full`. `npm run uninstall` ohittaa yleisen paketin, joten poista yksi paketista `npm uninstall -g nexusai`.
+Yleisessä npm-asennuksessa on `nexusai uninstall` -komento (v1.0.0 +). Se poistaa `nexusai` PM2 -prosessin, jos sellainen on, ja globaalin npm-paketin. Lähteen kassalla sama asennuksen poistoohjelma toimii kuin `npm run uninstall` ja `npm run uninstall:full`. `npm run uninstall` ohittaa yleisen paketin, joten poista yksi paketista `npm uninstall -g nexusai`.
 
 ### Säilytä tietosi
 
@@ -139,9 +139,9 @@ docker rm nexusai
 docker volume rm nexusai-data
 
 # (Optional) Remove the image
-docker rmi cheaperinference/nexusai:latest
+docker rmi kumarsumit68439-code/nexusai:latest
 # Older installs pulled the legacy name:
-docker rmi diegosouzapw/nexusai:latest
+docker rmi kumarsumit68439-code/nexusai:latest
 ```
 
 ### Docker Kirjoita

@@ -10,7 +10,7 @@
 
 ```bash
 mkdir nexusai && cd nexusai
-BASE=https://raw.githubusercontent.com/cheaper-inference/NexusAI/v3.8.56
+BASE=https://raw.githubusercontent.com/kumarsumit68439-code/nexus-ai/v1.0.0
 curl -fsSLO "$BASE/docker-compose.selfhost.yml"
 curl -fsSLO "$BASE/.env.selfhost.example"
 cp .env.selfhost.example .env      # then edit the 2 lines marked "EDIT ME"
@@ -51,7 +51,7 @@ Atsisiųskite du savarankiškus prieglobos failus į tuščią katalogą, priseg
 
 ```bash
 mkdir nexusai && cd nexusai
-BASE=https://raw.githubusercontent.com/cheaper-inference/NexusAI/v3.8.56
+BASE=https://raw.githubusercontent.com/kumarsumit68439-code/nexus-ai/v1.0.0
 curl -fsSLO "$BASE/docker-compose.selfhost.yml"
 curl -fsSLO "$BASE/.env.selfhost.example"
 cp .env.selfhost.example .env
@@ -84,7 +84,7 @@ Kiti kintamieji (`DASHBOARD_PORT`, `API_PORT`, `LIVE_WS_PORT`, `NEXUSAI_MEMORY_M
 docker compose -f docker-compose.selfhost.yml up -d
 ```
 
-Ištraukia `cheaperinference/nexusai:latest` (kelių lankų AMD64 + ARM64, ~ 530 MB suspaustas) ir `redis:8.8.5-alpine`, paleidžia abu ir laukia, kol Redis bus sveikas, kol programa bus paleista.
+Ištraukia `kumarsumit68439-code/nexusai:latest` (kelių lankų AMD64 + ARM64, ~ 530 MB suspaustas) ir `redis:8.8.5-alpine`, paleidžia abu ir laukia, kol Redis bus sveikas, kol programa bus paleista.
 
 ### 3 veiksmas — patikrinkite (30 s)
 
@@ -134,7 +134,7 @@ Norėdami pasirinkti teikėją, žr. [nemokamų pakopų vadovą.](./FREE-TIERS-G
 
 ## Talpyklos dydžio nustatymas
 
-Vaizdas prisegamas `NEXUSAI_MEMORY_MB=1024`. To pakanka prietaisų skydeliui ir lengvam pokalbiui.** Kodavimo agentai** (`POST /v1/responses` iš Claude Code, Codex, Grok, ...) suspaudimo metu išlaiko kelis didelius konteksto grafikus ir gali nutraukti V8 esant ~ 12 GiB senajai erdvei, esant dviem persidengiantiems ilgiems kontekstams ( [#7849](https://github.com/cheaper-inference/NexusAI/issues/7849) ).
+Vaizdas prisegamas `NEXUSAI_MEMORY_MB=1024`. To pakanka prietaisų skydeliui ir lengvam pokalbiui.** Kodavimo agentai** (`POST /v1/responses` iš Claude Code, Codex, Grok, ...) suspaudimo metu išlaiko kelis didelius konteksto grafikus ir gali nutraukti V8 esant ~ 12 GiB senajai erdvei, esant dviem persidengiantiems ilgiems kontekstams ( [#7849](https://github.com/kumarsumit68439-code/nexus-ai/issues/7849) ).
 
 `.env.selfhost.example` pagal numatytuosius nustatymus yra `NEXUSAI_MEMORY_MB=2048` — saugi žemė vienam vartotojui, vykdančiam kodavimo priemones. Pakelkite jį, jei išskleidžiate daug modelių lygiagrečiai (susiliejimo deriniai) arba paspausite `FATAL ERROR: Reached heap limit`:
 
@@ -160,7 +160,7 @@ Tai paleidžia atskirą Next.js serverį tiesiai jūsų pagrindiniame kompiutery
 Iš šaltinio (tik kūrimas — o ne diegimo kelias):
 
 ```bash
-git clone https://github.com/cheaper-inference/NexusAI.git
+git clone https://github.com/kumarsumit68439-code/nexus-ai.git
 cd NexusAI
 npm install
 npm run build && npm start

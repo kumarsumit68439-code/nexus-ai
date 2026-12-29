@@ -140,7 +140,7 @@ Yapılandırılmış tercihler, hesaba duyarlı Otomatik yolu kullanır: ilişki
 
 ## Gerçek Model Kimliğiyle Eşleşen Birleşik Adlar
 
-`name` çıplak model kimliğiyle aynı olan bir kombinasyon (örn. `gpt-5.5` adlı bir kombinasyon),** kasıtlı, desteklenen model** , bir hata değil: [#6940](https://github.com/cheaper-inference/NexusAI/issues/6940) belgelenen model başına kimlik sağlayıcı geri dönüşüne yönelik mekanizmadır. Birleşik çözümleme çıplak model kimliği çözümlemesinden önce kontrol edildiğinden (`getComboForModel()` içinde `src/sse/services/model.ts`), çıplak kimlik `gpt-5.5` isteği doğrudan tek bir sağlayıcı — yerine kombonun hedefleri (örneğin `acme-responses/gpt-5.5`, `backup-responses/gpt-5.5`) üzerinden yönlendirilir; bu, [#3227/#3233](https://github.com/cheaper-inference/NexusAI/issues/3227) için oluşturulan yeniden yazmadan önce kombo önceliğini yeniden kullanır ve `tests/unit/responses-combo-resolution-3227.test.ts` ve `tests/unit/combo-name-codex-responses-rewrite.test.ts` tarafından regresyon testine tabi tutulur.
+`name` çıplak model kimliğiyle aynı olan bir kombinasyon (örn. `gpt-5.5` adlı bir kombinasyon),** kasıtlı, desteklenen model** , bir hata değil: [#6940](https://github.com/kumarsumit68439-code/nexus-ai/issues/6940) belgelenen model başına kimlik sağlayıcı geri dönüşüne yönelik mekanizmadır. Birleşik çözümleme çıplak model kimliği çözümlemesinden önce kontrol edildiğinden (`getComboForModel()` içinde `src/sse/services/model.ts`), çıplak kimlik `gpt-5.5` isteği doğrudan tek bir sağlayıcı — yerine kombonun hedefleri (örneğin `acme-responses/gpt-5.5`, `backup-responses/gpt-5.5`) üzerinden yönlendirilir; bu, [#3227/#3233](https://github.com/kumarsumit68439-code/nexus-ai/issues/3227) için oluşturulan yeniden yazmadan önce kombo önceliğini yeniden kullanır ve `tests/unit/responses-combo-resolution-3227.test.ts` ve `tests/unit/combo-name-codex-responses-rewrite.test.ts` tarafından regresyon testine tabi tutulur.
 
 Gerçek bir model kimliğini gölgeleyen bir adla bir kombo oluşturmak veya yeniden adlandırmak,** asla reddedilmedi** — bunu yapması belgelenen bu iş akışını bozar. Bunun yerine (#8530), `POST /api/combos` ve `PUT /api/combos/[id]` (yeni) ad gerçek bir model kimliğiyle çarpıştığında yanıta engellemeyen bir `warning` alanı ekler:
 
@@ -170,7 +170,7 @@ curl -X POST http://localhost:20128/v1/chat/completions \
 - **`auto` kombinasyonlarınızı kullanmaz.** `auto`/`auto/*` kendi sıfır yapılandırmalı aday havuzunu oluşturur ve yalnızca bir kombo tam anlamıyla `auto` olarak adlandırılmışsa (önerilmez) kalıcı kombinasyonlara başvurur. Bir kombo üzerinden yönlendirmek için `auto` yerine tam adını — gönderin.
 - **`openrouter/auto` gerçek ücretli bir OpenRouter ürünüdür** ("Otomatik En İyi Kullanılabilir"), NexusAI takma adı değil. Bu, OpenRouter kaydının (`open-sse/config/providers/registry/openrouter/index.ts`) tek statik model girişidir ve ayrı olarak faturalandırılır. `auto` havuzlarından hariç tutmak için Ayarlar → Yönlendirme → Ücretli modelleri gizle seçeneğini kullanın.
 
-Bu belgedeki orijinal karışıklık için [#7992](https://github.com/cheaper-inference/NexusAI/issues/7992) ve [#7111](https://github.com/cheaper-inference/NexusAI/issues/7111) bakınız.
+Bu belgedeki orijinal karışıklık için [#7992](https://github.com/kumarsumit68439-code/nexus-ai/issues/7992) ve [#7111](https://github.com/kumarsumit68439-code/nexus-ai/issues/7111) bakınız.
 
 <a id="how-it-works-persisted-auto-combos"></a>
 

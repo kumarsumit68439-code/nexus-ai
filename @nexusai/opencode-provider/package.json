@@ -38,13 +38,13 @@
   "license": "MIT",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/cheaper-inference/NexusAI.git",
+    "url": "git+https://github.com/kumarsumit68439-code/nexus-ai.git",
     "directory": "@nexusai/opencode-provider"
   },
   "bugs": {
-    "url": "https://github.com/cheaper-inference/NexusAI/issues"
+    "url": "https://github.com/kumarsumit68439-code/nexus-ai/issues"
   },
-  "homepage": "https://github.com/cheaper-inference/NexusAI/tree/main/%40nexusai/opencode-provider#readme",
+  "homepage": "https://github.com/kumarsumit68439-code/nexus-ai/tree/main/%40nexusai/opencode-provider#readme",
   "engines": {
     "node": ">=22.22.3"
   },

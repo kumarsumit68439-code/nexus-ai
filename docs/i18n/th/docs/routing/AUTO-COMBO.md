@@ -140,7 +140,7 @@ Auto-scoring selects best provider/model per request
 
 ## ชื่อคอมโบที่ตรงกับรหัสโมเดลจริง
 
-คอมโบที่ `name` เหมือนกับรหัสโมเดลเปลือย (เช่นคอมโบชื่อ `gpt-5.5`) นั้นเป็น** รูปแบบที่ตั้งใจและสนับสนุน** ไม่ใช่ข้อบกพร่อง: เป็นกลไกสำหรับทางเลือกผู้ให้บริการสำรองต่อรุ่น ID ที่บันทึกไว้ใน [#6940](https://github.com/cheaper-inference/NexusAI/issues/6940) เนื่องจากความละเอียดของคอมโบได้รับการตรวจสอบก่อนที่จะมีการแก้ไข bare-model-id (`getComboForModel()` ใน `src/sse/services/model.ts`) คำขอสำหรับ bare id `gpt-5.5` จึงถูกส่งผ่านเป้าหมายของคอมโบ (เช่น `acme-responses/gpt-5.5`, `backup-responses/gpt-5.5`) แทนที่จะตรงไปยังผู้ให้บริการรายเดียว — สิ่งนี้จะนำคำสั่งคอมโบก่อนเขียนซ้ำซึ่งสร้างไว้สำหรับ [#3227/#3233](https://github.com/cheaper-inference/NexusAI/issues/3227) และทดสอบการถดถอยโดย `tests/unit/responses-combo-resolution-3227.test.ts` และ `tests/unit/combo-name-codex-responses-rewrite.test.ts`
+คอมโบที่ `name` เหมือนกับรหัสโมเดลเปลือย (เช่นคอมโบชื่อ `gpt-5.5`) นั้นเป็น** รูปแบบที่ตั้งใจและสนับสนุน** ไม่ใช่ข้อบกพร่อง: เป็นกลไกสำหรับทางเลือกผู้ให้บริการสำรองต่อรุ่น ID ที่บันทึกไว้ใน [#6940](https://github.com/kumarsumit68439-code/nexus-ai/issues/6940) เนื่องจากความละเอียดของคอมโบได้รับการตรวจสอบก่อนที่จะมีการแก้ไข bare-model-id (`getComboForModel()` ใน `src/sse/services/model.ts`) คำขอสำหรับ bare id `gpt-5.5` จึงถูกส่งผ่านเป้าหมายของคอมโบ (เช่น `acme-responses/gpt-5.5`, `backup-responses/gpt-5.5`) แทนที่จะตรงไปยังผู้ให้บริการรายเดียว — สิ่งนี้จะนำคำสั่งคอมโบก่อนเขียนซ้ำซึ่งสร้างไว้สำหรับ [#3227/#3233](https://github.com/kumarsumit68439-code/nexus-ai/issues/3227) และทดสอบการถดถอยโดย `tests/unit/responses-combo-resolution-3227.test.ts` และ `tests/unit/combo-name-codex-responses-rewrite.test.ts`
 
 การสร้างหรือเปลี่ยนชื่อคอมโบเป็นชื่อที่เงารหัสโมเดลจริง** ไม่เคยปฏิเสธ** — การทำเช่นนั้นจะทำให้เวิร์กโฟลว์ที่บันทึกไว้นี้เสียหาย แทน (#8530) `POST /api/combos` และ `PUT /api/combos/[id]` จะแนบฟิลด์ `warning` ที่ไม่ปิดกั้นเข้ากับการตอบสนองเมื่อชื่อ (ใหม่) ขัดแย้งกับรหัสโมเดลจริง:
 
@@ -170,7 +170,7 @@ curl -X POST http://localhost:20128/v1/chat/completions \
 - **`auto` ไม่ได้ใช้คอมโบของคุณ** `auto`/`auto/*` สร้างกลุ่มตัวเลือกการกำหนดค่าเป็นศูนย์ของตัวเองและปรึกษาเฉพาะคอมโบที่คงอยู่หากคอมโบชื่อ `auto` อย่างแท้จริง (ไม่แนะนำ) หากต้องการกำหนดเส้นทางผ่านคอมโบ ให้ส่งชื่อที่แน่นอน — ไม่ใช่ `auto`
 - **`openrouter/auto` เป็นผลิตภัณฑ์ OpenRouter ที่จ่ายจริง** ("ดีที่สุดโดยอัตโนมัติ") ไม่ใช่นามแฝง NexusAI เป็นรายการโมเดลคงที่รายการเดียวของรีจิสทรี OpenRouter (`open-sse/config/providers/registry/openrouter/index.ts`) และมีการเรียกเก็บเงินแยกต่างหาก ใช้การตั้งค่า → การกำหนดเส้นทาง → ซ่อนโมเดลที่ต้องชำระเงินเพื่อแยกออกจากพูล `auto`
 
-ดู [#7992](https://github.com/cheaper-inference/NexusAI/issues/7992) และ [#7111](https://github.com/cheaper-inference/NexusAI/issues/7111) สำหรับความสับสนดั้งเดิมในเอกสารนี้
+ดู [#7992](https://github.com/kumarsumit68439-code/nexus-ai/issues/7992) และ [#7111](https://github.com/kumarsumit68439-code/nexus-ai/issues/7111) สำหรับความสับสนดั้งเดิมในเอกสารนี้
 
 <a id="how-it-works-persisted-auto-combos"></a>
 

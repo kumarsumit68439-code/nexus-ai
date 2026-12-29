@@ -276,7 +276,7 @@ Legacy key_value store → proxy_registry + proxy_assignments
 
 ## 1proxy Безплатен прокси пазар
 
-> 🆕** Допринесе от [@oyi77](https://github.com/oyi77)** — PR [#1847](https://github.com/cheaper-inference/NexusAI/pull/1847) (Проблем [#1788](https://github.com/cheaper-inference/NexusAI/issues/1788) )
+> 🆕** Допринесе от [@oyi77](https://github.com/oyi77)** — PR [#1847](https://github.com/kumarsumit68439-code/nexus-ai/pull/1847) (Проблем [#1788](https://github.com/kumarsumit68439-code/nexus-ai/issues/1788) )
 
 NexusAI се интегрира с** [1 прокси](https://1proxy-api.aitradepulse.com)** платформа на общността, до която да предоставите достъп** стотици безплатни, валидирани проксита** от цял свят. Това е идеално за потребители, които нямат собствена прокси инфраструктура.
 

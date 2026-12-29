@@ -17,7 +17,7 @@
 - ሀ** ቀኖናዊ ID** (`omni-auth`፣ `cli-serve`፣ ወዘተ.)
 - ሀ**SKILL.md** በ `skills/{id}/SKILL.md` ፋይል በ YAML frontmatter (`name`፣ `description`) + የበለፀገ ምልክት ማድረጊያ አካል
 - **REST የመጨረሻ ነጥቦች** (API ችሎታዎች) ወይም**CLI ንዑስ ትዕዛዞች** (CLI skills) ከ OpenAPI spec እና CLI መዝገብ የተገኘ
-- ሀ**GitHub ጥሬ URL** ለቀጥታ ማምጣት `https://raw.githubusercontent.com/cheaper-inference/NexusAI/refs/heads/main/skills/{id}/SKILL.md`
+- ሀ**GitHub ጥሬ URL** ለቀጥታ ማምጣት `https://raw.githubusercontent.com/kumarsumit68439-code/nexus-ai/refs/heads/main/skills/{id}/SKILL.md`
 
 ---
 
@@ -243,7 +243,7 @@ table = resp.json()["result"]["artifacts"][0]["content"]
 ### 4. ቀጥተኛ GitHub ጥሬ አምጣ (አገልጋይ አያስፈልግም)
 
 ```bash
-BASE="https://raw.githubusercontent.com/cheaper-inference/NexusAI/refs/heads/main/skills"
+BASE="https://raw.githubusercontent.com/kumarsumit68439-code/nexus-ai/refs/heads/main/skills"
 curl "${BASE}/omni-providers/SKILL.md"
 ```
 

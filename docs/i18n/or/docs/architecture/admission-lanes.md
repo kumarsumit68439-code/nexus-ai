@@ -124,7 +124,7 @@ NexusAIରେ ଭିନ୍ନ ପରିସର ସହିତ **ଦୁଇଟି** �
 
 ## 4। ଗୋଟିଏ ପ୍ରକ୍ରିୟା ଲମ୍ବା `/v1/responses` (ସୁସ୍ଥ-ହେଡରୁମ୍)।
 
-[#10437](https://github.com/cheaper-inference/NexusAI/pull/10437) `tryAcquireHealthyHeadroom` ଯୋଡିଛି ତେଣୁ ରାଶି `NEXUSAI_CHAT_ADMISSION_HEAP_SHED_RATIO` ତଳେ ଥିବାବେଳେ ଦ୍ୱିତୀୟ ଗଠନମୂଳକ-ଭାରୀ ଅନୁରୋଧ ସ୍ୱୀକାର କରାଯାଏ। `admitChatRequest` ଦ୍ୱାରା ବ୍ୟବହୃତ BYTE ପଥ (ଶରୀର ≥ `NEXUSAI_CHAT_LARGE_BODY_BYTES`, `POST /v1/responses` ଅନ୍ତର୍ଭୂକ୍ତ କରି ଡିଫଲ୍ଟ 256 KiB) ବ୍ୟବହାର କରେ।** ସମାନ** ପଳାୟନ କର।
+[#10437](https://github.com/kumarsumit68439-code/nexus-ai/pull/10437) `tryAcquireHealthyHeadroom` ଯୋଡିଛି ତେଣୁ ରାଶି `NEXUSAI_CHAT_ADMISSION_HEAP_SHED_RATIO` ତଳେ ଥିବାବେଳେ ଦ୍ୱିତୀୟ ଗଠନମୂଳକ-ଭାରୀ ଅନୁରୋଧ ସ୍ୱୀକାର କରାଯାଏ। `admitChatRequest` ଦ୍ୱାରା ବ୍ୟବହୃତ BYTE ପଥ (ଶରୀର ≥ `NEXUSAI_CHAT_LARGE_BODY_BYTES`, `POST /v1/responses` ଅନ୍ତର୍ଭୂକ୍ତ କରି ଡିଫଲ୍ଟ 256 KiB) ବ୍ୟବହାର କରେ।** ସମାନ** ପଳାୟନ କର।
 
 ଏହା ସମର୍ଥିତ।** ଗୋଟିଏ ପ୍ରକ୍ରିୟା।** ଦୁଇଟିରୁ ଅଧିକ ଲମ୍ବା SSE `/v1/responses` ପାଇଁ ରେସିପି: ପ୍ରାଥମିକ + ସୁସ୍ଥ-ହେଡରୁମକୁ କେବଳ ରାଶି ପର୍ଯ୍ୟନ୍ତ ବ process ଼ାନ୍ତୁ ଏବଂ ପ୍ରକ୍ରିୟା-ପ୍ରଶସ୍ତ ଇନଫ୍ଲାଇଟ୍-ବାଇଟ୍ ବଜେଟ୍ (`NEXUSAI_CHAT_MAX_INFLIGHT_BYTES` / #10110) ଅନୁମତି ଦିଏ। ଦଶଟି ଲମ୍ବା SSE କ୍ଲାଏଣ୍ଟ (40–50) ହେଉଛି ସେହି ସ୍ମୃତି-ବଜେଟ୍ ପ୍ରଶ୍ନ, କଠିନ “ସର୍ବାଧିକ 2” ଉତ୍ପାଦ ସୀମା ନୁହେଁ। ଏକ ଚାପଗ୍ରସ୍ତ ରାଶି ଏପର୍ଯ୍ୟନ୍ତ ପୁନ ry ଚେଷ୍ଟା ଯୋଗ୍ୟ `503` ସହିତ s ାଳିଥାଏ ତେଣୁ #7849 ଫେରି ନଥାଏ।
 

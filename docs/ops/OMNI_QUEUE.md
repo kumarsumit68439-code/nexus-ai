@@ -110,7 +110,7 @@ third-party install script runs next to the App token.
 ### Candidates
 
 - **Ref name**: `omni-queue/<sanitized-base>/<batchId>-<sha12>`, for example
-  `omni-queue/release-v3.8.55/b42-0123456789ab`. The SHA suffix makes every distinct candidate a
+  `omni-queue/release-v1.0.0/b42-0123456789ab`. The SHA suffix makes every distinct candidate a
   new branch, so the queue **never force-pushes**. An infra retry of the same SHA gets a new batch
   id (`b42-r1`), a CI run on the bare base gets `omni-queue/<sanitized-base>/basecheck-<sha12>`,
   and its infra retry `basecheck-<sha12>-r1` (the SHA is named once).
@@ -1715,7 +1715,7 @@ what a test reads has not necessarily broken it, which is why the field is only 
 ## State
 
 The queue state lives on the branch `omni-queue-state` (`STATE_BRANCH`), one JSON file per base:
-`state/<sanitized-base>.json`, for example `state/release-v3.8.55.json`. It holds the pause, the
+`state/<sanitized-base>.json`, for example `state/release-v1.0.0.json`. It holds the pause, the
 candidate in flight (refs, SHAs, PRs, stage, attempts, bisection), the last 10 base checks, the
 shadow bookkeeping, counters and the last 200 history events. Optional fields, each absent until
 it is needed:
@@ -1824,9 +1824,9 @@ queue writes nothing extra for it.
 
 ```bash
 # every stored event of those UTC days, one JSON object per line, oldest first
-npm run queue -- history --archive --since 2026-11-20 --until 2026-11-26 --base release/v3.8.55
+npm run queue -- history --archive --since 2026-11-20 --until 2026-11-26 --base release/v1.0.0
 # one JSON line per bisection found in those events, instead of the events
-npm run queue -- history --archive --since 2026-11-20 --base release/v3.8.55 --bisections
+npm run queue -- history --archive --since 2026-11-20 --base release/v1.0.0 --bisections
 ```
 
 - `--since` and `--until` are UTC days and both are included; without `--until` the range runs to
@@ -2712,7 +2712,7 @@ document alone (it lists no pull request and writes nothing). The counters are p
 the mode: they outlive a turn-off.
 
 ```text
-== release/v3.8.56
+== release/v1.0.0
 preflight: shadow · checks Lint, Candidate Pre-flight (static) · concurrency 4 · maxAgeMinutes 60 · maxPendingMinutes 30
 counters since 2026-12-08 08:00Z:
   started 37 · abandoned 5 (dropped before a verdict: runs, and waits whose PR went into a candidate)
@@ -2730,7 +2730,7 @@ preflight-red events in the stored history: 3
   2026-12-08 09:03Z  #21345 pf21345  head 1a2b3c4d5e6f  commit 6b5a4c3d2e1f  base 91822567e3d4  Lint  →  open
       first error: [boundary] RATCHET FAIL: 775 > 774
   what became of a red: the event of the stored history that names its PR after the red, or before it in the same tick (landed, culprit-found); a landing at the head of the red is what false red counts
-the stored history holds the last 200 events; older ones: npm run queue -- history --archive --since <YYYY-MM-DD> --base release/v3.8.56
+the stored history holds the last 200 events; older ones: npm run queue -- history --archive --since <YYYY-MM-DD> --base release/v1.0.0
 ```
 
 - `started` counts every pushed run, the repeat too. `abandoned` counts a run dropped before its
@@ -2848,7 +2848,7 @@ differ.
 | `inFlightSnapshot`            | `full` or `batch`                                                     | `full`; shipped `batch`                                                    | What a tick reads while a candidate is in flight. `full` reads every labeled PR. `batch` reads only the PRs of the candidate (and those of a red batch whose suspects it names): their removed label, closed PR or new head is handled as with `full`. The other PRs wait for the next tick that composes: their eligibility comments and label removals, the dashboard's queue table (kept from the last full read) and the approver-wait notice. With `parallel.stacked` above 1 it reads the chain's PRs too, and every labeled PR on a tick that promotes a link while the chain can take one more link (and, with `parallel.stackReadMinutes`, on a periodic full read). |
 | `localConflictCheck`          | boolean                                                               | `false`; shipped `true`                                                    | `true`: a conflict GitHub reports (`mergeable` false or `dirty`) no longer drops a PR of a composed candidate, and on a PR out of flight it is confirmed with `git merge-tree` of the base tip and the head before the comment and the label removal (see [Eligibility](#eligibility)). Needs `landing.mode` `merge-ff`: `squash-api` lands through GitHub's own merge, which refuses such a PR.                                                                                                                                                                                                                                                                              |
 | `protectedApprovalLabel`      | label name, different from `label`                                    | none; shipped `protected-approved`                                         | Second label a PR that touches `protectedPaths` needs. Also repeated in the job filters.                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                      |
-| `approvers`                   | list of logins, at least one                                          | none; shipped `["diegosouzapw"]`                                           | Whose queue, protected-approval and lane labels count; also who may dispatch a `bless`.                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                       |
+| `approvers`                   | list of logins, at least one                                          | none; shipped `["kumarsumit68439-code"]`                                           | Whose queue, protected-approval and lane labels count; also who may dispatch a `bless`.                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                       |
 | `appSlug`                     | App slug                                                              | none; shipped `omni-queue`                                                 | The App whose bot (`<appSlug>[bot]`) must have created the approval statuses.                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                 |
 | `bases`                       | anchored RegExp source                                                | none; shipped `^release/v\d+\.\d+\.\d+$`                                   | Which base branches the queue manages.                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                        |
 | `blockLabels`                 | list of label names                                                   | none; shipped `hold`, `hold-vps`, `do-not-merge`, `wip`                    | A PR with one of them is not eligible (`blocked-label`).                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                      |
@@ -3696,7 +3696,7 @@ a pull request (a base moved). Both jobs run only for pull requests whose base s
 request. A label on, or a push
 to, a pull request that is not queued starts nothing.
 
-The 5-minute `schedule` trigger only acts on `cheaper-inference/NexusAI`: both jobs skip a
+The 5-minute `schedule` trigger only acts on `kumarsumit68439-code/nexus-ai`: both jobs skip a
 scheduled run in any other repository (a fork, or the sandbox used for the rehearsal). There,
 ticks come from the pull request events above, from a candidate's CI finishing (`workflow_run`),
 and from a manual "Run workflow". GitHub may also take a long time to start a cron in a new
@@ -3726,7 +3726,7 @@ created through the REST API by a repository admin (Team plan):
 
 ```bash
 gh api -X POST -H "X-GitHub-Api-Version: 2026-03-10" \
-  repos/cheaper-inference/NexusAI/actions/policies --input policy.json
+  repos/kumarsumit68439-code/nexus-ai/actions/policies --input policy.json
 ```
 
 ```json
@@ -3820,7 +3820,7 @@ action.
    ```text
    Environment omni-queue
      Deployment branches: "Selected branches and tags", ONE rule: the default branch,
-                          by its exact name (for example release/v3.8.55), never a pattern
+                          by its exact name (for example release/v1.0.0), never a pattern
      Required reviewers:  none
      Secrets:             OMNI_QUEUE_APP_CLIENT_ID     the Client ID from step 5
                           OMNI_QUEUE_APP_PRIVATE_KEY   the full contents of the .pem from step 6
@@ -3931,7 +3931,7 @@ this order:
    approval statuses no PR becomes eligible;
 5. apply the ruleset of the queue's own refs (see [Ruleset](#ruleset)); on the production
    repository:
-   `OMNI_QUEUE_ALLOW_PRODUCTION_RULESET=1 node scripts/merge-queue/apply-ruleset.mjs --kind queue-refs --repo cheaper-inference/NexusAI --app-id <app-id>`.
+   `OMNI_QUEUE_ALLOW_PRODUCTION_RULESET=1 node scripts/merge-queue/apply-ruleset.mjs --kind queue-refs --repo kumarsumit68439-code/nexus-ai --app-id <app-id>`.
    This is needed in shadow mode too. Every tick loads the state document of `omni-queue-state` as
    it is (a pause, a batch in flight, stored withdrawals) and follows the candidate ref that
    document names (see [Before the land status is written](#before-the-land-status-is-written)).
@@ -4023,11 +4023,11 @@ it alone, printing a readable diff:
 
 ```bash
 # preview: prints the diff and the REST body, writes nothing
-node scripts/merge-queue/apply-ruleset.mjs --base release/v3.8.55 --dry-run \
+node scripts/merge-queue/apply-ruleset.mjs --base release/v1.0.0 --dry-run \
   --repo <owner>/<rehearsal-repo> --app-id <app-id>
 
 # apply the door of one release branch on the rehearsal repository
-node scripts/merge-queue/apply-ruleset.mjs --base release/v3.8.55 \
+node scripts/merge-queue/apply-ruleset.mjs --base release/v1.0.0 \
   --repo <owner>/<rehearsal-repo> --app-id <app-id>
 
 # apply the ruleset of the queue's own refs (no --base)
@@ -4046,8 +4046,8 @@ node scripts/merge-queue/apply-ruleset.mjs --kind queue-refs \
   (`landing.statusContext`, `landing.actor`).
 - The token comes from `GITHUB_TOKEN`, else from `gh auth token`; it needs administration access
   to the repository.
-- **Production lock**: a real apply of either kind on `cheaper-inference/NexusAI` (or its old
-  name `diegosouzapw/NexusAI`) is refused unless `OMNI_QUEUE_ALLOW_PRODUCTION_RULESET` is `1`.
+- **Production lock**: a real apply of either kind on `kumarsumit68439-code/nexus-ai` (or its old
+  name `kumarsumit68439-code/NexusAI`) is refused unless `OMNI_QUEUE_ALLOW_PRODUCTION_RULESET` is `1`.
   The `--repo` string is checked before any API call; before any write the repository is also
   resolved through the API (`GET /repos/{repo}`, which follows renames and transfers) and the
   check repeats on the returned full name. `--dry-run` is always allowed.
@@ -4179,7 +4179,7 @@ the commit.
 through a batch. It writes the land status on one commit of your choosing.
 
 ```bash
-npm run queue -- bless release/v3.8.55 --sha <40-hex sha> --reason "sync-back of main"
+npm run queue -- bless release/v1.0.0 --sha <40-hex sha> --reason "sync-back of main"
 ```
 
 The CLI takes the base as a positional argument. It dispatches the `omni-queue` workflow with
@@ -4952,8 +4952,8 @@ began "Workflows are being blocked due to a scheduled brownout of the default
 
 ## Cut-over and rollback
 
-> **2026-11-25, `release/v3.8.55`.** With the owner's approval at each step, the cut-over applied
-> "omni-queue release protection: release/v3.8.55" (28108528, step 6) at 20:59Z, deleted "Require
+> **2026-11-25, `release/v1.0.0`.** With the owner's approval at each step, the cut-over applied
+> "omni-queue release protection: release/v1.0.0" (28108528, step 6) at 20:59Z, deleted "Require
 > PR on default branch" (21899981, step 7) at 21:00Z, and merged `mode: "live"` (#20902, step 9) at
 > 21:17Z, with `voice: "owner"` and `signing: "ssh"` from #21205. The first live landing was
 > #21033 at 22:51Z, with a Verified merge commit. The new dashboard is #21239. The owner evaluated step 10
@@ -4982,7 +4982,7 @@ shadow mode on the real repository. In order:
    [Before OMNI_QUEUE_ENABLED is set](#before-omni_queue_enabled-is-set)); if it was not, stop and
    apply it first.
 6. Apply the door to every active release branch:
-   `OMNI_QUEUE_ALLOW_PRODUCTION_RULESET=1 node scripts/merge-queue/apply-ruleset.mjs --base <branch> --repo cheaper-inference/NexusAI --app-id <app-id>`.
+   `OMNI_QUEUE_ALLOW_PRODUCTION_RULESET=1 node scripts/merge-queue/apply-ruleset.mjs --base <branch> --repo kumarsumit68439-code/nexus-ai --app-id <app-id>`.
    While "Require PR on default branch" still exists, the script exits `1` on the base that is the
    default branch (the rule matches `~DEFAULT_BRANCH`) and names it as a rule that would reject the
    landing push. From this step on nothing reaches a release branch without the land status, Mergify

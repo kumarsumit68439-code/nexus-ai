@@ -8,13 +8,13 @@
 
 |                        |                                                                                                                              |
 | ---------------------- | ---------------------------------------------------------------------------------------------------------------------------- |
-| **نصب (VS Code)**      | [بازار → `diegosouzapw.omnicopilot`](https://marketplace.visualstudio.com/items?itemName=diegosouzapw.omnicopilot)           |
-| **نصب (باز کردن VSX)** | [باز کردن VSX](https://open-vsx.org/extension/diegosouzapw/omnicopilot) — به ارائه دهنده مدل زبان سازگار و چت APIs نیاز دارد |
+| **نصب (VS Code)**      | [بازار → `kumarsumit68439-code.omnicopilot`](https://marketplace.visualstudio.com/items?itemName=kumarsumit68439-code.omnicopilot)           |
+| **نصب (باز کردن VSX)** | [باز کردن VSX](https://open-vsx.org/extension/kumarsumit68439-code/omnicopilot) — به ارائه دهنده مدل زبان سازگار و چت APIs نیاز دارد |
 | **منبع / مسائل**       | [github.com/cheaper-inference/OmniCopilot](https://github.com/cheaper-inference/OmniCopilot) (MIT)                           |
 | **نیاز دارد**          | کد VS 1.104 + (1.122 + برای استفاده از آن بدون ورود به سیستم GitHub یا طرح Copilot )                                         |
 | **نسخه فعلی**          | OmniCopilot نسخه 1.5.5 در هر دو فروشگاه (منتشر شده در 13-12-2026)                                                            |
 
-ذخیره عکس فوری روشن است** 02-12-2026 (13:25 UTC)** ، نسخه فعلی:** 54,469 نصب در Marketplace** و** 23,856 بارگیری VSX را باز کنید** . اینها معیارهای مختلف فروشگاه هستند، نه تعداد کاربر ترکیبی. منابع: [Marketplace](https://marketplace.visualstudio.com/items?itemName=diegosouzapw.omnicopilot) و [Open VSX API](https://open-vsx.org/api/diegosouzapw/omnicopilot/latest).
+ذخیره عکس فوری روشن است** 02-12-2026 (13:25 UTC)** ، نسخه فعلی:** 54,469 نصب در Marketplace** و** 23,856 بارگیری VSX را باز کنید** . اینها معیارهای مختلف فروشگاه هستند، نه تعداد کاربر ترکیبی. منابع: [Marketplace](https://marketplace.visualstudio.com/items?itemName=kumarsumit68439-code.omnicopilot) و [Open VSX API](https://open-vsx.org/api/kumarsumit68439-code/omnicopilot/latest).
 
 در دسترس بودن VSX باز به خودی خود با هر ویرایشگری که از آن رجیستری استفاده می کند سازگاری ندارد. چت ویرایشگر و پشتیبانی از مدل زبان API را بررسی کنید.
 
@@ -90,7 +90,7 @@ npm start
 | `npm install -g nexusai` | بسته منتشر شده در عوض یک بسته نرم افزاری از پیش ساخته شده ساخت — از منبع ارسال می کند                                         |
 | تصویر Docker               | `docker build --build-arg DASHBOARD_ALLOW_EMBED=vscode -t nexusai:embed .` — تصویر از پیش ساخته شده در Docker Hub فعال نیست |
 
-بدون ساختن دارای قابلیت جاسازی، صفحه از قاببندی امتناع میکند، افزونه تشخیص میدهد که از سرصفحههای پاسخ و به مرورگر خارجی — برمیگردد، هیچ چیز خراب نمیشود و یک بار این را میگوید. رجوع به [`ENVIRONMENT.md`](../reference/ENVIRONMENT.md) و صدور [#10273](https://github.com/cheaper-inference/NexusAI/issues/10273) شود.
+بدون ساختن دارای قابلیت جاسازی، صفحه از قاببندی امتناع میکند، افزونه تشخیص میدهد که از سرصفحههای پاسخ و به مرورگر خارجی — برمیگردد، هیچ چیز خراب نمیشود و یک بار این را میگوید. رجوع به [`ENVIRONMENT.md`](../reference/ENVIRONMENT.md) و صدور [#10273](https://github.com/kumarsumit68439-code/nexus-ai/issues/10273) شود.
 
 ---
 

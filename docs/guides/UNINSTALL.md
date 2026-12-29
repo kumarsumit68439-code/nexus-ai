@@ -113,7 +113,7 @@ stopped gateway, the request fails with a connection error.
 
 > [Revert client configuration](#revert-client-configuration) first, while NexusAI is still running.
 
-A global npm install has the `nexusai uninstall` command (v3.8.56+). It deletes the
+A global npm install has the `nexusai uninstall` command (v1.0.0+). It deletes the
 `nexusai` PM2 process, if there is one, and removes the global npm package. From a source
 checkout, the same uninstaller runs as `npm run uninstall` and `npm run uninstall:full`.
 `npm run uninstall` skips the global package, so remove one with `npm uninstall -g nexusai`.
@@ -190,9 +190,9 @@ docker rm nexusai
 docker volume rm nexusai-data
 
 # (Optional) Remove the image
-docker rmi cheaperinference/nexusai:latest
+docker rmi kumarsumit68439-code/nexusai:latest
 # Older installs pulled the legacy name:
-docker rmi diegosouzapw/nexusai:latest
+docker rmi kumarsumit68439-code/nexusai:latest
 ```
 
 ### Docker Compose

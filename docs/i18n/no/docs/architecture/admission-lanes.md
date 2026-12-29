@@ -124,7 +124,7 @@ for en annen») håndheves ubetinget av system 1 og av system 2 når eksplisitt 
 
 ## 4. En-prosess lang `/v1/responses` (sunn takhøyde)
 
-[#10437](https://github.com/cheaper-inference/NexusAI/pull/10437) la til `tryAcquireHealthyHeadroom` slik at en andre strukturelt tung forespørsel innrømmes når heapen er under `NEXUSAI_CHAT_ADMISSION_HEAP_SHED_RATIO`. BYTE banen brukt av `admitChatRequest` (bodies ≥ `NEXUSAI_CHAT_LARGE_BODY_BYTES`, standard 256 KiB, inkludert `POST /v1/responses`) bruker** samme** flykte.
+[#10437](https://github.com/kumarsumit68439-code/nexus-ai/pull/10437) la til `tryAcquireHealthyHeadroom` slik at en andre strukturelt tung forespørsel innrømmes når heapen er under `NEXUSAI_CHAT_ADMISSION_HEAP_SHED_RATIO`. BYTE banen brukt av `admitChatRequest` (bodies ≥ `NEXUSAI_CHAT_LARGE_BODY_BYTES`, standard 256 KiB, inkludert `POST /v1/responses`) bruker** samme** flykte.
 
 Dette er den støttede** én prosess** oppskrift for mer enn to samtidige lange SSE `/v1/responses`: Øk primær + sunn-headroom bare så langt som haugen og prosessomfattende inflight-byte-budsjett (`NEXUSAI_CHAT_MAX_INFLIGHT_BYTES` / #10110) tillater. Titalls lange SSE klienter (40–50) er det minnebudsjettspørsmålet, ikke en hard "maks 2" produktgrense. En presset haug faller fortsatt med `503` som kan prøves på nytt, slik at #7849 ikke kommer tilbake.
 

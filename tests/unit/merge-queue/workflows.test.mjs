@@ -344,7 +344,7 @@ function pushContext(ref, { eventName = "push", vars = anyVar("true") } = {}) {
       head_ref: "",
       base_ref: "",
       sha: CANDIDATE_SHA,
-      repository: "cheaper-inference/NexusAI",
+      repository: "kumarsumit68439-code/nexus-ai",
       repository_owner: "cheaper-inference",
       run_id: "42",
       run_attempt: "1",
@@ -357,7 +357,7 @@ function pushContext(ref, { eventName = "push", vars = anyVar("true") } = {}) {
         after: CANDIDATE_SHA,
         repository: {
           id: 1157102282,
-          full_name: "cheaper-inference/NexusAI",
+          full_name: "kumarsumit68439-code/nexus-ai",
           default_branch: "release/v3.8.54",
         },
       },
@@ -674,7 +674,7 @@ function queueContext(
   return {
     github: {
       event_name: eventName,
-      repository: "cheaper-inference/NexusAI",
+      repository: "kumarsumit68439-code/nexus-ai",
       ref: "refs/heads/release/v3.8.54",
       event,
     },
@@ -1338,7 +1338,7 @@ const watchdog = load(watchdogText);
 
 function watchdogContext(
   eventName,
-  { repository = "cheaper-inference/NexusAI", enabled = "true" } = {}
+  { repository = "kumarsumit68439-code/nexus-ai", enabled = "true" } = {}
 ) {
   return {
     github: {

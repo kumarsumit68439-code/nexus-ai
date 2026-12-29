@@ -17,7 +17,7 @@ Kataloog sisaldab** 45 Agendioskused** (23 REST API + 21 CLI + 1 konfiguratsioon
 - A** kanooniline ID** (`omni-auth`, `cli-serve` jne)
 - A**SKILL.md** `skills/{id}/SKILL.md` faili koos YAML frontmatter (`name`, `description`) + rich markdown body
 - **REST lõpp-punktid** (API oskused) või**CLI alamkäsud** (CLI oskused), mis on tuletatud OpenAPI spec ja CLI registrist
-- A**GitHub toores URL** reaalajas toomiseks: `https://raw.githubusercontent.com/cheaper-inference/NexusAI/refs/heads/main/skills/{id}/SKILL.md`
+- A**GitHub toores URL** reaalajas toomiseks: `https://raw.githubusercontent.com/kumarsumit68439-code/nexus-ai/refs/heads/main/skills/{id}/SKILL.md`
 
 ---
 
@@ -243,7 +243,7 @@ table = resp.json()["result"]["artifacts"][0]["content"]
 ### 4. Otsene GitHub töötlemata toomine (serverit pole vaja)
 
 ```bash
-BASE="https://raw.githubusercontent.com/cheaper-inference/NexusAI/refs/heads/main/skills"
+BASE="https://raw.githubusercontent.com/kumarsumit68439-code/nexus-ai/refs/heads/main/skills"
 curl "${BASE}/omni-providers/SKILL.md"
 ```
 

@@ -4,7 +4,7 @@
 
 ---
 
-**ਸਥਿਤੀ:** ਪ੍ਰਸਤਾਵ (@diegosouzapw ਸਮੀਖਿਆ ਦੀ ਉਡੀਕ ਵਿੱਚ)** ਮਿਤੀ:** 2026-06-20** ਹਵਾਲੇ:** [#3932](https://github.com/cheaper-inference/NexusAI/issues/3932), PR #4381
+**ਸਥਿਤੀ:** ਪ੍ਰਸਤਾਵ (@kumarsumit68439-code ਸਮੀਖਿਆ ਦੀ ਉਡੀਕ ਵਿੱਚ)** ਮਿਤੀ:** 2026-06-20** ਹਵਾਲੇ:** [#3932](https://github.com/kumarsumit68439-code/nexus-ai/issues/3932), PR #4381
 
 ## ਸੰਖੇਪ
 

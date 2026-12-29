@@ -4,7 +4,7 @@
 
 ---
 
-**Status:** ehdotus (odotetaan @diegosouzapw-arvostelua)** Päivämäärä:** 20.6.2026** Viitteet:** [#3932](https://github.com/cheaper-inference/NexusAI/issues/3932), PR #4381
+**Status:** ehdotus (odotetaan @kumarsumit68439-code-arvostelua)** Päivämäärä:** 20.6.2026** Viitteet:** [#3932](https://github.com/kumarsumit68439-code/nexus-ai/issues/3932), PR #4381
 
 ## Tiivistelmä
 

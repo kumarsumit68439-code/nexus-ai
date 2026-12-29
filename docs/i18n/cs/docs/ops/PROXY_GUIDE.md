@@ -276,7 +276,7 @@ To se stane jednou při prvním spuštění po upgradu. Pro opětovné spuštěn
 
 ## 1proxy Free Proxy Marketplace
 
-> 🆕** Přispěl [@oyi77](https://github.com/oyi77)** — PR [#1847](https://github.com/cheaper-inference/NexusAI/pull/1847) (vydání [#1788](https://github.com/cheaper-inference/NexusAI/issues/1788) )
+> 🆕** Přispěl [@oyi77](https://github.com/oyi77)** — PR [#1847](https://github.com/kumarsumit68439-code/nexus-ai/pull/1847) (vydání [#1788](https://github.com/kumarsumit68439-code/nexus-ai/issues/1788) )
 
 NexusAI se integruje s** [1 proxy](https://1proxy-api.aitradepulse.com)** komunitní platforma, ke které má být přístup** stovky bezplatných, ověřených proxy** z celého světa. To je ideální pro uživatele, kteří nemají vlastní infrastrukturu proxy.
 

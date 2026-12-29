@@ -244,7 +244,7 @@ Obe obliki pišeta en 5dive** avtorski profil** in vsak sedež `claude` vezan na
 
 Ključ API se izroči 5dive on** stdin** (`--api-key=-`), zato se nikoli ne prikaže v izhodu `ps`.
 
-Usmerjanje profila na NexusAI** kombinacija** namesto enega samega modela je tisto, kar ponudniku voznega parka omogoči preklop v primeru napake: ko se je primarna končna točka močno spustila sredi obrata v teku, zabeleženem na [#11578](https://github.com/cheaper-inference/NexusAI/issues/11578), je agent dokončal svoje preostale korake v nadomestnem načinu in nikoli ni odkril izpada.
+Usmerjanje profila na NexusAI** kombinacija** namesto enega samega modela je tisto, kar ponudniku voznega parka omogoči preklop v primeru napake: ko se je primarna končna točka močno spustila sredi obrata v teku, zabeleženem na [#11578](https://github.com/kumarsumit68439-code/nexus-ai/issues/11578), je agent dokončal svoje preostale korake v nadomestnem načinu in nikoli ni odkril izpada.
 
 ---
 

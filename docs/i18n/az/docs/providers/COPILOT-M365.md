@@ -168,8 +168,8 @@ Yapışdırılmış etimadnaməsi üçün Test Bağlantısı etimadnamənin form
 
 ## İstinadlar
 
-- Məsələ: [#12779](https://github.com/cheaper-inference/NexusAI/issues/12779)
-- Müzakirə: [#12756](https://github.com/cheaper-inference/NexusAI/discussions/12756)
+- Məsələ: [#12779](https://github.com/kumarsumit68439-code/nexus-ai/issues/12779)
+- Müzakirə: [#12756](https://github.com/kumarsumit68439-code/nexus-ai/discussions/12756)
 - Mənbə: `src/shared/constants/providers/web-cookie.ts` (provayder tərifi)
 - HAR idxalı: `src/shared/utils/m365HarImport.ts`
 - Etibarnamə sahələri: `src/shared/providers/webSessionCredentials.ts`

@@ -1,13 +1,13 @@
 import { z } from "zod";
 
 export const NEWS_JSON_URL =
-  "https://raw.githubusercontent.com/cheaper-inference/NexusAI/main/news.json";
+  "https://raw.githubusercontent.com/kumarsumit68439-code/nexus-ai/main/news.json";
 export const NEWS_V3_JSON_URL =
-  "https://raw.githubusercontent.com/cheaper-inference/NexusAI/main/public/announcements/v3.json";
+  "https://raw.githubusercontent.com/kumarsumit68439-code/nexus-ai/main/public/announcements/v3.json";
 export const CHANGELOG_RAW_URL =
-  "https://raw.githubusercontent.com/cheaper-inference/NexusAI/main/CHANGELOG.md";
+  "https://raw.githubusercontent.com/kumarsumit68439-code/nexus-ai/main/CHANGELOG.md";
 export const CHANGELOG_GITHUB_URL =
-  "https://github.com/cheaper-inference/NexusAI/blob/main/CHANGELOG.md";
+  "https://github.com/kumarsumit68439-code/nexus-ai/blob/main/CHANGELOG.md";
 export const NEWS_DISMISS_STORAGE_NAME = "nexusai-news-dismissed-v2";
 export const NEWS_DISMISS_EVENT = "nexusai:news-dismissed";
 

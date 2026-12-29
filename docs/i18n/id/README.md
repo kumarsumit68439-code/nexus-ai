@@ -10,7 +10,7 @@
 
 # NexusAI — Gateway AI Gratis
 
-**Dibuat oleh [Diego Souza](https://github.com/diegosouzapw)**
+**Dibuat oleh [Sumit Jilowa](https://github.com/kumarsumit68439-code)**
 
 <img src="../../diagrams/readme-hero.svg" width="100%" alt="NexusAI — Jangan pernah berhenti menulis kode. Setiap alat AI → 541 penyedia — 140+ dengan penawaran gratis — melalui satu endpoint. Claude Code, Codex, Cursor, Cline, Copilot & Antigravity ke Claude / GPT / Gemini GRATIS dengan fallback otomatis. Kompresi bertingkat RTK + Caveman menghemat 15–95% token (rata-rata ~89%) — jangan pernah mencapai batas. 541 penyedia AI · 140+ dengan penawaran gratis · 22 strategi routing · $0 untuk memulai. ~11,8B token gratis per bulan dengan menjumlahkan setiap baris katalog, termasuk penawaran yang telah berakhir"/>
 
@@ -31,19 +31,19 @@ NexusAI menempatkan tier gratis dari lusinan penyedia AI di balik satu API `/v1`
 
 [![versi npm](https://img.shields.io/npm/v/nexusai?logo=npm&color=e5ac82&labelColor=20211c)](https://www.npmjs.com/package/nexusai)
 [![unduhan npm per bulan](https://img.shields.io/npm/dm/nexusai?label=npm%2Fmonth&logo=npm&color=e5ac82&labelColor=20211c)](https://www.npmjs.com/package/nexusai)
-[![Docker Hub](https://img.shields.io/docker/v/cheaperinference/nexusai?label=Docker%20Hub&logo=docker&color=e5ac82&labelColor=20211c)](https://hub.docker.com/r/cheaperinference/nexusai)
-[![Unduhan Docker](https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2Fcheaper-inference%2FNexusAI%2FHEAD%2Fdocs%2Fbadges%2Fdocker-pulls.json&color=e5ac82&labelColor=20211c)](https://hub.docker.com/r/cheaperinference/nexusai)
-[![Rilis terbaru](https://img.shields.io/github/v/release/cheaper-inference/NexusAI?label=latest%20release&logo=github&color=e5ac82&labelColor=20211c)](https://github.com/cheaper-inference/NexusAI/releases/latest)
-[![Unduhan aset rilis](https://img.shields.io/github/downloads/cheaper-inference/NexusAI/total?style=flat&label=release%20asset%20downloads&logo=github&color=e5ac82&labelColor=20211c)](https://github.com/cheaper-inference/NexusAI/releases)
-[![Bintang](https://img.shields.io/github/stars/cheaper-inference/NexusAI?style=flat&logo=github&logoColor=white&label=Stars&color=e5ac82&labelColor=20211c)](https://github.com/cheaper-inference/NexusAI)
+[![Docker Hub](https://img.shields.io/docker/v/kumarsumit68439-code/nexusai?label=Docker%20Hub&logo=docker&color=e5ac82&labelColor=20211c)](https://hub.docker.com/r/kumarsumit68439-code/nexusai)
+[![Unduhan Docker](https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2Fcheaper-inference%2FNexusAI%2FHEAD%2Fdocs%2Fbadges%2Fdocker-pulls.json&color=e5ac82&labelColor=20211c)](https://hub.docker.com/r/kumarsumit68439-code/nexusai)
+[![Rilis terbaru](https://img.shields.io/github/v/release/kumarsumit68439-code/nexus-ai?label=latest%20release&logo=github&color=e5ac82&labelColor=20211c)](https://github.com/kumarsumit68439-code/nexus-ai/releases/latest)
+[![Unduhan aset rilis](https://img.shields.io/github/downloads/kumarsumit68439-code/nexus-ai/total?style=flat&label=release%20asset%20downloads&logo=github&color=e5ac82&labelColor=20211c)](https://github.com/kumarsumit68439-code/nexus-ai/releases)
+[![Bintang](https://img.shields.io/github/stars/kumarsumit68439-code/nexus-ai?style=flat&logo=github&logoColor=white&label=Stars&color=e5ac82&labelColor=20211c)](https://github.com/kumarsumit68439-code/nexus-ai)
 [![Lisensi: MIT](https://img.shields.io/badge/License-MIT-yellow.svg?style=flat-square&color=e5ac82&labelColor=20211c)](../../../LICENSE)
 
 <p align="center">
   <a href="https://www.npmjs.com/package/nexusai"><img src="../../assets/badges/npm.svg" height="48" alt="Instal NexusAI dengan npm"/></a>
-  <a href="https://hub.docker.com/r/cheaperinference/nexusai"><img src="../../assets/badges/docker.svg" height="48" alt="Jalankan NexusAI dengan Docker"/></a>
-  <a href="https://github.com/cheaper-inference/NexusAI/releases/latest"><img src="../../assets/badges/macos.svg" height="48" alt="Unduh NexusAI untuk macOS"/></a>
-  <a href="https://github.com/cheaper-inference/NexusAI/releases/latest"><img src="../../assets/badges/windows.svg" height="48" alt="Unduh NexusAI untuk Windows"/></a>
-  <a href="https://github.com/cheaper-inference/NexusAI/releases/latest"><img src="../../assets/badges/linux.svg" height="48" alt="Unduh NexusAI untuk Linux"/></a>
+  <a href="https://hub.docker.com/r/kumarsumit68439-code/nexusai"><img src="../../assets/badges/docker.svg" height="48" alt="Jalankan NexusAI dengan Docker"/></a>
+  <a href="https://github.com/kumarsumit68439-code/nexus-ai/releases/latest"><img src="../../assets/badges/macos.svg" height="48" alt="Unduh NexusAI untuk macOS"/></a>
+  <a href="https://github.com/kumarsumit68439-code/nexus-ai/releases/latest"><img src="../../assets/badges/windows.svg" height="48" alt="Unduh NexusAI untuk Windows"/></a>
+  <a href="https://github.com/kumarsumit68439-code/nexus-ai/releases/latest"><img src="../../assets/badges/linux.svg" height="48" alt="Unduh NexusAI untuk Linux"/></a>
 </p>
 
 <br/>
@@ -151,8 +151,8 @@ NexusAI menempatkan tier gratis dari lusinan penyedia AI di balik satu API `/v1`
 
 **👋 Ikuti maintainer — dapatkan informasi tentang provider baru, rilis & tips lebih awal:**
 
-[![Ikuti Diego di LinkedIn](https://img.shields.io/badge/Follow_Diego_on-LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white&color=e5ac82&labelColor=20211c)](https://www.linkedin.com/in/diegosouzapw/)
-[![Ikuti @diegosouzapw di GitHub](https://img.shields.io/github/followers/diegosouzapw?style=for-the-badge&logo=github&logoColor=white&label=Follow%20on%20GitHub&color=e5ac82&labelColor=20211c)](https://github.com/diegosouzapw)
+[![Ikuti Diego di LinkedIn](https://img.shields.io/badge/Follow_Diego_on-LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white&color=e5ac82&labelColor=20211c)](https://www.linkedin.com/in/kumarsumit68439-code/)
+[![Ikuti @kumarsumit68439-code di GitHub](https://img.shields.io/github/followers/kumarsumit68439-code?style=for-the-badge&logo=github&logoColor=white&label=Follow%20on%20GitHub&color=e5ac82&labelColor=20211c)](https://github.com/kumarsumit68439-code)
 
 [![Discord](https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white&color=e5ac82&labelColor=20211c)](https://discord.gg/U47eFqAXCn)
 [![Telegram](https://img.shields.io/badge/Telegram-26A5E4?style=for-the-badge&logo=telegram&logoColor=white&color=e5ac82&labelColor=20211c)](https://t.me/nexusaiOficial)
@@ -162,10 +162,10 @@ NexusAI menempatkan tier gratis dari lusinan penyedia AI di balik satu API `/v1`
 
 **Pertanyaan, tips provider, roadmap & dukungan → [Discord](https://discord.gg/U47eFqAXCn) · [Telegram](https://t.me/nexusaiOficial) · WhatsApp [🌍 Global](https://chat.whatsapp.com/FvuCbrpZmQ6I85n2vW5QIC?s=cl&p=a&mlu=4) / [🇧🇷 Brasil](https://chat.whatsapp.com/KWgatljAjmbELQory59Oti?s=cl&p=a&mlu=4) / [📢 Kanal Resmi](https://whatsapp.com/channel/0029VbDwC7A3wtb5PN6a5t2R) / [Portal](https://portal.sthub.com.br/communities/groups/st-hub/channels/Nexusai-World-8kRjmK)**
 
-[![Bintang](https://img.shields.io/github/stars/cheaper-inference/NexusAI?style=flat&logo=github&logoColor=white&label=Stars&color=e5ac82&labelColor=20211c)](https://github.com/cheaper-inference/NexusAI)
+[![Bintang](https://img.shields.io/github/stars/kumarsumit68439-code/nexus-ai?style=flat&logo=github&logoColor=white&label=Stars&color=e5ac82&labelColor=20211c)](https://github.com/kumarsumit68439-code/nexus-ai)
 <a href="https://trendshift.io/repositories/23589" target="_blank"><img src="https://trendshift.io/api/badge/repositories/23589" alt="cheaper-inference%2FNexusAI | Trendshift" style="width: 250px; height: 55px;" width="250" height="55"/></a>
-[![Peringkat Riwayat Bintang](https://api.star-history.com/badge?repo=cheaper-inference/NexusAI&theme=dark)](https://www.star-history.com/cheaper-inference/nexusai)
-[![olud.ai](https://olud.ai/badge.php?tool=diegosouzapw-nexusai)](https://olud.ai/project/diegosouzapw-nexusai.html)
+[![Peringkat Riwayat Bintang](https://api.star-history.com/badge?repo=kumarsumit68439-code/nexus-ai&theme=dark)](https://www.star-history.com/cheaper-inference/nexusai)
+[![olud.ai](https://olud.ai/badge.php?tool=kumarsumit68439-code-nexusai)](https://olud.ai/project/kumarsumit68439-code-nexusai.html)
 [![Peringkat GitHub](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fwww.nexusai.online%2Fdata%2Franking-badges.json&query=%24.values.globalRank&label=GitHub%20rank&logo=github&logoColor=white&color=e5ac82&labelColor=20211c)](https://www.nexusai.online/community/#ranking)
 [![Gateway LLM sumber terbuka](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fwww.nexusai.online%2Fdata%2Franking-badges.json&query=%24.values.nichePosition&label=Open-source%20LLM%20gateways&color=e5ac82&labelColor=20211c)](https://www.nexusai.online/community/#ranking)
 
@@ -179,7 +179,7 @@ NexusAI menempatkan tier gratis dari lusinan penyedia AI di balik satu API `/v1`
 
 ## Gateway Terus Berkembang
 
-<img src="../../diagrams/readme-lts-rail.svg" width="100%" alt="Jalur rilis NexusAI. Jendela persiapan: v3.8.50 hingga v3.8.53 (registry, dekomposisi, mode headless) dan v3.8.54 (infrastruktur rilis, rilis persiapan terakhir). Jendela validasi, perbaikan terlebih dahulu dengan peningkatan yang masih terus hadir: v3.8.55 pengujian karakterisasi dan batas, v3.8.56 canary dan baseline performa, v3.8.57 pemeriksaan keamanan dan kepatuhan, v3.8.58 dry run pemotongan 3.9.0, v3.8.59 pembekuan final dan GO/NO-GO. Kemudian v3.9.0 LTS: lini stable/v3, dengan v4 dibuka di develop. Tidak ada v3.8.60."/>
+<img src="../../diagrams/readme-lts-rail.svg" width="100%" alt="Jalur rilis NexusAI. Jendela persiapan: v3.8.50 hingga v3.8.53 (registry, dekomposisi, mode headless) dan v3.8.54 (infrastruktur rilis, rilis persiapan terakhir). Jendela validasi, perbaikan terlebih dahulu dengan peningkatan yang masih terus hadir: v1.0.0 pengujian karakterisasi dan batas, v1.0.0 canary dan baseline performa, v1.0.0 pemeriksaan keamanan dan kepatuhan, v3.8.58 dry run pemotongan 3.9.0, v3.8.59 pembekuan final dan GO/NO-GO. Kemudian v3.9.0 LTS: lini stable/v3, dengan v4 dibuka di develop. Tidak ada v3.8.60."/>
 
 <p align="center"><b><a href="../../../ROADMAP.md">Peta jalan</a></b> · <a href="../../ops/RELEASE_STRATEGY.md">Strategi rilis</a> · <a href="../../ops/LTS_GO_NO_GO.md">Daftar periksa GO/NO-GO LTS</a> · <a href="SECURITY.md#lts-support-window-v39x">Periode dukungan LTS</a></p>
 
@@ -386,7 +386,7 @@ Koneksi yang dilarang, kedaluwarsa, dan kehabisan kredit merupakan status termin
   </a>
 </p>
 
-> **Ingin bergabung sebagai Teman Open Source?** Inilah perusahaan-perusahaan yang mendukung open source dan membantu NexusAI terus berjalan — dan kami menyampaikan secara publik ke mana setiap token yang mereka berikan digunakan. Hubungi kami: [diegosouza.pw@outlook.com](mailto:diegosouza.pw@outlook.com)
+> **Ingin bergabung sebagai Teman Open Source?** Inilah perusahaan-perusahaan yang mendukung open source dan membantu NexusAI terus berjalan — dan kami menyampaikan secara publik ke mana setiap token yang mereka berikan digunakan. Hubungi kami: [sumitjilowa34@gmail.com](mailto:sumitjilowa34@gmail.com)
 
 <table>
   <tr>
@@ -408,16 +408,16 @@ Koneksi yang dilarang, kedaluwarsa, dan kehabisan kredit merupakan status termin
   </tr>
   <tr>
     <td align="center" width="150">
-      <a href="https://cheaperinference.com/?utm_source=nexusai">
+      <a href="https://kumarsumit68439-code.com/?utm_source=nexusai">
         <img src="../../../public/providers/cli-generic.svg" width="64" alt="Cheaper Inference"/>
       </a>
-      <br/><b>Cheaper Inference</b><br/><sub>cheaperinference.com</sub><br/><br/>
+      <br/><b>Cheaper Inference</b><br/><sub>kumarsumit68439-code.com</sub><br/><br/>
       <img src="https://img.shields.io/badge/Open_Source_Friend-31f889?style=flat-square&labelColor=04170d" alt="Teman Open Source"/>
     </td>
     <td>
       Terima kasih kepada <b>Cheaper Inference</b>, Teman Open Source NexusAI, karena telah mendukung proyek ini! Cheaper Inference adalah gateway yang mengurutkan berdasarkan biaya dan menjual kembali 42 model frontier — Claude, GPT-5.x, Gemini, Kimi K3, GLM, DeepSeek, Grok, dan MiniMax — melalui satu endpoint yang kompatibel dengan OpenAI, dengan merutekan setiap permintaan ke provider yang memenuhi syarat dan paling murah tanpa pernah mengenakan biaya di atas harga resmi pembuat model.
       <br/><br/>
-      <b>Dukungan kelas utama di NexusAI:</b> Chat Completions, endpoint native <code>/v1/responses</code>, visi, pemanggilan alat, dan 3 model gambar (<code>grok-imagine</code>, <code>nano-banana-pro</code>, <code>nano-banana-2</code>, yang dapat diakses sebagai <code>cheaperinference/&lt;model&gt;</code>). <a href="https://cheaperinference.com/?utm_source=nexusai"><b>Dapatkan API key →</b></a>
+      <b>Dukungan kelas utama di NexusAI:</b> Chat Completions, endpoint native <code>/v1/responses</code>, visi, pemanggilan alat, dan 3 model gambar (<code>grok-imagine</code>, <code>nano-banana-pro</code>, <code>nano-banana-2</code>, yang dapat diakses sebagai <code>kumarsumit68439-code/&lt;model&gt;</code>). <a href="https://kumarsumit68439-code.com/?utm_source=nexusai"><b>Dapatkan API key →</b></a>
     </td>
   </tr>
 </table>
@@ -464,11 +464,11 @@ NexusAI berlisensi MIT dan dikembangkan secara terbuka. Jika NexusAI menghemat w
 
 <table>
   <tr><th align="left">Metode</th><th align="left">Terbaik untuk</th><th align="left">Tautan</th></tr>
-  <tr><td nowrap><b>Beri bintang pada repo</b></td><td>Gratis, dan membantu visibilitas</td><td><a href="https://github.com/cheaper-inference/NexusAI">Beri bintang pada NexusAI</a></td></tr>
-  <tr><td nowrap><b>GitHub Sponsors</b></td><td>Sekali bayar atau bulanan. Tanpa biaya platform untuk sponsorship dari akun pribadi</td><td><a href="https://github.com/sponsors/diegosouzapw">github.com/sponsors/diegosouzapw</a></td></tr>
-  <tr><td nowrap><b>Ko-fi</b></td><td>Tip sekali bayar dengan cepat, tanpa perlu mendaftar bagi donatur</td><td><a href="https://ko-fi.com/diegosouzapw">ko-fi.com/diegosouzapw</a></td></tr>
-  <tr><td nowrap><b>Buy Me a Coffee</b></td><td>Gestur kecil dan informal</td><td><a href="https://www.buymeacoffee.com/diegosouzapw">buymeacoffee.com/diegosouzapw</a></td></tr>
-  <tr><td nowrap><b>Liberapay</b></td><td>Berkala, dikelola oleh organisasi nirlaba</td><td><a href="https://liberapay.com/diegosouzapw">liberapay.com/diegosouzapw</a></td></tr>
+  <tr><td nowrap><b>Beri bintang pada repo</b></td><td>Gratis, dan membantu visibilitas</td><td><a href="https://github.com/kumarsumit68439-code/nexus-ai">Beri bintang pada NexusAI</a></td></tr>
+  <tr><td nowrap><b>GitHub Sponsors</b></td><td>Sekali bayar atau bulanan. Tanpa biaya platform untuk sponsorship dari akun pribadi</td><td><a href="https://github.com/sponsors/kumarsumit68439-code">github.com/sponsors/kumarsumit68439-code</a></td></tr>
+  <tr><td nowrap><b>Ko-fi</b></td><td>Tip sekali bayar dengan cepat, tanpa perlu mendaftar bagi donatur</td><td><a href="https://ko-fi.com/kumarsumit68439-code">ko-fi.com/kumarsumit68439-code</a></td></tr>
+  <tr><td nowrap><b>Buy Me a Coffee</b></td><td>Gestur kecil dan informal</td><td><a href="https://www.buymeacoffee.com/kumarsumit68439-code">buymeacoffee.com/kumarsumit68439-code</a></td></tr>
+  <tr><td nowrap><b>Liberapay</b></td><td>Berkala, dikelola oleh organisasi nirlaba</td><td><a href="https://liberapay.com/kumarsumit68439-code">liberapay.com/kumarsumit68439-code</a></td></tr>
   <tr><td nowrap><b>Open Collective</b><br/><sub>perusahaan, faktur</sub></td><td>Segera dibuka: kolektif sedang menunggu persetujuan host fiskal dan belum menerima kontribusi</td><td><a href="https://opencollective.com/nexusai">opencollective.com/nexusai</a></td></tr>
   <tr><td nowrap><b>PIX</b> (Brasil)</td><td>Instan, tanpa biaya</td><td>Kunci dan QR di bawah</td></tr>
   <tr><td nowrap><b>Kripto</b></td><td>BTC, ETH, USDT-TRC20, USDC-Solana (Monero segera tersedia)</td><td>Alamat di bawah</td></tr>
@@ -506,7 +506,7 @@ Pix salin-tempel:
 > [!IMPORTANT]
 > Kirim setiap koin hanya melalui jaringan yang ditampilkan. Transfer melalui jaringan yang salah dapat menyebabkan dana hilang.
 
-Menemukan bug atau memiliki masukan? Buka [Diskusi](https://github.com/cheaper-inference/NexusAI/discussions).
+Menemukan bug atau memiliki masukan? Buka [Diskusi](https://github.com/kumarsumit68439-code/nexus-ai/discussions).
 
 <br/>
 
@@ -528,53 +528,53 @@ Angka-angka di atas berasal dari katalog yang disertakan dalam rilis ini. Radar 
 
 <a id="v3856"></a>
 
-### v3.8.56 (2026-12-24)
+### v1.0.0 (2026-12-24)
 
-Rilis terbaru. [Catatan rilis](https://github.com/cheaper-inference/NexusAI/releases/tag/v3.8.56).
+Rilis terbaru. [Catatan rilis](https://github.com/kumarsumit68439-code/nexus-ai/releases/tag/v1.0.0).
 
-- **Aturan anggaran.** Tetapkan batas pengeluaran per orang pada grup kunci API, dengan kumpulan bersama dan penggantian pribadi. Tidak ada yang berubah sampai Anda membuat aturan. [Aturan Anggaran](../../guides/BUDGET_RULES.md) · [PR #22334](https://github.com/cheaper-inference/NexusAI/pull/22334)
-- **Model Claude 5.6.** Claude Opus 5.6 dan Claude Sonnet 5.6 tersedia di Anthropic, Claude Code, Amazon Bedrock, dan Vertex AI. Model default tetap sama. [PR #23794](https://github.com/cheaper-inference/NexusAI/pull/23794)
-- **Penalaran persisten.** Aktifkan mode Persistent pada `/v1/responses` untuk koneksi Codex app-server dan kunci API OpenAI, sehingga satu permintaan dapat terus melakukan penalaran hingga 24 jam. Gunakan streaming dalam versi ini. [PR #23118](https://github.com/cheaper-inference/NexusAI/pull/23118)
-- **Oh My Pi.** Siapkan dan jalankan `omp` dari CLI, lalu pilih model untuk setiap perannya di dasbor. [Integrasi CLI](docs/guides/CLI-INTEGRATIONS.md) · [PR #12816](https://github.com/cheaper-inference/NexusAI/pull/12816)
-- **Pencarian dan OCR.** Gunakan DeepSeek Search dan Fetch APIs, atau kirim dokumen ke OCR.space, LlamaParse, Datalab, Unstructured, dan Nutrient. [Studio Alat Pencarian](docs/frameworks/SEARCH_TOOLS_STUDIO.md#deepseek-search-and-fetch) · [PR #22790](https://github.com/cheaper-inference/NexusAI/pull/22790)
-- **Ucapan dan model lokal.** Text-to-speech menambahkan Azure AI Speech, Vercel AI Gateway, dan Ollama lokal. Jan, KoboldCpp, GPT4All, SGLang, dan TabbyAPI bergabung sebagai runtime chat lokal. [PR #18786](https://github.com/cheaper-inference/NexusAI/pull/18786) · [PR #22465](https://github.com/cheaper-inference/NexusAI/pull/22465)
-- **Operasional.** Sebuah webhook menyebutkan akun yang gagal melakukan autentikasi. Saat server kekurangan sumber daya, permintaan latar belakang ditolak sebelum permintaan interaktif. [Webhooks](docs/frameworks/WEBHOOKS.md#connectionauth_failed) · [PR #22647](https://github.com/cheaper-inference/NexusAI/pull/22647)
+- **Aturan anggaran.** Tetapkan batas pengeluaran per orang pada grup kunci API, dengan kumpulan bersama dan penggantian pribadi. Tidak ada yang berubah sampai Anda membuat aturan. [Aturan Anggaran](../../guides/BUDGET_RULES.md) · [PR #22334](https://github.com/kumarsumit68439-code/nexus-ai/pull/22334)
+- **Model Claude 5.6.** Claude Opus 5.6 dan Claude Sonnet 5.6 tersedia di Anthropic, Claude Code, Amazon Bedrock, dan Vertex AI. Model default tetap sama. [PR #23794](https://github.com/kumarsumit68439-code/nexus-ai/pull/23794)
+- **Penalaran persisten.** Aktifkan mode Persistent pada `/v1/responses` untuk koneksi Codex app-server dan kunci API OpenAI, sehingga satu permintaan dapat terus melakukan penalaran hingga 24 jam. Gunakan streaming dalam versi ini. [PR #23118](https://github.com/kumarsumit68439-code/nexus-ai/pull/23118)
+- **Oh My Pi.** Siapkan dan jalankan `omp` dari CLI, lalu pilih model untuk setiap perannya di dasbor. [Integrasi CLI](docs/guides/CLI-INTEGRATIONS.md) · [PR #12816](https://github.com/kumarsumit68439-code/nexus-ai/pull/12816)
+- **Pencarian dan OCR.** Gunakan DeepSeek Search dan Fetch APIs, atau kirim dokumen ke OCR.space, LlamaParse, Datalab, Unstructured, dan Nutrient. [Studio Alat Pencarian](docs/frameworks/SEARCH_TOOLS_STUDIO.md#deepseek-search-and-fetch) · [PR #22790](https://github.com/kumarsumit68439-code/nexus-ai/pull/22790)
+- **Ucapan dan model lokal.** Text-to-speech menambahkan Azure AI Speech, Vercel AI Gateway, dan Ollama lokal. Jan, KoboldCpp, GPT4All, SGLang, dan TabbyAPI bergabung sebagai runtime chat lokal. [PR #18786](https://github.com/kumarsumit68439-code/nexus-ai/pull/18786) · [PR #22465](https://github.com/kumarsumit68439-code/nexus-ai/pull/22465)
+- **Operasional.** Sebuah webhook menyebutkan akun yang gagal melakukan autentikasi. Saat server kekurangan sumber daya, permintaan latar belakang ditolak sebelum permintaan interaktif. [Webhooks](docs/frameworks/WEBHOOKS.md#connectionauth_failed) · [PR #22647](https://github.com/kumarsumit68439-code/nexus-ai/pull/22647)
 
 <a id="v3855"></a>
 
-### v3.8.55 (2026-12-06)
+### v1.0.0 (2026-12-06)
 
-`nexusai launch` untuk alat coding, batas biaya dan token per kunci API, login dengan passkey opsional, halaman kuota opt-in untuk pemegang kunci, jadwal combo berbasis waktu, serta Radar yang tidak lagi memerlukan kunci pendukung. [Catatan rilis](https://github.com/cheaper-inference/NexusAI/releases/tag/v3.8.55).
+`nexusai launch` untuk alat coding, batas biaya dan token per kunci API, login dengan passkey opsional, halaman kuota opt-in untuk pemegang kunci, jadwal combo berbasis waktu, serta Radar yang tidak lagi memerlukan kunci pendukung. [Catatan rilis](https://github.com/kumarsumit68439-code/nexus-ai/releases/tag/v1.0.0).
 
 <a id="v3854"></a>
 
 ### v3.8.54 (2026-11-17)
 
-Preferensi akun untuk combo Auto, strategi `expiry-first` dan `jev`, combo berdasarkan endpoint, kebijakan kunci API yang dapat digunakan kembali, serta login dengan ChatGPT atau Microsoft 365 Copilot. [Catatan rilis](https://github.com/cheaper-inference/NexusAI/releases/tag/v3.8.54).
+Preferensi akun untuk combo Auto, strategi `expiry-first` dan `jev`, combo berdasarkan endpoint, kebijakan kunci API yang dapat digunakan kembali, serta login dengan ChatGPT atau Microsoft 365 Copilot. [Catatan rilis](https://github.com/kumarsumit68439-code/nexus-ai/releases/tag/v3.8.54).
 
 <a id="v3853"></a>
 
 ### v3.8.53 (2026-11-06)
 
-Dasbor yang didesain ulang, pusat biaya tim, Entra ID untuk akses API, masuk dasbor dengan autentikasi dua faktor, dan manifest Kubernetes. [Catatan rilis](https://github.com/cheaper-inference/NexusAI/releases/tag/v3.8.53).
+Dasbor yang didesain ulang, pusat biaya tim, Entra ID untuk akses API, masuk dasbor dengan autentikasi dua faktor, dan manifest Kubernetes. [Catatan rilis](https://github.com/kumarsumit68439-code/nexus-ai/releases/tag/v3.8.53).
 
 <a id="v3852"></a>
 
 ### v3.8.52 (2026-10-19)
 
-Mode tanpa antarmuka, filter penemuan model, penyematan model per kunci, router Nadir, dan sidecar kompresi LLMLingua. [Catatan rilis](https://github.com/cheaper-inference/NexusAI/releases/tag/v3.8.52).
+Mode tanpa antarmuka, filter penemuan model, penyematan model per kunci, router Nadir, dan sidecar kompresi LLMLingua. [Catatan rilis](https://github.com/kumarsumit68439-code/nexus-ai/releases/tag/v3.8.52).
 
 <a id="v3851"></a>
 
 ### v3.8.51 (2026-09-30)
 
-Perutean yang memprioritaskan langganan, strategi `quota-weighted`, dasbor orkestrasi, dukungan bahasa yang diperluas, dan plugin OpenCode v2. [Catatan rilis](https://github.com/cheaper-inference/NexusAI/releases/tag/v3.8.51).
+Perutean yang memprioritaskan langganan, strategi `quota-weighted`, dasbor orkestrasi, dukungan bahasa yang diperluas, dan plugin OpenCode v2. [Catatan rilis](https://github.com/kumarsumit68439-code/nexus-ai/releases/tag/v3.8.51).
 
 <a id="v3850"></a>
 
 ### v3.8.50 (2026-08-26)
 
-Modality Bridge, katalog Radar opt-in, delegasi armada OmniConductor, dan dukungan untuk menghubungkan aplikasi desktop ke server yang sedang berjalan. [Catatan rilis](https://github.com/cheaper-inference/NexusAI/releases/tag/v3.8.50).
+Modality Bridge, katalog Radar opt-in, delegasi armada OmniConductor, dan dukungan untuk menghubungkan aplikasi desktop ke server yang sedang berjalan. [Catatan rilis](https://github.com/kumarsumit68439-code/nexus-ai/releases/tag/v3.8.50).
 
 Lihat [CHANGELOG.md](CHANGELOG.md) untuk semua perubahan dan [ROADMAP.md](../../../ROADMAP.md) untuk pekerjaan yang direncanakan.
 
@@ -825,9 +825,9 @@ Batas dan kelayakan provider dapat berubah; periksa provider sebelum mengandalka
 
 <p align="center">
   <a href="https://www.npmjs.com/package/nexusai"><img src="https://img.shields.io/npm/dm/nexusai?logo=npm&label=npm%20downloads&color=e5ac82&labelColor=20211c" alt="unduhan npm per bulan"/></a>
-  <a href="https://hub.docker.com/r/cheaperinference/nexusai"><img src="https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2Fcheaper-inference%2FNexusAI%2FHEAD%2Fdocs%2Fbadges%2Fdocker-pulls.json&color=e5ac82&labelColor=20211c" alt="pull Docker gabungan dari diegosouzapw/nexusai dan cheaperinference/nexusai"/></a>
-  <a href="https://github.com/cheaper-inference/NexusAI/releases"><img src="https://img.shields.io/github/downloads/cheaper-inference/NexusAI/total?logo=github&label=release%20asset%20downloads&color=e5ac82&labelColor=20211c" alt="unduhan aset rilis GitHub"/></a>
-  <a href="https://open-vsx.org/extension/diegosouzapw/omnicopilot"><img src="https://img.shields.io/open-vsx/v/diegosouzapw/omnicopilot?label=OmniCopilot%20on%20Open%20VSX&color=e5ac82&labelColor=20211c" alt="versi OmniCopilot di Open VSX"/></a>
+  <a href="https://hub.docker.com/r/kumarsumit68439-code/nexusai"><img src="https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2Fcheaper-inference%2FNexusAI%2FHEAD%2Fdocs%2Fbadges%2Fdocker-pulls.json&color=e5ac82&labelColor=20211c" alt="pull Docker gabungan dari kumarsumit68439-code/nexusai dan kumarsumit68439-code/nexusai"/></a>
+  <a href="https://github.com/kumarsumit68439-code/nexus-ai/releases"><img src="https://img.shields.io/github/downloads/kumarsumit68439-code/nexus-ai/total?logo=github&label=release%20asset%20downloads&color=e5ac82&labelColor=20211c" alt="unduhan aset rilis GitHub"/></a>
+  <a href="https://open-vsx.org/extension/kumarsumit68439-code/omnicopilot"><img src="https://img.shields.io/open-vsx/v/kumarsumit68439-code/omnicopilot?label=OmniCopilot%20on%20Open%20VSX&color=e5ac82&labelColor=20211c" alt="versi OmniCopilot di Open VSX"/></a>
   <a href="https://github.com/zoispag/nexusai-tray/releases"><img src="https://img.shields.io/github/downloads/zoispag/nexusai-tray/total?logo=apple&label=NexusAITray%20downloads&color=e5ac82&labelColor=20211c" alt="unduhan DMG NexusAITray"/></a>
 </p>
 
@@ -836,10 +836,10 @@ Batas dan kelayakan provider dapat berubah; periksa provider sebelum mengandalka
 <table>
   <tr><th align="left">Platform</th><th align="left">Instalasi</th><th align="left">Catatan</th></tr>
   <tr><td align="left" nowrap><b>npm (Node.js)</b></td><td align="left" nowrap><code>npm install -g --ignore-scripts --include=optional nexusai</code> → <code>nexusai</code></td><td align="left">Windows, macOS, dan Linux. Node.js <code>&gt;=22.22.2 &lt;23</code> atau <code>&gt;=24 &lt;27</code></td></tr>
-  <tr><td align="left" nowrap><b>Docker</b></td><td align="left"><code>docker run -d -p 20128:20128 -v nexusai-data:/app/data cheaperinference/nexusai:latest</code></td><td align="left"><code>linux/amd64</code> dan <code>linux/arm64</code>. Image sebelumnya dan channel <code>next</code> tetap berada di <code>diegosouzapw/nexusai</code></td></tr>
+  <tr><td align="left" nowrap><b>Docker</b></td><td align="left"><code>docker run -d -p 20128:20128 -v nexusai-data:/app/data kumarsumit68439-code/nexusai:latest</code></td><td align="left"><code>linux/amd64</code> dan <code>linux/arm64</code>. Image sebelumnya dan channel <code>next</code> tetap berada di <code>kumarsumit68439-code/nexusai</code></td></tr>
   <tr><td align="left" nowrap><b>Podman</b></td><td align="left" nowrap><code>podman compose</code> atau Quadlet</td><td align="left">Unit siap pakai tersedia di <a href="../../../contrib/podman/README.md"><code>contrib/podman</code></a></td></tr>
   <tr><td align="left" nowrap><b>Server headless / VPS</b></td><td align="left" nowrap><code>nexusai serve --headless</code></td><td align="left">Hanya API, dasbor nonaktif. Bundle Compose yang diperkuat tersedia di <a href="../../../contrib/vps/README.md"><code>contrib/vps</code></a></td></tr>
-  <tr><td align="left" nowrap><b>Aplikasi desktop (Electron)</b></td><td align="left" nowrap><a href="https://github.com/cheaper-inference/NexusAI/releases/latest">Unduh dari Releases</a></td><td align="left">Windows <code>.exe</code>, macOS <code>.dmg</code> (Intel dan Apple Silicon), Linux <code>.AppImage</code> dan <code>.deb</code> (x64 dan arm64)</td></tr>
+  <tr><td align="left" nowrap><b>Aplikasi desktop (Electron)</b></td><td align="left" nowrap><a href="https://github.com/kumarsumit68439-code/nexus-ai/releases/latest">Unduh dari Releases</a></td><td align="left">Windows <code>.exe</code>, macOS <code>.dmg</code> (Intel dan Apple Silicon), Linux <code>.AppImage</code> dan <code>.deb</code> (x64 dan arm64)</td></tr>
   <tr><td align="left" nowrap><b>System tray dari CLI</b></td><td align="left" nowrap><code>nexusai serve --tray</code></td><td align="left">macOS, Windows, dan Linux grafis. Menu tray membuka dasbor dan log, mengaktifkan atau menonaktifkan mulai otomatis, serta menghentikan server</td></tr>
   <tr><td align="left" nowrap><b>Menu bar macOS (NexusAITray)</b></td><td align="left" nowrap><code>brew install --cask zoispag/tap/nexusai-tray</code></td><td align="left">Aplikasi komunitas. Memantau dan memperbarui server secara otomatis. Apple Silicon, macOS 13+. <a href="#nexusaitray">Detail di bawah</a></td></tr>
   <tr><td align="left" nowrap><b>Linux tray (nexusai-tray-linux)</b></td><td align="left" nowrap><a href="https://github.com/Susanthakuri92/nexusai-tray-linux">Instal dari repositorinya</a></td><td align="left">Aplikasi komunitas. Widget KDE Plasma 6, serta tray Qt untuk GNOME, XFCE, dan window manager tiling. Memantau server serta menampilkan kuota dan log. Diuji oleh pembuatnya di KDE Plasma 6</td></tr>
@@ -866,14 +866,14 @@ Dikumpulkan pada 2026-12-23.
 | Metrik                              |     Jumlah | Cakupan                                                                                           |
 | ----------------------------------- | ---------: | ------------------------------------------------------------------------------------------------- |
 | Unduhan npm, 30 hari terakhir       |   249.000+ | `nexusai`, 30 hari sebelum tanggal pengumpulan data                                             |
-| Pull Docker, kedua image            | 2.688.000+ | `diegosouzapw/nexusai` dan `cheaperinference/nexusai`, sejak Februari 2026                    |
+| Pull Docker, kedua image            | 2.688.000+ | `kumarsumit68439-code/nexusai` dan `kumarsumit68439-code/nexusai`, sejak Februari 2026                    |
 | Semua unduhan aset rilis GitHub     |   775.000+ | Penginstal serta manifes pembaruan, arsip sumber, SBOM, dan paket opsional                        |
 | Anggota Discord                     |      2.572 | Anggota server Discord proyek                                                                     |
 | Anggota Telegram                    |      2.410 | Anggota grup Telegram proyek                                                                      |
 | Pengikut WhatsApp                   |        379 | Pengikut kanal WhatsApp proyek tersebut                                                           |
 | Unduhan npm sejak publikasi pertama | 1.450.000+ | `nexusai`, 14 Februari – 15 November 2026                                                       |
-| Pull Docker, image historis         |  2.167.893 | `diegosouzapw/nexusai`, Februari – 29 November 2026                                             |
-| Pull Docker, image organisasi       |      7.906 | `cheaperinference/nexusai`, image resmi, 16 – 29 November 2026                                  |
+| Pull Docker, image historis         |  2.167.893 | `kumarsumit68439-code/nexusai`, Februari – 29 November 2026                                             |
+| Pull Docker, image organisasi       |      7.906 | `kumarsumit68439-code/nexusai`, image resmi, 16 – 29 November 2026                                  |
 | Unduhan installer desktop           |   201.000+ | Aset rilis yang diakhiri `.exe`, `.dmg`, `.AppImage` atau `.deb`, 283 rilis, per 16 November 2026 |
 | OmniCopilot, VS Code Marketplace    |    54.400+ | Statistik `install` Marketplace, per 2 Desember 2026                                              |
 | OmniCopilot, Open VSX               |    23.800+ | `downloadCount` Open VSX, per 2 Desember 2026                                                     |
@@ -897,8 +897,8 @@ Instal **OmniCopilot**, jalankan server NexusAI Anda (ekstensi secara default me
 
 <table>
   <tr><th align="left">Toko</th><th align="left">Instalasi</th><th align="left">Editor</th><th align="right">Snapshot, 2 Desember 2026</th></tr>
-  <tr><td align="left" nowrap><b>VS Code Marketplace</b></td><td align="left"><a href="https://marketplace.visualstudio.com/items?itemName=diegosouzapw.omnicopilot">diegosouzapw.omnicopilot</a></td><td align="left">VS Code stabil dan Insiders</td><td align="right">54.400+ instalasi</td></tr>
-  <tr><td align="left" nowrap><b>Open VSX Registry</b></td><td align="left"><a href="https://open-vsx.org/extension/diegosouzapw/omnicopilot">diegosouzapw/omnicopilot</a></td><td align="left">Cursor, Windsurf, VSCodium, Theia, code-server, Gitpod, Antigravity, Kiro</td><td align="right">23.800+ unduhan</td></tr>
+  <tr><td align="left" nowrap><b>VS Code Marketplace</b></td><td align="left"><a href="https://marketplace.visualstudio.com/items?itemName=kumarsumit68439-code.omnicopilot">kumarsumit68439-code.omnicopilot</a></td><td align="left">VS Code stabil dan Insiders</td><td align="right">54.400+ instalasi</td></tr>
+  <tr><td align="left" nowrap><b>Open VSX Registry</b></td><td align="left"><a href="https://open-vsx.org/extension/kumarsumit68439-code/omnicopilot">kumarsumit68439-code/omnicopilot</a></td><td align="left">Cursor, Windsurf, VSCodium, Theia, code-server, Gitpod, Antigravity, Kiro</td><td align="right">23.800+ unduhan</td></tr>
 </table>
 
 <sub>Rilis saat ini di kedua store: <b>1.5.5</b> (diterbitkan pada 13 Desember 2026). Instalasi Marketplace dan unduhan Open VSX merupakan metrik yang berbeda dan tidak dijumlahkan. Fork harus mengimplementasikan API penyedia chat VS Code agar model-model tersebut muncul.</sub>
@@ -1259,7 +1259,7 @@ Gunakan ini hanya untuk klien yang tidak dapat melampirkan `Authorization: Beare
 
 ```bash
 docker run -d --name nexusai --restart unless-stopped --stop-timeout 40 \
-  -p 127.0.0.1:20128:20128 -v nexusai-data:/app/data cheaperinference/nexusai:latest
+  -p 127.0.0.1:20128:20128 -v nexusai-data:/app/data kumarsumit68439-code/nexusai:latest
 ```
 
 `:latest` mengikuti SemVer stabil **yang dipublikasikan** tertinggi. Tag ini tidak mengikuti git `main`. Gunakan `:X.Y.Z` untuk GitOps. Lihat [Docker Release Channels](docs/guides/DOCKER_GUIDE.md#release-channels). Image ini menetapkan **`NEXUSAI_MEMORY_MB=1024`**. Jumlah tersebut cukup untuk dasbor dan chat ringan. **Agen coding** (`POST /v1/responses` dari Claude Code, Codex, Grok, …) memerlukan heap V8 yang jauh lebih besar, atau proses akan mengalami `FATAL ERROR` pada sekitar 12 GiB saat menjalankan dua konteks panjang yang saling tumpang tindih. Ukuran container harus melebihi heap (buffer native berada di luar V8):
@@ -1273,13 +1273,13 @@ docker run -d --name nexusai --restart unless-stopped --stop-timeout 40 \
 ```bash
 docker run -d --name nexusai --restart unless-stopped --stop-timeout 40 \
   -e NEXUSAI_MEMORY_MB=8192 --memory=10g \
-  -p 127.0.0.1:20128:20128 -v nexusai-data:/app/data cheaperinference/nexusai:latest
+  -p 127.0.0.1:20128:20128 -v nexusai-data:/app/data kumarsumit68439-code/nexusai:latest
 ```
 
 Tabel lengkap: [Docker Guide — runtime RAM](docs/guides/DOCKER_GUIDE.md#runtime-ram-for-coding-agents).
 
-> **Saluran Docker pra-rilis:** `diegosouzapw/nexusai:next` dan
-> `diegosouzapw/nexusai:next-web` mengikuti branch `release/v*` default saat ini.
+> **Saluran Docker pra-rilis:** `kumarsumit68439-code/nexusai:next` dan
+> `kumarsumit68439-code/nexusai:next-web` mengikuti branch `release/v*` default saat ini.
 > Tag yang dapat berubah ini hanya ditujukan untuk menguji perbaikan yang belum dirilis dan
 > **tidak didukung untuk produksi**. Lihat
 > [Docker Release Channels](docs/guides/DOCKER_GUIDE.md#release-channels).
@@ -1437,7 +1437,7 @@ Cuplikan per 2026-12-23: **4,065 video unik** (YouTube 2,547 · TikTok 838 · In
 
 ### Jika Anda membuat video
 
-**Membuat video tentang NexusAI?** Buka [issue](https://github.com/cheaper-inference/NexusAI/issues/new) atau [diskusi](https://github.com/cheaper-inference/NexusAI/discussions) dengan tautannya dan kami akan menambahkannya di sini.
+**Membuat video tentang NexusAI?** Buka [issue](https://github.com/kumarsumit68439-code/nexus-ai/issues/new) atau [diskusi](https://github.com/kumarsumit68439-code/nexus-ai/discussions) dengan tautannya dan kami akan menambahkannya di sini.
 
 <br/>
 
@@ -1453,18 +1453,18 @@ Cuplikan per 2026-12-23: **4,065 video unik** (YouTube 2,547 · TikTok 838 · In
 
 | Kanal                                       | Di mana / bagaimana                                                                                                      |
 | ------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------ |
-| 💼 **LinkedIn** — ikuti maintainer          | [linkedin.com/in/diegosouzapw](https://www.linkedin.com/in/diegosouzapw/)                                                |
-| 🐙 **GitHub** — ikuti untuk rilis & tips    | [@diegosouzapw](https://github.com/diegosouzapw)                                                                         |
+| 💼 **LinkedIn** — ikuti maintainer          | [linkedin.com/in/kumarsumit68439-code](https://www.linkedin.com/in/kumarsumit68439-code/)                                                |
+| 🐙 **GitHub** — ikuti untuk rilis & tips    | [@kumarsumit68439-code](https://github.com/kumarsumit68439-code)                                                                         |
 | 💬 **Discord**                              | [discord.gg/U47eFqAXCn](https://discord.gg/U47eFqAXCn)                                                                   |
 | ✈️ **Telegram**                             | [t.me/nexusaiOficial](https://t.me/nexusaiOficial)                                                                   |
 | 🟢 **WhatsApp — 🌍 Global**                 | [gabung ke grup](https://chat.whatsapp.com/FvuCbrpZmQ6I85n2vW5QIC?s=cl&p=a&mlu=4)                                        |
 | 🟢 **WhatsApp — 🇧🇷 Brasil**                 | [masuk ke grup](https://chat.whatsapp.com/KWgatljAjmbELQory59Oti?s=cl&p=a&mlu=4)                                         |
 | 🌍 **Situs web**                            | [nexusai.online](https://nexusai.online)                                                                             |
 | 🌍 **🌍StHub NexusAI Community (gratis)** | [portal sthub](https://portal.sthub.com.br/communities/groups/st-hub/channels/Nexusai-World-8kRjmK)                    |
-| 📦 **Kode sumber**                          | [github.com/cheaper-inference/NexusAI](https://github.com/cheaper-inference/NexusAI)                                 |
-| 🐛 **Laporkan bug**                         | [buka issue](https://github.com/cheaper-inference/NexusAI/issues) — lampirkan output `npm run system-info`             |
+| 📦 **Kode sumber**                          | [github.com/kumarsumit68439-code/nexus-ai](https://github.com/kumarsumit68439-code/nexus-ai)                                 |
+| 🐛 **Laporkan bug**                         | [buka issue](https://github.com/kumarsumit68439-code/nexus-ai/issues) — lampirkan output `npm run system-info`             |
 | 🤝 **Berkontribusi**                        | [CONTRIBUTING.md](CONTRIBUTING.md) · [Model Percabangan & Rilis](docs/ops/BRANCHING_MODEL.md) · pilih `good first issue` |
-| 💚 **Dukung proyek ini**                    | [Cara mendukung ↑](#-support-nexusai) · [GitHub Sponsors](https://github.com/sponsors/diegosouzapw)                    |
+| 💚 **Dukung proyek ini**                    | [Cara mendukung ↑](#-support-nexusai) · [GitHub Sponsors](https://github.com/sponsors/kumarsumit68439-code)                    |
 
 </div>
 
@@ -1477,7 +1477,7 @@ Cuplikan per 2026-12-23: **4,065 video unik** (YouTube 2,547 · TikTok 838 · In
 
 ## Tumpukan Teknologi
 
-Teknologi yang digunakan untuk membangun NexusAI, sebagaimana dideklarasikan dalam [`package.json`](../../../package.json) pada `release/v3.8.56`.
+Teknologi yang digunakan untuk membangun NexusAI, sebagaimana dideklarasikan dalam [`package.json`](../../../package.json) pada `release/v1.0.0`.
 
 <table>
   <tr><th align="left">Lapisan</th><th align="left">Teknologi</th></tr>
@@ -1497,7 +1497,7 @@ Teknologi yang digunakan untuk membangun NexusAI, sebagaimana dideklarasikan dal
   <tr><td nowrap><b>Pengujian</b></td><td>Node.js test runner + Vitest + Playwright — lebih dari 9.500 file pengujian di bawah <code>tests/</code> (unit, integrasi, E2E, keamanan, ekosistem)</td></tr>
   <tr><td nowrap><b>Platform</b></td><td>npm (Windows / macOS / Linux) · Docker (linux/amd64, linux/arm64) · Kubernetes (Kustomize + Helm) · Desktop (Electron) · Android (Termux) · PWA</td></tr>
   <tr><td nowrap><b>CI/CD</b></td><td>GitHub Actions — publikasi npm melalui Trusted Publishing (OIDC) dan image Docker Hub saat rilis</td></tr>
-  <tr><td nowrap><b>Tautan</b></td><td><a href="https://nexusai.online">Situs web</a> · <a href="https://www.npmjs.com/package/nexusai">npm</a> · <a href="https://hub.docker.com/r/cheaperinference/nexusai">Docker Hub</a></td></tr>
+  <tr><td nowrap><b>Tautan</b></td><td><a href="https://nexusai.online">Situs web</a> · <a href="https://www.npmjs.com/package/nexusai">npm</a> · <a href="https://hub.docker.com/r/kumarsumit68439-code/nexusai">Docker Hub</a></td></tr>
 </table>
 
 <br/>
@@ -2205,7 +2205,7 @@ Terima kasih yang sebesar-besarnya kepada orang-orang yang mendanai NexusAI deng
 
 <sub>Sponsor GitHub yang tercantum secara publik divalidasi ulang pada 2026-11-17 melalui GitHub Sponsors GraphQL API: 13 sponsorship publik (4 aktif, 9 sebelumnya) dari total 17 sponsorship. Status <code>isActive</code> dari GitHub menentukan label aktif di atas; pendukung publik satu kali sebelumnya tetap kami ucapkan terima kasih, sementara sponsor privat tetap anonim. Donasi Ko-fi, Buy Me a Coffee, Liberapay, PIX, dan kripto tidak dicantumkan karena tidak memiliki catatan sponsor publik.</sub>
 
-<b><a href="https://github.com/sponsors/diegosouzapw">💖 Jadilah sponsor →</a></b> — setiap dolar menjaga NexusAI tetap gratis dan independen.
+<b><a href="https://github.com/sponsors/kumarsumit68439-code">💖 Jadilah sponsor →</a></b> — setiap dolar menjaga NexusAI tetap gratis dan independen.
 
 </div>
 
@@ -2219,7 +2219,7 @@ Terima kasih yang sebesar-besarnya kepada orang-orang yang mendanai NexusAI deng
 
 </div>
 
-[![Kontributor](https://contrib.rocks/image?repo=cheaper-inference/NexusAI&max=1317&columns=20&anon=1)](https://github.com/cheaper-inference/NexusAI/graphs/contributors)
+[![Kontributor](https://contrib.rocks/image?repo=kumarsumit68439-code/nexus-ai&max=1317&columns=20&anon=1)](https://github.com/kumarsumit68439-code/nexus-ai/graphs/contributors)
 
 <sub>Diaudit pada 2026-11-17 di commit <code>release/v3.8.54</code> <code>a9539085bd</code> (13.520 commit, riwayat lengkap): <b>1.317 identitas Git manusia yang dinormalisasi</b> — 943 muncul sebagai penulis commit (termasuk maintainer) dan 374 hanya dalam trailer <code>Co-authored-by</code> eksplisit. Sensus ini menerapkan <code>.mailmap</code>, membandingkan alamat e-mail tanpa membedakan huruf besar-kecil, menggabungkan alamat noreply GitHub numerik dan biasa hanya jika keduanya mengodekan handle yang sama, mengecualikan 138 identitas bot/agen/layanan/pengganti serta nilai trailer yang bukan alamat e-mail, dan tidak menggabungkan alamat e-mail biasa hanya karena nama tampilannya sama. Angka sebelumnya (1.074 pada <code>1c7135e0fb</code>) diukur pada riwayat yang hanya memuat 7.972 dari 12.041 commit milik commit tersebut; metode ini yang dijalankan ulang pada riwayat lengkap <code>1c7135e0fb</code> menghasilkan 1.235, sehingga peningkatan sejak saat itu berasal dari kontributor baru, bukan dari metode yang lebih longgar. Gambar di atas diambil dari GitHub Contributors API (944 identitas) dan menampilkan lebih sedikit wajah daripada sensus Git.</sub>
 
@@ -2256,9 +2256,9 @@ gh release create "v${VERSION}" --title "v${VERSION}" --generate-notes
 
 <a href="https://www.star-history.com/?repos=cheaper-inference%2FNexusAI&type=date&legend=top-left">
  <picture>
-   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=cheaper-inference/NexusAI&type=date&theme=dark&legend=top-left" />
-   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=cheaper-inference/NexusAI&type=date&legend=top-left" />
-   <img alt="Grafik Riwayat Bintang" src="https://api.star-history.com/chart?repos=cheaper-inference/NexusAI&type=date&legend=top-left" />
+   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=kumarsumit68439-code/nexus-ai&type=date&theme=dark&legend=top-left" />
+   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=kumarsumit68439-code/nexus-ai&type=date&legend=top-left" />
+   <img alt="Grafik Riwayat Bintang" src="https://api.star-history.com/chart?repos=kumarsumit68439-code/nexus-ai&type=date&legend=top-left" />
  </picture>
 </a>
 
@@ -2270,11 +2270,11 @@ gh release create "v${VERSION}" --title "v${VERSION}" --generate-notes
 
 ## StarMapper
 
-<a href="https://starmapper.bruniaux.com/diegosouzapw/nexusai">
+<a href="https://starmapper.bruniaux.com/kumarsumit68439-code/nexusai">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://starmapper.bruniaux.com/api/map-image/diegosouzapw/nexusai?theme=dark" />
-    <source media="(prefers-color-scheme: light)" srcset="https://starmapper.bruniaux.com/api/map-image/diegosouzapw/nexusai?theme=light" />
-    <img alt="StarMapper" src="https://starmapper.bruniaux.com/api/map-image/diegosouzapw/nexusai" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://starmapper.bruniaux.com/api/map-image/kumarsumit68439-code/nexusai?theme=dark" />
+    <source media="(prefers-color-scheme: light)" srcset="https://starmapper.bruniaux.com/api/map-image/kumarsumit68439-code/nexusai?theme=light" />
+    <img alt="StarMapper" src="https://starmapper.bruniaux.com/api/map-image/kumarsumit68439-code/nexusai" />
   </picture>
 </a>
 </div>
@@ -2418,7 +2418,7 @@ Lisensi MIT - lihat [LISENSI](../../../LICENSE) untuk detail.
 
 **[⬆ Kembali ke atas](#nexusai--the-free-ai-gateway)** · Dibuat dengan ❤️ untuk komunitas AI sumber terbuka.
 
-<sub>Dibuat oleh <a href="https://github.com/diegosouzapw">Diego Souza</a> · NexusAI v3.8.57 · Node ≥22.22.2 · Lisensi MIT · <a href="https://nexusai.online">nexusai.online</a></sub>
+<sub>Dibuat oleh <a href="https://github.com/kumarsumit68439-code">Sumit Jilowa</a> · NexusAI v1.0.0 · Node ≥22.22.2 · Lisensi MIT · <a href="https://nexusai.online">nexusai.online</a></sub>
 
 </div>
 <!-- GitHub Discussions diaktifkan untuk Tanya Jawab komunitas -->

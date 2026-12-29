@@ -39,7 +39,7 @@ docker run -d \
   --stop-timeout 40 \
   -p 20128:20128 \
   -v nexusai-data:/app/data \
-  cheaperinference/nexusai:latest
+  kumarsumit68439-code/nexusai:latest
 ```
 
 ## Le Comhad Timpeallachta
@@ -55,7 +55,7 @@ docker run -d \
   --env-file .env \
   -p 20128:20128 \
   -v nexusai-data:/app/data \
-  cheaperinference/nexusai:latest
+  kumarsumit68439-code/nexusai:latest
 ```
 
 ## Docker Compose
@@ -324,7 +324,7 @@ Iompar cuimhne i Docker:
 
 ### Runtime RAM le haghaidh gníomhairí códaithe
 
-Is é an réamhshocrú 1 GiB Docker urlár dashboard/light-chat, ní méid táirgeachta. Coinníonn comhlachtaí fada `POST /v1/responses` (na céadta teachtaireachtaí, na mílte uirlisí) graif ilchuimhne le linn comhbhrú. Tá deireadh tagtha le dhá iarratas forluiteacha ~ 3 MiB / ~ 750k-chomhartha V8 ag a** 12 GiB** sean-spás (`FATAL ERROR: Reached heap limit`) agus freisin bhuail 16 GiB cgroup OOM. Féach [#7849](https://github.com/cheaper-inference/NexusAI/issues/7849).
+Is é an réamhshocrú 1 GiB Docker urlár dashboard/light-chat, ní méid táirgeachta. Coinníonn comhlachtaí fada `POST /v1/responses` (na céadta teachtaireachtaí, na mílte uirlisí) graif ilchuimhne le linn comhbhrú. Tá deireadh tagtha le dhá iarratas forluiteacha ~ 3 MiB / ~ 750k-chomhartha V8 ag a** 12 GiB** sean-spás (`FATAL ERROR: Reached heap limit`) agus freisin bhuail 16 GiB cgroup OOM. Féach [#7849](https://github.com/kumarsumit68439-code/nexus-ai/issues/7849).
 
 Méid** cgroup `--memory` os cionn an chairn** suíonn maoláin dhúchasacha —, SQLite, agus idirmheánacha comhbhrú lasmuigh de V8.
 
@@ -340,7 +340,7 @@ calabraíonn `nexusai serve` ar mhiotal lom ~ 35% de RAM ( clampáilte `[512, 40
 ```bash
 docker run -d --name nexusai --restart unless-stopped --stop-timeout 40 \
   -e NEXUSAI_MEMORY_MB=8192 --memory=10g \
-  -p 127.0.0.1:20128:20128 -v nexusai-data:/app/data cheaperinference/nexusai:latest
+  -p 127.0.0.1:20128:20128 -v nexusai-data:/app/data kumarsumit68439-code/nexusai:latest
 ```
 
 ## Athróga Criticiúla Timpeallachta
@@ -386,12 +386,12 @@ cuireann `docker-compose.yml` ar aghaidh `NEXUSAI_BASE_PATH` mar Docker build-ar
 
 ### Íomhá fréimhe réamhthógtha + subpath am rite
 
-Tógtar íomhánna foilsithe `cheaperinference/nexusai:*` don fhréamh fearainn. Is féidir leat `NEXUSAI_BASE_PATH` a shocrú fós ag am rite; paistí an coimeádán an beart uair amháin ar tosaithe. Péireáil leis an mbunús poiblí meaitseála é:
+Tógtar íomhánna foilsithe `kumarsumit68439-code/nexusai:*` don fhréamh fearainn. Is féidir leat `NEXUSAI_BASE_PATH` a shocrú fós ag am rite; paistí an coimeádán an beart uair amháin ar tosaithe. Péireáil leis an mbunús poiblí meaitseála é:
 
 ```yaml
 services:
   nexusai:
-    image: cheaperinference/nexusai:latest
+    image: kumarsumit68439-code/nexusai:latest
     environment:
       NEXUSAI_BASE_PATH: /nexusai
       NEXT_PUBLIC_BASE_URL: https://myhostname.example.com/nexusai
@@ -418,7 +418,7 @@ Is féidir NexusAI a nochtadh go slán trí úsáid a bhaint as soláthar uathoi
 ```yaml
 services:
   nexusai:
-    image: cheaperinference/nexusai:latest
+    image: kumarsumit68439-code/nexusai:latest
     container_name: nexusai
     restart: unless-stopped
     volumes:
@@ -465,10 +465,10 @@ Is féidir painéil tolláin críochphointe (Cloudflare, Tailscale, ngrok) a tha
 
 | Íomhá                        | Clib     | Méid                 | Cur síos                                              |
 | ---------------------------- | -------- | -------------------- | ----------------------------------------------------- |
-| `cheaperinference/nexusai` | `latest` | ~ 530 MB comhbhrúite | is airde** foilsithe** SemVer cobhsaí (ní git `main`) |
-| `cheaperinference/nexusai` | `3.8.54` | ~ 530 MB comhbhrúite | PIN an rang seo de chlib le haghaidh GitOps           |
+| `kumarsumit68439-code/nexusai` | `latest` | ~ 530 MB comhbhrúite | is airde** foilsithe** SemVer cobhsaí (ní git `main`) |
+| `kumarsumit68439-code/nexusai` | `3.8.54` | ~ 530 MB comhbhrúite | PIN an rang seo de chlib le haghaidh GitOps           |
 
-Foilsítear na híomhánna céanna i dtrí stór, leis na achoimrí céanna in aghaidh na hailtireachta: `cheaperinference/nexusai` (Docker Hub, an eagraíocht Tátal Saoire, ó 3.8.53 ar aghaidh), `ghcr.io/cheaper-inference/nexusai` agus an oidhreacht `diegosouzapw/nexusai`, a choinníonn a stair tarraingthe agus a fhaigheann gach eisiúint fós. Coinníonn imscaradh `diegosouzapw/nexusai` reatha cothrom le dáta; tá sé roghnach ainm na híomhá a athrú. Foilsítear an cainéal réamhscaoilte `:next` / `:next-web` thíos go `diegosouzapw/nexusai` agus GHCR amháin.
+Foilsítear na híomhánna céanna i dtrí stór, leis na achoimrí céanna in aghaidh na hailtireachta: `kumarsumit68439-code/nexusai` (Docker Hub, an eagraíocht Tátal Saoire, ó 3.8.53 ar aghaidh), `ghcr.io/cheaper-inference/nexusai` agus an oidhreacht `kumarsumit68439-code/nexusai`, a choinníonn a stair tarraingthe agus a fhaigheann gach eisiúint fós. Coinníonn imscaradh `kumarsumit68439-code/nexusai` reatha cothrom le dáta; tá sé roghnach ainm na híomhá a athrú. Foilsítear an cainéal réamhscaoilte `:next` / `:next-web` thíos go `kumarsumit68439-code/nexusai` agus GHCR amháin.
 
 Léiriú il-ardán: `linux/amd64` + `linux/arm64` dúchais (Apple Silicon, AWS Graviton, Raspberry Pi). roghnaíonn Docker an ailtireacht mheaitseála go huathoibríoch; pas `--platform linux/amd64` más gá duit aithrise AMD64 a bhrú ar óstach ARM.
 
@@ -503,8 +503,8 @@ Má úsáideann tú na soláthraithe sin, tarraing an chlib `-web` den chainéil
 Déantar an cainéal `next` a atógáil ar gach brú go dtí an brainse `release/v*` réamhshocraithe reatha agus foilsítear é le haghaidh AMD64 agus ARM64 araon . Ní féidir le craobhacha cothabhála níos sine é a fhorscríobh. Soláthraíonn an cainéal íomhá intarraingthe le haghaidh réitigh atá cumaiscthe isteach sa bhrainse scaoileadh gníomhach sula ngearrtar an chéad chlib chobhsaí eile.
 
 ```bash
-docker pull diegosouzapw/nexusai:next
-docker pull diegosouzapw/nexusai:next-web
+docker pull kumarsumit68439-code/nexusai:next
+docker pull kumarsumit68439-code/nexusai:next-web
 ```
 
 Le haghaidh Docker Compose, sáraigh an chlib íomhá a úsáideann an phróifíl roghnaithe, ansin tarraing agus athchruthaigh an tseirbhís:
@@ -512,7 +512,7 @@ Le haghaidh Docker Compose, sáraigh an chlib íomhá a úsáideann an phróifí
 ```yaml
 services:
   nexusai:
-    image: diegosouzapw/nexusai:next
+    image: kumarsumit68439-code/nexusai:next
 ```
 
 ```bash
@@ -525,14 +525,14 @@ docker compose up -d
 Is cainéal réamhscaoilte ar snámh `next`. Féadfaidh sé athrú ar aon bhrú go dtí an brainse scaoileadh gníomhach agus tá** gan tacaíocht d'úsáid táirgthe** . PIN an achoimre íomhá agus tógáil ar leith á mheas:
 
 ```bash
-docker pull diegosouzapw/nexusai:next
-docker image inspect diegosouzapw/nexusai:next --format '{{index .RepoDigests 0}}'
+docker pull kumarsumit68439-code/nexusai:next
+docker image inspect kumarsumit68439-code/nexusai:next --format '{{index .RepoDigests 0}}'
 ```
 
 Roimh an tástáil, déan cúltaca de thoirt sonraí NexusAI nó eolaire sonraí ceangailte-suite. Le rolladh siar, cuir ar ais an leagan cobhsaí a úsáideadh roimhe seo nó díolama agus athchruthaigh an coimeádán:
 
 ```bash
-docker pull cheaperinference/nexusai:<stable-version>
+docker pull kumarsumit68439-code/nexusai:<stable-version>
 docker compose up -d
 ```
 
@@ -669,7 +669,7 @@ spec:
 
 Ligeann codlata `preStop` do kube críochphointí na Seirbhíse a laghdú roimh SIGTERM mar sin** nua** stopann trácht ag bualadh leis an bpróiseas ag fáil bháis. Déantar `/v1/responses` SSE san eitilt a dhraenáil suas go dtí `SHUTDOWN_TIMEOUT_MS` (30idí réamhshocraithe) trí léasanna iontrála trom-mheáchain (#11015). Faigheann iarratais nua a shroicheann an próiseas fós `503` + `Retry-After: 5`. Tá an bhearna chríochphointe Recreate folamh go dtí go bhfuil an t-athsholáthar Réidh fós ina — briste crua is é sin topology SQLite, ní misconfig taiscéalaithe.
 
-Tá Postgres seachtrach / il-scríbhneoir HA** nach bhfuil** cosán stoc doiciméadaithe. Más gá duit HA, coinnigh macasamhail amháin nó rith topology a ndearna an tionscadal tástáil air agus doiciméadaithe ar leithligh. Cónaíonn an obair Postgres/MySQL i [#8075](https://github.com/cheaper-inference/NexusAI/issues/8075). Go dtí go long, an t-aon bhealach tacaithe a iolrú** mór** Is éard atá in acmhainn `/v1/responses` ná N próisis neamhspleácha (an chéad chuid eile), ní `replicas > 1` ar imleabhar amháin.
+Tá Postgres seachtrach / il-scríbhneoir HA** nach bhfuil** cosán stoc doiciméadaithe. Más gá duit HA, coinnigh macasamhail amháin nó rith topology a ndearna an tionscadal tástáil air agus doiciméadaithe ar leithligh. Cónaíonn an obair Postgres/MySQL i [#8075](https://github.com/kumarsumit68439-code/nexus-ai/issues/8075). Go dtí go long, an t-aon bhealach tacaithe a iolrú** mór** Is éard atá in acmhainn `/v1/responses` ná N próisis neamhspleácha (an chéad chuid eile), ní `replicas > 1` ar imleabhar amháin.
 
 ## Scála amach: N próisis neamhspleácha
 
@@ -679,11 +679,11 @@ Ní ceadmhach cóipeanna de chuntas Codex amháin a chomhartha athnuachana aonú
 
 Athléann an cás éighníomhach an nasc nuair a bhíonn gá le hathnuachan agus ní ghlacann sé ach comhartha rochtana eile nach bhfuil caite. Seachas sin díchumasaítear athnuachan gan an nasc a dhul in éag nó a dhíghníomhachtú nó teip athnuachana a chur san áireamh. Úsáideann teipeanna fíordheimhnithe réamhtheachtacha fós gnáthchuntas teip, fuarú easpónantúil agus gnáthearráid an chliaint; tá díghníomhachtú cuntais fós buan. Sioncrónaigh comharthaí rothlaithe an úinéara sula dtéann na comharthaí rochtana in éag (cúig nóiméad an treoir athnuachana réamhghníomhach réamhshocraithe), nó athiompórtáil an comhad Codex auth arís. Stórálann allmhairí éighníomhacha na comharthaí soláthraithe gan iad a bhailíochtú ag críochphointe an chomharthaí. Tuairisceáin athnuachana dashboard/API láimhe `409 refresh_disabled`; níl aon athrú ar logáil isteach nua OAuth. Féach [tagairt don chomhshaol](../reference/ENVIRONMENT.md#passive-codex-token-refresh).
 
-Is próiseas Nód amháin** gcarn amháin V8** . Toirmeascann dhá ghníomhaire códaithe ~ 3 MiB / ~ 750k-token `POST /v1/responses` (RTK + Caveman) an gcarn sin ag ~ 12 Gi (`FATAL ERROR: Reached heap limit`) agus is féidir leo OOM a 16 Gi cgroup. Féach [#7849](https://github.com/cheaper-inference/NexusAI/issues/7849). Is é an tomhas sin a** buiséad cuimhne** rabhadh, ní táirge crua-uas de dhá `/v1/responses` fada comhthráthach . Tá iontráil comhrá trom-mheáchan faoi réir ag buiséad beart ingest uathdhíorthaithe (`NEXUSAI_CHAT_MAX_INFLIGHT_BYTES`, `src/shared/middleware/admissionBudget.ts`) meánmhéide ón uasteorainn V8/cgroup céanna sin — á shárú aníos (nó ag socrú caipín iarratais comhairimh oidhreacht `NEXUSAI_CHAT_MAX_HEAVY_IN_FLIGHT` ) ar phróiseas atá ar mhéid cheana féin a thugann an ginmhilleadh isteach arís. Tá comhráite beaga, `/healthz`, `/v1/models`, agus MCP** nach bhfuil** sa chaipín sin.
+Is próiseas Nód amháin** gcarn amháin V8** . Toirmeascann dhá ghníomhaire códaithe ~ 3 MiB / ~ 750k-token `POST /v1/responses` (RTK + Caveman) an gcarn sin ag ~ 12 Gi (`FATAL ERROR: Reached heap limit`) agus is féidir leo OOM a 16 Gi cgroup. Féach [#7849](https://github.com/kumarsumit68439-code/nexus-ai/issues/7849). Is é an tomhas sin a** buiséad cuimhne** rabhadh, ní táirge crua-uas de dhá `/v1/responses` fada comhthráthach . Tá iontráil comhrá trom-mheáchan faoi réir ag buiséad beart ingest uathdhíorthaithe (`NEXUSAI_CHAT_MAX_INFLIGHT_BYTES`, `src/shared/middleware/admissionBudget.ts`) meánmhéide ón uasteorainn V8/cgroup céanna sin — á shárú aníos (nó ag socrú caipín iarratais comhairimh oidhreacht `NEXUSAI_CHAT_MAX_HEAVY_IN_FLIGHT` ) ar phróiseas atá ar mhéid cheana féin a thugann an ginmhilleadh isteach arís. Tá comhráite beaga, `/healthz`, `/v1/models`, agus MCP** nach bhfuil** sa chaipín sin.
 
 ### Próiseas amháin: níos mó ná dhá `/v1/responses` fada
 
-A** sláintiúil** próiseas (carn thíos `NEXUSAI_CHAT_ADMISSION_HEAP_SHED_RATIO`, `0.75` réamhshocraithe )** féadfaidh** rith níos mó ná dhá `POST /v1/responses` fada comhthráthach nuair a bhíonn spás fós sa bhuiséad inflight-byte (`NEXUSAI_CHAT_MAX_INFLIGHT_BYTES` / #10110) ar fud an phróisis. Tógann comhlachtaí ag `NEXUSAI_CHAT_LARGE_BODY_BYTES` nó os a chionn (réamhshocraithe 256 KiB) an léas trom-mheáchain céanna agus a dhéanann iarratais trom struchtúir agus úsáideann siad an t-éalú [#10437](https://github.com/cheaper-inference/NexusAI/pull/10437) `tryAcquireHealthyHeadroom` céanna (`NEXUSAI_CHAT_ADMISSION_HEALTHY_HEADROOM`). Na mílte cliant SSE comhthráthach fada (is minic a bhíonn 40-50 ag teastáil ó oibreoirí) is a** buiséad cuimhne** ceist — méid gcarn + primary/headroom + `NEXUSAI_CHAT_MAX_INFLIGHT_BYTES` — nach teorainn crua táirge “uas 2”. Cailleann carn faoi bhrú fós le `503` in-athraithe ionas nach bhfilleann #7849.
+A** sláintiúil** próiseas (carn thíos `NEXUSAI_CHAT_ADMISSION_HEAP_SHED_RATIO`, `0.75` réamhshocraithe )** féadfaidh** rith níos mó ná dhá `POST /v1/responses` fada comhthráthach nuair a bhíonn spás fós sa bhuiséad inflight-byte (`NEXUSAI_CHAT_MAX_INFLIGHT_BYTES` / #10110) ar fud an phróisis. Tógann comhlachtaí ag `NEXUSAI_CHAT_LARGE_BODY_BYTES` nó os a chionn (réamhshocraithe 256 KiB) an léas trom-mheáchain céanna agus a dhéanann iarratais trom struchtúir agus úsáideann siad an t-éalú [#10437](https://github.com/kumarsumit68439-code/nexus-ai/pull/10437) `tryAcquireHealthyHeadroom` céanna (`NEXUSAI_CHAT_ADMISSION_HEALTHY_HEADROOM`). Na mílte cliant SSE comhthráthach fada (is minic a bhíonn 40-50 ag teastáil ó oibreoirí) is a** buiséad cuimhne** ceist — méid gcarn + primary/headroom + `NEXUSAI_CHAT_MAX_INFLIGHT_BYTES` — nach teorainn crua táirge “uas 2”. Cailleann carn faoi bhrú fós le `503` in-athraithe ionas nach bhfilleann #7849.
 
 Chuig** heaps iolrú** (seanspásanna neamhspleácha V8)** inniu** :
 
@@ -704,7 +704,7 @@ Scríobh sceitse (dhá charn, dhá imleabhar — ní `deploy.replicas: 2`):
 ```yaml
 services:
   nexusai-a:
-    image: diegosouzapw/nexusai:3.8.49
+    image: kumarsumit68439-code/nexusai:3.8.49
     environment:
       DATA_DIR: /app/data
       NEXUSAI_MEMORY_MB: "12288"
@@ -713,7 +713,7 @@ services:
     volumes: [nexusai-a-data:/app/data]
     ports: ["20128:20128"]
   nexusai-b:
-    image: diegosouzapw/nexusai:3.8.49
+    image: kumarsumit68439-code/nexusai:3.8.49
     environment:
       DATA_DIR: /app/data
       NEXUSAI_MEMORY_MB: "12288"
@@ -726,7 +726,7 @@ volumes:
   nexusai-b-data:
 ```
 
-Is é [#11023](https://github.com/cheaper-inference/NexusAI/issues/11023) dlúis inphróisis (comhbhrú as an leithlis HTTP ). Is é [#8075](https://github.com/cheaper-inference/NexusAI/issues/8075) braisle loighciúil amháin ar staid marthanach roinnte.
+Is é [#11023](https://github.com/kumarsumit68439-code/nexus-ai/issues/11023) dlúis inphróisis (comhbhrú as an leithlis HTTP ). Is é [#8075](https://github.com/kumarsumit68439-code/nexus-ai/issues/8075) braisle loighciúil amháin ar staid marthanach roinnte.
 
 ## earráidí réigiúnacha Gemini taobh istigh de Docker
 
@@ -749,7 +749,7 @@ Cuir an tseirbhís a ritheann tú in ionad `nexusai` (mar shampla, `nexusai-web`
 
 ### Rogha eile ar leibhéal an óstaigh: IPv6 ag obair agus beartas réititheora
 
-D'athchóirigh tuairisceoir [#12762](https://github.com/cheaper-inference/NexusAI/issues/12762) rochtain ina dtimpeallacht trí choimeádán IPv6 a chumasú agus roghnú seoltaí glibc a athrú. Déan é seo mar rogha eile a bhaineann go sonrach leis an gcomhshaol. Deimhnigh an t-óstach oibre IPv6, coimeádán egress/routing agus rialacha balla dóiteáin sula n-athraítear roghanna réititheora. Ní bhunaíonn seoladh príobháideach ULA ann féin nascacht phoiblí IPv6.
+D'athchóirigh tuairisceoir [#12762](https://github.com/kumarsumit68439-code/nexus-ai/issues/12762) rochtain ina dtimpeallacht trí choimeádán IPv6 a chumasú agus roghnú seoltaí glibc a athrú. Déan é seo mar rogha eile a bhaineann go sonrach leis an gcomhshaol. Deimhnigh an t-óstach oibre IPv6, coimeádán egress/routing agus rialacha balla dóiteáin sula n-athraítear roghanna réititheora. Ní bhunaíonn seoladh príobháideach ULA ann féin nascacht phoiblí IPv6.
 
 Maidir le seirbhísí atá ceangailte le líonra réamhshocraithe Compose cheana féin, cuireann an blúire seo ar chumas IPv6 ar an líonra sin; coinnigh an chuid eile de do sheirbhís, poirt, toirteanna agus cumraíocht:
 

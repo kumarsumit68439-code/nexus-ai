@@ -13,7 +13,7 @@ test("KEA-10850: generationConfig.candidateCount becomes n", () => {
       contents: [{ role: "user", parts: [{ text: "Name one color." }] }],
       generationConfig: { candidateCount: 2, maxOutputTokens: 10 },
     },
-    "cheaperinference/gpt-5.4-nano",
+    "kumarsumit68439-code/gpt-5.4-nano",
     false
   ) as { n?: number };
   assert.equal(out.n, 2);

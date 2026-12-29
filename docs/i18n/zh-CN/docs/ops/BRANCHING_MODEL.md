@@ -52,7 +52,7 @@ flowchart LR
 在假设您想要的分支可合并之前，检查打开的冻结：
 
 ```bash
-gh issue list --repo cheaper-inference/NexusAI --label release-freeze --state open
+gh issue list --repo kumarsumit68439-code/nexus-ai --label release-freeze --state open
 ```
 
 合并机制（所有者`queue`标签→ Mergify）记录在[MERGE_TRAIN.md](./MERGE_TRAIN.md)中。

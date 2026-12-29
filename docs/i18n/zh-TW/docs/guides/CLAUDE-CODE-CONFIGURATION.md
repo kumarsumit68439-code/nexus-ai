@@ -71,7 +71,7 @@ Codex (`<environment_context><cwd>`) 和OpenCode (`x-opencode-session`) 的辨�
 | 標頭                       | 價值                                                     |
 | -------------------------- | -------------------------------------------------------- |
 | `x-nexusai-project`      | 項目名稱，例如`nexusai`                                |
-| `x-nexusai-project-repo` | 標準化遠程，例如`github.com/cheaper-inference/NexusAI` |
+| `x-nexusai-project-repo` | 標準化遠程，例如`github.com/kumarsumit68439-code/nexus-ai` |
 
 兩者都只是為了歸屬而閱讀；它們永遠不會轉發給上游提供者。
 

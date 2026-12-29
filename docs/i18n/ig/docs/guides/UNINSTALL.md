@@ -71,7 +71,7 @@ Koodu Claude kwesịrị ịzaghachi site na iji nhazi eweghachi. Ọ bụrụ n
 
 > [Weghachite nhazi onye ahịa](#revert-client-configuration) mbụ, mgbe NexusAI ka na-agba ọsọ.
 
-Ngwa npm zuru ụwa ọnụ nwere iwu `nexusai uninstall` (v3.8.56 +). Ọ na-ehichapụ usoro `nexusai` PM2, ọ bụrụ na ọ dị otu, ma wepụ ngwugwu npm zuru ụwa ọnụ. Site na nlele isi mmalite, otu uninstaller na-agba dị ka `npm run uninstall` na `npm run uninstall:full`. `npm run uninstall` na-amafe ngwungwu zuru ụwa ọnụ, yabụ wepụ otu nwere `npm uninstall -g nexusai`.
+Ngwa npm zuru ụwa ọnụ nwere iwu `nexusai uninstall` (v1.0.0 +). Ọ na-ehichapụ usoro `nexusai` PM2, ọ bụrụ na ọ dị otu, ma wepụ ngwugwu npm zuru ụwa ọnụ. Site na nlele isi mmalite, otu uninstaller na-agba dị ka `npm run uninstall` na `npm run uninstall:full`. `npm run uninstall` na-amafe ngwungwu zuru ụwa ọnụ, yabụ wepụ otu nwere `npm uninstall -g nexusai`.
 
 ### Debe data gị
 
@@ -139,9 +139,9 @@ docker rm nexusai
 docker volume rm nexusai-data
 
 # (Optional) Remove the image
-docker rmi cheaperinference/nexusai:latest
+docker rmi kumarsumit68439-code/nexusai:latest
 # Older installs pulled the legacy name:
-docker rmi diegosouzapw/nexusai:latest
+docker rmi kumarsumit68439-code/nexusai:latest
 ```
 
 ### Docker dere

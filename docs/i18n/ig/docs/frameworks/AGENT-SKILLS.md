@@ -17,7 +17,7 @@ Katalọgụ ahụ nwere** 45 Agent Nkà** (23 REST API + 21 CLI + 1 nhazi ọr�
 - A** canonical ID** (`omni-auth`, `cli-serve`, wdg)
 - A**SKILL.md** faịlụ na `skills/{id}/SKILL.md` na YAML frontmatter (`name`, `description`) + ọgaranya markdown ahu
 - **REST njedebe** (API nkà) ma ọ bụ**CLI subiwu** (CLI ) sitere na OpenAPI spec na ndekọ CLI
-- A**GitHub raw URL** maka mbubata ndụ: `https://raw.githubusercontent.com/cheaper-inference/NexusAI/refs/heads/main/skills/{id}/SKILL.md`
+- A**GitHub raw URL** maka mbubata ndụ: `https://raw.githubusercontent.com/kumarsumit68439-code/nexus-ai/refs/heads/main/skills/{id}/SKILL.md`
 
 ---
 
@@ -243,7 +243,7 @@ table = resp.json()["result"]["artifacts"][0]["content"]
 ### 4. Direct GitHub raw fetch (enweghị ihe nkesa achọrọ)
 
 ```bash
-BASE="https://raw.githubusercontent.com/cheaper-inference/NexusAI/refs/heads/main/skills"
+BASE="https://raw.githubusercontent.com/kumarsumit68439-code/nexus-ai/refs/heads/main/skills"
 curl "${BASE}/omni-providers/SKILL.md"
 ```
 

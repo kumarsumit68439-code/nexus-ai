@@ -478,7 +478,7 @@ codex debug models --bundled       # แสดงรายการแค็ต�
 | เซสชันยังคงสลับบัญชี / ความต่อเนื่องของแคชแคชจะหายไประหว่างเทิร์น       | ความสัมพันธ์ของเซสชัน TTL คือ `0` (ปิดใช้งาน)                                            | `sessionAffinityTtlMs`   |
 | การเชื่อมต่อหยุดทำงานโดยให้เหตุผลกลางๆ โดยไม่มีการแจ้งเตือนจากไคลเอ็นต์ | โปรแกรมเฝ้าระวังการสตรีมที่ไม่ได้ใช้งานจะถูกยิงหลังจากผ่านไป 10 นาทีโดยไม่มีก้อนอัปสตรีม | `STREAM_IDLE_TIMEOUT_MS` |
 
-การสนทนาที่เกี่ยวข้อง: [#7126](https://github.com/cheaper-inference/NexusAI/discussions/7126) (ภารกิจยาวลดลง), [#5718](https://github.com/cheaper-inference/NexusAI/discussions/5718) (เหตุใด affinity จึงปิดเป็นค่าเริ่มต้น) ติดตาม: [#7287](https://github.com/cheaper-inference/NexusAI/issues/7287).
+การสนทนาที่เกี่ยวข้อง: [#7126](https://github.com/kumarsumit68439-code/nexus-ai/discussions/7126) (ภารกิจยาวลดลง), [#5718](https://github.com/kumarsumit68439-code/nexus-ai/discussions/5718) (เหตุใด affinity จึงปิดเป็นค่าเริ่มต้น) ติดตาม: [#7287](https://github.com/kumarsumit68439-code/nexus-ai/issues/7287).
 
 ### 1. ความสัมพันธ์ของเซสชัน — ปักหมุดการสนทนาหนึ่งรายการไว้ในบัญชีเดียว
 

@@ -71,7 +71,7 @@ test("never touches a PR based on an older, already-shipped release", () => {
 });
 
 // ---------------------------------------------------------------------------
-// Pacing (incident 2026-12-06, v3.8.55 -> v3.8.56): 597 open PRs, a --limit 300 list that said
+// Pacing (incident 2026-12-06, v1.0.0 -> v1.0.0): 597 open PRs, a --limit 300 list that said
 // "success" after 300, 239 re-homes in 25 minutes and ~330 queued workflow runs that stalled the
 // merge queue. These tests pin the batching, the run-queue wait and the ordering. No network:
 // gh, sleep and the clock are injected.
@@ -516,7 +516,7 @@ test("waitForQueue: -1 neither reads nor sleeps", async () => {
   assert.equal(res.polls, 0);
 });
 
-test("listOpenPrs: more than 300 PRs come back whole (the v3.8.55 truncation)", () => {
+test("listOpenPrs: more than 300 PRs come back whole (the v1.0.0 truncation)", () => {
   const repo = fakeRepo(mkPrs(range(1, 597)));
   const prs = listOpenPrs(repo.gh, FROZEN);
   assert.equal(prs.length, 597);
@@ -706,7 +706,7 @@ test("run: nothing on the frozen base is a clean no-op", async () => {
 });
 
 // ---------------------------------------------------------------------------
-// The test merge (incident 2026-12-24, v3.8.56 -> v3.8.57): GitHub kept the test merge of 56 PRs
+// The test merge (incident 2026-12-24, v1.0.0 -> v1.0.0): GitHub kept the test merge of 56 PRs
 // on the frozen base after the retarget, because it was younger than 12 hours. Their CI ran on the
 // old code: 36 went from green to red. The rule is modelled in fakeRepo.
 // Clock: noon UTC on 2026-12-24. "Ready" = the test merge is 12 h 15 min old.

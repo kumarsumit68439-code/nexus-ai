@@ -50,8 +50,8 @@
 ## אַכִיפָה
 
 מקרים של התנהגות פוגענית, הטרדה או בלתי מקובלת אחרת עשויים להיות מדווחים למנהיגי הקהילה האחראים על האכיפה על ידי פתיחת ייעוץ אבטחה פרטי בכתובת
-<https://github.com/cheaper-inference/NexusAI/security/advisories/new>
-או על ידי שליחת דוא"ל למתחזק בכתובת diegosouza.pw@outlook.com. לאירועים רגישים לאבטחה, ראה [`SECURITY.md`](SECURITY.md). כל התלונות ייבדקו ותיבדקו במהירות ובהגינות.
+<https://github.com/kumarsumit68439-code/nexus-ai/security/advisories/new>
+או על ידי שליחת דוא"ל למתחזק בכתובת sumitjilowa34@gmail.com. לאירועים רגישים לאבטחה, ראה [`SECURITY.md`](SECURITY.md). כל התלונות ייבדקו ותיבדקו במהירות ובהגינות.
 
 כל מנהיגי הקהילה מחויבים לכבד את הפרטיות והאבטחה של המדווח בכל אירוע.
 

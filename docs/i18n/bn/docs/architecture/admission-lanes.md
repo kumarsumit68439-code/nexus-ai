@@ -124,7 +124,7 @@ fan out করে। #9654 Wave 2 থেকে, **প্রতিটি fan-out 
 
 ## 4. এক-প্রক্রিয়া দীর্ঘ `/v1/responses` (স্বাস্থ্যকর-হেডরুম)
 
-[#10437](https://github.com/cheaper-inference/NexusAI/pull/10437) যোগ করেছে `tryAcquireHealthyHeadroom` তাই দ্বিতীয় কাঠামোগত-ভারী অনুরোধ স্বীকার করা হয় যখন হিপটি `NEXUSAI_CHAT_ADMISSION_HEAP_SHED_RATIO` নিচে থাকে। `admitChatRequest` দ্বারা ব্যবহৃত BYTE পাথ (body ≥ `NEXUSAI_CHAT_LARGE_BODY_BYTES`, ডিফল্ট 256 KiB, `POST /v1/responses` সহ) ব্যবহার করে** একই** পলায়ন
+[#10437](https://github.com/kumarsumit68439-code/nexus-ai/pull/10437) যোগ করেছে `tryAcquireHealthyHeadroom` তাই দ্বিতীয় কাঠামোগত-ভারী অনুরোধ স্বীকার করা হয় যখন হিপটি `NEXUSAI_CHAT_ADMISSION_HEAP_SHED_RATIO` নিচে থাকে। `admitChatRequest` দ্বারা ব্যবহৃত BYTE পাথ (body ≥ `NEXUSAI_CHAT_LARGE_BODY_BYTES`, ডিফল্ট 256 KiB, `POST /v1/responses` সহ) ব্যবহার করে** একই** পলায়ন
 
 এই সমর্থিত** এক-প্রক্রিয়া** দুইটির বেশি সমসাময়িক দীর্ঘ SSE `/v1/responses` জন্য রেসিপি: প্রাথমিক + হেলদি-হেডরুম বাড়ান যতদূর গাদা এবং প্রক্রিয়া-ওয়াইড ইনফ্লাইট-বাইট বাজেট (`NEXUSAI_CHAT_MAX_INFLIGHT_BYTES` / #10110) অনুমতি দেয়। দশটি দীর্ঘ SSE ক্লায়েন্ট (40-50) হল সেই মেমরি-বাজেট প্রশ্ন, একটি কঠিন "সর্বোচ্চ 2" পণ্যের সীমা নয়। একটি চাপযুক্ত স্তূপ এখনও পুনঃপ্রয়াসযোগ্য `503` দিয়ে সেড করে তাই #7849 ফিরে আসে না।
 

@@ -168,8 +168,8 @@ Uvjerite se da je `copilot-m365-web` omogućen** Dashboard → Providers** . Pro
 
 ## Reference
 
-- Izdanje: [#12779](https://github.com/cheaper-inference/NexusAI/issues/12779)
-- Diskusija: [#12756](https://github.com/cheaper-inference/NexusAI/discussions/12756)
+- Izdanje: [#12779](https://github.com/kumarsumit68439-code/nexus-ai/issues/12779)
+- Diskusija: [#12756](https://github.com/kumarsumit68439-code/nexus-ai/discussions/12756)
 - Izvor: `src/shared/constants/providers/web-cookie.ts` (definicija provajdera)
 - HAR uvoz: `src/shared/utils/m365HarImport.ts`
 - Polja vjerodajnica: `src/shared/providers/webSessionCredentials.ts`

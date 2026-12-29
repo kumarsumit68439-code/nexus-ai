@@ -5,7 +5,7 @@
 ---
 
 - **Stav:** Navrhovaný — vyžaduje schválenie správcu pred spustením práce
-- **Problém so sledovaním:** [#8075](https://github.com/cheaper-inference/NexusAI/issues/8075)
+- **Problém so sledovaním:** [#8075](https://github.com/kumarsumit68439-code/nexus-ai/issues/8075)
 - **Rozsah:** Iba perzistentná architektúra; toto rozhodnutie nepridáva ani nevyberá externú databázu
 
 ## Kontext

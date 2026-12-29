@@ -215,7 +215,7 @@ livenessProbe:
 
 **M'għandekx** punt kubelet** ħajja** `/api/monitoring/health`. Dik it-triq tagħmel xogħol DB/monitoring reali u se tkun pożittiva falza taħt tagħbija.
 
-Relatati: [#10052](https://github.com/cheaper-inference/NexusAI/issues/10052) (sondi waqt li l-linja tal-avvenimenti hija okkupata), [#9685](https://github.com/cheaper-inference/NexusAI/issues/9685) / [#10055](https://github.com/cheaper-inference/NexusAI/pull/10055) (hog tal-ipprezzar tal-katalgu), [#10117](https://github.com/cheaper-inference/NexusAI/issues/10117) (hog ta 'kompressjoni ta' token-count).
+Relatati: [#10052](https://github.com/kumarsumit68439-code/nexus-ai/issues/10052) (sondi waqt li l-linja tal-avvenimenti hija okkupata), [#9685](https://github.com/kumarsumit68439-code/nexus-ai/issues/9685) / [#10055](https://github.com/kumarsumit68439-code/nexus-ai/pull/10055) (hog tal-ipprezzar tal-katalgu), [#10117](https://github.com/kumarsumit68439-code/nexus-ai/issues/10117) (hog ta 'kompressjoni ta' token-count).
 
 ### systemd watchdog (linja ta' avveniment iffriżat)
 

@@ -33,7 +33,7 @@ docker buildx imagetools inspect ghcr.io/cheaper-inference/nexusai:<version> --f
 docker buildx imagetools inspect ghcr.io/cheaper-inference/nexusai:<version> --format '{{ json .Provenance }}'
 ```
 
-समान आदेश `-web`, `-bun`, आणि `-web-bun` टॅग प्रत्ययांसह आणि Docker हबवरील `diegosouzapw/nexusai` प्रतिमेसह कार्य करतात.
+समान आदेश `-web`, `-bun`, आणि `-web-bun` टॅग प्रत्ययांसह आणि Docker हबवरील `kumarsumit68439-code/nexusai` प्रतिमेसह कार्य करतात.
 
 ## ⚠️ CVE भिन्नता (osv/Trivy गेट्स ब्लॉक करणारे)
 

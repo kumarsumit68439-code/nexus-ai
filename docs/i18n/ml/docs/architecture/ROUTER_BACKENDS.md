@@ -4,7 +4,7 @@
 
 ---
 
-> **നില:** അംഗീകരിച്ചു ·** സന്ദർഭം:** [#5670](https://github.com/cheaper-inference/NexusAI/issues/5670), [#5603](https://github.com/cheaper-inference/NexusAI/issues/5603) ·** കരാർ:** `domain/routing/routerBackends.ts` (ടൈപ്പ് ചെയ്ത രജിസ്ട്രി — കോഡ് [#5868](https://github.com/cheaper-inference/NexusAI/pull/5868) ഉള്ള ലാൻഡ്സ്)
+> **നില:** അംഗീകരിച്ചു ·** സന്ദർഭം:** [#5670](https://github.com/kumarsumit68439-code/nexus-ai/issues/5670), [#5603](https://github.com/kumarsumit68439-code/nexus-ai/issues/5603) ·** കരാർ:** `domain/routing/routerBackends.ts` (ടൈപ്പ് ചെയ്ത രജിസ്ട്രി — കോഡ് [#5868](https://github.com/kumarsumit68439-code/nexus-ai/pull/5868) ഉള്ള ലാൻഡ്സ്)
 
 `ts` (നേറ്റീവ്), `bifrost`, `cliproxy`, `9router`, VibeProxy-അനുയോജ്യമായ എഞ്ചിനുകൾ എങ്ങനെ പരസ്പരം ബന്ധപ്പെട്ടിരിക്കുന്നുവെന്ന് ഈ ADR പിൻ ചെയ്യുന്നു, അതിനാൽ വാസ്തുവിദ്യാപരമായി വ്യത്യസ്തമായ രണ്ട് കാര്യങ്ങൾ സംയോജിപ്പിക്കുന്നത് സംഭാവകർ നിർത്തുന്നു. ആ മോഡലിൻ്റെ സത്യത്തിൻ്റെ ഏക ഉറവിടമായി റൂട്ടർ-ബാക്കെൻഡ്-രജിസ്ട്രി വർക്ക് അവതരിപ്പിച്ച ടൈപ്പ് ചെയ്ത രജിസ്ട്രി ഇത് രേഖപ്പെടുത്തുന്നു.
 
@@ -31,7 +31,7 @@
 
 ## രജിസ്ട്രി — സത്യത്തിൻ്റെ ഏക ഉറവിടം
 
-`domain/routing/routerBackends.ts` കരാർ ( [#5868](https://github.com/cheaper-inference/NexusAI/pull/5868) ഉള്ള കോഡ്) ഓരോ എഞ്ചിനും അതിൻ്റെ ജീവിതചക്രം, കഴിവുകൾ, സേവന ഐഡൻ്റിറ്റി, ഡിഫോൾട്ട് പോർട്ട്, ഹെൽത്ത് കോൺഫിഗറേഷൻ, ടെലിമെട്രി സപ്പോർട്ട് എന്നിവയോടൊപ്പം ഒരിക്കൽ പ്രഖ്യാപിക്കുന്നു. ഉപഭോക്താക്കൾ ഓരോ സൈഡ്കാറിനും പ്രത്യേക കേസിംഗിന് പകരം `getRouterBackend(id)`, `listRouterBackends()`, `listRouterBackendsByCapability(cap)` എന്നിവയിലൂടെ എഞ്ചിനുകൾ നോക്കുന്നു.
+`domain/routing/routerBackends.ts` കരാർ ( [#5868](https://github.com/kumarsumit68439-code/nexus-ai/pull/5868) ഉള്ള കോഡ്) ഓരോ എഞ്ചിനും അതിൻ്റെ ജീവിതചക്രം, കഴിവുകൾ, സേവന ഐഡൻ്റിറ്റി, ഡിഫോൾട്ട് പോർട്ട്, ഹെൽത്ത് കോൺഫിഗറേഷൻ, ടെലിമെട്രി സപ്പോർട്ട് എന്നിവയോടൊപ്പം ഒരിക്കൽ പ്രഖ്യാപിക്കുന്നു. ഉപഭോക്താക്കൾ ഓരോ സൈഡ്കാറിനും പ്രത്യേക കേസിംഗിന് പകരം `getRouterBackend(id)`, `listRouterBackends()`, `listRouterBackendsByCapability(cap)` എന്നിവയിലൂടെ എഞ്ചിനുകൾ നോക്കുന്നു.
 
 | ബാക്കെൻഡ്   | ജീവിത ചക്രം  | സേവനം (ആക്സിസ് എ) | റിലേ ബാക്കെൻഡ് (ആക്സിസ് ബി) | ആരോഗ്യം       | ഡിഫോൾട്ട് പോർട്ട് |
 | ----------- | ------------ | ----------------- | --------------------------- | ------------- | ----------------- |
@@ -41,7 +41,7 @@
 | `9router`   | `supervised` | `9router`         | — (ദാതാവ്)                  | `/api/health` | 20130             |
 | `vibeproxy` | `external`   | —                 | — (ദാതാവ് അഡാപ്റ്റർ)        | `/v1/models`  | —                 |
 
-¹ ഒരു `supervised` ഉൾച്ചേർത്ത സേവനത്തിലേക്കുള്ള Bifrost-ൻ്റെ പ്രമോഷൻ ( `/api/services/bifrost/` ൽ നിന്ന്installable/startable ) [#5817](https://github.com/cheaper-inference/NexusAI/pull/5817) ൽ ട്രാക്ക് ചെയ്യപ്പെടുന്നു; ഇത് ലയിക്കുന്നത് വരെ, Bifrost `external` -only ആണ് ( `BIFROST_BASE_URL` വഴി മാത്രം എത്തിച്ചേരാനാകും).
+¹ ഒരു `supervised` ഉൾച്ചേർത്ത സേവനത്തിലേക്കുള്ള Bifrost-ൻ്റെ പ്രമോഷൻ ( `/api/services/bifrost/` ൽ നിന്ന്installable/startable ) [#5817](https://github.com/kumarsumit68439-code/nexus-ai/pull/5817) ൽ ട്രാക്ക് ചെയ്യപ്പെടുന്നു; ഇത് ലയിക്കുന്നത് വരെ, Bifrost `external` -only ആണ് ( `BIFROST_BASE_URL` വഴി മാത്രം എത്തിച്ചേരാനാകും).
 
 `capabilities` (`chat`, `responses`, `streaming`, `tools`, `vision`, `oauth-backed`, `dashboard-embed`, `model-sync`, `native-hot-path`) ഓരോ ഐഡി ബ്രാഞ്ചുകളും ഹാർഡ്-കോഡിംഗ് ചെയ്യുന്നതിനുപകരം ഒരു എഞ്ചിന് യഥാർത്ഥത്തിൽ എന്താണ് ചെയ്യാൻ കഴിയുക എന്നതിനെ അടിസ്ഥാനമാക്കി കോളർമാരെ ഫിൽട്ടർ ചെയ്യാൻ അനുവദിക്കുക.
 
@@ -102,7 +102,7 @@ child process-കൾ spawn ചെയ്യുന്നതിനാൽ, `src/serv
   - `ts` / പോസ്റ്റ്-ഫാൾബാക്ക്: നേറ്റീവ് `open-sse` translator/executor പൈപ്പ്ലൈൻ.
 - **ശാന്തമാകൂ:** `bifrostCooldown.ts` ൽ per-`baseUrl` പരാജയം കൂൾഡൗൺ.
 
-തിരഞ്ഞെടുപ്പ് ആണ്** ഇന്ന് റിലേ ലെവലിൽ എല്ലാം അല്ലെങ്കിൽ ഒന്നുമില്ല** — `release/v3.8.43` യിൽ ഓരോ ദാതാവും അല്ലെങ്കിൽ ഓരോ അഭ്യർത്ഥനയും ഉള്ള എഞ്ചിൻ സ്വാപ്പ് ഇല്ല. സൈഡ്കാർ-മാനിഫെസ്റ്റ് വർക്ക് ( [#5869](https://github.com/cheaper-inference/NexusAI/pull/5869) മാനിഫെസ്റ്റ് + [#5870](https://github.com/cheaper-inference/NexusAI/pull/5870) `shouldTryBifrostForRequest`) വഴി ഓരോ-അഭ്യർത്ഥന ഗേറ്റ് ചേർക്കുന്നു, ഇത് `auto` മാനിഫെസ്റ്റ്-യോഗ്യരായ ദാതാക്കളെ മാത്രം Bifrost വഴി റൂട്ട് ചെയ്യാൻ അനുവദിക്കുന്നു.
+തിരഞ്ഞെടുപ്പ് ആണ്** ഇന്ന് റിലേ ലെവലിൽ എല്ലാം അല്ലെങ്കിൽ ഒന്നുമില്ല** — `release/v3.8.43` യിൽ ഓരോ ദാതാവും അല്ലെങ്കിൽ ഓരോ അഭ്യർത്ഥനയും ഉള്ള എഞ്ചിൻ സ്വാപ്പ് ഇല്ല. സൈഡ്കാർ-മാനിഫെസ്റ്റ് വർക്ക് ( [#5869](https://github.com/kumarsumit68439-code/nexus-ai/pull/5869) മാനിഫെസ്റ്റ് + [#5870](https://github.com/kumarsumit68439-code/nexus-ai/pull/5870) `shouldTryBifrostForRequest`) വഴി ഓരോ-അഭ്യർത്ഥന ഗേറ്റ് ചേർക്കുന്നു, ഇത് `auto` മാനിഫെസ്റ്റ്-യോഗ്യരായ ദാതാക്കളെ മാത്രം Bifrost വഴി റൂട്ട് ചെയ്യാൻ അനുവദിക്കുന്നു.
 
 ## ഡാഷ്ബോർഡ് സംയോജനം
 

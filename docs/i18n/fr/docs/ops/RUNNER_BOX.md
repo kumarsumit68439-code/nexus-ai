@@ -60,7 +60,7 @@ le worker signale le job comme annulé et le listener se remet en ligne de lui-m
 Le paramètre `KillMode=process` par défaut du runner laisse `Runner.Worker → npm → next-build`
 actif lorsqu'une unité est arrêtée ou redémarrée — un build orphelin continue de consommer de la RAM et
 du CPU sans qu'aucun job ne lui soit associé. Chaque unité NexusAI comporte un drop-in
-(`/etc/systemd/system/actions.runner.diegosouzapw-NexusAI.<name>.service.d/10-killmode.conf`)
+(`/etc/systemd/system/actions.runner.kumarsumit68439-code-NexusAI.<name>.service.d/10-killmode.conf`)
 avec `KillMode=mixed` : SIGTERM est d'abord envoyé au listener, puis SIGKILL à l'ensemble du cgroup à
 `TimeoutStop`. Ce paramètre prend effet au prochain redémarrage de l'unité — redémarrez **un seul runner à
 la fois, uniquement lorsqu'il est inactif**, en effectuant la vérification d'inactivité et le redémarrage dans la même commande.

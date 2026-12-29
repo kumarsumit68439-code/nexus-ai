@@ -121,7 +121,7 @@ błędu 503 w innej”) jest bezwarunkowo egzekwowane przez system 1, a przez sy
 
 ## 4. Jednoprocesowy długi `/v1/responses` (zdrowy zapas)
 
-[#10437](https://github.com/cheaper-inference/NexusAI/pull/10437) dodał `tryAcquireHealthyHeadroom`, więc drugie żądanie o dużej strukturze zostaje przyjęte, gdy sterta znajduje się poniżej `NEXUSAI_CHAT_ADMISSION_HEAP_SHED_RATIO`. Ścieżka BYTE używana przez `admitChatRequest` (ciała ≥ `NEXUSAI_CHAT_LARGE_BODY_BYTES`, domyślnie 256 KiB, łącznie `POST /v1/responses`) wykorzystuje** To samo** ucieczka.
+[#10437](https://github.com/kumarsumit68439-code/nexus-ai/pull/10437) dodał `tryAcquireHealthyHeadroom`, więc drugie żądanie o dużej strukturze zostaje przyjęte, gdy sterta znajduje się poniżej `NEXUSAI_CHAT_ADMISSION_HEAP_SHED_RATIO`. Ścieżka BYTE używana przez `admitChatRequest` (ciała ≥ `NEXUSAI_CHAT_LARGE_BODY_BYTES`, domyślnie 256 KiB, łącznie `POST /v1/responses`) wykorzystuje** To samo** ucieczka.
 
 To jest obsługiwane** jednoprocesowy** przepis na więcej niż dwa równoczesne długie SSE `/v1/responses`: zwiększ podstawowy zapas + tylko na tyle, na ile pozwala sterta i budżet bajtów w trakcie całego procesu (`NEXUSAI_CHAT_MAX_INFLIGHT_BYTES` / #10110). Dziesiątki długich klientów SSE (40–50) to kwestia budżetu pamięci, a nie sztywnego limitu produktów „maks. 2”. Sterta pod ciśnieniem nadal się zrzuca z możliwością ponownej próby `503`, więc #7849 nie powraca.
 

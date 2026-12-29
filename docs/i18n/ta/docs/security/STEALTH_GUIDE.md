@@ -193,7 +193,7 @@ Please submit an appeal to continue using this product.
 
 - `open-sse/executors/antigravity.ts` — `process.env.ANTIGRAVITY_CREDITS` வாசிக்கிறது
 - `src/lib/oauth/providers/antigravity.ts` — நற்சான்றிதழ் பிளம்பிங்
-- அசல் சம்பவ அறிக்கை: விவாதம் [#1183](https://github.com/cheaper-inference/NexusAI/discussions/1183)
+- அசல் சம்பவ அறிக்கை: விவாதம் [#1183](https://github.com/kumarsumit68439-code/nexus-ai/discussions/1183)
 
 ### `cli` சுயவிவரத்திற்கான விருப்பமான Go TLS சைட்கார்
 

@@ -4,7 +4,7 @@
 
 ---
 
-> **Կարգավիճակը:** Ընդունված ·** Համատեքստ:** [#5670](https://github.com/cheaper-inference/NexusAI/issues/5670), [#5603](https://github.com/cheaper-inference/NexusAI/issues/5603) ·** Պայմանագիր:** `domain/routing/routerBackends.ts` (մուտքագրված գրանցամատյանում — կոդը տեղավորում է [#5868](https://github.com/cheaper-inference/NexusAI/pull/5868) ով)
+> **Կարգավիճակը:** Ընդունված ·** Համատեքստ:** [#5670](https://github.com/kumarsumit68439-code/nexus-ai/issues/5670), [#5603](https://github.com/kumarsumit68439-code/nexus-ai/issues/5603) ·** Պայմանագիր:** `domain/routing/routerBackends.ts` (մուտքագրված գրանցամատյանում — կոդը տեղավորում է [#5868](https://github.com/kumarsumit68439-code/nexus-ai/pull/5868) ով)
 
 Այս ADR ցույց է տալիս, թե ինչպես են փոխկապակցված `ts` (հայրենի), `bifrost`, `cliproxy`, `9router` և VibeProxy-ի հետ համատեղելի շարժիչները, այնպես որ մասնակիցները դադարում են միավորել երկու բաներ, որոնք ճարտարապետական առումով տարբեր են: Այն փաստագրում է մուտքագրված ռեեստրը, որը ներկայացված է router-backend-registry աշխատանքով որպես այդ մոդելի ճշմարտության միակ աղբյուր:
 
@@ -32,7 +32,7 @@
 
 ## Գրանցամատյանը — ճշմարտության մեկ աղբյուր
 
-`domain/routing/routerBackends.ts` պայմանագիրը (կոդը հայտնվում է [#5868](https://github.com/cheaper-inference/NexusAI/pull/5868) հետ) մեկ անգամ հայտարարում է յուրաքանչյուր շարժիչ՝ իր կյանքի ցիկլով, հնարավորություններով, ծառայության ինքնությամբ, լռելյայն միացքով, առողջության կոնֆիգուրացիայով և հեռաչափության աջակցությամբ: Սպառողները շարժիչները փնտրում են `getRouterBackend(id)`, `listRouterBackends()` և `listRouterBackendsByCapability(cap)` միջոցով՝ յուրաքանչյուր կողային կողքի հատուկ պատյանով:
+`domain/routing/routerBackends.ts` պայմանագիրը (կոդը հայտնվում է [#5868](https://github.com/kumarsumit68439-code/nexus-ai/pull/5868) հետ) մեկ անգամ հայտարարում է յուրաքանչյուր շարժիչ՝ իր կյանքի ցիկլով, հնարավորություններով, ծառայության ինքնությամբ, լռելյայն միացքով, առողջության կոնֆիգուրացիայով և հեռաչափության աջակցությամբ: Սպառողները շարժիչները փնտրում են `getRouterBackend(id)`, `listRouterBackends()` և `listRouterBackendsByCapability(cap)` միջոցով՝ յուրաքանչյուր կողային կողքի հատուկ պատյանով:
 
 | Backend     | Կյանքի ցիկլը | Ծառայություն (առանցք A) | Ռելե հետնամաս (առանցք B) | Առողջություն  | Կանխադրված նավահանգիստ |
 | ----------- | ------------ | ----------------------- | ------------------------ | ------------- | ---------------------- |
@@ -42,7 +42,7 @@
 | `9router`   | `supervised` | `9router`               | — (մատակարար)            | `/api/health` | 20130                  |
 | `vibeproxy` | `external`   | —                       | — (մատակարարի ադապտեր)   | `/v1/models`  | —                      |
 
-¹ Bifrost-ի առաջխաղացումը `supervised` ներկառուցված ծառայությանը (installable/startable ից `/api/services/bifrost/` ից) հետևվում է [#5817](https://github.com/cheaper-inference/NexusAI/pull/5817) ում; մինչև այն միաձուլվի, Bifrost-ը `external` -only է (հասանելի է բացառապես `BIFROST_BASE_URL` միջոցով):
+¹ Bifrost-ի առաջխաղացումը `supervised` ներկառուցված ծառայությանը (installable/startable ից `/api/services/bifrost/` ից) հետևվում է [#5817](https://github.com/kumarsumit68439-code/nexus-ai/pull/5817) ում; մինչև այն միաձուլվի, Bifrost-ը `external` -only է (հասանելի է բացառապես `BIFROST_BASE_URL` միջոցով):
 
 `capabilities` (`chat`, `responses`, `streaming`, `tools`, `vision`, `oauth-backed`, `dashboard-embed`, `model-sync`, `native-hot-path`) թույլ է տալիս զանգահարողներին զտել ըստ այն բանի, թե ինչ կարող է իրականում անել շարժիչը, այլ ոչ թե կոշտ կոդավորման յուրաքանչյուր id ճյուղերը:
 
@@ -100,7 +100,7 @@
   - `ts` / հետընտրական. հայրենի `open-sse` translator/executor խողովակաշարը:
 - **Սառեցում:** per-`baseUrl` ձախողման սառեցում `bifrostCooldown.ts` ում:
 
-Ընտրությունն է** ամեն ինչ կամ ոչինչ այսօր ռելեի մակարդակում** — չկա մեկ մատակարարի կամ յուրաքանչյուր հարցման շարժիչի փոխանակում `release/v3.8.43` ում: Մեկ հարցման դարպասն ավելացվում է կողային մանիֆեստի աշխատանքի միջոցով ( [#5869](https://github.com/cheaper-inference/NexusAI/pull/5869) manifest + [#5870](https://github.com/cheaper-inference/NexusAI/pull/5870) `shouldTryBifrostForRequest`), որը թույլ է տալիս `auto` ուղևորել միայն մանիֆեստներին համապատասխանող մատակարարներին Bifrost-ի միջոցով:
+Ընտրությունն է** ամեն ինչ կամ ոչինչ այսօր ռելեի մակարդակում** — չկա մեկ մատակարարի կամ յուրաքանչյուր հարցման շարժիչի փոխանակում `release/v3.8.43` ում: Մեկ հարցման դարպասն ավելացվում է կողային մանիֆեստի աշխատանքի միջոցով ( [#5869](https://github.com/kumarsumit68439-code/nexus-ai/pull/5869) manifest + [#5870](https://github.com/kumarsumit68439-code/nexus-ai/pull/5870) `shouldTryBifrostForRequest`), որը թույլ է տալիս `auto` ուղևորել միայն մանիֆեստներին համապատասխանող մատակարարներին Bifrost-ի միջոցով:
 
 ## Վահանակի ինտեգրում
 

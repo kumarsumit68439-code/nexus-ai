@@ -479,7 +479,7 @@ Divi NexusAI noklusējuma iestatījumi var klusi sabotēt vairāku stundu Codex 
 | Sesija turpina pārslēgt kontus / tiek zaudēta uzvednes kešatmiņas nepārtrauktība starp pagriezieniem | Sesijas radniecība TTL ir `0` (atspējota)                                   | `sessionAffinityTtlMs`   |
 | Savienojums pazūd prāta vidū, bez uzvednes, kas vērsta uz klientu                                    | Straumes dīkstāves sargsuns tika izšauts pēc 10 minūtēm bez augšteces daļas | `STREAM_IDLE_TIMEOUT_MS` |
 
-Saistītās diskusijas: [#7126](https://github.com/cheaper-inference/NexusAI/discussions/7126) (ilgi uzdevumu kritumi), [#5718](https://github.com/cheaper-inference/NexusAI/discussions/5718) (kāpēc afinitāte ir izslēgta pēc noklusējuma). Izsekošana: [#7287](https://github.com/cheaper-inference/NexusAI/issues/7287).
+Saistītās diskusijas: [#7126](https://github.com/kumarsumit68439-code/nexus-ai/discussions/7126) (ilgi uzdevumu kritumi), [#5718](https://github.com/kumarsumit68439-code/nexus-ai/discussions/5718) (kāpēc afinitāte ir izslēgta pēc noklusējuma). Izsekošana: [#7287](https://github.com/kumarsumit68439-code/nexus-ai/issues/7287).
 
 ### 1. Session Affinity — piesprauž vienu sarunu vienam kontam
 

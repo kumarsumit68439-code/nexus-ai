@@ -970,7 +970,7 @@
       "notRequired": "Radar trenutno ne potrebuje zvezdice GitHub.",
       "forgotten": "Pooblastilo za radar star je očiščeno.",
       "not_starred": "Vaše zvezdice še nismo našli. Označite skladišče z zvezdico in nato znova preverite.",
-      "recheckHint": "Obiščite https://github.com/cheaper-inference/NexusAI, in zaženite nexusai radar star --recheck.",
+      "recheckHint": "Obiščite https://github.com/kumarsumit68439-code/nexus-ai, in zaženite nexusai radar star --recheck.",
       "expired": "pooblastilo GitHub je poteklo. Ponovno zaženite ukaz.",
       "denied": "avtorizacija GitHub je bila zavrnjena.",
       "tryLater": "Preverjanje z radarsko zvezdico trenutno ni na voljo. Poskusite znova pozneje.",

@@ -67,7 +67,7 @@ runner의 기본 `KillMode=process`는 유닛이 중지되거나 재시작될 �
 `Runner.Worker → npm → next-build`를 계속 실행된 상태로 남깁니다. 이 고아 빌드는
 연결된 작업 없이 RAM과 CPU를 계속 소모합니다. 모든 NexusAI 유닛에는
 `KillMode=mixed`가 설정된 drop-in
-(`/etc/systemd/system/actions.runner.diegosouzapw-NexusAI.<name>.service.d/10-killmode.conf`)이
+(`/etc/systemd/system/actions.runner.kumarsumit68439-code-NexusAI.<name>.service.d/10-killmode.conf`)이
 있습니다. 먼저 listener에 SIGTERM을 보내고, `TimeoutStop` 시점에 전체 cgroup에
 SIGKILL을 보냅니다. 이 설정은 유닛이 다음에 재시작될 때 적용됩니다. **한 번에
 runner 하나만, 유휴 상태일 때에만** 재시작하고, 유휴 상태 확인과 재시작을 동일한

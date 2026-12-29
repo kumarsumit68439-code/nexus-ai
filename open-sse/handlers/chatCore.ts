@@ -3344,7 +3344,7 @@ async function handleChatCoreInner({
     model: `${provider}/${model}`,
     stream,
   };
-  if (provider === "cheaperinference" && targetFormat === FORMATS.CLAUDE) {
+  if (provider === "kumarsumit68439-code" && targetFormat === FORMATS.CLAUDE) {
     // Translation can consume an explicit opt-out. Attempt defaults still consult the raw body,
     // so a request that opts out must not join one that receives an inferred effort.
     for (const field of ["reasoning_effort", "reasoning", "thinking", "output_config"] as const) {

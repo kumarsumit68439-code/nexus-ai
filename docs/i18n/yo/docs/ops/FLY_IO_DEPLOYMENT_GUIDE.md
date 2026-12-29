@@ -89,7 +89,7 @@ flyctl version
 ### 4.1 Kọ koodu naa ki o tẹ Itọsọna naa sii
 
 ```powershell
-git clone https://github.com/cheaper-inference/NexusAI.git
+git clone https://github.com/kumarsumit68439-code/nexus-ai.git
 cd NexusAI
 ```
 
@@ -293,7 +293,7 @@ Fly yoo ṣe imudojuiwọn yiyi ti awọn ẹrọ laifọwọyi.
 
 ### 9.1 Titọpa Awọn imudojuiwọn Ibi-ipamọ Ilọsiwaju Lakoko ti o ṣe itọju `fly.toml` orita rẹ
 
-Ti ibi ipamọ lọwọlọwọ ba jẹ orita ati pe o fẹ lati mu awọn imudojuiwọn ṣiṣẹpọ lati oke `https://github.com/cheaper-inference/NexusAI`, tẹle ṣiṣan iṣẹ ni isalẹ.
+Ti ibi ipamọ lọwọlọwọ ba jẹ orita ati pe o fẹ lati mu awọn imudojuiwọn ṣiṣẹpọ lati oke `https://github.com/kumarsumit68439-code/nexus-ai`, tẹle ṣiṣan iṣẹ ni isalẹ.
 
 Ni akọkọ, ṣayẹwo awọn isakoṣo latọna jijin rẹ:
 
@@ -309,7 +309,7 @@ O yẹ ki o wo o kere ju:
 Ti ko ba tunto `upstream`, fi kun:
 
 ```powershell
-git remote add upstream https://github.com/cheaper-inference/NexusAI.git
+git remote add upstream https://github.com/kumarsumit68439-code/nexus-ai.git
 ```
 
 Ṣaaju mimuuṣiṣẹpọ pẹlu oke, mu awọn adehun tuntun ati awọn afi:

@@ -4,7 +4,7 @@
 
 ---
 
-> **Estado:** Aceptado ·** Contexto:** [#5670](https://github.com/cheaper-inference/NexusAI/issues/5670), [#5603](https://github.com/cheaper-inference/NexusAI/issues/5603) ·** Contrato:** `domain/routing/routerBackends.ts` (el código — del registro escrito llega con [#5868](https://github.com/cheaper-inference/NexusAI/pull/5868) )
+> **Estado:** Aceptado ·** Contexto:** [#5670](https://github.com/kumarsumit68439-code/nexus-ai/issues/5670), [#5603](https://github.com/kumarsumit68439-code/nexus-ai/issues/5603) ·** Contrato:** `domain/routing/routerBackends.ts` (el código — del registro escrito llega con [#5868](https://github.com/kumarsumit68439-code/nexus-ai/pull/5868) )
 
 Este ADR precisa cómo los motores compatibles con `ts` (nativo), `bifrost`, `cliproxy`, `9router` y VibeProxy se relacionan entre sí, para que los contribuyentes dejen de combinar dos cosas que son arquitectónicamente distintas. Documenta el registro escrito introducido por el trabajo de registro backend del enrutador como la única fuente de verdad para ese modelo.
 
@@ -32,7 +32,7 @@ solo era `external`.
 
 ## El registro — una única fuente de verdad.
 
-El contrato `domain/routing/routerBackends.ts` (el código termina con [#5868](https://github.com/cheaper-inference/NexusAI/pull/5868) ) declara cada motor una vez, con su ciclo de vida, capacidades, identidad del servicio, puerto predeterminado, configuración de estado y soporte de telemetría. Los consumidores buscan motores a través de `getRouterBackend(id)`, `listRouterBackends()` y `listRouterBackendsByCapability(cap)` en lugar de utilizar una carcasa especial para cada sidecar.
+El contrato `domain/routing/routerBackends.ts` (el código termina con [#5868](https://github.com/kumarsumit68439-code/nexus-ai/pull/5868) ) declara cada motor una vez, con su ciclo de vida, capacidades, identidad del servicio, puerto predeterminado, configuración de estado y soporte de telemetría. Los consumidores buscan motores a través de `getRouterBackend(id)`, `listRouterBackends()` y `listRouterBackendsByCapability(cap)` en lugar de utilizar una carcasa especial para cada sidecar.
 
 | backend     | Ciclo vital  | Servicio (eje A) | Backend del relé (eje B)   | Salud         | Puerto predeterminado |
 | ----------- | ------------ | ---------------- | -------------------------- | ------------- | --------------------- |
@@ -42,7 +42,7 @@ El contrato `domain/routing/routerBackends.ts` (el código termina con [#5868](h
 | `9router`   | `supervised` | `9router`        | — (proveedor)              | `/api/health` | 20130                 |
 | `vibeproxy` | `external`   | —                | — (adaptador de proveedor) | `/v1/models`  | —                     |
 
-¹ La promoción de Bifrost a un servicio integrado `supervised` (installable/startable de `/api/services/bifrost/`) se rastrea en [#5817](https://github.com/cheaper-inference/NexusAI/pull/5817) ; hasta que se fusiona, Bifrost es `external` -only (accesible únicamente a través de `BIFROST_BASE_URL`).
+¹ La promoción de Bifrost a un servicio integrado `supervised` (installable/startable de `/api/services/bifrost/`) se rastrea en [#5817](https://github.com/kumarsumit68439-code/nexus-ai/pull/5817) ; hasta que se fusiona, Bifrost es `external` -only (accesible únicamente a través de `BIFROST_BASE_URL`).
 
 `capabilities` (`chat`, `responses`, `streaming`, `tools`, `vision`, `oauth-backed`, `dashboard-embed`, `model-sync`, `native-hot-path`) permite a las personas que llaman filtrar por lo que un motor realmente puede hacer en lugar de codificar ramas por ID.
 
@@ -83,7 +83,7 @@ Solo la ruta del proxy de retransmisión `/api/v1/relay/chat/completions` selecc
   - `ts` / post-fallback: la canalización nativa `open-sse` translator/executor.
 - **Enfriarse:** enfriamiento de falla per-`baseUrl` en `bifrostCooldown.ts`.
 
-La selección es** todo o nada en el nivel de relevos hoy** — no hay intercambio de motor por proveedor o por solicitud en `release/v3.8.43`. La puerta por solicitud se agrega mediante el trabajo de manifiesto sidecar ( [#5869](https://github.com/cheaper-inference/NexusAI/pull/5869) manifest + [#5870](https://github.com/cheaper-inference/NexusAI/pull/5870) `shouldTryBifrostForRequest`), que permite `auto` enrutar solo proveedores elegibles para el manifiesto a través de Bifrost.
+La selección es** todo o nada en el nivel de relevos hoy** — no hay intercambio de motor por proveedor o por solicitud en `release/v3.8.43`. La puerta por solicitud se agrega mediante el trabajo de manifiesto sidecar ( [#5869](https://github.com/kumarsumit68439-code/nexus-ai/pull/5869) manifest + [#5870](https://github.com/kumarsumit68439-code/nexus-ai/pull/5870) `shouldTryBifrostForRequest`), que permite `auto` enrutar solo proveedores elegibles para el manifiesto a través de Bifrost.
 
 ## Integración con el panel
 

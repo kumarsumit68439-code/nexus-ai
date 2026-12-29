@@ -286,8 +286,8 @@ test("keeps a candidate when the same run is later listed on another branch", as
 });
 
 test("keeps a candidate when --repo is an alias for its repository", async () => {
-  const alias = "diegosouzapw/NexusAI";
-  const repository = { id: 42, full_name: "cheaper-inference/NexusAI" };
+  const alias = "kumarsumit68439-code/NexusAI";
+  const repository = { id: 42, full_name: "kumarsumit68439-code/nexus-ai" };
   const activeAliasPath = activePath.replace("owner/repo", alias);
   const jobsAliasPath = jobsPath(1).replace("owner/repo", alias);
   const listResponses = Object.fromEntries(

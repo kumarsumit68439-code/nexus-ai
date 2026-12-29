@@ -970,7 +970,7 @@
       "notRequired": "ራዳር በአሁኑ ጊዜ GitHub ኮከብ አያስፈልገውም።",
       "forgotten": "የራዳር ኮከብ ፍቃድ ጸድቷል።",
       "not_starred": "ኮከብህን እስካሁን ማግኘት አልቻልንም። ማከማቻውን ኮከብ ያድርጉ፣ ከዚያ እንደገና ያረጋግጡ።",
-      "recheckHint": "https://github.com/cheaper-inference/NexusAI, ን ይጎብኙ ከዚያ የ nexusai ራዳር ኮከብ --recheck ያሂዱ።",
+      "recheckHint": "https://github.com/kumarsumit68439-code/nexus-ai, ን ይጎብኙ ከዚያ የ nexusai ራዳር ኮከብ --recheck ያሂዱ።",
       "expired": "GitHub ፍቃድ ጊዜው አልፎበታል። ትዕዛዙን እንደገና ያሂዱ.",
       "denied": "GitHub ፍቃድ ተከልክሏል።",
       "tryLater": "የራዳር ኮከብ ማረጋገጫ ለጊዜው አይገኝም። ቆይተው እንደገና ይሞክሩ።",

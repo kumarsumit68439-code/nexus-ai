@@ -90,7 +90,7 @@ paths. Send the project explicitly instead: Claude Code adds any headers listed 
 | Header                     | Value                                                            |
 | -------------------------- | ---------------------------------------------------------------- |
 | `x-nexusai-project`      | Project name, e.g. `nexusai`                                   |
-| `x-nexusai-project-repo` | Normalized remote, e.g. `github.com/cheaper-inference/NexusAI` |
+| `x-nexusai-project-repo` | Normalized remote, e.g. `github.com/kumarsumit68439-code/nexus-ai` |
 
 Both are only read for attribution; they are never forwarded to the upstream provider.
 

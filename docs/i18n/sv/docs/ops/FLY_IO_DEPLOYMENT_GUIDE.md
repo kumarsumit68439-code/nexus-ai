@@ -89,7 +89,7 @@ flyctl version
 ### 4.1 Klona koden och gå in i katalogen
 
 ```powershell
-git clone https://github.com/cheaper-inference/NexusAI.git
+git clone https://github.com/kumarsumit68439-code/nexus-ai.git
 cd NexusAI
 ```
 
@@ -293,7 +293,7 @@ Fly kommer automatiskt att utföra en rullande uppdatering av maskiner.
 
 ### 9.1 Spåra uppströmsförrådsuppdateringar samtidigt som du bevarar din gaffels `fly.toml`
 
-Om det aktuella förvaret är en gaffel och du vill synkronisera uppdateringar från uppströms `https://github.com/cheaper-inference/NexusAI`, följ arbetsflödet nedan.
+Om det aktuella förvaret är en gaffel och du vill synkronisera uppdateringar från uppströms `https://github.com/kumarsumit68439-code/nexus-ai`, följ arbetsflödet nedan.
 
 Verifiera först dina fjärrkontroller:
 
@@ -309,7 +309,7 @@ Du bör se åtminstone:
 Om `upstream` inte är konfigurerad, lägg till det:
 
 ```powershell
-git remote add upstream https://github.com/cheaper-inference/NexusAI.git
+git remote add upstream https://github.com/kumarsumit68439-code/nexus-ai.git
 ```
 
 Innan du synkroniserar med uppströms, hämta de senaste commits och taggarna:

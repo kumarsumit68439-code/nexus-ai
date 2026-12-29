@@ -58,9 +58,9 @@ function makeSkill(overrides: Partial<AgentSkill> = {}): AgentSkill {
     icon: "hub",
     endpoints: ["POST /api/providers", "GET /api/providers"],
     rawUrl:
-      "https://raw.githubusercontent.com/cheaper-inference/NexusAI/refs/heads/main/skills/omni-providers/SKILL.md",
+      "https://raw.githubusercontent.com/kumarsumit68439-code/nexus-ai/refs/heads/main/skills/omni-providers/SKILL.md",
     githubUrl:
-      "https://github.com/cheaper-inference/NexusAI/blob/main/skills/omni-providers/SKILL.md",
+      "https://github.com/kumarsumit68439-code/nexus-ai/blob/main/skills/omni-providers/SKILL.md",
     ...overrides,
   };
 }

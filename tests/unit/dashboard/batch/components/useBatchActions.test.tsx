@@ -385,7 +385,7 @@ describe("useBatchActions — sanitization invariant", () => {
     global.fetch = vi
       .fn()
       .mockRejectedValue(
-        new Error("Network failed at /home/diegosouzapw/dev/proxys/NexusAI/src/route.ts:88")
+        new Error("Network failed at /home/kumarsumit68439-code/dev/proxys/NexusAI/src/route.ts:88")
       );
 
     const hook = renderHook({}, containers);

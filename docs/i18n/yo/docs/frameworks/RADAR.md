@@ -272,7 +272,7 @@ Awọn igbega nilo `live` ninu akọsori ati pada `wrong_tier` fun eyikeyi iye m
 
 Awọn kikọ sii `GET /health` n ṣe ijabọ `starGate` pẹlu `mode` (`off` tabi `enforce`) ati `enforceAfter` (akoko akoko tabi `null`). Wiwọle yipada nikan nigbati olupin ifunni ṣeto `mode` si `enforce` ati pe eyikeyi akoko `enforceAfter` ti de. Pẹlu `enforceAfter` ṣeto si `null`, imuṣiṣẹ bẹrẹ lẹsẹkẹsẹ.
 
-Ni kete ti imuṣẹ bẹrẹ, awọn imudojuiwọn katalogi laaye, awọn igbega, awọn ipese, ati Intel nilo irawọ kan lori [ibi ipamọ NexusAI GitHub](https://github.com/cheaper-inference/NexusAI). Awọn oju-iwe ti gbogbo eniyan, awọn akopọ katalogi ati ilana, awọn itọkasi, ati ilera ifunni wa ni sisi laisi irawọ kan. Katalogi itusilẹ tun wa. Ipa ọna, `/v1/models`, ati `auto` lo katalogi itusilẹ.
+Ni kete ti imuṣẹ bẹrẹ, awọn imudojuiwọn katalogi laaye, awọn igbega, awọn ipese, ati Intel nilo irawọ kan lori [ibi ipamọ NexusAI GitHub](https://github.com/kumarsumit68439-code/nexus-ai). Awọn oju-iwe ti gbogbo eniyan, awọn akopọ katalogi ati ilana, awọn itọkasi, ati ilera ifunni wa ni sisi laisi irawọ kan. Katalogi itusilẹ tun wa. Ipa ọna, `/v1/models`, ati `auto` lo katalogi itusilẹ.
 
 ### Fun laṣẹ ati daju
 
@@ -415,7 +415,7 @@ Gbogbo awọn aaye ipari Radar nilo ijẹrisi nipasẹ `isAuthenticated()` (`src
 
 ### Bii o ṣe le firanṣẹ itọsọna igbega kan
 
-Lo [fọọmu asiwaju igbega Radar lori GitHub](https://github.com/cheaper-inference/NexusAI/issues/new?template=promotion_lead.yml) lati sọ fun wa nipa ipese olupese kan. Tẹ orukọ olupese sii, ọna asopọ ipese lori aaye tirẹ, ati kini ipese pẹlu. Ti olupese ko ba ni oju-iwe ipese, sopọ si oju-iwe akọkọ rẹ ki o ṣalaye ibiti o ti rii ipese ni awọn alaye.
+Lo [fọọmu asiwaju igbega Radar lori GitHub](https://github.com/kumarsumit68439-code/nexus-ai/issues/new?template=promotion_lead.yml) lati sọ fun wa nipa ipese olupese kan. Tẹ orukọ olupese sii, ọna asopọ ipese lori aaye tirẹ, ati kini ipese pẹlu. Ti olupese ko ba ni oju-iwe ipese, sopọ si oju-iwe akọkọ rẹ ki o ṣalaye ibiti o ti rii ipese ni awọn alaye.
 
 Ṣafikun ọjọ ipari ti o ba mọ, nibiti o ti rii ipese, ati ọna asopọ orisun lọtọ ti o ba ni ọkan. Pari awọn ijẹrisi mejeeji. Apoti ẹsan jẹ iyan. Ọna asopọ itọkasi ati awọn aaye awọn ofin eto itọkasi jẹ aṣayan mejeeji ati ti gbogbo eniyan.
 

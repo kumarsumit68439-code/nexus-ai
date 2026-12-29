@@ -70,7 +70,7 @@ Codex (`<environment_context><cwd>`) နှင့် OpenCode (`x-opencode-sessi
 | ခေါင်းစီး                  | တန်ဖိုး                                                         |
 | -------------------------- | --------------------------------------------------------------- |
 | `x-nexusai-project`      | ပရောဂျက်အမည်၊ ဥပမာ `nexusai`                                  |
-| `x-nexusai-project-repo` | ပုံမှန်အဝေးထိန်း၊ ဥပမာ `github.com/cheaper-inference/NexusAI` |
+| `x-nexusai-project-repo` | ပုံမှန်အဝေးထိန်း၊ ဥပမာ `github.com/kumarsumit68439-code/nexus-ai` |
 
 နှစ်ခုစလုံးကို ထည့်သွင်းတွက်ချက်ရန်သာ ဖတ်ရသည်။ ၎င်းတို့ကို အထက်ပိုင်းဝန်ဆောင်မှုပေးသူထံ မည်သည့်အခါမျှ မပေးပို့ပါ။
 

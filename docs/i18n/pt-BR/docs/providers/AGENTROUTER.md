@@ -68,7 +68,7 @@ docker run -d --name nexusai \
   -p 20128:20128 \
   -v nexusai-data:/app/data \
   -e ENABLE_CC_COMPATIBLE_PROVIDER=true \
-  cheaperinference/nexusai:latest
+  kumarsumit68439-code/nexusai:latest
 ```
 
 Após a reinicialização, o painel exibirá uma opção **Adicionar compatível com o Claude Code**, além

@@ -4,7 +4,7 @@
 
 ---
 
-Dan id-dokument jirreġistra d-deċiżjoni ta’ implimentazzjoni għall [-Ħruġ #7854](https://github.com/cheaper-inference/NexusAI/issues/7854). Il-prodotti pubbliċi huma rappreżentati bħala erba 'familji ta' fornituri. Ir-reġjun huwa data ta 'konnessjoni, mhux prodott separat.
+Dan id-dokument jirreġistra d-deċiżjoni ta’ implimentazzjoni għall [-Ħruġ #7854](https://github.com/kumarsumit68439-code/nexus-ai/issues/7854). Il-prodotti pubbliċi huma rappreżentati bħala erba 'familji ta' fornituri. Ir-reġjun huwa data ta 'konnessjoni, mhux prodott separat.
 
 ## Deċiżjoni
 

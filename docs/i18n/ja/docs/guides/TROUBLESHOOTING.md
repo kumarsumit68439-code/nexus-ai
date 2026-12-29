@@ -219,7 +219,7 @@ npx playwright install chromium
      [System.IO.File]::ReadAllBytes("$PWD\NexusAI.Setup.<version>.exe"))
    [Convert]::ToBase64String($b)
    ```
-   出力は`latest.yml` → `sha512`と一致する必要があります。そうでない場合は、ファイルを削除し、 [GitHubリリース ページ](https://github.com/cheaper-inference/NexusAI/releases)からのみ再ダウンロードしてください。
+   出力は`latest.yml` → `sha512`と一致する必要があります。そうでない場合は、ファイルを削除し、 [GitHubリリース ページ](https://github.com/kumarsumit68439-code/nexus-ai/releases)からのみ再ダウンロードしてください。
 2. **+除外を復元する**— 、隔離からロールバックされたアイテムを復元し、 `%LOCALAPPDATA%\Programs\NexusAI`の除外 (カスペルスキー→設定→脅威と除外) を追加してから、再インストールします。
 3. **誤検知を報告する**— <https://opentip.kaspersky.com/>。ユーザーが送信したFPレポートにより、ホワイトリストへの登録が大幅に高速化されます。
 
@@ -403,7 +403,7 @@ v3.8.0 より_前_にインポートされた接続には、接続ごとのク�
 2. **恒久的な修正：** `docker run` コマンドで `-p 127.0.0.1:20128:20128` を使用し、明示的に IPv4 へバインドします：
    ```bash
    docker run -d --name nexusai --restart unless-stopped --stop-timeout 40 \
-     -p 127.0.0.1:20128:20128 -v nexusai-data:/app/data cheaperinference/nexusai:latest
+     -p 127.0.0.1:20128:20128 -v nexusai-data:/app/data kumarsumit68439-code/nexusai:latest
    ```
    これにより IPv4 へのバインドが強制され、ホストのすべてのインターフェースでプロキシが公開されることも防げます。
 
@@ -803,7 +803,7 @@ Diagnostic matrix for the compression CCR (`ccr`) and `session-dedup` tools. For
 
 ## まだ行き詰まっていますか?
 
-- **GitHub問題**: [github.com/cheaper-inference/NexusAI/issues](https://github.com/cheaper-inference/NexusAI/issues)
+- **GitHub問題**: [github.com/kumarsumit68439-code/nexus-ai/issues](https://github.com/kumarsumit68439-code/nexus-ai/issues)
 - **建築**: 内部の詳細については、 [`docs/architecture/ARCHITECTURE.md`](../architecture/ARCHITECTURE.md)参照してください。
 - **APIリファレンス**: すべてのエンドポイントについては[`docs/reference/API_REFERENCE.md`](../reference/API_REFERENCE.md)参照してください。
 - **ヘルスダッシュボード**： チェック**ダッシュボード→ヘルス**リアルタイムのシステムステータス用

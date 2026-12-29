@@ -10,7 +10,7 @@
 
 # NexusAI — An Geata Saor AI
 
-**Cruthaithe ag [Diego Souza](https://github.com/diegosouzapw)**
+**Cruthaithe ag [Sumit Jilowa](https://github.com/kumarsumit68439-code)**
 
 <img src="../../diagrams/readme-hero.svg" width="100%" alt="NexusAI — Ná stop ag códú riamh. Gach uirlis AI → 541 soláthraí — 140+ le tairiscint saor in aisce — trí phointe deiridh amháin. Claude Code, Codex, Cursor, Cline, Copilot & Antigravity isteach i Claude / GPT / Gemini SAOR IN AISCE le hathrú uathoibríoch nuair a theipeann ar cheann acu. Sábhálann comhbhrú cruachta RTK + Caveman 15–95% de na comharthaí (~89% ar an meán) — ná sroich na teorainneacha riamh. 541 soláthraí AI · 140+ le tairiscint saor in aisce · 22 straitéis ródaithe · $0 chun tosú. ~11.8B comhartha saor in aisce in aghaidh na míosa agus gach sraith sa chatalóg á cur san áireamh, tairiscintí críochnaithe san áireamh"/>
 
@@ -31,19 +31,19 @@ Cuireann NexusAI sraitheanna saor in aisce na ndeicheanna soláthraithe AI taobh
 
 [![leagan npm](https://img.shields.io/npm/v/nexusai?logo=npm&color=e5ac82&labelColor=20211c)](https://www.npmjs.com/package/nexusai)
 [![íoslódálacha npm in aghaidh na míosa](https://img.shields.io/npm/dm/nexusai?label=npm%2Fmonth&logo=npm&color=e5ac82&labelColor=20211c)](https://www.npmjs.com/package/nexusai)
-[![Docker Hub](https://img.shields.io/docker/v/cheaperinference/nexusai?label=Docker%20Hub&logo=docker&color=e5ac82&labelColor=20211c)](https://hub.docker.com/r/cheaperinference/nexusai)
-[![tarraingtí Docker](https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2Fcheaper-inference%2FNexusAI%2FHEAD%2Fdocs%2Fbadges%2Fdocker-pulls.json&color=e5ac82&labelColor=20211c)](https://hub.docker.com/r/cheaperinference/nexusai)
-[![An eisiúint is déanaí](https://img.shields.io/github/v/release/cheaper-inference/NexusAI?label=latest%20release&logo=github&color=e5ac82&labelColor=20211c)](https://github.com/cheaper-inference/NexusAI/releases/latest)
-[![íoslódálacha sócmhainní eisiúna](https://img.shields.io/github/downloads/cheaper-inference/NexusAI/total?style=flat&label=release%20asset%20downloads&logo=github&color=e5ac82&labelColor=20211c)](https://github.com/cheaper-inference/NexusAI/releases)
-[![Réaltaí](https://img.shields.io/github/stars/cheaper-inference/NexusAI?style=flat&logo=github&logoColor=white&label=Stars&color=e5ac82&labelColor=20211c)](https://github.com/cheaper-inference/NexusAI)
+[![Docker Hub](https://img.shields.io/docker/v/kumarsumit68439-code/nexusai?label=Docker%20Hub&logo=docker&color=e5ac82&labelColor=20211c)](https://hub.docker.com/r/kumarsumit68439-code/nexusai)
+[![tarraingtí Docker](https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2Fcheaper-inference%2FNexusAI%2FHEAD%2Fdocs%2Fbadges%2Fdocker-pulls.json&color=e5ac82&labelColor=20211c)](https://hub.docker.com/r/kumarsumit68439-code/nexusai)
+[![An eisiúint is déanaí](https://img.shields.io/github/v/release/kumarsumit68439-code/nexus-ai?label=latest%20release&logo=github&color=e5ac82&labelColor=20211c)](https://github.com/kumarsumit68439-code/nexus-ai/releases/latest)
+[![íoslódálacha sócmhainní eisiúna](https://img.shields.io/github/downloads/kumarsumit68439-code/nexus-ai/total?style=flat&label=release%20asset%20downloads&logo=github&color=e5ac82&labelColor=20211c)](https://github.com/kumarsumit68439-code/nexus-ai/releases)
+[![Réaltaí](https://img.shields.io/github/stars/kumarsumit68439-code/nexus-ai?style=flat&logo=github&logoColor=white&label=Stars&color=e5ac82&labelColor=20211c)](https://github.com/kumarsumit68439-code/nexus-ai)
 [![Ceadúnas: MIT](https://img.shields.io/badge/License-MIT-yellow.svg?style=flat-square&color=e5ac82&labelColor=20211c)](../../../LICENSE)
 
 <p align="center">
   <a href="https://www.npmjs.com/package/nexusai"><img src="../../assets/badges/npm.svg" height="48" alt="Suiteáil NexusAI le npm"/></a>
-  <a href="https://hub.docker.com/r/cheaperinference/nexusai"><img src="../../assets/badges/docker.svg" height="48" alt="Rith NexusAI le Docker"/></a>
-  <a href="https://github.com/cheaper-inference/NexusAI/releases/latest"><img src="../../assets/badges/macos.svg" height="48" alt="Íoslódáil NexusAI do macOS"/></a>
-  <a href="https://github.com/cheaper-inference/NexusAI/releases/latest"><img src="../../assets/badges/windows.svg" height="48" alt="Íoslódáil NexusAI do Windows"/></a>
-  <a href="https://github.com/cheaper-inference/NexusAI/releases/latest"><img src="../../assets/badges/linux.svg" height="48" alt="Íoslódáil NexusAI do Linux"/></a>
+  <a href="https://hub.docker.com/r/kumarsumit68439-code/nexusai"><img src="../../assets/badges/docker.svg" height="48" alt="Rith NexusAI le Docker"/></a>
+  <a href="https://github.com/kumarsumit68439-code/nexus-ai/releases/latest"><img src="../../assets/badges/macos.svg" height="48" alt="Íoslódáil NexusAI do macOS"/></a>
+  <a href="https://github.com/kumarsumit68439-code/nexus-ai/releases/latest"><img src="../../assets/badges/windows.svg" height="48" alt="Íoslódáil NexusAI do Windows"/></a>
+  <a href="https://github.com/kumarsumit68439-code/nexus-ai/releases/latest"><img src="../../assets/badges/linux.svg" height="48" alt="Íoslódáil NexusAI do Linux"/></a>
 </p>
 
 <br/>
@@ -151,8 +151,8 @@ Cuireann NexusAI sraitheanna saor in aisce na ndeicheanna soláthraithe AI taobh
 
 **👋 Lean an cothaitheoir — faigh eolas faoi sholáthraithe nua, eisiúintí & leideanna ar dtús:**
 
-[![Lean Diego ar LinkedIn](https://img.shields.io/badge/Follow_Diego_on-LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white&color=e5ac82&labelColor=20211c)](https://www.linkedin.com/in/diegosouzapw/)
-[![Lean @diegosouzapw ar GitHub](https://img.shields.io/github/followers/diegosouzapw?style=for-the-badge&logo=github&logoColor=white&label=Follow%20on%20GitHub&color=e5ac82&labelColor=20211c)](https://github.com/diegosouzapw)
+[![Lean Diego ar LinkedIn](https://img.shields.io/badge/Follow_Diego_on-LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white&color=e5ac82&labelColor=20211c)](https://www.linkedin.com/in/kumarsumit68439-code/)
+[![Lean @kumarsumit68439-code ar GitHub](https://img.shields.io/github/followers/kumarsumit68439-code?style=for-the-badge&logo=github&logoColor=white&label=Follow%20on%20GitHub&color=e5ac82&labelColor=20211c)](https://github.com/kumarsumit68439-code)
 
 [![Discord](https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white&color=e5ac82&labelColor=20211c)](https://discord.gg/U47eFqAXCn)
 [![Telegram](https://img.shields.io/badge/Telegram-26A5E4?style=for-the-badge&logo=telegram&logoColor=white&color=e5ac82&labelColor=20211c)](https://t.me/nexusaiOficial)
@@ -162,10 +162,10 @@ Cuireann NexusAI sraitheanna saor in aisce na ndeicheanna soláthraithe AI taobh
 
 **Ceisteanna, leideanna faoi sholáthraithe, treochlár & tacaíocht → [Discord](https://discord.gg/U47eFqAXCn) · [Telegram](https://t.me/nexusaiOficial) · WhatsApp [🌍 Domhanda](https://chat.whatsapp.com/FvuCbrpZmQ6I85n2vW5QIC?s=cl&p=a&mlu=4) / [🇧🇷 Brasil](https://chat.whatsapp.com/KWgatljAjmbELQory59Oti?s=cl&p=a&mlu=4) / [📢 Cainéal Oifigiúil](https://whatsapp.com/channel/0029VbDwC7A3wtb5PN6a5t2R) / [Tairseach](https://portal.sthub.com.br/communities/groups/st-hub/channels/Nexusai-World-8kRjmK)**
 
-[![Réaltaí](https://img.shields.io/github/stars/cheaper-inference/NexusAI?style=flat&logo=github&logoColor=white&label=Stars&color=e5ac82&labelColor=20211c)](https://github.com/cheaper-inference/NexusAI)
+[![Réaltaí](https://img.shields.io/github/stars/kumarsumit68439-code/nexus-ai?style=flat&logo=github&logoColor=white&label=Stars&color=e5ac82&labelColor=20211c)](https://github.com/kumarsumit68439-code/nexus-ai)
 <a href="https://trendshift.io/repositories/23589" target="_blank"><img src="https://trendshift.io/api/badge/repositories/23589" alt="cheaper-inference%2FNexusAI | Trendshift" style="width: 250px; height: 55px;" width="250" height="55"/></a>
-[![Rang Stair na Réaltaí](https://api.star-history.com/badge?repo=cheaper-inference/NexusAI&theme=dark)](https://www.star-history.com/cheaper-inference/nexusai)
-[![olud.ai](https://olud.ai/badge.php?tool=diegosouzapw-nexusai)](https://olud.ai/project/diegosouzapw-nexusai.html)
+[![Rang Stair na Réaltaí](https://api.star-history.com/badge?repo=kumarsumit68439-code/nexus-ai&theme=dark)](https://www.star-history.com/cheaper-inference/nexusai)
+[![olud.ai](https://olud.ai/badge.php?tool=kumarsumit68439-code-nexusai)](https://olud.ai/project/kumarsumit68439-code-nexusai.html)
 [![Rang GitHub](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fwww.nexusai.online%2Fdata%2Franking-badges.json&query=%24.values.globalRank&label=GitHub%20rank&logo=github&logoColor=white&color=e5ac82&labelColor=20211c)](https://www.nexusai.online/community/#ranking)
 [![Geataí LLM foinse oscailte](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fwww.nexusai.online%2Fdata%2Franking-badges.json&query=%24.values.nichePosition&label=Open-source%20LLM%20gateways&color=e5ac82&labelColor=20211c)](https://www.nexusai.online/community/#ranking)
 
@@ -179,7 +179,7 @@ Cuireann NexusAI sraitheanna saor in aisce na ndeicheanna soláthraithe AI taobh
 
 ## Tá an Geata ag Fás i gCónaí
 
-<img src="../../diagrams/readme-lts-rail.svg" width="100%" alt="Iarnród eisiúna NexusAI. Fuinneog ullmhúcháin: v3.8.50 go v3.8.53 (clárlann, dí-chomhdhéanamh, mód gan cheann) agus v3.8.54 (bonneagar eisiúna, an eisiúint ullmhúcháin dheireanach). Fuinneog bailíochtaithe, deisiúcháin ar dtús agus feabhsuithe fós á gcur i bhfeidhm: v3.8.55 tástálacha saintréithe agus teorainneacha, v3.8.56 canáraí agus bunlíne feidhmíochta, v3.8.57 scuad slándála agus comhlíonta, v3.8.58 rith thirim den ghearradh 3.9.0, v3.8.59 reo deiridh agus GO/NO-GO. Ansin v3.9.0 LTS: an líne stable/v3, agus v4 á hoscailt ar develop. Níl aon v3.8.60 ann."/>
+<img src="../../diagrams/readme-lts-rail.svg" width="100%" alt="Iarnród eisiúna NexusAI. Fuinneog ullmhúcháin: v3.8.50 go v3.8.53 (clárlann, dí-chomhdhéanamh, mód gan cheann) agus v3.8.54 (bonneagar eisiúna, an eisiúint ullmhúcháin dheireanach). Fuinneog bailíochtaithe, deisiúcháin ar dtús agus feabhsuithe fós á gcur i bhfeidhm: v1.0.0 tástálacha saintréithe agus teorainneacha, v1.0.0 canáraí agus bunlíne feidhmíochta, v1.0.0 scuad slándála agus comhlíonta, v3.8.58 rith thirim den ghearradh 3.9.0, v3.8.59 reo deiridh agus GO/NO-GO. Ansin v3.9.0 LTS: an líne stable/v3, agus v4 á hoscailt ar develop. Níl aon v3.8.60 ann."/>
 
 <p align="center"><b><a href="../../../ROADMAP.md">Treochlár</a></b> · <a href="../../ops/RELEASE_STRATEGY.md">Straitéis eisiúna</a> · <a href="../../ops/LTS_GO_NO_GO.md">Seicliosta GO/NO-GO LTS</a> · <a href="SECURITY.md#lts-support-window-v39x">Fuinneog tacaíochta LTS</a></p>
 
@@ -386,7 +386,7 @@ Is stáit chríochnaitheacha iad naisc atá cosctha, imithe in éag nó gan chre
   </a>
 </p>
 
-> **Ar mhaith leat páirt a ghlacadh mar Chara Foinse Oscailte?** Seo iad na cuideachtaí a thacaíonn le foinse oscailte agus a chabhraíonn le NexusAI a choinneáil ag gluaiseacht — agus deirimid go poiblí cén úsáid a bhainimid as gach comhartha a thugann siad dúinn. Déan teagmháil linn: [diegosouza.pw@outlook.com](mailto:diegosouza.pw@outlook.com)
+> **Ar mhaith leat páirt a ghlacadh mar Chara Foinse Oscailte?** Seo iad na cuideachtaí a thacaíonn le foinse oscailte agus a chabhraíonn le NexusAI a choinneáil ag gluaiseacht — agus deirimid go poiblí cén úsáid a bhainimid as gach comhartha a thugann siad dúinn. Déan teagmháil linn: [sumitjilowa34@gmail.com](mailto:sumitjilowa34@gmail.com)
 
 <table>
   <tr>
@@ -408,16 +408,16 @@ Is stáit chríochnaitheacha iad naisc atá cosctha, imithe in éag nó gan chre
   </tr>
   <tr>
     <td align="center" width="150">
-      <a href="https://cheaperinference.com/?utm_source=nexusai">
+      <a href="https://kumarsumit68439-code.com/?utm_source=nexusai">
         <img src="../../../public/providers/cli-generic.svg" width="64" alt="Cheaper Inference"/>
       </a>
-      <br/><b>Cheaper Inference</b><br/><sub>cheaperinference.com</sub><br/><br/>
+      <br/><b>Cheaper Inference</b><br/><sub>kumarsumit68439-code.com</sub><br/><br/>
       <img src="https://img.shields.io/badge/Open_Source_Friend-31f889?style=flat-square&labelColor=04170d" alt="Cara Foinse Oscailte"/>
     </td>
     <td>
       Buíochas le <b>Cheaper Inference</b>, Cara Foinse Oscailte de chuid NexusAI, as tacú leis an tionscadal seo! Is geata rangaithe de réir costais é Cheaper Inference a athdhíolann 42 mhúnla cheannródaíocha — Claude, GPT-5.x, Gemini, Kimi K3, GLM, DeepSeek, Grok agus MiniMax — taobh thiar de chríochphointe amháin atá comhoiriúnach le OpenAI, ag ródú gach iarratais chuig an soláthraí incháilithe is saoire gan táille níos airde ná praghas liostaithe déantóir an mhúnla a ghearradh riamh.
       <br/><br/>
-      <b>Tacaíocht den chéad scoth in NexusAI:</b> Comhlánuithe Comhrá, an críochphointe dúchasach <code>/v1/responses</code>, fís, glaonna uirlisí agus 3 mhúnla íomhá (<code>grok-imagine</code>, <code>nano-banana-pro</code>, <code>nano-banana-2</code>, ar féidir teacht orthu mar <code>cheaperinference/&lt;model&gt;</code>). <a href="https://cheaperinference.com/?utm_source=nexusai"><b>Faigh eochair API →</b></a>
+      <b>Tacaíocht den chéad scoth in NexusAI:</b> Comhlánuithe Comhrá, an críochphointe dúchasach <code>/v1/responses</code>, fís, glaonna uirlisí agus 3 mhúnla íomhá (<code>grok-imagine</code>, <code>nano-banana-pro</code>, <code>nano-banana-2</code>, ar féidir teacht orthu mar <code>kumarsumit68439-code/&lt;model&gt;</code>). <a href="https://kumarsumit68439-code.com/?utm_source=nexusai"><b>Faigh eochair API →</b></a>
     </td>
   </tr>
 </table>
@@ -464,11 +464,11 @@ Tá ceadúnas MIT ag NexusAI agus déantar é a chothabháil go hoscailte. Má s
 
 <table>
   <tr><th align="left">Modh</th><th align="left">Oiriúnach do</th><th align="left">Nasc</th></tr>
-  <tr><td nowrap><b>Tabhair réalta don stór</b></td><td>Saor in aisce, agus cabhraíonn sé le hinfheictheacht</td><td><a href="https://github.com/cheaper-inference/NexusAI">Tabhair réalta do NexusAI</a></td></tr>
-  <tr><td nowrap><b>Urraitheoirí GitHub</b></td><td>Íocaíocht aonuaire nó mhíosúil. Gan táille ardáin ar urraíochtaí ó chuntais phearsanta</td><td><a href="https://github.com/sponsors/diegosouzapw">github.com/sponsors/diegosouzapw</a></td></tr>
-  <tr><td nowrap><b>Ko-fi</b></td><td>Leid thapa aonuaire, gan chlárú don deontóir</td><td><a href="https://ko-fi.com/diegosouzapw">ko-fi.com/diegosouzapw</a></td></tr>
-  <tr><td nowrap><b>Buy Me a Coffee</b></td><td>Gotha beag neamhfhoirmiúil</td><td><a href="https://www.buymeacoffee.com/diegosouzapw">buymeacoffee.com/diegosouzapw</a></td></tr>
-  <tr><td nowrap><b>Liberapay</b></td><td>Athfhillteach, á reáchtáil ag eagraíocht neamhbhrabúsach</td><td><a href="https://liberapay.com/diegosouzapw">liberapay.com/diegosouzapw</a></td></tr>
+  <tr><td nowrap><b>Tabhair réalta don stór</b></td><td>Saor in aisce, agus cabhraíonn sé le hinfheictheacht</td><td><a href="https://github.com/kumarsumit68439-code/nexus-ai">Tabhair réalta do NexusAI</a></td></tr>
+  <tr><td nowrap><b>Urraitheoirí GitHub</b></td><td>Íocaíocht aonuaire nó mhíosúil. Gan táille ardáin ar urraíochtaí ó chuntais phearsanta</td><td><a href="https://github.com/sponsors/kumarsumit68439-code">github.com/sponsors/kumarsumit68439-code</a></td></tr>
+  <tr><td nowrap><b>Ko-fi</b></td><td>Leid thapa aonuaire, gan chlárú don deontóir</td><td><a href="https://ko-fi.com/kumarsumit68439-code">ko-fi.com/kumarsumit68439-code</a></td></tr>
+  <tr><td nowrap><b>Buy Me a Coffee</b></td><td>Gotha beag neamhfhoirmiúil</td><td><a href="https://www.buymeacoffee.com/kumarsumit68439-code">buymeacoffee.com/kumarsumit68439-code</a></td></tr>
+  <tr><td nowrap><b>Liberapay</b></td><td>Athfhillteach, á reáchtáil ag eagraíocht neamhbhrabúsach</td><td><a href="https://liberapay.com/kumarsumit68439-code">liberapay.com/kumarsumit68439-code</a></td></tr>
   <tr><td nowrap><b>Open Collective</b><br/><sub>cuideachtaí, sonraisc</sub></td><td>Ag oscailt go luath: tá an comhchoiteann ag fanacht le faomhadh ó óstach fioscach agus ní ghlacann sé le ranníocaíochtaí fós</td><td><a href="https://opencollective.com/nexusai">opencollective.com/nexusai</a></td></tr>
   <tr><td nowrap><b>PIX</b> (an Bhrasaíl)</td><td>Meandarach, gan táillí</td><td>Eochair agus cód QR thíos</td></tr>
   <tr><td nowrap><b>Crypto</b></td><td>BTC, ETH, USDT-TRC20, USDC-Solana (Monero ag teacht go luath)</td><td>Seoltaí thíos</td></tr>
@@ -506,7 +506,7 @@ Pix copia-e-cola:
 > [!IMPORTANT]
 > Seol gach bonn ar an líonra a thaispeántar dó amháin. Is féidir go gcaillfear na cistí má dhéantar aistriú ar an líonra mícheart.
 
-An bhfuil fabht aimsithe agat nó aiseolas agat? Oscail [Plé](https://github.com/cheaper-inference/NexusAI/discussions).
+An bhfuil fabht aimsithe agat nó aiseolas agat? Oscail [Plé](https://github.com/kumarsumit68439-code/nexus-ai/discussions).
 
 <br/>
 
@@ -528,53 +528,53 @@ Tagann na huimhreacha thuas ón gcatalóg a seoladh leis an eisiúint seo. Is f�
 
 <a id="v3856"></a>
 
-### v3.8.56 (2026-12-24)
+### v1.0.0 (2026-12-24)
 
-An eisiúint is déanaí. [Nótaí eisiúna](https://github.com/cheaper-inference/NexusAI/releases/tag/v3.8.56).
+An eisiúint is déanaí. [Nótaí eisiúna](https://github.com/kumarsumit68439-code/nexus-ai/releases/tag/v1.0.0).
 
-- **Rialacha buiséid.** Socraigh uasteorainneacha caiteachais in aghaidh an duine ar ghrúpaí eochracha API, le comhthiomsuithe comhroinnte agus sáruithe pearsanta. Ní athraíonn aon rud go dtí go gcruthaíonn tú riail. [Rialacha Buiséid](../../guides/BUDGET_RULES.md) · [PR #22334](https://github.com/cheaper-inference/NexusAI/pull/22334)
-- **Samhlacha Claude 5.6.** Tá Claude Opus 5.6 agus Claude Sonnet 5.6 ar fáil ar Anthropic, Claude Code, Amazon Bedrock agus Vertex AI. Fanann na samhlacha réamhshocraithe mar atá. [PR #23794](https://github.com/cheaper-inference/NexusAI/pull/23794)
-- **Réasúnú buan.** Roghnaigh Mód Persistent ar `/v1/responses` le haghaidh naisc Codex app-server agus eochair API OpenAI, ionas gur féidir le hiarratas amháin réasúnú a choinneáil ar feadh suas le 24 uair an chloig. Úsáid sruthú sa leagan seo. [PR #23118](https://github.com/cheaper-inference/NexusAI/pull/23118)
-- **Oh My Pi.** Socraigh agus seol `omp` ón CLI, agus roghnaigh samhail do gach ceann dá róil sa deais. [Comhtháthuithe CLI](docs/guides/CLI-INTEGRATIONS.md) · [PR #12816](https://github.com/cheaper-inference/NexusAI/pull/12816)
-- **Cuardach agus OCR.** Úsáid APIanna DeepSeek Search agus Fetch, nó seol doiciméid chuig OCR.space, LlamaParse, Datalab, Unstructured agus Nutrient. [Stiúideo Uirlisí Cuardaigh](docs/frameworks/SEARCH_TOOLS_STUDIO.md#deepseek-search-and-fetch) · [PR #22790](https://github.com/cheaper-inference/NexusAI/pull/22790)
-- **Urlabhra agus samhlacha logánta.** Cuireann téacs-go-hurlabhra Azure AI Speech, Vercel AI Gateway agus Ollama logánta leis. Tagann Jan, KoboldCpp, GPT4All, SGLang agus TabbyAPI isteach mar amanna rite comhrá logánta. [PR #18786](https://github.com/cheaper-inference/NexusAI/pull/18786) · [PR #22465](https://github.com/cheaper-inference/NexusAI/pull/22465)
-- **Oibríochtaí.** Ainmníonn webhook an cuntas ar theip ar a fhíordheimhniú. Nuair atá ganntanas acmhainní ar an bhfreastalaí, diúltaítear d’iarratais chúlra sula ndiúltaítear d’iarratais idirghníomhacha. [Webhooks](docs/frameworks/WEBHOOKS.md#connectionauth_failed) · [PR #22647](https://github.com/cheaper-inference/NexusAI/pull/22647)
+- **Rialacha buiséid.** Socraigh uasteorainneacha caiteachais in aghaidh an duine ar ghrúpaí eochracha API, le comhthiomsuithe comhroinnte agus sáruithe pearsanta. Ní athraíonn aon rud go dtí go gcruthaíonn tú riail. [Rialacha Buiséid](../../guides/BUDGET_RULES.md) · [PR #22334](https://github.com/kumarsumit68439-code/nexus-ai/pull/22334)
+- **Samhlacha Claude 5.6.** Tá Claude Opus 5.6 agus Claude Sonnet 5.6 ar fáil ar Anthropic, Claude Code, Amazon Bedrock agus Vertex AI. Fanann na samhlacha réamhshocraithe mar atá. [PR #23794](https://github.com/kumarsumit68439-code/nexus-ai/pull/23794)
+- **Réasúnú buan.** Roghnaigh Mód Persistent ar `/v1/responses` le haghaidh naisc Codex app-server agus eochair API OpenAI, ionas gur féidir le hiarratas amháin réasúnú a choinneáil ar feadh suas le 24 uair an chloig. Úsáid sruthú sa leagan seo. [PR #23118](https://github.com/kumarsumit68439-code/nexus-ai/pull/23118)
+- **Oh My Pi.** Socraigh agus seol `omp` ón CLI, agus roghnaigh samhail do gach ceann dá róil sa deais. [Comhtháthuithe CLI](docs/guides/CLI-INTEGRATIONS.md) · [PR #12816](https://github.com/kumarsumit68439-code/nexus-ai/pull/12816)
+- **Cuardach agus OCR.** Úsáid APIanna DeepSeek Search agus Fetch, nó seol doiciméid chuig OCR.space, LlamaParse, Datalab, Unstructured agus Nutrient. [Stiúideo Uirlisí Cuardaigh](docs/frameworks/SEARCH_TOOLS_STUDIO.md#deepseek-search-and-fetch) · [PR #22790](https://github.com/kumarsumit68439-code/nexus-ai/pull/22790)
+- **Urlabhra agus samhlacha logánta.** Cuireann téacs-go-hurlabhra Azure AI Speech, Vercel AI Gateway agus Ollama logánta leis. Tagann Jan, KoboldCpp, GPT4All, SGLang agus TabbyAPI isteach mar amanna rite comhrá logánta. [PR #18786](https://github.com/kumarsumit68439-code/nexus-ai/pull/18786) · [PR #22465](https://github.com/kumarsumit68439-code/nexus-ai/pull/22465)
+- **Oibríochtaí.** Ainmníonn webhook an cuntas ar theip ar a fhíordheimhniú. Nuair atá ganntanas acmhainní ar an bhfreastalaí, diúltaítear d’iarratais chúlra sula ndiúltaítear d’iarratais idirghníomhacha. [Webhooks](docs/frameworks/WEBHOOKS.md#connectionauth_failed) · [PR #22647](https://github.com/kumarsumit68439-code/nexus-ai/pull/22647)
 
 <a id="v3855"></a>
 
-### v3.8.55 (2026-12-06)
+### v1.0.0 (2026-12-06)
 
-`nexusai launch` le haghaidh uirlisí códaithe, teorainneacha costais agus tóicín in aghaidh na heochrach API, síniú isteach roghnach le pas-eochair, leathanach cuóta roghnach do shealbhóirí eochracha, sceidil teaglamaí bunaithe ar am agus Radar nach dteastaíonn eochair tacaíochta uaidh a thuilleadh. [Nótaí eisiúna](https://github.com/cheaper-inference/NexusAI/releases/tag/v3.8.55).
+`nexusai launch` le haghaidh uirlisí códaithe, teorainneacha costais agus tóicín in aghaidh na heochrach API, síniú isteach roghnach le pas-eochair, leathanach cuóta roghnach do shealbhóirí eochracha, sceidil teaglamaí bunaithe ar am agus Radar nach dteastaíonn eochair tacaíochta uaidh a thuilleadh. [Nótaí eisiúna](https://github.com/kumarsumit68439-code/nexus-ai/releases/tag/v1.0.0).
 
 <a id="v3854"></a>
 
 ### v3.8.54 (2026-11-17)
 
-Roghanna cuntais le haghaidh teaglamaí Auto, na straitéisí `expiry-first` agus `jev`, teaglamaí de réir críochphointe, beartais eochracha API in-athúsáidte agus síniú isteach le ChatGPT nó Microsoft 365 Copilot. [Nótaí eisiúna](https://github.com/cheaper-inference/NexusAI/releases/tag/v3.8.54).
+Roghanna cuntais le haghaidh teaglamaí Auto, na straitéisí `expiry-first` agus `jev`, teaglamaí de réir críochphointe, beartais eochracha API in-athúsáidte agus síniú isteach le ChatGPT nó Microsoft 365 Copilot. [Nótaí eisiúna](https://github.com/kumarsumit68439-code/nexus-ai/releases/tag/v3.8.54).
 
 <a id="v3853"></a>
 
 ### v3.8.53 (2026-11-06)
 
-Painéal athdheartha, ionaid chostais foirne, Entra ID le haghaidh rochtain API, logáil isteach dhá fhachtóir sa phainéal agus manifestanna Kubernetes. [Nótaí eisiúna](https://github.com/cheaper-inference/NexusAI/releases/tag/v3.8.53).
+Painéal athdheartha, ionaid chostais foirne, Entra ID le haghaidh rochtain API, logáil isteach dhá fhachtóir sa phainéal agus manifestanna Kubernetes. [Nótaí eisiúna](https://github.com/kumarsumit68439-code/nexus-ai/releases/tag/v3.8.53).
 
 <a id="v3852"></a>
 
 ### v3.8.52 (2026-10-19)
 
-Mód gan cheann, scagairí aimsithe samhlacha, pionnáil samhlacha in aghaidh na heochrach, an ródaire Nadir agus an taobhcharr comhbhrúite LLMLingua. [Nótaí eisiúna](https://github.com/cheaper-inference/NexusAI/releases/tag/v3.8.52).
+Mód gan cheann, scagairí aimsithe samhlacha, pionnáil samhlacha in aghaidh na heochrach, an ródaire Nadir agus an taobhcharr comhbhrúite LLMLingua. [Nótaí eisiúna](https://github.com/kumarsumit68439-code/nexus-ai/releases/tag/v3.8.52).
 
 <a id="v3851"></a>
 
 ### v3.8.51 (2026-09-30)
 
-Ródú síntiús-ar-tús, an straitéis `quota-weighted`, an painéal ceolfhoirne, tacaíocht teanga leathnaithe agus an breiseán OpenCode v2. [Nótaí eisiúna](https://github.com/cheaper-inference/NexusAI/releases/tag/v3.8.51).
+Ródú síntiús-ar-tús, an straitéis `quota-weighted`, an painéal ceolfhoirne, tacaíocht teanga leathnaithe agus an breiseán OpenCode v2. [Nótaí eisiúna](https://github.com/kumarsumit68439-code/nexus-ai/releases/tag/v3.8.51).
 
 <a id="v3850"></a>
 
 ### v3.8.50 (2026-08-26)
 
-Modality Bridge, catalóg Radar roghnach, tarmligean cabhlaigh OmniConductor agus tacaíocht chun an aip deisce a nascadh le freastalaí atá ag rith. [Nótaí eisiúna](https://github.com/cheaper-inference/NexusAI/releases/tag/v3.8.50).
+Modality Bridge, catalóg Radar roghnach, tarmligean cabhlaigh OmniConductor agus tacaíocht chun an aip deisce a nascadh le freastalaí atá ag rith. [Nótaí eisiúna](https://github.com/kumarsumit68439-code/nexus-ai/releases/tag/v3.8.50).
 
 Féach ar [CHANGELOG.md](CHANGELOG.md) le haghaidh na n-athruithe go léir agus ar [ROADMAP.md](../../../ROADMAP.md) le haghaidh na hoibre beartaithe.
 
@@ -825,9 +825,9 @@ Athraíonn teorainneacha agus incháilitheacht na soláthraithe; seiceáil an so
 
 <p align="center">
   <a href="https://www.npmjs.com/package/nexusai"><img src="https://img.shields.io/npm/dm/nexusai?logo=npm&label=npm%20downloads&color=e5ac82&labelColor=20211c" alt="íoslódálacha npm in aghaidh na míosa"/></a>
-  <a href="https://hub.docker.com/r/cheaperinference/nexusai"><img src="https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2Fcheaper-inference%2FNexusAI%2FHEAD%2Fdocs%2Fbadges%2Fdocker-pulls.json&color=e5ac82&labelColor=20211c" alt="tarraingtí Docker de diegosouzapw/nexusai agus cheaperinference/nexusai le chéile"/></a>
-  <a href="https://github.com/cheaper-inference/NexusAI/releases"><img src="https://img.shields.io/github/downloads/cheaper-inference/NexusAI/total?logo=github&label=release%20asset%20downloads&color=e5ac82&labelColor=20211c" alt="íoslódálacha sócmhainní eisiúna GitHub"/></a>
-  <a href="https://open-vsx.org/extension/diegosouzapw/omnicopilot"><img src="https://img.shields.io/open-vsx/v/diegosouzapw/omnicopilot?label=OmniCopilot%20on%20Open%20VSX&color=e5ac82&labelColor=20211c" alt="leagan OmniCopilot ar Open VSX"/></a>
+  <a href="https://hub.docker.com/r/kumarsumit68439-code/nexusai"><img src="https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2Fcheaper-inference%2FNexusAI%2FHEAD%2Fdocs%2Fbadges%2Fdocker-pulls.json&color=e5ac82&labelColor=20211c" alt="tarraingtí Docker de kumarsumit68439-code/nexusai agus kumarsumit68439-code/nexusai le chéile"/></a>
+  <a href="https://github.com/kumarsumit68439-code/nexus-ai/releases"><img src="https://img.shields.io/github/downloads/kumarsumit68439-code/nexus-ai/total?logo=github&label=release%20asset%20downloads&color=e5ac82&labelColor=20211c" alt="íoslódálacha sócmhainní eisiúna GitHub"/></a>
+  <a href="https://open-vsx.org/extension/kumarsumit68439-code/omnicopilot"><img src="https://img.shields.io/open-vsx/v/kumarsumit68439-code/omnicopilot?label=OmniCopilot%20on%20Open%20VSX&color=e5ac82&labelColor=20211c" alt="leagan OmniCopilot ar Open VSX"/></a>
   <a href="https://github.com/zoispag/nexusai-tray/releases"><img src="https://img.shields.io/github/downloads/zoispag/nexusai-tray/total?logo=apple&label=NexusAITray%20downloads&color=e5ac82&labelColor=20211c" alt="íoslódálacha DMG NexusAITray"/></a>
 </p>
 
@@ -836,10 +836,10 @@ Athraíonn teorainneacha agus incháilitheacht na soláthraithe; seiceáil an so
 <table>
   <tr><th align="left">Ardán</th><th align="left">Suiteáil</th><th align="left">Nótaí</th></tr>
   <tr><td align="left" nowrap><b>npm (Node.js)</b></td><td align="left" nowrap><code>npm install -g --ignore-scripts --include=optional nexusai</code> → <code>nexusai</code></td><td align="left">Windows, macOS agus Linux. Node.js <code>&gt;=22.22.2 &lt;23</code> nó <code>&gt;=24 &lt;27</code></td></tr>
-  <tr><td align="left" nowrap><b>Docker</b></td><td align="left"><code>docker run -d -p 20128:20128 -v nexusai-data:/app/data cheaperinference/nexusai:latest</code></td><td align="left"><code>linux/amd64</code> agus <code>linux/arm64</code>. Fanann íomhánna níos luaithe agus an cainéal <code>next</code> ar <code>diegosouzapw/nexusai</code></td></tr>
+  <tr><td align="left" nowrap><b>Docker</b></td><td align="left"><code>docker run -d -p 20128:20128 -v nexusai-data:/app/data kumarsumit68439-code/nexusai:latest</code></td><td align="left"><code>linux/amd64</code> agus <code>linux/arm64</code>. Fanann íomhánna níos luaithe agus an cainéal <code>next</code> ar <code>kumarsumit68439-code/nexusai</code></td></tr>
   <tr><td align="left" nowrap><b>Podman</b></td><td align="left" nowrap><code>podman compose</code> nó Quadlet</td><td align="left">Aonaid réamhullmhaithe in <a href="../../../contrib/podman/README.md"><code>contrib/podman</code></a></td></tr>
   <tr><td align="left" nowrap><b>Freastalaí gan chomhéadan / VPS</b></td><td align="left" nowrap><code>nexusai serve --headless</code></td><td align="left">API amháin, painéal díchumasaithe. Beart Compose daingnithe in <a href="../../../contrib/vps/README.md"><code>contrib/vps</code></a></td></tr>
-  <tr><td align="left" nowrap><b>Aip deisce (Electron)</b></td><td align="left" nowrap><a href="https://github.com/cheaper-inference/NexusAI/releases/latest">Íoslódáil ó Releases</a></td><td align="left">Windows <code>.exe</code>, macOS <code>.dmg</code> (Intel agus Apple Silicon), Linux <code>.AppImage</code> agus <code>.deb</code> (x64 agus arm64)</td></tr>
+  <tr><td align="left" nowrap><b>Aip deisce (Electron)</b></td><td align="left" nowrap><a href="https://github.com/kumarsumit68439-code/nexus-ai/releases/latest">Íoslódáil ó Releases</a></td><td align="left">Windows <code>.exe</code>, macOS <code>.dmg</code> (Intel agus Apple Silicon), Linux <code>.AppImage</code> agus <code>.deb</code> (x64 agus arm64)</td></tr>
   <tr><td align="left" nowrap><b>Tráidire córais ón CLI</b></td><td align="left" nowrap><code>nexusai serve --tray</code></td><td align="left">macOS, Windows agus Linux grafach. Osclaíonn roghchlár an tráidire an painéal agus na logaí, scoránaíonn sé uath-thosú agus stopann sé an freastalaí</td></tr>
   <tr><td align="left" nowrap><b>Barra roghchláir macOS (NexusAITray)</b></td><td align="left" nowrap><code>brew install --cask zoispag/tap/nexusai-tray</code></td><td align="left">Aip pobail. Déanann sé maoirseacht ar an bhfreastalaí agus nuashonraíonn sé go huathoibríoch é. Apple Silicon, macOS 13+. <a href="#nexusaitray">Sonraí thíos</a></td></tr>
   <tr><td align="left" nowrap><b>Tráidire Linux (nexusai-tray-linux)</b></td><td align="left" nowrap><a href="https://github.com/Susanthakuri92/nexusai-tray-linux">Suiteáil óna stór</a></td><td align="left">Aip pobail. Giuirléid KDE Plasma 6, chomh maith le tráidire Qt do GNOME, XFCE agus bainisteoirí fuinneog tílithe. Déanann sé maoirseacht ar an bhfreastalaí agus taispeánann sé cuótaí agus logaí. Tástáilte ag a údar ar KDE Plasma 6</td></tr>
@@ -866,14 +866,14 @@ Bailithe ar 2026-12-23.
 | Tomhas                                   |       Líon | Scóip                                                                                                                |
 | ---------------------------------------- | ---------: | -------------------------------------------------------------------------------------------------------------------- |
 | Íoslódálacha npm, na 30 lá seo caite     |   249,000+ | `nexusai`, na 30 lá roimh dháta an bhailiúcháin                                                                    |
-| Tarraingtí Docker, an dá íomhá           | 2,688,000+ | `diegosouzapw/nexusai` agus `cheaperinference/nexusai`, ó mhí Feabhra 2026                                       |
+| Tarraingtí Docker, an dá íomhá           | 2,688,000+ | `kumarsumit68439-code/nexusai` agus `kumarsumit68439-code/nexusai`, ó mhí Feabhra 2026                                       |
 | Gach íoslódáil sócmhainne eisiúna GitHub |   775,000+ | Suiteálaithe móide forléargais nuashonraithe, cartlanna foinseachóid, SBOManna agus pacáistí roghnacha               |
 | Baill Discord                            |      2,578 | Baill de fhreastalaí Discord an tionscadail                                                                          |
 | Baill Telegram                           |      2,414 | Baill de ghrúpa Telegram an tionscadail                                                                              |
 | Leantóirí WhatsApp                       |        379 | Leantóirí chainéal WhatsApp an tionscadail                                                                           |
 | Íoslódálacha npm ón gcéad fhoilsiú       | 1,450,000+ | `nexusai`, 14 Feabhra – 15 Samhain 2026                                                                            |
-| Tarraingtí Docker, íomhá stairiúil       |  2,167,893 | `diegosouzapw/nexusai`, Feabhra – 29 Samhain 2026                                                                  |
-| Tarraingtí Docker, íomhá na heagraíochta |      7,906 | `cheaperinference/nexusai`, an íomhá oifigiúil, 16 – 29 Samhain 2026                                               |
+| Tarraingtí Docker, íomhá stairiúil       |  2,167,893 | `kumarsumit68439-code/nexusai`, Feabhra – 29 Samhain 2026                                                                  |
+| Tarraingtí Docker, íomhá na heagraíochta |      7,906 | `kumarsumit68439-code/nexusai`, an íomhá oifigiúil, 16 – 29 Samhain 2026                                               |
 | Íoslódálacha suiteálaí deisce            |   201,000+ | Sócmhainní eisiúna a chríochnaíonn le `.exe`, `.dmg`, `.AppImage` nó `.deb`, 283 eisiúint, amhail an 16 Samhain 2026 |
 | OmniCopilot, Margadh VS Code             |    54,400+ | Staitistic `install` an mhargaidh, amhail an 2 Nollaig 2026                                                          |
 | OmniCopilot, Open VSX                    |    23,800+ | `downloadCount` Open VSX, amhail an 2 Nollaig 2026                                                                   |
@@ -897,8 +897,8 @@ Suiteáil **OmniCopilot**, cuir tús le do fhreastalaí NexusAI (úsáideann an 
 
 <table>
   <tr><th align="left">Stór</th><th align="left">Suiteáil</th><th align="left">Eagarthóirí</th><th align="right">Léargas, 2 Nollaig 2026</th></tr>
-  <tr><td align="left" nowrap><b>Margadh VS Code</b></td><td align="left"><a href="https://marketplace.visualstudio.com/items?itemName=diegosouzapw.omnicopilot">diegosouzapw.omnicopilot</a></td><td align="left">VS Code cobhsaí agus Insiders</td><td align="right">54,400+ suiteáil</td></tr>
-  <tr><td align="left" nowrap><b>Clárlann Open VSX</b></td><td align="left"><a href="https://open-vsx.org/extension/diegosouzapw/omnicopilot">diegosouzapw/omnicopilot</a></td><td align="left">Cursor, Windsurf, VSCodium, Theia, code-server, Gitpod, Antigravity, Kiro</td><td align="right">23,800+ íoslódáil</td></tr>
+  <tr><td align="left" nowrap><b>Margadh VS Code</b></td><td align="left"><a href="https://marketplace.visualstudio.com/items?itemName=kumarsumit68439-code.omnicopilot">kumarsumit68439-code.omnicopilot</a></td><td align="left">VS Code cobhsaí agus Insiders</td><td align="right">54,400+ suiteáil</td></tr>
+  <tr><td align="left" nowrap><b>Clárlann Open VSX</b></td><td align="left"><a href="https://open-vsx.org/extension/kumarsumit68439-code/omnicopilot">kumarsumit68439-code/omnicopilot</a></td><td align="left">Cursor, Windsurf, VSCodium, Theia, code-server, Gitpod, Antigravity, Kiro</td><td align="right">23,800+ íoslódáil</td></tr>
 </table>
 
 <sub>An eisiúint reatha sa dá stór: <b>1.5.5</b> (foilsithe an 13 Nollaig 2026). Is méadrachtaí éagsúla iad suiteálacha Marketplace agus íoslódálacha Open VSX agus ní chuirtear le chéile iad. Ní mór do fhorc API soláthraí comhrá VS Code a chur i bhfeidhm le go dtaispeánfar na samhlacha.</sub>
@@ -1258,7 +1258,7 @@ Ná húsáid iad seo ach le haghaidh cliant nach féidir leo `Authorization: Bea
 
 ```bash
 docker run -d --name nexusai --restart unless-stopped --stop-timeout 40 \
-  -p 127.0.0.1:20128:20128 -v nexusai-data:/app/data cheaperinference/nexusai:latest
+  -p 127.0.0.1:20128:20128 -v nexusai-data:/app/data kumarsumit68439-code/nexusai:latest
 ```
 
 Leanann `:latest` an SemVer cobhsaí is airde atá **foilsithe**. Ní leanann sé git `main`. Úsáid `:X.Y.Z` le haghaidh GitOps. Féach [Cainéil Eisiúna Docker](docs/guides/DOCKER_GUIDE.md#release-channels).Socraítear **`NEXUSAI_MEMORY_MB=1024`** san íomhá. Is leor sin don deais agus do chomhrá éadrom. Teastaíonn carn V8 i bhfad níos mó ó **ghníomhairí códaithe** (`POST /v1/responses` ó Claude Code, Codex, Grok, …), nó gineann an próiseas `FATAL ERROR` ag thart ar 12 GiB faoi dhá chomhthéacs fhada fhorluiteacha. Socraigh méid an choimeádáin os cionn mhéid an charnadh (bíonn maoláin dhúchasacha lasmuigh de V8):
@@ -1272,13 +1272,13 @@ Leanann `:latest` an SemVer cobhsaí is airde atá **foilsithe**. Ní leanann s�
 ```bash
 docker run -d --name nexusai --restart unless-stopped --stop-timeout 40 \
   -e NEXUSAI_MEMORY_MB=8192 --memory=10g \
-  -p 127.0.0.1:20128:20128 -v nexusai-data:/app/data cheaperinference/nexusai:latest
+  -p 127.0.0.1:20128:20128 -v nexusai-data:/app/data kumarsumit68439-code/nexusai:latest
 ```
 
 Tábla iomlán: [Treoir Docker — RAM le linn rite](docs/guides/DOCKER_GUIDE.md#runtime-ram-for-coding-agents).
 
-> **Cainéal Docker réamh-eisiúna:** Leanann `diegosouzapw/nexusai:next` agus
-> `diegosouzapw/nexusai:next-web` an brainse réamhshocraithe reatha `release/v*`.
+> **Cainéal Docker réamh-eisiúna:** Leanann `kumarsumit68439-code/nexusai:next` agus
+> `kumarsumit68439-code/nexusai:next-web` an brainse réamhshocraithe reatha `release/v*`.
 > Tá na clibeanna so-athraithe seo ceaptha le haghaidh tástála ar dheisiúcháin neamh-eisithe amháin agus
 > **ní dtacaítear leo le haghaidh táirgthe**. Féach
 > [Cainéil Eisiúna Docker](docs/guides/DOCKER_GUIDE.md#release-channels).
@@ -1436,7 +1436,7 @@ Pictiúr den 2026-12-23: **4,065 físeán uathúil** (YouTube 2,547 · TikTok 83
 
 ### Más tusa a rinne físeán
 
-**An ndearna tú físeán faoi NexusAI?** Oscail [tuairisc](https://github.com/cheaper-inference/NexusAI/issues/new) nó [plé](https://github.com/cheaper-inference/NexusAI/discussions) leis an nasc agus cuirfimid leis anseo é.
+**An ndearna tú físeán faoi NexusAI?** Oscail [tuairisc](https://github.com/kumarsumit68439-code/nexus-ai/issues/new) nó [plé](https://github.com/kumarsumit68439-code/nexus-ai/discussions) leis an nasc agus cuirfimid leis anseo é.
 
 <br/>
 
@@ -1452,18 +1452,18 @@ Pictiúr den 2026-12-23: **4,065 físeán uathúil** (YouTube 2,547 · TikTok 83
 
 | Cainéal                                                   | Cá háit / conas                                                                                                                    |
 | --------------------------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------- |
-| 💼 **LinkedIn** — lean an cothaitheoir                    | [linkedin.com/in/diegosouzapw](https://www.linkedin.com/in/diegosouzapw/)                                                          |
-| 🐙 **GitHub** — lean le haghaidh eisiúintí agus leideanna | [@diegosouzapw](https://github.com/diegosouzapw)                                                                                   |
+| 💼 **LinkedIn** — lean an cothaitheoir                    | [linkedin.com/in/kumarsumit68439-code](https://www.linkedin.com/in/kumarsumit68439-code/)                                                          |
+| 🐙 **GitHub** — lean le haghaidh eisiúintí agus leideanna | [@kumarsumit68439-code](https://github.com/kumarsumit68439-code)                                                                                   |
 | 💬 **Discord**                                            | [discord.gg/U47eFqAXCn](https://discord.gg/U47eFqAXCn)                                                                             |
 | ✈️ **Telegram**                                           | [t.me/nexusaiOficial](https://t.me/nexusaiOficial)                                                                             |
 | 🟢 **WhatsApp — 🌍 Domhanda**                             | [glac páirt sa ghrúpa](https://chat.whatsapp.com/FvuCbrpZmQ6I85n2vW5QIC?s=cl&p=a&mlu=4)                                            |
 | 🟢 **WhatsApp — 🇧🇷 Brasil**                               | [tar isteach sa ghrúpa](https://chat.whatsapp.com/KWgatljAjmbELQory59Oti?s=cl&p=a&mlu=4)                                           |
 | 🌍 **Suíomh gréasáin**                                    | [nexusai.online](https://nexusai.online)                                                                                       |
 | 🌍 **🌍StHub Pobal NexusAI (saor in aisce)**            | [tairseach sthub](https://portal.sthub.com.br/communities/groups/st-hub/channels/Nexusai-World-8kRjmK)                           |
-| 📦 **Cód foinseach**                                      | [github.com/cheaper-inference/NexusAI](https://github.com/cheaper-inference/NexusAI)                                           |
-| 🐛 **Tuairiscigh fabht**                                  | [oscail tuairisc](https://github.com/cheaper-inference/NexusAI/issues) — ceangail aschur `npm run system-info`                   |
+| 📦 **Cód foinseach**                                      | [github.com/kumarsumit68439-code/nexus-ai](https://github.com/kumarsumit68439-code/nexus-ai)                                           |
+| 🐛 **Tuairiscigh fabht**                                  | [oscail tuairisc](https://github.com/kumarsumit68439-code/nexus-ai/issues) — ceangail aschur `npm run system-info`                   |
 | 🤝 **Glac páirt**                                         | [CONTRIBUTING.md](CONTRIBUTING.md) · [Samhail Brainseála agus Eisiúna](docs/ops/BRANCHING_MODEL.md) · roghnaigh `good first issue` |
-| 💚 **Tacaigh leis an tionscadal**                         | [Bealaí chun tacú ↑](#-support-nexusai) · [Urraitheoirí GitHub](https://github.com/sponsors/diegosouzapw)                        |
+| 💚 **Tacaigh leis an tionscadal**                         | [Bealaí chun tacú ↑](#-support-nexusai) · [Urraitheoirí GitHub](https://github.com/sponsors/kumarsumit68439-code)                        |
 
 </div>
 
@@ -1476,7 +1476,7 @@ Pictiúr den 2026-12-23: **4,065 físeán uathúil** (YouTube 2,547 · TikTok 83
 
 ## Cruach Teicneolaíochta
 
-An méid a tógadh NexusAI leis, mar atá dearbhaithe in [`package.json`](../../../package.json) ar `release/v3.8.56`.
+An méid a tógadh NexusAI leis, mar atá dearbhaithe in [`package.json`](../../../package.json) ar `release/v1.0.0`.
 
 <table>
   <tr><th align="left">Ciseal</th><th align="left">Teicneolaíocht</th></tr>
@@ -1496,7 +1496,7 @@ An méid a tógadh NexusAI leis, mar atá dearbhaithe in [`package.json`](../../
   <tr><td nowrap><b>Tástáil</b></td><td>Rithitheoir tástála Node.js + Vitest + Playwright — 9,500+ comhad tástála faoi <code>tests/</code> (aonaid, comhtháthú, E2E, slándáil, éiceachóras)</td></tr>
   <tr><td nowrap><b>Ardáin</b></td><td>npm (Windows / macOS / Linux) · Docker (linux/amd64, linux/arm64) · Kubernetes (Kustomize + Helm) · Deasc (Electron) · Android (Termux) · PWA</td></tr>
   <tr><td nowrap><b>CI/CD</b></td><td>GitHub Actions — foilsiú npm trí Trusted Publishing (OIDC) agus íomhánna Docker Hub ar scaoileadh</td></tr>
-  <tr><td nowrap><b>Naisc</b></td><td><a href="https://nexusai.online">Suíomh gréasáin</a> · <a href="https://www.npmjs.com/package/nexusai">npm</a> · <a href="https://hub.docker.com/r/cheaperinference/nexusai">Docker Hub</a></td></tr>
+  <tr><td nowrap><b>Naisc</b></td><td><a href="https://nexusai.online">Suíomh gréasáin</a> · <a href="https://www.npmjs.com/package/nexusai">npm</a> · <a href="https://hub.docker.com/r/kumarsumit68439-code/nexusai">Docker Hub</a></td></tr>
 </table>
 
 <br/>
@@ -2204,7 +2204,7 @@ Buíochas ó chroí leis na daoine a mhaoiníonn NexusAI as a bpóca féin — c
 
 <sub>Rinneadh athbhailíochtú ar Urraitheoirí Poiblí GitHub an 2026-11-17 tríd an GitHub Sponsors GraphQL API: 13 urraíocht phoiblí (4 ghníomhach, 9 roimhe seo) as 17 san iomlán. Is é stádas <code>isActive</code> GitHub a chinneann na lipéid ghníomhacha thuas; tugtar buíochas fós do thacadóirí poiblí aonuaire ón am atá thart, agus fanann urraitheoirí príobháideacha gan ainm. Níl síntiúis Ko-fi, Buy Me a Coffee, Liberapay, PIX ná criptea-airgeadra liostaithe toisc nach bhfuil aon taifead urraitheora poiblí acu.</sub>
 
-<b><a href="https://github.com/sponsors/diegosouzapw">💖 Bí i d’urraitheoir →</a></b> — coinníonn gach dollar NexusAI saor in aisce agus neamhspleách.
+<b><a href="https://github.com/sponsors/kumarsumit68439-code">💖 Bí i d’urraitheoir →</a></b> — coinníonn gach dollar NexusAI saor in aisce agus neamhspleách.
 
 </div>
 
@@ -2218,7 +2218,7 @@ Buíochas ó chroí leis na daoine a mhaoiníonn NexusAI as a bpóca féin — c
 
 </div>
 
-[![Rannpháirtithe](https://contrib.rocks/image?repo=cheaper-inference/NexusAI&max=1317&columns=20&anon=1)](https://github.com/cheaper-inference/NexusAI/graphs/contributors)
+[![Rannpháirtithe](https://contrib.rocks/image?repo=kumarsumit68439-code/nexus-ai&max=1317&columns=20&anon=1)](https://github.com/kumarsumit68439-code/nexus-ai/graphs/contributors)
 
 <sub>Iniúchadh déanta an 2026-11-17 ag an gcoimit <code>release/v3.8.54</code> <code>a9539085bd</code> (13,520 coimit, stair iomlán): <b>1,317 aitheantas Git daonna normalaithe</b> — feictear 943 díobh mar údair choimit (an cothaitheoir san áireamh) agus 374 díobh sna leantóirí follasacha <code>Co-authored-by</code> amháin. Cuireann an daonáireamh <code>.mailmap</code> i bhfeidhm, déanann sé comparáid idir seoltaí ríomhphoist gan aird ar chás na litreacha, ceanglaíonn sé seoltaí uimhriúla agus simplí GitHub noreply amháin nuair a ionchódaíonn siad an láimhseálaí céanna, fágann sé 138 aitheantas róbait/gníomhaire/seirbhíse/áitsealbhóra agus luachanna leantóra nach seoltaí ríomhphoist iad as an áireamh, agus ní chumascann sé gnáthsheoltaí ríomhphoist díreach toisc go bhfuil a n-ainmneacha taispeána ar aon dul. Tomhaiseadh an figiúr roimhe seo (1,074 ag <code>1c7135e0fb</code>) ar stair nach raibh inti ach 7,972 de 12,041 coimit an choimit sin; tugann an modh seo, nuair a athrithtear é ar stair iomlán <code>1c7135e0fb</code>, 1,235, mar sin is ó rannpháirtithe nua a thagann an méadú ó shin, seachas ó mhodh níos scaoilte. Tarraingítear an íomhá thuas ó API Rannpháirtithe GitHub (944 aitheantas) agus taispeánann sí níos lú aghaidheanna ná daonáireamh Git.</sub>
 
@@ -2255,9 +2255,9 @@ gh release create "v${VERSION}" --title "v${VERSION}" --generate-notes
 
 <a href="https://www.star-history.com/?repos=cheaper-inference%2FNexusAI&type=date&legend=top-left">
  <picture>
-   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=cheaper-inference/NexusAI&type=date&theme=dark&legend=top-left" />
-   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=cheaper-inference/NexusAI&type=date&legend=top-left" />
-   <img alt="Cairt Stair na Réaltaí" src="https://api.star-history.com/chart?repos=cheaper-inference/NexusAI&type=date&legend=top-left" />
+   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=kumarsumit68439-code/nexus-ai&type=date&theme=dark&legend=top-left" />
+   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=kumarsumit68439-code/nexus-ai&type=date&legend=top-left" />
+   <img alt="Cairt Stair na Réaltaí" src="https://api.star-history.com/chart?repos=kumarsumit68439-code/nexus-ai&type=date&legend=top-left" />
  </picture>
 </a>
 
@@ -2269,11 +2269,11 @@ gh release create "v${VERSION}" --title "v${VERSION}" --generate-notes
 
 ## StarMapper
 
-<a href="https://starmapper.bruniaux.com/diegosouzapw/nexusai">
+<a href="https://starmapper.bruniaux.com/kumarsumit68439-code/nexusai">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://starmapper.bruniaux.com/api/map-image/diegosouzapw/nexusai?theme=dark" />
-    <source media="(prefers-color-scheme: light)" srcset="https://starmapper.bruniaux.com/api/map-image/diegosouzapw/nexusai?theme=light" />
-    <img alt="StarMapper" src="https://starmapper.bruniaux.com/api/map-image/diegosouzapw/nexusai" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://starmapper.bruniaux.com/api/map-image/kumarsumit68439-code/nexusai?theme=dark" />
+    <source media="(prefers-color-scheme: light)" srcset="https://starmapper.bruniaux.com/api/map-image/kumarsumit68439-code/nexusai?theme=light" />
+    <img alt="StarMapper" src="https://starmapper.bruniaux.com/api/map-image/kumarsumit68439-code/nexusai" />
   </picture>
 </a>
 </div>
@@ -2417,7 +2417,7 @@ Ceadúnas MIT - féach ar [LICENSE](../../../LICENSE) le haghaidh sonraí.
 
 **[⬆ Ar ais go dtí an barr](#nexusai--the-free-ai-gateway)** · Tógtha le ❤️ don phobal AI foinse oscailte.
 
-<sub>Cruthaithe ag <a href="https://github.com/diegosouzapw">Diego Souza</a> · NexusAI v3.8.57 · Node ≥22.22.2 · Ceadúnas MIT · <a href="https://nexusai.online">nexusai.online</a></sub>
+<sub>Cruthaithe ag <a href="https://github.com/kumarsumit68439-code">Sumit Jilowa</a> · NexusAI v1.0.0 · Node ≥22.22.2 · Ceadúnas MIT · <a href="https://nexusai.online">nexusai.online</a></sub>
 
 </div>
 <!-- Tá GitHub Discussions cumasaithe le haghaidh Ceisteanna agus Freagraí an phobail -->

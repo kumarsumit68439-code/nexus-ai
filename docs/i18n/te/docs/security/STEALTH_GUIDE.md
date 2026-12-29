@@ -196,7 +196,7 @@ Please submit an appeal to continue using this product.
 
 - `open-sse/executors/antigravity.ts` — `process.env.ANTIGRAVITY_CREDITS` అని చదువుతుంది
 - `src/lib/oauth/providers/antigravity.ts` — క్రెడెన్షియల్ ప్లంబింగ్
-- అసలైన సంఘటన నివేదిక: చర్చ [#1183](https://github.com/cheaper-inference/NexusAI/discussions/1183)
+- అసలైన సంఘటన నివేదిక: చర్చ [#1183](https://github.com/kumarsumit68439-code/nexus-ai/discussions/1183)
 
 ### `cli` ప్రొఫైల్ కోసం ఐచ్ఛికం Go TLS సైడ్కార్
 

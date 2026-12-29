@@ -8,13 +8,13 @@
 
 |                                |                                                                                                                              |
 | ------------------------------ | ---------------------------------------------------------------------------------------------------------------------------- |
-| **Инсталиране (VS код)**       | [Пазар → `diegosouzapw.omnicopilot`](https://marketplace.visualstudio.com/items?itemName=diegosouzapw.omnicopilot)           |
-| **Инсталиране (отворете VSX)** | [Open VSX](https://open-vsx.org/extension/diegosouzapw/omnicopilot) — изисква съвместим доставчик на езиков модел и чат APIs |
+| **Инсталиране (VS код)**       | [Пазар → `kumarsumit68439-code.omnicopilot`](https://marketplace.visualstudio.com/items?itemName=kumarsumit68439-code.omnicopilot)           |
+| **Инсталиране (отворете VSX)** | [Open VSX](https://open-vsx.org/extension/kumarsumit68439-code/omnicopilot) — изисква съвместим доставчик на езиков модел и чат APIs |
 | **Източник / проблеми**        | [github.com/cheaper-inference/OmniCopilot](https://github.com/cheaper-inference/OmniCopilot) (MIT)                           |
 | **Изисква**                    | VS код 1.104 + (1.122 +, за да го използвате без GitHub вход или Copilot план)                                               |
 | **Текуща версия**              | OmniCopilot v1.5.5 и в двата магазина (издаден на 2026-12-13)                                                                |
 
-Съхраняване на моментна снимка на** 2026-12-02 (13:25 UTC)** , текуща версия:** 54 469 инсталирания на Marketplace** и** 23 856 Open VSX изтегляния** . Това са различни показатели на магазина, а не комбиниран брой потребители. Източници: [Marketplace](https://marketplace.visualstudio.com/items?itemName=diegosouzapw.omnicopilot) и [Open VSX API](https://open-vsx.org/api/diegosouzapw/omnicopilot/latest).
+Съхраняване на моментна снимка на** 2026-12-02 (13:25 UTC)** , текуща версия:** 54 469 инсталирания на Marketplace** и** 23 856 Open VSX изтегляния** . Това са различни показатели на магазина, а не комбиниран брой потребители. Източници: [Marketplace](https://marketplace.visualstudio.com/items?itemName=kumarsumit68439-code.omnicopilot) и [Open VSX API](https://open-vsx.org/api/kumarsumit68439-code/omnicopilot/latest).
 
 Отворената наличност VSX сама по себе си не установява съвместимост с всеки редактор, използващ този регистър. Проверете поддръжката API за чат и езиков модел на редактора.
 
@@ -90,7 +90,7 @@ npm start
 | `npm install -g nexusai` | Вместо това публикуваният пакет изпраща предварително компилиран пакет — build от източника                                                                    |
 | Docker изображение         | `docker build --build-arg DASHBOARD_ALLOW_EMBED=vscode -t nexusai:embed .` — предварително изграденото изображение в Docker Hub не е активирано за вграждане |
 
-Без компилация с активиран вграждане страницата отказва да рамкира, разширението открива това от заглавките на отговора и се връща обратно към външния браузър — нищо не се счупва и го казва веднъж. Вижте [`ENVIRONMENT.md`](../reference/ENVIRONMENT.md) и издайте [#10273](https://github.com/cheaper-inference/NexusAI/issues/10273).
+Без компилация с активиран вграждане страницата отказва да рамкира, разширението открива това от заглавките на отговора и се връща обратно към външния браузър — нищо не се счупва и го казва веднъж. Вижте [`ENVIRONMENT.md`](../reference/ENVIRONMENT.md) и издайте [#10273](https://github.com/kumarsumit68439-code/nexus-ai/issues/10273).
 
 ---
 

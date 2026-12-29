@@ -4,7 +4,7 @@
 
 ---
 
-> **סטָטוּס:** מקובל ·** הֶקשֵׁר:** [#5670](https://github.com/cheaper-inference/NexusAI/issues/5670), [#5603](https://github.com/cheaper-inference/NexusAI/issues/5603) ·** חוֹזֶה:** `domain/routing/routerBackends.ts` (קוד הרישום מוקלד — נוחת עם [#5868](https://github.com/cheaper-inference/NexusAI/pull/5868) )
+> **סטָטוּס:** מקובל ·** הֶקשֵׁר:** [#5670](https://github.com/kumarsumit68439-code/nexus-ai/issues/5670), [#5603](https://github.com/kumarsumit68439-code/nexus-ai/issues/5603) ·** חוֹזֶה:** `domain/routing/routerBackends.ts` (קוד הרישום מוקלד — נוחת עם [#5868](https://github.com/kumarsumit68439-code/nexus-ai/pull/5868) )
 
 ADR הזה מתאר את האופן שבו מנועים תואמי `ts` (מקורי), `bifrost`, `cliproxy`, `9router` ו-VibeProxy קשורים זה לזה, כך שתורמים מפסיקים לערבב בין שני דברים שהם שונים מבחינה ארכיטקטונית. הוא מתעד את הרישום המוקלד שהוצג על ידי עבודת הנתב-גבי-רישום כמקור האמת היחיד עבור הדגם הזה.
 
@@ -31,7 +31,7 @@ ADR הזה מתאר את האופן שבו מנועים תואמי `ts` (מקו�
 
 ## הרישום — מקור יחיד של אמת
 
-חוזה `domain/routing/routerBackends.ts` (קוד נוחת עם [#5868](https://github.com/cheaper-inference/NexusAI/pull/5868) ) מכריז על כל מנוע פעם אחת, עם מחזור החיים שלו, היכולות, זהות השירות, יציאת ברירת המחדל, תצורת הבריאות ותמיכה בטלמטריה. צרכנים מחפשים מנועים באמצעות `getRouterBackend(id)`, `listRouterBackends()` ו- `listRouterBackendsByCapability(cap)` במקום לכסות כל קרונית צדדית.
+חוזה `domain/routing/routerBackends.ts` (קוד נוחת עם [#5868](https://github.com/kumarsumit68439-code/nexus-ai/pull/5868) ) מכריז על כל מנוע פעם אחת, עם מחזור החיים שלו, היכולות, זהות השירות, יציאת ברירת המחדל, תצורת הבריאות ותמיכה בטלמטריה. צרכנים מחפשים מנועים באמצעות `getRouterBackend(id)`, `listRouterBackends()` ו- `listRouterBackendsByCapability(cap)` במקום לכסות כל קרונית צדדית.
 
 | אחורי       | מחזור חיים   | שירות (ציר A) | ממסר אחורי (ציר B) | בְּרִיאוּת    | יציאת ברירת מחדל |
 | ----------- | ------------ | ------------- | ------------------ | ------------- | ---------------- |
@@ -41,7 +41,7 @@ ADR הזה מתאר את האופן שבו מנועים תואמי `ts` (מקו�
 | `9router`   | `supervised` | `9router`     | — (ספק)            | `/api/health` | 20130            |
 | `vibeproxy` | `external`   | —             | — (מתאם ספק)       | `/v1/models`  | —                |
 
-¹ הקידום של Bifrost לשירות משובץ `supervised` (installable/startable מ- `/api/services/bifrost/`) מתבצע ב- [#5817](https://github.com/cheaper-inference/NexusAI/pull/5817) ; עד שהוא מתמזג, Bifrost הוא `external` -only (ניתן להגיע אליו אך ורק דרך `BIFROST_BASE_URL`).
+¹ הקידום של Bifrost לשירות משובץ `supervised` (installable/startable מ- `/api/services/bifrost/`) מתבצע ב- [#5817](https://github.com/kumarsumit68439-code/nexus-ai/pull/5817) ; עד שהוא מתמזג, Bifrost הוא `external` -only (ניתן להגיע אליו אך ורק דרך `BIFROST_BASE_URL`).
 
 `capabilities` (`chat`, `responses`, `streaming`, `tools`, `vision`, `oauth-backed`, `dashboard-embed`, `model-sync`, `native-hot-path`) מאפשרים למתקשרים לסנן לפי מה שמנוע יכול לעשות בפועל במקום לקידוד ענפים לפי זיהוי קשיח.
 
@@ -82,7 +82,7 @@ ADR הזה מתאר את האופן שבו מנועים תואמי `ts` (מקו�
   - `ts` / post-fallback: הצינור המקורי `open-sse` translator/executor.
 - **קירור:** צינון כישלון per-`baseUrl` ב- `bifrostCooldown.ts`.
 
-הבחירה היא** הכל או כלום ברמת הממסר היום** — אין החלפת מנוע לפי ספק או לפי בקשה ב- `release/v3.8.43`. השער לפי בקשה מתווסף על ידי עבודת ה-sidecar-manifest ( [#5869](https://github.com/cheaper-inference/NexusAI/pull/5869) manifest + [#5870](https://github.com/cheaper-inference/NexusAI/pull/5870) `shouldTryBifrostForRequest`), המאפשרת ל- `auto` לנתב רק ספקים זכאים למניפסט דרך Bifrost.
+הבחירה היא** הכל או כלום ברמת הממסר היום** — אין החלפת מנוע לפי ספק או לפי בקשה ב- `release/v3.8.43`. השער לפי בקשה מתווסף על ידי עבודת ה-sidecar-manifest ( [#5869](https://github.com/kumarsumit68439-code/nexus-ai/pull/5869) manifest + [#5870](https://github.com/kumarsumit68439-code/nexus-ai/pull/5870) `shouldTryBifrostForRequest`), המאפשרת ל- `auto` לנתב רק ספקים זכאים למניפסט דרך Bifrost.
 
 ## שילוב בלוח הבקרה
 

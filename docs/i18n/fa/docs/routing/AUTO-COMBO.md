@@ -160,13 +160,13 @@ handleComboChat (همان موتور ترکیبهای پایدار)
 کامبویی که `name` آن با یک شناسه مدل خام یکسان است (برای مثال، کامبویی با نام
 `gpt-5.5`) یک **الگوی عمدی و پشتیبانیشده** است، نه یک باگ: این سازوکار
 fallback ارائهدهنده بهازای هر شناسه مدل است که در
-[#6940](https://github.com/cheaper-inference/NexusAI/issues/6940) مستند شده است. از آنجا که
+[#6940](https://github.com/kumarsumit68439-code/nexus-ai/issues/6940) مستند شده است. از آنجا که
 حل کامبو پیش از حل شناسه مدل خام بررسی میشود
 (`getComboForModel()` در `src/sse/services/model.ts`)، درخواست مربوط به شناسه خام
 `gpt-5.5` از طریق هدفهای کامبو (برای مثال،
 `acme-responses/gpt-5.5` و `backup-responses/gpt-5.5`) مسیریابی میشود، نه مستقیماً
 به یک ارائهدهنده واحد — این کار تقدمِ حل کامبو پیش از بازنویسی را که برای
-[#3227/#3233](https://github.com/cheaper-inference/NexusAI/issues/3227) ساخته شده بود، دوباره استفاده میکند و با
+[#3227/#3233](https://github.com/kumarsumit68439-code/nexus-ai/issues/3227) ساخته شده بود، دوباره استفاده میکند و با
 `tests/unit/responses-combo-resolution-3227.test.ts` و
 `tests/unit/combo-name-codex-responses-rewrite.test.ts` در برابر بازگشت خطا آزمون میشود.
 
@@ -205,7 +205,7 @@ curl -X POST http://localhost:20128/v1/chat/completions \
 - **`auto` از کمبوهای شما استفاده نمیکند.** `auto`/`auto/*` مجموعهٔ نامزدهای بدون پیکربندی خود را میسازد و فقط زمانی کمبوهای ذخیرهشده را بررسی میکند که نام یک کمبو دقیقاً `auto` باشد (که توصیه نمیشود). برای مسیریابی از طریق یک کمبو، نام دقیق آن را ارسال کنید — نه `auto`.
 - **`openrouter/auto` یک محصول پولی واقعی در OpenRouter** («Auto Best Available») است، نه یک نام مستعار NexusAI. این مورد تنها ورودی مدل ایستا در رجیستری OpenRouter (`open-sse/config/providers/registry/openrouter/index.ts`) است و هزینهٔ آن جداگانه محاسبه میشود. برای حذف آن از مجموعههای `auto`، از تنظیمات → مسیریابی → پنهان کردن مدلهای پولی استفاده کنید.
 
-برای مشاهدهٔ سردرگمی اولیهای که این مستندات به آن میپردازند، به [#7992](https://github.com/cheaper-inference/NexusAI/issues/7992) و [#7111](https://github.com/cheaper-inference/NexusAI/issues/7111) مراجعه کنید.
+برای مشاهدهٔ سردرگمی اولیهای که این مستندات به آن میپردازند، به [#7992](https://github.com/kumarsumit68439-code/nexus-ai/issues/7992) و [#7111](https://github.com/kumarsumit68439-code/nexus-ai/issues/7111) مراجعه کنید.
 
 <a id="how-it-works-persisted-auto-combos"></a>
 

@@ -89,7 +89,7 @@ flyctl version
 ### 4.1 კლონირეთ კოდი და შეიყვანეთ დირექტორიაში
 
 ```powershell
-git clone https://github.com/cheaper-inference/NexusAI.git
+git clone https://github.com/kumarsumit68439-code/nexus-ai.git
 cd NexusAI
 ```
 
@@ -293,7 +293,7 @@ Fly ავტომატურად შეასრულებს მან�
 
 ### 9.1 ზედა ნაკადის საცავის განახლებების თვალყურის დევნება თქვენი ჩანგლის `fly.toml` შენარჩუნებისას
 
-თუ მიმდინარე საცავი არის ჩანგალი და გსურთ განახლებების სინქრონიზაცია `https://github.com/cheaper-inference/NexusAI` დან, მიჰყევით ქვემოთ მოცემულ სამუშაო პროცესს.
+თუ მიმდინარე საცავი არის ჩანგალი და გსურთ განახლებების სინქრონიზაცია `https://github.com/kumarsumit68439-code/nexus-ai` დან, მიჰყევით ქვემოთ მოცემულ სამუშაო პროცესს.
 
 პირველ რიგში, გადაამოწმეთ თქვენი დისტანციური პულტები:
 
@@ -309,7 +309,7 @@ git remote -v
 თუ `upstream` არ არის კონფიგურირებული, დაამატეთ იგი:
 
 ```powershell
-git remote add upstream https://github.com/cheaper-inference/NexusAI.git
+git remote add upstream https://github.com/kumarsumit68439-code/nexus-ai.git
 ```
 
 ზემოთ ნაკადთან სინქრონიზაციამდე მიიღეთ უახლესი ვალდებულებები და ტეგები:

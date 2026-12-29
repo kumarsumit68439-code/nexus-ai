@@ -9,7 +9,7 @@
 Jekk tiskopri vulnerabbiltà tas-sigurtà NexusAI, jekk jogħġbok irrapportaha b'mod responsabbli:
 
 1. **DO NOT** tiftaħ kwistjoni pubblika GitHub
-2. Uża [GitHub Security Advisories](https://github.com/cheaper-inference/NexusAI/security/advisories/new)
+2. Uża [GitHub Security Advisories](https://github.com/kumarsumit68439-code/nexus-ai/security/advisories/new)
 3. Inkludi: deskrizzjoni, passi tar-riproduzzjoni, u impatt potenzjali
 
 ## Skeda ta’ Rispons
@@ -37,7 +37,7 @@ Wara 3.8.59 il-verżjoni li jmiss hija** 3.9.0** , li tiftaħ il-linja ta 'appo�
 
 - **X'jirċievi `stable/v3` :** bug fixes, irqajja tas-sigurtà u aġġornamenti tal-fornitur. Karatteristiċi ġodda jmorru għall-kanal v4; il-linja LTS hija l-istabbiltà l-ewwel. `npm install nexusai` (id-dist-tag `latest` ) jibqa' fuq v3 matul iċ-ċiklu kollu v4.
 - **Tul tat-tieqa:** `stable/v3` jircievi** soluzzjonijiet ta' sigurtà u rigressjonijiet kritiċi għal 12-il xahar wara l-qtugħ ta' 3.9.0, jew sa 90 jum wara li v4.0.0 jiġi ppubblikat bħala `latest` — liema minnhom ikun aktar tard** . Id-data tat-tmiem li tirriżulta hija rreġistrata fin-noti tar-rilaxx 3.9.0 u [`ROADMAP.md`](../../../ROADMAP.md) meta sseħħ il-qtugħ.
-- **Ir-rappurtar ta' vulnerabbiltà fil-linja LTS :** l-istess kanal bħal kwalunkwe verżjoni oħra — a private [GitHub Security Advisory](https://github.com/cheaper-inference/NexusAI/security/advisories/new), qatt kwistjoni pubblika. Għid liema verżjoni ttestjajt (per eżempju `3.9.2`); jiffissa l-art fuq `stable/v3` u huma portati 'l quddiem għal v4.
+- **Ir-rappurtar ta' vulnerabbiltà fil-linja LTS :** l-istess kanal bħal kwalunkwe verżjoni oħra — a private [GitHub Security Advisory](https://github.com/kumarsumit68439-code/nexus-ai/security/advisories/new), qatt kwistjoni pubblika. Għid liema verżjoni ttestjajt (per eżempju `3.9.2`); jiffissa l-art fuq `stable/v3` u huma portati 'l quddiem għal v4.
 - **Linja bażi tas-sigurtà fil-qatgħa LTS :** l-istat tal-iskaner imkejjel, il-gwardja tar-rotta u l-provi tal-kredenzjali pubbliċi huma rreġistrati [`docs/security/LTS_SECURITY_BASELINE.md`](../../security/LTS_SECURITY_BASELINE.md).
 
 ---
@@ -202,7 +202,7 @@ docker run -d \
   -e JWT_SECRET="$(openssl rand -base64 48)" \
   -e API_KEY_SECRET="$(openssl rand -hex 32)" \
   -e STORAGE_ENCRYPTION_KEY="$(openssl rand -hex 32)" \
-  cheaperinference/nexusai:latest
+  kumarsumit68439-code/nexusai:latest
 ```
 
 ---

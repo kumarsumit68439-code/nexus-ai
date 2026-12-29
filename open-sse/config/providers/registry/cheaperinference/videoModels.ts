@@ -1,9 +1,9 @@
 /**
  * Cheaper Inference video-generation models.
  *
- * 87 video models measured from GET https://api.cheaperinference.com/public/models
+ * 87 video models measured from GET https://api.kumarsumit68439-code.com/public/models
  * on 2026-12-23 (model_type: "video", all is_visible: true). Every id is served
- * on POST https://api.cheaperinference.com/v1/videos/generations. The catalog also
+ * on POST https://api.kumarsumit68439-code.com/v1/videos/generations. The catalog also
  * tags text/image models with supports_video, which describes video input, so the
  * model_type=="video" rows are the video-generation surface.
  *
@@ -11,7 +11,7 @@
  * videoRegistry.ts under the file-size cap. Registered LAST in VIDEO_PROVIDERS:
  * shared ids (grok-imagine-video, seedance-2.0, cosmos-predict,
  * veo-3.1-*-generate-001) keep resolving bare to their existing provider; address
- * these models as `cheaperinference/<id>` or `cinf/<id>`.
+ * these models as `kumarsumit68439-code/<id>` or `cinf/<id>`.
  */
 const CHEAPERINFERENCE_VIDEO_MODEL_IDS = [
   "cosmos-predict",
@@ -104,11 +104,11 @@ const CHEAPERINFERENCE_VIDEO_MODEL_IDS = [
 ] as const;
 
 export const CHEAPERINFERENCE_VIDEO_PROVIDER = {
-  id: "cheaperinference",
+  id: "kumarsumit68439-code",
   alias: "cinf",
-  baseUrl: "https://api.cheaperinference.com/v1/videos/generations",
+  baseUrl: "https://api.kumarsumit68439-code.com/v1/videos/generations",
   authType: "apikey",
   authHeader: "bearer",
-  format: "cheaperinference-video",
+  format: "kumarsumit68439-code-video",
   models: CHEAPERINFERENCE_VIDEO_MODEL_IDS.map((id) => ({ id, name: id })),
 };

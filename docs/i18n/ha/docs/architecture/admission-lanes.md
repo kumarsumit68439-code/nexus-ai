@@ -125,7 +125,7 @@ tilasta shi ta tsarin 1 ba tare da wani sharadi ba, sannan ta tsarin 2 bayan an 
 
 ## 4. Tsawon `/v1/responses` mai tsari ɗaya (lafiya-lafiya)
 
-[#10437](https://github.com/cheaper-inference/NexusAI/pull/10437) ya kara da `tryAcquireHealthyHeadroom` don haka ana shigar da buƙatun tsari na biyu mai nauyi lokacin da tarin ke ƙasa da `NEXUSAI_CHAT_ADMISSION_HEAP_SHED_RATIO`. Hanyar BYTE da `admitChatRequest` ke amfani da shi (jikiyoyin ≥ `NEXUSAI_CHAT_LARGE_BODY_BYTES`, tsoho 256 KiB, gami da `POST /v1/responses`) yana amfani da** iri daya** tserewa.
+[#10437](https://github.com/kumarsumit68439-code/nexus-ai/pull/10437) ya kara da `tryAcquireHealthyHeadroom` don haka ana shigar da buƙatun tsari na biyu mai nauyi lokacin da tarin ke ƙasa da `NEXUSAI_CHAT_ADMISSION_HEAP_SHED_RATIO`. Hanyar BYTE da `admitChatRequest` ke amfani da shi (jikiyoyin ≥ `NEXUSAI_CHAT_LARGE_BODY_BYTES`, tsoho 256 KiB, gami da `POST /v1/responses`) yana amfani da** iri daya** tserewa.
 
 Wannan shine goyon baya** tsari daya** girke-girke na fiye da biyu na lokaci mai tsawo SSE `/v1/responses`: ɗaga firamare + lafiya-gidan kai kawai har zuwa tsibi da tsarin-faɗin inflight-byte kasafin kuɗi (`NEXUSAI_CHAT_MAX_INFLIGHT_BYTES` / #10110). Dubun dogayen abokan ciniki SSE (40-50) ita ce tambayar tsarin kasafin kuɗi, ba ƙaƙƙarfan iyakar samfurin “max 2” ba. Har yanzu tulin matsi yana zubar da `503` mai sake gwadawa don kada #7849 ya dawo.
 

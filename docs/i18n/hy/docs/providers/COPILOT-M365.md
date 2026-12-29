@@ -168,8 +168,8 @@ Microsoft 365 պրովայդերում** Ավելացնել կապ** կամ** Խ
 
 ## Հղումներ
 
-- Թողարկում՝ [#12779](https://github.com/cheaper-inference/NexusAI/issues/12779)
-- Քննարկում՝ [#12756](https://github.com/cheaper-inference/NexusAI/discussions/12756)
+- Թողարկում՝ [#12779](https://github.com/kumarsumit68439-code/nexus-ai/issues/12779)
+- Քննարկում՝ [#12756](https://github.com/kumarsumit68439-code/nexus-ai/discussions/12756)
 - Աղբյուր՝ `src/shared/constants/providers/web-cookie.ts` (մատակարարի սահմանում)
 - HAR ներմուծում՝ `src/shared/utils/m365HarImport.ts`
 - Հավատարմագրերի դաշտերը՝ `src/shared/providers/webSessionCredentials.ts`

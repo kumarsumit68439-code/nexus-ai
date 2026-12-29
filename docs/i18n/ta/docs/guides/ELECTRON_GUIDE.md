@@ -39,7 +39,7 @@ NexusAI ஒரு குறுக்கு-தளம் டெஸ்க்டா
 | `electron-builder`   | `^26.18.0`                                                        |
 | `electron-updater`   | `^6.8.11`                                                         |
 | `better-sqlite3`     | ரூட் `^13.0.3` (நோட்-ஏபிஐ ப்ரீபில்ட்ஸ் — இல்லை Electron ரீபில்ட்) |
-| பயன்பாட்டின் பதிப்பு | `3.8.56`                                                          |
+| பயன்பாட்டின் பதிப்பு | `1.0.0`                                                          |
 | பயன்பாட்டு ஐடி       | `online.nexusai.desktop`                                        |
 | தயாரிப்பு பெயர்      | `NexusAI`                                                       |
 
@@ -208,7 +208,7 @@ spawn(process.execPath, [serverScript], {
 
 ## தானாக புதுப்பித்தல்
 
-GitHub வழங்குநருடன் (`cheaper-inference/NexusAI`) `electron-updater` பயன்படுத்துகிறது.
+GitHub வழங்குநருடன் (`kumarsumit68439-code/nexus-ai`) `electron-updater` பயன்படுத்துகிறது.
 
 - `autoDownload = false`, `autoInstallOnAppQuit = true`
 - `update-status` IPC வழியாக ரெண்டரருக்கு அனுப்பப்பட்ட நிகழ்வுகள்: `checking`, `available`, `not-available`, `downloading` ( `percent` உடன்), `downloaded`, `error`
@@ -327,7 +327,7 @@ AppImage கையொப்பமிடுதல் விருப்பத்�
 - `NexusAI-X.Y.Z-mac.dmg`, `NexusAI-X.Y.Z-arm64-mac.dmg` (macOS)
 - `NexusAI-X.Y.Z.AppImage`, `nexusai-desktop_X.Y.Z_amd64.deb` (Linux)
 
-வெளியீடுகள் GitHub வெளியீடுகளில் வெளியிடப்படுகின்றன (`cheaper-inference/NexusAI`), இது `electron-updater` புதிய பதிப்புகளை சரிபார்க்கிறது.
+வெளியீடுகள் GitHub வெளியீடுகளில் வெளியிடப்படுகின்றன (`kumarsumit68439-code/nexus-ai`), இது `electron-updater` புதிய பதிப்புகளை சரிபார்க்கிறது.
 
 ## சரிசெய்தல்
 

@@ -8,13 +8,13 @@
 
 |                                |                                                                                                                                      |
 | ------------------------------ | ------------------------------------------------------------------------------------------------------------------------------------ |
-| **Instalare (cod VS )**        | [Piața → `diegosouzapw.omnicopilot`](https://marketplace.visualstudio.com/items?itemName=diegosouzapw.omnicopilot)                   |
-| **Instalați (Deschideți VSX)** | [Open VSX](https://open-vsx.org/extension/diegosouzapw/omnicopilot) — necesită un furnizor de model de limbă compatibil și chat APIs |
+| **Instalare (cod VS )**        | [Piața → `kumarsumit68439-code.omnicopilot`](https://marketplace.visualstudio.com/items?itemName=kumarsumit68439-code.omnicopilot)                   |
+| **Instalați (Deschideți VSX)** | [Open VSX](https://open-vsx.org/extension/kumarsumit68439-code/omnicopilot) — necesită un furnizor de model de limbă compatibil și chat APIs |
 | **Sursa/probleme**             | [github.com/cheaper-inference/OmniCopilot](https://github.com/cheaper-inference/OmniCopilot) (MIT)                                   |
 | **Necesită**                   | Cod VS 1.104 + (1.122 + pentru a-l folosi fără o conectare GitHub sau un plan Copilot )                                              |
 | **Lansarea curentă**           | OmniCopilot v1.5.5 pe ambele magazine (lansat 2026-12-13)                                                                            |
 
-Stocați instantaneul activat** 2026-12-02 (13:25 UTC)** , versiunea curentă:** 54.469 instalări pe piață** şi** 23.856 descărcări Open VSX** . Acestea sunt valori diferite pentru magazin, nu un număr combinat de utilizatori. Surse: [Marketplace](https://marketplace.visualstudio.com/items?itemName=diegosouzapw.omnicopilot) și [Open VSX API](https://open-vsx.org/api/diegosouzapw/omnicopilot/latest).
+Stocați instantaneul activat** 2026-12-02 (13:25 UTC)** , versiunea curentă:** 54.469 instalări pe piață** şi** 23.856 descărcări Open VSX** . Acestea sunt valori diferite pentru magazin, nu un număr combinat de utilizatori. Surse: [Marketplace](https://marketplace.visualstudio.com/items?itemName=kumarsumit68439-code.omnicopilot) și [Open VSX API](https://open-vsx.org/api/kumarsumit68439-code/omnicopilot/latest).
 
 Disponibilitatea Open VSX nu stabilește în sine compatibilitatea cu fiecare editor care utilizează acel registru. Verificați chat-ul editorului și suportul pentru modelul de limbă API.
 
@@ -90,7 +90,7 @@ npm start
 | `npm install -g nexusai` | Pachetul publicat include un pachet preconstruit — build de la sursă                                                                    |
 | Docker                     | `docker build --build-arg DASHBOARD_ALLOW_EMBED=vscode -t nexusai:embed .` — imaginea preconstruită pe Docker Hub nu este încorporată |
 
-Fără o construcție activată pentru încorporare, pagina refuză să încadreze, extensia detectează că din anteturile de răspuns și revine la browserul extern — nu se întrerupe nimic și spune asta o dată. Vezi [`ENVIRONMENT.md`](../reference/ENVIRONMENT.md) și emite [#10273](https://github.com/cheaper-inference/NexusAI/issues/10273).
+Fără o construcție activată pentru încorporare, pagina refuză să încadreze, extensia detectează că din anteturile de răspuns și revine la browserul extern — nu se întrerupe nimic și spune asta o dată. Vezi [`ENVIRONMENT.md`](../reference/ENVIRONMENT.md) și emite [#10273](https://github.com/kumarsumit68439-code/nexus-ai/issues/10273).
 
 ---
 

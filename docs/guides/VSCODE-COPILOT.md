@@ -12,16 +12,16 @@ and vision when supported by the selected model.
 
 |                        |                                                                                                                                 |
 | ---------------------- | ------------------------------------------------------------------------------------------------------------------------------- |
-| **Install (VS Code)**  | [Marketplace → `diegosouzapw.omnicopilot`](https://marketplace.visualstudio.com/items?itemName=diegosouzapw.omnicopilot)        |
-| **Install (Open VSX)** | [Open VSX](https://open-vsx.org/extension/diegosouzapw/omnicopilot) — requires compatible language-model provider and chat APIs |
+| **Install (VS Code)**  | [Marketplace → `kumarsumit68439-code.omnicopilot`](https://marketplace.visualstudio.com/items?itemName=kumarsumit68439-code.omnicopilot)        |
+| **Install (Open VSX)** | [Open VSX](https://open-vsx.org/extension/kumarsumit68439-code/omnicopilot) — requires compatible language-model provider and chat APIs |
 | **Source / issues**    | [github.com/cheaper-inference/OmniCopilot](https://github.com/cheaper-inference/OmniCopilot) (MIT)                              |
 | **Requires**           | VS Code 1.104+ (1.122+ to use it without a GitHub sign-in or Copilot plan)                                                      |
 | **Current release**    | OmniCopilot v1.5.5 on both stores (released 2026-12-13)                                                                         |
 
 Store snapshot on **2026-12-02 (13:25 UTC)**, current release: **54,469 Marketplace
 installs** and **23,856 Open VSX downloads**. These are different store metrics, not a
-combined user count. Sources: [Marketplace](https://marketplace.visualstudio.com/items?itemName=diegosouzapw.omnicopilot)
-and [Open VSX API](https://open-vsx.org/api/diegosouzapw/omnicopilot/latest).
+combined user count. Sources: [Marketplace](https://marketplace.visualstudio.com/items?itemName=kumarsumit68439-code.omnicopilot)
+and [Open VSX API](https://open-vsx.org/api/kumarsumit68439-code/omnicopilot/latest).
 
 Open VSX availability does not by itself establish compatibility with every editor
 using that registry. Check the editor's chat and language-model API support.
@@ -142,7 +142,7 @@ npm start
 Without an embed-enabled build the page refuses to frame, the extension detects that from the
 response headers and falls back to the external browser — nothing breaks, and it says so once.
 See [`ENVIRONMENT.md`](../reference/ENVIRONMENT.md) and issue
-[#10273](https://github.com/cheaper-inference/NexusAI/issues/10273).
+[#10273](https://github.com/kumarsumit68439-code/nexus-ai/issues/10273).
 
 ---
 

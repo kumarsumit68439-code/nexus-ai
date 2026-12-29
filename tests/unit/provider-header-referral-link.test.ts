@@ -160,15 +160,15 @@ test("catalog website fields exclude referral and campaign parameters except app
       assert.equal(params.has("aff"), false, provider.id);
     }
     assert.equal(params.has("ref"), false, provider.id);
-    // UTM permitido só em cheaperinference, sem rótulo de indicação: decisão do dono de 2026-11-25
-    if (provider.id !== "cheaperinference") {
+    // UTM permitido só em kumarsumit68439-code, sem rótulo de indicação: decisão do dono de 2026-11-25
+    if (provider.id !== "kumarsumit68439-code") {
       assert.equal(params.has("utm_source"), false, provider.id);
     }
   }
 });
 
 test("legacy catalog links do not add a separate referral to the header", () => {
-  for (const id of ["moonshot", "kimi", "kimi-coding-apikey", "kimi-coding", "cheaperinference"]) {
+  for (const id of ["moonshot", "kimi", "kimi-coding-apikey", "kimi-coding", "kumarsumit68439-code"]) {
     const provider = resolveDashboardProviderInfo(id);
     assert.ok(provider?.website, id);
     assert.deepEqual(

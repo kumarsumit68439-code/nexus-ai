@@ -22,7 +22,7 @@ El conjunto de reglas "Requerir puertas verdes en la versión activa" requiere `
 2. Abra una solicitud de extracción para la rama del tren. Valide ese PR con su propio CI completo en la punta base actual. Vuelva a verificar la punta de la base y las cabezas de los miembros aprobados antes de aterrizar. Actualiza el tren y su CI cuando cambie el candidato validado.
 3. Aterriza el tren PR con una confirmación de fusión en el modo de cola aplicable. En modo en vivo, el método de aterrizaje `merge-ff` de la cola conserva las confirmaciones de fusión. Los jefes de miembros originales se vuelven accesibles desde la rama de lanzamiento. GitHub marca al miembro PRs como fusionado y las confirmaciones conservan a sus autores.
 
-Un ejemplo público es [PR #21071](https://github.com/cheaper-inference/NexusAI/pull/21071). Combinó PRs de 18 miembros y aterrizó con un compromiso de fusión el 24 de noviembre de 2026.
+Un ejemplo público es [PR #21071](https://github.com/kumarsumit68439-code/nexus-ai/pull/21071). Combinó PRs de 18 miembros y aterrizó con un compromiso de fusión el 24 de noviembre de 2026.
 
 Una sincronización de `main` a la siguiente rama de lanzamiento también se realiza a través de una confirmación de fusión. Es necesario preservar la ascendencia `main` para posteriores sincronizaciones. Consulte [Aislamiento del árbol de trabajo](WORKTREE_ISOLATION.md#sync-back-landings-are-merge-commits-never-squash).
 

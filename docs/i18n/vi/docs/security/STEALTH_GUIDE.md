@@ -172,7 +172,7 @@ Các nhà khai thác muốn tránh việc tạm dừng Antigravity được mô 
 
 - `open-sse/executors/antigravity.ts` — đọc `process.env.ANTIGRAVITY_CREDITS`
 - hệ thống ống nước chứng chỉ `src/lib/oauth/providers/antigravity.ts` —
-- Báo cáo sự cố ban đầu: Thảo luận [#1183](https://github.com/cheaper-inference/NexusAI/discussions/1183)
+- Báo cáo sự cố ban đầu: Thảo luận [#1183](https://github.com/kumarsumit68439-code/nexus-ai/discussions/1183)
 
 ### Xe sidecar Go TLS tùy chọn cho cấu hình `cli`
 

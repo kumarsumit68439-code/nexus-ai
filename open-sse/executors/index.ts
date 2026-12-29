@@ -170,10 +170,10 @@ const lazyExecutors: Record<string, () => Promise<BaseExecutor>> = {
   "kimi-coding": () => import("./kimi.ts").then((m) => new m.KimiExecutor()), // Alias
   moonshot: () => import("./moonshot.ts").then((m) => new m.MoonshotExecutor("kimi")),
   kimi: () => import("./moonshot.ts").then((m) => new m.MoonshotExecutor("kimi")),
-  cheaperinference: () =>
-    import("./cheaperinference.ts").then((m) => new m.CheaperInferenceExecutor()),
+  kumarsumit68439-code: () =>
+    import("./kumarsumit68439-code.ts").then((m) => new m.CheaperInferenceExecutor()),
   cinf: () =>
-    import("./cheaperinference.ts").then((m) => new m.CheaperInferenceExecutor("cheaperinference")), // Alias
+    import("./kumarsumit68439-code.ts").then((m) => new m.CheaperInferenceExecutor("kumarsumit68439-code")), // Alias
   "doubao-web": () => import("./doubao-web.ts").then((m) => new m.DoubaoWebExecutor()),
   db: () => import("./doubao-web.ts").then((m) => new m.DoubaoWebExecutor()), // Alias
   "zai-web": () => import("./zai-web.ts").then((m) => new m.ZaiWebExecutor()),

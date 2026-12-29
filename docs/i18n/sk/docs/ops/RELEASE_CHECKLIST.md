@@ -36,7 +36,7 @@ npm run test:e2e           # voliteľné, ale odporúčané
 
 `npm-publish.yml` zverejňuje prostredníctvom** npm Trusted Publishing (OIDC)** predvolene: úloha `stage-npm` (hostená githubom) vymení id-token GitHub za krátkodobé poverenie npm pre toto spustenie — žiadny token npm s dlhou životnosťou v tajomstvách úložiska, bez výzvy 2FA, priložený pôvod. To je obídenie sankcií npm teraz, keď sa tokeny, ktoré preskočia 2FA, vyraďujú; obnovuje plne automatický tok, ktorý mal projekt až do verzie 3.8.48 pri zachovaní záruky WS1.3 (uniknutý token nemôže publikovať sám — neexistuje žiadny token).
 
-**Jednorazové nastavenie (vlastník):** npmjs.com → balík `nexusai` → Nastavenia → _Trusted Publisher_ → GitHub: vlastník `diegosouzapw`, repo `NexusAI`, pracovný postup `npm-publish.yml` (prostredie: žiadne). Kým to neexistuje, automatický krok zlyhá so `ENEEDAUTH`: opätovné odoslanie so `publish_mode=staged` (nižšie) alebo `direct`.
+**Jednorazové nastavenie (vlastník):** npmjs.com → balík `nexusai` → Nastavenia → _Trusted Publisher_ → GitHub: vlastník `kumarsumit68439-code`, repo `NexusAI`, pracovný postup `npm-publish.yml` (prostredie: žiadne). Kým to neexistuje, automatický krok zlyhá so `ENEEDAUTH`: opätovné odoslanie so `publish_mode=staged` (nižšie) alebo `direct`.
 
 Odošlite `npm-publish.yml` na kandidáta ref s `dry_run=true`, aby ste overili jeho tarball a nainštalujte maticu bez zverejnenia. Súhrn behu zaznamenáva SHA-256.
 
@@ -59,9 +59,9 @@ Pracovný postup npm-publish už nezverejňuje priamo: spustí zbalený tarball 
 
 **Docker Hub `latest` (vyžaduje sa pri každom stabilnom zverejnení SemVer ):** pracovný postup `docker-publish` musí označiť** oboje** `X.Y.Z` a keď `should-promote-latest.sh` súhlasí, toto je najvyššia stabilná SemVer, `:latest` s** rovnaký digest** . Po vykonaní úlohy: Hub `latest` digest sa rovná novému SemVer digest a `last_updated` presunutý. Nenechávajte `:latest` na staršej zostave, kým poznámky k vydaniu hovoria o opravách, ktoré existujú iba na git. Rýchle spustenie vytvárania použite `:latest`; GitOps by mal naďalej pripínať `X.Y.Z`. Pozrite si [kanály vydania Docker](../guides/DOCKER_GUIDE.md#release-channels) a #10317.
 
-**Úložisko organizácie Docker Hub (`cheaperinference/nexusai`):** Docker Hub nemôže presúvať úložisko medzi mennými priestormi, takže `diegosouzapw/nexusai` uchováva svoju históriu sťahovania a každé vydanie a úloha `mirror-org-dockerhub` `docker-publish` skopíruje každú vydanú verziu (a `:latest` keď je povýšená) zo `ghcr.io/cheaper-inference/nexusai` do organizačného úložiska. Potrebuje tajomstvá `DOCKERHUB_ORG_USERNAME` / `DOCKERHUB_ORG_TOKEN` ; bez nich úloha zostane zelená s upozornením „Docker Hub org mirror skipped“ a ostatné registre sa zverejnia normálne. Ak chcete neskôr zverejniť vydanú verziu, spustite** Akcie → Zrkadliť obrázok Docker do Docker Hub org → Spustiť pracovný postup** s `version=X.Y.Z` (a `promote_latest` pre najvyššiu stabilnú verziu): skopíruje existujúce obrázky, bez prestavby. Prehľad Docker centra tohto úložiska je nastavený ručne: API ktorý ho upravuje, odmieta prístupové tokeny organizácie. Prilepte obsah `deploy/dockerhub/README.md`, rovnakého súboru, aký odosiela pracovný postup publikovania do `diegosouzapw/nexusai`.
+**Úložisko organizácie Docker Hub (`kumarsumit68439-code/nexusai`):** Docker Hub nemôže presúvať úložisko medzi mennými priestormi, takže `kumarsumit68439-code/nexusai` uchováva svoju históriu sťahovania a každé vydanie a úloha `mirror-org-dockerhub` `docker-publish` skopíruje každú vydanú verziu (a `:latest` keď je povýšená) zo `ghcr.io/cheaper-inference/nexusai` do organizačného úložiska. Potrebuje tajomstvá `DOCKERHUB_ORG_USERNAME` / `DOCKERHUB_ORG_TOKEN` ; bez nich úloha zostane zelená s upozornením „Docker Hub org mirror skipped“ a ostatné registre sa zverejnia normálne. Ak chcete neskôr zverejniť vydanú verziu, spustite** Akcie → Zrkadliť obrázok Docker do Docker Hub org → Spustiť pracovný postup** s `version=X.Y.Z` (a `promote_latest` pre najvyššiu stabilnú verziu): skopíruje existujúce obrázky, bez prestavby. Prehľad Docker centra tohto úložiska je nastavený ručne: API ktorý ho upravuje, odmieta prístupové tokeny organizácie. Prilepte obsah `deploy/dockerhub/README.md`, rovnakého súboru, aký odosiela pracovný postup publikovania do `kumarsumit68439-code/nexusai`.
 
-Rovnaký pracovný postup tiež skopíruje každé vydanie do staršieho balíka GHCR `ghcr.io/diegosouzapw/nexusai` do 30. 6. 2027, takže inštalácie, ktoré sú k nemu stále pripojené, sa neustále aktualizujú; jeho index nesie popis "presunuté do `ghcr.io/cheaper-inference/nexusai`". Potrebuje tajomstvo `GHCR_LEGACY_TOKEN` (klasický osobný prístupový token `diegosouzapw` s `write:packages`); bez toho táto úloha preskočí s upozornením „Preskočené zrkadlo GHCR “.
+Rovnaký pracovný postup tiež skopíruje každé vydanie do staršieho balíka GHCR `ghcr.io/kumarsumit68439-code/nexusai` do 30. 6. 2027, takže inštalácie, ktoré sú k nemu stále pripojené, sa neustále aktualizujú; jeho index nesie popis "presunuté do `ghcr.io/cheaper-inference/nexusai`". Potrebuje tajomstvo `GHCR_LEGACY_TOKEN` (klasický osobný prístupový token `kumarsumit68439-code` s `write:packages`); bez toho táto úloha preskočí s upozornením „Preskočené zrkadlo GHCR “.
 
 ### Obrázok kandidáta na zmrazené vydanie
 
@@ -71,7 +71,7 @@ Rovnaký pracovný postup tiež skopíruje každé vydanie do staršieho balíka
 
 Keď pracovný postup dosiahne predvolenú vetvu, [pracovný postup obrázkov DigitalOcean Marketplace](../../.github/workflows/digitalocean-marketplace.yml) môže nasledovať úspešne** Publikovať na Docker Hub** bežať na stabilnú značku. Premenná úložiska `DO_MARKETPLACE_AUTO` sa predvolene odošle manuálne iba vtedy, keď je deaktivovaná alebo `off`. Použite `build` pre snímku a HTTPS dymový test alebo `submit` tiež odošlite testovanú snímku na kontrolu. Automaticky spúšťa preskočenie verzií s existujúcou snímkou.
 
-Manuálne odošlite s uvoľnenou verziou na opätovné zostavenie. Predvolené zostavy `submit=false` a dymové testy; `submit=true` tiež odovzdá. Oba spúšťače vyžadujú zhodné súhrny pre značku uvoľnenia a `cheaperinference/nexusai:latest`. Poverenia a overenie záznamu nájdete v [súprave obrázkov](../../deploy/digitalocean/README.md).
+Manuálne odošlite s uvoľnenou verziou na opätovné zostavenie. Predvolené zostavy `submit=false` a dymové testy; `submit=true` tiež odovzdá. Oba spúšťače vyžadujú zhodné súhrny pre značku uvoľnenia a `kumarsumit68439-code/nexusai:latest`. Poverenia a overenie záznamu nájdete v [súprave obrázkov](../../deploy/digitalocean/README.md).
 
 ## Zrýchlený režim pre hotfixy (štítok `hotfix`)
 
@@ -385,19 +385,19 @@ Spustite suchý chod skutočného rezu, kým je zmrazenie verzie 3.9.0 stále ot
 
 ```bash
 # 1. Dry-run on the current tip with rehearsal parameters
-npm run release:dry-run-lts-cut -- --target-version 3.8.58 --previous-tag v3.8.57 \
+npm run release:dry-run-lts-cut -- --target-version 3.8.58 --previous-tag v1.0.0 \
   --advisory freeze,base-green
 
 # 2. Execute against a FORK remote (origin, or any remote whose URL is the canonical
 #    repository, is refused; every step asks for confirmation on the terminal)
 git remote add rehearsal https://github.com/<you>/NexusAI.git
 node scripts/release/dry-run-lts-cut.mjs --execute --remote rehearsal \
-  --target-version 3.8.58 --previous-tag v3.8.57 --advisory freeze,base-green
+  --target-version 3.8.58 --previous-tag v1.0.0 --advisory freeze,base-green
 
 # 3. Exercise the dormant workflows in the fork (workflow_dispatch where the dry-run
 #    reports a canonical-repository pin), then roll back
 node scripts/release/dry-run-lts-cut.mjs --execute --rollback --remote rehearsal \
-  --target-version 3.8.58 --previous-tag v3.8.57 --advisory freeze,base-green
+  --target-version 3.8.58 --previous-tag v1.0.0 --advisory freeze,base-green
 ```
 
 Vyvinutie bump commit je vytvorené pomocou git inštalatérstva (nedotkne sa žiadneho pracovného stromu) a zrazí tých istých päť súborov ako cyklicky otvorené odovzdanie: `package.json`, `open-sse/package.json`, `electron/package.json`, `package-lock.json` a `docs/openapi.yaml`. Sekcia `[4.0.0]` CHANGELOG a jej zrkadlá i18n sa následne otvoria na `develop`, pred prvým PR. Skript sa nikdy nemení npm dist-tags — skúšajú tie na stieracom balíčku.
@@ -410,7 +410,7 @@ Vyvinutie bump commit je vytvorené pomocou git inštalatérstva (nedotkne sa ž
 gh workflow run preview-artifact.yml -f pr_number=<N>   # or add the `preview-artifact` label
 gh run download <run-id> --name preview-artifact-pr<N>-<sha7> --dir preview
 cd preview && sha256sum -c SHA256SUMS
-gh attestation verify nexusai-*.tgz --repo cheaper-inference/NexusAI
+gh attestation verify nexusai-*.tgz --repo kumarsumit68439-code/nexus-ai
 npm install -g ./nexusai-*.tgz                          # preview install
 ```
 

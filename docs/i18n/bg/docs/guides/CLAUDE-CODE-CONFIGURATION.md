@@ -71,7 +71,7 @@ Codex (`<environment_context><cwd>`) и OpenCode (`x-opencode-session`) се р�
 | Заглавка                   | Стойност                                                                   |
 | -------------------------- | -------------------------------------------------------------------------- |
 | `x-nexusai-project`      | Име на проекта, напр. `nexusai`                                          |
-| `x-nexusai-project-repo` | Нормализирано дистанционно, напр. `github.com/cheaper-inference/NexusAI` |
+| `x-nexusai-project-repo` | Нормализирано дистанционно, напр. `github.com/kumarsumit68439-code/nexus-ai` |
 
 И двете се четат само за приписване; те никога не се препращат към доставчика нагоре по веригата.
 

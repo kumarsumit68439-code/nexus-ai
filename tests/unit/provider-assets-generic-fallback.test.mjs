@@ -31,7 +31,7 @@ const LOCAL_SVG_IDS_WITHOUT_PROVENANCE = [
   "brave",
   "byteplus",
   "cartesia",
-  "cheaperinference",
+  "kumarsumit68439-code",
   "clarifai",
   "command-code",
   "digitalocean",

@@ -68,7 +68,7 @@ docker run -d --name nexusai \
   -p 20128:20128 \
   -v nexusai-data:/app/data \
   -e ENABLE_CC_COMPATIBLE_PROVIDER=true \
-  cheaperinference/nexusai:latest
+  kumarsumit68439-code/nexusai:latest
 ```
 
 Baada ya kuwasha upya, dashibodi huonyesha chaguo la **Ongeza Inayooana na Claude Code** pamoja na

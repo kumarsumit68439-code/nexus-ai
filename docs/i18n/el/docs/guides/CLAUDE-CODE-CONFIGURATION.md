@@ -71,7 +71,7 @@ Codex (`<environment_context><cwd>`) και OpenCode (`x-opencode-session`) αν
 | Επί κεφαλής                | Αξία                                                                    |
 | -------------------------- | ----------------------------------------------------------------------- |
 | `x-nexusai-project`      | Όνομα έργου, π.χ. `nexusai`                                           |
-| `x-nexusai-project-repo` | Κανονικό τηλεχειριστήριο, π.χ. `github.com/cheaper-inference/NexusAI` |
+| `x-nexusai-project-repo` | Κανονικό τηλεχειριστήριο, π.χ. `github.com/kumarsumit68439-code/nexus-ai` |
 
 Και τα δύο διαβάζονται μόνο για απόδοση. δεν προωθούνται ποτέ στον ανάντη πάροχο.
 

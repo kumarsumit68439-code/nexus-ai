@@ -226,7 +226,7 @@ Datoteke koje označava dio su deklariranih ovisnosti otvorenog koda u paketu s 
      [System.IO.File]::ReadAllBytes("$PWD\NexusAI.Setup.<version>.exe"))
    [Convert]::ToBase64String($b)
    ```
-   Izlaz mora odgovarati `latest.yml` → `sha512`. Ako se ne dogodi, izbrišite datoteku i ponovno je preuzmite samo sa [stranice GitHub izdanja](https://github.com/cheaper-inference/NexusAI/releases).
+   Izlaz mora odgovarati `latest.yml` → `sha512`. Ako se ne dogodi, izbrišite datoteku i ponovno je preuzmite samo sa [stranice GitHub izdanja](https://github.com/kumarsumit68439-code/nexus-ai/releases).
 2. **Vrati + isključi** — vratite vraćene stavke iz karantene i dodajte izuzetak za `%LOCALAPPDATA%\Programs\NexusAI` (Kaspersky → postavke → prijetnje i izuzeća), zatim ponovno instalirajte.
 3. **Prijavite lažno pozitivno** — <https://opentip.kaspersky.com/>. FP izvješća koja podnose korisnici istinski ubrzavaju stavljanje na popis dopuštenih.
 
@@ -410,7 +410,7 @@ pogledajte [`docs/guides/KIRO_SETUP.md`](./KIRO_SETUP.md).
 2. **Trajno rješenje:** Izričito se povežite na IPv4 upotrebom `-p 127.0.0.1:20128:20128` u naredbi `docker run`:
    ```bash
    docker run -d --name nexusai --restart unless-stopped --stop-timeout 40 \
-     -p 127.0.0.1:20128:20128 -v nexusai-data:/app/data cheaperinference/nexusai:latest
+     -p 127.0.0.1:20128:20128 -v nexusai-data:/app/data kumarsumit68439-code/nexusai:latest
    ```
    Time se nameće povezivanje putem IPv4 te se ujedno izbjegava izlaganje proxy poslužitelja na svim mrežnim sučeljima računala.
 
@@ -811,7 +811,7 @@ Više simptoma:
 
 ## Još uvijek zapeo?
 
-- **GitHub pitanja** : [github.com/cheaper-inference/NexusAI/issues](https://github.com/cheaper-inference/NexusAI/issues)
+- **GitHub pitanja** : [github.com/kumarsumit68439-code/nexus-ai/issues](https://github.com/kumarsumit68439-code/nexus-ai/issues)
 - **Arhitektura** : Vidi [`docs/architecture/ARCHITECTURE.md`](../architecture/ARCHITECTURE.md) za interne detalje
 - **API Referenca** : Vidi [`docs/reference/API_REFERENCE.md`](../reference/API_REFERENCE.md) za sve krajnje točke
 - **Nadzorna ploča zdravlja** : Provjerite** Nadzorna ploča → Zdravlje** za status sustava u stvarnom vremenu

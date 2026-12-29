@@ -24,7 +24,7 @@ export default function Footer() {
             <div className="flex gap-4">
               <a
                 className="text-text-muted hover:text-text-main transition-colors"
-                href="https://github.com/cheaper-inference/NexusAI"
+                href="https://github.com/kumarsumit68439-code/nexus-ai"
                 target="_blank"
                 rel="noopener noreferrer"
                 aria-label={t("github")}
@@ -51,7 +51,7 @@ export default function Footer() {
             </a>
             <a
               className="text-text-muted hover:text-primary text-sm transition-colors"
-              href="https://github.com/cheaper-inference/NexusAI/releases"
+              href="https://github.com/kumarsumit68439-code/nexus-ai/releases"
               target="_blank"
               rel="noopener noreferrer"
             >
@@ -70,7 +70,7 @@ export default function Footer() {
             </Link>
             <a
               className="text-text-muted hover:text-primary text-sm transition-colors"
-              href="https://github.com/cheaper-inference/NexusAI"
+              href="https://github.com/kumarsumit68439-code/nexus-ai"
               target="_blank"
               rel="noopener noreferrer"
             >
@@ -91,7 +91,7 @@ export default function Footer() {
             <h4 className="text-heading">{t("legal")}</h4>
             <a
               className="text-text-muted hover:text-primary text-sm transition-colors"
-              href="https://github.com/cheaper-inference/NexusAI/blob/main/LICENSE"
+              href="https://github.com/kumarsumit68439-code/nexus-ai/blob/main/LICENSE"
               target="_blank"
               rel="noopener noreferrer"
             >
@@ -108,7 +108,7 @@ export default function Footer() {
           <div className="flex gap-6">
             <a
               className="text-text-muted hover:text-text-main text-sm transition-colors"
-              href="https://github.com/cheaper-inference/NexusAI"
+              href="https://github.com/kumarsumit68439-code/nexus-ai"
               target="_blank"
               rel="noopener noreferrer"
             >

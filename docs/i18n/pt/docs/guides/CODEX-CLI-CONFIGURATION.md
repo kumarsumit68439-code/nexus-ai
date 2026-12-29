@@ -478,7 +478,7 @@ Dois padrões NexusAI podem sabotar silenciosamente sessões Codex CLI de vária
 | A sessão continua a mudar de conta/a continuidade do prompt-cache é perdida entre turnos | A afinidade da sessão TTL é `0` (desativada)                                   | `sessionAffinityTtlMs`   |
 | A ligação morre a meio do raciocínio, sem qualquer aviso dirigido ao cliente             | Stream watchdog inativo disparado após 10 minutos sem qualquer pedaço upstream | `STREAM_IDLE_TIMEOUT_MS` |
 
-Discussões relacionadas: [#7126](https://github.com/cheaper-inference/NexusAI/discussions/7126) (quedas longas de tarefas), [#5718](https://github.com/cheaper-inference/NexusAI/discussions/5718) (porque é que a afinidade é desativada). Rastreio: [#7287](https://github.com/cheaper-inference/NexusAI/issues/7287).
+Discussões relacionadas: [#7126](https://github.com/kumarsumit68439-code/nexus-ai/discussions/7126) (quedas longas de tarefas), [#5718](https://github.com/kumarsumit68439-code/nexus-ai/discussions/5718) (porque é que a afinidade é desativada). Rastreio: [#7287](https://github.com/kumarsumit68439-code/nexus-ai/issues/7287).
 
 ### 1. Afinidade de sessão — fixa uma conversa numa conta
 

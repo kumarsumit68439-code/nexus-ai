@@ -4,7 +4,7 @@
 
 ---
 
-Tämä asiakirja tallentaa [julkaisun #7854](https://github.com/cheaper-inference/NexusAI/issues/7854) täytäntöönpanopäätöksen. Julkiset tuotteet ovat edustettuina neljänä toimittajaperheenä. Alue on yhteystiedot, ei erillinen tuote.
+Tämä asiakirja tallentaa [julkaisun #7854](https://github.com/kumarsumit68439-code/nexus-ai/issues/7854) täytäntöönpanopäätöksen. Julkiset tuotteet ovat edustettuina neljänä toimittajaperheenä. Alue on yhteystiedot, ei erillinen tuote.
 
 ## Päätös
 

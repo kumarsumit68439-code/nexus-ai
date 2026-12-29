@@ -4,7 +4,7 @@
 
 ---
 
-> **Postavení:** Přijato ·** Kontext:** [#5670](https://github.com/cheaper-inference/NexusAI/issues/5670), [#5603](https://github.com/cheaper-inference/NexusAI/issues/5603) ·** Smlouva:** `domain/routing/routerBackends.ts` (zadaný registr — kód přistane s [#5868](https://github.com/cheaper-inference/NexusAI/pull/5868) )
+> **Postavení:** Přijato ·** Kontext:** [#5670](https://github.com/kumarsumit68439-code/nexus-ai/issues/5670), [#5603](https://github.com/kumarsumit68439-code/nexus-ai/issues/5603) ·** Smlouva:** `domain/routing/routerBackends.ts` (zadaný registr — kód přistane s [#5868](https://github.com/kumarsumit68439-code/nexus-ai/pull/5868) )
 
 Toto ADR ukazuje, jak spolu motory kompatibilní se `ts` (nativní), `bifrost`, `cliproxy`, `9router` a VibeProxy souvisí, takže přispěvatelé přestávají spojovat dvě věci, které jsou architektonicky odlišné. Dokumentuje typizovaný registr zavedený prací router-backend-registry jako jediný zdroj pravdy pro tento model.
 
@@ -25,7 +25,7 @@ Je třeba se vyvarovat chyby, kdy se „vestavěná služba“ a „backend smě
 
 ## Registr — jediný zdroj pravdy
 
-Kontrakt `domain/routing/routerBackends.ts` (kód přistane s [#5868](https://github.com/cheaper-inference/NexusAI/pull/5868) ) deklaruje každý engine jednou, s jeho životním cyklem, schopnostmi, identitou služby, výchozím portem, konfigurací zdraví a podporou telemetrie. Spotřebitelé vyhledávají motory pomocí `getRouterBackend(id)`, `listRouterBackends()` a `listRouterBackendsByCapability(cap)` namísto speciálních krytů každého postranního vozíku.
+Kontrakt `domain/routing/routerBackends.ts` (kód přistane s [#5868](https://github.com/kumarsumit68439-code/nexus-ai/pull/5868) ) deklaruje každý engine jednou, s jeho životním cyklem, schopnostmi, identitou služby, výchozím portem, konfigurací zdraví a podporou telemetrie. Spotřebitelé vyhledávají motory pomocí `getRouterBackend(id)`, `listRouterBackends()` a `listRouterBackendsByCapability(cap)` namísto speciálních krytů každého postranního vozíku.
 
 | Backend     | Životní cyklus | Služba (osa A) | Backend relé (osa B)      | Zdraví        | Výchozí port |
 | ----------- | -------------- | -------------- | ------------------------- | ------------- | ------------ |
@@ -35,7 +35,7 @@ Kontrakt `domain/routing/routerBackends.ts` (kód přistane s [#5868](https://gi
 | `9router`   | `supervised`   | `9router`      | — (poskytovatel)          | `/api/health` | 20130        |
 | `vibeproxy` | `external`     | —              | — (adaptér poskytovatele) | `/v1/models`  | —            |
 
-¹ Povýšení Bifrost na vestavěnou službu `supervised` (installable/startable od `/api/services/bifrost/`) je sledováno v [#5817](https://github.com/cheaper-inference/NexusAI/pull/5817) ; dokud se nesloučí, je Bifrost `external` -only (dosažitelný pouze přes `BIFROST_BASE_URL`).
+¹ Povýšení Bifrost na vestavěnou službu `supervised` (installable/startable od `/api/services/bifrost/`) je sledováno v [#5817](https://github.com/kumarsumit68439-code/nexus-ai/pull/5817) ; dokud se nesloučí, je Bifrost `external` -only (dosažitelný pouze přes `BIFROST_BASE_URL`).
 
 `capabilities` (`chat`, `responses`, `streaming`, `tools`, `vision`, `oauth-backed`, `dashboard-embed`, `model-sync`, `native-hot-path`) umožňují volajícím filtrovat podle toho, co engine skutečně umí, spíše než napevno kódovat větve per-id.
 
@@ -76,7 +76,7 @@ Pouze přenosová proxy cesta `/api/v1/relay/chat/completions` vybírá backend 
   - `ts` / post-fallback: nativní kanál `open-sse` translator/executor.
 - **Cooldown:** cooldown selhání per-`baseUrl` v `bifrostCooldown.ts`.
 
-Výběr je** všechno nebo nic na úrovni štafet dnes** — na `release/v3.8.43` není žádná výměna motoru podle poskytovatele nebo požadavku. Brána na požadavek je přidána v práci sidecar-manifest ( [#5869](https://github.com/cheaper-inference/NexusAI/pull/5869) manifest + [#5870](https://github.com/cheaper-inference/NexusAI/pull/5870) `shouldTryBifrostForRequest`), která umožňuje `auto` směrovat pouze poskytovatele způsobilé pro manifest přes Bifrost.
+Výběr je** všechno nebo nic na úrovni štafet dnes** — na `release/v3.8.43` není žádná výměna motoru podle poskytovatele nebo požadavku. Brána na požadavek je přidána v práci sidecar-manifest ( [#5869](https://github.com/kumarsumit68439-code/nexus-ai/pull/5869) manifest + [#5870](https://github.com/kumarsumit68439-code/nexus-ai/pull/5870) `shouldTryBifrostForRequest`), která umožňuje `auto` směrovat pouze poskytovatele způsobilé pro manifest přes Bifrost.
 
 ## Integrace dashboardu
 

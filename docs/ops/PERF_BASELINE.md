@@ -6,7 +6,7 @@ title: "Performance Baseline (LTS rail)"
 
 `npm run perf:lts-baseline` (`scripts/perf/lts-baseline.mjs`) records one reproducible
 performance snapshot of the current tree: heap behaviour, routing hot-path cost, release
-build time and HTTP time-to-first-byte. It was added on the 3.9.0 LTS rail (3.8.56) so the
+build time and HTTP time-to-first-byte. It was added on the 3.9.0 LTS rail (1.0.0) so the
 LTS cut has a baseline to compare against instead of impressions.
 
 It does not replace the existing probes. It runs them in a fixed order, isolates them, and

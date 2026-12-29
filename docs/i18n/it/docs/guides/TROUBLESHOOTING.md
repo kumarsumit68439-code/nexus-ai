@@ -226,7 +226,7 @@ I file contrassegnati sono parti stock di dipendenze open source dichiarate in b
      [System.IO.File]::ReadAllBytes("$PWD\NexusAI.Setup.<version>.exe"))
    [Convert]::ToBase64String($b)
    ```
-   L'output deve corrispondere `latest.yml` → `sha512`. In caso contrario, eliminare il file e scaricarlo nuovamente solo dalla [pagina delle versioni GitHub](https://github.com/cheaper-inference/NexusAI/releases).
+   L'output deve corrispondere `latest.yml` → `sha512`. In caso contrario, eliminare il file e scaricarlo nuovamente solo dalla [pagina delle versioni GitHub](https://github.com/kumarsumit68439-code/nexus-ai/releases).
 2. **Ripristina + escludi** — ripristina gli elementi ripristinati dalla quarantena e aggiunge un'esclusione per `%LOCALAPPDATA%\Programs\NexusAI` (Impostazioni Kaspersky → → Minacce ed esclusioni), quindi reinstalla.
 3. **Segnalare il falso positivo** — <https://opentip.kaspersky.com/>. I report FP inviati dagli utenti accelerano davvero l'inserimento nella lista consentita.
 
@@ -410,7 +410,7 @@ consulta [`docs/guides/KIRO_SETUP.md`](./KIRO_SETUP.md).
 2. **Correzione permanente:** Esegui esplicitamente il binding a IPv4 usando `-p 127.0.0.1:20128:20128` nel comando `docker run`:
    ```bash
    docker run -d --name nexusai --restart unless-stopped --stop-timeout 40 \
-     -p 127.0.0.1:20128:20128 -v nexusai-data:/app/data cheaperinference/nexusai:latest
+     -p 127.0.0.1:20128:20128 -v nexusai-data:/app/data kumarsumit68439-code/nexusai:latest
    ```
    Questo forza il binding IPv4 ed evita inoltre di esporre il proxy su tutte le interfacce dell'host.
 
@@ -816,7 +816,7 @@ Altri sintomi:
 
 ## Ancora bloccato?
 
-- **GitHub Problemi** : [github.com/cheaper-inference/NexusAI/issues](https://github.com/cheaper-inference/NexusAI/issues)
+- **GitHub Problemi** : [github.com/kumarsumit68439-code/nexus-ai/issues](https://github.com/kumarsumit68439-code/nexus-ai/issues)
 - **Architettura** : Vedi [`docs/architecture/ARCHITECTURE.md`](../architecture/ARCHITECTURE.md) per i dettagli interni
 - **API Riferimento** : vedere [`docs/reference/API_REFERENCE.md`](../reference/API_REFERENCE.md) per tutti gli endpoint
 - **Cruscotto della salute** : Controllo** Cruscotto → Salute** per lo stato del sistema in tempo reale

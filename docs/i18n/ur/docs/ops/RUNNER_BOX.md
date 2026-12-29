@@ -43,7 +43,7 @@ ssh root@192.168.0.113 'chmod +x /opt/nexusai-ops/runner-janitor.sh; apt-get ins
 
 ## رنر یونٹس: KillMode
 
-رنر کا ڈیفالٹ `KillMode=process` کسی یونٹ کو روکنے یا دوبارہ شروع کرنے پر `Runner.Worker → npm → next-build` کو چلتا چھوڑ دیتا ہے — ایک یتیم بلڈ بغیر کسی منسلک جاب کے RAM اور CPU استعمال کرتی رہتی ہے۔ ہر NexusAI یونٹ میں ایک ڈراپ اِن (`/etc/systemd/system/actions.runner.diegosouzapw-NexusAI.<name>.service.d/10-killmode.conf`) موجود ہے جس میں `KillMode=mixed` ہے: پہلے لسٹنر کو SIGTERM، پھر `TimeoutStop` پر پورے cgroup کو SIGKILL۔ یہ یونٹ کے اگلے ریاسٹارٹ پر مؤثر ہوتا ہے — **ایک وقت میں صرف ایک رنر، اور صرف اس وقت جب وہ غیر فعال ہو**، دوبارہ شروع کریں؛ غیر فعالیت کی جانچ اور ریاسٹارٹ ایک ہی کمانڈ میں کریں۔
+رنر کا ڈیفالٹ `KillMode=process` کسی یونٹ کو روکنے یا دوبارہ شروع کرنے پر `Runner.Worker → npm → next-build` کو چلتا چھوڑ دیتا ہے — ایک یتیم بلڈ بغیر کسی منسلک جاب کے RAM اور CPU استعمال کرتی رہتی ہے۔ ہر NexusAI یونٹ میں ایک ڈراپ اِن (`/etc/systemd/system/actions.runner.kumarsumit68439-code-NexusAI.<name>.service.d/10-killmode.conf`) موجود ہے جس میں `KillMode=mixed` ہے: پہلے لسٹنر کو SIGTERM، پھر `TimeoutStop` پر پورے cgroup کو SIGKILL۔ یہ یونٹ کے اگلے ریاسٹارٹ پر مؤثر ہوتا ہے — **ایک وقت میں صرف ایک رنر، اور صرف اس وقت جب وہ غیر فعال ہو**، دوبارہ شروع کریں؛ غیر فعالیت کی جانچ اور ریاسٹارٹ ایک ہی کمانڈ میں کریں۔
 
 ## آپریٹنگ قوانین
 

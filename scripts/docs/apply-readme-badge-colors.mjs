@@ -25,12 +25,12 @@ export const KIT_COLORS = { color: "e5ac82", labelColor: "20211c" };
 // the label, so both are spelled out to keep the badge's text and logo as they were.
 const HEADER_BADGES = [
   {
-    path: "github/stars/cheaper-inference/NexusAI",
-    legacyPath: "github/stars/diegosouzapw/NexusAI",
+    path: "github/stars/kumarsumit68439-code/nexus-ai",
+    legacyPath: "github/stars/kumarsumit68439-code/NexusAI",
     set: { style: "flat", logo: "github", logoColor: "white", label: "Stars" },
   },
   { path: "badge/Follow_Diego_on-LinkedIn-0A66C2" },
-  { path: "github/followers/diegosouzapw" },
+  { path: "github/followers/kumarsumit68439-code" },
   { path: "badge/Discord-5865F2" },
   { path: "badge/Telegram-26A5E4" },
   { path: "badge/WhatsApp_Global-25D366" },

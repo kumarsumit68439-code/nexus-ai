@@ -71,7 +71,7 @@ Lambar Claude yakamata ta amsa ta amfani da tsarin da aka dawo dashi. Idan har y
 
 > [Mayar da saitin abokin ciniki](#revert-client-configuration) da farko, yayin da NexusAI ke ci gaba da gudana.
 
-Shigar npm na duniya yana da umarnin `nexusai uninstall` (v3.8.56 +). Yana goge tsarin `nexusai` PM2, idan akwai ɗaya, kuma yana cire kunshin npm na duniya. Daga wurin duba tushen, mai cirewa iri ɗaya yana gudana kamar `npm run uninstall` da `npm run uninstall:full`. `npm run uninstall` ya tsallake kunshin duniya, don haka cire daya tare da `npm uninstall -g nexusai`.
+Shigar npm na duniya yana da umarnin `nexusai uninstall` (v1.0.0 +). Yana goge tsarin `nexusai` PM2, idan akwai ɗaya, kuma yana cire kunshin npm na duniya. Daga wurin duba tushen, mai cirewa iri ɗaya yana gudana kamar `npm run uninstall` da `npm run uninstall:full`. `npm run uninstall` ya tsallake kunshin duniya, don haka cire daya tare da `npm uninstall -g nexusai`.
 
 ### Ajiye Bayananku
 
@@ -139,9 +139,9 @@ docker rm nexusai
 docker volume rm nexusai-data
 
 # (Optional) Remove the image
-docker rmi cheaperinference/nexusai:latest
+docker rmi kumarsumit68439-code/nexusai:latest
 # Older installs pulled the legacy name:
-docker rmi diegosouzapw/nexusai:latest
+docker rmi kumarsumit68439-code/nexusai:latest
 ```
 
 ### Docker Rubuta

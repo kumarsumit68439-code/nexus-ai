@@ -98,7 +98,7 @@ flyctl version
 ### 4.1 複製程式碼並進入目錄
 
 ```powershell
-git clone https://github.com/cheaper-inference/NexusAI.git
+git clone https://github.com/kumarsumit68439-code/nexus-ai.git
 cd NexusAI
 ```
 
@@ -302,7 +302,7 @@ Fly 會自動對機器執行滾動更新。
 
 ### 9.1 在保留您分支的 `fly.toml` 的同時追蹤上游儲存庫更新
 
-如果目前的儲存庫是分支，而您想要同步上游 `https://github.com/cheaper-inference/NexusAI` 的更新，請遵循以下工作流程。
+如果目前的儲存庫是分支，而您想要同步上游 `https://github.com/kumarsumit68439-code/nexus-ai` 的更新，請遵循以下工作流程。
 
 首先，確認您的遠端儲存庫：
 
@@ -318,7 +318,7 @@ git remote -v
 如果尚未設定 `upstream`，請新增：
 
 ```powershell
-git remote add upstream https://github.com/cheaper-inference/NexusAI.git
+git remote add upstream https://github.com/kumarsumit68439-code/nexus-ai.git
 ```
 
 在與上游同步之前，擷取最新的提交與標籤：

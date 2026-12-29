@@ -673,7 +673,7 @@ const translationBackendConfigured = () =>
 // The translation backend settings usually live in the operator's .env. Importing
 // sync-ui-keys.mjs no longer loads that file (its API must not leak the .env into importers), so
 // the refresh reads ONLY the NEXUSAI_TRANSLATION_* keys from it, and only those the environment
-// does not set already. Without this the v3.8.55 cut (2026-11-16) saw no backend and wrote 1,782
+// does not set already. Without this the v1.0.0 cut (2026-11-16) saw no backend and wrote 1,782
 // __MISSING__ markers instead of translations. Returns the names it loaded (never the values).
 function loadTranslationEnv(root, loadDotEnv) {
   if (typeof loadDotEnv !== "function") return [];

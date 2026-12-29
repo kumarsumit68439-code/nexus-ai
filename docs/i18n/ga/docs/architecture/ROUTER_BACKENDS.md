@@ -4,9 +4,9 @@
 
 ---
 
-> **Stádas:** Glactha · **Comhthéacs:** [#5670](https://github.com/cheaper-inference/NexusAI/issues/5670),
-> [#5603](https://github.com/cheaper-inference/NexusAI/issues/5603) · **Conradh:** `domain/routing/routerBackends.ts`
-> (clárlann chlóscríofa — tagann an cód i dtír le [#5868](https://github.com/cheaper-inference/NexusAI/pull/5868))
+> **Stádas:** Glactha · **Comhthéacs:** [#5670](https://github.com/kumarsumit68439-code/nexus-ai/issues/5670),
+> [#5603](https://github.com/kumarsumit68439-code/nexus-ai/issues/5603) · **Conradh:** `domain/routing/routerBackends.ts`
+> (clárlann chlóscríofa — tagann an cód i dtír le [#5868](https://github.com/kumarsumit68439-code/nexus-ai/pull/5868))
 
 Leagann an ADR seo amach go sonrach an gaol idir `ts` (dúchasach), `bifrost`, `cliproxy`, `9router`, agus innill atá comhoiriúnach le VibeProxy, ionas nach meascfaidh rannpháirtithe dhá rud atá éagsúil ó thaobh na hailtireachta de. Déanann sé doiciméadú ar an gclárlann chlóscríofa a tugadh isteach leis an obair ar an gclárlann d’innill ródair mar an t-aon fhoinse fhírinne don tsamhail sin.
 
@@ -28,7 +28,7 @@ An botún atá le seachaint: caitheamh le “seirbhís leabaithe” agus “inne
 ## An chlárlann — foinse aonair na fírinne
 
 Dearbhaíonn an conradh `domain/routing/routerBackends.ts` (tagann an cód i dtír le
-[#5868](https://github.com/cheaper-inference/NexusAI/pull/5868)) gach inneall uair amháin, lena
+[#5868](https://github.com/kumarsumit68439-code/nexus-ai/pull/5868)) gach inneall uair amháin, lena
 shaolré, a chumais, a aitheantas seirbhíse, a phort réamhshocraithe, a chumraíocht sláinte, agus a thacaíocht teiliméadrachta. Aimsíonn tomhaltóirí innill trí `getRouterBackend(id)`,
 `listRouterBackends()`, agus `listRouterBackendsByCapability(cap)` in ionad gach sidecar a láimhseáil ar bhealach speisialta.
 
@@ -42,7 +42,7 @@ shaolré, a chumais, a aitheantas seirbhíse, a phort réamhshocraithe, a chumra
 
 Tá ardú céime Bifrost go seirbhís leabaithe `supervised` (suiteáilte/indáilte agus tosaithe ó
 `/api/services/bifrost/`) á rianú in
-[#5817](https://github.com/cheaper-inference/NexusAI/pull/5817); go dtí go gcumascfar é,
+[#5817](https://github.com/kumarsumit68439-code/nexus-ai/pull/5817); go dtí go gcumascfar é,
 níl Bifrost ar fáil ach mar `external` (inrochtana trí `BIFROST_BASE_URL` amháin).
 
 Ligeann `capabilities` (`chat`, `responses`, `streaming`, `tools`, `vision`,
@@ -112,8 +112,8 @@ Tá an roghnú **uile-nó-tada ar leibhéal an athsheachadáin faoi láthair** �
 athrú innill in aghaidh an tsoláthraí ná in aghaidh na hiarrata ar
 `release/v3.8.43`. Tá an geata in aghaidh na hiarrata á chur leis mar chuid den
 obair ar an bhfearann-taobh
-([#5869](https://github.com/cheaper-inference/NexusAI/pull/5869) fearann +
-[#5870](https://github.com/cheaper-inference/NexusAI/pull/5870) `shouldTryBifrostForRequest`),
+([#5869](https://github.com/kumarsumit68439-code/nexus-ai/pull/5869) fearann +
+[#5870](https://github.com/kumarsumit68439-code/nexus-ai/pull/5870) `shouldTryBifrostForRequest`),
 rud a ligeann do `auto` na soláthraithe incháilithe de réir an fhearainn a
 ródú trí Bifrost amháin.
 

@@ -194,7 +194,7 @@ Azoknak az üzemeltetőknek, akik szeretnék elkerülni a fent leírt Antigravit
 
 - `open-sse/executors/antigravity.ts` — `process.env.ANTIGRAVITY_CREDITS` olvas
 - `src/lib/oauth/providers/antigravity.ts` — hitelesítő vízvezeték
-- Eredeti eseményjelentés: Discussion [#1183](https://github.com/cheaper-inference/NexusAI/discussions/1183)
+- Eredeti eseményjelentés: Discussion [#1183](https://github.com/kumarsumit68439-code/nexus-ai/discussions/1183)
 
 ### Opcionális Go TLS oldalkocsi a `cli` profilhoz
 

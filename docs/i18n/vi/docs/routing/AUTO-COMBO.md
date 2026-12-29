@@ -140,7 +140,7 @@ Tùy chọn được định cấu hình sử dụng Đường dẫn tự độn
 
 ## Tên kết hợp khớp với Id mẫu thực
 
-Một kết hợp có `name` giống hệt với id mẫu trần (ví dụ: kết hợp có tên `gpt-5.5`) là một** mô hình được hỗ trợ, có chủ ý** , không phải là lỗi: đó là cơ chế dự phòng nhà cung cấp theo mô hình-id được ghi lại trong [#6940](https://github.com/cheaper-inference/NexusAI/issues/6940). Vì độ phân giải kết hợp được kiểm tra trước độ phân giải id mô hình trần (`getComboForModel()` trong `src/sse/services/model.ts`), yêu cầu về id trần `gpt-5.5` được chuyển qua các mục tiêu của kết hợp (ví dụ `acme-responses/gpt-5.5`, `backup-responses/gpt-5.5`) thay vì thẳng đến một nhà cung cấp duy nhất — Điều này sử dụng lại quyền ưu tiên kết hợp trước khi viết lại được xây dựng cho [#3227/#3233](https://github.com/cheaper-inference/NexusAI/issues/3227) và được kiểm tra hồi quy bởi `tests/unit/responses-combo-resolution-3227.test.ts` và `tests/unit/combo-name-codex-responses-rewrite.test.ts`.
+Một kết hợp có `name` giống hệt với id mẫu trần (ví dụ: kết hợp có tên `gpt-5.5`) là một** mô hình được hỗ trợ, có chủ ý** , không phải là lỗi: đó là cơ chế dự phòng nhà cung cấp theo mô hình-id được ghi lại trong [#6940](https://github.com/kumarsumit68439-code/nexus-ai/issues/6940). Vì độ phân giải kết hợp được kiểm tra trước độ phân giải id mô hình trần (`getComboForModel()` trong `src/sse/services/model.ts`), yêu cầu về id trần `gpt-5.5` được chuyển qua các mục tiêu của kết hợp (ví dụ `acme-responses/gpt-5.5`, `backup-responses/gpt-5.5`) thay vì thẳng đến một nhà cung cấp duy nhất — Điều này sử dụng lại quyền ưu tiên kết hợp trước khi viết lại được xây dựng cho [#3227/#3233](https://github.com/kumarsumit68439-code/nexus-ai/issues/3227) và được kiểm tra hồi quy bởi `tests/unit/responses-combo-resolution-3227.test.ts` và `tests/unit/combo-name-codex-responses-rewrite.test.ts`.
 
 Việc tạo hoặc đổi tên tổ hợp thành tên làm mờ id mẫu thực là** không bao giờ từ chối** — làm như vậy sẽ phá vỡ quy trình làm việc được ghi lại này. Thay vào đó (#8530), `POST /api/combos` và `PUT /api/combos/[id]` đính kèm trường `warning` không chặn vào phản hồi khi tên (mới) va chạm với id mô hình thực:
 
@@ -170,7 +170,7 @@ Hai cạm bẫy phổ biến:
 - **`auto` không sử dụng combo của bạn.** `auto`/`auto/*` xây dựng nhóm ứng viên không có cấu hình của riêng mình và chỉ tư vấn các tổ hợp liên tục nếu tổ hợp có tên theo nghĩa đen là `auto` (không được khuyến nghị). Để định tuyến qua một tổ hợp, hãy gửi tên chính xác của nó — chứ không phải `auto`.
 - **`openrouter/auto` là một sản phẩm OpenRouter trả phí thực sự** ("Tự động có sẵn tốt nhất"), không phải bí danh NexusAI. Đây là mục nhập mô hình tĩnh duy nhất của sổ đăng ký OpenRouter (`open-sse/config/providers/registry/openrouter/index.ts`) và được lập hóa đơn riêng. Sử dụng Cài đặt → Định tuyến → Ẩn các mô hình trả phí để loại trừ nó khỏi nhóm `auto`.
 
-Xem [#7992](https://github.com/cheaper-inference/NexusAI/issues/7992) và [#7111](https://github.com/cheaper-inference/NexusAI/issues/7111) để biết sự nhầm lẫn ban đầu của tài liệu này.
+Xem [#7992](https://github.com/kumarsumit68439-code/nexus-ai/issues/7992) và [#7111](https://github.com/kumarsumit68439-code/nexus-ai/issues/7111) để biết sự nhầm lẫn ban đầu của tài liệu này.
 
 <a id="how-it-works-persisted-auto-combos"></a>
 

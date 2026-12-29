@@ -140,7 +140,7 @@ Intelligent Auto 편집기는 옵션을 제공합니다.** 계정 환경설정**
 
 ## 실제 모델 ID와 일치하는 콤보 이름
 
-`name` 가 기본 모델 ID와 동일한 콤보(예: `gpt-5.5` 라는 콤보)는** 의도적이며 지원되는 패턴** , 버그가 아닙니다. 이는 [#6940](https://github.com/cheaper-inference/NexusAI/issues/6940) 에 문서화된 모델 ID별 공급자 대체 메커니즘입니다. 베어 모델 ID 확인( `src/sse/services/model.ts` 의 `getComboForModel()` ) 전에 콤보 확인이 확인되기 때문에 베어 ID `gpt-5.5` 에 대한 요청은 단일 제공자 — 로 바로 전달되는 대신 콤보의 대상(예: `acme-responses/gpt-5.5`, `backup-responses/gpt-5.5`)을 통해 라우팅됩니다. 이는 [#3227/#3233](https://github.com/cheaper-inference/NexusAI/issues/3227) 용으로 구축된 재작성 전 콤보 우선 순위를 재사용하고 `tests/unit/responses-combo-resolution-3227.test.ts` 및 `tests/unit/combo-name-codex-responses-rewrite.test.ts` 에 의해 회귀 테스트됩니다.
+`name` 가 기본 모델 ID와 동일한 콤보(예: `gpt-5.5` 라는 콤보)는** 의도적이며 지원되는 패턴** , 버그가 아닙니다. 이는 [#6940](https://github.com/kumarsumit68439-code/nexus-ai/issues/6940) 에 문서화된 모델 ID별 공급자 대체 메커니즘입니다. 베어 모델 ID 확인( `src/sse/services/model.ts` 의 `getComboForModel()` ) 전에 콤보 확인이 확인되기 때문에 베어 ID `gpt-5.5` 에 대한 요청은 단일 제공자 — 로 바로 전달되는 대신 콤보의 대상(예: `acme-responses/gpt-5.5`, `backup-responses/gpt-5.5`)을 통해 라우팅됩니다. 이는 [#3227/#3233](https://github.com/kumarsumit68439-code/nexus-ai/issues/3227) 용으로 구축된 재작성 전 콤보 우선 순위를 재사용하고 `tests/unit/responses-combo-resolution-3227.test.ts` 및 `tests/unit/combo-name-codex-responses-rewrite.test.ts` 에 의해 회귀 테스트됩니다.
 
 실제 모델 ID를 숨기는 이름으로 콤보를 만들거나 이름을 바꾸는 것은** 결코 거절하지 않았다** — 그렇게 하면 문서화된 작업 흐름이 중단될 수 있습니다. 대신(#8530), `POST /api/combos` 및 `PUT /api/combos/[id]` (새) 이름이 실제 모델 ID와 충돌할 때 응답에 비차단 `warning` 필드를 첨부합니다.
 
@@ -170,7 +170,7 @@ curl -X POST http://localhost:20128/v1/chat/completions \
 - **`auto` 콤보를 사용하지 않습니다.** `auto`/`auto/*` 자체적으로 구성이 없는 후보 풀을 구축하고 콤보 이름이 문자 그대로 `auto` 인 경우에만 지속형 콤보를 참조합니다(권장하지 않음). 콤보를 통해 라우팅하려면 `auto` 아닌 정확한 이름 — 보내십시오.
 - **`openrouter/auto` 는 실제 유료 OpenRouter 제품입니다** ("Auto Best Available"), NexusAI 별칭이 아닙니다. 이는 OpenRouter 레지스트리(`open-sse/config/providers/registry/openrouter/index.ts`)의 단일 정적 모델 항목이며 별도로 비용이 청구됩니다. 설정 → 라우팅 → 유료 모델 숨기기를 사용하여 `auto` 풀에서 제외하세요.
 
-이 문서의 원래 혼동에 대해서는 [#7992](https://github.com/cheaper-inference/NexusAI/issues/7992) 및 [#7111](https://github.com/cheaper-inference/NexusAI/issues/7111) 참조하십시오.
+이 문서의 원래 혼동에 대해서는 [#7992](https://github.com/kumarsumit68439-code/nexus-ai/issues/7992) 및 [#7111](https://github.com/kumarsumit68439-code/nexus-ai/issues/7111) 참조하십시오.
 
 <a id="how-it-works-persisted-auto-combos"></a>
 

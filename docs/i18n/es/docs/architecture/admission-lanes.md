@@ -91,7 +91,7 @@ mediante el sistema 1 y mediante el sistema 2 una vez habilitada la activación 
 
 ## 4. `/v1/responses` largo de un proceso (espacio libre saludable)
 
-[#10437](https://github.com/cheaper-inference/NexusAI/pull/10437) agregó `tryAcquireHealthyHeadroom` para que se admita una segunda solicitud estructuralmente pesada cuando el montón está por debajo de `NEXUSAI_CHAT_ADMISSION_HEAP_SHED_RATIO`. La ruta BYTE utilizada por `admitChatRequest` (cuerpos ≥ `NEXUSAI_CHAT_LARGE_BODY_BYTES`, predeterminado 256 KiB, incluido `POST /v1/responses`) usa el** mismo** escapar.
+[#10437](https://github.com/kumarsumit68439-code/nexus-ai/pull/10437) agregó `tryAcquireHealthyHeadroom` para que se admita una segunda solicitud estructuralmente pesada cuando el montón está por debajo de `NEXUSAI_CHAT_ADMISSION_HEAP_SHED_RATIO`. La ruta BYTE utilizada por `admitChatRequest` (cuerpos ≥ `NEXUSAI_CHAT_LARGE_BODY_BYTES`, predeterminado 256 KiB, incluido `POST /v1/responses`) usa el** mismo** escapar.
 
 este es el apoyado** un proceso** Receta para más de dos SSE `/v1/responses` largos simultáneos: aumentar el espacio de cabeza saludable + primario solo hasta donde lo permitan el montón y el presupuesto de bytes en vuelo de todo el proceso (`NEXUSAI_CHAT_MAX_INFLIGHT_BYTES` / #10110). Decenas de clientes SSE largos (40–50) es esa cuestión del presupuesto de memoria, no un límite estricto de producto “máximo 2”. Un montón presionado todavía se desprende con `503` reintentable, por lo que #7849 no regresa.
 

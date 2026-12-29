@@ -71,7 +71,7 @@ Tá difríocht idir an t-eolaire oibre idir meaisíní, agus mar sin is féidir 
 | Ceanntásc                  | Luach                                                                |
 | -------------------------- | -------------------------------------------------------------------- |
 | `x-nexusai-project`      | Ainm an tionscadail, m.sh. `nexusai`                               |
-| `x-nexusai-project-repo` | cianrialtán normalaithe, eg `github.com/cheaper-inference/NexusAI` |
+| `x-nexusai-project-repo` | cianrialtán normalaithe, eg `github.com/kumarsumit68439-code/nexus-ai` |
 
 Ní léitear an dá rud ach le haghaidh sannadh; ní chuirtear ar aghaidh chuig an soláthraí réamhtheachtacha iad choíche.
 

@@ -89,7 +89,7 @@ flyctl version
 ### 4.1 โคลนโค้ดและเข้าสู่ไดเร็กทอรี
 
 ```powershell
-git clone https://github.com/cheaper-inference/NexusAI.git
+git clone https://github.com/kumarsumit68439-code/nexus-ai.git
 cd NexusAI
 ```
 
@@ -293,7 +293,7 @@ Fly จะทำการอัปเดตเครื่องจักรโ�
 
 ### 9.1 การติดตามการอัปเดตพื้นที่เก็บข้อมูลอัปสตรีมในขณะที่รักษา `fly.toml` ของ Fork ของคุณ
 
-หากพื้นที่เก็บข้อมูลปัจจุบันเป็นแบบทางแยกและคุณต้องการซิงค์การอัปเดตจากอัปสตรีม `https://github.com/cheaper-inference/NexusAI` ให้ปฏิบัติตามขั้นตอนการทำงานด้านล่าง
+หากพื้นที่เก็บข้อมูลปัจจุบันเป็นแบบทางแยกและคุณต้องการซิงค์การอัปเดตจากอัปสตรีม `https://github.com/kumarsumit68439-code/nexus-ai` ให้ปฏิบัติตามขั้นตอนการทำงานด้านล่าง
 
 ขั้นแรก ตรวจสอบรีโมทของคุณ:
 
@@ -309,7 +309,7 @@ git remote -v
 หากไม่ได้กำหนดค่า `upstream` ให้เพิ่ม:
 
 ```powershell
-git remote add upstream https://github.com/cheaper-inference/NexusAI.git
+git remote add upstream https://github.com/kumarsumit68439-code/nexus-ai.git
 ```
 
 ก่อนที่จะซิงค์กับอัพสตรีม ให้ดึงข้อมูลคอมมิตและแท็กล่าสุด:

@@ -175,7 +175,7 @@ async function assertSameAsNoReasoning(
 
 test("AUTO: a Claude-format provider outside the list gets the body of a request with no reasoning", async () => {
   await withAutoMode(async () => {
-    for (const provider of ["agentrouter", "cheaperinference"]) {
+    for (const provider of ["agentrouter", "kumarsumit68439-code"]) {
       await assertSameAsNoReasoning(
         provider,
         (extra) => send(provider, FORMATS.OPENAI, FORMATS.CLAUDE, CLAUDE_MODEL, chat(extra)),

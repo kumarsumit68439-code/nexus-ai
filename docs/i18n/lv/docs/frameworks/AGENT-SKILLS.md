@@ -17,7 +17,7 @@ Katalogs satur** 45 Aģenta prasmes** (23 REST API + 21 CLI + 1 konfigurācijas 
 - A** kanoniskais ID** (`omni-auth`, `cli-serve` utt.)
 - A**SKILL.md** `skills/{id}/SKILL.md` fails ar YAML frontmatter (`name`, `description`) + rich markdown body
 - **REST galapunkti** (API prasmes) vai**CLI apakškomandas** (CLI prasmes), kas iegūti no OpenAPI spec un CLI reģistra
-- A**GitHub neapstrādāts URL** tiešraidei: `https://raw.githubusercontent.com/cheaper-inference/NexusAI/refs/heads/main/skills/{id}/SKILL.md`
+- A**GitHub neapstrādāts URL** tiešraidei: `https://raw.githubusercontent.com/kumarsumit68439-code/nexus-ai/refs/heads/main/skills/{id}/SKILL.md`
 
 ---
 
@@ -243,7 +243,7 @@ table = resp.json()["result"]["artifacts"][0]["content"]
 ### 4. Tieša GitHub neapstrādāta ielāde (nav nepieciešams serveris)
 
 ```bash
-BASE="https://raw.githubusercontent.com/cheaper-inference/NexusAI/refs/heads/main/skills"
+BASE="https://raw.githubusercontent.com/kumarsumit68439-code/nexus-ai/refs/heads/main/skills"
 curl "${BASE}/omni-providers/SKILL.md"
 ```
 

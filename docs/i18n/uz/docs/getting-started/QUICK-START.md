@@ -21,15 +21,15 @@ npm install -g nexusai
 ### Variant B: Docker
 
 ```bash
-docker run -d --name nexusai -p 20128:20128 cheaperinference/nexusai:latest
+docker run -d --name nexusai -p 20128:20128 kumarsumit68439-code/nexusai:latest
 ```
 
-`:latest` eng yuqori hisoblanadi** nashr etilgan** barqaror SemVer. Bu qiladi** emas** git `main` ni kuzatib boring. GitOps uchun `cheaperinference/nexusai:X.Y.Z` belgilang. [Rasm teglari / Chiqarish kanallariga](../guides/DOCKER_GUIDE.md#release-channels) qarang.
+`:latest` eng yuqori hisoblanadi** nashr etilgan** barqaror SemVer. Bu qiladi** emas** git `main` ni kuzatib boring. GitOps uchun `kumarsumit68439-code/nexusai:X.Y.Z` belgilang. [Rasm teglari / Chiqarish kanallariga](../guides/DOCKER_GUIDE.md#release-channels) qarang.
 
 ### Variant C: Manbadan
 
 ```bash
-git clone https://github.com/cheaper-inference/NexusAI.git
+git clone https://github.com/kumarsumit68439-code/nexus-ai.git
 cd NexusAI
 npm install
 npm run dev
@@ -164,4 +164,4 @@ NexusAI ishlamay qolgan provayderlarni avtomatik ravishda oʻtkazib yuboradi va 
 
 - **[Muammolarni bartaraf qilish; nosozliklarni TUZATISH](../guides/TROUBLESHOOTING.md)** — Umumiy muammolar va tuzatishlar
 - **[Discord](https://discord.gg/U47eFqAXCn)** — hamjamiyat yordami
-- **[GitHub muammolari](https://github.com/cheaper-inference/NexusAI/issues)** — Xatolar haqida xabar bering
+- **[GitHub muammolari](https://github.com/kumarsumit68439-code/nexus-ai/issues)** — Xatolar haqida xabar bering

@@ -38,7 +38,7 @@ npm run test:e2e           # اختیاری، اما توصیهشده
 
 `npm-publish.yml` از طریق منتشر می کند** npm Trusted Publishing (OIDC)** بهطور پیشفرض: کار `stage-npm` (میزبانشده توسط github) شناسه GitHub را با اعتبار کوتاهمدت npm برای آن اجرا — بدون رمز npm طولانیمدت در مخزن مخزن، بدون اعلان 2FA، منشأ پیوست شده مبادله میکند. اکنون که توکن هایی که از 2FA عبور می کنند بازنشسته می شوند، این تحریم های دور زدن npm است. جریان کاملا اتوماتیک پروژه را تا نسخه 3.8.48 بازیابی می کند و در عین حال ضمانت WS1 0.3 را حفظ می کند (یک توکن لو رفته نمی تواند به تنهایی منتشر کند — هیچ توکنی وجود ندارد).
 
-**راه اندازی یکباره (مالک):** npmjs.com → package `nexusai` → تنظیمات → _Trusted Publisher_ → GitHub: صاحب `diegosouzapw`, repo `NexusAI`, workflow `npm-publish.yml` (محیط: هیچکدام). تا زمانی که وجود نداشته باشد، مرحله خودکار با `ENEEDAUTH` ناموفق است: ارسال مجدد با `publish_mode=staged` (زیر) یا `direct`.
+**راه اندازی یکباره (مالک):** npmjs.com → package `nexusai` → تنظیمات → _Trusted Publisher_ → GitHub: صاحب `kumarsumit68439-code`, repo `NexusAI`, workflow `npm-publish.yml` (محیط: هیچکدام). تا زمانی که وجود نداشته باشد، مرحله خودکار با `ENEEDAUTH` ناموفق است: ارسال مجدد با `publish_mode=staged` (زیر) یا `direct`.
 
 `npm-publish.yml` با `dry_run=true` روی رف کاندید ارسال کنید تا تاربول آن تایید شود و ماتریس بدون انتشار نصب شود. خلاصه اجرا SHA-256 را ثبت می کند.
 
@@ -61,9 +61,9 @@ npm run test:e2e           # اختیاری، اما توصیهشده
 
 **Docker Hub `latest` (الزامی در هر انتشار SemVer پایدار):** گردش کار `docker-publish` باید تگ کند** هر دو** `X.Y.Z` و وقتی `should-promote-latest.sh` موافق است این بالاترین پایدار SemVer است، `:latest` با** همان هضم** . بعد از کار: Hub `latest` digest برابر است با SemVer digest و `last_updated` moved جدید. در حالی که یادداشتهای انتشار در مورد اصلاحاتی صحبت میکنند که فقط در git وجود دارند، `:latest` روی یک بیلد قدیمیتر رها نکنید. نوشتن شروع سریع `:latest` استفاده کنید. GitOps باید `X.Y.Z` پین کند. [کانال های انتشار Docker](../guides/DOCKER_GUIDE.md#release-channels) و #10317 را ببینید.
 
-**مخزن سازمان Docker Hub (`cheaperinference/nexusai`):** Docker Hub نمیتواند یک مخزن را بین فضاهای نام جابهجا کند، بنابراین `diegosouzapw/nexusai` تاریخچه کشش و هر نسخه را نگه میدارد، و کار `mirror-org-dockerhub` از `docker-publish` هر نسخه منتشر شده (و `:latest` در صورت ارتقا) را از `ghcr.io/cheaper-inference/nexusai` به مخزن سازمان کپی میکند. به اسرار `DOCKERHUB_ORG_USERNAME` / `DOCKERHUB_ORG_TOKEN` نیاز دارد. بدون آنها، کار با اخطار "Docker Hub org mirror skipped" سبز می ماند و سایر رجیستری ها به طور معمول منتشر می شوند. برای انتشار نسخه منتشر شده در آنجا بعداً اجرا کنید** اقدامات → تصویر Docker را به Docker Hub org → گردش کار را اجرا کنید** با `version=X.Y.Z` (و `promote_latest` برای بالاترین نسخه پایدار): تصاویر موجود را کپی می کند، بدون بازسازی. نمای کلی Docker Hub آن مخزن با دست تنظیم میشود: API که آن را ویرایش میکنند، توکنهای دسترسی سازمان را رد میکنند. محتویات `deploy/dockerhub/README.md` را بچسبانید، همان فایلی که گردش کار انتشار به `diegosouzapw/nexusai` می فرستد.
+**مخزن سازمان Docker Hub (`kumarsumit68439-code/nexusai`):** Docker Hub نمیتواند یک مخزن را بین فضاهای نام جابهجا کند، بنابراین `kumarsumit68439-code/nexusai` تاریخچه کشش و هر نسخه را نگه میدارد، و کار `mirror-org-dockerhub` از `docker-publish` هر نسخه منتشر شده (و `:latest` در صورت ارتقا) را از `ghcr.io/cheaper-inference/nexusai` به مخزن سازمان کپی میکند. به اسرار `DOCKERHUB_ORG_USERNAME` / `DOCKERHUB_ORG_TOKEN` نیاز دارد. بدون آنها، کار با اخطار "Docker Hub org mirror skipped" سبز می ماند و سایر رجیستری ها به طور معمول منتشر می شوند. برای انتشار نسخه منتشر شده در آنجا بعداً اجرا کنید** اقدامات → تصویر Docker را به Docker Hub org → گردش کار را اجرا کنید** با `version=X.Y.Z` (و `promote_latest` برای بالاترین نسخه پایدار): تصاویر موجود را کپی می کند، بدون بازسازی. نمای کلی Docker Hub آن مخزن با دست تنظیم میشود: API که آن را ویرایش میکنند، توکنهای دسترسی سازمان را رد میکنند. محتویات `deploy/dockerhub/README.md` را بچسبانید، همان فایلی که گردش کار انتشار به `kumarsumit68439-code/nexusai` می فرستد.
 
-همین گردش کار همچنین هر نسخه را تا 30/06/2027 در بسته GHCR قدیمی `ghcr.io/diegosouzapw/nexusai` کپی میکند، بنابراین نصبهایی که هنوز به آن پین شدهاند به روز میشوند. ایندکس آن دارای یک توضیح "به `ghcr.io/cheaper-inference/nexusai` منتقل شده است". به رمز `GHCR_LEGACY_TOKEN` (یک رمز دسترسی شخصی کلاسیک `diegosouzapw` با `write:packages`) نیاز دارد. بدون آن که کار با اخطار «آینه GHCR قدیمی حذف شد» از بین میرود.
+همین گردش کار همچنین هر نسخه را تا 30/06/2027 در بسته GHCR قدیمی `ghcr.io/kumarsumit68439-code/nexusai` کپی میکند، بنابراین نصبهایی که هنوز به آن پین شدهاند به روز میشوند. ایندکس آن دارای یک توضیح "به `ghcr.io/cheaper-inference/nexusai` منتقل شده است". به رمز `GHCR_LEGACY_TOKEN` (یک رمز دسترسی شخصی کلاسیک `kumarsumit68439-code` با `write:packages`) نیاز دارد. بدون آن که کار با اخطار «آینه GHCR قدیمی حذف شد» از بین میرود.
 
 ### تصویر نامزد برای انتشار منجمد
 
@@ -73,7 +73,7 @@ npm run test:e2e           # اختیاری، اما توصیهشده
 
 هنگامی که گردش کار به شاخه پیشفرض رسید، [گردش کار تصویر DigitalOcean Marketplace](../../.github/workflows/digitalocean-marketplace.yml) میتواند موفقیتآمیز را دنبال کند** انتشار در Docker Hub** برای یک تگ پایدار اجرا کنید. متغیر مخزن `DO_MARKETPLACE_AUTO` به طور پیشفرض ارسال دستی را فقط در صورت تنظیم نشده یا `off` انجام میدهد. `build` برای اسنپ شات و تست دود HTTPS یا `submit` استفاده کنید تا عکس فوری تست شده را برای بررسی ارسال کنید. بهطور خودکار نسخههای پرش را با یک عکس فوری موجود اجرا میکند.
 
-به صورت دستی با نسخه منتشر شده برای بازسازی ارسال کنید. ساخت پیش فرض `submit=false` و تست دود. `submit=true` نیز ارسال می کند. هر دو محرک به خلاصههای منطبق برای برچسب انتشار و `cheaperinference/nexusai:latest` نیاز دارند. برای تأیید اعتبار و فهرست به [کیت تصویر](../../deploy/digitalocean/README.md) مراجعه کنید.
+به صورت دستی با نسخه منتشر شده برای بازسازی ارسال کنید. ساخت پیش فرض `submit=false` و تست دود. `submit=true` نیز ارسال می کند. هر دو محرک به خلاصههای منطبق برای برچسب انتشار و `kumarsumit68439-code/nexusai:latest` نیاز دارند. برای تأیید اعتبار و فهرست به [کیت تصویر](../../deploy/digitalocean/README.md) مراجعه کنید.
 
 ## مسیر سریع اصلاح فوری (برچسب `hotfix`)
 
@@ -407,19 +407,19 @@ npm run release:dry-run-lts-cut -- --from <3.9.0-tip> # commit منبع را ث�
 
 ```bash
 # 1. اجرای آزمایشی روی نوک فعلی با پارامترهای تمرین
-npm run release:dry-run-lts-cut -- --target-version 3.8.58 --previous-tag v3.8.57 \
+npm run release:dry-run-lts-cut -- --target-version 3.8.58 --previous-tag v1.0.0 \
   --advisory freeze,base-green
 
 # 2. اجرا در برابر یک remote از نوع FORK (origin، یا هر remote که URL آن مخزن canonical باشد،
 #    رد میشود؛ هر گام در ترمینال درخواست تأیید میکند)
 git remote add rehearsal https://github.com/<you>/NexusAI.git
 node scripts/release/dry-run-lts-cut.mjs --execute --remote rehearsal \
-  --target-version 3.8.58 --previous-tag v3.8.57 --advisory freeze,base-green
+  --target-version 3.8.58 --previous-tag v1.0.0 --advisory freeze,base-green
 
 # 3. گردشکارهای dormant را در fork تمرین کنید (workflow_dispatch در جایی که اجرای آزمایشی
 #    ثابتبودن مخزن canonical را گزارش میکند)، سپس بازگردانید
 node scripts/release/dry-run-lts-cut.mjs --execute --rollback --remote rehearsal \
-  --target-version 3.8.58 --previous-tag v3.8.57 --advisory freeze,base-green
+  --target-version 3.8.58 --previous-tag v1.0.0 --advisory freeze,base-green
 ```
 
 commit ارتقای develop با استفاده از plumbing مربوط به git ساخته میشود (بدون دستزدن به working tree) و همان پنج
@@ -438,7 +438,7 @@ package موقت تمرین کنید.
 gh workflow run preview-artifact.yml -f pr_number=<N>   # یا برچسب `preview-artifact` را اضافه کنید
 gh run download <run-id> --name preview-artifact-pr<N>-<sha7> --dir preview
 cd preview && sha256sum -c SHA256SUMS
-gh attestation verify nexusai-*.tgz --repo cheaper-inference/NexusAI
+gh attestation verify nexusai-*.tgz --repo kumarsumit68439-code/nexus-ai
 npm install -g ./nexusai-*.tgz                          # نصب پیشنمایش
 ```
 

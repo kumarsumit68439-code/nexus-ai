@@ -970,7 +970,7 @@
       "notRequired": "Ռադարը ներկայումս չի պահանջում GitHub աստղ:",
       "forgotten": "Ռադարի աստղի թույլտվությունը ջնջվել է:",
       "not_starred": "Մենք դեռ չկարողացանք գտնել ձեր աստղը: Աստղանշեք պահեստը, ապա նորից ստուգեք:",
-      "recheckHint": "Այցելեք https://github.com/cheaper-inference/NexusAI, ապա գործարկեք nexusai ռադարային աստղ --recheck:",
+      "recheckHint": "Այցելեք https://github.com/kumarsumit68439-code/nexus-ai, ապա գործարկեք nexusai ռադարային աստղ --recheck:",
       "expired": "GitHub թույլտվության ժամկետը լրացել է: Կրկին գործարկեք հրամանը:",
       "denied": "GitHub թույլտվությունը մերժվել է:",
       "tryLater": "Ռադարային աստղի ստուգումը ժամանակավորապես անհասանելի է: Փորձեք ավելի ուշ:",

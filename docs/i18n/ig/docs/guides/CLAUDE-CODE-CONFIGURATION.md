@@ -71,7 +71,7 @@ Akwụkwọ ndekọ na-arụ ọrụ dị iche n'etiti igwe, ya mere otu ebe nch
 | nkụnye eji isi mee         | Uru                                                                     |
 | -------------------------- | ----------------------------------------------------------------------- |
 | `x-nexusai-project`      | Aha ọrụ, dịka `nexusai`                                               |
-| `x-nexusai-project-repo` | Ebe dịpụrụ adịpụ nke ọma, dịka `github.com/cheaper-inference/NexusAI` |
+| `x-nexusai-project-repo` | Ebe dịpụrụ adịpụ nke ọma, dịka `github.com/kumarsumit68439-code/nexus-ai` |
 
 A na-agụ ha abụọ naanị maka njirimara; A naghị ebugharị ha na ndị na-eweta elu.
 

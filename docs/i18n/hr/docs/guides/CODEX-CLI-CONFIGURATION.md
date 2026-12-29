@@ -471,7 +471,7 @@ Dvije NexusAI zadane postavke mogu tiho sabotirati višesatne Codex CLI sesije. 
 | Sesija nastavlja mijenjati račune / kontinuitet brze predmemorije gubi se između redova | Afinitet sesije TTL je `0` (onemogućeno)                                          | `sessionAffinityTtlMs`   |
 | Veza se prekida usred rasuđivanja bez upita klijenta                                    | Neaktivni nadzorni pas strujanja aktiviran je nakon 10 minuta bez uzvodnog dijela | `STREAM_IDLE_TIMEOUT_MS` |
 
-Povezane rasprave: [#7126](https://github.com/cheaper-inference/NexusAI/discussions/7126) (dugi zadatak pada), [#5718](https://github.com/cheaper-inference/NexusAI/discussions/5718) (zašto je afinitet isključen). Praćenje: [#7287](https://github.com/cheaper-inference/NexusAI/issues/7287).
+Povezane rasprave: [#7126](https://github.com/kumarsumit68439-code/nexus-ai/discussions/7126) (dugi zadatak pada), [#5718](https://github.com/kumarsumit68439-code/nexus-ai/discussions/5718) (zašto je afinitet isključen). Praćenje: [#7287](https://github.com/kumarsumit68439-code/nexus-ai/issues/7287).
 
 ### 1. Afinitet sesije — prikvačite jedan razgovor na jedan račun
 

@@ -970,7 +970,7 @@
       "notRequired": "রাডারে বর্তমানে একটি GitHub তারকা প্রয়োজন নেই।",
       "forgotten": "রাডার তারকা অনুমোদন সাফ করা হয়েছে।",
       "not_starred": "আমরা এখনও আপনার তারকা খুঁজে পাইনি. সংগ্রহস্থল স্টার করুন, তারপর আবার চেক করুন।",
-      "recheckHint": "https://github.com/cheaper-inference/NexusAI, এ যান তারপর nexusai রাডার স্টার --recheck চালান।",
+      "recheckHint": "https://github.com/kumarsumit68439-code/nexus-ai, এ যান তারপর nexusai রাডার স্টার --recheck চালান।",
       "expired": "GitHub অনুমোদনের মেয়াদ শেষ। আবার কমান্ড চালান।",
       "denied": "GitHub অনুমোদন অস্বীকার করা হয়েছে.",
       "tryLater": "রাডার তারকা যাচাইকরণ সাময়িকভাবে অনুপলব্ধ। পরে আবার চেষ্টা করুন.",

@@ -574,7 +574,7 @@ function looksLikeMoonshotBalance(data: any): boolean {
 }
 
 function parseDefaultProviderQuotas(providerId: string, data: any) {
-  if (providerId === "cheaperinference") {
+  if (providerId === "kumarsumit68439-code") {
     return quotaEntries(data)
       .filter(([key]) => key === "credits_usd" || key === "credits_reserved")
       .map(([key, quota]) =>

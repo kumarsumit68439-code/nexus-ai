@@ -71,7 +71,7 @@ Claude kódnak a visszaállított konfiguráció használatával kell válaszoln
 
 > Először [állítsa vissza a kliens konfigurációját](#revert-client-configuration), amíg NexusAI még fut.
 
-A globális npm telepítés a `nexusai uninstall` parancsot tartalmazza (v3.8.56 +). Törli a `nexusai` PM2 folyamatot, ha van, és eltávolítja a globális npm csomagot. A forráspénztárból ugyanaz az eltávolító fut, mint `npm run uninstall` és `npm run uninstall:full`. `npm run uninstall` kihagyja a globális csomagot, ezért távolítson el egyet `npm uninstall -g nexusai`-val.
+A globális npm telepítés a `nexusai uninstall` parancsot tartalmazza (v1.0.0 +). Törli a `nexusai` PM2 folyamatot, ha van, és eltávolítja a globális npm csomagot. A forráspénztárból ugyanaz az eltávolító fut, mint `npm run uninstall` és `npm run uninstall:full`. `npm run uninstall` kihagyja a globális csomagot, ezért távolítson el egyet `npm uninstall -g nexusai`-val.
 
 ### Őrizze meg adatait
 
@@ -139,9 +139,9 @@ docker rm nexusai
 docker volume rm nexusai-data
 
 # (Optional) Remove the image
-docker rmi cheaperinference/nexusai:latest
+docker rmi kumarsumit68439-code/nexusai:latest
 # Older installs pulled the legacy name:
-docker rmi diegosouzapw/nexusai:latest
+docker rmi kumarsumit68439-code/nexusai:latest
 ```
 
 ### Docker Compose

@@ -149,12 +149,12 @@ Auto-scoring selects best provider/model per request
 ## உண்மையான Model Id-க்கு பொருந்தும் Combo பெயர்கள்
 
 `name` என்பது bare model id-க்கு ஒத்ததாக இருக்கும் Combo (எ.கா., `gpt-5.5` எனப் பெயரிடப்பட்ட Combo) ஒரு **நோக்கமுடைய, ஆதரிக்கப்படும் முறையாகும்**; இது
-[#6940](https://github.com/cheaper-inference/NexusAI/issues/6940)-ல் ஆவணப்படுத்தப்பட்டுள்ள per-model-id provider fallback-க்கான
+[#6940](https://github.com/kumarsumit68439-code/nexus-ai/issues/6940)-ல் ஆவணப்படுத்தப்பட்டுள்ள per-model-id provider fallback-க்கான
 வழிமுறையாகும். Combo resolution, bare-model-id resolution-க்கு முன்பாகச் சரிபார்க்கப்படுவதால்
 (`src/sse/services/model.ts`-இல் உள்ள `getComboForModel()`), bare id `gpt-5.5`-க்கான கோரிக்கை
 நேரடியாக ஒரு provider-க்கு அனுப்பப்படுவதற்குப் பதிலாக, Combo-வின் targets வழியாக (எ.கா.,
 `acme-responses/gpt-5.5`, `backup-responses/gpt-5.5`) வழிமாற்றப்படுகிறது — இது
-[#3227/#3233](https://github.com/cheaper-inference/NexusAI/issues/3227)-க்காக உருவாக்கப்பட்ட
+[#3227/#3233](https://github.com/kumarsumit68439-code/nexus-ai/issues/3227)-க்காக உருவாக்கப்பட்ட
 combo-before-rewrite precedence-ஐ மீண்டும் பயன்படுத்துகிறது; மேலும்
 `tests/unit/responses-combo-resolution-3227.test.ts` மற்றும்
 `tests/unit/combo-name-codex-responses-rewrite.test.ts` மூலம் regression-test செய்யப்படுகிறது.
@@ -195,7 +195,7 @@ curl -X POST http://localhost:20128/v1/chat/completions \
 - **`auto` உங்கள் காம்போக்களைப் பயன்படுத்தாது.** `auto`/`auto/*` அதன் சொந்த zero-config candidate pool-ஐ உருவாக்குகிறது; மேலும் ஒரு காம்போவுக்கு `auto` என்று பெயரிடப்பட்டிருந்தால் மட்டுமே நிலைத்த காம்போக்களைப் பரிசீலிக்கும் (இது பரிந்துரைக்கப்படவில்லை). காம்போ வழியாக வழிமாற்ற, `auto` அல்ல — அதன் துல்லியமான பெயரை அனுப்பவும்.
 - **`openrouter/auto` என்பது உண்மையான கட்டண OpenRouter தயாரிப்பு** ("Auto Best Available"); இது NexusAI-ன் மாற்றுப்பெயர் அல்ல. இது OpenRouter registry-யின் (`open-sse/config/providers/registry/openrouter/index.ts`) ஒரே நிலையான மாடல் பதிவாகும், மேலும் தனியாகக் கட்டணம் விதிக்கப்படுகிறது. `auto` pools-இலிருந்து இதை விலக்க, அமைப்புகள் → வழித்தடம் → கட்டண மாதிரிகளை மறை என்பதைப் பயன்படுத்தவும்.
 
-இந்த ஆவணத்தில் குறிப்பிடப்படும் முதன்மை குழப்பத்திற்கான அசல் விவரங்களுக்கு [#7992](https://github.com/cheaper-inference/NexusAI/issues/7992) மற்றும் [#7111](https://github.com/cheaper-inference/NexusAI/issues/7111) ஆகியவற்றைப் பார்க்கவும்.
+இந்த ஆவணத்தில் குறிப்பிடப்படும் முதன்மை குழப்பத்திற்கான அசல் விவரங்களுக்கு [#7992](https://github.com/kumarsumit68439-code/nexus-ai/issues/7992) மற்றும் [#7111](https://github.com/kumarsumit68439-code/nexus-ai/issues/7111) ஆகியவற்றைப் பார்க்கவும்.
 
 <a id="how-it-works-persisted-auto-combos"></a>
 

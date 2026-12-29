@@ -63,7 +63,7 @@ ssh root@192.168.0.113 'chmod +x /opt/nexusai-ops/runner-janitor.sh; apt-get ins
 تترك القيمة الافتراضية `KillMode=process` للمشغّل السلسلة `Runner.Worker → npm → next-build`
 قيد التشغيل عند إيقاف وحدة أو إعادة تشغيلها — فتواصل عملية بناء يتيمة استهلاك RAM و
 CPU من دون مهمة مرتبطة بها. تحتوي كل وحدة NexusAI على ملف إعداد إضافي
-(`/etc/systemd/system/actions.runner.diegosouzapw-NexusAI.<name>.service.d/10-killmode.conf`)
+(`/etc/systemd/system/actions.runner.kumarsumit68439-code-NexusAI.<name>.service.d/10-killmode.conf`)
 يتضمن `KillMode=mixed`: تُرسل SIGTERM إلى المستمع أولًا، ثم SIGKILL إلى مجموعة cgroup بأكملها عند
 `TimeoutStop`. يسري ذلك عند إعادة التشغيل التالية للوحدة — أعد تشغيل **مشغّل واحد في
 كل مرة، وفقط عندما يكون خاملًا**، مع تنفيذ فحص الخمول وإعادة التشغيل في الأمر نفسه.

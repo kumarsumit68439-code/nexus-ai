@@ -482,7 +482,7 @@ Două valori implicite NexusAI pot sabota în tăcere sesiunile Codex CLI de mai
 | Sesiunea continuă să schimbe conturile / continuitatea prompt-cache se pierde între ture   | Afinitatea sesiunii TTL este `0` (dezactivată)                                    | `sessionAffinityTtlMs`   |
 | Conexiunea se stinge la mijlocul raționamentului fără nicio solicitare adresată clientului | Stream inactiv watchdog a fost declanșat după 10 minute fără o porțiune în amonte | `STREAM_IDLE_TIMEOUT_MS` |
 
-Discuții înrudite: [#7126](https://github.com/cheaper-inference/NexusAI/discussions/7126) (sarcini lungi), [#5718](https://github.com/cheaper-inference/NexusAI/discussions/5718) (de ce afinitatea este dezactivată implicit). Urmărire: [#7287](https://github.com/cheaper-inference/NexusAI/issues/7287).
+Discuții înrudite: [#7126](https://github.com/kumarsumit68439-code/nexus-ai/discussions/7126) (sarcini lungi), [#5718](https://github.com/kumarsumit68439-code/nexus-ai/discussions/5718) (de ce afinitatea este dezactivată implicit). Urmărire: [#7287](https://github.com/kumarsumit68439-code/nexus-ai/issues/7287).
 
 ### 1. Afinitatea sesiunii — fixați o conversație la un cont
 

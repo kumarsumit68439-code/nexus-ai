@@ -8,13 +8,13 @@
 
 |                        |                                                                                                                            |
 | ---------------------- | -------------------------------------------------------------------------------------------------------------------------- |
-| **ติดตั้ง (รหัส VS )** | [ตลาด → `diegosouzapw.omnicopilot`](https://marketplace.visualstudio.com/items?itemName=diegosouzapw.omnicopilot)          |
-| **ติดตั้ง (เปิด VSX)** | [Open VSX](https://open-vsx.org/extension/diegosouzapw/omnicopilot) — ต้องการผู้ให้บริการโมเดลภาษาที่เข้ากันได้และแชท APIs |
+| **ติดตั้ง (รหัส VS )** | [ตลาด → `kumarsumit68439-code.omnicopilot`](https://marketplace.visualstudio.com/items?itemName=kumarsumit68439-code.omnicopilot)          |
+| **ติดตั้ง (เปิด VSX)** | [Open VSX](https://open-vsx.org/extension/kumarsumit68439-code/omnicopilot) — ต้องการผู้ให้บริการโมเดลภาษาที่เข้ากันได้และแชท APIs |
 | **ที่มา/ประเด็น**      | [github.com/cheaper-inference/OmniCopilot](https://github.com/cheaper-inference/OmniCopilot) (MIT)                         |
 | **กำหนดให้มี**         | รหัส VS 1.104 + (1.122 + เพื่อใช้งานโดยไม่ต้องลงชื่อเข้าใช้ GitHub หรือแผน Copilot )                                       |
 | **รุ่นปัจจุบัน**       | OmniCopilot v1.5.5 บนทั้งสองร้านค้า (เผยแพร่ 13-12-2569)                                                                   |
 
-เปิดสแนปชอตของร้านค้า** 02-12-2569 (13:25 UTC)** , รุ่นปัจจุบัน:** การติดตั้ง Marketplace 54,469 ครั้ง** และ** 23,856 เปิดการดาวน์โหลด VSX** . สิ่งเหล่านี้เป็นตัวชี้วัดร้านค้าที่แตกต่างกัน ไม่ใช่จำนวนผู้ใช้รวมกัน ที่มา: [Marketplace](https://marketplace.visualstudio.com/items?itemName=diegosouzapw.omnicopilot) และ [Open VSX API](https://open-vsx.org/api/diegosouzapw/omnicopilot/latest)
+เปิดสแนปชอตของร้านค้า** 02-12-2569 (13:25 UTC)** , รุ่นปัจจุบัน:** การติดตั้ง Marketplace 54,469 ครั้ง** และ** 23,856 เปิดการดาวน์โหลด VSX** . สิ่งเหล่านี้เป็นตัวชี้วัดร้านค้าที่แตกต่างกัน ไม่ใช่จำนวนผู้ใช้รวมกัน ที่มา: [Marketplace](https://marketplace.visualstudio.com/items?itemName=kumarsumit68439-code.omnicopilot) และ [Open VSX API](https://open-vsx.org/api/kumarsumit68439-code/omnicopilot/latest)
 
 ความพร้อมใช้งานของ Open VSX ไม่ได้สร้างความเข้ากันได้กับเอดิเตอร์ทุกตัวที่ใช้รีจิสตรีนั้นด้วยตัวมันเอง ตรวจสอบการสนับสนุน API ของรูปแบบแชทและภาษาของบรรณาธิการ
 
@@ -90,7 +90,7 @@ npm start
 | `npm install -g nexusai` | แพ็กเกจที่เผยแพร่จัดส่งบันเดิล — build ที่สร้างไว้ล่วงหน้าจากแหล่งที่มาแทน                                                                   |
 | รูปภาพ Docker              | `docker build --build-arg DASHBOARD_ALLOW_EMBED=vscode -t nexusai:embed .` — อิมเมจที่สร้างไว้ล่วงหน้าบน Docker Hub ไม่ได้เปิดใช้งานแบบฝัง |
 
-หากไม่มีบิลด์ที่เปิดใช้งานการฝัง เพจจะปฏิเสธที่จะเฟรม ส่วนขยายตรวจพบว่าจากส่วนหัวการตอบกลับและถอยกลับไปยังเบราว์เซอร์ภายนอก — ไม่มีอะไรเสียหาย และจะแจ้งเช่นนั้นเพียงครั้งเดียว ดู [`ENVIRONMENT.md`](../reference/ENVIRONMENT.md) และปัญหา [#10273](https://github.com/cheaper-inference/NexusAI/issues/10273)
+หากไม่มีบิลด์ที่เปิดใช้งานการฝัง เพจจะปฏิเสธที่จะเฟรม ส่วนขยายตรวจพบว่าจากส่วนหัวการตอบกลับและถอยกลับไปยังเบราว์เซอร์ภายนอก — ไม่มีอะไรเสียหาย และจะแจ้งเช่นนั้นเพียงครั้งเดียว ดู [`ENVIRONMENT.md`](../reference/ENVIRONMENT.md) และปัญหา [#10273](https://github.com/kumarsumit68439-code/nexus-ai/issues/10273)
 
 ---
 

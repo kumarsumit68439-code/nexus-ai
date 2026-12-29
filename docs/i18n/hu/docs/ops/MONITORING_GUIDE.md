@@ -215,7 +215,7 @@ livenessProbe:
 
 **Nem** pont kubelet** elevenség** a `/api/monitoring/health`. Ez az elérési út valódi DB/monitoring munkát végez, és terhelés alatt hamis pozitív lesz.
 
-Kapcsolódó: [#10052](https://github.com/cheaper-inference/NexusAI/issues/10052) (vizsgálat, amíg az eseményhurok foglalt), [#9685](https://github.com/cheaper-inference/NexusAI/issues/9685) / [#10055](https://github.com/cheaper-inference/NexusAI/pull/10055) (katalógus árképzési hog), [#10117](https://github.com/cheaper-inference/NexusAI/issues/10117) (tömörítési token-számláló hog).
+Kapcsolódó: [#10052](https://github.com/kumarsumit68439-code/nexus-ai/issues/10052) (vizsgálat, amíg az eseményhurok foglalt), [#9685](https://github.com/kumarsumit68439-code/nexus-ai/issues/9685) / [#10055](https://github.com/kumarsumit68439-code/nexus-ai/pull/10055) (katalógus árképzési hog), [#10117](https://github.com/kumarsumit68439-code/nexus-ai/issues/10117) (tömörítési token-számláló hog).
 
 ### systemd watchdog (lefagyott eseményhurok)
 

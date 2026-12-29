@@ -39,7 +39,7 @@ Megerősítve `electron/package.json` tól:
 | `electron-builder`     | `^26.18.0`                                                        |
 | `electron-updater`     | `^6.8.11`                                                         |
 | `better-sqlite3`       | root `^13.0.3` (Node-API előre építi — nincs Electron újraépítés) |
-| Az alkalmazás verziója | `3.8.56`                                                          |
+| Az alkalmazás verziója | `1.0.0`                                                          |
 | Alkalmazásazonosító    | `online.nexusai.desktop`                                        |
 | Termék neve            | `NexusAI`                                                       |
 
@@ -208,7 +208,7 @@ Beállítás `session.defaultSession.webRequest.onHeadersReceived` keresztül. F
 
 ## Automatikus frissítés
 
-`electron-updater` használja a GitHub szolgáltatóval (`cheaper-inference/NexusAI`).
+`electron-updater` használja a GitHub szolgáltatóval (`kumarsumit68439-code/nexus-ai`).
 
 - `autoDownload = false`, `autoInstallOnAppQuit = true`
 - `update-status` IPC keresztül a megjelenítőhöz továbbított események: `checking`, `available`, `not-available`, `downloading` ( `percent`), `downloaded`, `error`
@@ -327,7 +327,7 @@ Leletek landolnak `electron/dist-electron/`:
 - `NexusAI-X.Y.Z-mac.dmg`, `NexusAI-X.Y.Z-arm64-mac.dmg` (macOS)
 - `NexusAI-X.Y.Z.AppImage`, `nexusai-desktop_X.Y.Z_amd64.deb` (Linux)
 
-A kiadásokat GitHub Releases (`cheaper-inference/NexusAI`) közzéteszi, ahol `electron-updater` is keresi az új verziókat.
+A kiadásokat GitHub Releases (`kumarsumit68439-code/nexus-ai`) közzéteszi, ahol `electron-updater` is keresi az új verziókat.
 
 ## Hibaelhárítás
 

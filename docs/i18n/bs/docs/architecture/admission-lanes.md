@@ -83,7 +83,7 @@ Trake na nivou bajtova ograničavaju putanju parsiranja/kompresije koja intenziv
 
 ## 4. Duga `/v1/responses` u jednom procesu (zdrav prostor za glavu)
 
-[#10437](https://github.com/cheaper-inference/NexusAI/pull/10437) je dodao `tryAcquireHealthyHeadroom` tako da je drugi strukturno težak zahtjev dopušten kada je hrpa ispod `NEXUSAI_CHAT_ADMISSION_HEAP_SHED_RATIO`. BYTE putanja koju koristi `admitChatRequest` (tela ≥ `NEXUSAI_CHAT_LARGE_BODY_BYTES`, zadano 256 KiB, uključujući `POST /v1/responses`) koristi** isto** pobjeći.
+[#10437](https://github.com/kumarsumit68439-code/nexus-ai/pull/10437) je dodao `tryAcquireHealthyHeadroom` tako da je drugi strukturno težak zahtjev dopušten kada je hrpa ispod `NEXUSAI_CHAT_ADMISSION_HEAP_SHED_RATIO`. BYTE putanja koju koristi `admitChatRequest` (tela ≥ `NEXUSAI_CHAT_LARGE_BODY_BYTES`, zadano 256 KiB, uključujući `POST /v1/responses`) koristi** isto** pobjeći.
 
 Ovo je podržano** jednoprocesni** recept za više od dva istodobna duga SSE `/v1/responses`: podignite primarni + zdrav prostor samo onoliko koliko dozvoljavaju hrpa i budžet inflight bajtova za cijeli proces (`NEXUSAI_CHAT_MAX_INFLIGHT_BYTES` / #10110). Desetine dugih SSE klijenata (40–50) je to pitanje budžeta za memoriju, a ne tvrdo ograničenje proizvoda od „max 2“. Pritisnuta hrpa se i dalje raspršuje sa `503` koji se može ponoviti tako da se #7849 ne vraća.
 

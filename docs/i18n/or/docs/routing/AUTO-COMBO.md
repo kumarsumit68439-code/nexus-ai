@@ -140,7 +140,7 @@ Auto-scoring selects best provider/model per request
 
 ## କମ୍ବୋ ନାମ ଯାହା ଏକ ପ୍ରକୃତ ମଡେଲ୍ ଆଇଡି ସହିତ ମେଳ ହୁଏ।
 
-ଏକ କମ୍ବୋ ଯାହାର `name` ଏକ ଖାଲି ମଡେଲ୍ id ସହିତ ସମାନ (ଉଦାହରଣ ସ୍ୱରୂପ `gpt-5.5` ନାମକ ଏକ କମ୍ବୋ) ହେଉଛି ଏକ।** ଉଦ୍ଦେଶ୍ୟମୂଳକ, ସମର୍ଥିତ pattern ାଞ୍ଚା।** , ଏକ ତ୍ରୁଟି ନୁହେଁ: [#6940](https://github.com/cheaper-inference/NexusAI/issues/6940) ରେ ଡକ୍ୟୁମେଣ୍ଟ୍ ହୋଇଥିବା ପ୍ରତି-ମଡେଲ୍-ଆଇଡି ପ୍ରଦାନକାରୀ ଫଲବ୍ୟାକ୍ ପାଇଁ ଏହା ହେଉଛି ଯନ୍ତ୍ର। କାରଣ କମ୍ବୋ ରେଜୋଲୁସନ ଖାଲି-ମଡେଲ- id ରେଜୋଲୁସନ ( `src/sse/services/model.ts` ରେ`getComboForModel()` ) ପୂର୍ବରୁ ଯାଞ୍ଚ କରାଯାଇଥାଏ, ଖାଲି id `gpt-5.5` ପାଇଁ ଏକ ଅନୁରୋଧ କମ୍ବୋ ଟାର୍ଗେଟ ମାଧ୍ୟମରେ (ଯେପରିକି `acme-responses/gpt-5.5`, `backup-responses/gpt-5.5`) ଗୋଟିଏ ପ୍ରଦାନକାରୀ — ପରିବର୍ତ୍ତେ ସିଧାସଳଖ [#3227/#3233](https://github.com/cheaper-inference/NexusAI/issues/3227) ପାଇଁ ନିର୍ମିତ କମ୍ବୋ-ପୂର୍ବ-ପୁନ ew ଲିଖନ ପ୍ରାଧାନ୍ୟକୁ ପୁନ uses ବ୍ୟବହାର କରିଥାଏ ଏବଂ `tests/unit/responses-combo-resolution-3227.test.ts` ଏବଂ `tests/unit/combo-name-codex-responses-rewrite.test.ts` ଦ୍ୱାରା ରିଗ୍ରେସନ୍-ପରୀକ୍ଷିତ।
+ଏକ କମ୍ବୋ ଯାହାର `name` ଏକ ଖାଲି ମଡେଲ୍ id ସହିତ ସମାନ (ଉଦାହରଣ ସ୍ୱରୂପ `gpt-5.5` ନାମକ ଏକ କମ୍ବୋ) ହେଉଛି ଏକ।** ଉଦ୍ଦେଶ୍ୟମୂଳକ, ସମର୍ଥିତ pattern ାଞ୍ଚା।** , ଏକ ତ୍ରୁଟି ନୁହେଁ: [#6940](https://github.com/kumarsumit68439-code/nexus-ai/issues/6940) ରେ ଡକ୍ୟୁମେଣ୍ଟ୍ ହୋଇଥିବା ପ୍ରତି-ମଡେଲ୍-ଆଇଡି ପ୍ରଦାନକାରୀ ଫଲବ୍ୟାକ୍ ପାଇଁ ଏହା ହେଉଛି ଯନ୍ତ୍ର। କାରଣ କମ୍ବୋ ରେଜୋଲୁସନ ଖାଲି-ମଡେଲ- id ରେଜୋଲୁସନ ( `src/sse/services/model.ts` ରେ`getComboForModel()` ) ପୂର୍ବରୁ ଯାଞ୍ଚ କରାଯାଇଥାଏ, ଖାଲି id `gpt-5.5` ପାଇଁ ଏକ ଅନୁରୋଧ କମ୍ବୋ ଟାର୍ଗେଟ ମାଧ୍ୟମରେ (ଯେପରିକି `acme-responses/gpt-5.5`, `backup-responses/gpt-5.5`) ଗୋଟିଏ ପ୍ରଦାନକାରୀ — ପରିବର୍ତ୍ତେ ସିଧାସଳଖ [#3227/#3233](https://github.com/kumarsumit68439-code/nexus-ai/issues/3227) ପାଇଁ ନିର୍ମିତ କମ୍ବୋ-ପୂର୍ବ-ପୁନ ew ଲିଖନ ପ୍ରାଧାନ୍ୟକୁ ପୁନ uses ବ୍ୟବହାର କରିଥାଏ ଏବଂ `tests/unit/responses-combo-resolution-3227.test.ts` ଏବଂ `tests/unit/combo-name-codex-responses-rewrite.test.ts` ଦ୍ୱାରା ରିଗ୍ରେସନ୍-ପରୀକ୍ଷିତ।
 
 ଏକ ନାମକୁ ଏକ କମ୍ବୋ ସୃଷ୍ଟି କିମ୍ବା ନାମ ପରିବର୍ତ୍ତନ କରିବା ଯାହା ଏକ ପ୍ରକୃତ ମଡେଲ id କୁ ଛାଇ ଦେଇଥାଏ।** କଦାପି ପ୍ରତ୍ୟାଖ୍ୟାନ ହୋଇନାହିଁ।** — ଏହା କରିବା ଦ୍ document ାରା ଏହି ଡକ୍ୟୁମେଣ୍ଟ୍ ହୋଇଥିବା ୱାର୍କଫ୍ଲୋ ଭାଙ୍ଗିବ। ଏହା ପରିବର୍ତ୍ତେ (#8530), `POST /api/combos` ଏବଂ `PUT /api/combos/[id]` ଏକ ନୂତନ ଅବରୋଧକାରୀ `warning` କ୍ଷେତ୍ରକୁ ପ୍ରତିକ୍ରିୟାରେ ସଂଲଗ୍ନ କରେ ଯେତେବେଳେ (ନୂତନ) ନାମ ପ୍ରକୃତ ମଡେଲ id ସହିତ ଧକ୍କା ହୁଏ:
 
@@ -170,7 +170,7 @@ curl -X POST http://localhost:20128/v1/chat/completions \
 - **`auto` ତୁମର କମ୍ବୋ ବ୍ୟବହାର କରେ ନାହିଁ।** `auto`/`auto/*` ଏହାର ନିଜସ୍ୱ ଶୂନ-ବିନ୍ୟାସ ପ୍ରାର୍ଥୀ ପୁଲ୍ ନିର୍ମାଣ କରେ ଏବଂ ଯଦି ଏକ କମ୍ବୋକୁ ଆକ୍ଷରିକ ଭାବରେ `auto` ନାମିତ କରାଯାଏ (ପରାମର୍ଶ ଦିଆଯାଇନଥାଏ) କେବଳ ସ୍ଥାୟୀ କମ୍ବୋ ସହିତ ପରାମର୍ଶ କରେ। ଏକ କମ୍ବୋ ମାଧ୍ୟମରେ ମାର୍ଗ କରିବାକୁ, ଏହାର ପ୍ରକୃତ ନାମ — ନୁହେଁ `auto` ପଠାନ୍ତୁ।
 - **`openrouter/auto` ହେଉଛି ଏକ ପ୍ରକୃତ ଦେୟଯୁକ୍ତ OpenRouter ଉତ୍ପାଦ।** ("ଅଟୋ ସର୍ବୋତ୍ତମ ଉପଲବ୍ଧ"), ଏକ NexusAI ଛଦ୍ମନାମ ନୁହେଁ। ଏହା OpenRouter ରେଜିଷ୍ଟ୍ରି (`open-sse/config/providers/registry/openrouter/index.ts`) ର ଏକକ ଷ୍ଟାଟିକ୍ ମଡେଲ୍ ଏଣ୍ଟ୍ରି ଏବଂ ଏହାକୁ ପୃଥକ ଭାବରେ ବିଲ୍ କରାଯାଏ। ଏହାକୁ `auto` ପୁଲରୁ ବାଦ ଦେବା ପାଇଁ ସେଟିଂସମୂହ → ରାଉଟିଙ୍ଗ → ପେଡ୍ ମଡେଲଗୁଡିକ ଲୁଚାନ୍ତୁ।
 
-ଏହି ଡକ୍ୟୁମେଣ୍ଟଗୁଡିକର ମୂଳ ଦ୍ୱନ୍ଦ୍ୱ ପାଇଁ [#7992](https://github.com/cheaper-inference/NexusAI/issues/7992) ଏବଂ [#7111](https://github.com/cheaper-inference/NexusAI/issues/7111) ଦେଖନ୍ତୁ।
+ଏହି ଡକ୍ୟୁମେଣ୍ଟଗୁଡିକର ମୂଳ ଦ୍ୱନ୍ଦ୍ୱ ପାଇଁ [#7992](https://github.com/kumarsumit68439-code/nexus-ai/issues/7992) ଏବଂ [#7111](https://github.com/kumarsumit68439-code/nexus-ai/issues/7111) ଦେଖନ୍ତୁ।
 
 <a id="how-it-works-persisted-auto-combos"></a>
 

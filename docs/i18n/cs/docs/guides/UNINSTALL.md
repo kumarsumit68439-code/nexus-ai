@@ -71,7 +71,7 @@ Kód Claude by měl reagovat pomocí obnovené konfigurace. Pokud stále ukazuje
 
 > Nejprve [vraťte konfiguraci klienta](#revert-client-configuration), dokud NexusAI stále běží.
 
-Globální instalace npm má příkaz `nexusai uninstall` (v3.8.56 +). Odstraní proces `nexusai` PM2, pokud existuje, a odstraní globální balíček npm. Z pokladny zdroje se stejný odinstalační program spustí jako `npm run uninstall` a `npm run uninstall:full`. `npm run uninstall` přeskočí globální balíček, takže jeden odstraňte pomocí `npm uninstall -g nexusai`.
+Globální instalace npm má příkaz `nexusai uninstall` (v1.0.0 +). Odstraní proces `nexusai` PM2, pokud existuje, a odstraní globální balíček npm. Z pokladny zdroje se stejný odinstalační program spustí jako `npm run uninstall` a `npm run uninstall:full`. `npm run uninstall` přeskočí globální balíček, takže jeden odstraňte pomocí `npm uninstall -g nexusai`.
 
 ### Uchovávejte svá data
 
@@ -139,9 +139,9 @@ docker rm nexusai
 docker volume rm nexusai-data
 
 # (Optional) Remove the image
-docker rmi cheaperinference/nexusai:latest
+docker rmi kumarsumit68439-code/nexusai:latest
 # Older installs pulled the legacy name:
-docker rmi diegosouzapw/nexusai:latest
+docker rmi kumarsumit68439-code/nexusai:latest
 ```
 
 ### Docker Skládat

@@ -89,7 +89,7 @@ flyctl version
 ### 4.1 کوڈ کو کلون کریں اور ڈائرکٹری داخل کریں۔
 
 ```powershell
-git clone https://github.com/cheaper-inference/NexusAI.git
+git clone https://github.com/kumarsumit68439-code/nexus-ai.git
 cd NexusAI
 ```
 
@@ -293,7 +293,7 @@ flyctl secrets set KEY=value -a nexusai
 
 ### 9.1 اپنے فورک کے `fly.toml` محفوظ رکھتے ہوئے اپ اسٹریم ریپوزٹری کی تازہ کاریوں کا سراغ لگانا
 
-اگر موجودہ ذخیرہ ایک کانٹا ہے اور آپ upstream `https://github.com/cheaper-inference/NexusAI` سے اپ ڈیٹس کو ہم آہنگ کرنا چاہتے ہیں، تو نیچے دیے گئے ورک فلو پر عمل کریں۔
+اگر موجودہ ذخیرہ ایک کانٹا ہے اور آپ upstream `https://github.com/kumarsumit68439-code/nexus-ai` سے اپ ڈیٹس کو ہم آہنگ کرنا چاہتے ہیں، تو نیچے دیے گئے ورک فلو پر عمل کریں۔
 
 پہلے، اپنے ریموٹ کی تصدیق کریں:
 
@@ -309,7 +309,7 @@ git remote -v
 اگر `upstream` کنفیگر نہیں ہے تو اسے شامل کریں:
 
 ```powershell
-git remote add upstream https://github.com/cheaper-inference/NexusAI.git
+git remote add upstream https://github.com/kumarsumit68439-code/nexus-ai.git
 ```
 
 اپ اسٹریم کے ساتھ مطابقت پذیر ہونے سے پہلے، تازہ ترین کمٹ اور ٹیگز حاصل کریں:

@@ -4,7 +4,7 @@
 
 ---
 
-**状態：**提案書 (@diegosouzapw のレビュー待ち)**日付：** 2026-06-20**参照:** [#3932](https://github.com/cheaper-inference/NexusAI/issues/3932) 、 PR #4381
+**状態：**提案書 (@kumarsumit68439-code のレビュー待ち)**日付：** 2026-06-20**参照:** [#3932](https://github.com/kumarsumit68439-code/nexus-ai/issues/3932) 、 PR #4381
 
 ## TL;DR
 

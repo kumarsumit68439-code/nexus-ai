@@ -1,13 +1,13 @@
 // Cheaper Inference executor — the two behaviours that make /v1/responses work.
 //
-// Measured 2026-07-31 against api.cheaperinference.com with a live key:
+// Measured 2026-07-31 against api.kumarsumit68439-code.com with a live key:
 //   POST /v1/responses {"model":"deepseek-v4-flash","input":"hi"}               -> 400
 //   POST /v1/responses {"model":"deepseek-v4-flash","input":"hi","store":false} -> 200
 // and chatCore.ts strips `store` for every provider !== "openai", so without this
 // executor every Responses request through this gateway would 400.
 import { test } from "node:test";
 import assert from "node:assert/strict";
-import { CheaperInferenceExecutor } from "@nexusai/open-sse/executors/cheaperinference.ts";
+import { CheaperInferenceExecutor } from "@nexusai/open-sse/executors/kumarsumit68439-code.ts";
 
 const CREDENTIALS = { apiKey: "ir_live_test" } as never;
 
@@ -77,27 +77,27 @@ test("resolves the Responses URL only for Responses-tagged models", () => {
   const executor = new CheaperInferenceExecutor();
   assert.equal(
     executor.buildUrl("gpt-5.5", false, 0),
-    "https://api.cheaperinference.com/v1/responses"
+    "https://api.kumarsumit68439-code.com/v1/responses"
   );
   assert.equal(
     executor.buildUrl("deepseek-v4-flash", false, 0),
-    "https://api.cheaperinference.com/v1/chat/completions"
+    "https://api.kumarsumit68439-code.com/v1/chat/completions"
   );
 });
 
 test("REGRESSION: targetFormat lookup resolves both the provider id and alias", async () => {
   // PROVIDER_MODELS is keyed by alias ("cinf"); PROVIDERS is keyed by id
-  // ("cheaperinference"). Passing the raw provider id to getModelTargetFormat —
+  // ("kumarsumit68439-code"). Passing the raw provider id to getModelTargetFormat —
   // which is what executors/xai.ts does, safely, because there alias === id —
   // used to return null here, silently downgrading every Responses model to
   // chat-completions and 400ing upstream. The lookup now resolves the id through
   // the alias map while the underlying registry remains alias-keyed.
   const { PROVIDER_MODELS, PROVIDER_ID_TO_ALIAS, getModelTargetFormat } =
     await import("@nexusai/open-sse/config/providerModels.ts");
-  assert.equal(PROVIDER_ID_TO_ALIAS.cheaperinference, "cinf");
+  assert.equal(PROVIDER_ID_TO_ALIAS.kumarsumit68439-code, "cinf");
   assert.ok(PROVIDER_MODELS.cinf, "PROVIDER_MODELS is keyed by alias");
-  assert.equal(PROVIDER_MODELS.cheaperinference, undefined, "…and NOT by provider id");
-  assert.equal(getModelTargetFormat("cheaperinference", "gpt-5.5"), "openai-responses");
+  assert.equal(PROVIDER_MODELS.kumarsumit68439-code, undefined, "…and NOT by provider id");
+  assert.equal(getModelTargetFormat("kumarsumit68439-code", "gpt-5.5"), "openai-responses");
   assert.equal(getModelTargetFormat("cinf", "gpt-5.5"), "openai-responses");
 });
 
@@ -135,9 +135,9 @@ test("execute compresses the final serialized CI body on both inference surfaces
       assert.ok(result);
     }
     assert.equal(sent.length, 2);
-    assert.equal(sent[0].url, "https://api.cheaperinference.com/v1/responses");
+    assert.equal(sent[0].url, "https://api.kumarsumit68439-code.com/v1/responses");
     assert.equal(sent[0].body.store, false);
-    assert.equal(sent[1].url, "https://api.cheaperinference.com/v1/chat/completions");
+    assert.equal(sent[1].url, "https://api.kumarsumit68439-code.com/v1/chat/completions");
     assert.deepEqual(sent[1].body.messages, [
       { role: "user", content: "important context ".repeat(6000) },
     ]);

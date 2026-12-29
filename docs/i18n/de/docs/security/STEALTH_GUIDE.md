@@ -196,7 +196,7 @@ Berührungspunkte:
 
 - `open-sse/executors/antigravity.ts` — liest `process.env.ANTIGRAVITY_CREDITS`
 - `src/lib/oauth/providers/antigravity.ts` — -Anmeldeinformationen Sanitär
-- Ursprünglicher Vorfallbericht: Diskussion [#1183](https://github.com/cheaper-inference/NexusAI/discussions/1183)
+- Ursprünglicher Vorfallbericht: Diskussion [#1183](https://github.com/kumarsumit68439-code/nexus-ai/discussions/1183)
 
 ### Optionaler Go TLS Sidecar für das `cli` -Profil
 

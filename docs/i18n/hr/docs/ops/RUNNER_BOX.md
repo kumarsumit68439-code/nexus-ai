@@ -64,7 +64,7 @@ worker prijavljuje zadatak kao otkazan, a slušač se sam vraća na mrežu.
 Zadani `KillMode=process` runnera ostavlja `Runner.Worker → npm → next-build`
 aktivnim kada se jedinica zaustavi ili ponovno pokrene — napušteni build nastavlja trošiti RAM i
 CPU bez pridruženog zadatka. Svaka jedinica NexusAI ima drop-in datoteku
-(`/etc/systemd/system/actions.runner.diegosouzapw-NexusAI.<name>.service.d/10-killmode.conf`)
+(`/etc/systemd/system/actions.runner.kumarsumit68439-code-NexusAI.<name>.service.d/10-killmode.conf`)
 s postavkom `KillMode=mixed`: najprije šalje SIGTERM slušaču, a zatim SIGKILL cijeloj kontrolnoj grupi
 nakon `TimeoutStop`. Stupa na snagu pri sljedećem ponovnom pokretanju jedinice — ponovno pokrećite **jedan runner
 odjednom, samo kada je neaktivan**, pri čemu provjera neaktivnosti i ponovno pokretanje moraju biti u istoj naredbi.

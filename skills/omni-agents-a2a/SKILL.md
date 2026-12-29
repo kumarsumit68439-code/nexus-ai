@@ -25,7 +25,7 @@ See the full OpenAPI specification at `GET /api/openapi/spec` or `docs/openapi.y
 
 # NexusAI — A2A Protocol
 
-Requires `NEXUSAI_URL` and `NEXUSAI_KEY`. See [entry-point SKILL](https://raw.githubusercontent.com/cheaper-inference/NexusAI/main/skills/omni-auth/SKILL.md) for setup.
+Requires `NEXUSAI_URL` and `NEXUSAI_KEY`. See [entry-point SKILL](https://raw.githubusercontent.com/kumarsumit68439-code/nexus-ai/main/skills/omni-auth/SKILL.md) for setup.
 
 NexusAI publishes an Agent Card at `/.well-known/agent.json` and accepts
 JSON-RPC 2.0 calls at `/a2a`.
@@ -89,5 +89,5 @@ curl -X POST $NEXUSAI_URL/a2a \
 
 ## Reference
 
-Full docs: https://github.com/cheaper-inference/NexusAI/blob/main/docs/frameworks/A2A-SERVER.md
+Full docs: https://github.com/kumarsumit68439-code/nexus-ai/blob/main/docs/frameworks/A2A-SERVER.md
 <!-- skill:custom-end -->

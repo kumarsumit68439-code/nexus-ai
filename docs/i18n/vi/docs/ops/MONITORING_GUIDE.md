@@ -215,7 +215,7 @@ livenessProbe:
 
 **Đừng** điểm kubelet** sự sống động** tại `/api/monitoring/health`. Đường dẫn đó thực sự DB/monitoring hoạt động và sẽ dương tính giả khi tải.
 
-Liên quan: [#10052](https://github.com/cheaper-inference/NexusAI/issues/10052) (thăm dò trong khi vòng lặp sự kiện đang bận), [#9685](https://github.com/cheaper-inference/NexusAI/issues/9685) / [#10055](https://github.com/cheaper-inference/NexusAI/pull/10055) (hog định giá danh mục), [#10117](https://github.com/cheaper-inference/NexusAI/issues/10117) (hog đếm mã thông báo nén).
+Liên quan: [#10052](https://github.com/kumarsumit68439-code/nexus-ai/issues/10052) (thăm dò trong khi vòng lặp sự kiện đang bận), [#9685](https://github.com/kumarsumit68439-code/nexus-ai/issues/9685) / [#10055](https://github.com/kumarsumit68439-code/nexus-ai/pull/10055) (hog định giá danh mục), [#10117](https://github.com/kumarsumit68439-code/nexus-ai/issues/10117) (hog đếm mã thông báo nén).
 
 ### cơ quan giám sát systemd (vòng lặp sự kiện bị đóng băng)
 

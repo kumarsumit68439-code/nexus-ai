@@ -475,7 +475,7 @@ codex debug models --bundled       # 번들 모델 카탈로그를 JSON으로 �
 | 세션이 계속 계정을 전환함/턴 사이에 프롬프트 캐시 연속성이 손실됨 | 세션 선호도 TTL 는 `0` 입니다(비활성화됨)                       | `sessionAffinityTtlMs`   |
 | 클라이언트 측 프롬프트 없이 추론 도중에 연결이 끊어집니다.        | 업스트림 청크 없이 10분 후에 스트림 유휴 감시가 실행되었습니다. | `STREAM_IDLE_TIMEOUT_MS` |
 
-관련 토론: [#7126](https://github.com/cheaper-inference/NexusAI/discussions/7126) (장기 작업 삭제), [#5718](https://github.com/cheaper-inference/NexusAI/discussions/5718) (친화도 기본값이 꺼진 이유) 추적: [#7287](https://github.com/cheaper-inference/NexusAI/issues/7287).
+관련 토론: [#7126](https://github.com/kumarsumit68439-code/nexus-ai/discussions/7126) (장기 작업 삭제), [#5718](https://github.com/kumarsumit68439-code/nexus-ai/discussions/5718) (친화도 기본값이 꺼진 이유) 추적: [#7287](https://github.com/kumarsumit68439-code/nexus-ai/issues/7287).
 
 ### 1. 세션 어피니티 — 하나의 대화를 하나의 계정에 고정
 

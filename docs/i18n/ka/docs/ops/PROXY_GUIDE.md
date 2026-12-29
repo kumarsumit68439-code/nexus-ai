@@ -276,7 +276,7 @@ Legacy key_value store → proxy_registry + proxy_assignments
 
 ## 1პროქსი უფასო მარიონეტული ბაზარი
 
-> 🆕** წვლილი შეაქვს [@oyi77-](https://github.com/oyi77) ის მიერ** — PR [#1847](https://github.com/cheaper-inference/NexusAI/pull/1847) (გამოცემა [#1788](https://github.com/cheaper-inference/NexusAI/issues/1788) )
+> 🆕** წვლილი შეაქვს [@oyi77-](https://github.com/oyi77) ის მიერ** — PR [#1847](https://github.com/kumarsumit68439-code/nexus-ai/pull/1847) (გამოცემა [#1788](https://github.com/kumarsumit68439-code/nexus-ai/issues/1788) )
 
 NexusAI აერთიანებს** [1 პროქსი](https://1proxy-api.aitradepulse.com)** საზოგადოების პლატფორმა წვდომის უზრუნველსაყოფად** ასობით უფასო, დადასტურებული პროქსი** მთელი მსოფლიოდან. ეს შესანიშნავია მომხმარებლებისთვის, რომლებსაც არ აქვთ საკუთარი პროქსი ინფრასტრუქტურა.
 

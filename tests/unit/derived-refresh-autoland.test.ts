@@ -38,11 +38,11 @@ const ready = {
   state: "OPEN",
   isDraft: false,
   headBranch: "chore/derived-refresh",
-  headRepository: "cheaper-inference/NexusAI",
-  repository: "cheaper-inference/NexusAI",
-  baseBranch: "release/v3.8.55",
-  latestRelease: "release/v3.8.55",
-  author: "diegosouzapw",
+  headRepository: "kumarsumit68439-code/nexus-ai",
+  repository: "kumarsumit68439-code/nexus-ai",
+  baseBranch: "release/v1.0.0",
+  latestRelease: "release/v1.0.0",
+  author: "kumarsumit68439-code",
   labels: [],
   files: ["docs/reference/derived-facts.json", "src/i18n/messages/pt-BR.json"],
   digitsOnlyFiles: [],
@@ -296,7 +296,7 @@ const deniedSvgLines = [
   ["CDATA", "<text><![CDATA[394]]></text>", "<text><![CDATA[395]]></text>"],
   ["a comment opener", "<!-- <text>394</text>", "<!-- <text>395</text>"],
   ["a comment terminator", "<text>394</text> -->", "<text>395</text> -->"],
-  ["a version in text", "<text>v3.8.55</text>", "<text>v3.8.56</text>"],
+  ["a version in text", "<text>v1.0.0</text>", "<text>v1.0.0</text>"],
   ["a URL in text", "<text>https://example.com/1</text>", "<text>https://example.com/2</text>"],
   ["an overlong before line", `<text>${"9".repeat(4090)}</text>`, "<text>1000</text>"],
   ["an overlong after line", "<text>999</text>", `<text>${"1".repeat(4090)}</text>`],
@@ -574,7 +574,7 @@ const pull = {
   changed_files: 1,
   commits: 1,
 };
-const pullArgs = ["api", "repos/cheaper-inference/NexusAI/pulls/1"];
+const pullArgs = ["api", "repos/kumarsumit68439-code/nexus-ai/pulls/1"];
 const labelArgs = ["pr", "edit", "1", "--repo", ready.repository];
 const addLabelArgs = [...labelArgs, "--add-label", "omni-queue"];
 const removeLabelArgs = [...labelArgs, "--remove-label", "omni-queue"];
@@ -663,7 +663,7 @@ const calls = readFileSync(log, "utf8")
   .filter(Boolean)
   .map((line) => JSON.parse(line));
 appendFileSync(log, JSON.stringify({ args: argv, token: process.env.GH_TOKEN }) + "\\n");
-const prefix = "repos/cheaper-inference/NexusAI/";
+const prefix = "repos/kumarsumit68439-code/nexus-ai/";
 const fixtures = new URL("responses.json", import.meta.url);
 const { pulls, responses } = JSON.parse(readFileSync(fixtures, "utf8"));
 const queueLabel = ["--add-label", "--remove-label"].find((flag) => args.includes(flag));
@@ -1285,7 +1285,7 @@ test("autoland keeps the label when the post-label pull request still matches", 
 for (const [name, afterLabel] of [
   ["the head changes", changedHead],
   ["the pull request closes", { ...pull, state: "closed" }],
-  ["the base branch changes", { ...pull, base: { ...pull.base, ref: "release/v3.8.56" } }],
+  ["the base branch changes", { ...pull, base: { ...pull.base, ref: "release/v1.0.0" } }],
 ] as const) {
   test(`autoland removes the label when ${name} right after labeling`, (t) => {
     const { stdout, calls } = runAutoland(t, { pulls: [pull, pull, afterLabel], dryRun: false });

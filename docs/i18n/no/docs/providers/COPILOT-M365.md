@@ -168,8 +168,8 @@ Sørg for at `copilot-m365-web` er aktivert i** Dashboard → leverandører** . 
 
 ## Referanser
 
-- Utgave: [#12779](https://github.com/cheaper-inference/NexusAI/issues/12779)
-- Diskusjon: [#12756](https://github.com/cheaper-inference/NexusAI/discussions/12756)
+- Utgave: [#12779](https://github.com/kumarsumit68439-code/nexus-ai/issues/12779)
+- Diskusjon: [#12756](https://github.com/kumarsumit68439-code/nexus-ai/discussions/12756)
 - Kilde: `src/shared/constants/providers/web-cookie.ts` (leverandørdefinisjon)
 - HAR import: `src/shared/utils/m365HarImport.ts`
 - Legitimasjonsfelt: `src/shared/providers/webSessionCredentials.ts`

@@ -478,7 +478,7 @@ Maaaring tahimik na sabotahe ng dalawang NexusAI default ang mga multi-hour Code
 | Patuloy na lumilipat ng mga account ang session / nawawala ang pagpapatuloy ng prompt-cache sa pagitan ng mga pagliko | Ang affinity ng session TTL ay `0` (naka-disable)                                         | `sessionAffinityTtlMs`   |
 | Namatay ang koneksyon sa kalagitnaan ng pangangatuwiran nang walang prompt na nakaharap sa kliyente                   | Nagpaputok ang stream idle watchdog pagkatapos ng 10 minuto nang walang upstream na tipak | `STREAM_IDLE_TIMEOUT_MS` |
 
-Mga kaugnay na talakayan: [#7126](https://github.com/cheaper-inference/NexusAI/discussions/7126) (matagal na bumababa ang gawain), [#5718](https://github.com/cheaper-inference/NexusAI/discussions/5718) (bakit naka-off ang affinity). Pagsubaybay: [#7287](https://github.com/cheaper-inference/NexusAI/issues/7287).
+Mga kaugnay na talakayan: [#7126](https://github.com/kumarsumit68439-code/nexus-ai/discussions/7126) (matagal na bumababa ang gawain), [#5718](https://github.com/kumarsumit68439-code/nexus-ai/discussions/5718) (bakit naka-off ang affinity). Pagsubaybay: [#7287](https://github.com/kumarsumit68439-code/nexus-ai/issues/7287).
 
 ### 1. Session affinity — pin isang pag-uusap sa isang account
 

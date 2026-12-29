@@ -243,7 +243,7 @@ Kedua-dua borang menulis satu 5menyelam** profil pengesahan** , dan setiap kerus
 
 Kunci API diserahkan kepada 5dive on** stdin** (`--api-key=-`), jadi ia tidak pernah muncul dalam output `ps`.
 
-Menuding profil ke arah NexusAI** kombo** dan bukannya model tunggal yang menyebabkan penyedia armada gagal: apabila titik akhir utama menjadi sukar pada pertengahan pusingan dalam larian yang direkodkan pada [#11578](https://github.com/cheaper-inference/NexusAI/issues/11578), ejen menamatkan langkahnya yang tinggal pada sandaran dan tidak pernah menunjukkan gangguan itu.
+Menuding profil ke arah NexusAI** kombo** dan bukannya model tunggal yang menyebabkan penyedia armada gagal: apabila titik akhir utama menjadi sukar pada pertengahan pusingan dalam larian yang direkodkan pada [#11578](https://github.com/kumarsumit68439-code/nexus-ai/issues/11578), ejen menamatkan langkahnya yang tinggal pada sandaran dan tidak pernah menunjukkan gangguan itu.
 
 ---
 

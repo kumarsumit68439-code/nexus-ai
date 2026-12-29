@@ -4,7 +4,7 @@
 
 ---
 
-Văn bản này ghi lại quyết định thực hiện đối với [Issue #7854](https://github.com/cheaper-inference/NexusAI/issues/7854). Các sản phẩm công cộng được đại diện dưới dạng bốn nhóm nhà cung cấp. Vùng là dữ liệu kết nối, không phải là một sản phẩm riêng biệt.
+Văn bản này ghi lại quyết định thực hiện đối với [Issue #7854](https://github.com/kumarsumit68439-code/nexus-ai/issues/7854). Các sản phẩm công cộng được đại diện dưới dạng bốn nhóm nhà cung cấp. Vùng là dữ liệu kết nối, không phải là một sản phẩm riêng biệt.
 
 ## Quyết định
 

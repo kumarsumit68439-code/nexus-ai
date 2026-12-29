@@ -192,7 +192,7 @@ Pieskāriena punkti:
 
 - `open-sse/executors/antigravity.ts` — skan `process.env.ANTIGRAVITY_CREDITS`
 - `src/lib/oauth/providers/antigravity.ts` — akreditācijas santehnika
-- Sākotnējais incidenta ziņojums: Discussion [#1183](https://github.com/cheaper-inference/NexusAI/discussions/1183)
+- Sākotnējais incidenta ziņojums: Discussion [#1183](https://github.com/kumarsumit68439-code/nexus-ai/discussions/1183)
 
 ### Papildaprīkojums Go TLS blakusvāģis `cli` profilam
 

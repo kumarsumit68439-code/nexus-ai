@@ -10,7 +10,7 @@
 
 ```bash
 mkdir nexusai && cd nexusai
-BASE=https://raw.githubusercontent.com/cheaper-inference/NexusAI/v3.8.56
+BASE=https://raw.githubusercontent.com/kumarsumit68439-code/nexus-ai/v1.0.0
 curl -fsSLO "$BASE/docker-compose.selfhost.yml"
 curl -fsSLO "$BASE/.env.selfhost.example"
 cp .env.selfhost.example .env      # then edit the 2 lines marked "EDIT ME"
@@ -51,7 +51,7 @@ NexusAI പ്രൊഫൈലുകളുള്ള ഒരു സങ്കീർ�
 
 ```bash
 mkdir nexusai && cd nexusai
-BASE=https://raw.githubusercontent.com/cheaper-inference/NexusAI/v3.8.56
+BASE=https://raw.githubusercontent.com/kumarsumit68439-code/nexus-ai/v1.0.0
 curl -fsSLO "$BASE/docker-compose.selfhost.yml"
 curl -fsSLO "$BASE/.env.selfhost.example"
 cp .env.selfhost.example .env
@@ -84,7 +84,7 @@ docker logs nexusai | grep BOOTSTRAP
 docker compose -f docker-compose.selfhost.yml up -d
 ```
 
-`cheaperinference/nexusai:latest` (മൾട്ടി-ആർച്ച് AMD64 + ARM64, ~ 530 MB കംപ്രസ് ചെയ്തത്), `redis:8.8.5-alpine` എന്നിവ വലിക്കുന്നു, രണ്ടും ആരംഭിക്കുന്നു, ആപ്പ് ബൂട്ട് ചെയ്യുന്നതിന് മുമ്പ് Redis ആരോഗ്യകരമാകുന്നതുവരെ കാത്തിരിക്കുന്നു.
+`kumarsumit68439-code/nexusai:latest` (മൾട്ടി-ആർച്ച് AMD64 + ARM64, ~ 530 MB കംപ്രസ് ചെയ്തത്), `redis:8.8.5-alpine` എന്നിവ വലിക്കുന്നു, രണ്ടും ആരംഭിക്കുന്നു, ആപ്പ് ബൂട്ട് ചെയ്യുന്നതിന് മുമ്പ് Redis ആരോഗ്യകരമാകുന്നതുവരെ കാത്തിരിക്കുന്നു.
 
 ### ഘട്ടം 3 — സ്ഥിരീകരിക്കുക (30 സെ)
 
@@ -134,7 +134,7 @@ For provider choice, see the [Free Tiers Guide](./FREE-TIERS-GUIDE.md) — Nexus
 
 ## കണ്ടെയ്നറിൻ്റെ വലുപ്പം
 
-ചിത്രം പിൻസ് `NEXUSAI_MEMORY_MB=1024`. ഡാഷ്ബോർഡിനും ലൈറ്റ് ചാറ്റിനും ഇത് മതിയാകും.** കോഡിംഗ് ഏജൻ്റുകൾ** ( Claude കോഡിൽ നിന്ന്`POST /v1/responses`, Codex, Grok, …) കംപ്രഷൻ സമയത്ത് ഒന്നിലധികം വലിയ സന്ദർഭ ഗ്രാഫുകൾ നിലനിർത്തുകയും രണ്ട് ഓവർലാപ്പിംഗ് ദൈർഘ്യമേറിയ സന്ദർഭങ്ങളിൽ ( [#7849](https://github.com/cheaper-inference/NexusAI/issues/7849) ) ~ 12 GiB ഓൾഡ് സ്പെയ്സിൽ V8 അബോർട്ട് ചെയ്യാം.
+ചിത്രം പിൻസ് `NEXUSAI_MEMORY_MB=1024`. ഡാഷ്ബോർഡിനും ലൈറ്റ് ചാറ്റിനും ഇത് മതിയാകും.** കോഡിംഗ് ഏജൻ്റുകൾ** ( Claude കോഡിൽ നിന്ന്`POST /v1/responses`, Codex, Grok, …) കംപ്രഷൻ സമയത്ത് ഒന്നിലധികം വലിയ സന്ദർഭ ഗ്രാഫുകൾ നിലനിർത്തുകയും രണ്ട് ഓവർലാപ്പിംഗ് ദൈർഘ്യമേറിയ സന്ദർഭങ്ങളിൽ ( [#7849](https://github.com/kumarsumit68439-code/nexus-ai/issues/7849) ) ~ 12 GiB ഓൾഡ് സ്പെയ്സിൽ V8 അബോർട്ട് ചെയ്യാം.
 
 `.env.selfhost.example` ഡിഫോൾട്ടായി `NEXUSAI_MEMORY_MB=2048` — ഒരു ഉപയോക്താവിന് സുരക്ഷിതമായ ഫ്ലോർ പ്രവർത്തിക്കുന്ന കോഡിംഗ് ഏജൻ്റുകൾ. നിങ്ങൾ നിരവധി മോഡലുകൾ സമാന്തരമായി (ഫ്യൂഷൻ കോമ്പോസ്) അല്ലെങ്കിൽ `FATAL ERROR: Reached heap limit` അമർത്തുകയാണെങ്കിൽ അത് ഉയർത്തുക:
 
@@ -160,7 +160,7 @@ nexusai
 ഉറവിടത്തിൽ നിന്ന് (വികസനം മാത്രം — ഒരു വിന്യാസ പാതയല്ല):
 
 ```bash
-git clone https://github.com/cheaper-inference/NexusAI.git
+git clone https://github.com/kumarsumit68439-code/nexus-ai.git
 cd NexusAI
 npm install
 npm run build && npm start

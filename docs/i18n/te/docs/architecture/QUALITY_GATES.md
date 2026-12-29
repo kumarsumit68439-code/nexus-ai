@@ -509,7 +509,7 @@ base resolve కాలేదు. Exit 2 ఎప్పుడూ documentation dive
   దానిని వదిలేస్తే skip చేయబడతాయి; వైఫల్యం exit 2). `changelog` step opt-in (`--with-changelog`, release profileలో మాత్రమే). `--profile=nightly`
   ఎప్పుడూ version claimను తాకదు. `-- --check`తో ఇది ఏదీ రాయదు మరియు ఏదైనా ఫైల్
   మారుతుంటే లేదా managed valueకు manual edit అవసరమైతే exit 1 అవుతుంది (రెండింటినీ జాబితా చేస్తుంది); infrastructure వైఫల్యంపై exit 2. `--json` ఫలితాన్ని JSONగా ప్రింట్ చేస్తుంది. `docker-pulls` step Docker Hubలోని
-  `diegosouzapw/nexusai` మరియు `cheaperinference/nexusai` pull countsను కలిపి, format చేసిన badgeను
+  `kumarsumit68439-code/nexusai` మరియు `kumarsumit68439-code/nexusai` pull countsను కలిపి, format చేసిన badgeను
   `docs/badges/docker-pulls.json`లో రాస్తుంది. `--check`లో ఈ step skip చేయబడుతుంది, మరియు
   Docker Hub అభ్యర్థన విఫలమైనా refresh ఇప్పటికే ఉన్న badge ఫైల్ను అలాగే ఉంచి కొనసాగుతుంది.
 - `docs/reference/derived-facts.json` అనేది చివరి refresh ఉపయోగించిన facts యొక్క snapshot. దీన్ని refresh మాత్రమే రాస్తుంది. README SVG generators దీన్ని చదువుతాయి, మరియు PR-time unit tests committed docs మరియు generated filesను live codeతో కాకుండా — దీనితో పోల్చుతాయి. suiteలోని ఏకైక live comparison `tests/unit/check-docs-counts-sync.test.ts`లోని "release refresh closes the cycle": live factsతో refresh యొక్క rewrite planను memoryలో వర్తింపజేసినప్పుడు అది report చేయని STRICT drift ఏదీ మిగలదు, మరియు మళ్లీ planning చేసినప్పుడు ఏ మార్పూ ఉండదు.
@@ -834,7 +834,7 @@ step `continue-on-error`గా ఉంటుంది, మరియు Release-Gr
 "not measured" అని నివేదిస్తుంది.
 
 Release scope **ప్రతి PRకు కాకుండా, scheduleపై refresh అయ్యే repo stateను చదువుతుంది.**
-`gh api repos/cheaper-inference/NexusAI/code-scanning/default-setup` అనేది
+`gh api repos/kumarsumit68439-code/nexus-ai/code-scanning/default-setup` అనేది
 `state: configured`, `schedule: weekly` అని నివేదిస్తుంది: ఇది ప్రతి pushకు జరిగే analysis
 కాదు, GitHub యొక్క default-setup scan. ఫలితం: alertsను FIX చేసే PR merge అయిన తర్వాత,
 తదుపరి scheduled scan జరిగే వరకు release scope పాత, ఎక్కువ countనే చదువుతూనే ఉంటుంది.

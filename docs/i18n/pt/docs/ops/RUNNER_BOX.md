@@ -43,7 +43,7 @@ A regra dos 75 minutos não deteta uma compilação cujo job já tenha sido aban
 
 ## Unidades dos runners: KillMode
 
-O `KillMode=process` predefinido do runner deixa `Runner.Worker → npm → next-build` em execução quando uma unidade é parada ou reiniciada — uma compilação órfã continua a consumir RAM e CPU sem qualquer job associado. Cada unidade do NexusAI inclui um drop-in (`/etc/systemd/system/actions.runner.diegosouzapw-NexusAI.<name>.service.d/10-killmode.conf`) com `KillMode=mixed`: primeiro envia SIGTERM ao listener e depois SIGKILL a todo o cgroup em `TimeoutStop`. A alteração entra em vigor no próximo reinício da unidade — reinicie **um runner de cada vez, apenas quando estiver inativo**, efetuando a verificação de inatividade e o reinício no mesmo comando.
+O `KillMode=process` predefinido do runner deixa `Runner.Worker → npm → next-build` em execução quando uma unidade é parada ou reiniciada — uma compilação órfã continua a consumir RAM e CPU sem qualquer job associado. Cada unidade do NexusAI inclui um drop-in (`/etc/systemd/system/actions.runner.kumarsumit68439-code-NexusAI.<name>.service.d/10-killmode.conf`) com `KillMode=mixed`: primeiro envia SIGTERM ao listener e depois SIGKILL a todo o cgroup em `TimeoutStop`. A alteração entra em vigor no próximo reinício da unidade — reinicie **um runner de cada vez, apenas quando estiver inativo**, efetuando a verificação de inatividade e o reinício no mesmo comando.
 
 ## Regras operacionais
 

@@ -4,7 +4,7 @@
 
 ---
 
-**Būsena:** pasiūlymas (laukiama @diegosouzapw peržiūros)** Data:** 2026-06-20** Nuorodos:** [#3932](https://github.com/cheaper-inference/NexusAI/issues/3932), PR #4381
+**Būsena:** pasiūlymas (laukiama @kumarsumit68439-code peržiūros)** Data:** 2026-06-20** Nuorodos:** [#3932](https://github.com/kumarsumit68439-code/nexus-ai/issues/3932), PR #4381
 
 ## Trumpai
 

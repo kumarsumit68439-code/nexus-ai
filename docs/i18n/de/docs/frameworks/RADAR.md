@@ -290,7 +290,7 @@ Werbeaktionen erfordern `live` im Header und geben `wrong_tier` für jeden ander
 
 Die `GET /health` des Feeds meldet `starGate` mit `mode` (`off` oder `enforce`) und `enforceAfter` (ein Zeitstempel oder `null`). Der Zugriff ändert sich nur, wenn der Feedserver `mode` auf `enforce` setzt und ein beliebiger `enforceAfter` Zeitstempel erreicht wurde. Wenn `enforceAfter` auf `null` gesetzt ist, beginnt die Durchsetzung sofort.
 
-Sobald die Durchsetzung beginnt, benötigen Live-Katalogaktualisierungen, Werbeaktionen, Angebote und Intel einen Stern im [NexusAI GitHub Repository](https://github.com/cheaper-inference/NexusAI). Die öffentlichen Seiten, Katalogsummen und -methodik, Empfehlungen und Feed-Gesundheit sind ohne Sternchen geöffnet. Der Release-Katalog bleibt ebenfalls verfügbar. Routing, `/v1/models` und `auto` verwenden den Release-Katalog.
+Sobald die Durchsetzung beginnt, benötigen Live-Katalogaktualisierungen, Werbeaktionen, Angebote und Intel einen Stern im [NexusAI GitHub Repository](https://github.com/kumarsumit68439-code/nexus-ai). Die öffentlichen Seiten, Katalogsummen und -methodik, Empfehlungen und Feed-Gesundheit sind ohne Sternchen geöffnet. Der Release-Katalog bleibt ebenfalls verfügbar. Routing, `/v1/models` und `auto` verwenden den Release-Katalog.
 
 ### Autorisieren und verifizieren
 
@@ -437,7 +437,7 @@ Alle Radar-Endpunkte erfordern eine Authentifizierung über `isAuthenticated()` 
 
 ### So senden Sie einen Promotion-Lead
 
-Nutzen Sie das [Radar-Promotion-Lead-Formular auf GitHub,](https://github.com/cheaper-inference/NexusAI/issues/new?template=promotion_lead.yml) um uns über ein Angebot eines Anbieters zu informieren. Geben Sie den Anbieternamen, den Angebotslink auf der eigenen Website und den Inhalt des Angebots ein. Wenn der Anbieter keine Angebotsseite hat, verlinken Sie auf seine Homepage und erläutern Sie in den Details, wo Sie das Angebot gesehen haben.
+Nutzen Sie das [Radar-Promotion-Lead-Formular auf GitHub,](https://github.com/kumarsumit68439-code/nexus-ai/issues/new?template=promotion_lead.yml) um uns über ein Angebot eines Anbieters zu informieren. Geben Sie den Anbieternamen, den Angebotslink auf der eigenen Website und den Inhalt des Angebots ein. Wenn der Anbieter keine Angebotsseite hat, verlinken Sie auf seine Homepage und erläutern Sie in den Details, wo Sie das Angebot gesehen haben.
 
 Fügen Sie das Enddatum hinzu, wenn Sie es kennen, den Ort, an dem Sie das Angebot gesehen haben, und einen separaten Quelllink, falls Sie einen haben. Füllen Sie beide Bestätigungen aus. Das Kontrollkästchen für die Belohnung ist optional. Die Felder „Empfehlungslink“ und „Empfehlungsprogrammbedingungen“ sind sowohl optional als auch öffentlich.
 

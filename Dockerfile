@@ -312,7 +312,7 @@ RUN if [ "$NEXUSAI_INSTALL_FFMPEG" = "1" ]; then \
 LABEL org.opencontainers.image.title="nexusai" \
   org.opencontainers.image.description="Unified AI proxy — route any LLM through one endpoint" \
   org.opencontainers.image.url="https://nexusai.online" \
-  org.opencontainers.image.source="https://github.com/cheaper-inference/NexusAI" \
+  org.opencontainers.image.source="https://github.com/kumarsumit68439-code/nexus-ai" \
   org.opencontainers.image.licenses="MIT"
 
 ENV NODE_ENV=production
@@ -334,7 +334,7 @@ RUN mkdir -p /app/data /run/codex-appserver /home/node/.codex \
   && chown node:node /app /app/data /run/codex-appserver /home/node/.codex
 
 # #13679: default the PUBLISHED image to requiring an API key. A bare
-# `docker run -p 20128:20128 … cheaperinference/nexusai` (README/QUICK-START
+# `docker run -p 20128:20128 … kumarsumit68439-code/nexusai` (README/QUICK-START
 # one-liners) does not pass `--env-file .env`, so without this default the
 # anonymous /v1 LLM proxy would be both keyless AND world-reachable on the
 # published container. This does NOT change the npm/CLI local-dev default

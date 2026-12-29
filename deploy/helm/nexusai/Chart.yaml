@@ -6,9 +6,9 @@ type: application
 version: 0.1.4
 # Default image tag. Overridable with image.tag.
 appVersion: "latest"
-home: https://github.com/cheaper-inference/NexusAI
+home: https://github.com/kumarsumit68439-code/nexus-ai
 sources:
-  - https://github.com/cheaper-inference/NexusAI
+  - https://github.com/kumarsumit68439-code/nexus-ai
 keywords:
   - llm
   - proxy
@@ -17,4 +17,4 @@ keywords:
   - ai-gateway
 maintainers:
   - name: NexusAI contributors
-    url: https://github.com/cheaper-inference/NexusAI
+    url: https://github.com/kumarsumit68439-code/nexus-ai

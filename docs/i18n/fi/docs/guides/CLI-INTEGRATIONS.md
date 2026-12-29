@@ -243,7 +243,7 @@ Molemmat muodot kirjoittavat yhden 5-sukelluksen** todennusprofiili** , ja jokai
 
 API -avain luovutetaan 5dive päälle** stdin** (`--api-key=-`), joten se ei koskaan näy `ps` tulosteessa.
 
-Profiilin osoittaminen NexusAI merkkiin** yhdistelmä** Yksittäisen mallin sijasta laitekannan toimittajan vikasieto tapahtuu: kun ensisijainen päätepiste tyrehtyi [#11578](https://github.com/cheaper-inference/NexusAI/issues/11578) ssä tallennetun ajon puolivälissä, agentti suoritti jäljellä olevat vaiheet varavaiheessa eikä koskaan selvinnyt katkosta.
+Profiilin osoittaminen NexusAI merkkiin** yhdistelmä** Yksittäisen mallin sijasta laitekannan toimittajan vikasieto tapahtuu: kun ensisijainen päätepiste tyrehtyi [#11578](https://github.com/kumarsumit68439-code/nexus-ai/issues/11578) ssä tallennetun ajon puolivälissä, agentti suoritti jäljellä olevat vaiheet varavaiheessa eikä koskaan selvinnyt katkosta.
 
 ---
 

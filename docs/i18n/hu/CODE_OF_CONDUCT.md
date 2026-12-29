@@ -45,8 +45,8 @@ képviselőként való fellépés online vagy személyes eseményen.
 ## Végrehajtás
 
 A sértő, zaklató vagy más módon elfogadhatatlan viselkedés eseteit jelentheti a végrehajtásért felelős közösség vezetőinek úgy, hogy privát biztonsági tájékoztatót nyitnak meg a következő címen:
-<https://github.com/cheaper-inference/NexusAI/security/advisories/new>
-vagy a karbantartó e-mailben a diegosouza.pw@outlook.com címen. A biztonsági szempontból érzékeny eseményekről lásd: [`SECURITY.md`](SECURITY.md). Minden panaszt azonnal és tisztességesen megvizsgálunk és kivizsgálunk.
+<https://github.com/kumarsumit68439-code/nexus-ai/security/advisories/new>
+vagy a karbantartó e-mailben a sumitjilowa34@gmail.com címen. A biztonsági szempontból érzékeny eseményekről lásd: [`SECURITY.md`](SECURITY.md). Minden panaszt azonnal és tisztességesen megvizsgálunk és kivizsgálunk.
 
 Minden közösségi vezető köteles tiszteletben tartani a bejelentő magánéletét és biztonságát.
 

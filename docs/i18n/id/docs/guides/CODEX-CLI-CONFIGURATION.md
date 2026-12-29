@@ -478,7 +478,7 @@ Dua NexusAI default dapat secara diam-diam menyabotase sesi Codex CLI multi-jam.
 | Sesi terus berpindah akun/kontinuitas prompt-cache hilang antar giliran            | Afinitas sesi TTL adalah `0` (dinonaktifkan)                               | `sessionAffinityTtlMs`   |
 | Koneksi terputus di tengah proses penalaran tanpa perintah yang ditujukan ke klien | Pengawas aliran menganggur diaktifkan setelah 10 menit tanpa potongan hulu | `STREAM_IDLE_TIMEOUT_MS` |
 
-Diskusi terkait: [#7126](https://github.com/cheaper-inference/NexusAI/discussions/7126) (tugas panjang terhenti), [#5718](https://github.com/cheaper-inference/NexusAI/discussions/5718) (mengapa afinitas dinonaktifkan secara default). Pelacakan: [#7287](https://github.com/cheaper-inference/NexusAI/issues/7287).
+Diskusi terkait: [#7126](https://github.com/kumarsumit68439-code/nexus-ai/discussions/7126) (tugas panjang terhenti), [#5718](https://github.com/kumarsumit68439-code/nexus-ai/discussions/5718) (mengapa afinitas dinonaktifkan secara default). Pelacakan: [#7287](https://github.com/kumarsumit68439-code/nexus-ai/issues/7287).
 
 ### 1. Afinitas sesi — menyematkan satu percakapan ke satu akun
 

@@ -480,7 +480,7 @@ Ihe ndabara NexusAI abụọ nwere ike mebie nnọkọ Codex CLI ọtụtụ awa
 | Oge na-aga n'ihu na-agbanwe akaụntụ / cache ozugbo na-efunahụ n'etiti ntụgharị | Affinity TTL bụ `0` (nwere nkwarụ)                                             | `sessionAffinityTtlMs`   |
 | Njikọ na-anwụ n'etiti echiche na-enweghị ọsọ ọsọ na-eche ndị ahịa ihu          | Stream nche na-adịghị arụ ọrụ gbapụrụ ka nkeji iri gachara na-enweghị mịrị elu | `STREAM_IDLE_TIMEOUT_MS` |
 
-Mkparịta ụka ndị emetụtara: [#7126](https://github.com/cheaper-inference/NexusAI/discussions/7126) (ọrụ dị ogologo na-agbada), [#5718](https://github.com/cheaper-inference/NexusAI/discussions/5718) ( gịnị kpatara mmekọ na-adịghị mma). Ndepụta: [#7287](https://github.com/cheaper-inference/NexusAI/issues/7287).
+Mkparịta ụka ndị emetụtara: [#7126](https://github.com/kumarsumit68439-code/nexus-ai/discussions/7126) (ọrụ dị ogologo na-agbada), [#5718](https://github.com/kumarsumit68439-code/nexus-ai/discussions/5718) ( gịnị kpatara mmekọ na-adịghị mma). Ndepụta: [#7287](https://github.com/kumarsumit68439-code/nexus-ai/issues/7287).
 
 ### 1. Oge mmekọ — pinye otu mkparịta ụka n'otu akaụntụ
 

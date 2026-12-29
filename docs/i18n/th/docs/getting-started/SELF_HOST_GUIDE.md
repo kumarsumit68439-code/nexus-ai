@@ -10,7 +10,7 @@
 
 ```bash
 mkdir nexusai && cd nexusai
-BASE=https://raw.githubusercontent.com/cheaper-inference/NexusAI/v3.8.56
+BASE=https://raw.githubusercontent.com/kumarsumit68439-code/nexus-ai/v1.0.0
 curl -fsSLO "$BASE/docker-compose.selfhost.yml"
 curl -fsSLO "$BASE/.env.selfhost.example"
 cp .env.selfhost.example .env      # then edit the 2 lines marked "EDIT ME"
@@ -51,7 +51,7 @@ NexusAI จัดส่ง `docker-compose.yml` ที่ซับซ้อน�
 
 ```bash
 mkdir nexusai && cd nexusai
-BASE=https://raw.githubusercontent.com/cheaper-inference/NexusAI/v3.8.56
+BASE=https://raw.githubusercontent.com/kumarsumit68439-code/nexus-ai/v1.0.0
 curl -fsSLO "$BASE/docker-compose.selfhost.yml"
 curl -fsSLO "$BASE/.env.selfhost.example"
 cp .env.selfhost.example .env
@@ -84,7 +84,7 @@ docker logs nexusai | grep BOOTSTRAP
 docker compose -f docker-compose.selfhost.yml up -d
 ```
 
-ดึง `cheaperinference/nexusai:latest` (หลายโค้ง AMD64 + ARM64, ~ 530 MB บีบอัด) และ `redis:8.8.5-alpine` เริ่มต้นทั้งสองอย่าง และรอให้ Redis แข็งแรงดีก่อนที่แอปจะบู๊ต
+ดึง `kumarsumit68439-code/nexusai:latest` (หลายโค้ง AMD64 + ARM64, ~ 530 MB บีบอัด) และ `redis:8.8.5-alpine` เริ่มต้นทั้งสองอย่าง และรอให้ Redis แข็งแรงดีก่อนที่แอปจะบู๊ต
 
 ### ขั้นตอนที่ 3 ยืนยัน — (30 วินาที)
 
@@ -134,7 +134,7 @@ http://127.0.0.1:20128/v1
 
 ## การปรับขนาดภาชนะ
 
-รูปภาพปักหมุด `NEXUSAI_MEMORY_MB=1024` นั่นก็เพียงพอแล้วสำหรับแดชบอร์ดและการแชทแบบไลท์** ตัวแทนการเข้ารหัส** (`POST /v1/responses` จาก Claude Code, Codex, Grok, …) เก็บกราฟบริบทขนาดใหญ่หลายรายการในระหว่างการบีบอัดและสามารถยกเลิก V8 ที่ ~ 12 GiB old-space ภายใต้บริบทยาวสองรายการที่ทับซ้อนกัน ( [#7849](https://github.com/cheaper-inference/NexusAI/issues/7849) )
+รูปภาพปักหมุด `NEXUSAI_MEMORY_MB=1024` นั่นก็เพียงพอแล้วสำหรับแดชบอร์ดและการแชทแบบไลท์** ตัวแทนการเข้ารหัส** (`POST /v1/responses` จาก Claude Code, Codex, Grok, …) เก็บกราฟบริบทขนาดใหญ่หลายรายการในระหว่างการบีบอัดและสามารถยกเลิก V8 ที่ ~ 12 GiB old-space ภายใต้บริบทยาวสองรายการที่ทับซ้อนกัน ( [#7849](https://github.com/kumarsumit68439-code/nexus-ai/issues/7849) )
 
 `.env.selfhost.example` มีค่าเริ่มต้นเป็น `NEXUSAI_MEMORY_MB=2048` — พื้นที่ปลอดภัยสำหรับผู้ใช้คนเดียวที่รันเอเจนต์การเข้ารหัส ยกมันขึ้นมาหากคุณคลี่โมเดลหลาย ๆ แบบขนาน (ฟิวชั่นคอมโบ) หรือกด `FATAL ERROR: Reached heap limit`:
 
@@ -160,7 +160,7 @@ nexusai
 จากแหล่งที่มา (การพัฒนาเท่านั้น — ไม่ใช่เส้นทางการปรับใช้):
 
 ```bash
-git clone https://github.com/cheaper-inference/NexusAI.git
+git clone https://github.com/kumarsumit68439-code/nexus-ai.git
 cd NexusAI
 npm install
 npm run build && npm start

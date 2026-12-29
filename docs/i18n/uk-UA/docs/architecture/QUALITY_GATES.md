@@ -526,7 +526,7 @@ SVG зчитує файли, перелічені в `SVG_DIAGRAM_FILES` (`scrip
   коли будь-який файл мав би змінитися або кероване значення потребує ручного редагування (у списку
   зазначаються обидва випадки); код завершення 2 означає інфраструктурну помилку. `--json` виводить
   результат як JSON. Крок `docker-pulls` підсумовує кількість завантажень
-  `diegosouzapw/nexusai` і `cheaperinference/nexusai` у Docker Hub та записує
+  `kumarsumit68439-code/nexusai` і `kumarsumit68439-code/nexusai` у Docker Hub та записує
   відформатований badge у `docs/badges/docker-pulls.json`. Крок пропускається в `--check`, а
   оновлення продовжується з наявним файлом badge без змін, якщо запит до Docker Hub завершується помилкою.
 - `docs/reference/derived-facts.json` — це знімок фактів, використаних під час останнього оновлення. Лише
@@ -875,7 +875,7 @@ PR. Необов'язковий параметр `validate-release-green.mjs --c
 measured".
 
 Область релізу читає **стан репозиторію, оновлений за розкладом, — а не для кожного PR.**
-`gh api repos/cheaper-inference/NexusAI/code-scanning/default-setup` повідомляє
+`gh api repos/kumarsumit68439-code/nexus-ai/code-scanning/default-setup` повідомляє
 `state: configured`, `schedule: weekly`: це сканування GitHub default-setup, а не аналіз
 для кожного push. Наслідок: після злиття PR, який ВИПРАВЛЯЄ сповіщення, область релізу
 продовжує читати стару, більшу кількість, доки не запуститься наступне планове сканування.

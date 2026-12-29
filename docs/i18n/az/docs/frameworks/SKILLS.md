@@ -133,7 +133,7 @@ Streaming olmayan sorğuda, model inyeksiya edilmiş bacarığı çağırdıqdan
 - **Bayraq deaktivdir (defolt).** NexusAI bacarığı işlədir və [Alət Zənginin Müdaxiləsində](#tool-call-interception) təsvir olunduğu kimi nəticəni cavaba əlavə edir, lakin o, modeli yenidən çağırmır, buna görə də model heç vaxt nəticəni görmür. Chat Completions-da cavab hələ də modelin alət çağırışı (`finish_reason: "tool_calls"`) ilə başa çatır və çıxışı `tool_results`-də daşıyır. Davam etmək üçün müştəri nəticəni özü geri göndərməlidir.
 - **Bayraq.** Söhbət Tamamlamaları (`/v1/chat/completions`) və Anthropic Mesajları (`/v1/messages`) üçün NexusAI bacarıq nəticələrini yenidən modelə göndərir və modelin növbəti cavabını (`src/lib/skills/serverOwnedToolLoop.ts`) qaytarır. 120 saniyəlik büdcə (`LOOP_BUDGET_MS`) daxilində ən çox 3 təqib zəngi (`MAX_FOLLOW_UPS`) edir. Döngü erkən dayanır və cavab model müştərinin elan etdiyi aləti də çağırdıqda, alət çıxışı öz ölçü limitinə çatdıqda və ya təqib sayı və ya vaxt büdcəsi bitdikdə indiyə qədər toplanmış bacarıq nəticələrini daşıyır.
 
-Döngü yalnız bu iki APIs üçün işləyir. Bayraq nə desə (`open-sse/handlers/chatCore/serverOwnedToolLoopGate.ts`) heç vaxt axın sorğuları və ya Cavablar API (`/v1/responses`) üçün işləmir. Onun axın sorğularında icrası [#22478](https://github.com/cheaper-inference/NexusAI/issues/22478) -də izlənilir.
+Döngü yalnız bu iki APIs üçün işləyir. Bayraq nə desə (`open-sse/handlers/chatCore/serverOwnedToolLoopGate.ts`) heç vaxt axın sorğuları və ya Cavablar API (`/v1/responses`) üçün işləmir. Onun axın sorğularında icrası [#22478](https://github.com/kumarsumit68439-code/nexus-ai/issues/22478) -də izlənilir.
 
 ---
 

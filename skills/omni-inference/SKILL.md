@@ -173,7 +173,7 @@ See the full OpenAPI specification at `GET /api/openapi/spec` or `docs/openapi.y
 
 ## Chat completions
 
-Requires `NEXUSAI_URL` and `NEXUSAI_KEY`. See [entry-point SKILL](https://raw.githubusercontent.com/cheaper-inference/NexusAI/main/skills/omni-auth/SKILL.md) for setup.
+Requires `NEXUSAI_URL` and `NEXUSAI_KEY`. See [entry-point SKILL](https://raw.githubusercontent.com/kumarsumit68439-code/nexus-ai/main/skills/omni-auth/SKILL.md) for setup.
 
 ### Endpoints
 
@@ -237,7 +237,7 @@ verbatim. Cached automatically via reasoning cache.
 
 ## Image generation
 
-Requires `NEXUSAI_URL` and `NEXUSAI_KEY`. See [entry-point SKILL](https://raw.githubusercontent.com/cheaper-inference/NexusAI/main/skills/omni-auth/SKILL.md) for setup.
+Requires `NEXUSAI_URL` and `NEXUSAI_KEY`. See [entry-point SKILL](https://raw.githubusercontent.com/kumarsumit68439-code/nexus-ai/main/skills/omni-auth/SKILL.md) for setup.
 
 ### Endpoints
 
@@ -275,7 +275,7 @@ Response: `{ created, data: [{ url? or b64_json, revised_prompt }] }`
 
 ## Text-to-speech
 
-Requires `NEXUSAI_URL` and `NEXUSAI_KEY`. See [entry-point SKILL](https://raw.githubusercontent.com/cheaper-inference/NexusAI/main/skills/omni-auth/SKILL.md) for setup.
+Requires `NEXUSAI_URL` and `NEXUSAI_KEY`. See [entry-point SKILL](https://raw.githubusercontent.com/kumarsumit68439-code/nexus-ai/main/skills/omni-auth/SKILL.md) for setup.
 
 ### Endpoint
 
@@ -313,7 +313,7 @@ Common OpenAI voices: `alloy`, `echo`, `fable`, `onyx`, `nova`, `shimmer`.
 
 ## Speech-to-text
 
-Requires `NEXUSAI_URL` and `NEXUSAI_KEY`. See [entry-point SKILL](https://raw.githubusercontent.com/cheaper-inference/NexusAI/main/skills/omni-auth/SKILL.md) for setup.
+Requires `NEXUSAI_URL` and `NEXUSAI_KEY`. See [entry-point SKILL](https://raw.githubusercontent.com/kumarsumit68439-code/nexus-ai/main/skills/omni-auth/SKILL.md) for setup.
 
 ### Endpoints
 
@@ -350,7 +350,7 @@ Response formats: `json`, `text`, `srt`, `verbose_json`, `vtt`.
 
 ## Embeddings
 
-Requires `NEXUSAI_URL` and `NEXUSAI_KEY`. See [entry-point SKILL](https://raw.githubusercontent.com/cheaper-inference/NexusAI/main/skills/omni-auth/SKILL.md) for setup.
+Requires `NEXUSAI_URL` and `NEXUSAI_KEY`. See [entry-point SKILL](https://raw.githubusercontent.com/kumarsumit68439-code/nexus-ai/main/skills/omni-auth/SKILL.md) for setup.
 
 ### Endpoint
 

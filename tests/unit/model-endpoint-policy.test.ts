@@ -135,7 +135,7 @@ test("chat import filtering keeps ordinary OpenAI models only", () => {
   );
 });
 
-test("filterChatSelectableModels drops image endpoints during sync for cheaperinference", () => {
+test("filterChatSelectableModels drops image endpoints during sync for kumarsumit68439-code", () => {
   // Use NexusAI's native 'supportedEndpoints' array instead of the pseudocode 'type'
   const mockSyncFixture = [
     { id: "standard-chat-model", supportedEndpoints: ["chat"] },
@@ -143,7 +143,7 @@ test("filterChatSelectableModels drops image endpoints during sync for cheaperin
     { id: "nano-banana-1", supportedEndpoints: ["images/generations"] },
   ];
 
-  const result = filterChatSelectableModels("cheaperinference", mockSyncFixture);
+  const result = filterChatSelectableModels("kumarsumit68439-code", mockSyncFixture);
   const resultIds = result.map((m: { id: string }) => m.id);
 
   assert.equal(result.length, 1);

@@ -23,7 +23,7 @@ const { POST } = await import("../../src/app/api/v1/videos/generations/route.ts"
 const NOW = Date.UTC(2026, 5, 15, 12, 0, 0);
 const JOB_MODEL = "wavespeed/alibaba/wan-3.0/text-to-video";
 const COMPATIBLE_MODEL = "custom-video/clip-1";
-const GATEWAY_MODEL = "cheaperinference/seedance-2.5";
+const GATEWAY_MODEL = "kumarsumit68439-code/seedance-2.5";
 const CLIP = "https://cdn.example.com/clip.mp4";
 
 const originalFetch = globalThis.fetch;
@@ -69,9 +69,9 @@ test.before(async () => {
     providerSpecificData: { baseUrl: "https://video.example.com/v1/videos/generations" },
   });
   await createProviderConnection({
-    provider: "cheaperinference",
+    provider: "kumarsumit68439-code",
     authType: "apikey",
-    name: "cheaperinference",
+    name: "kumarsumit68439-code",
     apiKey: "provider-test-key",
     testStatus: "active",
   });
@@ -139,14 +139,14 @@ const CASES: Array<{
     name: "a clip from Cheaper Inference",
     model: GATEWAY_MODEL,
     upstream: gatewayClipReady,
-    attempts: [["cheaperinference", "200"]],
+    attempts: [["kumarsumit68439-code", "200"]],
     answer: 200,
   },
   {
     name: "a refusal from Cheaper Inference",
     model: GATEWAY_MODEL,
     upstream: refusal,
-    attempts: [["cheaperinference", "400"]],
+    attempts: [["kumarsumit68439-code", "400"]],
     answer: 400,
   },
   {

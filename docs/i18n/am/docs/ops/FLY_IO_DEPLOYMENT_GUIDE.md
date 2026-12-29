@@ -89,7 +89,7 @@ flyctl version
 ### 4.1 ኮዱን ይዝጉ እና ማውጫውን ያስገቡ
 
 ```powershell
-git clone https://github.com/cheaper-inference/NexusAI.git
+git clone https://github.com/kumarsumit68439-code/nexus-ai.git
 cd NexusAI
 ```
 
@@ -293,7 +293,7 @@ flyctl secrets set KEY=value -a nexusai
 
 ### 9.1 የሹካዎን `fly.toml` በመጠበቅ ላይ እያለ ወደላይ የሚሄዱ የመረጃ ማከማቻ ዝመናዎችን መከታተል
 
-አሁን ያለው ማከማቻ ሹካ ከሆነ እና ዝማኔዎችን ከላይ ካለው `https://github.com/cheaper-inference/NexusAI` ለማመሳሰል ከፈለጉ ከታች ያለውን የስራ ሂደት ይከተሉ።
+አሁን ያለው ማከማቻ ሹካ ከሆነ እና ዝማኔዎችን ከላይ ካለው `https://github.com/kumarsumit68439-code/nexus-ai` ለማመሳሰል ከፈለጉ ከታች ያለውን የስራ ሂደት ይከተሉ።
 
 መጀመሪያ የርቀት መቆጣጠሪያዎን ያረጋግጡ፡
 
@@ -309,7 +309,7 @@ git remote -v
 `upstream` ካልተዋቀረ ያክሉት፡-
 
 ```powershell
-git remote add upstream https://github.com/cheaper-inference/NexusAI.git
+git remote add upstream https://github.com/kumarsumit68439-code/nexus-ai.git
 ```
 
 በዥረት ዥረት ከማመሳሰልዎ በፊት የቅርብ ጊዜ ስራዎችን እና መለያዎችን ያውጡ፡

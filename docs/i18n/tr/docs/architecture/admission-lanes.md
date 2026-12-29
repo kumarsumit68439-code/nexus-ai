@@ -93,7 +93,7 @@ etkinleştirildiğinde uygulanır.
 
 ## 4. Tek işlemli uzun `/v1/responses` (sağlıklı boşluk payı)
 
-[#10437](https://github.com/cheaper-inference/NexusAI/pull/10437) `tryAcquireHealthyHeadroom` ekledi, böylece yığın `NEXUSAI_CHAT_ADMISSION_HEAP_SHED_RATIO` altında olduğunda ikinci bir yapısal olarak ağır istek kabul edildi. `admitChatRequest` tarafından kullanılan BYTE yolu ( ≥ `NEXUSAI_CHAT_LARGE_BODY_BYTES` gövdeleri, varsayılan 256 KiB, `POST /v1/responses` dahil) şunu kullanır:** Aynı** kaçmak.
+[#10437](https://github.com/kumarsumit68439-code/nexus-ai/pull/10437) `tryAcquireHealthyHeadroom` ekledi, böylece yığın `NEXUSAI_CHAT_ADMISSION_HEAP_SHED_RATIO` altında olduğunda ikinci bir yapısal olarak ağır istek kabul edildi. `admitChatRequest` tarafından kullanılan BYTE yolu ( ≥ `NEXUSAI_CHAT_LARGE_BODY_BYTES` gövdeleri, varsayılan 256 KiB, `POST /v1/responses` dahil) şunu kullanır:** Aynı** kaçmak.
 
 Bu desteklenen** tek süreç** ikiden fazla eşzamanlı uzun SSE `/v1/responses` tarifi: birincil + sağlıklı boşluk payını yalnızca yığının ve süreç genelindeki uçuş bayt bütçesinin (`NEXUSAI_CHAT_MAX_INFLIGHT_BYTES` / #10110) izin verdiği ölçüde artırın. Onlarca uzun SSE istemcisi (40-50), zor bir "maksimum 2" ürün sınırı değil, bellek bütçesi sorunudur. Basınçlı bir yığın yeniden denenebilir `503` ile hala dökülüyor, dolayısıyla #7849 geri dönmüyor.
 

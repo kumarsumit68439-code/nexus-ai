@@ -226,7 +226,7 @@ Selle märgistatud failid on deklareeritud avatud lähtekoodiga sõltuvuste varu
      [System.IO.File]::ReadAllBytes("$PWD\NexusAI.Setup.<version>.exe"))
    [Convert]::ToBase64String($b)
    ```
-   Väljund peab ühtima `latest.yml` → `sha512`. Kui ei, kustutage fail ja laadige see uuesti alla ainult [GitHub väljaannete lehelt](https://github.com/cheaper-inference/NexusAI/releases).
+   Väljund peab ühtima `latest.yml` → `sha512`. Kui ei, kustutage fail ja laadige see uuesti alla ainult [GitHub väljaannete lehelt](https://github.com/kumarsumit68439-code/nexus-ai/releases).
 2. **Taasta + välistamine** — taastab karantiini tagasipööratud üksused ja lisage `%LOCALAPPDATA%\Programs\NexusAI` -le välistamine (Kaspersky → Settings → Threats and Exclusions), seejärel installige uuesti.
 3. **Teatage valepositiivsest tulemusest** — <https://opentip.kaspersky.com/>. Kasutajate esitatud FP -aruanded kiirendavad tõeliselt lubade loendisse lisamist.
 
@@ -410,7 +410,7 @@ vaadake faili [`docs/guides/KIRO_SETUP.md`](./KIRO_SETUP.md).
 2. **Püsiv parandus:** siduge port sõnaselgelt IPv4-ga, kasutades käsus `docker run` väärtust `-p 127.0.0.1:20128:20128`:
    ```bash
    docker run -d --name nexusai --restart unless-stopped --stop-timeout 40 \
-     -p 127.0.0.1:20128:20128 -v nexusai-data:/app/data cheaperinference/nexusai:latest
+     -p 127.0.0.1:20128:20128 -v nexusai-data:/app/data kumarsumit68439-code/nexusai:latest
    ```
    See sunnib kasutama IPv4 sidumist ja väldib ühtlasi puhverserveri avaldamist hosti kõigil võrguliidestel.
 
@@ -811,7 +811,7 @@ Veel sümptomeid:
 
 ## Ikka ummikus?
 
-- **GitHub probleemid** : [github.com/cheaper-inference/NexusAI/issues](https://github.com/cheaper-inference/NexusAI/issues)
+- **GitHub probleemid** : [github.com/kumarsumit68439-code/nexus-ai/issues](https://github.com/kumarsumit68439-code/nexus-ai/issues)
 - **Arhitektuur** : Sisemiste üksikasjade kohta vaadake [`docs/architecture/ARCHITECTURE.md`](../architecture/ARCHITECTURE.md)
 - **API viide** : vaadake [`docs/reference/API_REFERENCE.md`](../reference/API_REFERENCE.md) kõigi lõpp-punktide kohta
 - **Tervise armatuurlaud** : Kontrollige** Armatuurlaud → Health** reaalajas süsteemi oleku jaoks

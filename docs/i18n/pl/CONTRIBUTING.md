@@ -27,7 +27,7 @@ i kroków uzgadniania.
 ### Sklonuj i zainstaluj
 
 ```bash
-git clone https://github.com/cheaper-inference/NexusAI.git
+git clone https://github.com/kumarsumit68439-code/nexus-ai.git
 cd NexusAI
 npm ci --ignore-scripts
 npm run setup:dev
@@ -413,7 +413,7 @@ Napisz testy jednostkowe w `tests/unit/`, obejmujące co najmniej:
 
 6. Otwórz PR i dodaj `Closes #<issue>` do jego opisu.
 
-[Zgłoś zmianę w planie bezpłatnym](https://github.com/cheaper-inference/NexusAI/issues/new?template=free_tier_change.yml). Gdy włączone jest zapisywanie problemów, codzienny detektor otwiera problemy `catalog-drift`, które każdy może odebrać.
+[Zgłoś zmianę w planie bezpłatnym](https://github.com/kumarsumit68439-code/nexus-ai/issues/new?template=free_tier_change.yml). Gdy włączone jest zapisywanie problemów, codzienny detektor otwiera problemy `catalog-drift`, które każdy może odebrać.
 
 ---
 
@@ -452,4 +452,4 @@ Następnie użyj umiejętności `/deploy-vps-*-cc`, które synchronizują katalo
 - **API Odniesienie** : Patrz [`docs/reference/API_REFERENCE.md`](docs/reference/API_REFERENCE.md)
 - **Dokumenty bezpieczeństwa** : [`docs/security/CLI_TOKEN.md`](docs/security/CLI_TOKEN.md), [`docs/security/ROUTE_GUARD_TIERS.md`](docs/security/ROUTE_GUARD_TIERS.md), [`docs/security/ERROR_SANITIZATION.md`](docs/security/ERROR_SANITIZATION.md), [`docs/security/PUBLIC_CREDS.md`](docs/security/PUBLIC_CREDS.md)
 - **Dokumenty operacyjne** : [`docs/ops/SQLITE_RUNTIME.md`](docs/ops/SQLITE_RUNTIME.md)
-- **Kwestie** : [github.com/cheaper-inference/NexusAI/issues](https://github.com/cheaper-inference/NexusAI/issues)
+- **Kwestie** : [github.com/kumarsumit68439-code/nexus-ai/issues](https://github.com/kumarsumit68439-code/nexus-ai/issues)

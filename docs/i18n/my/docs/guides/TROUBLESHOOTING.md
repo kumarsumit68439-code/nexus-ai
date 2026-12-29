@@ -219,7 +219,7 @@ Avast နှင့် AVG HTTP-request-looking links များစွာပါ
      [System.IO.File]::ReadAllBytes("$PWD\NexusAI.Setup.<version>.exe"))
    [Convert]::ToBase64String($b)
    ```
-   အထွက်သည် `latest.yml` → `sha512` နှင့် ကိုက်ညီရမည်။ မဟုတ်ပါက ဖိုင်ကိုဖျက်ပြီး [GitHub ထုတ်ဝေမှုများ စာမျက်နှာမှ](https://github.com/cheaper-inference/NexusAI/releases) သာလျှင် ပြန်လည်ဒေါင်းလုဒ်လုပ်ပါ။
+   အထွက်သည် `latest.yml` → `sha512` နှင့် ကိုက်ညီရမည်။ မဟုတ်ပါက ဖိုင်ကိုဖျက်ပြီး [GitHub ထုတ်ဝေမှုများ စာမျက်နှာမှ](https://github.com/kumarsumit68439-code/nexus-ai/releases) သာလျှင် ပြန်လည်ဒေါင်းလုဒ်လုပ်ပါ။
 2. **+ exclude ကို ပြန်လည်ရယူပါ။** — ကျောပိုးထားသော အရာများကို သီးသန့်ခွဲထားခြင်းမှ ပြန်လည်ရယူပြီး `%LOCALAPPDATA%\Programs\NexusAI` (Kaspersky → ဆက်တင်များ → ခြိမ်းခြောက်မှုများနှင့် ဖယ်ထုတ်မှုများ) အတွက် ချန်လှပ်မှုတစ်ခုကို ထည့်ပြီးနောက် ပြန်လည်ထည့်သွင်းပါ။
 3. **အတုအယောင်ကို အပြုသဘော တိုင်ကြားပါ။** — <https://opentip.kaspersky.com/> အသုံးပြုသူမှ တင်ပြထားသော FP အစီရင်ခံစာများသည် ခွင့်ပြုစာရင်းကို အမှန်တကယ် မြန်ဆန်စေသည်။
 
@@ -403,7 +403,7 @@ Kiro အကောင့်နှစ်ခုကို ဘေးချင်း�
 2. **အမြဲတမ်းဖြေရှင်းနည်း:** သင့် `docker run` command တွင် `-p 127.0.0.1:20128:20128` ကို အသုံးပြု၍ IPv4 သို့ တိတိကျကျ bind လုပ်ပါ:
    ```bash
    docker run -d --name nexusai --restart unless-stopped --stop-timeout 40 \
-     -p 127.0.0.1:20128:20128 -v nexusai-data:/app/data cheaperinference/nexusai:latest
+     -p 127.0.0.1:20128:20128 -v nexusai-data:/app/data kumarsumit68439-code/nexusai:latest
    ```
    ဤနည်းသည် IPv4 bind ကို အတင်းအကျပ် အသုံးပြုစေပြီး host interface အားလုံးပေါ်တွင် proxy ကို ဖော်ထုတ်ခြင်းမှလည်း ရှောင်ရှားပေးသည်။
 
@@ -804,7 +804,7 @@ nexusai serve --ready-timeout 180000
 
 ## ပိတ်နေသေးလား။
 
-- **GitHub ပြဿနာများ** : [github.com/cheaper-inference/NexusAI/issues](https://github.com/cheaper-inference/NexusAI/issues)
+- **GitHub ပြဿနာများ** : [github.com/kumarsumit68439-code/nexus-ai/issues](https://github.com/kumarsumit68439-code/nexus-ai/issues)
 - **ဗိသုကာပညာ** အတွင်းပိုင်းအသေးစိတ်အတွက် [`docs/architecture/ARCHITECTURE.md`](../architecture/ARCHITECTURE.md) ကြည့်ပါ။
 - **API အကား** အဆုံးမှတ်အားလုံးအတွက် [`docs/reference/API_REFERENCE.md`](../reference/API_REFERENCE.md) ကြည့်ပါ။
 - **ကျန်းမာရေးဒိုင်ခွက်** : စစ်ဆေးပါ။** ဒက်ရှ်ဘုတ် → ကျန်းမာရေး** အချိန်နှင့်တစ်ပြေးညီ စနစ်အခြေအနေအတွက်

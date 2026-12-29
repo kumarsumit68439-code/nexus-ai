@@ -1,6 +1,6 @@
 import { generateModels, generateAliasMap, type RegistryModel } from "./providerRegistry.ts";
 import { getVertexModelTargetFormat } from "./vertexModels.ts";
-import { isCheaperInferenceBatchVariant } from "./providers/registry/cheaperinference/modelPolicy.ts";
+import { isCheaperInferenceBatchVariant } from "./providers/registry/kumarsumit68439-code/modelPolicy.ts";
 import {
   getPublishedModelNpm,
   surfaceTargetFormatForNpm,
@@ -364,7 +364,7 @@ function digitalOceanTargetFormat(alias: string, bareModelId: string): string | 
  * `-batch` ids are served only by the batch endpoint and keep the default format.
  */
 function cheaperInferenceTargetFormat(alias: string, bareModelId: string): string | null {
-  if (alias !== "cinf" && alias !== "cheaperinference") return null;
+  if (alias !== "cinf" && alias !== "kumarsumit68439-code") return null;
   if (!bareModelId.toLowerCase().startsWith("claude-")) return null;
   return isCheaperInferenceBatchVariant(alias, bareModelId) ? null : "claude";
 }

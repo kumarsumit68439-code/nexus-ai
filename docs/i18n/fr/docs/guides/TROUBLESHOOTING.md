@@ -226,7 +226,7 @@ Les fichiers qu'il signale sont des éléments de stock de dépendances open sou
      [System.IO.File]::ReadAllBytes("$PWD\NexusAI.Setup.<version>.exe"))
    [Convert]::ToBase64String($b)
    ```
-   La sortie doit correspondre `latest.yml` → `sha512`. Si ce n'est pas le cas, supprimez le fichier et retéléchargez-le uniquement à partir de la [page des versions GitHub](https://github.com/cheaper-inference/NexusAI/releases).
+   La sortie doit correspondre `latest.yml` → `sha512`. Si ce n'est pas le cas, supprimez le fichier et retéléchargez-le uniquement à partir de la [page des versions GitHub](https://github.com/kumarsumit68439-code/nexus-ai/releases).
 2. **Restaurer l'exclusion de +** — restaure les éléments restaurés de la quarantaine et ajoute une exclusion pour `%LOCALAPPDATA%\Programs\NexusAI` (Paramètres Kaspersky → → Menaces et exclusions), puis réinstallez.
 3. **Signaler le faux positif** — <https://opentip.kaspersky.com/>. Les rapports FP soumis par les utilisateurs accélèrent véritablement la mise sur liste verte.
 
@@ -410,7 +410,7 @@ consultez [`docs/guides/KIRO_SETUP.md`](./KIRO_SETUP.md).
 2. **Correction permanente :** Forcez explicitement la liaison à IPv4 en utilisant `-p 127.0.0.1:20128:20128` dans votre commande `docker run` :
    ```bash
    docker run -d --name nexusai --restart unless-stopped --stop-timeout 40 \
-     -p 127.0.0.1:20128:20128 -v nexusai-data:/app/data cheaperinference/nexusai:latest
+     -p 127.0.0.1:20128:20128 -v nexusai-data:/app/data kumarsumit68439-code/nexusai:latest
    ```
    Cela force la liaison IPv4 et évite également d'exposer le proxy sur toutes les interfaces de l'hôte.
 
@@ -817,7 +817,7 @@ Plus de symptômes :
 
 ## Toujours bloqué ?
 
-- **Problèmes GitHub** : [github.com/cheaper-inference/NexusAI/issues](https://github.com/cheaper-inference/NexusAI/issues)
+- **Problèmes GitHub** : [github.com/kumarsumit68439-code/nexus-ai/issues](https://github.com/kumarsumit68439-code/nexus-ai/issues)
 - **Architecture** : Voir [`docs/architecture/ARCHITECTURE.md`](../architecture/ARCHITECTURE.md) pour les détails internes
 - **Référence API** : Voir [`docs/reference/API_REFERENCE.md`](../reference/API_REFERENCE.md) pour tous les points de terminaison
 - **Tableau de bord de santé** : Vérifier** Tableau de bord → Santé** pour l'état du système en temps réel

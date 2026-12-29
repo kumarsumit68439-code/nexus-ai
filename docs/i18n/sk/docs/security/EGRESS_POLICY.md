@@ -55,7 +55,7 @@ export function parseProxyFamily(value: unknown): ProxyFamily {
 
 ## Prečo existuje
 
-Zavedené v PR [#3777](https://github.com/cheaper-inference/NexusAI/pull/3777). Motivačné problémy:
+Zavedené v PR [#3777](https://github.com/kumarsumit68439-code/nexus-ai/pull/3777). Motivačné problémy:
 
 | Problém                                           | Čo upravuje smernica                                                                                                                                                                                                                                                                                                                            |
 | ------------------------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |

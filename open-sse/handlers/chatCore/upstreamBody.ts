@@ -452,7 +452,7 @@ function applyClaudeEffortThinking(body: Body, effortBody: Body, model: string):
     model,
     Number(body.max_tokens) || 0,
     thinking,
-    "cheaperinference"
+    "kumarsumit68439-code"
   );
   if (!fitted.thinking) return;
   body.thinking = fitted.thinking;
@@ -467,7 +467,7 @@ function canApplyCheaperInferenceVariantThinking(
 ): boolean {
   // Translation can consume explicit choices such as reasoning_effort: "none".
   return (
-    provider === "cheaperinference" &&
+    provider === "kumarsumit68439-code" &&
     targetFormat === FORMATS.CLAUDE &&
     !hasClaudeOutputEffort(translatedBody) &&
     !(rawBody && (hasExplicitReasoningField(rawBody) || hasClaudeOutputEffort(rawBody))) &&

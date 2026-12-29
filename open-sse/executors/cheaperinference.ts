@@ -10,7 +10,7 @@ import { stripClaudeSystemBillingLine } from "../utils/claudeBillingLine.ts";
 import { applyClientAnthropicBeta } from "../config/anthropicHeaders.ts";
 
 /**
- * CheaperInferenceExecutor — api.cheaperinference.com.
+ * CheaperInferenceExecutor — api.kumarsumit68439-code.com.
  *
  * The gateway exposes OpenAI-compatible Chat and Responses alongside native
  * Anthropic Messages. The OpenAI surfaces were measured against the live API on
@@ -30,14 +30,14 @@ import { applyClientAnthropicBeta } from "../config/anthropicHeaders.ts";
  *     Same pattern as executors/xai.ts (9router#2439).
  */
 export class CheaperInferenceExecutor extends BaseExecutor {
-  constructor(provider = "cheaperinference") {
+  constructor(provider = "kumarsumit68439-code") {
     super(provider, PROVIDERS[provider]);
   }
 
   /**
    * @executorRecovery native
    * @executorRecoveryReason Reject incompatible media before dispatch; every accepted payload delegates to the base recovery loop unchanged.
-   * @executorRecoveryTest tests/unit/cheaperinference-executor.test.ts
+   * @executorRecoveryTest tests/unit/kumarsumit68439-code-executor.test.ts
    */
   async execute(input: ExecuteInput) {
     const body = (input.body || {}) as Record<string, unknown>;
@@ -76,7 +76,7 @@ export class CheaperInferenceExecutor extends BaseExecutor {
 
   /**
    * PROVIDER_MODELS is keyed by provider ALIAS ("cinf"), while PROVIDERS is keyed by
-   * provider ID ("cheaperinference") — so `this.provider` cannot be passed straight
+   * provider ID ("kumarsumit68439-code") — so `this.provider` cannot be passed straight
    * through the way executors/xai.ts does (there the alias equals the id, which hides
    * the distinction). Resolve the alias first or every lookup silently returns null
    * and every Responses request 400s upstream.

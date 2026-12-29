@@ -63,10 +63,10 @@ test("resolveDocHref: rewrites links escaping docs/ to GitHub repo blob URLs", (
 test("resolveDocHref: leaves external URLs and pure anchor links untouched", () => {
   assert.equal(
     resolveDocHref(
-      "https://github.com/cheaper-inference/NexusAI",
+      "https://github.com/kumarsumit68439-code/nexus-ai",
       "architecture/ARCHITECTURE.md"
     ),
-    "https://github.com/cheaper-inference/NexusAI"
+    "https://github.com/kumarsumit68439-code/nexus-ai"
   );
   assert.equal(
     resolveDocHref("http://localhost:20128/v1", "architecture/ARCHITECTURE.md"),

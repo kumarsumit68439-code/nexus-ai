@@ -1,1 +1,1 @@
-- **fix(guardrails):** when a text-only model gets an image or a video, a description made through NexusAI runs with the API key of the request and counts as usage of that key ([#24238](https://github.com/cheaper-inference/NexusAI/pull/24238))
+- **fix(guardrails):** when a text-only model gets an image or a video, a description made through NexusAI runs with the API key of the request and counts as usage of that key ([#24238](https://github.com/kumarsumit68439-code/nexus-ai/pull/24238))

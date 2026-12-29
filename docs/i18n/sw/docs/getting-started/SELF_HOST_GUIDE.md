@@ -10,7 +10,7 @@
 
 ```bash
 mkdir nexusai && cd nexusai
-BASE=https://raw.githubusercontent.com/cheaper-inference/NexusAI/v3.8.56
+BASE=https://raw.githubusercontent.com/kumarsumit68439-code/nexus-ai/v1.0.0
 curl -fsSLO "$BASE/docker-compose.selfhost.yml"
 curl -fsSLO "$BASE/.env.selfhost.example"
 cp .env.selfhost.example .env      # then edit the 2 lines marked "EDIT ME"
@@ -51,7 +51,7 @@ Pakua faili mbili za mwenyeji binafsi kwenye saraka tupu, iliyobandikwa kwenye l
 
 ```bash
 mkdir nexusai && cd nexusai
-BASE=https://raw.githubusercontent.com/cheaper-inference/NexusAI/v3.8.56
+BASE=https://raw.githubusercontent.com/kumarsumit68439-code/nexus-ai/v1.0.0
 curl -fsSLO "$BASE/docker-compose.selfhost.yml"
 curl -fsSLO "$BASE/.env.selfhost.example"
 cp .env.selfhost.example .env
@@ -84,7 +84,7 @@ Vigezo vingine (`DASHBOARD_PORT`, `API_PORT`, `LIVE_WS_PORT`, `NEXUSAI_MEMORY_MB
 docker compose -f docker-compose.selfhost.yml up -d
 ```
 
-Huvuta `cheaperinference/nexusai:latest` (zao nyingi AMD64 + ARM64, ~ 530 MB imebanwa) na `redis:8.8.5-alpine`, huanza zote mbili, na kusubiri Redis kuwa na afya kabla ya programu kuwasha.
+Huvuta `kumarsumit68439-code/nexusai:latest` (zao nyingi AMD64 + ARM64, ~ 530 MB imebanwa) na `redis:8.8.5-alpine`, huanza zote mbili, na kusubiri Redis kuwa na afya kabla ya programu kuwasha.
 
 ### Hatua ya 3 — Thibitisha (sek. 30)
 
@@ -134,7 +134,7 @@ Kwa chaguo la mtoa huduma, angalia [Mwongozo wa Viwango Bila malipo](./FREE-TIER
 
 ## Ukubwa wa chombo
 
-Picha inabandikwa `NEXUSAI_MEMORY_MB=1024`. Hiyo inatosha kwa dashibodi na gumzo nyepesi.** Wakala wa kuweka misimbo** (`POST /v1/responses` kutoka Claude Code, Codex, Grok, …) huhifadhi grafu nyingi kubwa za muktadha wakati wa kubana na inaweza kutoa V8 kwa ~ 12 GiB ya nafasi ya zamani chini ya miktadha miwili mirefu inayopishana ( [#7849](https://github.com/cheaper-inference/NexusAI/issues/7849) ).
+Picha inabandikwa `NEXUSAI_MEMORY_MB=1024`. Hiyo inatosha kwa dashibodi na gumzo nyepesi.** Wakala wa kuweka misimbo** (`POST /v1/responses` kutoka Claude Code, Codex, Grok, …) huhifadhi grafu nyingi kubwa za muktadha wakati wa kubana na inaweza kutoa V8 kwa ~ 12 GiB ya nafasi ya zamani chini ya miktadha miwili mirefu inayopishana ( [#7849](https://github.com/kumarsumit68439-code/nexus-ai/issues/7849) ).
 
 `.env.selfhost.example` hubadilika kuwa `NEXUSAI_MEMORY_MB=2048` — sakafu salama kwa mtumiaji mmoja anayeendesha mawakala wa usimbaji. Inua ikiwa unapenda mifano mingi sambamba (michanganyiko ya mchanganyiko) au gonga `FATAL ERROR: Reached heap limit`:
 
@@ -160,7 +160,7 @@ Hii inaendesha seva inayojitegemea Next.js moja kwa moja kwenye mwenyeji wako, k
 Kutoka kwa chanzo (maendeleo tu — sio njia ya kupeleka):
 
 ```bash
-git clone https://github.com/cheaper-inference/NexusAI.git
+git clone https://github.com/kumarsumit68439-code/nexus-ai.git
 cd NexusAI
 npm install
 npm run build && npm start

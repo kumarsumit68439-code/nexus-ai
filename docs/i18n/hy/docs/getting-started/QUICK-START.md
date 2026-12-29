@@ -21,15 +21,15 @@ npm install -g nexusai
 ### Տարբերակ Բ՝ Docker
 
 ```bash
-docker run -d --name nexusai -p 20128:20128 cheaperinference/nexusai:latest
+docker run -d --name nexusai -p 20128:20128 kumarsumit68439-code/nexusai:latest
 ```
 
-`:latest` ամենաբարձրն է** հրապարակված** կայուն SemVer. Դա անում է** ոչ** հետեւել git `main`. Pin `cheaperinference/nexusai:X.Y.Z` համար GitOps. Տես [պատկերների պիտակներ / թողարկման ալիքներ](../guides/DOCKER_GUIDE.md#release-channels) :
+`:latest` ամենաբարձրն է** հրապարակված** կայուն SemVer. Դա անում է** ոչ** հետեւել git `main`. Pin `kumarsumit68439-code/nexusai:X.Y.Z` համար GitOps. Տես [պատկերների պիտակներ / թողարկման ալիքներ](../guides/DOCKER_GUIDE.md#release-channels) :
 
 ### Տարբերակ C. Աղբյուրից
 
 ```bash
-git clone https://github.com/cheaper-inference/NexusAI.git
+git clone https://github.com/kumarsumit68439-code/nexus-ai.git
 cd NexusAI
 npm install
 npm run dev
@@ -164,4 +164,4 @@ NexusAI-ն ավտոմատ կերպով բաց է թողնում չաշխատող
 
 - **[Անսարքությունների վերացում](../guides/TROUBLESHOOTING.md)** — Ընդհանուր խնդիրներ և ուղղումներ
 - **[Discord](https://discord.gg/U47eFqAXCn)** — Համայնքի աջակցություն
-- **[GitHub հարցեր](https://github.com/cheaper-inference/NexusAI/issues)** — Զեկուցել սխալների մասին
+- **[GitHub հարցեր](https://github.com/kumarsumit68439-code/nexus-ai/issues)** — Զեկուցել սխալների մասին

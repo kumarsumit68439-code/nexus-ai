@@ -22,7 +22,7 @@ Bộ quy tắc "Yêu cầu cổng xanh khi phát hành đang hoạt động" yê
 2. Mở một yêu cầu kéo cho nhánh tàu. Xác thực PR đó bằng CI đầy đủ của chính nó trên mẹo cơ sở hiện tại. Kiểm tra lại đầu đế và các đầu thành viên đã được phê duyệt trước khi hạ cánh. Làm mới tàu và CI của nó khi ứng viên được xác thực thay đổi.
 3. Hạ cánh tàu PR bằng cam kết hợp nhất trong chế độ xếp hàng hiện hành. Trong chế độ trực tiếp, phương thức hạ cánh `merge-ff` của hàng đợi sẽ duy trì các cam kết hợp nhất. Những người đứng đầu thành viên ban đầu có thể truy cập được từ nhánh phát hành. GitHub đánh dấu thành viên PRs là đã hợp nhất và các cam kết giữ lại tác giả của chúng.
 
-Một ví dụ công khai là [PR #21071](https://github.com/cheaper-inference/NexusAI/pull/21071). Nó kết hợp 18 thành viên PRs và đạt được cam kết hợp nhất vào ngày 24-11-2026.
+Một ví dụ công khai là [PR #21071](https://github.com/kumarsumit68439-code/nexus-ai/pull/21071). Nó kết hợp 18 thành viên PRs và đạt được cam kết hợp nhất vào ngày 24-11-2026.
 
 Quá trình đồng bộ hóa ngược từ `main` sang nhánh phát hành tiếp theo cũng được thực hiện thông qua cam kết hợp nhất. Cần phải bảo tồn tổ tiên `main` cho các lần đồng bộ hóa sau này. Xem [Cách ly Worktree](WORKTREE_ISOLATION.md#sync-back-landings-are-merge-commits-never-squash).
 

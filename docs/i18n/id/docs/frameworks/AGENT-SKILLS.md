@@ -17,7 +17,7 @@ Katalog berisi** 45 Keterampilan Agen** (23 REST API + 21 CLI + 1 alur kerja kon
 - A** ID kanonik** (`omni-auth`, `cli-serve`, dll.)
 - A**SKILL.md** file dalam `skills/{id}/SKILL.md` dengan YAML frontmatter (`name`, `description`) + rich markdown body
 - **titik akhir REST** (keterampilan API ) atau** subperintah CLI** (keterampilan CLI ) berasal dari spesifikasi OpenAPI dan registri CLI
-- A**GitHub mentah URL** untuk pengambilan langsung: `https://raw.githubusercontent.com/cheaper-inference/NexusAI/refs/heads/main/skills/{id}/SKILL.md`
+- A**GitHub mentah URL** untuk pengambilan langsung: `https://raw.githubusercontent.com/kumarsumit68439-code/nexus-ai/refs/heads/main/skills/{id}/SKILL.md`
 
 ---
 
@@ -243,7 +243,7 @@ table = resp.json()["result"]["artifacts"][0]["content"]
 ### 4. Pengambilan mentah GitHub langsung (tidak diperlukan server)
 
 ```bash
-BASE="https://raw.githubusercontent.com/cheaper-inference/NexusAI/refs/heads/main/skills"
+BASE="https://raw.githubusercontent.com/kumarsumit68439-code/nexus-ai/refs/heads/main/skills"
 curl "${BASE}/omni-providers/SKILL.md"
 ```
 

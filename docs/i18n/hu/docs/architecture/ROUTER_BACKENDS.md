@@ -4,7 +4,7 @@
 
 ---
 
-> **Állapot:** Elfogadva ·** Kontextus:** [#5670](https://github.com/cheaper-inference/NexusAI/issues/5670), [#5603](https://github.com/cheaper-inference/NexusAI/issues/5603) ·** Szerződés:** `domain/routing/routerBackends.ts` (a beírt registry — kód a [#5868](https://github.com/cheaper-inference/NexusAI/pull/5868) -vel érkezik)
+> **Állapot:** Elfogadva ·** Kontextus:** [#5670](https://github.com/kumarsumit68439-code/nexus-ai/issues/5670), [#5603](https://github.com/kumarsumit68439-code/nexus-ai/issues/5603) ·** Szerződés:** `domain/routing/routerBackends.ts` (a beírt registry — kód a [#5868](https://github.com/kumarsumit68439-code/nexus-ai/pull/5868) -vel érkezik)
 
 Ez ADR rögzíti, hogy `ts` (natív), `bifrost`, `cliproxy`, `9router` és VibeProxy-kompatibilis motorok hogyan kapcsolódnak egymáshoz, így a közreműködők nem kevernek össze két, építészetileg eltérő dolgot. A router-backend-registry által bevezetett gépelt beállításjegyzéket dokumentálja, mint az egyetlen igazságforrást a modellhez.
 
@@ -25,7 +25,7 @@ Az elkerülendő hiba: a „beágyazott szolgáltatást” és az „útválaszt
 
 ## A rendszerleíró — az igazság egyetlen forrása
 
-A `domain/routing/routerBackends.ts` szerződés (a kód [#5868](https://github.com/cheaper-inference/NexusAI/pull/5868) vel érkezik) minden motort egyszer deklarál, annak életciklusával, képességeivel, szolgáltatásazonosítójával, alapértelmezett portjával, állapotkonfigurációjával és telemetriai támogatásával. A fogyasztók a motorokat `getRouterBackend(id)`, `listRouterBackends()` és `listRouterBackendsByCapability(cap)` segítségével keresik fel az egyes oldalkocsik speciális burkolata helyett.
+A `domain/routing/routerBackends.ts` szerződés (a kód [#5868](https://github.com/kumarsumit68439-code/nexus-ai/pull/5868) vel érkezik) minden motort egyszer deklarál, annak életciklusával, képességeivel, szolgáltatásazonosítójával, alapértelmezett portjával, állapotkonfigurációjával és telemetriai támogatásával. A fogyasztók a motorokat `getRouterBackend(id)`, `listRouterBackends()` és `listRouterBackendsByCapability(cap)` segítségével keresik fel az egyes oldalkocsik speciális burkolata helyett.
 
 | Háttérrendszer | Életciklus   | Szolgáltatás (A tengely) | Relé háttér (B tengely)  | Egészség      | Alapértelmezett port |
 | -------------- | ------------ | ------------------------ | ------------------------ | ------------- | -------------------- |
@@ -35,7 +35,7 @@ A `domain/routing/routerBackends.ts` szerződés (a kód [#5868](https://github.
 | `9router`      | `supervised` | `9router`                | — (szolgáltató)          | `/api/health` | 20130                |
 | `vibeproxy`    | `external`   | —                        | — (szolgáltatói adapter) | `/v1/models`  | —                    |
 
-¹ A Bifrost előléptetése `supervised` beágyazott szolgáltatásgá (installable/startable `/api/services/bifrost/` ből) [#5817](https://github.com/cheaper-inference/NexusAI/pull/5817) ben van nyomon követve; amíg össze nem olvad, a Bifrost `external` -only (csak `BIFROST_BASE_URL` keresztül érhető el).
+¹ A Bifrost előléptetése `supervised` beágyazott szolgáltatásgá (installable/startable `/api/services/bifrost/` ből) [#5817](https://github.com/kumarsumit68439-code/nexus-ai/pull/5817) ben van nyomon követve; amíg össze nem olvad, a Bifrost `external` -only (csak `BIFROST_BASE_URL` keresztül érhető el).
 
 `capabilities` (`chat`, `responses`, `streaming`, `tools`, `vision`, `oauth-backed`, `dashboard-embed`, `model-sync`, `native-hot-path`) hagyja, hogy a hívók az azonosítónkénti ágak kemény kódolása helyett az alapján szűrjenek, hogy mire képes egy motor.
 
@@ -76,7 +76,7 @@ Csak a `/api/v1/relay/chat/completions` közvetítő proxy elérési útja vála
   - `ts` / post-fallback: a natív `open-sse` translator/executor folyamat.
 - **Lehűtés:** per-`baseUrl` hibahűtés `bifrostCooldown.ts`.
 
-A kiválasztás az** ma mindent vagy semmit a relé szintjén** — nincs szolgáltatónkénti vagy kérésenkénti motorcsere a `release/v3.8.43`. A kérésenkénti kaput hozzáadja az oldalkocsi-manifest munka ( [#5869](https://github.com/cheaper-inference/NexusAI/pull/5869) manifest + [#5870](https://github.com/cheaper-inference/NexusAI/pull/5870) `shouldTryBifrostForRequest`), amely lehetővé teszi, hogy `auto` csak a manifest-jogosult szolgáltatókat irányítsa a Bifroston keresztül.
+A kiválasztás az** ma mindent vagy semmit a relé szintjén** — nincs szolgáltatónkénti vagy kérésenkénti motorcsere a `release/v3.8.43`. A kérésenkénti kaput hozzáadja az oldalkocsi-manifest munka ( [#5869](https://github.com/kumarsumit68439-code/nexus-ai/pull/5869) manifest + [#5870](https://github.com/kumarsumit68439-code/nexus-ai/pull/5870) `shouldTryBifrostForRequest`), amely lehetővé teszi, hogy `auto` csak a manifest-jogosult szolgáltatókat irányítsa a Bifroston keresztül.
 
 ## Integráció az irányítópulttal
 

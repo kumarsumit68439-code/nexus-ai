@@ -106,7 +106,7 @@ test("GLM's Anthropic transport sends no thinking field for a reasoning_effort o
 });
 
 test("the translator sends no thinking field for the opt-out of a routed provider outside the list", () => {
-  for (const provider of ["glm", "agentrouter", "cheaperinference"]) {
+  for (const provider of ["glm", "agentrouter", "kumarsumit68439-code"]) {
     const withoutEffort = translated(provider, {});
     for (const effort of ["none", "off"]) {
       const sent = translated(provider, { reasoning_effort: effort });

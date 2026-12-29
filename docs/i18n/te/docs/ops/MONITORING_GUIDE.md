@@ -215,7 +215,7 @@ livenessProbe:
 
 **చేయవద్దు** పాయింట్ kubelet** సజీవత్వం** `/api/monitoring/health` వద్ద. ఆ మార్గం నిజమైన DB/monitoring పని చేస్తుంది మరియు లోడ్ కింద తప్పు-పాజిటివ్ అవుతుంది.
 
-సంబంధిత: [#10052](https://github.com/cheaper-inference/NexusAI/issues/10052) (ఈవెంట్ లూప్ బిజీగా ఉన్నప్పుడు ప్రోబ్స్), [#9685](https://github.com/cheaper-inference/NexusAI/issues/9685) / [#10055](https://github.com/cheaper-inference/NexusAI/pull/10055) (కేటలాగ్ ప్రైసింగ్ హాగ్), [#10117](https://github.com/cheaper-inference/NexusAI/issues/10117) (కంప్రెషన్ టోకెన్-కౌంట్ హాగ్).
+సంబంధిత: [#10052](https://github.com/kumarsumit68439-code/nexus-ai/issues/10052) (ఈవెంట్ లూప్ బిజీగా ఉన్నప్పుడు ప్రోబ్స్), [#9685](https://github.com/kumarsumit68439-code/nexus-ai/issues/9685) / [#10055](https://github.com/kumarsumit68439-code/nexus-ai/pull/10055) (కేటలాగ్ ప్రైసింగ్ హాగ్), [#10117](https://github.com/kumarsumit68439-code/nexus-ai/issues/10117) (కంప్రెషన్ టోకెన్-కౌంట్ హాగ్).
 
 ### systemd వాచ్డాగ్ (ఘనీభవించిన ఈవెంట్ లూప్)
 

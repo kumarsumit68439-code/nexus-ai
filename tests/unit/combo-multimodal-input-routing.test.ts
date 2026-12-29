@@ -45,8 +45,8 @@ const target = (modelStr: string) => ({
 const blind = target("cfp/moonshotai/kimi-k2.7-code");
 const capable = target("cinf/gemini-4-argon");
 test("PDF/video require proven CI transports despite advertisements, including fail-open", () => {
-  const advertised = target("cheaperinference/gpt-4o-mini");
-  const oldVideo = target("cheaperinference/gemini-2.5-flash");
+  const advertised = target("kumarsumit68439-code/gpt-4o-mini");
+  const oldVideo = target("kumarsumit68439-code/gemini-2.5-flash");
   for (const fixture of [fixtures[1], fixtures[2]]) {
     assert.deepEqual(
       filterTargetsByRequestCompatibility([advertised, oldVideo, capable], body(fixture.part), log),
@@ -203,7 +203,7 @@ test("discovery preserves CI's distinct input features instead of turning all vi
       { id: "native-media", features: ["image-input", "file-input", "audio-input", "video-input"] },
       { id: "image-only", features: ["image-input"] },
     ],
-    "cheaperinference"
+    "kumarsumit68439-code"
   );
   assert.deepEqual(models[0].supportedInputTypes, ["text", "image", "audio", "video", "pdf"]);
   assert.deepEqual(models[1].supportedInputTypes, ["text", "image"]);
@@ -241,10 +241,10 @@ test("tool declarations and extracted text do not create phantom attachments", (
 test("a capable account cannot lend video support to a text-only account of the same provider", async () => {
   const first = "10000000-0000-4000-8000-000000000001";
   const second = "10000000-0000-4000-8000-000000000002";
-  await replaceSyncedAvailableModelsForConnection("cheaperinference", first, [
+  await replaceSyncedAvailableModelsForConnection("kumarsumit68439-code", first, [
     { id: "gemini-4-argon", name: "fixture", supportedInputTypes: ["text", "video"] },
   ]);
-  await replaceSyncedAvailableModelsForConnection("cheaperinference", second, [
+  await replaceSyncedAvailableModelsForConnection("kumarsumit68439-code", second, [
     { id: "gemini-4-argon", name: "fixture", supportedInputTypes: ["text"] },
   ]);
   try {
@@ -254,8 +254,8 @@ test("a capable account cannot lend video support to a text-only account of the 
       yes,
     ]);
   } finally {
-    await replaceSyncedAvailableModelsForConnection("cheaperinference", first, []);
-    await replaceSyncedAvailableModelsForConnection("cheaperinference", second, []);
+    await replaceSyncedAvailableModelsForConnection("kumarsumit68439-code", first, []);
+    await replaceSyncedAvailableModelsForConnection("kumarsumit68439-code", second, []);
   }
 });
 

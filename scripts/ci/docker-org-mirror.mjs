@@ -1,6 +1,6 @@
 #!/usr/bin/env node
 // Copies a published release from the canonical GHCR image to the Cheaper Inference Docker Hub
-// organization (`cheaperinference/nexusai`), next to the legacy `diegosouzapw/nexusai`
+// organization (`kumarsumit68439-code/nexusai`), next to the legacy `kumarsumit68439-code/nexusai`
 // repository that keeps receiving the same images.
 //
 // Docker Hub cannot move a repository between namespaces, so the 1.8M pulls stay on the legacy
@@ -21,11 +21,11 @@
 //   DOCKERHUB_ORG_USERNAME       Docker Hub user (or org name for an Organization Access Token)
 //   DOCKERHUB_ORG_TOKEN          Docker Hub token with read & write on the target repository
 //   SOURCE_IMAGE       default ghcr.io/cheaper-inference/nexusai
-//   TARGET_IMAGE       default cheaperinference/nexusai. A target whose first path segment
+//   TARGET_IMAGE       default kumarsumit68439-code/nexusai. A target whose first path segment
 //                      is a registry host (ghcr.io/...) logs in to that registry; a bare
 //                      namespace/repo logs in to Docker Hub.
 //
-// The same script also copies releases to the legacy GHCR package ghcr.io/diegosouzapw/nexusai
+// The same script also copies releases to the legacy GHCR package ghcr.io/kumarsumit68439-code/nexusai
 // (docker-org-mirror.yml job mirror-legacy-ghcr). That package stopped on 2026-10-21 when the
 // repository moved, and installs pinned to it got no updates; the owner asked (2026-11-21) to
 // keep it current until 2027-06-30. Generic knobs for that job:
@@ -43,7 +43,7 @@ import { fileURLToPath } from "node:url";
 import { realpathSync } from "node:fs";
 
 export const DEFAULT_SOURCE_IMAGE = "ghcr.io/cheaper-inference/nexusai";
-export const DEFAULT_TARGET_IMAGE = "cheaperinference/nexusai";
+export const DEFAULT_TARGET_IMAGE = "kumarsumit68439-code/nexusai";
 
 const VERSION_PATTERN = /^\d+\.\d+\.\d+(?:-[0-9A-Za-z.-]+)?$/;
 const DATE_PATTERN = /^\d{4}-\d{2}-\d{2}$/;
@@ -170,7 +170,7 @@ export function mirrorToOrg(env, deps = {}) {
   if (!username || !token) {
     const msg =
       `Skipped the push to ${target}: ${secretHint} not set. ${source} and ` +
-      `diegosouzapw/nexusai were published normally. Once the secret exists, run the ` +
+      `kumarsumit68439-code/nexusai were published normally. Once the secret exists, run the ` +
       `"Mirror Docker image to the Docker Hub org" workflow with version=${version}.`;
     log(`::warning title=${label} skipped::${msg}`);
     summary.push(`⚠️ ${label} skipped — ${msg}`);

@@ -41,7 +41,7 @@ Inference when you supply a model access key.
   systemctl {start|stop|restart|status} nexusai
   journalctl -u nexusai -f
 
-📚 Docs: https://github.com/cheaper-inference/NexusAI
+📚 Docs: https://github.com/kumarsumit68439-code/nexus-ai
 🔗 Site: https://nexusai.online
 
 ********************************************************************************

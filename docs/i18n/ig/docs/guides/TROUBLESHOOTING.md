@@ -219,7 +219,7 @@ Faịlụ ndị ọ na-atụnyere bụ akụkụ ngwaahịa nke ekwuputara, ihe 
      [System.IO.File]::ReadAllBytes("$PWD\NexusAI.Setup.<version>.exe"))
    [Convert]::ToBase64String($b)
    ```
-   Nsonaazụ ga-adakọrịrị `latest.yml` → `sha512`. Ọ bụrụ na ọ meghị, hichapụ faịlụ ahụ wee budata naanị na [ibe ewepụtara GitHub](https://github.com/cheaper-inference/NexusAI/releases).
+   Nsonaazụ ga-adakọrịrị `latest.yml` → `sha512`. Ọ bụrụ na ọ meghị, hichapụ faịlụ ahụ wee budata naanị na [ibe ewepụtara GitHub](https://github.com/kumarsumit68439-code/nexus-ai/releases).
 2. **Weghachite +** — weghachi ihe ndị akpọgharịrị na kwarantaini wee gbakwunye mwepu maka `%LOCALAPPDATA%\Programs\NexusAI` (Kaspersky → Settings → Threats and Exclusions), wee tinyegharịa.
 3. **Kwuo ihe ọma ụgha** — <https://opentip.kaspersky.com/>. Ozi FP nke onye ọrụ nyefere na-eme ka ndetu ikike dị ngwa.
 
@@ -403,7 +403,7 @@ lee [`docs/guides/KIRO_SETUP.md`](./KIRO_SETUP.md).
 2. **Ndozi na-adịgide adịgide:** Kee ya na IPv4 kpọmkwem site n'iji `-p 127.0.0.1:20128:20128` n'iwu `docker run` gị:
    ```bash
    docker run -d --name nexusai --restart unless-stopped --stop-timeout 40 \
-     -p 127.0.0.1:20128:20128 -v nexusai-data:/app/data cheaperinference/nexusai:latest
+     -p 127.0.0.1:20128:20128 -v nexusai-data:/app/data kumarsumit68439-code/nexusai:latest
    ```
    Nke a na-amanye IPv4 bind ma na-egbochikwa ikpughe proxy ahụ na interface niile nke host.
 
@@ -804,7 +804,7 @@ Mgbaàmà ndị ọzọ:
 
 ## Ọ ka na-arapara?
 
-- **GitHub** : [github.com/cheaper-inference/NexusAI/issues](https://github.com/cheaper-inference/NexusAI/issues)
+- **GitHub** : [github.com/kumarsumit68439-code/nexus-ai/issues](https://github.com/kumarsumit68439-code/nexus-ai/issues)
 - **Nhazi** Lee [`docs/architecture/ARCHITECTURE.md`](../architecture/ARCHITECTURE.md) maka nkọwa ime
 - **API** Lee [`docs/reference/API_REFERENCE.md`](../reference/API_REFERENCE.md) maka njedebe njedebe niile
 - **Dashboard ahụike** : Lelee** Dashboard → Health** maka ezigbo oge usoro ọnọdụ

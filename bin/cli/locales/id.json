@@ -970,7 +970,7 @@
       "notRequired": "Radar saat ini tidak memerlukan bintang GitHub.",
       "forgotten": "Otorisasi bintang radar dihapus.",
       "not_starred": "Kami belum dapat menemukan bintang Anda. Bintangi repositori, lalu periksa lagi.",
-      "recheckHint": "Kunjungi https://github.com/cheaper-inference/NexusAI, lalu jalankan nexusai radar star --recheck.",
+      "recheckHint": "Kunjungi https://github.com/kumarsumit68439-code/nexus-ai, lalu jalankan nexusai radar star --recheck.",
       "expired": "otorisasi GitHub kedaluwarsa. Jalankan perintah lagi.",
       "denied": "otorisasi GitHub ditolak.",
       "tryLater": "Verifikasi bintang radar untuk sementara tidak tersedia. Coba lagi nanti.",

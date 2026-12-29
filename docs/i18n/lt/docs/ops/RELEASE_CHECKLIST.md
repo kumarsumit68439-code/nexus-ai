@@ -36,7 +36,7 @@ npm run test:e2e           # neprivaloma, bet rekomenduojama
 
 `npm-publish.yml` skelbia per** npm patikima leidyba (OIDC)** pagal numatytuosius nustatymus: `stage-npm` užduotis (priglobta „github“) pakeičia GitHub id-žetoną į trumpalaikį npm kredencialą, skirtą tos — metu. Tai yra apeiti npm sankcijas dabar, kai žetonai, kurie praleidžia 2FA, yra panaikinami; jis atkuria visiškai automatinį srautą, kurį projektas turėjo iki v3.8.48, išlaikant WS1.3 garantiją (nutekėjęs prieigos raktas negali paskelbti vien — nėra prieigos rakto).
 
-**Vienkartinė sąranka (savininkas):** npmjs.com → paketas `nexusai` → Nustatymai → _Trusted Publisher_ → GitHub: savininkas `diegosouzapw`, repo `NexusAI`, workflow `npm-publish.yml` (aplinka: nėra). Kol tai neegzistuoja, automatinis veiksmas nepavyksta naudojant `ENEEDAUTH`: iš naujo išsiųsti su `publish_mode=staged` (žemiau) arba `direct`.
+**Vienkartinė sąranka (savininkas):** npmjs.com → paketas `nexusai` → Nustatymai → _Trusted Publisher_ → GitHub: savininkas `kumarsumit68439-code`, repo `NexusAI`, workflow `npm-publish.yml` (aplinka: nėra). Kol tai neegzistuoja, automatinis veiksmas nepavyksta naudojant `ENEEDAUTH`: iš naujo išsiųsti su `publish_mode=staged` (žemiau) arba `direct`.
 
 Išsiųskite `npm-publish.yml` kandidato nuorodoje su `dry_run=true`, kad patvirtintumėte jos tarą ir įdiegtumėte matricą nepaskelbus. Vykdymo suvestinė įrašo SHA-256.
 
@@ -59,9 +59,9 @@ npm-publish darbo eiga nebeskelbia tiesiogiai: ji paleidžia supakuotą tarbalą
 
 **Docker Hub `latest` (reikalingas kiekviename stabiliame SemVer publikacijoje):** `docker-publish` darbo eiga turi būti pažymėta** tiek** `X.Y.Z` ir, kai `should-promote-latest.sh` sutinka, tai yra didžiausias stabilus SemVer, `:latest` su** tas pats santrauka** . Po darbo: „Hub `latest` santrauka prilygsta naujai SemVer santraukai ir `last_updated` perkelta. Nepalikite `:latest` senesnės versijos versijoje, o laidos pastabose kalbama apie pataisymus, kurie egzistuoja tik „git“. Sukurti greitas pradžias naudoti `:latest`; GitOps turėtų nuolat prisegti `X.Y.Z`. Žr. [Docker išleidimo kanalus](../guides/DOCKER_GUIDE.md#release-channels) ir #10317.
 
-**Docker Hub“ organizacijos saugykla (`cheaperinference/nexusai`):** Docker Hub negali perkelti saugyklos tarp vardų erdvių, todėl `diegosouzapw/nexusai` išsaugo savo ištraukimo istoriją ir kiekvieną leidimą, o `mirror-org-dockerhub` užduotis `docker-publish` nukopijuoja kiekvieną išleistą versiją (ir `:latest` kai paaukštinama) iš `ghcr.io/cheaper-inference/nexusai` į organizacijos saugyklą. Tam reikia `DOCKERHUB_ORG_USERNAME` / `DOCKERHUB_ORG_TOKEN` paslapčių; be jų darbas lieka žalias su įspėjimu „Docker Hub org veidrodis praleistas“, o kiti registrai skelbiami įprastai. Jei norite vėliau ten paskelbti išleistą versiją, paleiskite** Veiksmai → Veidrodinis Docker vaizdas į Docker Hub organizaciją → Paleisti darbo eigą** su `version=X.Y.Z` (ir `promote_latest` aukščiausios stabilios versijos atveju): jis kopijuoja esamus vaizdus, be perstatymo. Tos saugyklos Docker Hub“ apžvalga nustatyta ranka: ją redaguojantis API atmeta organizacijos prieigos prieigos raktus. Įklijuokite `deploy/dockerhub/README.md` turinį – tą patį failą, kurį publikavimo darbo eiga siunčia į `diegosouzapw/nexusai`.
+**Docker Hub“ organizacijos saugykla (`kumarsumit68439-code/nexusai`):** Docker Hub negali perkelti saugyklos tarp vardų erdvių, todėl `kumarsumit68439-code/nexusai` išsaugo savo ištraukimo istoriją ir kiekvieną leidimą, o `mirror-org-dockerhub` užduotis `docker-publish` nukopijuoja kiekvieną išleistą versiją (ir `:latest` kai paaukštinama) iš `ghcr.io/cheaper-inference/nexusai` į organizacijos saugyklą. Tam reikia `DOCKERHUB_ORG_USERNAME` / `DOCKERHUB_ORG_TOKEN` paslapčių; be jų darbas lieka žalias su įspėjimu „Docker Hub org veidrodis praleistas“, o kiti registrai skelbiami įprastai. Jei norite vėliau ten paskelbti išleistą versiją, paleiskite** Veiksmai → Veidrodinis Docker vaizdas į Docker Hub organizaciją → Paleisti darbo eigą** su `version=X.Y.Z` (ir `promote_latest` aukščiausios stabilios versijos atveju): jis kopijuoja esamus vaizdus, be perstatymo. Tos saugyklos Docker Hub“ apžvalga nustatyta ranka: ją redaguojantis API atmeta organizacijos prieigos prieigos raktus. Įklijuokite `deploy/dockerhub/README.md` turinį – tą patį failą, kurį publikavimo darbo eiga siunčia į `kumarsumit68439-code/nexusai`.
 
-Ta pati darbo eiga taip pat nukopijuoja kiekvieną leidimą į seną GHCR paketą `ghcr.io/diegosouzapw/nexusai` iki 2027-06-30, todėl prie jo vis dar prisegti diegimai nuolat atnaujinami; jo indekse yra aprašymas „perkelta į `ghcr.io/cheaper-inference/nexusai`“. Jam reikalingas `GHCR_LEGACY_TOKEN` secret (klasikinis asmeninės prieigos raktas `diegosouzapw` su `write:packages`); be jo praleidžiamas darbas su įspėjimu „Senas GHCR veidrodis praleistas“.
+Ta pati darbo eiga taip pat nukopijuoja kiekvieną leidimą į seną GHCR paketą `ghcr.io/kumarsumit68439-code/nexusai` iki 2027-06-30, todėl prie jo vis dar prisegti diegimai nuolat atnaujinami; jo indekse yra aprašymas „perkelta į `ghcr.io/cheaper-inference/nexusai`“. Jam reikalingas `GHCR_LEGACY_TOKEN` secret (klasikinis asmeninės prieigos raktas `kumarsumit68439-code` su `write:packages`); be jo praleidžiamas darbas su įspėjimu „Senas GHCR veidrodis praleistas“.
 
 ### Kandidatas į šaldytą atvaizdą
 
@@ -71,7 +71,7 @@ Ta pati darbo eiga taip pat nukopijuoja kiekvieną leidimą į seną GHCR paket�
 
 Kai darbo eiga pasiekia numatytąją šaką, [DigitalOcean Marketplace vaizdo darbo eiga](../../.github/workflows/digitalocean-marketplace.yml) gali būti sėkminga** Paskelbti Docker Hub** paleisti stabilią žymą. Saugyklos kintamasis `DO_MARKETPLACE_AUTO` numatytasis neautomatinis išsiuntimas tik tada, kai nenustatyta arba `off`. Naudokite `build` momentinei nuotraukai ir HTTPS dūmų testui arba `submit`, kad taip pat išsiųstumėte patikrintą momentinę nuotrauką peržiūrėti. Automatiškai paleidžiama praleisti versijas su esama momentine nuotrauka.
 
-Išsiųskite rankiniu būdu kartu su leidimo versija, kad atkurtumėte. Numatytasis `submit=false` konstravimas ir dūmų bandymai; `submit=true` taip pat pateikia. Abiejuose aktyvikliuose reikia atitikti leidimo žymos ir `cheaperinference/nexusai:latest` santraukas. Kredencialų ir įrašo patvirtinimo ieškokite [vaizdo rinkinyje](../../deploy/digitalocean/README.md).
+Išsiųskite rankiniu būdu kartu su leidimo versija, kad atkurtumėte. Numatytasis `submit=false` konstravimas ir dūmų bandymai; `submit=true` taip pat pateikia. Abiejuose aktyvikliuose reikia atitikti leidimo žymos ir `kumarsumit68439-code/nexusai:latest` santraukas. Kredencialų ir įrašo patvirtinimo ieškokite [vaizdo rinkinyje](../../deploy/digitalocean/README.md).
 
 ## Spartusis karštųjų pataisų kelias (žyma `hotfix`)
 
@@ -385,19 +385,19 @@ Vykdykite tikrąjį pjūvio sausąjį paleidimą, kol 3.9.0 išleidimo užšaldy
 
 ```bash
 # 1. Dry-run on the current tip with rehearsal parameters
-npm run release:dry-run-lts-cut -- --target-version 3.8.58 --previous-tag v3.8.57 \
+npm run release:dry-run-lts-cut -- --target-version 3.8.58 --previous-tag v1.0.0 \
   --advisory freeze,base-green
 
 # 2. Execute against a FORK remote (origin, or any remote whose URL is the canonical
 #    repository, is refused; every step asks for confirmation on the terminal)
 git remote add rehearsal https://github.com/<you>/NexusAI.git
 node scripts/release/dry-run-lts-cut.mjs --execute --remote rehearsal \
-  --target-version 3.8.58 --previous-tag v3.8.57 --advisory freeze,base-green
+  --target-version 3.8.58 --previous-tag v1.0.0 --advisory freeze,base-green
 
 # 3. Exercise the dormant workflows in the fork (workflow_dispatch where the dry-run
 #    reports a canonical-repository pin), then roll back
 node scripts/release/dry-run-lts-cut.mjs --execute --rollback --remote rehearsal \
-  --target-version 3.8.58 --previous-tag v3.8.57 --advisory freeze,base-green
+  --target-version 3.8.58 --previous-tag v1.0.0 --advisory freeze,base-green
 ```
 
 Kūrimo įtaisas yra sukurtas naudojant git santechniką (nepaliečiamas joks darbinis medis) ir sujungiami tie patys penki failai, kaip ir ciklo atidarymas: `package.json`, `open-sse/package.json`, `electron/package.json`, `package-lock.json` ir `docs/openapi.yaml`. `[4.0.0]` CHANGELOG sekcija ir jos i18n veidrodžiai atidaromi `develop` vėliau, prieš pirmąjį PR. Scenarijus niekada —.
@@ -410,7 +410,7 @@ Kūrimo įtaisas yra sukurtas naudojant git santechniką (nepaliečiamas joks da
 gh workflow run preview-artifact.yml -f pr_number=<N>   # or add the `preview-artifact` label
 gh run download <run-id> --name preview-artifact-pr<N>-<sha7> --dir preview
 cd preview && sha256sum -c SHA256SUMS
-gh attestation verify nexusai-*.tgz --repo cheaper-inference/NexusAI
+gh attestation verify nexusai-*.tgz --repo kumarsumit68439-code/nexus-ai
 npm install -g ./nexusai-*.tgz                          # preview install
 ```
 

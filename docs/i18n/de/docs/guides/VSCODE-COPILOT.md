@@ -8,13 +8,13 @@
 
 |                                |                                                                                                                                      |
 | ------------------------------ | ------------------------------------------------------------------------------------------------------------------------------------ |
-| **Installieren (VS Code)**     | [Marktplatz → `diegosouzapw.omnicopilot`](https://marketplace.visualstudio.com/items?itemName=diegosouzapw.omnicopilot)              |
-| **Installieren ( VSX öffnen)** | [Open VSX](https://open-vsx.org/extension/diegosouzapw/omnicopilot) — erfordert einen kompatiblen Sprachmodellanbieter und Chat APIs |
+| **Installieren (VS Code)**     | [Marktplatz → `kumarsumit68439-code.omnicopilot`](https://marketplace.visualstudio.com/items?itemName=kumarsumit68439-code.omnicopilot)              |
+| **Installieren ( VSX öffnen)** | [Open VSX](https://open-vsx.org/extension/kumarsumit68439-code/omnicopilot) — erfordert einen kompatiblen Sprachmodellanbieter und Chat APIs |
 | **Quelle/Probleme**            | [github.com/cheaper-inference/OmniCopilot](https://github.com/cheaper-inference/OmniCopilot) (MIT)                                   |
 | **Erfordert**                  | VS Code 1.104 + (1.122 + zur Verwendung ohne GitHub -Anmeldung oder Copilot Plan)                                                    |
 | **Aktuelle Veröffentlichung**  | OmniCopilot v1.5.5 in beiden Stores (veröffentlicht am 13.12.2026)                                                                   |
 
-Schnappschuss speichern auf** 02.12.2026 (13:25 UTC)** , aktuelle Version:** 54.469 Marketplace-Installationen** Und** 23.856 offene VSX -Downloads** . Hierbei handelt es sich um unterschiedliche Store-Metriken, nicht um eine kombinierte Benutzerzahl. Quellen: [Marketplace](https://marketplace.visualstudio.com/items?itemName=diegosouzapw.omnicopilot) und [Open VSX API](https://open-vsx.org/api/diegosouzapw/omnicopilot/latest).
+Schnappschuss speichern auf** 02.12.2026 (13:25 UTC)** , aktuelle Version:** 54.469 Marketplace-Installationen** Und** 23.856 offene VSX -Downloads** . Hierbei handelt es sich um unterschiedliche Store-Metriken, nicht um eine kombinierte Benutzerzahl. Quellen: [Marketplace](https://marketplace.visualstudio.com/items?itemName=kumarsumit68439-code.omnicopilot) und [Open VSX API](https://open-vsx.org/api/kumarsumit68439-code/omnicopilot/latest).
 
 Die Verfügbarkeit von Open VSX allein stellt nicht die Kompatibilität mit jedem Editor her, der diese Registrierung verwendet. Überprüfen Sie den Chat des Herausgebers und die API -Unterstützung für das Sprachmodell.
 
@@ -90,7 +90,7 @@ npm start
 | `npm install -g nexusai` | Das veröffentlichte Paket enthält stattdessen ein vorgefertigtes Bundle- — -Build aus dem Quellcode                                                          |
 | Docker Bild                | `docker build --build-arg DASHBOARD_ALLOW_EMBED=vscode -t nexusai:embed .` — Das vorgefertigte Image auf Docker Hub ist nicht für die Einbettung aktiviert |
 
-Ohne einen für die Einbettung aktivierten Build verweigert die Seite das Framen, die Erweiterung erkennt dies anhand der Antwortheader und greift auf den externen Browser zurück — bei dem nichts kaputt geht, und dies wird einmal angezeigt. Siehe [`ENVIRONMENT.md`](../reference/ENVIRONMENT.md) und Ausgabe [#10273](https://github.com/cheaper-inference/NexusAI/issues/10273).
+Ohne einen für die Einbettung aktivierten Build verweigert die Seite das Framen, die Erweiterung erkennt dies anhand der Antwortheader und greift auf den externen Browser zurück — bei dem nichts kaputt geht, und dies wird einmal angezeigt. Siehe [`ENVIRONMENT.md`](../reference/ENVIRONMENT.md) und Ausgabe [#10273](https://github.com/kumarsumit68439-code/nexus-ai/issues/10273).
 
 ---
 

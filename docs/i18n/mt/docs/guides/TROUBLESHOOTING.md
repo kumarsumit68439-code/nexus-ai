@@ -226,7 +226,7 @@ Il-fajls li jimmarka huma partijiet tal-istokk tad-dipendenzi dikjarati ta' sors
      [System.IO.File]::ReadAllBytes("$PWD\NexusAI.Setup.<version>.exe"))
    [Convert]::ToBase64String($b)
    ```
-   L-output għandu jaqbel ma `latest.yml` → `sha512`. Jekk ma jagħmilx hekk, ħassar il-fajl u tniżżel mill-ġdid biss mill- [paġna tar-rilaxxi GitHub](https://github.com/cheaper-inference/NexusAI/releases).
+   L-output għandu jaqbel ma `latest.yml` → `sha512`. Jekk ma jagħmilx hekk, ħassar il-fajl u tniżżel mill-ġdid biss mill- [paġna tar-rilaxxi GitHub](https://github.com/kumarsumit68439-code/nexus-ai/releases).
 2. **Restore + jeskludi** — jirrestawra l-oġġetti rrumblati mill-kwarantina u żid esklużjoni għal `%LOCALAPPDATA%\Programs\NexusAI` (Kaspersky → Settings → Theddid u Esklużjonijiet), imbagħad installa mill-ġdid.
 3. **Irrapporta l-pożittiv falz** — <https://opentip.kaspersky.com/>. Ir-rapporti FP sottomessi mill-utent ġenwinament iħaffu l-listing tal-permessi.
 
@@ -410,7 +410,7 @@ ara [`docs/guides/KIRO_SETUP.md`](./KIRO_SETUP.md).
 2. **Soluzzjoni permanenti:** Agħmel bind espliċitu ma' IPv4 billi tuża `-p 127.0.0.1:20128:20128` fil-kmand `docker run` tiegħek:
    ```bash
    docker run -d --name nexusai --restart unless-stopped --stop-timeout 40 \
-     -p 127.0.0.1:20128:20128 -v nexusai-data:/app/data cheaperinference/nexusai:latest
+     -p 127.0.0.1:20128:20128 -v nexusai-data:/app/data kumarsumit68439-code/nexusai:latest
    ```
    Dan jisforza l-bind tal-IPv4 u jevita wkoll li jesponi l-proxy fuq l-interfaces kollha tal-host.
 
@@ -811,7 +811,7 @@ Aktar sintomi:
 
 ## Għadha mwaħħla?
 
-- **GitHub Kwistjonijiet** : [github.com/cheaper-inference/NexusAI/issues](https://github.com/cheaper-inference/NexusAI/issues)
+- **GitHub Kwistjonijiet** : [github.com/kumarsumit68439-code/nexus-ai/issues](https://github.com/kumarsumit68439-code/nexus-ai/issues)
 - **Arkitettura** : Ara [`docs/architecture/ARCHITECTURE.md`](../architecture/ARCHITECTURE.md) ghal dettalji interni
 - **API Referenza** : Ara [`docs/reference/API_REFERENCE.md`](../reference/API_REFERENCE.md) għall-endpoints kollha
 - **Dashboard tas-Saħħa** : Iċċekkja** Dashboard → Health** għall-istatus tas-sistema f'ħin reali

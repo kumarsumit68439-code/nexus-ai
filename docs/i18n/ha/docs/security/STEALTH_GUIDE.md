@@ -192,7 +192,7 @@ Abubuwan taɓawa:
 
 - `open-sse/executors/antigravity.ts` — karanta `process.env.ANTIGRAVITY_CREDITS`
 - `src/lib/oauth/providers/antigravity.ts` — shaidar aikin famfo
-- Rahoton abin da ya faru na asali: Tattaunawa [#1183](https://github.com/cheaper-inference/NexusAI/discussions/1183)
+- Rahoton abin da ya faru na asali: Tattaunawa [#1183](https://github.com/kumarsumit68439-code/nexus-ai/discussions/1183)
 
 ### Na zaɓi Go TLS sidecar don bayanin martabar `cli`
 

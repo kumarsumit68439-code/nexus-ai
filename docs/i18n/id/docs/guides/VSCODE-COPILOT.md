@@ -8,13 +8,13 @@
 
 |                       |                                                                                                                                            |
 | --------------------- | ------------------------------------------------------------------------------------------------------------------------------------------ |
-| **Instal (Kode VS )** | [Pasar → `diegosouzapw.omnicopilot`](https://marketplace.visualstudio.com/items?itemName=diegosouzapw.omnicopilot)                         |
-| **Instal (Buka VSX)** | [Membuka VSX](https://open-vsx.org/extension/diegosouzapw/omnicopilot) — memerlukan penyedia model bahasa dan obrolan APIs yang kompatibel |
+| **Instal (Kode VS )** | [Pasar → `kumarsumit68439-code.omnicopilot`](https://marketplace.visualstudio.com/items?itemName=kumarsumit68439-code.omnicopilot)                         |
+| **Instal (Buka VSX)** | [Membuka VSX](https://open-vsx.org/extension/kumarsumit68439-code/omnicopilot) — memerlukan penyedia model bahasa dan obrolan APIs yang kompatibel |
 | **Sumber / masalah**  | [github.com/cheaper-inference/OmniCopilot](https://github.com/cheaper-inference/OmniCopilot) (MIT)                                         |
 | **Memerlukan**        | Kode VS 1.104 + (1.122 + untuk menggunakannya tanpa masuk GitHub atau paket Copilot )                                                      |
 | **Rilis saat ini**    | OmniCopilot v1.5.5 di kedua toko (dirilis 13-12-2026)                                                                                      |
 
-Simpan snapshot aktif** 02-12-2026 (13:25 UTC)** , rilis saat ini:** 54.469 pemasangan di Marketplace** Dan** 23.856 Buka unduhan VSX** . Ini adalah metrik toko yang berbeda, bukan jumlah pengguna gabungan. Sumber: [Marketplace](https://marketplace.visualstudio.com/items?itemName=diegosouzapw.omnicopilot) dan [Buka VSX API](https://open-vsx.org/api/diegosouzapw/omnicopilot/latest).
+Simpan snapshot aktif** 02-12-2026 (13:25 UTC)** , rilis saat ini:** 54.469 pemasangan di Marketplace** Dan** 23.856 Buka unduhan VSX** . Ini adalah metrik toko yang berbeda, bukan jumlah pengguna gabungan. Sumber: [Marketplace](https://marketplace.visualstudio.com/items?itemName=kumarsumit68439-code.omnicopilot) dan [Buka VSX API](https://open-vsx.org/api/kumarsumit68439-code/omnicopilot/latest).
 
 Ketersediaan VSX terbuka tidak dengan sendirinya menciptakan kompatibilitas dengan setiap editor yang menggunakan registri tersebut. Periksa obrolan editor dan dukungan API model bahasa.
 
@@ -90,7 +90,7 @@ npm start
 | `npm install -g nexusai` | Paket yang diterbitkan mengirimkan bundel — yang dibuat sebelumnya dari sumber                                                               |
 | gambar Docker              | `docker build --build-arg DASHBOARD_ALLOW_EMBED=vscode -t nexusai:embed .` — gambar bawaan di Docker Hub tidak diaktifkan untuk disematkan |
 
-Tanpa build yang diaktifkan penyematan, halaman menolak untuk dibingkai, ekstensi mendeteksi bahwa dari header respons dan kembali ke browser eksternal — tidak ada yang rusak, dan dikatakan demikian sekali. Lihat [`ENVIRONMENT.md`](../reference/ENVIRONMENT.md) dan terbitkan [#10273](https://github.com/cheaper-inference/NexusAI/issues/10273).
+Tanpa build yang diaktifkan penyematan, halaman menolak untuk dibingkai, ekstensi mendeteksi bahwa dari header respons dan kembali ke browser eksternal — tidak ada yang rusak, dan dikatakan demikian sekali. Lihat [`ENVIRONMENT.md`](../reference/ENVIRONMENT.md) dan terbitkan [#10273](https://github.com/kumarsumit68439-code/nexus-ai/issues/10273).
 
 ---
 

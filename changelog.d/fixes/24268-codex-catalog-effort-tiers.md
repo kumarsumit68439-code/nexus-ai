@@ -1,1 +1,1 @@
-- **fix(cli):** Populate `supported_reasoning_levels` and `default_reasoning_level` in the Codex model catalog from `capabilities.effort_tiers` for non-Codex models. ([#24268](https://github.com/cheaper-inference/NexusAI/pull/24268))
+- **fix(cli):** Populate `supported_reasoning_levels` and `default_reasoning_level` in the Codex model catalog from `capabilities.effort_tiers` for non-Codex models. ([#24268](https://github.com/kumarsumit68439-code/nexus-ai/pull/24268))

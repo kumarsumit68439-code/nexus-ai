@@ -71,7 +71,7 @@ Arbeidskatalogen er forskjellig mellom maskiner, så det samme depotet kan dukke
 | Overskrift                 | Verdi                                                                      |
 | -------------------------- | -------------------------------------------------------------------------- |
 | `x-nexusai-project`      | Prosjektnavn, f.eks. `nexusai`                                           |
-| `x-nexusai-project-repo` | Normalisert fjernkontroll, f.eks. `github.com/cheaper-inference/NexusAI` |
+| `x-nexusai-project-repo` | Normalisert fjernkontroll, f.eks. `github.com/kumarsumit68439-code/nexus-ai` |
 
 Begge leses kun for attribusjon; de blir aldri videresendt til oppstrømsleverandøren.
 

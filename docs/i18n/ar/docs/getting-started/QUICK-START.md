@@ -21,15 +21,15 @@ npm install -g nexusai
 ### الخيار ب: Docker
 
 ```bash
-docker run -d --name nexusai -p 20128:20128 cheaperinference/nexusai:latest
+docker run -d --name nexusai -p 20128:20128 kumarsumit68439-code/nexusai:latest
 ```
 
-`:latest` هو الأعلى** نشرت** SemVer مستقر. إنه كذلك** لا** تتبع بوابة `main`. دبوس `cheaperinference/nexusai:X.Y.Z` ل GitOps. راجع [علامات الصور / قنوات الإصدار](../guides/DOCKER_GUIDE.md#release-channels).
+`:latest` هو الأعلى** نشرت** SemVer مستقر. إنه كذلك** لا** تتبع بوابة `main`. دبوس `kumarsumit68439-code/nexusai:X.Y.Z` ل GitOps. راجع [علامات الصور / قنوات الإصدار](../guides/DOCKER_GUIDE.md#release-channels).
 
 ### الخيار ج: من المصدر
 
 ```bash
-git clone https://github.com/cheaper-inference/NexusAI.git
+git clone https://github.com/kumarsumit68439-code/nexus-ai.git
 cd NexusAI
 npm install
 npm run dev
@@ -164,4 +164,4 @@ NexusAI نفسه **مجاني ومفتوح المصدر**. لن تدفع إلا 
 
 - **[استكشاف الأخطاء وإصلاحها](../guides/TROUBLESHOOTING.md)** — المشكلات والإصلاحات الشائعة
 - **[Discord](https://discord.gg/U47eFqAXCn)** دعم المجتمع —
-- **[قضايا GitHub](https://github.com/cheaper-inference/NexusAI/issues)** — الإبلاغ عن الأخطاء
+- **[قضايا GitHub](https://github.com/kumarsumit68439-code/nexus-ai/issues)** — الإبلاغ عن الأخطاء

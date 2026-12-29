@@ -17,7 +17,7 @@ Awọn katalogi ninu** 45 aṣoju ogbon** (23 REST API + 21 CLI + 1 iṣan-iṣ�
 - A** canonical ID** (`omni-auth`, `cli-serve`, ati bẹbẹ lọ)
 - A**SKILL.md** faili ni `skills/{id}/SKILL.md` pẹlu YAML frontmatter (`name`, `description`) + ara markdown ọlọrọ
 - **REST opin** ( ogbon API ) tabi**CLI subcommands** (awọn ọgbọn CLI ) ti o jade lati OpenAPI spec ati iforukọsilẹ CLI
-- A**GitHub aise URL** fun ifiwe bu: `https://raw.githubusercontent.com/cheaper-inference/NexusAI/refs/heads/main/skills/{id}/SKILL.md`
+- A**GitHub aise URL** fun ifiwe bu: `https://raw.githubusercontent.com/kumarsumit68439-code/nexus-ai/refs/heads/main/skills/{id}/SKILL.md`
 
 ---
 
@@ -243,7 +243,7 @@ table = resp.json()["result"]["artifacts"][0]["content"]
 ### 4. Taara GitHub raw bu (ko si olupin ti a beere)
 
 ```bash
-BASE="https://raw.githubusercontent.com/cheaper-inference/NexusAI/refs/heads/main/skills"
+BASE="https://raw.githubusercontent.com/kumarsumit68439-code/nexus-ai/refs/heads/main/skills"
 curl "${BASE}/omni-providers/SKILL.md"
 ```
 

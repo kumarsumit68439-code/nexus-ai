@@ -71,7 +71,7 @@ Codex (`<environment_context><cwd>`) మరియు OpenCode (`x-opencode-sessi
 | హెడర్                      | విలువ                                                               |
 | -------------------------- | ------------------------------------------------------------------- |
 | `x-nexusai-project`      | ప్రాజెక్ట్ పేరు, ఉదా `nexusai`                                    |
-| `x-nexusai-project-repo` | సాధారణీకరించిన రిమోట్, ఉదా `github.com/cheaper-inference/NexusAI` |
+| `x-nexusai-project-repo` | సాధారణీకరించిన రిమోట్, ఉదా `github.com/kumarsumit68439-code/nexus-ai` |
 
 రెండూ ఆపాదింపు కోసం మాత్రమే చదవబడతాయి; అవి ఎప్పుడూ అప్స్ట్రీమ్ ప్రొవైడర్కు ఫార్వార్డ్ చేయబడవు.
 

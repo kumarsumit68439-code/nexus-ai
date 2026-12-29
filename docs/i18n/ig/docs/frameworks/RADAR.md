@@ -276,7 +276,7 @@ Nkwalite chọrọ `live` na nkụnye eji isi mee wee weghachi `wrong_tier` maka
 
 `GET /health` nke nri na-akọ `starGate` na `mode` (`off` ma ọ bụ `enforce`) na `enforceAfter` (a timestamp ma ọ bụ `null`). Ịnweta na-agbanwe naanị mgbe ihe nkesa na-edozi `mode` ka ọ bụrụ `enforce` ma erutela `enforceAfter` timestamp ọ bụla. Na `enforceAfter` atọrọ na `null`, mmanye na-amalite ozugbo.
 
-Ozugbo mmanye malitere, mmelite katalọgụ dị ndụ, nkwalite, onyinye na Intel chọrọ kpakpando na [ebe nchekwa NexusAI GitHub](https://github.com/cheaper-inference/NexusAI). Ibe ọha, mkpokọta katalọgụ na usoro, ntụnye aka na ahụike nri na-emeghe na-enweghị kpakpando. Katalọgụ ntọhapụ ka dịkwa. Ntugharị, `/v1/models`, na `auto` na-eji katalọgụ ntọhapụ.
+Ozugbo mmanye malitere, mmelite katalọgụ dị ndụ, nkwalite, onyinye na Intel chọrọ kpakpando na [ebe nchekwa NexusAI GitHub](https://github.com/kumarsumit68439-code/nexus-ai). Ibe ọha, mkpokọta katalọgụ na usoro, ntụnye aka na ahụike nri na-emeghe na-enweghị kpakpando. Katalọgụ ntọhapụ ka dịkwa. Ntugharị, `/v1/models`, na `auto` na-eji katalọgụ ntọhapụ.
 
 ### Nye ikike wee nyochaa
 
@@ -421,7 +421,7 @@ Ihe njedebe Radar niile chọrọ nyocha site na `isAuthenticated()` (`src/share
 
 ### Otu esi ezipu ụzọ nkwalite
 
-Jiri [mpempe akwụkwọ nkwalite Radar na GitHub](https://github.com/cheaper-inference/NexusAI/issues/new?template=promotion_lead.yml) gwa anyị gbasara onyinye ndị na-eweta. Tinye aha onye na-eweta, njikọ onyinye na saịtị nke ya, yana ihe onyinye ahụ gụnyere. Ọ bụrụ na onye na-eweta ya enweghị ibe onyinye, jikọọ na ibe ya wee kọwaa ebe ị hụrụ onyinye na nkọwapụta.
+Jiri [mpempe akwụkwọ nkwalite Radar na GitHub](https://github.com/kumarsumit68439-code/nexus-ai/issues/new?template=promotion_lead.yml) gwa anyị gbasara onyinye ndị na-eweta. Tinye aha onye na-eweta, njikọ onyinye na saịtị nke ya, yana ihe onyinye ahụ gụnyere. Ọ bụrụ na onye na-eweta ya enweghị ibe onyinye, jikọọ na ibe ya wee kọwaa ebe ị hụrụ onyinye na nkọwapụta.
 
 Tinye ụbọchị njedebe ma ọ bụrụ na ị maara ya, ebe ị hụrụ onyinye ahụ, yana njikọ njikọ dị iche ma ọ bụrụ na ị nwere otu. Mezue nkwenye abụọ a. Igbe nrịbama ụgwọ ọrụ bụ nhọrọ. Njikọ ntụaka na ngalaba usoro mmemme bụ nhọrọ ma ọhaneze.
 

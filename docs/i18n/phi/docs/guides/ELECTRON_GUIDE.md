@@ -39,7 +39,7 @@ Kinumpirma mula sa `electron/package.json`:
 | `electron-builder`   | `^26.18.0`                                                |
 | `electron-updater`   | `^6.8.11`                                                 |
 | `better-sqlite3`     | root `^13.0.3` (Node-API prebuilds — no Electron rebuild) |
-| Bersyon ng app       | `3.8.56`                                                  |
+| Bersyon ng app       | `1.0.0`                                                  |
 | App id               | `online.nexusai.desktop`                                |
 | Pangalan ng produkto | `NexusAI`                                               |
 
@@ -208,7 +208,7 @@ Itakda sa pamamagitan ng `session.defaultSession.webRequest.onHeadersReceived`. 
 
 ## Auto-update
 
-Gumagamit `electron-updater` sa GitHub provider (`cheaper-inference/NexusAI`).
+Gumagamit `electron-updater` sa GitHub provider (`kumarsumit68439-code/nexus-ai`).
 
 - `autoDownload = false`, `autoInstallOnAppQuit = true`
 - Ipinasa ang mga kaganapan sa renderer sa pamamagitan ng `update-status` IPC: `checking`, `available`, `not-available`, `downloading` (may `percent`), `downloaded`, `error`
@@ -327,7 +327,7 @@ Nakarating ang mga artifact sa `electron/dist-electron/`:
 - `NexusAI-X.Y.Z-mac.dmg`, `NexusAI-X.Y.Z-arm64-mac.dmg` (macOS)
 - `NexusAI-X.Y.Z.AppImage`, `nexusai-desktop_X.Y.Z_amd64.deb` (Linux)
 
-Na-publish ang mga release sa GitHub Releases (`cheaper-inference/NexusAI`), na kung saan din tumitingin `electron-updater` para sa mga bagong bersyon.
+Na-publish ang mga release sa GitHub Releases (`kumarsumit68439-code/nexus-ai`), na kung saan din tumitingin `electron-updater` para sa mga bagong bersyon.
 
 ## Pag-troubleshoot
 

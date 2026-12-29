@@ -126,7 +126,7 @@ NexusAI માં અલગ-અલગ વ્યાપ ધરાવતી **બ�
 
 ## 4. એક-પ્રક્રિયા લાંબી `/v1/responses` (સ્વસ્થ-હેડરૂમ)
 
-[#10437](https://github.com/cheaper-inference/NexusAI/pull/10437) `tryAcquireHealthyHeadroom` ઉમેર્યું જેથી જ્યારે ઢગલો `NEXUSAI_CHAT_ADMISSION_HEAP_SHED_RATIO` નીચે હોય ત્યારે બીજી માળખાકીય-ભારે વિનંતી સ્વીકારવામાં આવે છે. `admitChatRequest` દ્વારા ઉપયોગમાં લેવાતો BYTE પાથ (બોડીઝ ≥ `NEXUSAI_CHAT_LARGE_BODY_BYTES`, ડિફોલ્ટ 256 KiB, `POST /v1/responses` સહિત) નો ઉપયોગ કરે છે** સમાન** છટકી
+[#10437](https://github.com/kumarsumit68439-code/nexus-ai/pull/10437) `tryAcquireHealthyHeadroom` ઉમેર્યું જેથી જ્યારે ઢગલો `NEXUSAI_CHAT_ADMISSION_HEAP_SHED_RATIO` નીચે હોય ત્યારે બીજી માળખાકીય-ભારે વિનંતી સ્વીકારવામાં આવે છે. `admitChatRequest` દ્વારા ઉપયોગમાં લેવાતો BYTE પાથ (બોડીઝ ≥ `NEXUSAI_CHAT_LARGE_BODY_BYTES`, ડિફોલ્ટ 256 KiB, `POST /v1/responses` સહિત) નો ઉપયોગ કરે છે** સમાન** છટકી
 
 આ આધારભૂત છે** એક-પ્રક્રિયા** બે કરતાં વધુ સહવર્તી લાંબા SSE `/v1/responses` માટેની રેસીપી : પ્રાથમિક + હેલ્ધી-હેડરૂમને માત્ર ઢગલો અને પ્રોસેસ-વાઇડ ઇનફ્લાઇટ-બાઇટ બજેટ (`NEXUSAI_CHAT_MAX_INFLIGHT_BYTES` / #10110) પરવાનગી આપે ત્યાં સુધી વધારો. દસ લાંબા SSE ક્લાયન્ટ્સ (40-50) એ મેમરી-બજેટ પ્રશ્ન છે, સખત "મહત્તમ 2" ઉત્પાદન મર્યાદા નથી. દબાણયુક્ત ઢગલો હજી પણ ફરીથી પ્રયાસ કરી શકાય તેવા `503` સાથે શેડ થાય છે જેથી #7849 પાછો આવતો નથી.
 

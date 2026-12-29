@@ -71,7 +71,7 @@ claude -p "say hello"
 
 > Спочатку [відновіть конфігурацію клієнта](#revert-client-configuration), поки NexusAI все ще працює.
 
-Глобальна інсталяція npm має команду `nexusai uninstall` (v3.8.56 +). Він видаляє процес `nexusai` PM2, якщо він є, і видаляє глобальний пакет npm. З перевірки джерела запускається той самий засіб видалення, що й `npm run uninstall` та `npm run uninstall:full`. `npm run uninstall` пропускає глобальний пакет, тому видаліть його за допомогою `npm uninstall -g nexusai`.
+Глобальна інсталяція npm має команду `nexusai uninstall` (v1.0.0 +). Він видаляє процес `nexusai` PM2, якщо він є, і видаляє глобальний пакет npm. З перевірки джерела запускається той самий засіб видалення, що й `npm run uninstall` та `npm run uninstall:full`. `npm run uninstall` пропускає глобальний пакет, тому видаліть його за допомогою `npm uninstall -g nexusai`.
 
 ### Зберігайте свої дані
 
@@ -139,9 +139,9 @@ docker rm nexusai
 docker volume rm nexusai-data
 
 # (Optional) Remove the image
-docker rmi cheaperinference/nexusai:latest
+docker rmi kumarsumit68439-code/nexusai:latest
 # Older installs pulled the legacy name:
-docker rmi diegosouzapw/nexusai:latest
+docker rmi kumarsumit68439-code/nexusai:latest
 ```
 
 ### Docker Створити

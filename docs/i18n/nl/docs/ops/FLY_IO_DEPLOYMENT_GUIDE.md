@@ -89,7 +89,7 @@ flyctl version
 ### 4.1 Kloon de code en ga naar de directory
 
 ```powershell
-git clone https://github.com/cheaper-inference/NexusAI.git
+git clone https://github.com/kumarsumit68439-code/nexus-ai.git
 cd NexusAI
 ```
 
@@ -293,7 +293,7 @@ Fly voert automatisch een rollende update van machines uit.
 
 ### 9.1 Upstream repository-updates volgen met behoud van `fly.toml` van uw Fork
 
-Als de huidige repository een fork is en u updates van de upstream `https://github.com/cheaper-inference/NexusAI` wilt synchroniseren, volgt u de onderstaande workflow.
+Als de huidige repository een fork is en u updates van de upstream `https://github.com/kumarsumit68439-code/nexus-ai` wilt synchroniseren, volgt u de onderstaande workflow.
 
 Verifieer eerst uw afstandsbedieningen:
 
@@ -309,7 +309,7 @@ Je zou op zijn minst moeten zien:
 Als `upstream` niet is geconfigureerd, voeg het dan toe:
 
 ```powershell
-git remote add upstream https://github.com/cheaper-inference/NexusAI.git
+git remote add upstream https://github.com/kumarsumit68439-code/nexus-ai.git
 ```
 
 Haal de laatste commits en tags op voordat u met upstream synchroniseert:

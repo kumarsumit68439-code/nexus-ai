@@ -38,7 +38,7 @@ npm run test:e2e           # විකල්පයකි, නමුත් නි
 
 `npm-publish.yml` මගින් ප්‍රකාශයට පත් කරයි** npm විශ්වාසනීය ප්‍රකාශනය (OIDC)** පෙරනිමියෙන්: `stage-npm` job (github-hosted) එම ධාවනය සඳහා කෙටි කාලීන npm අක්තපත්‍රයක් සඳහා GitHub හි id-ටෝකනය හුවමාරු කරයි — ගබඩා රහස් තුළ දිගුකාලීන npm ටෝකනයක් නොමැත, 2FA ප්‍රමාදයක් නැත, ප්‍රොවිනොන්ස් අමුණා ඇත. දැන් 2FA මඟහරින ටෝකන විශ්‍රාම යන නිසා බයිපාස් npm සම්බාධක එයයි; එය WS1.3 සහතිකය තබා ගනිමින් ව්‍යාපෘතියේ v3.8.48 දක්වා තිබූ සම්පූර්ණ ස්වයංක්‍රීය ප්‍රවාහය ප්‍රතිසාධනය කරයි (කාන්දු වූ ටෝකනයක් පමණක් ප්‍රකාශනය කළ නොහැක — ටෝකනයක් නොමැත).
 
-**එක් වරක් පිහිටුවීම (හිමිකරු):** npmjs.com → පැකේජය `nexusai` → සැකසුම් → _Trusted Publisher_ → GitHub: හිමිකරු `diegosouzapw`, repo `NexusAI`, වැඩ ප්‍රවාහ `npm-publish.yml` (පරිසරය: කිසිවක් නැත). එය පවතින තුරු, ස්වයංක්‍රීය පියවර `ENEEDAUTH` සමඟ අසාර්ථක වේ: `publish_mode=staged` (පහළ) හෝ `direct` සමඟ නැවත යැවීම.
+**එක් වරක් පිහිටුවීම (හිමිකරු):** npmjs.com → පැකේජය `nexusai` → සැකසුම් → _Trusted Publisher_ → GitHub: හිමිකරු `kumarsumit68439-code`, repo `NexusAI`, වැඩ ප්‍රවාහ `npm-publish.yml` (පරිසරය: කිසිවක් නැත). එය පවතින තුරු, ස්වයංක්‍රීය පියවර `ENEEDAUTH` සමඟ අසාර්ථක වේ: `publish_mode=staged` (පහළ) හෝ `direct` සමඟ නැවත යැවීම.
 
 එහි tarball වලංගු කිරීමට සහ ප්‍රකාශනයකින් තොරව matrix ස්ථාපනය කිරීමට `dry_run=true` සමඟ අපේක්ෂක ref වෙත `npm-publish.yml` යවන්න. ධාවන සාරාංශය SHA-256 වාර්තා කරයි.
 
@@ -61,9 +61,9 @@ npm-publish කාර්ය ප්‍රවාහය තවදුරටත් �
 
 **Docker Hub `latest` (සෑම ස්ථාවර SemVer ප්‍රකාශනයකම අවශ්‍ය වේ):** `docker-publish` කාර්ය ප්‍රවාහය ටැග් කළ යුතුය** දෙකම** `X.Y.Z` සහ, `should-promote-latest.sh` එකඟ වන විට මෙය ඉහළම ස්ථායී SemVer වේ , `:latest` සමඟ** එකම ජීර්ණය** . කාර්යයෙන් පසුව: Hub `latest` digest නව SemVer digest හා `last_updated` ගෙන යන ලද සමාන වේ. නිකුතු සටහන් git මත පමණක් පවතින නිවැරදි කිරීම් ගැන කතා කරන අතර `:latest` පැරණි ගොඩනැගීමක් මත තබන්න එපා. ඉක්මන් ආරම්භයන් `:latest` භාවිතා කරන්න; GitOps `X.Y.Z` pin කරමින් සිටිය යුතුය. [Docker නිකුතු නාලිකා](../guides/DOCKER_GUIDE.md#release-channels) සහ #10317 බලන්න.
 
-**Docker Hub සංවිධාන ගබඩාව (`cheaperinference/nexusai`):** Docker Hub හට නාම අවකාශ අතර ගබඩාවක් ගෙන යා නොහැක, එබැවින් `diegosouzapw/nexusai` එහි ඇදීමේ ඉතිහාසය සහ සෑම නිකුතුවක්ම තබා ගනී, සහ `docker-publish` හි `mirror-org-dockerhub` කාර්යය නිකුත් කරන ලද සෑම අනුවාදයක්ම (සහ `:latest` උසස් කරන විට) `ghcr.io/cheaper-inference/nexusai` සිට ආයතන ගබඩාවට පිටපත් කරයි. එයට `DOCKERHUB_ORG_USERNAME` / `DOCKERHUB_ORG_TOKEN` රහස් අවශ්‍ය වේ; ඔවුන් නොමැතිව කාර්යය "Docker Hub org කණ්නාඩි මඟ හැරිය" අනතුරු ඇඟවීමක් සමඟ කොළ පැහැයෙන් පවතින අතර අනෙකුත් රෙජිස්ට්‍රි සාමාන්‍යයෙන් ප්‍රකාශයට පත් කරයි. පසුව නිකුත් කළ අනුවාදයක් එහි පළ කිරීමට, ධාවනය කරන්න** ක්‍රියා → Mirror Docker රූපය Docker Hub org → වෙත ලබා දීම කාර්ය ප්‍රවාහය ධාවනය කරන්න** `version=X.Y.Z` සමඟ (සහ ඉහළම ස්ථායී අනුවාදය සඳහා `promote_latest` ): එය පවතින රූප පිටපත් කරයි, නැවත ගොඩනැගීමක් නැත. එම ගබඩාවේ Docker Hub දළ විශ්ලේෂණය අතින් සකසා ඇත: එය සංස්කරණය කරන API ආයතන ප්‍රවේශ ටෝකන ප්‍රතික්ෂේප කරයි. `deploy/dockerhub/README.md` හි අන්තර්ගතය අලවන්න, ප්‍රකාශන කාර්ය ප්‍රවාහය `diegosouzapw/nexusai` වෙත යවන එකම ගොනුව.
+**Docker Hub සංවිධාන ගබඩාව (`kumarsumit68439-code/nexusai`):** Docker Hub හට නාම අවකාශ අතර ගබඩාවක් ගෙන යා නොහැක, එබැවින් `kumarsumit68439-code/nexusai` එහි ඇදීමේ ඉතිහාසය සහ සෑම නිකුතුවක්ම තබා ගනී, සහ `docker-publish` හි `mirror-org-dockerhub` කාර්යය නිකුත් කරන ලද සෑම අනුවාදයක්ම (සහ `:latest` උසස් කරන විට) `ghcr.io/cheaper-inference/nexusai` සිට ආයතන ගබඩාවට පිටපත් කරයි. එයට `DOCKERHUB_ORG_USERNAME` / `DOCKERHUB_ORG_TOKEN` රහස් අවශ්‍ය වේ; ඔවුන් නොමැතිව කාර්යය "Docker Hub org කණ්නාඩි මඟ හැරිය" අනතුරු ඇඟවීමක් සමඟ කොළ පැහැයෙන් පවතින අතර අනෙකුත් රෙජිස්ට්‍රි සාමාන්‍යයෙන් ප්‍රකාශයට පත් කරයි. පසුව නිකුත් කළ අනුවාදයක් එහි පළ කිරීමට, ධාවනය කරන්න** ක්‍රියා → Mirror Docker රූපය Docker Hub org → වෙත ලබා දීම කාර්ය ප්‍රවාහය ධාවනය කරන්න** `version=X.Y.Z` සමඟ (සහ ඉහළම ස්ථායී අනුවාදය සඳහා `promote_latest` ): එය පවතින රූප පිටපත් කරයි, නැවත ගොඩනැගීමක් නැත. එම ගබඩාවේ Docker Hub දළ විශ්ලේෂණය අතින් සකසා ඇත: එය සංස්කරණය කරන API ආයතන ප්‍රවේශ ටෝකන ප්‍රතික්ෂේප කරයි. `deploy/dockerhub/README.md` හි අන්තර්ගතය අලවන්න, ප්‍රකාශන කාර්ය ප්‍රවාහය `kumarsumit68439-code/nexusai` වෙත යවන එකම ගොනුව.
 
-එම කාර්ය ප්‍රවාහය 2027-06-30 දක්වා සෑම නිකුතුවක්ම ලෙගසි GHCR පැකේජය `ghcr.io/diegosouzapw/nexusai` වෙත පිටපත් කරයි, එබැවින් තවමත් එයට අමුණා ඇති ස්ථාපනයන් යාවත්කාලීන වෙමින් පවතී; එහි දර්ශකය " `ghcr.io/cheaper-inference/nexusai` වෙත ගෙන ගිය" විස්තරයක් දරයි. එයට `GHCR_LEGACY_TOKEN` රහස අවශ්‍ය වේ ( `write:packages` සමඟ `diegosouzapw` හි සම්භාව්‍ය පුද්ගලික ප්‍රවේශ ටෝකනයක් ); එය නොමැතිව "Legacy GHCR කණ්නාඩි මඟ හැරිය" අනතුරු ඇඟවීමක් සමඟ රැකියාව මඟ හැරේ.
+එම කාර්ය ප්‍රවාහය 2027-06-30 දක්වා සෑම නිකුතුවක්ම ලෙගසි GHCR පැකේජය `ghcr.io/kumarsumit68439-code/nexusai` වෙත පිටපත් කරයි, එබැවින් තවමත් එයට අමුණා ඇති ස්ථාපනයන් යාවත්කාලීන වෙමින් පවතී; එහි දර්ශකය " `ghcr.io/cheaper-inference/nexusai` වෙත ගෙන ගිය" විස්තරයක් දරයි. එයට `GHCR_LEGACY_TOKEN` රහස අවශ්‍ය වේ ( `write:packages` සමඟ `kumarsumit68439-code` හි සම්භාව්‍ය පුද්ගලික ප්‍රවේශ ටෝකනයක් ); එය නොමැතිව "Legacy GHCR කණ්නාඩි මඟ හැරිය" අනතුරු ඇඟවීමක් සමඟ රැකියාව මඟ හැරේ.
 
 ### ශීත කළ නිකුතුවක් සඳහා අපේක්ෂක රූපය
 
@@ -73,7 +73,7 @@ npm-publish කාර්ය ප්‍රවාහය තවදුරටත් �
 
 කාර්ය ප්‍රවාහය පෙරනිමි ශාඛාව වෙත ළඟා වූ පසු, [DigitalOcean Marketplace රූප කාර්ය ප්‍රවාහය](../../.github/workflows/digitalocean-marketplace.yml) සාර්ථක ලෙස අනුගමනය කළ හැක** Docker Hub වෙත ප්‍රකාශ කරන්න** ස්ථාවර ටැගයක් සඳහා ධාවනය කරන්න. නිධිය විචල්‍ය `DO_MARKETPLACE_AUTO` පෙරනිමියෙන් අතින් යැවීමට සිදු වන්නේ සකසා නොමැති විට හෝ `off` විට පමණි. snapshot සඳහා `build` සහ HTTPS දුම් පරීක්ෂණය හෝ `submit` පරීක්‍ෂා කළ සැණ රුව සමාලෝචනය සඳහා යැවීමට භාවිත කරන්න. පවතින ස්නැප්ෂොට් එකක් සමඟ ස්වයංක්‍රීයව ධාවනය වන අනුවාදයන් මඟ හැරේ.
 
-නැවත ගොඩනැංවීම සඳහා නිකුත් කරන ලද අනුවාදය සමඟ හස්තීයව යවන්න. පෙරනිමි `submit=false` ගොඩනැගීම සහ දුම්-පරීක්ෂණ; `submit=true` ද ඉදිරිපත් කරයි. ප්‍රේරක දෙකටම මුදා හැරීමේ ටැගය සහ `cheaperinference/nexusai:latest` සඳහා ගැළපෙන ජීර්ණ අවශ්‍ය වේ. අක්තපත්‍ර සහ ලැයිස්තුගත කිරීමේ සත්‍යාපනය සඳහා [රූප කට්ටලය](../../deploy/digitalocean/README.md) බලන්න.
+නැවත ගොඩනැංවීම සඳහා නිකුත් කරන ලද අනුවාදය සමඟ හස්තීයව යවන්න. පෙරනිමි `submit=false` ගොඩනැගීම සහ දුම්-පරීක්ෂණ; `submit=true` ද ඉදිරිපත් කරයි. ප්‍රේරක දෙකටම මුදා හැරීමේ ටැගය සහ `kumarsumit68439-code/nexusai:latest` සඳහා ගැළපෙන ජීර්ණ අවශ්‍ය වේ. අක්තපත්‍ර සහ ලැයිස්තුගත කිරීමේ සත්‍යාපනය සඳහා [රූප කට්ටලය](../../deploy/digitalocean/README.md) බලන්න.
 
 ## Hotfix වේගවත් මාර්ගය (ලේබලය `hotfix`)
 
@@ -403,19 +403,19 @@ pinned වන කුමන ඒවාද), අපේක්ෂිත dist-tags (`l
 
 ```bash
 # 1. පෙරහුරු පරාමිතීන් සමඟ වත්මන් tip එක මත dry-run ක්රියාත්මක කරන්න
-npm run release:dry-run-lts-cut -- --target-version 3.8.58 --previous-tag v3.8.57 \
+npm run release:dry-run-lts-cut -- --target-version 3.8.58 --previous-tag v1.0.0 \
   --advisory freeze,base-green
 
 # 2. FORK remote එකකට එරෙහිව ක්රියාත්මක කරන්න (origin හෝ canonical
 #    repository එක වන URL එකක් සහිත ඕනෑම remote එකක් ප්රතික්ෂේප කෙරේ; සෑම පියවරක්ම terminal හි තහවුරු කිරීමක් ඉල්ලයි)
 git remote add rehearsal https://github.com/<you>/NexusAI.git
 node scripts/release/dry-run-lts-cut.mjs --execute --remote rehearsal \
-  --target-version 3.8.58 --previous-tag v3.8.57 --advisory freeze,base-green
+  --target-version 3.8.58 --previous-tag v1.0.0 --advisory freeze,base-green
 
 # 3. fork එකේ dormant workflows පරීක්ෂා කරන්න (dry-run මඟින් canonical-repository
 #    pin එකක් වාර්තා කරන ස්ථානවල workflow_dispatch), ඉන්පසු rollback කරන්න
 node scripts/release/dry-run-lts-cut.mjs --execute --rollback --remote rehearsal \
-  --target-version 3.8.58 --previous-tag v3.8.57 --advisory freeze,base-green
+  --target-version 3.8.58 --previous-tag v1.0.0 --advisory freeze,base-green
 ```
 
 develop bump commit එක git plumbing සමඟ ගොඩනඟනු ලැබේ (working tree එකට කිසිදු බලපෑමක් නොකර) සහ cycle-open commit එකක් ලෙස එකම ගොනු පහ වැඩි කරයි: `package.json`, `open-sse/package.json`,
@@ -430,7 +430,7 @@ CHANGELOG කොටස සහ එහි i18n mirrors, එහි පළමු PR 
 gh workflow run preview-artifact.yml -f pr_number=<N>   # හෝ `preview-artifact` label එක එක් කරන්න
 gh run download <run-id> --name preview-artifact-pr<N>-<sha7> --dir preview
 cd preview && sha256sum -c SHA256SUMS
-gh attestation verify nexusai-*.tgz --repo cheaper-inference/NexusAI
+gh attestation verify nexusai-*.tgz --repo kumarsumit68439-code/nexus-ai
 npm install -g ./nexusai-*.tgz                          # පෙරදසුන් ස්ථාපනය
 ```
 

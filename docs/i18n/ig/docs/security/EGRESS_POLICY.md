@@ -55,7 +55,7 @@ export function parseProxyFamily(value: unknown): ProxyFamily {
 
 ## Ihe Mere O Ji Dị
 
-Ewebata ya na PR [#3777](https://github.com/cheaper-inference/NexusAI/pull/3777). Nsogbu ndị na-akpali akpali:
+Ewebata ya na PR [#3777](https://github.com/kumarsumit68439-code/nexus-ai/pull/3777). Nsogbu ndị na-akpali akpali:
 
 | Nsogbu                                      | Ihe ntuziaka na-edozi                                                                                                                                                                                                                                                                                                          |
 | ------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |

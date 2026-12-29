@@ -1,1 +1,1 @@
-- With the Bifrost sidecar configured and a redaction switch on, `/api/v1/relay/chat/completions` now takes the normal path, so redaction applies. ([#24082](https://github.com/cheaper-inference/NexusAI/pull/24082))
+- With the Bifrost sidecar configured and a redaction switch on, `/api/v1/relay/chat/completions` now takes the normal path, so redaction applies. ([#24082](https://github.com/kumarsumit68439-code/nexus-ai/pull/24082))

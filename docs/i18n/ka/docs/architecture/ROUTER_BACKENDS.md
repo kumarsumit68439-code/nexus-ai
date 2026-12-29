@@ -4,7 +4,7 @@
 
 ---
 
-> **სტატუსი:** მიღებული ·** კონტექსტი:** [#5670](https://github.com/cheaper-inference/NexusAI/issues/5670), [#5603](https://github.com/cheaper-inference/NexusAI/issues/5603) ·** კონტრაქტი:** `domain/routing/routerBackends.ts` (აკრეფილი რეესტრის — კოდი ჩნდება [#5868](https://github.com/cheaper-inference/NexusAI/pull/5868) ით)
+> **სტატუსი:** მიღებული ·** კონტექსტი:** [#5670](https://github.com/kumarsumit68439-code/nexus-ai/issues/5670), [#5603](https://github.com/kumarsumit68439-code/nexus-ai/issues/5603) ·** კონტრაქტი:** `domain/routing/routerBackends.ts` (აკრეფილი რეესტრის — კოდი ჩნდება [#5868](https://github.com/kumarsumit68439-code/nexus-ai/pull/5868) ით)
 
 ეს ADR ასახავს, თუ როგორ უკავშირდება ერთმანეთს `ts` (მშობლიური), `bifrost`, `cliproxy`, `9router` და VibeProxy-თან თავსებადი ძრავები, ასე რომ, კონტრიბუტორები წყვეტენ ორი რამის შერწყმას, რომლებიც არქიტექტურულად განსხვავდება. იგი ასახავს აკრეფილ რეესტრს, რომელიც შემოღებულ იქნა როუტერის-backend-რეგისტრის მუშაობის მიერ, როგორც ამ მოდელის სიმართლის ერთადერთი წყარო.
 
@@ -32,7 +32,7 @@
 
 ## რეესტრის — ერთი წყარო სიმართლე
 
-`domain/routing/routerBackends.ts` კონტრაქტი (კოდი იწერება [#5868](https://github.com/cheaper-inference/NexusAI/pull/5868) თან) ერთხელ აცხადებს ყველა ძრავას თავისი სასიცოცხლო ციკლით, შესაძლებლობებით, სერვისის იდენტობით, ნაგულისხმევი პორტით, ჯანმრთელობის კონფიგურაციით და ტელემეტრიის მხარდაჭერით. მომხმარებლები ათვალიერებენ ძრავებს `getRouterBackend(id)`, `listRouterBackends()` და `listRouterBackendsByCapability(cap)` მეშვეობით, ყოველი გვერდითი კარის სპეციალური გარსაცმის ნაცვლად.
+`domain/routing/routerBackends.ts` კონტრაქტი (კოდი იწერება [#5868](https://github.com/kumarsumit68439-code/nexus-ai/pull/5868) თან) ერთხელ აცხადებს ყველა ძრავას თავისი სასიცოცხლო ციკლით, შესაძლებლობებით, სერვისის იდენტობით, ნაგულისხმევი პორტით, ჯანმრთელობის კონფიგურაციით და ტელემეტრიის მხარდაჭერით. მომხმარებლები ათვალიერებენ ძრავებს `getRouterBackend(id)`, `listRouterBackends()` და `listRouterBackendsByCapability(cap)` მეშვეობით, ყოველი გვერდითი კარის სპეციალური გარსაცმის ნაცვლად.
 
 | Backend     | სიცოცხლის ციკლი | სერვისი (ღერძი A) | სარელეო უკანა ნაწილი (ღერძი B) | ჯანმრთელობა   | ნაგულისხმევი პორტი |
 | ----------- | --------------- | ----------------- | ------------------------------ | ------------- | ------------------ |
@@ -42,7 +42,7 @@
 | `9router`   | `supervised`    | `9router`         | — (პროვაიდერი)                 | `/api/health` | 20130              |
 | `vibeproxy` | `external`      | —                 | — (პროვაიდერის ადაპტერი)       | `/v1/models`  | —                  |
 
-¹ Bifrost-ის დაწინაურება `supervised` ჩაშენებულ სერვისში (installable/startable `/api/services/bifrost/` დან) თვალყურს ადევნებს [#5817](https://github.com/cheaper-inference/NexusAI/pull/5817) ში; სანამ არ გაერთიანდება, Bifrost არის `external` -only (მიწვდომა მხოლოდ `BIFROST_BASE_URL` საშუალებით).
+¹ Bifrost-ის დაწინაურება `supervised` ჩაშენებულ სერვისში (installable/startable `/api/services/bifrost/` დან) თვალყურს ადევნებს [#5817](https://github.com/kumarsumit68439-code/nexus-ai/pull/5817) ში; სანამ არ გაერთიანდება, Bifrost არის `external` -only (მიწვდომა მხოლოდ `BIFROST_BASE_URL` საშუალებით).
 
 `capabilities` (`chat`, `responses`, `streaming`, `tools`, `vision`, `oauth-backed`, `dashboard-embed`, `model-sync`, `native-hot-path`) აბონენტებს ნება მიეცით გაფილტრონ ის, რისი გაკეთებაც რეალურად შეუძლია ძრავას, ვიდრე მყარი კოდირების თითო id ფილიალებში.
 
@@ -103,7 +103,7 @@
   - `ts` / შემდგომი დაბრუნება: მშობლიური `open-sse` translator/executor მილსადენი.
 - **გაგრილება:** per-`baseUrl` წარუმატებლობის გაგრილება `bifrostCooldown.ts` ში.
 
-შერჩევა არის** ყველაფერი ან არაფერი სარელეო დონეზე დღეს** — არ არსებობს თითო პროვაიდერის ან თითო მოთხოვნის ძრავის გაცვლა `release/v3.8.43` ზე. თითო მოთხოვნის კარიბჭეს ემატება sidecar-manifest ნამუშევარი ( [#5869](https://github.com/cheaper-inference/NexusAI/pull/5869) manifest + [#5870](https://github.com/cheaper-inference/NexusAI/pull/5870) `shouldTryBifrostForRequest`), რომელიც საშუალებას აძლევს `auto` მარშრუტს მხოლოდ მანიფესტის უფლებამოსილ პროვაიდერებს Bifrost-ით.
+შერჩევა არის** ყველაფერი ან არაფერი სარელეო დონეზე დღეს** — არ არსებობს თითო პროვაიდერის ან თითო მოთხოვნის ძრავის გაცვლა `release/v3.8.43` ზე. თითო მოთხოვნის კარიბჭეს ემატება sidecar-manifest ნამუშევარი ( [#5869](https://github.com/kumarsumit68439-code/nexus-ai/pull/5869) manifest + [#5870](https://github.com/kumarsumit68439-code/nexus-ai/pull/5870) `shouldTryBifrostForRequest`), რომელიც საშუალებას აძლევს `auto` მარშრუტს მხოლოდ მანიფესტის უფლებამოსილ პროვაიდერებს Bifrost-ით.
 
 ## დაფასთან ინტეგრაცია
 

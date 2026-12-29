@@ -4,7 +4,7 @@
 
 import type { AgentSkill, SkillArea, SkillCategory } from "@/lib/agentSkills/types";
 
-const REPO = "cheaper-inference/NexusAI";
+const REPO = "kumarsumit68439-code/nexus-ai";
 const BRANCH = "main";
 const SKILL_PATH = "skills";
 

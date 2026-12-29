@@ -4,7 +4,7 @@
 
 ---
 
-Ta dokument beleži odločitev o izvajanju za [izdajo #7854](https://github.com/cheaper-inference/NexusAI/issues/7854). Javni izdelki so predstavljeni kot štiri družine ponudnikov. Regija so podatki o povezavi in ne ločen izdelek.
+Ta dokument beleži odločitev o izvajanju za [izdajo #7854](https://github.com/kumarsumit68439-code/nexus-ai/issues/7854). Javni izdelki so predstavljeni kot štiri družine ponudnikov. Regija so podatki o povezavi in ne ločen izdelek.
 
 ## Odločitev
 

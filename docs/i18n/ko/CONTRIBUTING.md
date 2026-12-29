@@ -22,7 +22,7 @@ Thank you for your interest in contributing! This guide covers everything you ne
 ### 복제 및 설치
 
 ```bash
-git clone https://github.com/cheaper-inference/NexusAI.git
+git clone https://github.com/kumarsumit68439-code/nexus-ai.git
 cd NexusAI
 npm ci --ignore-scripts
 npm run setup:dev
@@ -407,7 +407,7 @@ handler/executor 내부에서 클라이언트에 전달되는 오류 메시지�
 
 6. PR 를 열고 설명에 `Closes #<issue>` 추가합니다.
 
-[무료 요금제 변경 사항을 보고하세요](https://github.com/cheaper-inference/NexusAI/issues/new?template=free_tier_change.yml). 이슈 쓰기가 활성화되면 일일 감지기가 누구나 선택할 수 있는 `catalog-drift` 이슈를 엽니다.
+[무료 요금제 변경 사항을 보고하세요](https://github.com/kumarsumit68439-code/nexus-ai/issues/new?template=free_tier_change.yml). 이슈 쓰기가 활성화되면 일일 감지기가 누구나 선택할 수 있는 `catalog-drift` 이슈를 엽니다.
 
 ---
 
@@ -446,4 +446,4 @@ VPS 배포에는 `npm run build`가 아닌 `npm run build:release`를 사용하�
 - **API 참조** : [`docs/reference/API_REFERENCE.md`](docs/reference/API_REFERENCE.md) 참조
 - **보안 문서** : [`docs/security/CLI_TOKEN.md`](docs/security/CLI_TOKEN.md), [`docs/security/ROUTE_GUARD_TIERS.md`](docs/security/ROUTE_GUARD_TIERS.md), [`docs/security/ERROR_SANITIZATION.md`](docs/security/ERROR_SANITIZATION.md), [`docs/security/PUBLIC_CREDS.md`](docs/security/PUBLIC_CREDS.md)
 - **운영 문서** : [`docs/ops/SQLITE_RUNTIME.md`](docs/ops/SQLITE_RUNTIME.md)
-- **문제** : [github.com/cheaper-inference/NexusAI/issues](https://github.com/cheaper-inference/NexusAI/issues)
+- **문제** : [github.com/kumarsumit68439-code/nexus-ai/issues](https://github.com/kumarsumit68439-code/nexus-ai/issues)

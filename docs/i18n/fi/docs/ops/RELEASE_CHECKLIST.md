@@ -36,7 +36,7 @@ npm run test:e2e           # valinnainen mutta suositeltava
 
 `npm-publish.yml` julkaisee** npm Trusted Publishing (OIDC)** oletusarvoisesti: `stage-npm` työ (github-isännöity) vaihtaa GitHub:n id-tunnuksen lyhytaikaiseen npm-valtuutukseen kyseiselle suoritukselle. — ei pitkäaikaista npm-tunnusta arkiston salaisuuksissa, ei 2FA-kehotetta, alkuperä liitetty. Tämä on ohittaa npm-sanktiot nyt, kun tunnukset, jotka ohittavat 2FA:n, poistetaan käytöstä; se palauttaa projektin täysin automaattisen kulun v3.8.48:aan asti säilyttäen samalla WS1.3 -takuun (vuotanut merkki ei voi julkaista yksin — tä ei ole).
 
-**Kertakäyttöinen asennus (omistaja):** npmjs.com → -paketti `nexusai` → Asetukset → _Trusted Publisher_ → GitHub: omistaja `diegosouzapw`, repo `NexusAI`, työnkulku `npm-publish.yml` (ympäristö: ei mitään). Kunnes se on olemassa, automaattinen vaihe epäonnistuu komennolla `ENEEDAUTH`: lähetä uudelleen komennolla `publish_mode=staged` (alla) tai `direct`.
+**Kertakäyttöinen asennus (omistaja):** npmjs.com → -paketti `nexusai` → Asetukset → _Trusted Publisher_ → GitHub: omistaja `kumarsumit68439-code`, repo `NexusAI`, työnkulku `npm-publish.yml` (ympäristö: ei mitään). Kunnes se on olemassa, automaattinen vaihe epäonnistuu komennolla `ENEEDAUTH`: lähetä uudelleen komennolla `publish_mode=staged` (alla) tai `direct`.
 
 Lähetä `npm-publish.yml` ehdokasviitteeseen `dry_run=true` :llä vahvistaaksesi sen tarballin ja asentaaksesi matriisin julkaisematta. Ajon yhteenveto tallentaa SHA-256.
 
@@ -59,9 +59,9 @@ npm-publish-työnkulku ei enää julkaise suoraan: se käynnistää pakatun tarb
 
 **Docker Hub `latest` (pakollinen jokaisessa vakaassa SemVer julkaisussa):** `docker-publish` työnkulussa on oltava tunniste** molemmat** `X.Y.Z` ja kun `should-promote-latest.sh` on samaa mieltä, tämä on korkein vakaa SemVer, `:latest`** sama tiivistelmä** . Työn jälkeen: Hub `latest` digest on yhtä suuri kuin uusi SemVer digest ja `last_updated` siirretty. Älä jätä `:latest` ää vanhempaan koontiversioon, kun julkaisutiedot puhuvat vain gitissä olevista korjauksista. Luo pikakäynnistykset käytä `:latest`; GitOps pitäisi jatkaa `X.Y.Z` kiinnittämistä. Katso [Docker -vapautuskanavat](../guides/DOCKER_GUIDE.md#release-channels) ja #10317.
 
-**Docker Hub -organisaation tietovarasto (`cheaperinference/nexusai`):** Docker Hub ei voi siirtää arkistoa nimiavaruuksien välillä, joten `diegosouzapw/nexusai` säilyttää vetohistoriansa ja jokaisen julkaisun, ja `docker-publish` :n `mirror-org-dockerhub` -työ kopioi jokaisen julkaistun version (ja `:latest` ylennyksen yhteydessä) `ghcr.io/cheaper-inference/nexusai` :sta organisaation arkistoon. Se tarvitsee `DOCKERHUB_ORG_USERNAME` / `DOCKERHUB_ORG_TOKEN` salaisuudet; ilman niitä työ pysyy vihreänä "Docker Hub org -peili ohitettu" -varoituksen kanssa ja muut rekisterit julkaistaan normaalisti. Jos haluat julkaista julkaistun version siellä myöhemmin, suorita** Toiminnot → Peilaa Docker -kuva Docker Hubiin org → Suorita työnkulku** `version=X.Y.Z` llä (ja `promote_latest` korkeimmalle vakaalle versiolle): se kopioi olemassa olevat kuvat, ei uudelleenrakentamista. Tämän arkiston Docker Hub -yleiskatsaus on asetettu käsin: sitä muokkaava API hylkää organisaation käyttöoikeudet. Liitä `deploy/dockerhub/README.md`:n sisältö, sama tiedosto, jonka julkaisutyönkulku lähettää `diegosouzapw/nexusai`:lle.
+**Docker Hub -organisaation tietovarasto (`kumarsumit68439-code/nexusai`):** Docker Hub ei voi siirtää arkistoa nimiavaruuksien välillä, joten `kumarsumit68439-code/nexusai` säilyttää vetohistoriansa ja jokaisen julkaisun, ja `docker-publish` :n `mirror-org-dockerhub` -työ kopioi jokaisen julkaistun version (ja `:latest` ylennyksen yhteydessä) `ghcr.io/cheaper-inference/nexusai` :sta organisaation arkistoon. Se tarvitsee `DOCKERHUB_ORG_USERNAME` / `DOCKERHUB_ORG_TOKEN` salaisuudet; ilman niitä työ pysyy vihreänä "Docker Hub org -peili ohitettu" -varoituksen kanssa ja muut rekisterit julkaistaan normaalisti. Jos haluat julkaista julkaistun version siellä myöhemmin, suorita** Toiminnot → Peilaa Docker -kuva Docker Hubiin org → Suorita työnkulku** `version=X.Y.Z` llä (ja `promote_latest` korkeimmalle vakaalle versiolle): se kopioi olemassa olevat kuvat, ei uudelleenrakentamista. Tämän arkiston Docker Hub -yleiskatsaus on asetettu käsin: sitä muokkaava API hylkää organisaation käyttöoikeudet. Liitä `deploy/dockerhub/README.md`:n sisältö, sama tiedosto, jonka julkaisutyönkulku lähettää `kumarsumit68439-code/nexusai`:lle.
 
-Sama työnkulku kopioi myös jokaisen julkaisun vanhaan GHCR pakettiin `ghcr.io/diegosouzapw/nexusai` 30.6.2027 asti, joten siihen edelleen kiinnitetyt asennukset päivittyvät jatkuvasti. sen hakemistossa on "siirretty `ghcr.io/cheaper-inference/nexusai`" -kuvaus. Se tarvitsee `GHCR_LEGACY_TOKEN` salaisuuden (perinteinen henkilökohtainen `diegosouzapw` -pääsytunnus, jossa on `write:packages`); ilman sitä työ ohitetaan "Vanha GHCR peili ohitettu" -varoituksen kanssa.
+Sama työnkulku kopioi myös jokaisen julkaisun vanhaan GHCR pakettiin `ghcr.io/kumarsumit68439-code/nexusai` 30.6.2027 asti, joten siihen edelleen kiinnitetyt asennukset päivittyvät jatkuvasti. sen hakemistossa on "siirretty `ghcr.io/cheaper-inference/nexusai`" -kuvaus. Se tarvitsee `GHCR_LEGACY_TOKEN` salaisuuden (perinteinen henkilökohtainen `kumarsumit68439-code` -pääsytunnus, jossa on `write:packages`); ilman sitä työ ohitetaan "Vanha GHCR peili ohitettu" -varoituksen kanssa.
 
 ### Ehdokaskuva jäädytettyyn julkaisuun
 
@@ -71,7 +71,7 @@ Sama työnkulku kopioi myös jokaisen julkaisun vanhaan GHCR pakettiin `ghcr.io/
 
 Kun työnkulku saavuttaa oletushaaran, [DigitalOcean Marketplace -kuvatyönkulku](../../.github/workflows/digitalocean-marketplace.yml) voi seurata onnistuneesti** Julkaise Docker Hubissa** ajaa vakaata tunnistetta. Arkistomuuttuja `DO_MARKETPLACE_AUTO` käyttää oletusarvoisesti manuaalista lähetystä vain, kun se ei ole asetettu tai `off`. Käytä `build` tilannekuvaa varten ja HTTPS savutesti tai `submit` lähettääksesi myös testatun tilannekuvan tarkistettavaksi. Automaattinen ajaa ohittaa versiot olemassa olevalla tilannekuvalla.
 
-Lähetä manuaalisesti julkaisuversion kanssa uudelleen rakentamista varten. Oletusarvoinen `submit=false` rakentaa ja savutestaa; `submit=true` esittää myös. Molemmat triggerit vaativat vastaavat tiivistelmät julkaisutunnisteelle ja `cheaperinference/nexusai:latest`. Katso [kuvasarjasta](../../deploy/digitalocean/README.md) kirjautumistiedot ja yritystietojen vahvistus.
+Lähetä manuaalisesti julkaisuversion kanssa uudelleen rakentamista varten. Oletusarvoinen `submit=false` rakentaa ja savutestaa; `submit=true` esittää myös. Molemmat triggerit vaativat vastaavat tiivistelmät julkaisutunnisteelle ja `kumarsumit68439-code/nexusai:latest`. Katso [kuvasarjasta](../../deploy/digitalocean/README.md) kirjautumistiedot ja yritystietojen vahvistus.
 
 ## Hotfix-pikakaista (tunniste `hotfix`)
 
@@ -385,19 +385,19 @@ Suorita todellisen leikkauksen kuivaajo, kun 3.9.0:n vapautusjäädytys on viel�
 
 ```bash
 # 1. Dry-run on the current tip with rehearsal parameters
-npm run release:dry-run-lts-cut -- --target-version 3.8.58 --previous-tag v3.8.57 \
+npm run release:dry-run-lts-cut -- --target-version 3.8.58 --previous-tag v1.0.0 \
   --advisory freeze,base-green
 
 # 2. Execute against a FORK remote (origin, or any remote whose URL is the canonical
 #    repository, is refused; every step asks for confirmation on the terminal)
 git remote add rehearsal https://github.com/<you>/NexusAI.git
 node scripts/release/dry-run-lts-cut.mjs --execute --remote rehearsal \
-  --target-version 3.8.58 --previous-tag v3.8.57 --advisory freeze,base-green
+  --target-version 3.8.58 --previous-tag v1.0.0 --advisory freeze,base-green
 
 # 3. Exercise the dormant workflows in the fork (workflow_dispatch where the dry-run
 #    reports a canonical-repository pin), then roll back
 node scripts/release/dry-run-lts-cut.mjs --execute --rollback --remote rehearsal \
-  --target-version 3.8.58 --previous-tag v3.8.57 --advisory freeze,base-green
+  --target-version 3.8.58 --previous-tag v1.0.0 --advisory freeze,base-green
 ```
 
 Kehitysbump commit on rakennettu git-putkistolla (työpuuhun ei kosketa) ja se tekee samat viisi tiedostoa kuin cycl-open commit: `package.json`, `open-sse/package.json`, `electron/package.json`, `package-lock.json` ja `docs/openapi.yaml`. `[4.0.0]` CHANGELOG -osio ja sen i18n-peilit avataan `develop` ssa jälkeenpäin, ennen sen ensimmäistä PR. Käsikirjoitus ei koskaan muutu npm dist-tags — harjoittelee niitä scratch-paketissa.
@@ -410,7 +410,7 @@ Kehitysbump commit on rakennettu git-putkistolla (työpuuhun ei kosketa) ja se t
 gh workflow run preview-artifact.yml -f pr_number=<N>   # or add the `preview-artifact` label
 gh run download <run-id> --name preview-artifact-pr<N>-<sha7> --dir preview
 cd preview && sha256sum -c SHA256SUMS
-gh attestation verify nexusai-*.tgz --repo cheaper-inference/NexusAI
+gh attestation verify nexusai-*.tgz --repo kumarsumit68439-code/nexus-ai
 npm install -g ./nexusai-*.tgz                          # preview install
 ```
 

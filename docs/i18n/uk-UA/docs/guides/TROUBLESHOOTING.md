@@ -226,7 +226,7 @@ Avast і AVG запускають евристику, яка позначає ф
      [System.IO.File]::ReadAllBytes("$PWD\NexusAI.Setup.<version>.exe"))
    [Convert]::ToBase64String($b)
    ```
-   Результат має відповідати `latest.yml` → `sha512`. Якщо ні, видаліть файл і повторно завантажте лише зі [сторінки випусків GitHub](https://github.com/cheaper-inference/NexusAI/releases).
+   Результат має відповідати `latest.yml` → `sha512`. Якщо ні, видаліть файл і повторно завантажте лише зі [сторінки випусків GitHub](https://github.com/kumarsumit68439-code/nexus-ai/releases).
 2. **Відновити + exclude** — відновіть відкочені елементи з карантину та додайте виключення для `%LOCALAPPDATA%\Programs\NexusAI` (Налаштування Kaspersky → → Загрози та виключення), а потім перевстановіть.
 3. **Повідомити про помилковий результат** — <https://opentip.kaspersky.com/>. Звіти FP, надіслані користувачами, справді прискорюють додавання до білого списку.
 
@@ -410,7 +410,7 @@ NexusAI автоматично оновлює токени. Якщо пробл�
 2. **Постійне виправлення:** Явно прив’яжіть порт до IPv4, використавши `-p 127.0.0.1:20128:20128` у команді `docker run`:
    ```bash
    docker run -d --name nexusai --restart unless-stopped --stop-timeout 40 \
-     -p 127.0.0.1:20128:20128 -v nexusai-data:/app/data cheaperinference/nexusai:latest
+     -p 127.0.0.1:20128:20128 -v nexusai-data:/app/data kumarsumit68439-code/nexusai:latest
    ```
    Це примусово встановлює прив’язку до IPv4, а також запобігає доступу до проксі через усі інтерфейси хоста.
 
@@ -814,7 +814,7 @@ nexusai serve --ready-timeout 180000
 
 ## Все ще застрягли?
 
-- **Проблеми GitHub** : [github.com/cheaper-inference/NexusAI/issues](https://github.com/cheaper-inference/NexusAI/issues)
+- **Проблеми GitHub** : [github.com/kumarsumit68439-code/nexus-ai/issues](https://github.com/kumarsumit68439-code/nexus-ai/issues)
 - **Архітектура** : див. [`docs/architecture/ARCHITECTURE.md`](../architecture/ARCHITECTURE.md) для внутрішніх деталей
 - **Довідник API** : див. [`docs/reference/API_REFERENCE.md`](../reference/API_REFERENCE.md) для всіх кінцевих точок
 - **Інформаційна панель здоров'я** : перевірити** Інформаційна панель → Health** для стану системи в реальному часі

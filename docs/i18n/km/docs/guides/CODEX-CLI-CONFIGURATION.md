@@ -478,7 +478,7 @@ codex debug models --bundled       # រាយកាតាឡុកម៉ូដ�
 | វគ្គបន្តផ្លាស់ប្តូរគណនី / ការបន្តឃ្លាំងសម្ងាត់ភ្លាមៗត្រូវបានបាត់បង់នៅចន្លោះវេន | ភាពស្និទ្ធស្នាលសម័យ TTL គឺ `0` (បិទ)                                   | `sessionAffinityTtlMs`   |
 | ការតភ្ជាប់ត្រូវបានបញ្ចប់ដោយហេតុផលពាក់កណ្តាលដោយមិនមានការជំរុញឱ្យអតិថិជនប្រឈមមុខ | ស្ទ្រីម idle watchdog ត្រូវបានបាញ់បន្ទាប់ពី 10 នាទីដោយគ្មានកំណាត់ខាងលើ | `STREAM_IDLE_TIMEOUT_MS` |
 
-ការពិភាក្សាដែលពាក់ព័ន្ធ៖ [#7126](https://github.com/cheaper-inference/NexusAI/discussions/7126) (ការទម្លាក់កិច្ចការយូរ), [#5718](https://github.com/cheaper-inference/NexusAI/discussions/5718) (ហេតុអ្វីបានជាភាពស្និទ្ធស្នាលត្រូវបានបិទ)។ ការតាមដាន៖ [#7287](https://github.com/cheaper-inference/NexusAI/issues/7287) ។
+ការពិភាក្សាដែលពាក់ព័ន្ធ៖ [#7126](https://github.com/kumarsumit68439-code/nexus-ai/discussions/7126) (ការទម្លាក់កិច្ចការយូរ), [#5718](https://github.com/kumarsumit68439-code/nexus-ai/discussions/5718) (ហេតុអ្វីបានជាភាពស្និទ្ធស្នាលត្រូវបានបិទ)។ ការតាមដាន៖ [#7287](https://github.com/kumarsumit68439-code/nexus-ai/issues/7287) ។
 
 ### 1. ភាពស្និទ្ធស្នាលនៃវគ្គ — ការសន្ទនាមួយទៅគណនីមួយ។
 

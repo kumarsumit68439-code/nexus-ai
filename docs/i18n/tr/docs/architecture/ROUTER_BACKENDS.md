@@ -4,7 +4,7 @@
 
 ---
 
-> **Durum:** Kabul edildi ·** Bağlam:** [#5670](https://github.com/cheaper-inference/NexusAI/issues/5670), [#5603](https://github.com/cheaper-inference/NexusAI/issues/5603) ·** Sözleşme:** `domain/routing/routerBackends.ts` (yazılan kayıt defteri — kodu [#5868](https://github.com/cheaper-inference/NexusAI/pull/5868) ile birlikte gelir)
+> **Durum:** Kabul edildi ·** Bağlam:** [#5670](https://github.com/kumarsumit68439-code/nexus-ai/issues/5670), [#5603](https://github.com/kumarsumit68439-code/nexus-ai/issues/5603) ·** Sözleşme:** `domain/routing/routerBackends.ts` (yazılan kayıt defteri — kodu [#5868](https://github.com/kumarsumit68439-code/nexus-ai/pull/5868) ile birlikte gelir)
 
 Bu ADR, `ts` (yerel), `bifrost`, `cliproxy`, `9router` ve VibeProxy uyumlu motorların birbirleriyle nasıl ilişkili olduğunu belirler, böylece katkıda bulunanlar mimari açıdan farklı iki şeyi birleştirmeyi bırakır. Bu model için tek doğruluk kaynağı olarak yönlendirici-arka uç-kayıt çalışması tarafından sunulan yazılan kayıt defterini belgelemektedir.
 
@@ -26,7 +26,7 @@ Kaçınılması gereken hata: "gömülü hizmet" ile "yönlendirme arka ucunu" t
 
 ## Kayıt defteri — tek gerçek kaynak
 
-`domain/routing/routerBackends.ts` sözleşmesi (kod [#5868](https://github.com/cheaper-inference/NexusAI/pull/5868) ile gelir), yaşam döngüsü, yetenekleri, hizmet kimliği, varsayılan bağlantı noktası, sistem durumu yapılandırması ve telemetri desteğiyle her motoru bir kez bildirir. Tüketiciler, her sepet için özel kaplama yapmak yerine motorları `getRouterBackend(id)`, `listRouterBackends()` ve `listRouterBackendsByCapability(cap)` aracılığıyla arıyorlar.
+`domain/routing/routerBackends.ts` sözleşmesi (kod [#5868](https://github.com/kumarsumit68439-code/nexus-ai/pull/5868) ile gelir), yaşam döngüsü, yetenekleri, hizmet kimliği, varsayılan bağlantı noktası, sistem durumu yapılandırması ve telemetri desteğiyle her motoru bir kez bildirir. Tüketiciler, her sepet için özel kaplama yapmak yerine motorları `getRouterBackend(id)`, `listRouterBackends()` ve `listRouterBackendsByCapability(cap)` aracılığıyla arıyorlar.
 
 | Arka uç     | Yaşam döngüsü | Servis (A ekseni) | Röle arka ucu (eksen B) | Sağlık        | Varsayılan bağlantı noktası |
 | ----------- | ------------- | ----------------- | ----------------------- | ------------- | --------------------------- |
@@ -36,7 +36,7 @@ Kaçınılması gereken hata: "gömülü hizmet" ile "yönlendirme arka ucunu" t
 | `9router`   | `supervised`  | `9router`         | — (sağlayıcı)           | `/api/health` | 20130                       |
 | `vibeproxy` | `external`    | —                 | — (sağlayıcı adaptörü)  | `/v1/models`  | —                           |
 
-¹ Bifrost'un `supervised` yerleşik hizmetine ( `/api/services/bifrost/` installable/startable ) tanıtımı [#5817](https://github.com/cheaper-inference/NexusAI/pull/5817) izlenir; Birleşene kadar Bifrost `external` -only (yalnızca `BIFROST_BASE_URL` yoluyla ulaşılabilir).
+¹ Bifrost'un `supervised` yerleşik hizmetine ( `/api/services/bifrost/` installable/startable ) tanıtımı [#5817](https://github.com/kumarsumit68439-code/nexus-ai/pull/5817) izlenir; Birleşene kadar Bifrost `external` -only (yalnızca `BIFROST_BASE_URL` yoluyla ulaşılabilir).
 
 `capabilities` (`chat`, `responses`, `streaming`, `tools`, `vision`, `oauth-backed`, `dashboard-embed`, `model-sync`, `native-hot-path`), arayanların kimlik başına dalları sabit kodlamak yerine bir motorun gerçekte ne yapabileceğine göre filtreleme yapmasına olanak tanır.
 
@@ -96,7 +96,7 @@ Yalnızca geçiş proxy yolu `/api/v1/relay/chat/completions` bir gönderme arka
   - `ts` / geri dönüş sonrası: yerel `open-sse` translator/executor ardışık düzeni.
 - **Sakin ol:** `bifrostCooldown.ts` per-`baseUrl` hatası bekleme süresi.
 
-Seçim:** bugün bayrak yarışı seviyesinde ya hep ya hiç** — `release/v3.8.43` sağlayıcı başına veya istek başına motor değişimi yoktur. İstek başına kapı, `auto` yalnızca bildirime uygun sağlayıcıları Bifrost aracılığıyla yönlendirmesine olanak tanıyan sepet bildirim çalışması ( [#5869](https://github.com/cheaper-inference/NexusAI/pull/5869) manifest + [#5870](https://github.com/cheaper-inference/NexusAI/pull/5870) `shouldTryBifrostForRequest`) tarafından ekleniyor.
+Seçim:** bugün bayrak yarışı seviyesinde ya hep ya hiç** — `release/v3.8.43` sağlayıcı başına veya istek başına motor değişimi yoktur. İstek başına kapı, `auto` yalnızca bildirime uygun sağlayıcıları Bifrost aracılığıyla yönlendirmesine olanak tanıyan sepet bildirim çalışması ( [#5869](https://github.com/kumarsumit68439-code/nexus-ai/pull/5869) manifest + [#5870](https://github.com/kumarsumit68439-code/nexus-ai/pull/5870) `shouldTryBifrostForRequest`) tarafından ekleniyor.
 
 ## Dashboard entegrasyonu
 

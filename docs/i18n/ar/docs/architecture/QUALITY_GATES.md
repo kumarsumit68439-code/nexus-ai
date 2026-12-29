@@ -477,7 +477,7 @@ node scripts/quality/check-quality-ratchet.mjs --only coverage. --require-tighte
   أبداً مطالبة الإصدار. باستخدام `-- --check` لا يكتب شيئاً ويخرج بالرمز 1 عندما يتغير أي ملف
   أو تحتاج قيمة مُدارة إلى تعديل يدوي (مع إدراج كليهما)؛ ويخرج بالرمز 2 عند حدوث
   فشل في البنية التحتية. يطبع `--json` النتيجة بصيغة JSON. تجمع خطوة `docker-pulls` أعداد
-  التنزيلات الخاصة بـ `diegosouzapw/nexusai` و`cheaperinference/nexusai` على Docker Hub، وتكتب الشارة المنسّقة إلى
+  التنزيلات الخاصة بـ `kumarsumit68439-code/nexusai` و`kumarsumit68439-code/nexusai` على Docker Hub، وتكتب الشارة المنسّقة إلى
   `docs/badges/docker-pulls.json`. تُتخطّى الخطوة في `--check`، ويستمر التحديث مع إبقاء ملف الشارة الحالي كما هو
   إذا فشل طلب إلى Docker Hub.
 - يمثّل `docs/reference/derived-facts.json` لقطة الحقائق التي استخدمها آخر تحديث. ولا يكتبها إلا
@@ -807,7 +807,7 @@ DRIFT. ويتطلب تفعيله في `nightly-release-green.yml` أيضًا `se
 measured".
 
 يقرأ نطاق الإصدار **حالة المستودع التي تُحدّث وفق جدول زمني — وليس لكل طلب PR.**
-يعرض `gh api repos/cheaper-inference/NexusAI/code-scanning/default-setup`
+يعرض `gh api repos/kumarsumit68439-code/nexus-ai/code-scanning/default-setup`
 القيمتين `state: configured` و`schedule: weekly`: وهذا هو فحص الإعداد الافتراضي لـ GitHub، وليس تحليلًا
 لكل عملية دفع. النتيجة: بعد دمج طلب PR يُصلح التنبيهات، يستمر نطاق الإصدار في قراءة
 العدد القديم الأعلى حتى تشغيل الفحص المجدول التالي. يُحكم على طلبات PR المفتوحة ضمن نطاق طلب PR،

@@ -502,7 +502,7 @@ base resolve କରାଯାଇପାରିଲା ନାହିଁ। Exit 2 କ�
   ଏବଂ `check:agent-skills-sync` pass କରିବା ଆବଶ୍ୟକ; `--check` ଏବଂ `--only`
   ଏହାକୁ ବାହାରେ ରଖିଲେ skipped; ବିଫଳତା ହେଲେ exit 2)। `changelog` step opt-in (`--with-changelog`, କେବଳ release profile)। `--profile=nightly`
   କେବେ ମଧ୍ୟ version claim-କୁ ସ୍ପର୍ଶ କରେ ନାହିଁ। `-- --check` ସହିତ ଏହା କିଛି ଲେଖେ ନାହିଁ ଏବଂ କୌଣସି file
-  ବଦଳିବାକୁ ଥିଲେ କିମ୍ବା କୌଣସି managed value-ରେ manual edit ଆବଶ୍ୟକ ହେଲେ exit 1 କରେ (ଉଭୟକୁ ତାଲିକାଭୁକ୍ତ କରି); infrastructure failure ହେଲେ exit 2। `--json` ଫଳାଫଳକୁ JSON ଭାବେ ପ୍ରିଣ୍ଟ କରେ। `docker-pulls` step Docker Hub-ରେ `diegosouzapw/nexusai` ଏବଂ `cheaperinference/nexusai`-ର pull counts ଯୋଗ କରେ ଏବଂ formatted badge-କୁ `docs/badges/docker-pulls.json`-ରେ ଲେଖେ। `--check` ରେ step-ଟି skipped ହୁଏ, ଏବଂ Docker Hub request ବିଫଳ ହେଲେ refresh ଯେକୌଣସି existing badge file-କୁ ଅକ୍ଷୁଣ୍ଣ ରଖି ଚାଲୁ ରହେ।
+  ବଦଳିବାକୁ ଥିଲେ କିମ୍ବା କୌଣସି managed value-ରେ manual edit ଆବଶ୍ୟକ ହେଲେ exit 1 କରେ (ଉଭୟକୁ ତାଲିକାଭୁକ୍ତ କରି); infrastructure failure ହେଲେ exit 2। `--json` ଫଳାଫଳକୁ JSON ଭାବେ ପ୍ରିଣ୍ଟ କରେ। `docker-pulls` step Docker Hub-ରେ `kumarsumit68439-code/nexusai` ଏବଂ `kumarsumit68439-code/nexusai`-ର pull counts ଯୋଗ କରେ ଏବଂ formatted badge-କୁ `docs/badges/docker-pulls.json`-ରେ ଲେଖେ। `--check` ରେ step-ଟି skipped ହୁଏ, ଏବଂ Docker Hub request ବିଫଳ ହେଲେ refresh ଯେକୌଣସି existing badge file-କୁ ଅକ୍ଷୁଣ୍ଣ ରଖି ଚାଲୁ ରହେ।
 - `docs/reference/derived-facts.json` ହେଉଛି ଶେଷ refresh ବ୍ୟବହାର କରିଥିବା facts-ର snapshot। କେବଳ refresh ଏହାକୁ ଲେଖେ। README SVG generators ଏହାକୁ ପଢ଼ନ୍ତି, ଏବଂ PR-time unit tests committed docs ଏବଂ generated files-କୁ live code ସହିତ ନୁହେଁ, ଏହା ସହିତ ତୁଳନା କରନ୍ତି। suite-ର ଏକମାତ୍ର live comparison ହେଉଛି `tests/unit/check-docs-counts-sync.test.ts`-ର "the release refresh closes the cycle": live facts ସହିତ refresh-ର rewrite plan-କୁ memory-ରେ ପ୍ରୟୋଗ କଲେ ଏହା report ନକରୁଥିବା କୌଣସି STRICT drift ରହେ ନାହିଁ, ଏବଂ ପୁନଃ-planning କିଛି ବଦଳାଏ ନାହିଁ।
 
 ସ୍ଥାନୀୟ ଭାବେ ପୁନରୁତ୍ପାଦନ କରିବାକୁ (ସ୍ଥାନୀୟ run ଡିଫଲ୍ଟ ଭାବେ `release`-କୁ ଧରେ):
@@ -851,7 +851,7 @@ base-red issue ଖୋଲେ। ଏକ ସ୍କିପ୍ କରାଯାଇଥ�
 "not measured" ରିପୋର୍ଟ ହୁଏ।
 
 ରିଲିଜ୍ ପରିସର **ପ୍ରତି PR ଅନୁସାରେ ନୁହେଁ, ଏକ schedule ଅନୁସାରେ ରିଫ୍ରେଶ୍ ହୋଇଥିବା repo state ପଢ଼େ।**
-`gh api repos/cheaper-inference/NexusAI/code-scanning/default-setup` ରିପୋର୍ଟ କରେ
+`gh api repos/kumarsumit68439-code/nexus-ai/code-scanning/default-setup` ରିପୋର୍ଟ କରେ
 `state: configured`, `schedule: weekly`: ଏହା GitHub ର default-setup scan, ପ୍ରତି-push
 ବିଶ୍ଳେଷଣ ନୁହେଁ। ପରିଣାମ: ସତର୍କବାଣୀଗୁଡ଼ିକୁ FIX କରୁଥିବା ଏକ PR merge ହେବା ପରେ,
 ପରବର୍ତ୍ତୀ scheduled scan ଚାଲିବା ପର୍ଯ୍ୟନ୍ତ ରିଲିଜ୍ ପରିସର ପୁରୁଣା, ଅଧିକ count ପଢ଼ିଚାଲେ।

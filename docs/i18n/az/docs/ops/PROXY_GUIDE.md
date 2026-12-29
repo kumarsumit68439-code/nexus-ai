@@ -276,7 +276,7 @@ Bu, təkmilləşdirmədən sonra ilk işə salındıqda bir dəfə baş verir. Y
 
 ## 1proxy Pulsuz Proksi Marketplace
 
-> 🆕** [@oyi77](https://github.com/oyi77) tərəfindən töhfə** — PR [#1847](https://github.com/cheaper-inference/NexusAI/pull/1847) (Məsələ [#1788](https://github.com/cheaper-inference/NexusAI/issues/1788) )
+> 🆕** [@oyi77](https://github.com/oyi77) tərəfindən töhfə** — PR [#1847](https://github.com/kumarsumit68439-code/nexus-ai/pull/1847) (Məsələ [#1788](https://github.com/kumarsumit68439-code/nexus-ai/issues/1788) )
 
 NexusAI ilə inteqrasiya olunur** [1 proksi](https://1proxy-api.aitradepulse.com)** girişi təmin etmək üçün icma platforması** yüzlərlə pulsuz, təsdiqlənmiş proksi** dünyanın hər yerindən. Bu, öz proxy infrastrukturu olmayan istifadəçilər üçün mükəmməldir.
 

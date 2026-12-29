@@ -970,7 +970,7 @@
       "notRequired": "ரேடாருக்கு தற்போது GitHub நட்சத்திரம் தேவையில்லை.",
       "forgotten": "ரேடார் நட்சத்திர அங்கீகாரம் அழிக்கப்பட்டது.",
       "not_starred": "உங்கள் நட்சத்திரத்தை இன்னும் எங்களால் கண்டுபிடிக்க முடியவில்லை. களஞ்சியத்தை நட்சத்திரமிட்டு, மீண்டும் சரிபார்க்கவும்.",
-      "recheckHint": "https://github.com/cheaper-inference/NexusAI, பார்வையிடவும் பின்னர் nexusai radar star --recheck இயக்கவும்.",
+      "recheckHint": "https://github.com/kumarsumit68439-code/nexus-ai, பார்வையிடவும் பின்னர் nexusai radar star --recheck இயக்கவும்.",
       "expired": "GitHub அங்கீகாரம் காலாவதியானது. கட்டளையை மீண்டும் இயக்கவும்.",
       "denied": "GitHub அங்கீகாரம் மறுக்கப்பட்டது.",
       "tryLater": "ரேடார் நட்சத்திர சரிபார்ப்பு தற்காலிகமாக கிடைக்கவில்லை. பிறகு முயற்சிக்கவும்.",

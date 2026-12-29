@@ -4,7 +4,7 @@
 
 ---
 
-> **สถานะ:** ยอมรับแล้ว ·** บริบท:** [#5670](https://github.com/cheaper-inference/NexusAI/issues/5670), [#5603](https://github.com/cheaper-inference/NexusAI/issues/5603) ·** สัญญา:** `domain/routing/routerBackends.ts` (รหัส — ที่พิมพ์รีจิสทรีลงจอดด้วย [#5868](https://github.com/cheaper-inference/NexusAI/pull/5868) )
+> **สถานะ:** ยอมรับแล้ว ·** บริบท:** [#5670](https://github.com/kumarsumit68439-code/nexus-ai/issues/5670), [#5603](https://github.com/kumarsumit68439-code/nexus-ai/issues/5603) ·** สัญญา:** `domain/routing/routerBackends.ts` (รหัส — ที่พิมพ์รีจิสทรีลงจอดด้วย [#5868](https://github.com/kumarsumit68439-code/nexus-ai/pull/5868) )
 
 ADR นี้ระบุว่ากลไกที่เข้ากันได้ `ts` (เนทีฟ), `bifrost`, `cliproxy`, `9router` และ VibeProxy เกี่ยวข้องกันอย่างไร ดังนั้นผู้มีส่วนร่วมจึงหยุดรวมสองสิ่งที่มีความแตกต่างทางสถาปัตยกรรมเข้าด้วยกัน โดยจะบันทึกรีจิสทรีที่พิมพ์ซึ่งแนะนำโดยงานเราเตอร์-แบ็กเอนด์-รีจิสทรีว่าเป็นแหล่งข้อมูลเดียวสำหรับโมเดลนั้น
 
@@ -32,7 +32,7 @@ ADR นี้ระบุว่ากลไกที่เข้ากันไ�
 
 ## รีจิสทรี — แหล่งเดียวของความจริง
 
-สัญญา `domain/routing/routerBackends.ts` (โค้ดลงด้วย [#5868](https://github.com/cheaper-inference/NexusAI/pull/5868) ) ประกาศทุกเอ็นจิ้นครั้งเดียว พร้อมด้วยวงจรการใช้งาน ความสามารถ เอกลักษณ์ของบริการ พอร์ตเริ่มต้น การกำหนดค่าความสมบูรณ์ และการสนับสนุนการวัดและส่งข้อมูลทางไกล ผู้บริโภคค้นหาเครื่องยนต์ผ่าน `getRouterBackend(id)`, `listRouterBackends()` และ `listRouterBackendsByCapability(cap)` แทนที่จะใช้เคสพิเศษแต่ละคัน
+สัญญา `domain/routing/routerBackends.ts` (โค้ดลงด้วย [#5868](https://github.com/kumarsumit68439-code/nexus-ai/pull/5868) ) ประกาศทุกเอ็นจิ้นครั้งเดียว พร้อมด้วยวงจรการใช้งาน ความสามารถ เอกลักษณ์ของบริการ พอร์ตเริ่มต้น การกำหนดค่าความสมบูรณ์ และการสนับสนุนการวัดและส่งข้อมูลทางไกล ผู้บริโภคค้นหาเครื่องยนต์ผ่าน `getRouterBackend(id)`, `listRouterBackends()` และ `listRouterBackendsByCapability(cap)` แทนที่จะใช้เคสพิเศษแต่ละคัน
 
 | แบ็กเอนด์   | วงจรชีวิต    | บริการ (แกน A) | รีเลย์แบ็คเอนด์ (แกน B)       | สุขภาพ        | พอร์ตเริ่มต้น |
 | ----------- | ------------ | -------------- | ----------------------------- | ------------- | ------------- |
@@ -42,7 +42,7 @@ ADR นี้ระบุว่ากลไกที่เข้ากันไ�
 | `9router`   | `supervised` | `9router`      | — (ผู้ให้บริการ)              | `/api/health` | 20130         |
 | `vibeproxy` | `external`   | —              | — (อะแดปเตอร์ของผู้ให้บริการ) | `/v1/models`  | —             |
 
-¹ การโปรโมตของ Bifrost เป็นบริการฝังตัว `supervised` (installable/startable จาก `/api/services/bifrost/`) ถูกติดตามใน [#5817](https://github.com/cheaper-inference/NexusAI/pull/5817) ; จนกว่าจะรวมเข้าด้วยกัน Bifrost คือ `external` -only (เข้าถึงได้ผ่าน `BIFROST_BASE_URL` เพียงอย่างเดียว)
+¹ การโปรโมตของ Bifrost เป็นบริการฝังตัว `supervised` (installable/startable จาก `/api/services/bifrost/`) ถูกติดตามใน [#5817](https://github.com/kumarsumit68439-code/nexus-ai/pull/5817) ; จนกว่าจะรวมเข้าด้วยกัน Bifrost คือ `external` -only (เข้าถึงได้ผ่าน `BIFROST_BASE_URL` เพียงอย่างเดียว)
 
 `capabilities` (`chat`, `responses`, `streaming`, `tools`, `vision`, `oauth-backed`, `dashboard-embed`, `model-sync`, `native-hot-path`) ให้ผู้เรียกกรองตามสิ่งที่กลไกสามารถทำได้จริง แทนที่จะเข้ารหัสยากต่อสาขา id
 
@@ -83,7 +83,7 @@ ADR นี้ระบุว่ากลไกที่เข้ากันไ�
   - `ts` / post-fallback: ไปป์ไลน์ `open-sse` translator/executor ดั้งเดิม
 - **คูลดาวน์:** ต่อคูลดาวน์ความล้มเหลวของ `baseUrl` ใน `bifrostCooldown.ts`
 
-การคัดเลือกก็คือ** ทั้งหมดหรือไม่มีอะไรเลยในระดับรีเลย์วันนี้** — ไม่มีการสลับเอ็นจิ้นต่อผู้ให้บริการหรือตามคำขอบน `release/v3.8.43` ประตูต่อคำขอถูกเพิ่มโดยงาน sidecar-manifest ( [#5869](https://github.com/cheaper-inference/NexusAI/pull/5869) manifest + [#5870](https://github.com/cheaper-inference/NexusAI/pull/5870) `shouldTryBifrostForRequest`) ซึ่งช่วยให้ `auto` กำหนดเส้นทางเฉพาะผู้ให้บริการที่มีสิทธิ์แสดงรายการผ่าน Bifrost
+การคัดเลือกก็คือ** ทั้งหมดหรือไม่มีอะไรเลยในระดับรีเลย์วันนี้** — ไม่มีการสลับเอ็นจิ้นต่อผู้ให้บริการหรือตามคำขอบน `release/v3.8.43` ประตูต่อคำขอถูกเพิ่มโดยงาน sidecar-manifest ( [#5869](https://github.com/kumarsumit68439-code/nexus-ai/pull/5869) manifest + [#5870](https://github.com/kumarsumit68439-code/nexus-ai/pull/5870) `shouldTryBifrostForRequest`) ซึ่งช่วยให้ `auto` กำหนดเส้นทางเฉพาะผู้ให้บริการที่มีสิทธิ์แสดงรายการผ่าน Bifrost
 
 ## การผสานรวมแดชบอร์ด
 

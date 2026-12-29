@@ -4,7 +4,7 @@
 
 ---
 
-> **상태:** 수락됨 ·** 문맥:** [#5670](https://github.com/cheaper-inference/NexusAI/issues/5670), [#5603](https://github.com/cheaper-inference/NexusAI/issues/5603) ·** 계약:** `domain/routing/routerBackends.ts` (형식화된 레지스트리 — 코드는 [#5868](https://github.com/cheaper-inference/NexusAI/pull/5868) 로 지정됨)
+> **상태:** 수락됨 ·** 문맥:** [#5670](https://github.com/kumarsumit68439-code/nexus-ai/issues/5670), [#5603](https://github.com/kumarsumit68439-code/nexus-ai/issues/5603) ·** 계약:** `domain/routing/routerBackends.ts` (형식화된 레지스트리 — 코드는 [#5868](https://github.com/kumarsumit68439-code/nexus-ai/pull/5868) 로 지정됨)
 
 이 ADR `ts` (네이티브), `bifrost`, `cliproxy`, `9router` 및 VibeProxy 호환 엔진이 서로 어떻게 연관되어 있는지 파악하므로 기여자는 구조적으로 구별되는 두 가지를 혼동하는 것을 중단합니다. 해당 모델에 대한 단일 진실 소스로서 router-backend-registry 작업에 의해 도입된 형식화된 레지스트리를 문서화합니다.
 
@@ -25,7 +25,7 @@
 
 ## 레지스트리 — 단일 진실 소스
 
-`domain/routing/routerBackends.ts` 계약( [#5868](https://github.com/cheaper-inference/NexusAI/pull/5868) 와 함께 제공되는 코드)은 수명 주기, 기능, 서비스 ID, 기본 포트, 상태 구성 및 원격 측정 지원을 포함하여 모든 엔진을 한 번 선언합니다. 소비자는 각 사이드카를 특수 처리하는 대신 `getRouterBackend(id)`, `listRouterBackends()` 및 `listRouterBackendsByCapability(cap)` 통해 엔진을 찾습니다.
+`domain/routing/routerBackends.ts` 계약( [#5868](https://github.com/kumarsumit68439-code/nexus-ai/pull/5868) 와 함께 제공되는 코드)은 수명 주기, 기능, 서비스 ID, 기본 포트, 상태 구성 및 원격 측정 지원을 포함하여 모든 엔진을 한 번 선언합니다. 소비자는 각 사이드카를 특수 처리하는 대신 `getRouterBackend(id)`, `listRouterBackends()` 및 `listRouterBackendsByCapability(cap)` 통해 엔진을 찾습니다.
 
 | 백엔드      | 수명주기     | 서비스(A축) | 릴레이 백엔드(B축) | 건강          | 기본 포트 |
 | ----------- | ------------ | ----------- | ------------------ | ------------- | --------- |
@@ -35,7 +35,7 @@
 | `9router`   | `supervised` | `9router`   | — (공급자)         | `/api/health` | 20130     |
 | `vibeproxy` | `external`   | —           | — (공급자 어댑터)  | `/v1/models`  | —         |
 
-¹ Bifrost의 `supervised` 임베디드 서비스( `/api/services/bifrost/` 의 installable/startable ) 프로모션은 [#5817](https://github.com/cheaper-inference/NexusAI/pull/5817) 에서 추적됩니다. 병합될 때까지 Bifrost는 `external` -only 입니다( `BIFROST_BASE_URL` 통해서만 접근 가능).
+¹ Bifrost의 `supervised` 임베디드 서비스( `/api/services/bifrost/` 의 installable/startable ) 프로모션은 [#5817](https://github.com/kumarsumit68439-code/nexus-ai/pull/5817) 에서 추적됩니다. 병합될 때까지 Bifrost는 `external` -only 입니다( `BIFROST_BASE_URL` 통해서만 접근 가능).
 
 `capabilities` (`chat`, `responses`, `streaming`, `tools`, `vision`, `oauth-backed`, `dashboard-embed`, `model-sync`, `native-hot-path`) 호출자는 ID별 분기를 하드 코딩하는 대신 엔진이 실제로 수행할 수 있는 작업을 기준으로 필터링할 수 있습니다.
 
@@ -93,7 +93,7 @@
   - `ts` / 사후 대체: 기본 `open-sse` translator/executor 파이프라인.
 - **쿨다운:** `bifrostCooldown.ts` 의 `baseUrl` 실패 쿨다운.
 
-선택은** 오늘 릴레이 수준에서는 전부 아니면 전무입니다.** — `release/v3.8.43` 에는 공급자별 또는 요청별 엔진 스왑이 없습니다. 요청별 게이트는 사이드카 매니페스트 작업( [#5869](https://github.com/cheaper-inference/NexusAI/pull/5869) 매니페스트 + [#5870](https://github.com/cheaper-inference/NexusAI/pull/5870) `shouldTryBifrostForRequest`)에 의해 추가되고 있으며, 이를 통해 `auto` 매니페스트에 적합한 공급자만 Bifrost를 통해 라우팅할 수 있습니다.
+선택은** 오늘 릴레이 수준에서는 전부 아니면 전무입니다.** — `release/v3.8.43` 에는 공급자별 또는 요청별 엔진 스왑이 없습니다. 요청별 게이트는 사이드카 매니페스트 작업( [#5869](https://github.com/kumarsumit68439-code/nexus-ai/pull/5869) 매니페스트 + [#5870](https://github.com/kumarsumit68439-code/nexus-ai/pull/5870) `shouldTryBifrostForRequest`)에 의해 추가되고 있으며, 이를 통해 `auto` 매니페스트에 적합한 공급자만 Bifrost를 통해 라우팅할 수 있습니다.
 
 ## 대시보드 통합
 

@@ -4,7 +4,7 @@
 
 ---
 
-**สถานะ:** ข้อเสนอ (รอการตรวจสอบ @diegosouzapw)** วันที่:** 2026-06-20** อ้างอิง:** [#3932](https://github.com/cheaper-inference/NexusAI/issues/3932), PR #4381
+**สถานะ:** ข้อเสนอ (รอการตรวจสอบ @kumarsumit68439-code)** วันที่:** 2026-06-20** อ้างอิง:** [#3932](https://github.com/kumarsumit68439-code/nexus-ai/issues/3932), PR #4381
 
 ## สรุปโดยย่อ
 

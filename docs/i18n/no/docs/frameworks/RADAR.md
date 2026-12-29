@@ -291,7 +291,7 @@ Kampanjer krever `live` i overskriften og returnerer `wrong_tier` for enhver ann
 
 Feedens `GET /health` rapporterer `starGate` med `mode` (`off` eller `enforce`) og `enforceAfter` (et tidsstempel eller `null`). Tilgangen endres bare når feedserveren setter `mode` til `enforce` og et hvilket som helst `enforceAfter` tidsstempel er nådd. Med `enforceAfter` satt til `null` starter håndhevingen umiddelbart.
 
-Når håndhevelsen starter, krever live katalogoppdateringer, kampanjer, tilbud og Intel en stjerne på [NexusAI GitHub lageret](https://github.com/cheaper-inference/NexusAI). De offentlige sidene, katalogtotaler og metodikk, henvisninger og fôrhelse er åpne uten stjerne. Utgivelseskatalogen forblir også tilgjengelig. Ruting, `/v1/models` og `auto` bruker utgivelseskatalogen.
+Når håndhevelsen starter, krever live katalogoppdateringer, kampanjer, tilbud og Intel en stjerne på [NexusAI GitHub lageret](https://github.com/kumarsumit68439-code/nexus-ai). De offentlige sidene, katalogtotaler og metodikk, henvisninger og fôrhelse er åpne uten stjerne. Utgivelseskatalogen forblir også tilgjengelig. Ruting, `/v1/models` og `auto` bruker utgivelseskatalogen.
 
 ### Autoriser og verifiser
 
@@ -464,7 +464,7 @@ Alle Radar-endepunkter krever autentisering via `isAuthenticated()` (`src/shared
 
 ### Slik sender du et salgsemne
 
-Bruk [kundeemneskjemaet for Radar-kampanje på GitHub](https://github.com/cheaper-inference/NexusAI/issues/new?template=promotion_lead.yml) for å fortelle oss om et leverandørtilbud. Skriv inn leverandørens navn, tilbudslenken på sin egen side og hva tilbudet inkluderer. Hvis leverandøren ikke har noen tilbudsside, lenke til hjemmesiden og forklar hvor du så tilbudet i detaljene.
+Bruk [kundeemneskjemaet for Radar-kampanje på GitHub](https://github.com/kumarsumit68439-code/nexus-ai/issues/new?template=promotion_lead.yml) for å fortelle oss om et leverandørtilbud. Skriv inn leverandørens navn, tilbudslenken på sin egen side og hva tilbudet inkluderer. Hvis leverandøren ikke har noen tilbudsside, lenke til hjemmesiden og forklar hvor du så tilbudet i detaljene.
 
 Legg til sluttdatoen hvis du vet det, hvor du så tilbudet, og en egen kildelenke hvis du har en. Fullfør begge bekreftelsene. Avmerkingsboksen for belønning er valgfri. Feltene for henvisningslenke og henvisningsprogramtermer er både valgfrie og offentlige.
 

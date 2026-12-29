@@ -21,15 +21,15 @@ npm install -g nexusai
 ### Aṣayan B: Docker
 
 ```bash
-docker run -d --name nexusai -p 20128:20128 cheaperinference/nexusai:latest
+docker run -d --name nexusai -p 20128:20128 kumarsumit68439-code/nexusai:latest
 ```
 
-`:latest` ni o ga julọ** atejade** iduroṣinṣin SemVer. O ṣe** kii ṣe** orin git `main`. Pin `cheaperinference/nexusai:X.Y.Z` fun GitOps. Wo [Awọn aami Aworan / Awọn ikanni Tu silẹ](../guides/DOCKER_GUIDE.md#release-channels).
+`:latest` ni o ga julọ** atejade** iduroṣinṣin SemVer. O ṣe** kii ṣe** orin git `main`. Pin `kumarsumit68439-code/nexusai:X.Y.Z` fun GitOps. Wo [Awọn aami Aworan / Awọn ikanni Tu silẹ](../guides/DOCKER_GUIDE.md#release-channels).
 
 ### Aṣayan C: Lati Orisun
 
 ```bash
-git clone https://github.com/cheaper-inference/NexusAI.git
+git clone https://github.com/kumarsumit68439-code/nexus-ai.git
 cd NexusAI
 npm install
 npm run dev
@@ -164,4 +164,4 @@ NexusAI máa ń fo àwọn olùpèsè tí wọ́n kùnà láìfọwọ́ṣe, y�
 
 - **[Laasigbotitusita](../guides/TROUBLESHOOTING.md)** — Awọn ọran ti o wọpọ ati awọn atunṣe
 - **[Discord](https://discord.gg/U47eFqAXCn)** — Community support
-- **[GitHub awon oran](https://github.com/cheaper-inference/NexusAI/issues)** — Iroyin idun
+- **[GitHub awon oran](https://github.com/kumarsumit68439-code/nexus-ai/issues)** — Iroyin idun

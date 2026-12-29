@@ -168,8 +168,8 @@ Pārliecinieties, vai `copilot-m365-web` ir iespējots** Informācijas paneļa �
 
 ## Atsauces
 
-- Problēma: [#12779](https://github.com/cheaper-inference/NexusAI/issues/12779)
-- Diskusija: [#12756](https://github.com/cheaper-inference/NexusAI/discussions/12756)
+- Problēma: [#12779](https://github.com/kumarsumit68439-code/nexus-ai/issues/12779)
+- Diskusija: [#12756](https://github.com/kumarsumit68439-code/nexus-ai/discussions/12756)
 - Avots: `src/shared/constants/providers/web-cookie.ts` (nodrošinātāja definīcija)
 - HAR imports: `src/shared/utils/m365HarImport.ts`
 - Akreditācijas datu lauki: `src/shared/providers/webSessionCredentials.ts`

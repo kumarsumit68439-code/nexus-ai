@@ -275,7 +275,7 @@ until it lands, new releases can repeat this.
    ```
 
    The output must match `latest.yml` → `sha512`. If it does not, delete the file and
-   re-download only from the [GitHub releases page](https://github.com/cheaper-inference/NexusAI/releases).
+   re-download only from the [GitHub releases page](https://github.com/kumarsumit68439-code/nexus-ai/releases).
 
 2. **Restore + exclude** — restore the rolled-back items from quarantine and add an exclusion
    for `%LOCALAPPDATA%\Programs\NexusAI` (Kaspersky → Settings → Threats and Exclusions),
@@ -477,7 +477,7 @@ see [`docs/guides/KIRO_SETUP.md`](./KIRO_SETUP.md).
 
    ```bash
    docker run -d --name nexusai --restart unless-stopped --stop-timeout 40 \
-     -p 127.0.0.1:20128:20128 -v nexusai-data:/app/data cheaperinference/nexusai:latest
+     -p 127.0.0.1:20128:20128 -v nexusai-data:/app/data kumarsumit68439-code/nexusai:latest
    ```
 
    This forces the IPv4 bind and also avoids exposing the proxy on all host interfaces.
@@ -886,7 +886,7 @@ More symptoms:
 
 ## Still Stuck?
 
-- **GitHub Issues**: [github.com/cheaper-inference/NexusAI/issues](https://github.com/cheaper-inference/NexusAI/issues)
+- **GitHub Issues**: [github.com/kumarsumit68439-code/nexus-ai/issues](https://github.com/kumarsumit68439-code/nexus-ai/issues)
 - **Architecture**: See [`docs/architecture/ARCHITECTURE.md`](../architecture/ARCHITECTURE.md) for internal details
 - **API Reference**: See [`docs/reference/API_REFERENCE.md`](../reference/API_REFERENCE.md) for all endpoints
 - **Health Dashboard**: Check **Dashboard → Health** for real-time system status

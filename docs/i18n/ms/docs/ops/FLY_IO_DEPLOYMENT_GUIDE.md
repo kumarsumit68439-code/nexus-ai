@@ -89,7 +89,7 @@ flyctl version
 ### 4.1 Klon Kod dan Masukkan Direktori
 
 ```powershell
-git clone https://github.com/cheaper-inference/NexusAI.git
+git clone https://github.com/kumarsumit68439-code/nexus-ai.git
 cd NexusAI
 ```
 
@@ -293,7 +293,7 @@ Fly akan melakukan kemas kini mesin secara automatik.
 
 ### 9.1 Mengesan Kemas Kini Repositori Hulu Semasa Memelihara `fly.toml` Fork Anda
 
-Jika repositori semasa ialah garpu dan anda ingin menyegerakkan kemas kini daripada `https://github.com/cheaper-inference/NexusAI` huluan , ikut aliran kerja di bawah.
+Jika repositori semasa ialah garpu dan anda ingin menyegerakkan kemas kini daripada `https://github.com/kumarsumit68439-code/nexus-ai` huluan , ikut aliran kerja di bawah.
 
 Mula-mula, sahkan alat kawalan jauh anda:
 
@@ -309,7 +309,7 @@ Anda harus melihat sekurang-kurangnya:
 Jika `upstream` tidak dikonfigurasikan, tambahkannya:
 
 ```powershell
-git remote add upstream https://github.com/cheaper-inference/NexusAI.git
+git remote add upstream https://github.com/kumarsumit68439-code/nexus-ai.git
 ```
 
 Sebelum menyegerakkan dengan huluan, dapatkan komitmen dan teg terkini:

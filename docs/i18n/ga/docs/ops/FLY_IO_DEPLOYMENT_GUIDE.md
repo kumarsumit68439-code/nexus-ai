@@ -89,7 +89,7 @@ flyctl version
 ### 4.1 Clón an Cód agus Iontráil an Eolaire
 
 ```powershell
-git clone https://github.com/cheaper-inference/NexusAI.git
+git clone https://github.com/kumarsumit68439-code/nexus-ai.git
 cd NexusAI
 ```
 
@@ -293,7 +293,7 @@ Déanfaidh Fly nuashonrú rollach ar mheaisíní go huathoibríoch.
 
 ### 9.1 Nuashonruithe Stórála In aghaidh an tSrutha a Rianú agus Do Forc á `fly.toml`
 
-Más forc é an stór reatha agus más mian leat nuashonruithe a shioncronú ón `https://github.com/cheaper-inference/NexusAI` in aghaidh an tsrutha , lean an sreabhadh oibre thíos.
+Más forc é an stór reatha agus más mian leat nuashonruithe a shioncronú ón `https://github.com/kumarsumit68439-code/nexus-ai` in aghaidh an tsrutha , lean an sreabhadh oibre thíos.
 
 Ar dtús, fíoraigh do chianrialtáin:
 
@@ -309,7 +309,7 @@ Ba cheart duit a fheiceáil ar a laghad:
 Mura bhfuil `upstream` cumraithe, cuir leis:
 
 ```powershell
-git remote add upstream https://github.com/cheaper-inference/NexusAI.git
+git remote add upstream https://github.com/kumarsumit68439-code/nexus-ai.git
 ```
 
 Sula ndéanann tú sioncronú le sruth, faigh na gealltanais agus na clibeanna is déanaí:

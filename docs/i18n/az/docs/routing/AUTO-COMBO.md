@@ -165,13 +165,13 @@ Konfiqurasiya edilmiş üstünlüklər hesabdan xəbərdar olan Avto yolundan is
 
 `name` dəyəri yalın model id-si ilə eyni olan combo (məsələn,
 `gpt-5.5` adlı combo) **qəsdən istifadə edilən, dəstəklənən nümunədir** və xəta deyil:
-bu, [#6940](https://github.com/cheaper-inference/NexusAI/issues/6940) bölməsində
+bu, [#6940](https://github.com/kumarsumit68439-code/nexus-ai/issues/6940) bölməsində
 sənədləşdirilmiş model id-si üzrə provider ehtiyat keçid mexanizmidir. Combo
 həlli yalın model id-sinin həllindən əvvəl yoxlanıldığı üçün
 (`src/sse/services/model.ts` daxilindəki `getComboForModel()`), yalın
 `gpt-5.5` id-si üçün sorğu birbaşa tək provider-ə yönləndirilmək əvəzinə
 combo-nun hədəfləri vasitəsilə yönləndirilir (məsələn,
-`acme-responses/gpt-5.5`, `backup-responses/gpt-5.5`) — bu, [#3227/#3233](https://github.com/cheaper-inference/NexusAI/issues/3227)
+`acme-responses/gpt-5.5`, `backup-responses/gpt-5.5`) — bu, [#3227/#3233](https://github.com/kumarsumit68439-code/nexus-ai/issues/3227)
 üçün yaradılmış combo-before-rewrite üstünlüyündən yenidən istifadə edir və
 `tests/unit/responses-combo-resolution-3227.test.ts` və
 `tests/unit/combo-name-codex-responses-rewrite.test.ts` tərəfindən
@@ -213,7 +213,7 @@ curl -X POST http://localhost:20128/v1/chat/completions \
 - **`auto` sizin kombolarınızdan istifadə etmir.** `auto`/`auto/*` öz sıfır-konfiqurasiyalı namizəd hovuzunu yaradır və saxlanılmış kombolara yalnız kombonun adının hərfi mənada `auto` olduğu halda müraciət edir (tövsiyə edilmir). Sorğunu kombo vasitəsilə yönləndirmək üçün onun dəqiq adını göndərin — `auto` göndərməyin.
 - **`openrouter/auto` real ödənişli OpenRouter məhsuludur** ("Auto Best Available"), NexusAI ləqəbi deyil. O, OpenRouter reyestrindəki (`open-sse/config/providers/registry/openrouter/index.ts`) yeganə statik model qeydidir və ayrıca ödəniş tutulur. Onu `auto` hovuzlarından çıxarmaq üçün Parametrlər → Yönləndirmə → Ödənişli modelləri gizlət seçin.
 
-Bu sənədləşdirmənin əsasını təşkil edən ilkin anlaşılmazlıq üçün [#7992](https://github.com/cheaper-inference/NexusAI/issues/7992) və [#7111](https://github.com/cheaper-inference/NexusAI/issues/7111) məsələlərinə baxın.
+Bu sənədləşdirmənin əsasını təşkil edən ilkin anlaşılmazlıq üçün [#7992](https://github.com/kumarsumit68439-code/nexus-ai/issues/7992) və [#7111](https://github.com/kumarsumit68439-code/nexus-ai/issues/7111) məsələlərinə baxın.
 
 <a id="how-it-works-persisted-auto-combos"></a>
 

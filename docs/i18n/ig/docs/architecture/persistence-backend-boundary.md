@@ -5,7 +5,7 @@
 ---
 
 - **Ọnọdụ:** — tụrụ aro chọrọ nnabata onye na-elekọta ya tupu ọrụ oge agbagoro amalite
-- **Okwu nsochi:** [#8075](https://github.com/cheaper-inference/NexusAI/issues/8075)
+- **Okwu nsochi:** [#8075](https://github.com/kumarsumit68439-code/nexus-ai/issues/8075)
 - **Oke:** naanị ụkpụrụ ụlọ na-adịgide adịgide; mkpebi a anaghị agbakwunye ma ọ bụ họrọ nchekwa data mpụga
 
 ## Ọnọdụ gbara ya gburugburu

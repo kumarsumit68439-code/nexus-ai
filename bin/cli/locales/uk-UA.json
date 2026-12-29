@@ -970,7 +970,7 @@
       "notRequired": "Радар наразі не потребує зірки GitHub.",
       "forgotten": "Авторизацію Radar Star скасовано.",
       "not_starred": "Нам ще не вдалося знайти вашу зірку. Позначте сховище зірочкою, а потім перевірте ще раз.",
-      "recheckHint": "Відвідайте https://github.com/cheaper-inference/NexusAI, а потім запустіть nexusai radar star --recheck.",
+      "recheckHint": "Відвідайте https://github.com/kumarsumit68439-code/nexus-ai, а потім запустіть nexusai radar star --recheck.",
       "expired": "Термін дії авторизації GitHub минув. Виконайте команду ще раз.",
       "denied": "У авторизації GitHub відмовлено.",
       "tryLater": "Перевірка зоряним радаром тимчасово недоступна. Повторіть спробу пізніше.",

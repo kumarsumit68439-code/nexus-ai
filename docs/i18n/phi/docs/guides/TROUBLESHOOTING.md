@@ -219,7 +219,7 @@ Ang mga file na ibina-flag nito ay mga bahagi ng stock ng idineklara, open-sourc
      [System.IO.File]::ReadAllBytes("$PWD\NexusAI.Setup.<version>.exe"))
    [Convert]::ToBase64String($b)
    ```
-   Dapat tumugma ang output `latest.yml` → `sha512`. Kung hindi, tanggalin ang file at muling i-download lamang mula sa [pahina ng mga paglabas GitHub](https://github.com/cheaper-inference/NexusAI/releases).
+   Dapat tumugma ang output `latest.yml` → `sha512`. Kung hindi, tanggalin ang file at muling i-download lamang mula sa [pahina ng mga paglabas GitHub](https://github.com/kumarsumit68439-code/nexus-ai/releases).
 2. **Ibalik + ibukod** i-restore — ang mga rolled-back na item mula sa quarantine at magdagdag ng pagbubukod para sa `%LOCALAPPDATA%\Programs\NexusAI` (Mga Setting ng Kaspersky → → Mga Banta at Pagbubukod), pagkatapos ay muling i-install.
 3. **Iulat ang maling positibo** — <https://opentip.kaspersky.com/>. Ang mga ulat ng FP na isinumite ng user ay tunay na nagpapabilis ng allowlisting.
 
@@ -403,7 +403,7 @@ tingnan ang [`docs/guides/KIRO_SETUP.md`](./KIRO_SETUP.md).
 2. **Permanenteng ayos:** Tahasang mag-bind sa IPv4 sa pamamagitan ng paggamit ng `-p 127.0.0.1:20128:20128` sa iyong `docker run` command:
    ```bash
    docker run -d --name nexusai --restart unless-stopped --stop-timeout 40 \
-     -p 127.0.0.1:20128:20128 -v nexusai-data:/app/data cheaperinference/nexusai:latest
+     -p 127.0.0.1:20128:20128 -v nexusai-data:/app/data kumarsumit68439-code/nexusai:latest
    ```
    Pinipilit nito ang IPv4 bind at iniiwasan din nitong ilantad ang proxy sa lahat ng interface ng host.
 
@@ -808,7 +808,7 @@ Higit pang mga sintomas:
 
 ## Natigil pa rin?
 
-- **GitHub Mga Isyu** : [github.com/cheaper-inference/NexusAI/issues](https://github.com/cheaper-inference/NexusAI/issues)
+- **GitHub Mga Isyu** : [github.com/kumarsumit68439-code/nexus-ai/issues](https://github.com/kumarsumit68439-code/nexus-ai/issues)
 - **Arkitektura** : Tingnan [`docs/architecture/ARCHITECTURE.md`](../architecture/ARCHITECTURE.md) para sa mga panloob na detalye
 - **API Sanggunian** : Tingnan [`docs/reference/API_REFERENCE.md`](../reference/API_REFERENCE.md) para sa lahat ng mga endpoint
 - **Dashboard ng Kalusugan** : Suriin** Dashboard → Health** para sa real-time na katayuan ng system

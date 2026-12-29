@@ -71,7 +71,7 @@ Claude ኮድ የተመለሰውን ውቅር በመጠቀም ምላሽ መስ�
 
 > NexusAI አሁንም እየሰራ ሳለ መጀመሪያ [የደንበኛ ውቅረትን አድህር](#revert-client-configuration) ።
 
-ዓለም አቀፍ የ npm ጫኝ የ `nexusai uninstall` ትዕዛዝ አለው (v3.8.56 +)። አንድ ካለ የ `nexusai` PM2 ሂደቱን ይሰርዛል እና የአለምአቀፍ npm ጥቅልን ያስወግዳል። ከምንጩ ፍተሻ፣ ያው ማራገፊያ እንደ `npm run uninstall` እና `npm run uninstall:full` ይሰራል። `npm run uninstall` ዓለም አቀፋዊውን ጥቅል ይዘላል፣ ስለዚህ አንዱን በ `npm uninstall -g nexusai` ያስወግዱት።
+ዓለም አቀፍ የ npm ጫኝ የ `nexusai uninstall` ትዕዛዝ አለው (v1.0.0 +)። አንድ ካለ የ `nexusai` PM2 ሂደቱን ይሰርዛል እና የአለምአቀፍ npm ጥቅልን ያስወግዳል። ከምንጩ ፍተሻ፣ ያው ማራገፊያ እንደ `npm run uninstall` እና `npm run uninstall:full` ይሰራል። `npm run uninstall` ዓለም አቀፋዊውን ጥቅል ይዘላል፣ ስለዚህ አንዱን በ `npm uninstall -g nexusai` ያስወግዱት።
 
 ### የእርስዎን ውሂብ ያስቀምጡ
 
@@ -139,9 +139,9 @@ docker rm nexusai
 docker volume rm nexusai-data
 
 # (Optional) Remove the image
-docker rmi cheaperinference/nexusai:latest
+docker rmi kumarsumit68439-code/nexusai:latest
 # Older installs pulled the legacy name:
-docker rmi diegosouzapw/nexusai:latest
+docker rmi kumarsumit68439-code/nexusai:latest
 ```
 
 ### Docker ጻፍ

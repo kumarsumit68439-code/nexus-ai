@@ -58,7 +58,7 @@ worker ले job रद्द भएको रिपोर्ट गर्छ �
 Runner को पूर्वनिर्धारित `KillMode=process` ले unit रोकिँदा वा पुनः सुरु हुँदा
 `Runner.Worker → npm → next-build` लाई चलिरहन दिन्छ — कुनै job संलग्न नभएको orphan build ले RAM र
 CPU खाइरहन्छ। प्रत्येक NexusAI unit मा
-(`/etc/systemd/system/actions.runner.diegosouzapw-NexusAI.<name>.service.d/10-killmode.conf`)
+(`/etc/systemd/system/actions.runner.kumarsumit68439-code-NexusAI.<name>.service.d/10-killmode.conf`)
 `KillMode=mixed` भएको drop-in हुन्छ: पहिले listener लाई SIGTERM, त्यसपछि
 `TimeoutStop` मा सम्पूर्ण cgroup लाई SIGKILL। यो unit को अर्को restart मा लागू हुन्छ — निष्क्रियता जाँच र restart एउटै command मा राखेर, **एक पटकमा एउटा runner मात्र र निष्क्रिय हुँदा मात्र** restart गर्नुहोस्।
 

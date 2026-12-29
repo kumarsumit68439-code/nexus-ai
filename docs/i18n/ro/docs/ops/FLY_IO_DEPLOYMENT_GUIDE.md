@@ -89,7 +89,7 @@ flyctl version
 ### 4.1 Clonează codul și introduceți directorul
 
 ```powershell
-git clone https://github.com/cheaper-inference/NexusAI.git
+git clone https://github.com/kumarsumit68439-code/nexus-ai.git
 cd NexusAI
 ```
 
@@ -293,7 +293,7 @@ Fly va efectua automat o actualizare continuă a mașinilor.
 
 ### 9.1 Urmărirea actualizărilor depozitului din amonte, păstrând `fly.toml` ul furcii
 
-Dacă depozitul curent este un furk și doriți să sincronizați actualizările din `https://github.com/cheaper-inference/NexusAI` din amonte, urmați fluxul de lucru de mai jos.
+Dacă depozitul curent este un furk și doriți să sincronizați actualizările din `https://github.com/kumarsumit68439-code/nexus-ai` din amonte, urmați fluxul de lucru de mai jos.
 
 În primul rând, verificați telecomenzile:
 
@@ -309,7 +309,7 @@ Ar trebui să vezi cel puțin:
 Dacă `upstream` nu este configurat, adăugați-l:
 
 ```powershell
-git remote add upstream https://github.com/cheaper-inference/NexusAI.git
+git remote add upstream https://github.com/kumarsumit68439-code/nexus-ai.git
 ```
 
 Înainte de sincronizare cu upstream, preluați cele mai recente comiteri și etichete:

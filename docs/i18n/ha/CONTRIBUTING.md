@@ -27,7 +27,7 @@ da matakan daidaitawa.
 ### Clone & Shigar
 
 ```bash
-git clone https://github.com/cheaper-inference/NexusAI.git
+git clone https://github.com/kumarsumit68439-code/nexus-ai.git
 cd NexusAI
 npm ci --ignore-scripts
 npm run setup:dev
@@ -413,7 +413,7 @@ Rubuta unit tests a `tests/unit/` waɗanda aƙalla za su rufe:
 
 6. Bude PR kuma ƙara `Closes #<issue>` zuwa bayaninsa.
 
-[Bayar da rahoton canji zuwa shirin kyauta](https://github.com/cheaper-inference/NexusAI/issues/new?template=free_tier_change.yml). Lokacin da aka kunna fitowar fitowar, mai gano kullun yana buɗe lamuran `catalog-drift` waɗanda kowa zai iya ɗauka.
+[Bayar da rahoton canji zuwa shirin kyauta](https://github.com/kumarsumit68439-code/nexus-ai/issues/new?template=free_tier_change.yml). Lokacin da aka kunna fitowar fitowar, mai gano kullun yana buɗe lamuran `catalog-drift` waɗanda kowa zai iya ɗauka.
 
 ---
 
@@ -452,4 +452,4 @@ Daga nan sai a yi amfani da skills na `/deploy-vps-*-cc`, waɗanda ke amfani da 
 - **API Reference** : ga [`docs/reference/API_REFERENCE.md`](docs/reference/API_REFERENCE.md)
 - **Dokokin tsaro** : [`docs/security/CLI_TOKEN.md`](docs/security/CLI_TOKEN.md), [`docs/security/ROUTE_GUARD_TIERS.md`](docs/security/ROUTE_GUARD_TIERS.md), za , [`docs/security/ERROR_SANITIZATION.md`](docs/security/ERROR_SANITIZATION.md), [`docs/security/PUBLIC_CREDS.md`](docs/security/PUBLIC_CREDS.md)
 - **Ops docs** : [`docs/ops/SQLITE_RUNTIME.md`](docs/ops/SQLITE_RUNTIME.md)
-- **Batutuwa** : [github.com/cheaper-inference/NexusAI/issues](https://github.com/cheaper-inference/NexusAI/issues)
+- **Batutuwa** : [github.com/kumarsumit68439-code/nexus-ai/issues](https://github.com/kumarsumit68439-code/nexus-ai/issues)

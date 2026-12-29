@@ -9,7 +9,7 @@
 NexusAI-da təhlükəsizlik açığı aşkar etsəniz, lütfən, məsuliyyətlə xəbər verin:
 
 1. **DO NOT** ictimai GitHub məsələsini açın
-2. [GitHub Təhlükəsizlik Məsləhətlərindən](https://github.com/cheaper-inference/NexusAI/security/advisories/new) istifadə edin
+2. [GitHub Təhlükəsizlik Məsləhətlərindən](https://github.com/kumarsumit68439-code/nexus-ai/security/advisories/new) istifadə edin
 3. Daxil edin: təsvir, reproduksiya addımları və potensial təsir
 
 ## Cavab Müddəti
@@ -37,7 +37,7 @@ NexusAI-da təhlükəsizlik açığı aşkar etsəniz, lütfən, məsuliyyətlə
 
 - **`stable/v3` nə alır:** səhv düzəlişləri, təhlükəsizlik yamaları və provayder yeniləmələri. Yeni funksiyalar v4 kanalına keçir; LTS xətti ilk növbədə sabitlikdir. `npm install nexusai` ( `latest` dist-teq) bütün v4 dövrü ərzində v3-də qalır.
 - **Pəncərə müddəti:** `stable/v3` alır** 3.9.0 kəsilməsindən sonra 12 ay və ya v4.0.0 `latest` — olaraq dərc edildikdən sonra 90 günə qədər təhlükəsizlik düzəlişləri və kritik reqressiyalar hansı daha sonra olarsa** . Nəticə bitmə tarixi 3.9.0 buraxılış qeydlərində və kəsilmə baş verdikdə [`ROADMAP.md`](../../../ROADMAP.md) ilə qeyd olunur.
-- **LTS xəttində zəifliyin bildirilməsi:** hər hansı digər versiya ilə eyni kanal — özəl [GitHub Təhlükəsizlik Məsləhətçisi](https://github.com/cheaper-inference/NexusAI/security/advisories/new), heç vaxt ictimai məsələ deyil. Hansı versiyanı sınadığınızı deyin (məsələn, `3.9.2`); `stable/v3` -də enişi düzəldir və v4-ə ötürülür.
+- **LTS xəttində zəifliyin bildirilməsi:** hər hansı digər versiya ilə eyni kanal — özəl [GitHub Təhlükəsizlik Məsləhətçisi](https://github.com/kumarsumit68439-code/nexus-ai/security/advisories/new), heç vaxt ictimai məsələ deyil. Hansı versiyanı sınadığınızı deyin (məsələn, `3.9.2`); `stable/v3` -də enişi düzəldir və v4-ə ötürülür.
 - **LTS kəsilməsində təhlükəsizlik bazası:** ölçülmüş skaner vəziyyəti, marşrut-mühafizə və ictimai-etimadnamə sübutları [`docs/security/LTS_SECURITY_BASELINE.md`](../../security/LTS_SECURITY_BASELINE.md) -də qeyd olunur.
 
 ---
@@ -202,7 +202,7 @@ docker run -d \
   -e JWT_SECRET="$(openssl rand -base64 48)" \
   -e API_KEY_SECRET="$(openssl rand -hex 32)" \
   -e STORAGE_ENCRYPTION_KEY="$(openssl rand -hex 32)" \
-  cheaperinference/nexusai:latest
+  kumarsumit68439-code/nexusai:latest
 ```
 
 ---

@@ -57,8 +57,8 @@ yang dilantik dalam acara dalam talian atau luar talian.
 ## Penguatkuasaan
 
 Kejadian kesat, mengganggu atau tingkah laku yang tidak boleh diterima boleh dilaporkan kepada ketua masyarakat yang bertanggungjawab untuk penguatkuasaan dengan membuka khidmat nasihat keselamatan peribadi di
-<https://github.com/cheaper-inference/NexusAI/security/advisories/new>
-atau dengan menghantar e-mel kepada penyelenggara di diegosouza.pw@outlook.com. Untuk insiden sensitif keselamatan, lihat [`SECURITY.md`](SECURITY.md). Semua aduan akan disemak dan disiasat dengan segera dan adil.
+<https://github.com/kumarsumit68439-code/nexus-ai/security/advisories/new>
+atau dengan menghantar e-mel kepada penyelenggara di sumitjilowa34@gmail.com. Untuk insiden sensitif keselamatan, lihat [`SECURITY.md`](SECURITY.md). Semua aduan akan disemak dan disiasat dengan segera dan adil.
 
 Semua ketua masyarakat bertanggungjawab untuk menghormati privasi dan keselamatan pelapor bagi sebarang kejadian.
 

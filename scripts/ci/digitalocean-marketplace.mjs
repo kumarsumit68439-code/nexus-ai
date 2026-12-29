@@ -3,7 +3,7 @@
 //
 // Env:
 //   VERSION                stable release (X.Y.Z or vX.Y.Z) for guard, snapshots, submit and verify
-//   IMAGE                  Docker repository for guard (default cheaperinference/nexusai)
+//   IMAGE                  Docker repository for guard (default kumarsumit68439-code/nexusai)
 //   MANIFEST_PATH          Packer manifest file for manifest
 //   DIGITALOCEAN_API_TOKEN team API token for snapshots, smoke and submit
 //   SKIP_EXISTING          "true" skips building a version whose snapshot was submitted, and fails
@@ -27,7 +27,7 @@ import { setTimeout as sleepFor } from "node:timers/promises";
 
 import { createKeyPair, readCaddyLog } from "./digitalocean-caddy-log.mjs";
 
-const DEFAULT_IMAGE = "cheaperinference/nexusai";
+const DEFAULT_IMAGE = "kumarsumit68439-code/nexusai";
 const DROPLETS_URL = "https://api.digitalocean.com/v2/droplets";
 const KEYS_URL = "https://api.digitalocean.com/v2/account/keys";
 const TAGS_URL = "https://api.digitalocean.com/v2/tags";

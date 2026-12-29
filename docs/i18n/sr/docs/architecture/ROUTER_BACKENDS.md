@@ -4,7 +4,7 @@
 
 ---
 
-> **Статус:** Прихваћено ·** Контекст:** [#5670](https://github.com/cheaper-inference/NexusAI/issues/5670), [#5603](https://github.com/cheaper-inference/NexusAI/issues/5603) ·** Уговор:** `domain/routing/routerBackends.ts` (укуцани — код регистра долази са [#5868](https://github.com/cheaper-inference/NexusAI/pull/5868) )
+> **Статус:** Прихваћено ·** Контекст:** [#5670](https://github.com/kumarsumit68439-code/nexus-ai/issues/5670), [#5603](https://github.com/kumarsumit68439-code/nexus-ai/issues/5603) ·** Уговор:** `domain/routing/routerBackends.ts` (укуцани — код регистра долази са [#5868](https://github.com/kumarsumit68439-code/nexus-ai/pull/5868) )
 
 Овај ADR показује како су `ts` (нативни), `bifrost`, `cliproxy`, `9router` и ВибеПроки компатибилни мотори повезани једни са другима, тако да сарадници престају да мешају две ствари које су архитектонски различите. Документује откуцани регистар уведен радом рутер-бацкенд-регистри као једини извор истине за тај модел.
 
@@ -27,7 +27,7 @@
 
 ## Регистар — једини извор истине
 
-`domain/routing/routerBackends.ts` уговор (код долази са [#5868](https://github.com/cheaper-inference/NexusAI/pull/5868) ) декларише сваки мотор једном, са његовим животним циклусом, могућностима, идентитетом услуге, подразумеваним портом, здравственом конфигурацијом и подршком за телеметрију. Потрошачи траже моторе преко `getRouterBackend(id)`, `listRouterBackends()` и `listRouterBackendsByCapability(cap)` уместо посебним кућиштем сваке приколице.
+`domain/routing/routerBackends.ts` уговор (код долази са [#5868](https://github.com/kumarsumit68439-code/nexus-ai/pull/5868) ) декларише сваки мотор једном, са његовим животним циклусом, могућностима, идентитетом услуге, подразумеваним портом, здравственом конфигурацијом и подршком за телеметрију. Потрошачи траже моторе преко `getRouterBackend(id)`, `listRouterBackends()` и `listRouterBackendsByCapability(cap)` уместо посебним кућиштем сваке приколице.
 
 | Бацкенд     | Животни циклус | Услуга (оса А) | Позадина релеја (оса Б) | Здравље       | Подразумевани порт |
 | ----------- | -------------- | -------------- | ----------------------- | ------------- | ------------------ |
@@ -37,7 +37,7 @@
 | `9router`   | `supervised`   | `9router`      | — (провајдер)           | `/api/health` | 20130              |
 | `vibeproxy` | `external`     | —              | — (адаптер добављача)   | `/v1/models`  | —                  |
 
-¹ Бифрост-ова промоција у `supervised` уграђену услугу (installable/startable из `/api/services/bifrost/`) се прати у [#5817](https://github.com/cheaper-inference/NexusAI/pull/5817) ; док се не споји, Бифрост је `external` -only (доступан искључиво преко `BIFROST_BASE_URL`).
+¹ Бифрост-ова промоција у `supervised` уграђену услугу (installable/startable из `/api/services/bifrost/`) се прати у [#5817](https://github.com/kumarsumit68439-code/nexus-ai/pull/5817) ; док се не споји, Бифрост је `external` -only (доступан искључиво преко `BIFROST_BASE_URL`).
 
 `capabilities` (`chat`, `responses`, `streaming`, `tools`, `vision`, `oauth-backed`, `dashboard-embed`, `model-sync`, `native-hot-path`) дозвољава позиваоцима да филтрирају према ономе што машина заправо може да уради, а не по тврдом кодирању грана по ИД-у.
 
@@ -95,7 +95,7 @@ private-LAN мреже **пре аутентификације**, јер ове 
   - `ts` / пост-фаллбацк: изворни `open-sse` translator/executor цевовод.
 - **Хлађење:** пер-`baseUrl` хлађење отказа у `bifrostCooldown.ts`.
 
-Селекција је** све или ништа на нивоу штафете данас** — не постоји замена мотора по провајдеру или захтеву на `release/v3.8.43`. Капија по захтеву се додаје радом манифеста сидецар-а ( [#5869](https://github.com/cheaper-inference/NexusAI/pull/5869) манифест + [#5870](https://github.com/cheaper-inference/NexusAI/pull/5870) `shouldTryBifrostForRequest`), који омогућава `auto` да усмерава само провајдере који испуњавају услове за манифест кроз Бифрост.
+Селекција је** све или ништа на нивоу штафете данас** — не постоји замена мотора по провајдеру или захтеву на `release/v3.8.43`. Капија по захтеву се додаје радом манифеста сидецар-а ( [#5869](https://github.com/kumarsumit68439-code/nexus-ai/pull/5869) манифест + [#5870](https://github.com/kumarsumit68439-code/nexus-ai/pull/5870) `shouldTryBifrostForRequest`), који омогућава `auto` да усмерава само провајдере који испуњавају услове за манифест кроз Бифрост.
 
 ## Интеграција контролне табле
 

@@ -39,7 +39,7 @@ NexusAI αποστέλλει μια εφαρμογή για υπολογιστέ
 | `electron-builder`      | `^26.18.0`                                                       |
 | `electron-updater`      | `^6.8.11`                                                        |
 | `better-sqlite3`        | root `^13.0.3` (Node-API προκατασκευάζει — όχι Electron rebuild) |
-| Έκδοση εφαρμογής        | `3.8.56`                                                         |
+| Έκδοση εφαρμογής        | `1.0.0`                                                         |
 | Αναγνωριστικό εφαρμογής | `online.nexusai.desktop`                                       |
 | Όνομα προϊόντος         | `NexusAI`                                                      |
 
@@ -208,7 +208,7 @@ spawn(process.execPath, [serverScript], {
 
 ## Αυτόματη ενημέρωση
 
-Χρησιμοποιεί `electron-updater` με τον πάροχο GitHub (`cheaper-inference/NexusAI`).
+Χρησιμοποιεί `electron-updater` με τον πάροχο GitHub (`kumarsumit68439-code/nexus-ai`).
 
 - `autoDownload = false`, `autoInstallOnAppQuit = true`
 - Τα συμβάντα προωθούνται στο renderer μέσω `update-status` IPC: `checking`, `available`, `not-available`, `downloading` (με `percent`), `downloaded`, `error`
@@ -327,7 +327,7 @@ npm run electron:build:win
 - `NexusAI-X.Y.Z-mac.dmg`, `NexusAI-X.Y.Z-arm64-mac.dmg` (macOS)
 - `NexusAI-X.Y.Z.AppImage`, `nexusai-desktop_X.Y.Z_amd64.deb` (Linux)
 
-Οι εκδόσεις δημοσιεύονται στο GitHub Releases (`cheaper-inference/NexusAI`), όπου επίσης `electron-updater` ελέγχει για νέες εκδόσεις.
+Οι εκδόσεις δημοσιεύονται στο GitHub Releases (`kumarsumit68439-code/nexus-ai`), όπου επίσης `electron-updater` ελέγχει για νέες εκδόσεις.
 
 ## Αντιμετώπιση προβλημάτων
 

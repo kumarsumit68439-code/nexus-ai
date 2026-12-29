@@ -33,7 +33,7 @@ docker buildx imagetools inspect ghcr.io/cheaper-inference/nexusai:<version> --f
 docker buildx imagetools inspect ghcr.io/cheaper-inference/nexusai:<version> --format '{{ json .Provenance }}'
 ```
 
-相同的命令适用于`-web`、 `-bun`和`-web-bun`标签后缀以及Docker Hub 上的`diegosouzapw/nexusai`图像。
+相同的命令适用于`-web`、 `-bun`和`-web-bun`标签后缀以及Docker Hub 上的`kumarsumit68439-code/nexusai`图像。
 
 ## ⚠️ CVE 差异（阻塞 osv/Trivy 门禁）
 

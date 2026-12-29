@@ -24,11 +24,11 @@ it("replaces the loading status with the release heading", async () => {
     "fetch",
     vi
       .fn<typeof fetch>()
-      .mockResolvedValue(new Response("## [3.8.56] - 2026-12-01\n\nRelease notes"))
+      .mockResolvedValue(new Response("## [1.0.0] - 2026-12-01\n\nRelease notes"))
   );
   render(<ChangelogViewer />);
   expect(screen.getByRole("status").textContent).toContain("loading");
-  expect(await screen.findByRole("heading", { name: "3.8.56" })).toBeTruthy();
+  expect(await screen.findByRole("heading", { name: "1.0.0" })).toBeTruthy();
   expect(screen.queryByRole("status")).toBeNull();
 });
 

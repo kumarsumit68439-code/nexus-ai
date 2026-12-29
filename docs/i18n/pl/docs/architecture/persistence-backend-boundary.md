@@ -5,7 +5,7 @@
 ---
 
 - **Status:** Proponowane — wymaga zgody opiekuna przed rozpoczęciem prac w środowisku wykonawczym
-- **Problem ze śledzeniem:** [#8075](https://github.com/cheaper-inference/NexusAI/issues/8075)
+- **Problem ze śledzeniem:** [#8075](https://github.com/kumarsumit68439-code/nexus-ai/issues/8075)
 - **Zakres:** Tylko architektura trwałości; decyzja ta nie dodaje ani nie wybiera zewnętrznej bazy danych
 
 ## Kontekst

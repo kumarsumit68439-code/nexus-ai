@@ -8,13 +8,13 @@
 
 |                                    |                                                                                                                              |
 | ---------------------------------- | ---------------------------------------------------------------------------------------------------------------------------- |
-| **ସଂସ୍ଥାପନ (VS କୋଡ୍)**             | [ମାର୍କେଟପ୍ଲେସ୍ → `diegosouzapw.omnicopilot`](https://marketplace.visualstudio.com/items?itemName=diegosouzapw.omnicopilot)   |
-| **ସଂସ୍ଥାପନ କରନ୍ତୁ ( VSX ଖୋଲନ୍ତୁ)** | [ଖୋଲା VSX](https://open-vsx.org/extension/diegosouzapw/omnicopilot) — ସୁସଙ୍ଗତ ଭାଷା-ମଡେଲ ପ୍ରଦାନକାରୀ ଏବଂ ଚାଟ୍ APIs ଆବଶ୍ୟକ କରେ। |
+| **ସଂସ୍ଥାପନ (VS କୋଡ୍)**             | [ମାର୍କେଟପ୍ଲେସ୍ → `kumarsumit68439-code.omnicopilot`](https://marketplace.visualstudio.com/items?itemName=kumarsumit68439-code.omnicopilot)   |
+| **ସଂସ୍ଥାପନ କରନ୍ତୁ ( VSX ଖୋଲନ୍ତୁ)** | [ଖୋଲା VSX](https://open-vsx.org/extension/kumarsumit68439-code/omnicopilot) — ସୁସଙ୍ଗତ ଭାଷା-ମଡେଲ ପ୍ରଦାନକାରୀ ଏବଂ ଚାଟ୍ APIs ଆବଶ୍ୟକ କରେ। |
 | **ଉତ୍ସ / ସମସ୍ୟାଗୁଡିକ**             | [github.com/cheaper-inference/OmniCopilot](https://github.com/cheaper-inference/OmniCopilot) (MIT)                           |
 | **ଆବଶ୍ୟକ କରେ।**                    | VS କୋଡ୍ 1.104 + (ଏହାକୁ GitHub ସାଇନ୍-ଇନ୍ କିମ୍ବା Copilot ଯୋଜନା ବିନା ବ୍ୟବହାର କରିବାକୁ 1.122 + )                                  |
 | **ସାମ୍ପ୍ରତିକ ପ୍ରକାଶନ।**            | OmniCopilot v1.5.5 ଉଭୟ ଷ୍ଟୋର୍ରେ (2026-12-13 ପ୍ରକାଶିତ)                                                                        |
 
-ସ୍ନାପସଟ୍ ଷ୍ଟୋର କରନ୍ତୁ।** 2026-12-02 (13:25 UTC)** , ବର୍ତ୍ତମାନର ପ୍ରକାଶନ:** 54,469 ମାର୍କେଟପ୍ଲେସ୍ ସଂସ୍ଥାପନ କରେ।** ଏବଂ** 23,856 VSX ଡାଉନଲୋଡ୍ ଖୋଲନ୍ତୁ।** । ଏଗୁଡ଼ିକ ବିଭିନ୍ନ ଷ୍ଟୋର ମେଟ୍ରିକ୍ସ, ମିଳିତ ଉପଭୋକ୍ତା ଗଣନା ନୁହେଁ। ଉତ୍ସ: [ମାର୍କେଟପ୍ଲେସ୍](https://marketplace.visualstudio.com/items?itemName=diegosouzapw.omnicopilot) ଏବଂ [ଖୋଲା VSX API](https://open-vsx.org/api/diegosouzapw/omnicopilot/latest)।
+ସ୍ନାପସଟ୍ ଷ୍ଟୋର କରନ୍ତୁ।** 2026-12-02 (13:25 UTC)** , ବର୍ତ୍ତମାନର ପ୍ରକାଶନ:** 54,469 ମାର୍କେଟପ୍ଲେସ୍ ସଂସ୍ଥାପନ କରେ।** ଏବଂ** 23,856 VSX ଡାଉନଲୋଡ୍ ଖୋଲନ୍ତୁ।** । ଏଗୁଡ଼ିକ ବିଭିନ୍ନ ଷ୍ଟୋର ମେଟ୍ରିକ୍ସ, ମିଳିତ ଉପଭୋକ୍ତା ଗଣନା ନୁହେଁ। ଉତ୍ସ: [ମାର୍କେଟପ୍ଲେସ୍](https://marketplace.visualstudio.com/items?itemName=kumarsumit68439-code.omnicopilot) ଏବଂ [ଖୋଲା VSX API](https://open-vsx.org/api/kumarsumit68439-code/omnicopilot/latest)।
 
 ଖୋଲା VSX ଉପଲବ୍ଧତା ସେହି ରେଜିଷ୍ଟ୍ରି ବ୍ୟବହାର କରି ପ୍ରତ୍ୟେକ ସମ୍ପାଦକଙ୍କ ସହିତ ସୁସଙ୍ଗତତା ପ୍ରତିଷ୍ଠା କରେ ନାହିଁ। ସମ୍ପାଦକଙ୍କ ଚାଟ୍ ଏବଂ ଭାଷା-ମଡେଲ୍ API ସମର୍ଥନ ଯାଞ୍ଚ କରନ୍ତୁ।
 
@@ -90,7 +90,7 @@ npm start
 | `npm install -g nexusai`    | ପ୍ରକାଶିତ ପ୍ୟାକେଜ୍ ଏହା ପରିବର୍ତ୍ତେ ଉତ୍ସରୁ ଏକ ପୂର୍ବ ନିର୍ମିତ ବଣ୍ଡଲ୍ — ବିଲ୍ଡ ପଠାଇଥାଏ।                                                       |
 | Docker ପ୍ରତିଛବି।              | `docker build --build-arg DASHBOARD_ALLOW_EMBED=vscode -t nexusai:embed .` — Docker ହବରେ ପୂର୍ବ ନିର୍ମିତ ପ୍ରତିଛବି ଏମ୍ବେଡ୍-ସକ୍ଷମ ନୁହେଁ। |
 
-ଏକ ଏମ୍ବେଡ୍-ସକ୍ଷମ ବିଲ୍ଡ ବିନା ପୃଷ୍ଠା ଫ୍ରେମ୍ କରିବାକୁ ମନା କରେ, ଏକ୍ସଟେନ୍ସନ୍ ଚିହ୍ନଟ କରେ ଯେ ପ୍ରତିକ୍ରିୟା ହେଡର୍ ଠାରୁ ଏବଂ ବାହ୍ୟ ବ୍ରାଉଜର୍ — କୁ ଫେରିଯାଏ, କିଛି ଭାଙ୍ଗେ ନାହିଁ, ଏବଂ ଏହା ଥରେ କହିଥାଏ। [`ENVIRONMENT.md`](../reference/ENVIRONMENT.md) ଦେଖନ୍ତୁ ଏବଂ [#10273](https://github.com/cheaper-inference/NexusAI/issues/10273) ଜାରି କରନ୍ତୁ।
+ଏକ ଏମ୍ବେଡ୍-ସକ୍ଷମ ବିଲ୍ଡ ବିନା ପୃଷ୍ଠା ଫ୍ରେମ୍ କରିବାକୁ ମନା କରେ, ଏକ୍ସଟେନ୍ସନ୍ ଚିହ୍ନଟ କରେ ଯେ ପ୍ରତିକ୍ରିୟା ହେଡର୍ ଠାରୁ ଏବଂ ବାହ୍ୟ ବ୍ରାଉଜର୍ — କୁ ଫେରିଯାଏ, କିଛି ଭାଙ୍ଗେ ନାହିଁ, ଏବଂ ଏହା ଥରେ କହିଥାଏ। [`ENVIRONMENT.md`](../reference/ENVIRONMENT.md) ଦେଖନ୍ତୁ ଏବଂ [#10273](https://github.com/kumarsumit68439-code/nexus-ai/issues/10273) ଜାରି କରନ୍ତୁ।
 
 ---
 

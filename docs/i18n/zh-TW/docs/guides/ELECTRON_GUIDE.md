@@ -39,7 +39,7 @@ NexusAI提供了一個跨平台桌面應用程式 (Windows / macOS / Linux)**Ele
 | `electron-builder` | `^26.18.0`                                          |
 | `electron-updater` | `^6.8.11`                                           |
 | `better-sqlite3`   | root `^13.0.3` （Node-API 預先建置—無Electron重建） |
-| 應用程式版本       | `3.8.56`                                            |
+| 應用程式版本       | `1.0.0`                                            |
 | 應用程式編號       | `online.nexusai.desktop`                          |
 | 產品名稱           | `NexusAI`                                         |
 
@@ -208,7 +208,7 @@ spawn(process.execPath, [serverScript], {
 
 ## 自動更新
 
-`electron-updater`與GitHub提供者 (`cheaper-inference/NexusAI`) 結合使用。
+`electron-updater`與GitHub提供者 (`kumarsumit68439-code/nexus-ai`) 結合使用。
 
 - `autoDownload = false`, `autoInstallOnAppQuit = true`
 - 透過`update-status` IPC轉發到渲染器的事件： `checking`、 `available`、 `not-available`、 `downloading` （使用`percent`）、 `downloaded`、 `error`
@@ -327,7 +327,7 @@ AppImage簽名是可選的—如果簽章則設定`LINUX_GPG_KEY` 。
 - `NexusAI-X.Y.Z-mac.dmg`, `NexusAI-X.Y.Z-arm64-mac.dmg` (macOS)
 - `NexusAI-X.Y.Z.AppImage`, `nexusai-desktop_X.Y.Z_amd64.deb` (Linux)
 
-版本發佈到GitHub版本 (`cheaper-inference/NexusAI`)，這也是`electron-updater`檢查新版本的地方。
+版本發佈到GitHub版本 (`kumarsumit68439-code/nexus-ai`)，這也是`electron-updater`檢查新版本的地方。
 
 ## 故障排除
 

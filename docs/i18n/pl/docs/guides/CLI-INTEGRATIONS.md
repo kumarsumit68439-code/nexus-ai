@@ -244,7 +244,7 @@ Obie formy zapisują jedno 5dive** profil autoryzacyjny** , a każde stanowisko 
 
 Klucz API jest przekazywany do 5dive on** stdin** (`--api-key=-`), więc nigdy nie pojawia się na wyjściu `ps`.
 
-Wskazując profil na NexusAI** kombinacja** a nie pojedynczy model zapewnia przełączanie awaryjne dostawcy floty: gdy główny punkt końcowy uległ awarii w połowie cyklu zarejestrowanego w [#11578](https://github.com/cheaper-inference/NexusAI/issues/11578), agent zakończył pozostałe kroki w trybie awaryjnym i nigdy nie ujawnił awarii.
+Wskazując profil na NexusAI** kombinacja** a nie pojedynczy model zapewnia przełączanie awaryjne dostawcy floty: gdy główny punkt końcowy uległ awarii w połowie cyklu zarejestrowanego w [#11578](https://github.com/kumarsumit68439-code/nexus-ai/issues/11578), agent zakończył pozostałe kroki w trybie awaryjnym i nigdy nie ujawnił awarii.
 
 ---
 

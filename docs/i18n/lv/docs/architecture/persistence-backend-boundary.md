@@ -5,7 +5,7 @@
 ---
 
 - **Statuss:** Ierosinātajam — ir nepieciešams uzturētāja apstiprinājums pirms izpildlaika darba sākšanas
-- **Izsekošanas problēma:** [#8075](https://github.com/cheaper-inference/NexusAI/issues/8075)
+- **Izsekošanas problēma:** [#8075](https://github.com/kumarsumit68439-code/nexus-ai/issues/8075)
 - **Darbības joma:** Tikai noturības arhitektūra; šis lēmums nepievieno vai neatlasa ārēju datu bāzi
 
 ## Konteksts

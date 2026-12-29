@@ -125,7 +125,7 @@ Combo (приоритетни / кружни) и fusion прослеђују з�
 
 ## 4. Дуга `/v1/responses` у једном процесу (здрав простор за главу)
 
-[#10437](https://github.com/cheaper-inference/NexusAI/pull/10437) је додао `tryAcquireHealthyHeadroom` тако да је други структурно тежак захтев прихваћен када је хрпа испод `NEXUSAI_CHAT_ADMISSION_HEAP_SHED_RATIO`. BYTE путања коју користи `admitChatRequest` (тела ≥ `NEXUSAI_CHAT_LARGE_BODY_BYTES`, подразумевано 256 KiB, укључујући `POST /v1/responses`) користи** исто** побећи.
+[#10437](https://github.com/kumarsumit68439-code/nexus-ai/pull/10437) је додао `tryAcquireHealthyHeadroom` тако да је други структурно тежак захтев прихваћен када је хрпа испод `NEXUSAI_CHAT_ADMISSION_HEAP_SHED_RATIO`. BYTE путања коју користи `admitChatRequest` (тела ≥ `NEXUSAI_CHAT_LARGE_BODY_BYTES`, подразумевано 256 KiB, укључујући `POST /v1/responses`) користи** исто** побећи.
 
 Ово је подржано** једнопроцесни** рецепт за више од два истовремена дуга SSE `/v1/responses`: повећајте примарни + здрав простор само онолико колико дозвољавају хрпа и буџет за бајтове инфлигхт-а (`NEXUSAI_CHAT_MAX_INFLIGHT_BYTES` / #10110). Десетине дугих SSE клијената (40–50) је то питање буџета за меморију, а не тврдо ограничење производа од „макс. 2“. Притиснута гомила се и даље одбацује са `503` који се може поново покушати, тако да се #7849 не враћа.
 

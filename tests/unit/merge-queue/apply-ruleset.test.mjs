@@ -33,7 +33,7 @@ const QUEUE_REFS_TEMPLATE_PATH = join(
 );
 /** Read lazily so a missing file fails the tests that need it, not the whole file. */
 const queueRefsTemplate = () => JSON.parse(readFileSync(QUEUE_REFS_TEMPLATE_PATH, "utf8"));
-const BASE = "release/v3.8.55";
+const BASE = "release/v1.0.0";
 const APP_ID = 123456;
 const STATUS_CONTEXT = "omni-queue/land";
 
@@ -170,7 +170,7 @@ const REQUIRE_PR_ON_DEFAULT = Object.freeze({
   name: "Require PR on default branch",
   target: "branch",
   source_type: "Repository",
-  source: "cheaper-inference/NexusAI",
+  source: "kumarsumit68439-code/nexus-ai",
   enforcement: "active",
   conditions: { ref_name: { exclude: [], include: ["~DEFAULT_BRANCH"] } },
   rules: [
@@ -189,7 +189,7 @@ const REQUIRE_PR_ON_DEFAULT = Object.freeze({
 function branchRulesWithForeignPullRequest(ownId) {
   const from = (rulesetId) => ({
     ruleset_source_type: "Repository",
-    ruleset_source: "cheaper-inference/NexusAI",
+    ruleset_source: "kumarsumit68439-code/nexus-ai",
     ruleset_id: rulesetId,
   });
   return [
@@ -722,8 +722,8 @@ test("applyRuleset ignores an organization ruleset with the same name", async ()
 // ───────────────────────────── main / production lock ─────────────────────────────
 
 test("isProductionRepository matches the org repo and its old name, case-insensitively", () => {
-  assert.equal(isProductionRepository("cheaper-inference/NexusAI"), true);
-  assert.equal(isProductionRepository("diegosouzapw/NexusAI"), true);
+  assert.equal(isProductionRepository("kumarsumit68439-code/nexus-ai"), true);
+  assert.equal(isProductionRepository("kumarsumit68439-code/NexusAI"), true);
   assert.equal(isProductionRepository("CHEAPER-INFERENCE/nexusai"), true);
   assert.equal(isProductionRepository("cheaper-inference/omni-queue-sandbox"), false);
 });
@@ -732,7 +732,7 @@ test("main refuses a real apply on production without the override and writes no
   const gh = fakeGh([]);
   const io = capture();
   const code = await main(
-    ["--base", BASE, "--repo", "cheaper-inference/NexusAI", "--app-id", String(APP_ID)],
+    ["--base", BASE, "--repo", "kumarsumit68439-code/nexus-ai", "--app-id", String(APP_ID)],
     {},
     { gh, out: io.out, err: io.err }
   );
@@ -748,7 +748,7 @@ test("main allows the production dry-run, and the real apply only with the overr
   const dry = fakeGh([]);
   const io = capture();
   const code = await main(
-    ["--base", BASE, "--repo", "cheaper-inference/NexusAI", "--app-id", "1", "--dry-run"],
+    ["--base", BASE, "--repo", "kumarsumit68439-code/nexus-ai", "--app-id", "1", "--dry-run"],
     {},
     { gh: dry, out: io.out, err: io.err }
   );
@@ -764,7 +764,7 @@ test("main allows the production dry-run, and the real apply only with the overr
 
   const live = fakeGh([]);
   const code2 = await main(
-    ["--base", BASE, "--repo", "cheaper-inference/NexusAI", "--app-id", "1"],
+    ["--base", BASE, "--repo", "kumarsumit68439-code/nexus-ai", "--app-id", "1"],
     { OMNI_QUEUE_ALLOW_PRODUCTION_RULESET: "1" },
     { gh: live, out: () => {}, err: () => {} }
   );
@@ -773,7 +773,7 @@ test("main allows the production dry-run, and the real apply only with the overr
 
   const notOne = fakeGh([]);
   const code3 = await main(
-    ["--base", BASE, "--repo", "cheaper-inference/NexusAI", "--app-id", "1"],
+    ["--base", BASE, "--repo", "kumarsumit68439-code/nexus-ai", "--app-id", "1"],
     { OMNI_QUEUE_ALLOW_PRODUCTION_RULESET: "true" },
     { gh: notOne, out: () => {}, err: () => {} }
   );
@@ -899,7 +899,7 @@ test("the production lock covers --kind queue-refs too", async () => {
   const gh = fakeGh([]);
   const io = capture();
   const code = await main(
-    ["--kind", "queue-refs", "--repo", "cheaper-inference/NexusAI", "--app-id", "1"],
+    ["--kind", "queue-refs", "--repo", "kumarsumit68439-code/nexus-ai", "--app-id", "1"],
     {},
     { gh, ...io }
   );
@@ -910,7 +910,7 @@ test("the production lock covers --kind queue-refs too", async () => {
   const live = fakeGh([]);
   assert.equal(
     await main(
-      ["--kind", "queue-refs", "--repo", "cheaper-inference/NexusAI", "--app-id", "1"],
+      ["--kind", "queue-refs", "--repo", "kumarsumit68439-code/nexus-ai", "--app-id", "1"],
       { OMNI_QUEUE_ALLOW_PRODUCTION_RULESET: "1" },
       { gh: live, out: () => {}, err: () => {} }
     ),
@@ -1167,7 +1167,7 @@ test("checkLandingPath reads every page of the branch rules, not only the first 
     type: "deletion",
     ruleset_id: 15605329,
     ruleset_source_type: "Repository",
-    ruleset_source: "cheaper-inference/NexusAI",
+    ruleset_source: "kumarsumit68439-code/nexus-ai",
   }));
   const foreignPr = branchRulesWithForeignPullRequest(42).find(
     (r) => r.type === "pull_request" && r.ruleset_id !== 42
@@ -1241,14 +1241,14 @@ const ACTIONS_APP_ID = 15368;
 
 /**
  * The live "Require green gates on the active release" ruleset (2026-11-19, GET
- * /repos/cheaper-inference/NexusAI/rulesets/27616259): no bypass actor at all.
+ * /repos/kumarsumit68439-code/nexus-ai/rulesets/27616259): no bypass actor at all.
  */
 const REQUIRE_GREEN_GATES = Object.freeze({
   id: 27616259,
   name: "Require green gates on the active release",
   target: "branch",
   source_type: "Repository",
-  source: "cheaper-inference/NexusAI",
+  source: "kumarsumit68439-code/nexus-ai",
   enforcement: "active",
   conditions: { ref_name: { exclude: [], include: ["~DEFAULT_BRANCH"] } },
   rules: [],
@@ -1269,7 +1269,7 @@ function greenGatesRule(change = (p) => p) {
     type: "required_status_checks",
     parameters,
     ruleset_source_type: "Repository",
-    ruleset_source: "cheaper-inference/NexusAI",
+    ruleset_source: "kumarsumit68439-code/nexus-ai",
     ruleset_id: 27616259,
   };
 }
@@ -1520,7 +1520,7 @@ test("main: a real apply exits 1 when another ruleset would reject the landing p
 
 test("main: the production lock also holds for an alias that resolves to production", async () => {
   const alias = "acme/nexusai-renamed";
-  const gh = fakeGh([], { fullName: "cheaper-inference/NexusAI" });
+  const gh = fakeGh([], { fullName: "kumarsumit68439-code/nexus-ai" });
   const io = capture();
   const code = await main(["--base", BASE, "--repo", alias, "--app-id", "1"], {}, { gh, ...io });
   assert.equal(code, 2);
@@ -1532,7 +1532,7 @@ test("main: the production lock also holds for an alias that resolves to product
   );
   assert.match(io.lines.err.join("\n"), /resolves to cheaper-inference\/NexusAI \(production\)/);
 
-  const allowed = fakeGh([], { fullName: "cheaper-inference/NexusAI" });
+  const allowed = fakeGh([], { fullName: "kumarsumit68439-code/nexus-ai" });
   const code2 = await main(
     ["--base", BASE, "--repo", alias, "--app-id", "1"],
     { OMNI_QUEUE_ALLOW_PRODUCTION_RULESET: "1" },

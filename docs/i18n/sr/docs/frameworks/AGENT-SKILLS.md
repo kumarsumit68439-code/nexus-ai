@@ -17,7 +17,7 @@
 - А** канонски ID** (`omni-auth`, `cli-serve`, итд.)
 - А**SKILL.md** датотека у `skills/{id}/SKILL.md` са YAML фронтматтер (`name`, `description`) + богата маркдовн боди
 - **REST крајње тачке** (API вештине) или**CLI подкоманде** (CLI вештине) изведено из OpenAPI спец и CLI регистра
-- А**GitHub сирово URL** за преузимање уживо: `https://raw.githubusercontent.com/cheaper-inference/NexusAI/refs/heads/main/skills/{id}/SKILL.md`
+- А**GitHub сирово URL** за преузимање уживо: `https://raw.githubusercontent.com/kumarsumit68439-code/nexus-ai/refs/heads/main/skills/{id}/SKILL.md`
 
 ---
 
@@ -243,7 +243,7 @@ table = resp.json()["result"]["artifacts"][0]["content"]
 ### 4. Директно GitHub сирово преузимање (није потребан сервер)
 
 ```bash
-BASE="https://raw.githubusercontent.com/cheaper-inference/NexusAI/refs/heads/main/skills"
+BASE="https://raw.githubusercontent.com/kumarsumit68439-code/nexus-ai/refs/heads/main/skills"
 curl "${BASE}/omni-providers/SKILL.md"
 ```
 

@@ -128,7 +128,7 @@ describe("Electron URL Validation", () => {
 
   it("should allow https URLs", () => {
     assert.equal(
-      validateExternalUrl("https://github.com/cheaper-inference/NexusAI").allowed,
+      validateExternalUrl("https://github.com/kumarsumit68439-code/nexus-ai").allowed,
       true
     );
   });

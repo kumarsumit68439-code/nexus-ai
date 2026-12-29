@@ -67,7 +67,7 @@ tmpfs** и старше 24 ч на диске в `_work/_temp`; завершен
 `Runner.Worker → npm → next-build` работающей после остановки или перезапуска
 юнита — осиротевшая сборка продолжает потреблять оперативную память и процессорные
 ресурсы без привязанной задачи. Каждый юнит NexusAI содержит drop-in-файл
-(`/etc/systemd/system/actions.runner.diegosouzapw-NexusAI.<name>.service.d/10-killmode.conf`)
+(`/etc/systemd/system/actions.runner.kumarsumit68439-code-NexusAI.<name>.service.d/10-killmode.conf`)
 с `KillMode=mixed`: сначала SIGTERM отправляется слушателю, а при наступлении
 `TimeoutStop` всему cgroup отправляется SIGKILL. Изменение вступит в силу при
 следующем перезапуске юнита — перезапускайте **по одному раннеру за раз и только

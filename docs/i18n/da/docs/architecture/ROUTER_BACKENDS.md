@@ -4,7 +4,7 @@
 
 ---
 
-> **Status:** Accepteret ·** Sammenhæng:** [#5670](https://github.com/cheaper-inference/NexusAI/issues/5670), [#5603](https://github.com/cheaper-inference/NexusAI/issues/5603) ·** Kontrakt:** `domain/routing/routerBackends.ts` (indskrevet — -kode til registreringsdatabasen lander med [#5868](https://github.com/cheaper-inference/NexusAI/pull/5868) )
+> **Status:** Accepteret ·** Sammenhæng:** [#5670](https://github.com/kumarsumit68439-code/nexus-ai/issues/5670), [#5603](https://github.com/kumarsumit68439-code/nexus-ai/issues/5603) ·** Kontrakt:** `domain/routing/routerBackends.ts` (indskrevet — -kode til registreringsdatabasen lander med [#5868](https://github.com/kumarsumit68439-code/nexus-ai/pull/5868) )
 
 Denne ADR fastlægger, hvordan `ts` (native), `bifrost`, `cliproxy`, `9router` og VibeProxy-kompatible motorer relaterer til hinanden, så bidragydere holder op med at blande to ting, der er arkitektonisk adskilte. Det dokumenterer det maskinskrevne register introduceret af router-backend-registry-arbejdet som den eneste kilde til sandhed for denne model.
 
@@ -32,7 +32,7 @@ relay-dispatch, som historisk set kun var `external`.
 
 ## Registret — enkelt kilde til sandhed
 
-`domain/routing/routerBackends.ts` kontrakten (koden lander med [#5868](https://github.com/cheaper-inference/NexusAI/pull/5868) ) erklærer hver motor én gang med dens livscyklus, kapaciteter, serviceidentitet, standardport, sundhedskonfiguration og telemetrisupport. Forbrugere ser motorer op via `getRouterBackend(id)`, `listRouterBackends()` og `listRouterBackendsByCapability(cap)` i stedet for at specialkabine hver sidevogn.
+`domain/routing/routerBackends.ts` kontrakten (koden lander med [#5868](https://github.com/kumarsumit68439-code/nexus-ai/pull/5868) ) erklærer hver motor én gang med dens livscyklus, kapaciteter, serviceidentitet, standardport, sundhedskonfiguration og telemetrisupport. Forbrugere ser motorer op via `getRouterBackend(id)`, `listRouterBackends()` og `listRouterBackendsByCapability(cap)` i stedet for at specialkabine hver sidevogn.
 
 | Backend     | Livscyklus   | Service (akse A) | Relæ-backend (akse B) | Sundhed       | Standard port |
 | ----------- | ------------ | ---------------- | --------------------- | ------------- | ------------- |
@@ -42,7 +42,7 @@ relay-dispatch, som historisk set kun var `external`.
 | `9router`   | `supervised` | `9router`        | — (udbyder)           | `/api/health` | 20130         |
 | `vibeproxy` | `external`   | —                | — (udbyder adapter)   | `/v1/models`  | —             |
 
-¹ Bifrosts forfremmelse til en `supervised` indlejret tjeneste (installable/startable fra `/api/services/bifrost/`) spores i [#5817](https://github.com/cheaper-inference/NexusAI/pull/5817) ; indtil det smelter sammen, er Bifrost `external` -only (kun tilgængelig via `BIFROST_BASE_URL`).
+¹ Bifrosts forfremmelse til en `supervised` indlejret tjeneste (installable/startable fra `/api/services/bifrost/`) spores i [#5817](https://github.com/kumarsumit68439-code/nexus-ai/pull/5817) ; indtil det smelter sammen, er Bifrost `external` -only (kun tilgængelig via `BIFROST_BASE_URL`).
 
 `capabilities` (`chat`, `responses`, `streaming`, `tools`, `vision`, `oauth-backed`, `dashboard-embed`, `model-sync`, `native-hot-path`) lader opkaldere filtrere efter, hvad en motor faktisk kan gøre i stedet for hårdkodning af per-id-grene.
 
@@ -83,7 +83,7 @@ Kun relæproxystien `/api/v1/relay/chat/completions` vælger en afsendelsesbacke
   - `ts` / post-fallback: den oprindelige `open-sse` translator/executor pipeline.
 - **Nedkøling:** per-`baseUrl` fejlafkøling i `bifrostCooldown.ts`.
 
-Udvælgelse er** alt-eller-intet på stafetniveau i dag** — der er ingen motorbytte pr. udbyder eller pr. anmodning på `release/v3.8.43`. Per-anmodningsporten tilføjes af sidevognsmanifest-arbejdet ( [#5869](https://github.com/cheaper-inference/NexusAI/pull/5869) manifest + [#5870](https://github.com/cheaper-inference/NexusAI/pull/5870) `shouldTryBifrostForRequest`), som lader `auto` kun rute manifest-kvalificerede udbydere gennem Bifrost.
+Udvælgelse er** alt-eller-intet på stafetniveau i dag** — der er ingen motorbytte pr. udbyder eller pr. anmodning på `release/v3.8.43`. Per-anmodningsporten tilføjes af sidevognsmanifest-arbejdet ( [#5869](https://github.com/kumarsumit68439-code/nexus-ai/pull/5869) manifest + [#5870](https://github.com/kumarsumit68439-code/nexus-ai/pull/5870) `shouldTryBifrostForRequest`), som lader `auto` kun rute manifest-kvalificerede udbydere gennem Bifrost.
 
 ## Integration med dashboardet
 

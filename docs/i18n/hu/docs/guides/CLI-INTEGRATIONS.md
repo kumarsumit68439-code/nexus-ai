@@ -242,7 +242,7 @@ Mindkét űrlap egy 5 merülést ír** hitelesítési profil** , és minden ehhe
 
 A API kulcsot átadjuk az 5dive on** stdin** (`--api-key=-`), így soha nem jelenik meg a `ps` kimenetben.
 
-A profilt egy NexusAI ra irányítva** kombó** a flottaszolgáltató feladatátvételét nem egyetlen modell teszi lehetővé: amikor az elsődleges végpont [#11578](https://github.com/cheaper-inference/NexusAI/issues/11578) n rögzített futás közepén keményen leállt, az ügynök befejezte a hátralévő lépéseit a visszalépésen, és soha nem fedezte fel a leállást.
+A profilt egy NexusAI ra irányítva** kombó** a flottaszolgáltató feladatátvételét nem egyetlen modell teszi lehetővé: amikor az elsődleges végpont [#11578](https://github.com/kumarsumit68439-code/nexus-ai/issues/11578) n rögzített futás közepén keményen leállt, az ügynök befejezte a hátralévő lépéseit a visszalépésen, és soha nem fedezte fel a leállást.
 
 ---
 

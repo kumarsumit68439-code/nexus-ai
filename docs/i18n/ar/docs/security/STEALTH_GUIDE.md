@@ -193,7 +193,7 @@ Please submit an appeal to continue using this product.
 
 - `open-sse/executors/antigravity.ts` — يقرأ `process.env.ANTIGRAVITY_CREDITS`
 - `src/lib/oauth/providers/antigravity.ts` — السباكة الاعتماد
-- تقرير الحادث الأصلي: مناقشة [#1183](https://github.com/cheaper-inference/NexusAI/discussions/1183)
+- تقرير الحادث الأصلي: مناقشة [#1183](https://github.com/kumarsumit68439-code/nexus-ai/discussions/1183)
 
 ### اختياري Go TLS Sidecar لملف تعريف `cli`
 

@@ -5,7 +5,7 @@
 ---
 
 - **Status:** Das vorgeschlagene — erfordert die Genehmigung des Betreuers, bevor mit der Laufzeitarbeit begonnen werden kann
-- **Tracking-Problem:** [#8075](https://github.com/cheaper-inference/NexusAI/issues/8075)
+- **Tracking-Problem:** [#8075](https://github.com/kumarsumit68439-code/nexus-ai/issues/8075)
 - **Umfang:** Nur Persistenzarchitektur; Durch diese Entscheidung wird keine externe Datenbank hinzugefügt oder ausgewählt
 
 ## Kontext

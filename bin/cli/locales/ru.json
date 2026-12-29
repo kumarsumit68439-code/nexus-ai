@@ -970,7 +970,7 @@
       "notRequired": "В настоящее время для радара не требуется звезда GitHub.",
       "forgotten": "Разрешение на использование радиолокационной звезды снято.",
       "not_starred": "Нам пока не удалось найти вашу звезду. Поставьте звездочку в репозиторий, затем проверьте еще раз.",
-      "recheckHint": "Посетите https://github.com/cheaper-inference/NexusAI,, затем запустите nexusai Radar Star --recheck.",
+      "recheckHint": "Посетите https://github.com/kumarsumit68439-code/nexus-ai,, затем запустите nexusai Radar Star --recheck.",
       "expired": "Срок действия авторизации GitHub истек. Запустите команду еще раз.",
       "denied": "В авторизации GitHub было отказано.",
       "tryLater": "Проверка радарной звезды временно недоступна. Повторите попытку позже.",

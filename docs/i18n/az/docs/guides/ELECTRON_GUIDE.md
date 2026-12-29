@@ -39,7 +39,7 @@ NexusAI üzərində qurulmuş çarpaz platformalı masaüstü proqramı (Windows
 | `electron-builder` | `^26.18.0`                                                            |
 | `electron-updater` | `^6.8.11`                                                             |
 | `better-sqlite3`   | kök `^13.0.3` (Node-API əvvəlcədən qurur — Electron yenidən qurulmur) |
-| Proqram versiyası  | `3.8.56`                                                              |
+| Proqram versiyası  | `1.0.0`                                                              |
 | Tətbiq id          | `online.nexusai.desktop`                                            |
 | Məhsulun adı       | `NexusAI`                                                           |
 
@@ -208,7 +208,7 @@ Tətbiq işə salındıqda proses mühiti ələ keçirilir, ona görə də proqr
 
 ## Avtomatik yeniləmə
 
-GitHub provayderi (`cheaper-inference/NexusAI`) ilə `electron-updater` istifadə edir.
+GitHub provayderi (`kumarsumit68439-code/nexus-ai`) ilə `electron-updater` istifadə edir.
 
 - `autoDownload = false`, `autoInstallOnAppQuit = true`
 - Tədbirlər `update-status` IPC vasitəsilə rendererə yönləndirildi: `checking`, `available`, `not-available`, `downloading` ( `percent` ilə), `downloaded`, `error`
@@ -327,7 +327,7 @@ Artefaktlar `electron/dist-electron/` enir:
 - `NexusAI-X.Y.Z-mac.dmg`, `NexusAI-X.Y.Z-arm64-mac.dmg` (macOS)
 - `NexusAI-X.Y.Z.AppImage`, `nexusai-desktop_X.Y.Z_amd64.deb` (Linux)
 
-Buraxılışlar GitHub Releases-də (`cheaper-inference/NexusAI`) dərc olunur, bu da `electron-updater` yeni versiyaları yoxladığı yerdir.
+Buraxılışlar GitHub Releases-də (`kumarsumit68439-code/nexus-ai`) dərc olunur, bu da `electron-updater` yeni versiyaları yoxladığı yerdir.
 
 ## Problemlərin aradan qaldırılması
 

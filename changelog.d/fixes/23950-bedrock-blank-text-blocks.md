@@ -1,1 +1,1 @@
-- **fix(bedrock):** an empty turn or an empty tool result no longer sends a blank text block, which Bedrock Converse rejects; NexusAI now sends `(empty)` in its place. ([#23950](https://github.com/cheaper-inference/NexusAI/pull/23950))
+- **fix(bedrock):** an empty turn or an empty tool result no longer sends a blank text block, which Bedrock Converse rejects; NexusAI now sends `(empty)` in its place. ([#23950](https://github.com/kumarsumit68439-code/nexus-ai/pull/23950))

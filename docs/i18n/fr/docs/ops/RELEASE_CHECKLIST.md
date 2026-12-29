@@ -36,7 +36,7 @@ npm run test:e2e           # facultatif, mais recommandé
 
 `npm-publish.yml` publie via** npm Publication de confiance (OIDC)** par défaut : le travail `stage-npm` (hébergé sur github) échange le jeton d'identification GitHub contre un identifiant npm de courte durée pour cette exécution. — pas de jeton npm de longue durée dans les secrets du référentiel, pas d'invite 2FA, provenance attachée. Il s’agit du contournement des sanctions npm maintenant que les jetons qui ignorent 2FA sont retirés ; il restaure le flux entièrement automatique du projet jusqu'à la v3.8.48 tout en gardant la garantie WS1.3 (un token fuité ne peut pas être publié seul — il n'y a pas de token).
 
-**Configuration unique (propriétaire) :** npmjs.com → package `nexusai` → Paramètres → _Trusted Publisher_ → GitHub: propriétaire `diegosouzapw`, repo `NexusAI`, workflow `npm-publish.yml` (environnement : aucun). Jusqu'à ce que cela existe, l'étape automatique échoue avec `ENEEDAUTH`: re-dispatch avec `publish_mode=staged` (ci-dessous) ou `direct`.
+**Configuration unique (propriétaire) :** npmjs.com → package `nexusai` → Paramètres → _Trusted Publisher_ → GitHub: propriétaire `kumarsumit68439-code`, repo `NexusAI`, workflow `npm-publish.yml` (environnement : aucun). Jusqu'à ce que cela existe, l'étape automatique échoue avec `ENEEDAUTH`: re-dispatch avec `publish_mode=staged` (ci-dessous) ou `direct`.
 
 Envoyez `npm-publish.yml` sur la référence candidate avec `dry_run=true` pour valider son archive tar et installer la matrice sans publication. Le résumé de l'exécution enregistre le SHA-256.
 
@@ -59,9 +59,9 @@ Le workflow npm-publish ne publie plus directement : il démarre l'archive tar 
 
 **Docker Hub `latest` (obligatoire pour chaque publication SemVer stable) :** le workflow `docker-publish` doit baliser** les deux** `X.Y.Z` et, lorsque `should-promote-latest.sh` est d'accord, c'est le SemVer stable le plus élevé, `:latest` avec le** même résumé** . Après le travail : Hub `latest` digest est égal au nouveau SemVer digest et `last_updated` déplacé. Ne laissez pas `:latest` sur une ancienne version pendant que les notes de version parlent de correctifs qui n'existent que sur git. Composer des démarrages rapides, utilisez `:latest`; GitOps devrait continuer à épingler `X.Y.Z`. Voir [les canaux de version Docker](../guides/DOCKER_GUIDE.md#release-channels) et #10317.
 
-**Référentiel d'organisation Docker Hub (`cheaperinference/nexusai`) :** Docker Hub ne peut pas déplacer un référentiel entre les espaces de noms, donc `diegosouzapw/nexusai` conserve son historique d'extraction et chaque version, et le travail `mirror-org-dockerhub` de `docker-publish` copie chaque version publiée (et `:latest` lorsqu'il est promu) de `ghcr.io/cheaper-inference/nexusai` vers le référentiel de l'organisation. Il a besoin des secrets `DOCKERHUB_ORG_USERNAME` / `DOCKERHUB_ORG_TOKEN` ; sans eux, le travail reste vert avec un avertissement « miroir d'organisation Docker Hub ignoré » et les autres registres publient normalement. Pour y publier une version publiée ultérieurement, exécutez** Actions → Mettre en miroir l'image Docker sur l'organisation Docker Hub → Exécuter le workflow** avec `version=X.Y.Z` (et `promote_latest` pour la version stable la plus élevée) : il copie les images existantes, pas de reconstruction. L'aperçu du Docker Hub de ce référentiel est défini manuellement : le API qui le modifie rejette les jetons d'accès à l'organisation. Collez le contenu de `deploy/dockerhub/README.md`, le même fichier que le workflow de publication envoie à `diegosouzapw/nexusai`.
+**Référentiel d'organisation Docker Hub (`kumarsumit68439-code/nexusai`) :** Docker Hub ne peut pas déplacer un référentiel entre les espaces de noms, donc `kumarsumit68439-code/nexusai` conserve son historique d'extraction et chaque version, et le travail `mirror-org-dockerhub` de `docker-publish` copie chaque version publiée (et `:latest` lorsqu'il est promu) de `ghcr.io/cheaper-inference/nexusai` vers le référentiel de l'organisation. Il a besoin des secrets `DOCKERHUB_ORG_USERNAME` / `DOCKERHUB_ORG_TOKEN` ; sans eux, le travail reste vert avec un avertissement « miroir d'organisation Docker Hub ignoré » et les autres registres publient normalement. Pour y publier une version publiée ultérieurement, exécutez** Actions → Mettre en miroir l'image Docker sur l'organisation Docker Hub → Exécuter le workflow** avec `version=X.Y.Z` (et `promote_latest` pour la version stable la plus élevée) : il copie les images existantes, pas de reconstruction. L'aperçu du Docker Hub de ce référentiel est défini manuellement : le API qui le modifie rejette les jetons d'accès à l'organisation. Collez le contenu de `deploy/dockerhub/README.md`, le même fichier que le workflow de publication envoie à `kumarsumit68439-code/nexusai`.
 
-Le même flux de travail copie également chaque version dans l'ancien package GHCR `ghcr.io/diegosouzapw/nexusai` jusqu'au 30/06/2027, de sorte que les installations toujours épinglées y continuent à être mises à jour ; son index porte une description "déplacé vers `ghcr.io/cheaper-inference/nexusai`". Il a besoin du secret `GHCR_LEGACY_TOKEN` (un jeton d'accès personnel classique de `diegosouzapw` avec `write:packages`) ; sans cela, ce travail est sauté avec un avertissement « Miroir GHCR hérité ignoré ».
+Le même flux de travail copie également chaque version dans l'ancien package GHCR `ghcr.io/kumarsumit68439-code/nexusai` jusqu'au 30/06/2027, de sorte que les installations toujours épinglées y continuent à être mises à jour ; son index porte une description "déplacé vers `ghcr.io/cheaper-inference/nexusai`". Il a besoin du secret `GHCR_LEGACY_TOKEN` (un jeton d'accès personnel classique de `kumarsumit68439-code` avec `write:packages`) ; sans cela, ce travail est sauté avec un avertissement « Miroir GHCR hérité ignoré ».
 
 ### Image candidate pour une version gelée
 
@@ -71,7 +71,7 @@ Le même flux de travail copie également chaque version dans l'ancien package G
 
 Une fois que le flux de travail atteint la branche par défaut, le [flux de travail d'image DigitalOcean Marketplace](../../.github/workflows/digitalocean-marketplace.yml) peut suivre un processus réussi.** Publier sur Docker Hub** courir pour une balise stable. La variable du référentiel `DO_MARKETPLACE_AUTO` est par défaut une répartition manuelle uniquement lorsqu'elle n'est pas définie ou `off`. Utilisez `build` pour l'instantané et le test de fumée HTTPS ou `submit` pour envoyer également l'instantané testé pour examen. Les exécutions automatiques ignorent les versions avec un instantané existant.
 
-Distribuez manuellement avec la version finale à reconstruire. Les builds et les tests de fumée par défaut de `submit=false` ; `submit=true` soumet également. Les deux déclencheurs nécessitent des résumés correspondants pour la balise de version et `cheaperinference/nexusai:latest`. Consultez le [kit d’images](../../deploy/digitalocean/README.md) pour connaître les informations d’identification et la vérification de l’inscription.
+Distribuez manuellement avec la version finale à reconstruire. Les builds et les tests de fumée par défaut de `submit=false` ; `submit=true` soumet également. Les deux déclencheurs nécessitent des résumés correspondants pour la balise de version et `kumarsumit68439-code/nexusai:latest`. Consultez le [kit d’images](../../deploy/digitalocean/README.md) pour connaître les informations d’identification et la vérification de l’inscription.
 
 ## Voie rapide pour les correctifs urgents (label `hotfix`)
 
@@ -384,19 +384,19 @@ Exécutez l'essai à sec de la coupe réelle pendant que le gel de la version 3.
 
 ```bash
 # 1. Dry-run on the current tip with rehearsal parameters
-npm run release:dry-run-lts-cut -- --target-version 3.8.58 --previous-tag v3.8.57 \
+npm run release:dry-run-lts-cut -- --target-version 3.8.58 --previous-tag v1.0.0 \
   --advisory freeze,base-green
 
 # 2. Execute against a FORK remote (origin, or any remote whose URL is the canonical
 #    repository, is refused; every step asks for confirmation on the terminal)
 git remote add rehearsal https://github.com/<you>/NexusAI.git
 node scripts/release/dry-run-lts-cut.mjs --execute --remote rehearsal \
-  --target-version 3.8.58 --previous-tag v3.8.57 --advisory freeze,base-green
+  --target-version 3.8.58 --previous-tag v1.0.0 --advisory freeze,base-green
 
 # 3. Exercise the dormant workflows in the fork (workflow_dispatch where the dry-run
 #    reports a canonical-repository pin), then roll back
 node scripts/release/dry-run-lts-cut.mjs --execute --rollback --remote rehearsal \
-  --target-version 3.8.58 --previous-tag v3.8.57 --advisory freeze,base-green
+  --target-version 3.8.58 --previous-tag v1.0.0 --advisory freeze,base-green
 ```
 
 Le commit de développement est construit avec git plumbing (aucun arbre de travail n'est touché) et supprime les cinq mêmes fichiers qu'un commit à ouverture de cycle : `package.json`, `open-sse/package.json`, `electron/package.json`, `package-lock.json` et `docs/openapi.yaml`. La section `[4.0.0]` CHANGELOG et ses miroirs i18n sont ensuite ouverts sur `develop`, avant son premier PR. Le script ne change jamais les balises npm dist — pour répéter celles d'un package de travail.
@@ -409,7 +409,7 @@ Le commit de développement est construit avec git plumbing (aucun arbre de trav
 gh workflow run preview-artifact.yml -f pr_number=<N>   # or add the `preview-artifact` label
 gh run download <run-id> --name preview-artifact-pr<N>-<sha7> --dir preview
 cd preview && sha256sum -c SHA256SUMS
-gh attestation verify nexusai-*.tgz --repo cheaper-inference/NexusAI
+gh attestation verify nexusai-*.tgz --repo kumarsumit68439-code/nexus-ai
 npm install -g ./nexusai-*.tgz                          # preview install
 ```
 

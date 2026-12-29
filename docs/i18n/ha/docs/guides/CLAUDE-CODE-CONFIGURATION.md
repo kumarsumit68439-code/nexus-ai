@@ -71,7 +71,7 @@ Littafin jagorar aiki ya bambanta tsakanin injuna, don haka ma'aji guda ɗaya na
 | Kai                        | Daraja                                                                 |
 | -------------------------- | ---------------------------------------------------------------------- |
 | `x-nexusai-project`      | Sunan aikin, misali `nexusai`                                        |
-| `x-nexusai-project-repo` | Remut ɗin daidaitacce, misali `github.com/cheaper-inference/NexusAI` |
+| `x-nexusai-project-repo` | Remut ɗin daidaitacce, misali `github.com/kumarsumit68439-code/nexus-ai` |
 
 Dukansu ana karanta su kawai don sifa; ba a taɓa tura su zuwa ga mai samarwa na sama ba.
 

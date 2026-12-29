@@ -4,7 +4,7 @@
 
 ---
 
-Ce document enregistre la décision de mise en œuvre pour [le problème #7854](https://github.com/cheaper-inference/NexusAI/issues/7854). Les produits publics sont représentés par quatre familles de fournisseurs. La région correspond aux données de connexion, pas à un produit distinct.
+Ce document enregistre la décision de mise en œuvre pour [le problème #7854](https://github.com/kumarsumit68439-code/nexus-ai/issues/7854). Les produits publics sont représentés par quatre familles de fournisseurs. La région correspond aux données de connexion, pas à un produit distinct.
 
 ## Décision
 

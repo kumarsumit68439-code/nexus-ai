@@ -226,7 +226,7 @@ Avast ו- AVG מריצים יוריסטיקה המסמנת קבצי plain-text/M
      [System.IO.File]::ReadAllBytes("$PWD\NexusAI.Setup.<version>.exe"))
    [Convert]::ToBase64String($b)
    ```
-   הפלט חייב להתאים ל- `latest.yml` → `sha512`. אם לא, מחק את הקובץ והורד מחדש רק [מדף ההפצות GitHub](https://github.com/cheaper-inference/NexusAI/releases).
+   הפלט חייב להתאים ל- `latest.yml` → `sha512`. אם לא, מחק את הקובץ והורד מחדש רק [מדף ההפצות GitHub](https://github.com/kumarsumit68439-code/nexus-ai/releases).
 2. **שחזור + exclude** — לשחזר את הפריטים שהוחזרו מההסגר ולהוסיף אי הכללה עבור `%LOCALAPPDATA%\Programs\NexusAI` (Kaspersky → Settings → Threats and Exclusions), ולאחר מכן התקן מחדש.
 3. **דווח על חיובי כוזב** — <https://opentip.kaspersky.com/>. דוחות FP שנשלחו על ידי משתמשים מאיצים את הרישום ההיתרים באמת.
 
@@ -410,7 +410,7 @@ NexusAI מרענן אסימונים באופן אוטומטי. אם הבעיות
 2. **תיקון קבוע:** אגדו במפורש ל־IPv4 באמצעות `-p 127.0.0.1:20128:20128` בפקודת `docker run`:
    ```bash
    docker run -d --name nexusai --restart unless-stopped --stop-timeout 40 \
-     -p 127.0.0.1:20128:20128 -v nexusai-data:/app/data cheaperinference/nexusai:latest
+     -p 127.0.0.1:20128:20128 -v nexusai-data:/app/data kumarsumit68439-code/nexusai:latest
    ```
    פעולה זו כופה איגוד ל־IPv4 וגם מונעת את חשיפת הפרוקסי בכל ממשקי המארח.
 
@@ -810,7 +810,7 @@ nexusai serve --ready-timeout 180000
 
 ## עדיין תקוע?
 
-- **בעיות GitHub** : [github.com/cheaper-inference/NexusAI/issues](https://github.com/cheaper-inference/NexusAI/issues)
+- **בעיות GitHub** : [github.com/kumarsumit68439-code/nexus-ai/issues](https://github.com/kumarsumit68439-code/nexus-ai/issues)
 - **אַדְרִיכָלוּת** : ראה [`docs/architecture/ARCHITECTURE.md`](../architecture/ARCHITECTURE.md) לפרטים פנימיים
 - **API** : ראה [`docs/reference/API_REFERENCE.md`](../reference/API_REFERENCE.md) עבור כל נקודות הקצה
 - **לוח מחוונים לבריאות** : בדוק** לוח המחוונים → Health** למצב מערכת בזמן אמת

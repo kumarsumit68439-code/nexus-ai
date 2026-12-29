@@ -282,7 +282,7 @@ function OAuthGoogleLoopbackNotice({ hint }: { hint: GoogleLoopbackHint }) {
         {t.rich("googleLoopbackHeadlessAlt", {
           a: (chunks) => (
             <a
-              href="https://github.com/cheaper-inference/NexusAI#oauth-on-a-remote-server"
+              href="https://github.com/kumarsumit68439-code/nexus-ai#oauth-on-a-remote-server"
               target="_blank"
               rel="noreferrer"
               className="underline"

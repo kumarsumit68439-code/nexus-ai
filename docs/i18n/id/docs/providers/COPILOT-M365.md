@@ -168,8 +168,8 @@ Pastikan `copilot-m365-web` diaktifkan di** Penyedia dasbor →** . Penyedia mun
 
 ## Referensi
 
-- Masalah: [#12779](https://github.com/cheaper-inference/NexusAI/issues/12779)
-- Diskusi: [#12756](https://github.com/cheaper-inference/NexusAI/discussions/12756)
+- Masalah: [#12779](https://github.com/kumarsumit68439-code/nexus-ai/issues/12779)
+- Diskusi: [#12756](https://github.com/kumarsumit68439-code/nexus-ai/discussions/12756)
 - Sumber: `src/shared/constants/providers/web-cookie.ts` (definisi penyedia)
 - HAR impor: `src/shared/utils/m365HarImport.ts`
 - Bidang kredensial: `src/shared/providers/webSessionCredentials.ts`

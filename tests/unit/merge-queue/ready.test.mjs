@@ -33,7 +33,7 @@ import {
 } from "../../../scripts/merge-queue/ready.mjs";
 import { sha, startFakeGitHub } from "./helpers/fake-github.mjs";
 
-const BASE = "release/v3.8.55";
+const BASE = "release/v1.0.0";
 const TIP = sha("tip");
 const NOW = "2026-11-29T18:00:00.000Z";
 // protectedSurfaceFromBase pinned off (protectedPaths judged on the PR's own file list) for the
@@ -282,7 +282,7 @@ function readyPull(
   const pull = fake.addPull({
     number,
     title: `feat: change ${number}`,
-    user: { login: fork ? "KiaroSama" : "diegosouzapw" },
+    user: { login: fork ? "KiaroSama" : "kumarsumit68439-code" },
     base: { ref: BASE },
     head: { sha: sha(`head-${number}`), ...(fork ? { repo: { full_name: "kiaro/widget" } } : {}) },
     ...rest,
@@ -412,7 +412,7 @@ test("ready lists our own unlabeled PRs that could take the label, pinned to the
   const md = readMd(outDir);
   assert.match(
     md,
-    /^1\. #10 @ [0-9a-f]{12} feat: change 10 \(diegosouzapw\): L1; own; crosses ready #14$/m
+    /^1\. #10 @ [0-9a-f]{12} feat: change 10 \(kumarsumit68439-code\): L1; own; crosses ready #14$/m
   );
   assert.match(md, /^2\. #11 .*needs protected-approved/m);
   assert.match(md, /^3\. #12 .*AGENT SURFACE/m);
@@ -460,7 +460,7 @@ test("ready classifies from REST file metadata without rereading the manifest fr
     );
     assert.equal(fileReads(fake).length, 4, "one file read per head across both runs");
     for (const [index, [tier]] of classes.entries()) {
-      assert.ok(readMd(outDir).includes(`(diegosouzapw): ${tier};`), `item ${index + 1}`);
+      assert.ok(readMd(outDir).includes(`(kumarsumit68439-code): ${tier};`), `item ${index + 1}`);
     }
   }
   assert.match(
@@ -860,7 +860,7 @@ test("ready approves nothing while a release-freeze or a base-red issue is open 
   rmSync(listFile(outDir));
   fake.addIssue({
     number: 902,
-    title: "🔒 release-freeze: v3.8.55 in progress",
+    title: "🔒 release-freeze: v1.0.0 in progress",
     labels: ["release-freeze"],
   });
   assert.equal(await run(["ready", "--base", BASE]), 0);
@@ -875,7 +875,7 @@ test("ready --external lists only external PRs that have a review plan, and coun
   readyPull(fake, 10);
   readyPull(fake, 11, { fork: true });
   readyPull(fake, 12, { fork: true });
-  readyPull(fake, 13, { fork: true, user: { login: "diegosouzapw" } });
+  readyPull(fake, 13, { fork: true, user: { login: "kumarsumit68439-code" } });
   writeFileSync(
     join(plans, "11-fix-thing.plan.md"),
     [
@@ -1219,7 +1219,7 @@ test("the head a review plan names is read for external PRs only, and only with 
   assert.deepEqual(own.notReady, []);
   assert.match(
     readMd(outDir),
-    /^1\. #10 @ [0-9a-f]{12} feat: change 10 \(diegosouzapw\): L1; own$/m
+    /^1\. #10 @ [0-9a-f]{12} feat: change 10 \(kumarsumit68439-code\): L1; own$/m
   );
 
   // With --external our own PR is out of scope: neither listed nor turned away for its plan.
@@ -1255,7 +1255,7 @@ test("ready without --external does not read the review plans of our own PRs", a
   assert.deepEqual(list.notReady, []);
   assert.match(
     readMd(outDir),
-    /^1\. #10 @ [0-9a-f]{12} feat: change 10 \(diegosouzapw\): L1; own$/m
+    /^1\. #10 @ [0-9a-f]{12} feat: change 10 \(kumarsumit68439-code\): L1; own$/m
   );
 });
 
@@ -1289,7 +1289,7 @@ test("ready holds the PRs of the holds file, with the reason, out of the block",
 test("ready needs --base when the open PRs target several managed bases", async (t) => {
   const { fake, run, lines } = await setup(t);
   readyPull(fake, 10);
-  readyPull(fake, 11, { base: { ref: "release/v3.8.56" } });
+  readyPull(fake, 11, { base: { ref: "release/v1.0.0" } });
   assert.equal(await run(["ready"]), 2);
   assert.match(
     lines.err[0],
@@ -1487,7 +1487,7 @@ test("approve refuses a PR retargeted before the REST reassessment", async (t) =
   const item = readyPull(ctx.fake, 10);
   const list = await readyList(ctx);
   const other = readyPull(ctx.fake, 40);
-  const newBase = "release/v3.8.56";
+  const newBase = "release/v1.0.0";
   const before = ctx.graphqlRequests.length;
   ctx.graphqlFailures.push(
     (response) => {
@@ -1513,7 +1513,7 @@ test("approve refuses at the pin a PR retargeted with the same head during the l
   const ctx = await setup(t);
   const item = readyPull(ctx.fake, 10);
   const list = await readyList(ctx);
-  const newBase = "release/v3.8.56";
+  const newBase = "release/v1.0.0";
   const before = ctx.fake.requests.length;
   // The assessment still reads the listed base: the retarget lands while the labeled set is reread.
   ctx.graphqlFailures.push(null, (response) => {
@@ -2022,7 +2022,7 @@ for (const [departure, leave] of [
   [
     "is retargeted",
     (pull) => {
-      pull.base.ref = "release/v3.8.56";
+      pull.base.ref = "release/v1.0.0";
     },
   ],
   [
@@ -2418,7 +2418,7 @@ test("approve --class writes the exact fresh comment before each label and audit
     class: "L0",
     reasons: ["mechanical:docs"],
     listFile: list,
-    actor: "diegosouzapw",
+    actor: "kumarsumit68439-code",
   };
   const records = (time, stamp) => {
     const entry = { ...record, time, commentKey: key(stamp) };
@@ -2538,7 +2538,7 @@ for (const [name, change, reason] of [
     "a freeze opens",
     ({ fake }) => {
       fake.addIssue({
-        title: "🔒 release-freeze: v3.8.55 in progress",
+        title: "🔒 release-freeze: v1.0.0 in progress",
         labels: ["release-freeze"],
       });
     },
@@ -2976,7 +2976,7 @@ for (const [name, override, reason] of [
     /protectedSurfaceFromBase/,
   ],
   ["landingProtectedCheck is false", { landingProtectedCheck: false }, /landingProtectedCheck/],
-  ["the login is not an approver", { approvers: ["another-login"] }, /diegosouzapw.*not.*approver/],
+  ["the login is not an approver", { approvers: ["another-login"] }, /kumarsumit68439-code.*not.*approver/],
 ]) {
   test(`approve --class refuses to run when ${name}`, async (t) => {
     const ctx = await setup(t, { config: classConfig() });
@@ -2997,7 +2997,7 @@ test("approve --class writes nothing during freeze, base-red or shadow mode", as
   readyPull(ctx.fake, 10);
   const list = await readyList(ctx);
   for (const [label, title, reason] of [
-    ["release-freeze", "🔒 release-freeze: v3.8.55 in progress", /base-frozen/],
+    ["release-freeze", "🔒 release-freeze: v1.0.0 in progress", /base-frozen/],
     ["base-red", `🔴 Release branch not green: ${BASE}`, /base-red/],
   ]) {
     const issue = ctx.fake.addIssue({ title, labels: [label] });
@@ -3842,7 +3842,7 @@ test("approve refuses a PR retargeted to another base after the list", async (t)
   const ctx = await setup(t);
   readyPull(ctx.fake, 10);
   const list = await readyList(ctx);
-  ctx.fake.pulls.get(10).base.ref = "release/v3.8.56";
+  ctx.fake.pulls.get(10).base.ref = "release/v1.0.0";
   assert.equal(await ctx.run(["approve", "--list", list]), 1);
   assert.deepEqual(labelPosts(ctx.fake), []);
   assert.match(
@@ -4683,7 +4683,7 @@ test("ready: an unreadable landing diff keeps the PR protected (fail closed)", a
     /^2\. #32 .*needs protected-approved \(landing diff not read: GitHub listed 300 files, its cap\)/m
   );
   assert.match(md, /^3\. #33 .*needs protected-approved \(landing diff not read: /m);
-  assert.match(md, /^4\. #34 @ [0-9a-f]{12} feat: change 34 \(diegosouzapw\): L0; own$/m);
+  assert.match(md, /^4\. #34 @ [0-9a-f]{12} feat: change 34 \(kumarsumit68439-code\): L0; own$/m);
   // A diff that was not read is not kept: the next run asks again.
   const cache = JSON.parse(readFileSync(join(outDir, "cache.json"), "utf8"));
   assert.deepEqual(Object.keys(cache.landing), ["34"]);

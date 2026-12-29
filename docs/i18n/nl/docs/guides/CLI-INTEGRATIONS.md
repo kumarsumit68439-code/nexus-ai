@@ -244,7 +244,7 @@ Beide formulieren schrijven één 5-duik** auth profiel** , en elke `claude` -ze
 
 De API sleutel wordt overhandigd aan 5dive on** stdin** (`--api-key=-`), dus het verschijnt nooit in `ps` uitvoer.
 
-Het profiel wijzen op een NexusAI** combi** in plaats van een enkel model is dat wat de failover van de fleetprovider oplevert: toen het primaire eindpunt halverwege de draai in de run die op [#11578](https://github.com/cheaper-inference/NexusAI/issues/11578) werd geregistreerd, hard naar beneden ging, voltooide de agent de resterende stappen van de fallback en kwam de storing nooit aan het licht.
+Het profiel wijzen op een NexusAI** combi** in plaats van een enkel model is dat wat de failover van de fleetprovider oplevert: toen het primaire eindpunt halverwege de draai in de run die op [#11578](https://github.com/kumarsumit68439-code/nexus-ai/issues/11578) werd geregistreerd, hard naar beneden ging, voltooide de agent de resterende stappen van de fallback en kwam de storing nooit aan het licht.
 
 ---
 

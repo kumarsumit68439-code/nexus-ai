@@ -17,7 +17,7 @@
 - એ** પ્રમાણભૂત ID** (`omni-auth`, `cli-serve`, વગેરે)
 - એ**SKILL.md** `skills/{id}/SKILL.md` માં ફાઇલ YAML ફ્રન્ટમેટર (`name`, `description`) + રિચ માર્કડાઉન બોડી સાથે
 - **REST અંતિમ બિંદુઓ** (API કુશળતા) અથવા**CLI સબકમાન્ડ્સ** (CLI કૌશલ્ય) OpenAPI સ્પેક અને CLI રજિસ્ટ્રીમાંથી મેળવેલ
-- એ**GitHub કાચો URL** જીવંત આનયન માટે: `https://raw.githubusercontent.com/cheaper-inference/NexusAI/refs/heads/main/skills/{id}/SKILL.md`
+- એ**GitHub કાચો URL** જીવંત આનયન માટે: `https://raw.githubusercontent.com/kumarsumit68439-code/nexus-ai/refs/heads/main/skills/{id}/SKILL.md`
 
 ---
 
@@ -243,7 +243,7 @@ table = resp.json()["result"]["artifacts"][0]["content"]
 ### 4. ડાયરેક્ટ GitHub રો આનયન (કોઈ સર્વર જરૂરી નથી)
 
 ```bash
-BASE="https://raw.githubusercontent.com/cheaper-inference/NexusAI/refs/heads/main/skills"
+BASE="https://raw.githubusercontent.com/kumarsumit68439-code/nexus-ai/refs/heads/main/skills"
 curl "${BASE}/omni-providers/SKILL.md"
 ```
 

@@ -8,13 +8,13 @@
 
 |                          |                                                                                                                               |
 | ------------------------ | ----------------------------------------------------------------------------------------------------------------------------- |
-| **Install (VS kood)**    | [Turg → `diegosouzapw.omnicopilot`](https://marketplace.visualstudio.com/items?itemName=diegosouzapw.omnicopilot)             |
-| **Install (ava VSX)**    | [Avatud VSX](https://open-vsx.org/extension/diegosouzapw/omnicopilot) — nõuab ühilduvat keelemudeli pakkujat ja vestlust APIs |
+| **Install (VS kood)**    | [Turg → `kumarsumit68439-code.omnicopilot`](https://marketplace.visualstudio.com/items?itemName=kumarsumit68439-code.omnicopilot)             |
+| **Install (ava VSX)**    | [Avatud VSX](https://open-vsx.org/extension/kumarsumit68439-code/omnicopilot) — nõuab ühilduvat keelemudeli pakkujat ja vestlust APIs |
 | **Allikas / probleemid** | [github.com/cheaper-inference/OmniCopilot](https://github.com/cheaper-inference/OmniCopilot) (MIT)                            |
 | **Nõuab**                | VS kood 1.104 + (1.122 +, et seda kasutada ilma GitHub sisselogimise või Copilot plaanita)                                    |
 | **Praegune väljalase**   | OmniCopilot v1.5.5 mõlemas poes (välja antud 2026-12-13)                                                                      |
 
-Salvesta hetktõmmis** 2026-12-02 (13:25 UTC)** , praegune väljalase:** 54 469 Marketplace'i installi** ja** 23 856 avatud VSX allalaadimist** . Need on erinevad poemõõdikud, mitte kombineeritud kasutajate arv. Allikad: [Marketplace](https://marketplace.visualstudio.com/items?itemName=diegosouzapw.omnicopilot) ja [Open VSX API](https://open-vsx.org/api/diegosouzapw/omnicopilot/latest).
+Salvesta hetktõmmis** 2026-12-02 (13:25 UTC)** , praegune väljalase:** 54 469 Marketplace'i installi** ja** 23 856 avatud VSX allalaadimist** . Need on erinevad poemõõdikud, mitte kombineeritud kasutajate arv. Allikad: [Marketplace](https://marketplace.visualstudio.com/items?itemName=kumarsumit68439-code.omnicopilot) ja [Open VSX API](https://open-vsx.org/api/kumarsumit68439-code/omnicopilot/latest).
 
 Avatud VSX saadavus ei loo iseenesest ühilduvust kõigi seda registrit kasutavate redaktoritega. Kontrollige toimetaja vestluse ja keelemudeli API tuge.
 
@@ -90,7 +90,7 @@ npm start
 | `npm install -g nexusai` | Avaldatud pakett tarnib selle asemel allikast koostatud — komplekti                                                           |
 | Docker pilt                | `docker build --build-arg DASHBOARD_ALLOW_EMBED=vscode -t nexusai:embed .` — Docker Hubi eelehitatud pilt ei ole manustatud |
 
-Ilma manustamata järguta keeldub leht raamistamast, laiendus tuvastab vastuse päistest selle ja naaseb välisesse brauserisse — miski ei katke, ja see ütleb seda ühe korra. Vt [`ENVIRONMENT.md`](../reference/ENVIRONMENT.md) ja väljasta [#10273](https://github.com/cheaper-inference/NexusAI/issues/10273).
+Ilma manustamata järguta keeldub leht raamistamast, laiendus tuvastab vastuse päistest selle ja naaseb välisesse brauserisse — miski ei katke, ja see ütleb seda ühe korra. Vt [`ENVIRONMENT.md`](../reference/ENVIRONMENT.md) ja väljasta [#10273](https://github.com/kumarsumit68439-code/nexus-ai/issues/10273).
 
 ---
 

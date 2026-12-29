@@ -39,7 +39,7 @@ docker run -d \
   --stop-timeout 40 \
   -p 20128:20128 \
   -v nexusai-data:/app/data \
-  cheaperinference/nexusai:latest
+  kumarsumit68439-code/nexusai:latest
 ```
 
 ## З файлом середовища
@@ -55,7 +55,7 @@ docker run -d \
   --env-file .env \
   -p 20128:20128 \
   -v nexusai-data:/app/data \
-  cheaperinference/nexusai:latest
+  kumarsumit68439-code/nexusai:latest
 ```
 
 ## Docker Compose
@@ -322,7 +322,7 @@ docker build --target runner-base \
 
 ### Час виконання RAM для агентів кодування
 
-1 GiB Docker за замовчуванням — це мінімальний рівень dashboard/light-chat, а не робочий розмір. Довгі тіла `POST /v1/responses` (сотні повідомлень, десятки інструментів) зберігають кілька графів у пам’яті під час стиснення. Два запити ~ 3 MiB / ~ 750k-токенів, що перекриваються, призупинили V8 на** 12 GiB** old-space (`FATAL ERROR: Reached heap limit`), а також 16 GiB cgroup OOM. Дивіться [#7849](https://github.com/cheaper-inference/NexusAI/issues/7849).
+1 GiB Docker за замовчуванням — це мінімальний рівень dashboard/light-chat, а не робочий розмір. Довгі тіла `POST /v1/responses` (сотні повідомлень, десятки інструментів) зберігають кілька графів у пам’яті під час стиснення. Два запити ~ 3 MiB / ~ 750k-токенів, що перекриваються, призупинили V8 на** 12 GiB** old-space (`FATAL ERROR: Reached heap limit`), а також 16 GiB cgroup OOM. Дивіться [#7849](https://github.com/kumarsumit68439-code/nexus-ai/issues/7849).
 
 Розмір** cgroup `--memory` над купою** рідні буфери —, SQLite і проміжні компоненти стиснення знаходяться поза V8.
 
@@ -338,7 +338,7 @@ docker build --target runner-base \
 ```bash
 docker run -d --name nexusai --restart unless-stopped --stop-timeout 40 \
   -e NEXUSAI_MEMORY_MB=8192 --memory=10g \
-  -p 127.0.0.1:20128:20128 -v nexusai-data:/app/data cheaperinference/nexusai:latest
+  -p 127.0.0.1:20128:20128 -v nexusai-data:/app/data kumarsumit68439-code/nexusai:latest
 ```
 
 ## Критичні змінні середовища
@@ -384,12 +384,12 @@ docker compose --profile base up -d --build
 
 ### Підшлях до попередньо зібраного кореневого образу +
 
-Опубліковані зображення `cheaperinference/nexusai:*` створено для кореня домену. Ви все ще можете встановити `NEXUSAI_BASE_PATH` під час виконання; контейнер виправляє пакет один раз під час запуску. Поєднайте його з відповідним публічним джерелом:
+Опубліковані зображення `kumarsumit68439-code/nexusai:*` створено для кореня домену. Ви все ще можете встановити `NEXUSAI_BASE_PATH` під час виконання; контейнер виправляє пакет один раз під час запуску. Поєднайте його з відповідним публічним джерелом:
 
 ```yaml
 services:
   nexusai:
-    image: cheaperinference/nexusai:latest
+    image: kumarsumit68439-code/nexusai:latest
     environment:
       NEXUSAI_BASE_PATH: /nexusai
       NEXT_PUBLIC_BASE_URL: https://myhostname.example.com/nexusai
@@ -416,7 +416,7 @@ NexusAI можна безпечно відкрити за допомогою а�
 ```yaml
 services:
   nexusai:
-    image: cheaperinference/nexusai:latest
+    image: kumarsumit68439-code/nexusai:latest
     container_name: nexusai
     restart: unless-stopped
     volumes:
@@ -463,10 +463,10 @@ Caddy встановлює стандартні заголовки переси�
 
 | Зображення                   | Тег      | Розмір             | опис                                                        |
 | ---------------------------- | -------- | ------------------ | ----------------------------------------------------------- |
-| `cheaperinference/nexusai` | `latest` | ~ 530 MB стиснутий | Найвищий** опубліковано** стабільний SemVer (не git `main`) |
-| `cheaperinference/nexusai` | `3.8.54` | ~ 530 MB стиснутий | Закріпіть цей клас тегів для GitOps                         |
+| `kumarsumit68439-code/nexusai` | `latest` | ~ 530 MB стиснутий | Найвищий** опубліковано** стабільний SemVer (не git `main`) |
+| `kumarsumit68439-code/nexusai` | `3.8.54` | ~ 530 MB стиснутий | Закріпіть цей клас тегів для GitOps                         |
 
-Ті самі зображення публікуються в трьох репозиторіях з однаковими дайджестами для кожної архітектури: `cheaperinference/nexusai` (Docker Hub, організація Cheaper Inference, починаючи з 3.8.53), `ghcr.io/cheaper-inference/nexusai` і застарілий `diegosouzapw/nexusai`, який зберігає свою історію витягувань і продовжує отримувати кожен випуск. Існуючі розгортання `diegosouzapw/nexusai` постійно оновлюються; перемикати назву зображення необов’язково. Канал попередньої версії `:next` / `:next-web`, наведений нижче, опубліковано лише для `diegosouzapw/nexusai` і GHCR.
+Ті самі зображення публікуються в трьох репозиторіях з однаковими дайджестами для кожної архітектури: `kumarsumit68439-code/nexusai` (Docker Hub, організація Cheaper Inference, починаючи з 3.8.53), `ghcr.io/cheaper-inference/nexusai` і застарілий `kumarsumit68439-code/nexusai`, який зберігає свою історію витягувань і продовжує отримувати кожен випуск. Існуючі розгортання `kumarsumit68439-code/nexusai` постійно оновлюються; перемикати назву зображення необов’язково. Канал попередньої версії `:next` / `:next-web`, наведений нижче, опубліковано лише для `kumarsumit68439-code/nexusai` і GHCR.
 
 Мультиплатформний маніфест: `linux/amd64` + `linux/arm64` native (Apple Silicon, AWS Graviton, Raspberry Pi). Docker автоматично вибирає відповідну архітектуру; передайте `--platform linux/amd64` якщо вам потрібно примусово запустити емуляцію AMD64 на хостах ARM.
 
@@ -501,8 +501,8 @@ NexusAI публікує окремі канали Docker для стабіль�
 Канал `next` перебудовується під час кожного натискання на поточну гілку `release/v*` за замовчуванням і публікується як для AMD64 так і для ARM64. Старі гілки обслуговування не можуть перезаписати його. Канал надає зображення, яке можна витягнути, для виправлень, які об’єднано в гілку активного випуску, перш ніж буде вирізано наступний стабільний тег.
 
 ```bash
-docker pull diegosouzapw/nexusai:next
-docker pull diegosouzapw/nexusai:next-web
+docker pull kumarsumit68439-code/nexusai:next
+docker pull kumarsumit68439-code/nexusai:next-web
 ```
 
 Для Docker Compose замініть тег зображення, який використовується вибраним профілем, а потім витягніть і повторно створіть службу:
@@ -510,7 +510,7 @@ docker pull diegosouzapw/nexusai:next-web
 ```yaml
 services:
   nexusai:
-    image: diegosouzapw/nexusai:next
+    image: kumarsumit68439-code/nexusai:next
 ```
 
 ```bash
@@ -523,14 +523,14 @@ docker compose up -d
 `next` — це плаваючий канал попередньої версії. Він може змінитися під час будь-якого натискання на гілку активного випуску, і є** не підтримується для виробничого використання** . Закріпіть дайджест зображення під час оцінки конкретної збірки:
 
 ```bash
-docker pull diegosouzapw/nexusai:next
-docker image inspect diegosouzapw/nexusai:next --format '{{index .RepoDigests 0}}'
+docker pull kumarsumit68439-code/nexusai:next
+docker image inspect kumarsumit68439-code/nexusai:next --format '{{index .RepoDigests 0}}'
 ```
 
 Перед тестуванням зробіть резервну копію тома даних NexusAI або підключеного каталогу даних. Щоб повернути назад, відновіть раніше використовувану стабільну версію або дайджест і повторно створіть контейнер:
 
 ```bash
-docker pull cheaperinference/nexusai:<stable-version>
+docker pull kumarsumit68439-code/nexusai:<stable-version>
 docker compose up -d
 ```
 
@@ -667,7 +667,7 @@ spec:
 
 `preStop` sleep дозволяє kube видаляти кінцеві точки служби перед SIGTERM так** новий** рух зупиняється, вражаючи процес вмирання. Під час польоту `/v1/responses` SSE витрачається до `SHUTDOWN_TIMEOUT_MS` (за замовчуванням 30 с) через оренду надлишкового доступу (#11015). Нові запити, які все ще досягають процесу, отримують `503` + `Retry-After: 5`. Проміжок «Відтворити порожню кінцеву точку», доки заміна не стане готовою, залишається жорстким збоєм — який є топологією SQLite, а не неправильною конфігурацією зонда.
 
-Зовнішній Postgres / багатозаписний HA є** ні** задокументований запасний шлях. Якщо вам потрібен HA, збережіть одну репліку або запустіть топологію, яку проект перевірив і задокументував окремо. Робота Postgres/MySQL живе в [#8075](https://github.com/cheaper-inference/NexusAI/issues/8075). Поки це кораблі, єдиний підтримуваний спосіб розмноження** великий** Ємність `/v1/responses` — це N незалежних процесів (наступний розділ), а не `replicas > 1` на один том.
+Зовнішній Postgres / багатозаписний HA є** ні** задокументований запасний шлях. Якщо вам потрібен HA, збережіть одну репліку або запустіть топологію, яку проект перевірив і задокументував окремо. Робота Postgres/MySQL живе в [#8075](https://github.com/kumarsumit68439-code/nexus-ai/issues/8075). Поки це кораблі, єдиний підтримуваний спосіб розмноження** великий** Ємність `/v1/responses` — це N незалежних процесів (наступний розділ), а не `replicas > 1` на один том.
 
 ## Масштабування: N незалежних процесів
 
@@ -677,11 +677,11 @@ spec:
 
 Пасивний екземпляр повторно зчитує з’єднання, коли потрібне оновлення, і приймає лише інший, непрострочений маркер доступу. В іншому випадку оновлення буде вимкнено без закінчення терміну дії або дезактивації з’єднання чи підрахунку помилки вимикача оновлення. Справжні помилки автентифікації вгорі все ще використовують звичайний облік помилок, експоненціальне відновлення та звичайну помилку клієнта; деактивація облікового запису залишається постійною. Синхронізуйте повернуті маркери власника до закінчення терміну дії маркерів доступу (за умовчанням проактивне оновлення становить п’ять хвилин) або повторно імпортуйте файл автентифікації Codex. Пасивний імпорт зберігає надані маркери без перевірки їх у кінцевій точці маркера. Ручне оновлення dashboard/API повертає `409 refresh_disabled`; нові логіни для входу OAuth не змінюються. Див. [посилання на середовище](../reference/ENVIRONMENT.md#passive-codex-token-refresh).
 
-Один процес Node є** одна купа V8** . Два агенти кодування ~ 3 MiB / ~ 750k-токенів `POST /v1/responses` (RTK + Caveman) переривають цю купу на ~ 12 Gi (`FATAL ERROR: Reached heap limit`) і можуть OOM 16 Gi cgroup. Дивіться [#7849](https://github.com/cheaper-inference/NexusAI/issues/7849). Це вимірювання є a** пам'ять-бюджет** попередження, а не продукт hard-max двох одночасних довгих `/v1/responses`. Допуск у важкий чат обмежується автоматично отриманим байтовим бюджетом прийому (`NEXUSAI_CHAT_MAX_INFLIGHT_BYTES`, `src/shared/middleware/admissionBudget.ts`) розміром від тієї самої межі V8/cgroup — перекриває його вгору (або встановлює застаріле обмеження кількості запитів `NEXUSAI_CHAT_MAX_HEAVY_IN_FLIGHT` ) для процесу вже заданого розміру, що повторно вводить переривання. Невеликі чати, `/healthz`, `/v1/models` і MCP є** ні** в цій кепці.
+Один процес Node є** одна купа V8** . Два агенти кодування ~ 3 MiB / ~ 750k-токенів `POST /v1/responses` (RTK + Caveman) переривають цю купу на ~ 12 Gi (`FATAL ERROR: Reached heap limit`) і можуть OOM 16 Gi cgroup. Дивіться [#7849](https://github.com/kumarsumit68439-code/nexus-ai/issues/7849). Це вимірювання є a** пам'ять-бюджет** попередження, а не продукт hard-max двох одночасних довгих `/v1/responses`. Допуск у важкий чат обмежується автоматично отриманим байтовим бюджетом прийому (`NEXUSAI_CHAT_MAX_INFLIGHT_BYTES`, `src/shared/middleware/admissionBudget.ts`) розміром від тієї самої межі V8/cgroup — перекриває його вгору (або встановлює застаріле обмеження кількості запитів `NEXUSAI_CHAT_MAX_HEAVY_IN_FLIGHT` ) для процесу вже заданого розміру, що повторно вводить переривання. Невеликі чати, `/healthz`, `/v1/models` і MCP є** ні** в цій кепці.
 
 ### Однопроцесний: більше двох довгих `/v1/responses`
 
-А** здоровий** процес (купа нижче `NEXUSAI_CHAT_ADMISSION_HEAP_SHED_RATIO`, за замовчуванням `0.75`)** травень** запустіть більше двох одночасних довгих `POST /v1/responses`, коли в бюджеті всього процесу (`NEXUSAI_CHAT_MAX_INFLIGHT_BYTES` / #10110) ще є місце. Тіла на `NEXUSAI_CHAT_LARGE_BODY_BYTES` або вище (за замовчуванням 256 KiB) беруть ту саму важку оренду, що й запити з великою структурою, і використовують той самий вихід [#10437](https://github.com/cheaper-inference/NexusAI/pull/10437) `tryAcquireHealthyHeadroom` (`NEXUSAI_CHAT_ADMISSION_HEALTHY_HEADROOM`). Десятки одночасних довгих клієнтів SSE (операторам часто потрібно 40–50) — це a** пам'ять-бюджет** питання — розмір купи + primary/headroom слоти + `NEXUSAI_CHAT_MAX_INFLIGHT_BYTES` — не жорстке обмеження «макс. 2» продукту. Натиснута купа все ще скидається за допомогою `503` який можна повторити, тому #7849 не повертається.
+А** здоровий** процес (купа нижче `NEXUSAI_CHAT_ADMISSION_HEAP_SHED_RATIO`, за замовчуванням `0.75`)** травень** запустіть більше двох одночасних довгих `POST /v1/responses`, коли в бюджеті всього процесу (`NEXUSAI_CHAT_MAX_INFLIGHT_BYTES` / #10110) ще є місце. Тіла на `NEXUSAI_CHAT_LARGE_BODY_BYTES` або вище (за замовчуванням 256 KiB) беруть ту саму важку оренду, що й запити з великою структурою, і використовують той самий вихід [#10437](https://github.com/kumarsumit68439-code/nexus-ai/pull/10437) `tryAcquireHealthyHeadroom` (`NEXUSAI_CHAT_ADMISSION_HEALTHY_HEADROOM`). Десятки одночасних довгих клієнтів SSE (операторам часто потрібно 40–50) — це a** пам'ять-бюджет** питання — розмір купи + primary/headroom слоти + `NEXUSAI_CHAT_MAX_INFLIGHT_BYTES` — не жорстке обмеження «макс. 2» продукту. Натиснута купа все ще скидається за допомогою `503` який можна повторити, тому #7849 не повертається.
 
 до** множити купи** (незалежні старі простори V8)** сьогодні** :
 
@@ -702,7 +702,7 @@ spec:
 ```yaml
 services:
   nexusai-a:
-    image: diegosouzapw/nexusai:3.8.49
+    image: kumarsumit68439-code/nexusai:3.8.49
     environment:
       DATA_DIR: /app/data
       NEXUSAI_MEMORY_MB: "12288"
@@ -711,7 +711,7 @@ services:
     volumes: [nexusai-a-data:/app/data]
     ports: ["20128:20128"]
   nexusai-b:
-    image: diegosouzapw/nexusai:3.8.49
+    image: kumarsumit68439-code/nexusai:3.8.49
     environment:
       DATA_DIR: /app/data
       NEXUSAI_MEMORY_MB: "12288"
@@ -724,7 +724,7 @@ volumes:
   nexusai-b-data:
 ```
 
-Щільність у процесі (стиснення ізоляту HTTP ) становить [#11023](https://github.com/cheaper-inference/NexusAI/issues/11023). Одним з логічних кластерів у спільному тривалому стані є [#8075](https://github.com/cheaper-inference/NexusAI/issues/8075).
+Щільність у процесі (стиснення ізоляту HTTP ) становить [#11023](https://github.com/kumarsumit68439-code/nexus-ai/issues/11023). Одним з логічних кластерів у спільному тривалому стані є [#8075](https://github.com/kumarsumit68439-code/nexus-ai/issues/8075).
 
 ## регіональні помилки Gemini всередині Docker
 
@@ -747,7 +747,7 @@ docker compose exec nexusai node -e 'require("node:dns").lookup("generativelangu
 
 ### Альтернатива на рівні хоста: робоча політика IPv6 та резольвера
 
-Репортер [#12762](https://github.com/cheaper-inference/NexusAI/issues/12762) відновив доступ у своєму середовищі, увімкнувши контейнер IPv6 і змінивши вибір адреси glibc. Розглядайте це як альтернативу, що залежить від середовища. Підтвердьте працездатність хосту IPv6, контейнера egress/routing і правил брандмауера, перш ніж налаштовувати параметри резолвера. Приватна адреса ULA сама по собі не встановлює публічне з’єднання IPv6.
+Репортер [#12762](https://github.com/kumarsumit68439-code/nexus-ai/issues/12762) відновив доступ у своєму середовищі, увімкнувши контейнер IPv6 і змінивши вибір адреси glibc. Розглядайте це як альтернативу, що залежить від середовища. Підтвердьте працездатність хосту IPv6, контейнера egress/routing і правил брандмауера, перш ніж налаштовувати параметри резолвера. Приватна адреса ULA сама по собі не встановлює публічне з’єднання IPv6.
 
 Для служб, уже підключених до мережі Compose за замовчуванням, цей фрагмент увімкне IPv6 у цій мережі; збережіть решту ваших послуг, портів, томів і конфігурації:
 

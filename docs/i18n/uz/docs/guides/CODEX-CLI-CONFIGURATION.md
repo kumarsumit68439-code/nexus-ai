@@ -483,7 +483,7 @@ Ikkita NexusAI sukut bo'yicha ko'p soatlik Codex CLI seanslarini jimgina sabotaj
 | Seans hisoblarni almashtirishni davom ettiradi / burilishlar orasida tezkor kesh uzluksizligi yo'qoladi | Seansga yaqinlik TTL `0` (o‘chirilgan)                                                | `sessionAffinityTtlMs`   |
 | Ulanish o'rta hisobda uzilib qoladi va mijozga hech qanday so'rov yuborilmaydi                          | 10 daqiqadan so‘ng yuqori oqim bo‘laklarisiz oqim bo‘sh kuzatuvchisi ishga tushirildi | `STREAM_IDLE_TIMEOUT_MS` |
 
-Tegishli munozaralar: [#7126](https://github.com/cheaper-inference/NexusAI/discussions/7126) (uzoq vazifa tushishi), [#5718](https://github.com/cheaper-inference/NexusAI/discussions/5718) (nega yaqinlik sukut bo'yicha o'chirilgan). Kuzatuv: [#7287](https://github.com/cheaper-inference/NexusAI/issues/7287).
+Tegishli munozaralar: [#7126](https://github.com/kumarsumit68439-code/nexus-ai/discussions/7126) (uzoq vazifa tushishi), [#5718](https://github.com/kumarsumit68439-code/nexus-ai/discussions/5718) (nega yaqinlik sukut bo'yicha o'chirilgan). Kuzatuv: [#7287](https://github.com/kumarsumit68439-code/nexus-ai/issues/7287).
 
 ### 1. Seansga affinity — bitta suhbatni bitta hisobga qo'ying
 

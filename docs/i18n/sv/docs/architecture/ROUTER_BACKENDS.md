@@ -4,7 +4,7 @@
 
 ---
 
-> **Status:** Godkänd ·** Sammanhang:** [#5670](https://github.com/cheaper-inference/NexusAI/issues/5670), [#5603](https://github.com/cheaper-inference/NexusAI/issues/5603) ·** Kontrakt:** `domain/routing/routerBackends.ts` (skriven registry — -kod landar med [#5868](https://github.com/cheaper-inference/NexusAI/pull/5868) )
+> **Status:** Godkänd ·** Sammanhang:** [#5670](https://github.com/kumarsumit68439-code/nexus-ai/issues/5670), [#5603](https://github.com/kumarsumit68439-code/nexus-ai/issues/5603) ·** Kontrakt:** `domain/routing/routerBackends.ts` (skriven registry — -kod landar med [#5868](https://github.com/kumarsumit68439-code/nexus-ai/pull/5868) )
 
 Denna ADR anger hur `ts` (native), `bifrost`, `cliproxy`, `9router` och VibeProxy-kompatibla motorer relaterar till varandra, så att bidragsgivare slutar blanda ihop två saker som är arkitektoniskt olika. Den dokumenterar det maskinskrivna registret som introducerades av router-backend-registerarbetet som den enda sanningskällan för den modellen.
 
@@ -32,7 +32,7 @@ endast var `external`.
 
 ## Registret — enda källa till sanning
 
-`domain/routing/routerBackends.ts` kontraktet (koden landar med [#5868](https://github.com/cheaper-inference/NexusAI/pull/5868) ) deklarerar varje motor en gång, med dess livscykel, kapacitet, tjänstidentitet, standardport, hälsokonfiguration och telemetristöd. Konsumenter letar upp motorer via `getRouterBackend(id)`, `listRouterBackends()` och `listRouterBackendsByCapability(cap)` istället för att specialkåpa varje sidovagn.
+`domain/routing/routerBackends.ts` kontraktet (koden landar med [#5868](https://github.com/kumarsumit68439-code/nexus-ai/pull/5868) ) deklarerar varje motor en gång, med dess livscykel, kapacitet, tjänstidentitet, standardport, hälsokonfiguration och telemetristöd. Konsumenter letar upp motorer via `getRouterBackend(id)`, `listRouterBackends()` och `listRouterBackendsByCapability(cap)` istället för att specialkåpa varje sidovagn.
 
 | Backend     | Livscykel    | Service (axel A) | Reläbackend (axel B)   | Hälsa         | Standardport |
 | ----------- | ------------ | ---------------- | ---------------------- | ------------- | ------------ |
@@ -42,7 +42,7 @@ endast var `external`.
 | `9router`   | `supervised` | `9router`        | — (leverantör)         | `/api/health` | 20130        |
 | `vibeproxy` | `external`   | —                | — (leverantörsadapter) | `/v1/models`  | —            |
 
-¹ Bifrosts marknadsföring till en inbäddad `supervised` -tjänst (installable/startable från `/api/services/bifrost/`) spåras i [#5817](https://github.com/cheaper-inference/NexusAI/pull/5817) ; tills det går samman är Bifrost `external` -only (nås endast via `BIFROST_BASE_URL`).
+¹ Bifrosts marknadsföring till en inbäddad `supervised` -tjänst (installable/startable från `/api/services/bifrost/`) spåras i [#5817](https://github.com/kumarsumit68439-code/nexus-ai/pull/5817) ; tills det går samman är Bifrost `external` -only (nås endast via `BIFROST_BASE_URL`).
 
 `capabilities` (`chat`, `responses`, `streaming`, `tools`, `vision`, `oauth-backed`, `dashboard-embed`, `model-sync`, `native-hot-path`) låter anropare filtrera efter vad en motor faktiskt kan göra snarare än att hårdkoda per-id-grenar.
 
@@ -83,7 +83,7 @@ Endast reläproxysökvägen `/api/v1/relay/chat/completions` väljer en sändnin
   - `ts` / post-fallback: den ursprungliga `open-sse` translator/executor pipelinen.
 - **Nedkylning:** per-`baseUrl` fel kylning i `bifrostCooldown.ts`.
 
-Urval är** allt-eller-inget på stafettnivå idag** — det finns inget motorbyte per leverantör eller per begäran på `release/v3.8.43`. Per-request-grinden läggs till av sidovagnsmanifest-arbetet ( [#5869](https://github.com/cheaper-inference/NexusAI/pull/5869) manifest + [#5870](https://github.com/cheaper-inference/NexusAI/pull/5870) `shouldTryBifrostForRequest`), som tillåter `auto` att dirigera endast manifest-kvalificerade leverantörer genom Bifrost.
+Urval är** allt-eller-inget på stafettnivå idag** — det finns inget motorbyte per leverantör eller per begäran på `release/v3.8.43`. Per-request-grinden läggs till av sidovagnsmanifest-arbetet ( [#5869](https://github.com/kumarsumit68439-code/nexus-ai/pull/5869) manifest + [#5870](https://github.com/kumarsumit68439-code/nexus-ai/pull/5870) `shouldTryBifrostForRequest`), som tillåter `auto` att dirigera endast manifest-kvalificerade leverantörer genom Bifrost.
 
 ## Dashboardintegration
 

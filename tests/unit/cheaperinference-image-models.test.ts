@@ -8,10 +8,10 @@ import { test } from "node:test";
 import assert from "node:assert/strict";
 import { IMAGE_PROVIDERS, parseImageModel } from "@nexusai/open-sse/config/imageRegistry.ts";
 
-test("cheaperinference is registered as an image provider with the 3 measured models", () => {
-  const provider = IMAGE_PROVIDERS.cheaperinference;
-  assert.ok(provider, "cheaperinference missing from IMAGE_PROVIDERS");
-  assert.equal(provider.baseUrl, "https://api.cheaperinference.com/v1/images/generations");
+test("kumarsumit68439-code is registered as an image provider with the 3 measured models", () => {
+  const provider = IMAGE_PROVIDERS.kumarsumit68439-code;
+  assert.ok(provider, "kumarsumit68439-code missing from IMAGE_PROVIDERS");
+  assert.equal(provider.baseUrl, "https://api.kumarsumit68439-code.com/v1/images/generations");
   assert.equal(provider.authType, "apikey");
   assert.equal(provider.authHeader, "bearer");
   assert.equal(provider.format, "openai");
@@ -20,28 +20,28 @@ test("cheaperinference is registered as an image provider with the 3 measured mo
   assert.deepEqual(ids, ["grok-imagine", "nano-banana-2", "nano-banana-pro"]);
 });
 
-test("prefixed ids resolve to cheaperinference", () => {
-  assert.deepEqual(parseImageModel("cheaperinference/nano-banana-2"), {
-    provider: "cheaperinference",
+test("prefixed ids resolve to kumarsumit68439-code", () => {
+  assert.deepEqual(parseImageModel("kumarsumit68439-code/nano-banana-2"), {
+    provider: "kumarsumit68439-code",
     model: "nano-banana-2",
   });
   assert.deepEqual(parseImageModel("cinf/grok-imagine"), {
-    provider: "cheaperinference",
+    provider: "kumarsumit68439-code",
     model: "grok-imagine",
   });
 });
 
 test("REGRESSION GUARD: bare nano-banana ids still route to adobe-firefly", () => {
-  // If this flips to cheaperinference, someone added an IMAGE_MODEL_ALIASES entry
-  // (forbidden) or declared cheaperinference before adobe-firefly in IMAGE_PROVIDERS.
+  // If this flips to kumarsumit68439-code, someone added an IMAGE_MODEL_ALIASES entry
+  // (forbidden) or declared kumarsumit68439-code before adobe-firefly in IMAGE_PROVIDERS.
   assert.equal(parseImageModel("nano-banana-2").provider, "adobe-firefly");
   assert.equal(parseImageModel("nano-banana-pro").provider, "adobe-firefly");
 });
 
-test("cheaperinference image models are NOT in the chat registry", async () => {
+test("kumarsumit68439-code image models are NOT in the chat registry", async () => {
   const { REGISTRY } = await import("@nexusai/open-sse/config/providers/index.ts");
   const chatIds = new Set(
-    (REGISTRY.cheaperinference as unknown as { models: Array<{ id: string }> }).models.map(
+    (REGISTRY.kumarsumit68439-code as unknown as { models: Array<{ id: string }> }).models.map(
       (m) => m.id
     )
   );

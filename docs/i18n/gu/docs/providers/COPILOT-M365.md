@@ -168,8 +168,8 @@ Microsoft 365 પ્રદાતાઓમાં** કનેક્શન ઉમ�
 
 ## સંદર્ભો
 
-- મુદ્દો: [#12779](https://github.com/cheaper-inference/NexusAI/issues/12779)
-- ચર્ચા: [#12756](https://github.com/cheaper-inference/NexusAI/discussions/12756)
+- મુદ્દો: [#12779](https://github.com/kumarsumit68439-code/nexus-ai/issues/12779)
+- ચર્ચા: [#12756](https://github.com/kumarsumit68439-code/nexus-ai/discussions/12756)
 - સ્ત્રોત: `src/shared/constants/providers/web-cookie.ts` (પ્રદાતા વ્યાખ્યા)
 - HAR આયાત: `src/shared/utils/m365HarImport.ts`
 - ઓળખપત્ર ક્ષેત્રો: `src/shared/providers/webSessionCredentials.ts`

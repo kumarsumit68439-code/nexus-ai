@@ -133,7 +133,7 @@ Pri požiadavke bez streamovania závisí to, čo sa stane po tom, čo model zav
 - **Vypnúť príznak (predvolené).** NexusAI spustí zručnosť a pridá výsledok k odpovedi, ako je popísané v [časti Tool Call Interception](#tool-call-interception), ale už nezavolá model, takže model nikdy neuvidí výsledok. Pri dokončení chatu odpoveď stále končí volaním nástroja modelu (`finish_reason: "tool_calls"`) a nesie výstup v `tool_results`. Ak chcete pokračovať, klient musí výsledok poslať späť sám.
 - **Vlajka zapnutá.** V prípade dokončenia chatu (`/v1/chat/completions`) a správ Anthropic (`/v1/messages`), NexusAI odošle výsledky zručností späť modelu a vráti modelovu ďalšiu odpoveď (`src/lib/skills/serverOwnedToolLoop.ts`). Uskutočňuje maximálne 3 následné hovory (`MAX_FOLLOW_UPS`) v rámci 120-sekundového rozpočtu (`LOOP_BUDGET_MS`). Cyklus sa zastaví skôr a odozva nesie doteraz zhromaždené výsledky zručností, keď model zavolá aj nástroj, ktorý klient deklaroval, keď výstup nástroja dosiahne svoj limit veľkosti alebo keď sa minie počet nadväzujúcich činností alebo časový rozpočet.
 
-Slučka beží len pre tieto dve APIs. Nikdy sa nespustí pre požiadavky na streamovanie alebo pre odpovede API (`/v1/responses`), čokoľvek hovorí príznak (`open-sse/handlers/chatCore/serverOwnedToolLoopGate.ts`). Spustenie pri požiadavkách na streamovanie sa sleduje v [#22478](https://github.com/cheaper-inference/NexusAI/issues/22478).
+Slučka beží len pre tieto dve APIs. Nikdy sa nespustí pre požiadavky na streamovanie alebo pre odpovede API (`/v1/responses`), čokoľvek hovorí príznak (`open-sse/handlers/chatCore/serverOwnedToolLoopGate.ts`). Spustenie pri požiadavkách na streamovanie sa sleduje v [#22478](https://github.com/kumarsumit68439-code/nexus-ai/issues/22478).
 
 ---
 

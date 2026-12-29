@@ -304,7 +304,7 @@ Propagace vyžadují `live` v záhlaví a vracejí `wrong_tier` pro jakoukoli ji
 
 `GET /health` zdroje hlásí `starGate` se `mode` (`off` nebo `enforce`) a `enforceAfter` (časové razítko nebo `null`). Přístup se změní pouze tehdy, když informační server nastaví `mode` na `enforce` a bylo dosaženo jakéhokoli časového razítka `enforceAfter`. Pokud je `enforceAfter` nastaveno na `null`, vynucení začne okamžitě.
 
-Jakmile začne prosazování, aktualizace živého katalogu, propagace, nabídky a Intel vyžadují hvězdičku na [úložišti NexusAI GitHub](https://github.com/cheaper-inference/NexusAI). Veřejné stránky, katalogové součty a metodika, doporučení a stav krmiva jsou otevřené bez hvězdičky. Katalog vydání také zůstává k dispozici. Směrování, `/v1/models` a `auto` používají katalog vydání.
+Jakmile začne prosazování, aktualizace živého katalogu, propagace, nabídky a Intel vyžadují hvězdičku na [úložišti NexusAI GitHub](https://github.com/kumarsumit68439-code/nexus-ai). Veřejné stránky, katalogové součty a metodika, doporučení a stav krmiva jsou otevřené bez hvězdičky. Katalog vydání také zůstává k dispozici. Směrování, `/v1/models` a `auto` používají katalog vydání.
 
 ### Autorizovat a ověřovat
 
@@ -442,7 +442,7 @@ Všechny koncové body Radaru vyžadují ověření prostřednictvím `isAuthent
 
 ### Jak poslat potenciálního zákazníka propagace
 
-Chcete-li nám říci o nabídce poskytovatele, použijte [formulář pro zájemce o akci Radar na GitHub](https://github.com/cheaper-inference/NexusAI/issues/new?template=promotion_lead.yml). Zadejte název poskytovatele, odkaz na nabídku na jeho vlastním webu a co nabídka obsahuje. Pokud poskytovatel žádnou stránku s nabídkou nemá, uveďte odkaz na jeho domovskou stránku a v podrobnostech vysvětlete, kde jste nabídku viděli.
+Chcete-li nám říci o nabídce poskytovatele, použijte [formulář pro zájemce o akci Radar na GitHub](https://github.com/kumarsumit68439-code/nexus-ai/issues/new?template=promotion_lead.yml). Zadejte název poskytovatele, odkaz na nabídku na jeho vlastním webu a co nabídka obsahuje. Pokud poskytovatel žádnou stránku s nabídkou nemá, uveďte odkaz na jeho domovskou stránku a v podrobnostech vysvětlete, kde jste nabídku viděli.
 
 Přidejte datum ukončení, pokud jej znáte, kde jste nabídku viděli, a samostatný odkaz na zdroj, pokud jej máte. Vyplňte obě potvrzení. Zaškrtávací políčko odměny je volitelné. Pole odkaz na doporučení a podmínky programu doporučení jsou nepovinná i veřejná.
 

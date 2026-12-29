@@ -18,7 +18,7 @@ import { loadTranslatedDoc } from "../../src/lib/docsI18nRender.ts";
 const QUICK_START_SLUG = ["getting-started", "quick-start"];
 const QUICK_START_SOURCE = "getting-started/QUICK-START.md";
 const PINNED_URL = (version: string, locale = "pt-BR", page = QUICK_START_SOURCE) =>
-  `https://raw.githubusercontent.com/cheaper-inference/NexusAI/v${version}/docs/i18n/${locale}/docs/${page}`;
+  `https://raw.githubusercontent.com/kumarsumit68439-code/nexus-ai/v${version}/docs/i18n/${locale}/docs/${page}`;
 
 const MIRROR = [
   "# Início rápido (Português (Brasil))",
@@ -99,7 +99,7 @@ test("the Store edition serves local pt-BR and falls back to English for missing
   const remote = {
     fetchImpl,
     cacheDir: tempDir(t, "nexusai-docs-cache-"),
-    version: "3.8.56-store",
+    version: "1.0.0-store",
   };
 
   assert.match((await load(docsRoot, remote))?.html ?? "", /Texto traduzido\./);
@@ -114,7 +114,7 @@ test("the Store edition falls back to English without a bundled i18n tree", asyn
   const remote = {
     fetchImpl,
     cacheDir: tempDir(t, "nexusai-docs-cache-"),
-    version: "3.8.56-store-no-i18n",
+    version: "1.0.0-store-no-i18n",
   };
 
   assert.equal(await load(docsRoot, remote), null);
@@ -128,7 +128,7 @@ test("the Store edition blocks the remote override even without bundled mirrors"
   const remote = {
     fetchImpl,
     cacheDir: tempDir(t, "nexusai-docs-cache-"),
-    version: "3.8.56-store-override",
+    version: "1.0.0-store-override",
     enabled: true,
   };
 
@@ -426,7 +426,7 @@ test("buildDocsMirrorUrl only ever targets the pinned GitHub raw host", async ()
   const { buildDocsMirrorUrl } = await import("../../src/lib/docsI18nRemote.ts");
   assert.equal(
     buildDocsMirrorUrl("3.8.54", "docs/i18n/zh-CN/docs/routing/AUTO-COMBO.md"),
-    "https://raw.githubusercontent.com/cheaper-inference/NexusAI/v3.8.54/docs/i18n/zh-CN/docs/routing/AUTO-COMBO.md"
+    "https://raw.githubusercontent.com/kumarsumit68439-code/nexus-ai/v3.8.54/docs/i18n/zh-CN/docs/routing/AUTO-COMBO.md"
   );
   assert.equal(buildDocsMirrorUrl("3.8.54", "docs/i18n/zh-CN/docs/security/PUBLIC_CREDS.md"), null);
   assert.equal(buildDocsMirrorUrl("3.8.54", "docs/i18n/zh-CN/../../README.md"), null);

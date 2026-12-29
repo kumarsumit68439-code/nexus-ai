@@ -42,7 +42,7 @@ this service has been disabled in this account                  (Antigravity)
 
 Google雲代碼 / Antigravity將其傳回為`403 VALIDATION_REQUIRED`。這是**健康、完全配額的帳戶上的短暫和火災**—在即時部署（2026-09-25， `proxy_logs`）上進行了測量：一個Antigravity連接在 10 分鐘內返回了 33 個 403 並保持`active`，而在所有 17 個視窗上持有 100% 配額的同級連接被永久禁止**單身的**一。唯一的區別是哪個嘗試碰巧得到了滿足。
 
-這種區別很重要，因為終端匹配是`permanent: true` （1 年冷卻時間，永不自動恢復），而操作員會在瀏覽器中清除驗證提示。將短語保留在禁止列表中也使得`classifyProviderError`中的可恢復雲代碼 403 分支對於此措辭無法訪問，因為`accountDeactivated`首先評估—因此為[#868](https://github.com/cheaper-inference/NexusAI/pull/868)和[#6452](https://github.com/cheaper-inference/NexusAI/pull/6452)中的Gemini Code Assist 添加的項目路由恢復永遠無法運行。
+這種區別很重要，因為終端匹配是`permanent: true` （1 年冷卻時間，永不自動恢復），而操作員會在瀏覽器中清除驗證提示。將短語保留在禁止列表中也使得`classifyProviderError`中的可恢復雲代碼 403 分支對於此措辭無法訪問，因為`accountDeactivated`首先評估—因此為[#868](https://github.com/kumarsumit68439-code/nexus-ai/pull/868)和[#6452](https://github.com/kumarsumit68439-code/nexus-ai/pull/6452)中的Gemini Code Assist 添加的項目路由恢復永遠無法運行。
 
 三個相鄰，**分離**信號表不是禁止關鍵字檢測的一部分：
 

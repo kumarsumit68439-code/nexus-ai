@@ -9,7 +9,7 @@
 በ NexusAI ውስጥ የደህንነት ተጋላጭነትን ካወቁ፣ እባክዎን በኃላፊነት ሪፖርት ያድርጉት፡-
 
 1. **DO NOT** ይፋዊ GitHub ጉዳይ ይክፈቱ
-2. [GitHub የደህንነት ምክሮችን](https://github.com/cheaper-inference/NexusAI/security/advisories/new) ተጠቀም
+2. [GitHub የደህንነት ምክሮችን](https://github.com/kumarsumit68439-code/nexus-ai/security/advisories/new) ተጠቀም
 3. ያካትቱ፡ መግለጫ፣ የመራቢያ ደረጃዎች እና ሊኖሩ የሚችሉ ተፅዕኖዎች
 
 ## የምላሽ ጊዜ ሰሌዳ
@@ -37,7 +37,7 @@
 
 - **`stable/v3` የሚቀበለው:** የሳንካ ጥገናዎች፣ የደህንነት መጠገኛዎች እና የአቅራቢዎች ዝመናዎች። አዲስ ባህሪያት ወደ v4 ሰርጥ ይሂዱ; የ LTS መስመር መረጋጋት ነው - መጀመሪያ። `npm install nexusai` (የ `latest` dist-tag) በ v3 በሙሉ v4 ዑደት ውስጥ ይቆያል።
 - **የመስኮት ቆይታ፡-** `stable/v3` ይቀበላል** ከ 3.9.0 መቆረጥ በኋላ ለ12 ወራት ወይም v4.0.0 እንደ `latest` — ከታተመ በኋላ እስከ 90 ቀናት ድረስ የደህንነት ጥገናዎች እና ወሳኝ ለውጦች** . የተገኘው የማብቂያ ቀን በ 3.9.0 የመልቀቂያ ማስታወሻዎች እና መቁረጥ በሚከሰትበት ጊዜ በ [`ROADMAP.md`](../../../ROADMAP.md) ውስጥ ይመዘገባል.
-- **በ LTS መስመር ውስጥ ያለውን ተጋላጭነት ሪፖርት ማድረግ፡-** ተመሳሳይ ቻናል እንደማንኛውም ሌላ ስሪት — የግል [GitHub ደህንነት ምክር](https://github.com/cheaper-inference/NexusAI/security/advisories/new) ፣ በጭራሽ የህዝብ ጉዳይ ነው። የትኛውን ስሪት እንደሞከሩ ይናገሩ (ለምሳሌ `3.9.2`); በ `stable/v3` ላይ መሬትን ያስተካክላል እና ወደ v4 ወደፊት ይላካሉ።
+- **በ LTS መስመር ውስጥ ያለውን ተጋላጭነት ሪፖርት ማድረግ፡-** ተመሳሳይ ቻናል እንደማንኛውም ሌላ ስሪት — የግል [GitHub ደህንነት ምክር](https://github.com/kumarsumit68439-code/nexus-ai/security/advisories/new) ፣ በጭራሽ የህዝብ ጉዳይ ነው። የትኛውን ስሪት እንደሞከሩ ይናገሩ (ለምሳሌ `3.9.2`); በ `stable/v3` ላይ መሬትን ያስተካክላል እና ወደ v4 ወደፊት ይላካሉ።
 - **በ LTS መቁረጥ ላይ የደህንነት መነሻ** የሚለካ ስካነር ሁኔታ፣ የመንገድ ጠባቂ እና የህዝብ ምስክርነት ማረጋገጫዎች በ [`docs/security/LTS_SECURITY_BASELINE.md`](../../security/LTS_SECURITY_BASELINE.md) ውስጥ ተመዝግበዋል።
 
 ---
@@ -202,7 +202,7 @@ docker run -d \
   -e JWT_SECRET="$(openssl rand -base64 48)" \
   -e API_KEY_SECRET="$(openssl rand -hex 32)" \
   -e STORAGE_ENCRYPTION_KEY="$(openssl rand -hex 32)" \
-  cheaperinference/nexusai:latest
+  kumarsumit68439-code/nexusai:latest
 ```
 
 ---

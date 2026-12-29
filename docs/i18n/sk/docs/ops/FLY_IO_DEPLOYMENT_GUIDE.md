@@ -89,7 +89,7 @@ flyctl version
 ### 4.1 Naklonujte kód a zadajte adresár
 
 ```powershell
-git clone https://github.com/cheaper-inference/NexusAI.git
+git clone https://github.com/kumarsumit68439-code/nexus-ai.git
 cd NexusAI
 ```
 
@@ -293,7 +293,7 @@ Fly automaticky vykoná priebežnú aktualizáciu strojov.
 
 ### 9.1 Sledovanie upstream aktualizácií úložiska pri zachovaní `fly.toml` vašej vidlice
 
-Ak je aktuálnym úložiskom vidlica a chcete synchronizovať aktualizácie z upstream `https://github.com/cheaper-inference/NexusAI`, postupujte podľa nižšie uvedeného pracovného postupu.
+Ak je aktuálnym úložiskom vidlica a chcete synchronizovať aktualizácie z upstream `https://github.com/kumarsumit68439-code/nexus-ai`, postupujte podľa nižšie uvedeného pracovného postupu.
 
 Najprv skontrolujte svoje diaľkové ovládače:
 
@@ -309,7 +309,7 @@ Mali by ste vidieť aspoň:
 Ak `upstream` nie je nakonfigurovaný, pridajte ho:
 
 ```powershell
-git remote add upstream https://github.com/cheaper-inference/NexusAI.git
+git remote add upstream https://github.com/kumarsumit68439-code/nexus-ai.git
 ```
 
 Pred synchronizáciou s upstreamom načítajte najnovšie odovzdania a značky:

@@ -712,7 +712,7 @@ test("validateState accepts legacy pauses and validates automatic probes and the
 });
 
 test("workflowRunIdOfJobUrl reads the run id of a job's html_url, and nothing else", () => {
-  const repo = "https://github.com/cheaper-inference/NexusAI";
+  const repo = "https://github.com/kumarsumit68439-code/nexus-ai";
   assert.equal(
     workflowRunIdOfJobUrl(`${repo}/actions/runs/46926653953/job/143648698430`),
     46926653953
@@ -735,7 +735,7 @@ test("workflowRunIdOfJobUrl reads the run id of a job's html_url, and nothing el
 });
 
 test("root-hint event and optional state fields validate by shape", () => {
-  const base = "release/v3.8.56";
+  const base = "release/v1.0.0";
   const state = initialState(base, NOW);
   state.rootHintStats = {
     since: NOW,
@@ -763,7 +763,7 @@ test("root-hint event and optional state fields validate by shape", () => {
 });
 
 test("root hint statistics accept only true and shadow as explicit modes", () => {
-  const state = initialState("release/v3.8.56", NOW);
+  const state = initialState("release/v1.0.0", NOW);
   const stats = {
     since: NOW,
     reds: 0,
@@ -783,7 +783,7 @@ test("root hint statistics accept only true and shadow as explicit modes", () =>
 });
 
 test("parked root hint evidence is either an overflow marker or up to 50 full paths of 1024 characters", () => {
-  const base = "release/v3.8.56";
+  const base = "release/v1.0.0";
   const state = initialState(base, NOW);
   const baseSha = "a".repeat(40);
   const evidence = {

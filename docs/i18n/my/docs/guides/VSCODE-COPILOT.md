@@ -8,13 +8,13 @@
 
 |                                   |                                                                                                                                                           |
 | --------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| **ထည့်သွင်းပါ (VS Code)**         | [စျေးကွက် → `diegosouzapw.omnicopilot`](https://marketplace.visualstudio.com/items?itemName=diegosouzapw.omnicopilot)                                     |
-| **ထည့်သွင်းပါ ( VSX ကိုဖွင့်ပါ)** | [VSX](https://open-vsx.org/extension/diegosouzapw/omnicopilot) — ကိုဖွင့်ပါ တွဲဖက်သုံးနိုင်သော ဘာသာစကား-မော်ဒယ်ဝန်ဆောင်မှုပေးသူနှင့် ချတ် APIs လိုအပ်သည်။ |
+| **ထည့်သွင်းပါ (VS Code)**         | [စျေးကွက် → `kumarsumit68439-code.omnicopilot`](https://marketplace.visualstudio.com/items?itemName=kumarsumit68439-code.omnicopilot)                                     |
+| **ထည့်သွင်းပါ ( VSX ကိုဖွင့်ပါ)** | [VSX](https://open-vsx.org/extension/kumarsumit68439-code/omnicopilot) — ကိုဖွင့်ပါ တွဲဖက်သုံးနိုင်သော ဘာသာစကား-မော်ဒယ်ဝန်ဆောင်မှုပေးသူနှင့် ချတ် APIs လိုအပ်သည်။ |
 | **အရင်းအမြစ်/ပြဿနာများ**          | [github.com/cheaper-inference/OmniCopilot](https://github.com/cheaper-inference/OmniCopilot) (MIT)                                                        |
 | **လိုအပ်ပါသည်။**                  | VS ကုဒ် 1.104 + ( GitHub လက်မှတ်ထိုးဝင်ခြင်း သို့မဟုတ် Copilot အစီအစဉ်မပါဘဲ ၎င်းကို အသုံးပြုရန် 1.122 + )                                                 |
 | **လက်ရှိထုတ်ဝေမှု**               | စတိုးဆိုင်နှစ်ခုလုံးတွင်OmniCopilot v1.5.5 (2026-12-13 တွင်ထွက်ရှိ)                                                                                       |
 
-လျှပ်တစ်ပြက်ဓာတ်ပုံကို စတိုးဆိုင်ဖွင့်ပါ။** 2026-12-02 (13:25 UTC)** ၊ လက်ရှိထုတ်ဝေမှု-** 54,469 Marketplace တပ်ဆင်မှု** နှင့်** 23,856 VSX ဒေါင်းလုဒ်များကိုဖွင့်ပါ။** . ၎င်းတို့သည် မတူညီသော စတိုးမက်ထရစ်များဖြစ်ပြီး ပေါင်းစပ်အသုံးပြုသူအရေအတွက်မဟုတ်ပါ။ အရင်းအမြစ်များ- [Marketplace](https://marketplace.visualstudio.com/items?itemName=diegosouzapw.omnicopilot) နှင့် [VSX API ကိုဖွင့်ပါ](https://open-vsx.org/api/diegosouzapw/omnicopilot/latest) ။
+လျှပ်တစ်ပြက်ဓာတ်ပုံကို စတိုးဆိုင်ဖွင့်ပါ။** 2026-12-02 (13:25 UTC)** ၊ လက်ရှိထုတ်ဝေမှု-** 54,469 Marketplace တပ်ဆင်မှု** နှင့်** 23,856 VSX ဒေါင်းလုဒ်များကိုဖွင့်ပါ။** . ၎င်းတို့သည် မတူညီသော စတိုးမက်ထရစ်များဖြစ်ပြီး ပေါင်းစပ်အသုံးပြုသူအရေအတွက်မဟုတ်ပါ။ အရင်းအမြစ်များ- [Marketplace](https://marketplace.visualstudio.com/items?itemName=kumarsumit68439-code.omnicopilot) နှင့် [VSX API ကိုဖွင့်ပါ](https://open-vsx.org/api/kumarsumit68439-code/omnicopilot/latest) ။
 
 Open VSX ရရှိနိုင်မှုသည် ၎င်းမှတ်ပုံတင်ခြင်းကို အသုံးပြု၍ တည်းဖြတ်သူတိုင်းနှင့် လိုက်ဖက်ညီအောင် ဖန်တီးပေးမည်မဟုတ်ပေ။ တည်းဖြတ်သူ၏ စကားပြောခန်းနှင့် ဘာသာစကားပုံစံ API ပံ့ပိုးမှုကို စစ်ဆေးပါ။
 
@@ -90,7 +90,7 @@ npm start
 | `npm install -g nexusai` | ထုတ်ဝေထားသော ပက်ကေ့ဂျ်သည် ၎င်းအစား အရင်းအမြစ်မှ ကြိုတင်တည်ဆောက်ထားသော — တည်ဆောက်မှုအစုအဝေးကို ပို့ပေးသည်။                                                  |
 | Docker ပုံ                 | `docker build --build-arg DASHBOARD_ALLOW_EMBED=vscode -t nexusai:embed .` — Docker Hub တွင်ကြိုတင်တည်ဆောက်ထားသောပုံသည် မြှုပ်သွင်း-ဖွင့်ထားခြင်းမရှိပါ။ |
 
-embed-enabled build သည် စာမျက်နှာကို frame လုပ်ဖို့ ငြင်းဆိုခြင်းမရှိဘဲ၊ extension သည် တုံ့ပြန်မှု ခေါင်းစီးများမှ ၎င်းကို သိရှိပြီး ပြင်ပဘရောက်ဆာ — သို့ ပြန်ကျသွားသည်နှင့် ၎င်းသည် တစ်ကြိမ်တည်း ပြောပါသည်။ [`ENVIRONMENT.md`](../reference/ENVIRONMENT.md) ကြည့်ပါ နှင့် [#10273](https://github.com/cheaper-inference/NexusAI/issues/10273) ကိုထုတ်ပါ။
+embed-enabled build သည် စာမျက်နှာကို frame လုပ်ဖို့ ငြင်းဆိုခြင်းမရှိဘဲ၊ extension သည် တုံ့ပြန်မှု ခေါင်းစီးများမှ ၎င်းကို သိရှိပြီး ပြင်ပဘရောက်ဆာ — သို့ ပြန်ကျသွားသည်နှင့် ၎င်းသည် တစ်ကြိမ်တည်း ပြောပါသည်။ [`ENVIRONMENT.md`](../reference/ENVIRONMENT.md) ကြည့်ပါ နှင့် [#10273](https://github.com/kumarsumit68439-code/nexus-ai/issues/10273) ကိုထုတ်ပါ။
 
 ---
 

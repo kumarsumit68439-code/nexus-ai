@@ -174,11 +174,11 @@ Auto-scoring selects best provider/model per request
 ## Համակցությունների անուններ, որոնք համընկնում են իրական model id-ի հետ
 
 Այն համակցությունը, որի `name`-ը նույնական է չզարդարված model id-ին (օրինակ՝ `gpt-5.5` անունով համակցությունը), **միտումնավոր և աջակցվող ձևաչափ է**, ոչ թե սխալ․ սա յուրաքանչյուր model id-ի համար provider-ի պահուստային անցման մեխանիզմն է, որը նկարագրված է
-[#6940](https://github.com/cheaper-inference/NexusAI/issues/6940)-ում։ Քանի որ համակցությունների լուծումը ստուգվում է չզարդարված model id-ի լուծումից առաջ
+[#6940](https://github.com/kumarsumit68439-code/nexus-ai/issues/6940)-ում։ Քանի որ համակցությունների լուծումը ստուգվում է չզարդարված model id-ի լուծումից առաջ
 (`getComboForModel()` in `src/sse/services/model.ts`), չզարդարված
 `gpt-5.5` id-ով հարցումն ուղղորդվում է համակցության թիրախներով (օրինակ՝
 `acme-responses/gpt-5.5`, `backup-responses/gpt-5.5`)՝ մեկ provider-ին անմիջապես ուղղվելու փոխարեն․ այս կերպ կրկնակի օգտագործվում է
-[#3227/#3233](https://github.com/cheaper-inference/NexusAI/issues/3227)-ի համար ստեղծված համակցություն-մինչև-վերագրում առաջնահերթությունը, և այդ վարքը ստուգվում է ռեգրեսիոն թեստերով՝ `tests/unit/responses-combo-resolution-3227.test.ts` և
+[#3227/#3233](https://github.com/kumarsumit68439-code/nexus-ai/issues/3227)-ի համար ստեղծված համակցություն-մինչև-վերագրում առաջնահերթությունը, և այդ վարքը ստուգվում է ռեգրեսիոն թեստերով՝ `tests/unit/responses-combo-resolution-3227.test.ts` և
 `tests/unit/combo-name-codex-responses-rewrite.test.ts`։
 
 Համակցություն ստեղծելը կամ վերանվանելը իրական model id ստվերող անունով **երբեք չի մերժվում**․ դա անելը կխախտեր այս փաստաթղթավորված աշխատանքային ընթացքը։ Փոխարենը (#8530) `POST /api/combos` և `PUT /api/combos/[id]` հարցման պատասխանին կցում են ոչ արգելափակող
@@ -211,7 +211,7 @@ curl -X POST http://localhost:20128/v1/chat/completions \
 - **`auto`-ն չի օգտագործում ձեր combo-ները։** `auto`/`auto/*`-ը ստեղծում է զրոյական կարգավորմամբ թեկնածուների իր սեփական խումբը և պահպանված combo-ներին դիմում է միայն այն դեպքում, երբ combo-ն բառացիորեն կոչվում է `auto` (խորհուրդ չի տրվում)։ Combo-ի միջոցով ուղղորդելու համար ուղարկեք դրա ճշգրիտ անունը, ոչ թե `auto`-ն։
 - **`openrouter/auto`-ն իրական վճարովի OpenRouter արտադրանք է** («Auto Best Available»), ոչ թե NexusAI-ի կեղծանուն։ Այն OpenRouter-ի ռեեստրի միակ ստատիկ մոդելի գրառումն է (`open-sse/config/providers/registry/openrouter/index.ts`) և հաշվարկվում է առանձին։ `auto` խմբերից այն բացառելու համար օգտագործեք Կարգավորումներ → Ուղղորդում → Վճարովի մոդելների թաքցնում։
 
-Այս փաստաթղթում նկարագրված սկզբնական շփոթության մասին տես [#7992](https://github.com/cheaper-inference/NexusAI/issues/7992) և [#7111](https://github.com/cheaper-inference/NexusAI/issues/7111)։
+Այս փաստաթղթում նկարագրված սկզբնական շփոթության մասին տես [#7992](https://github.com/kumarsumit68439-code/nexus-ai/issues/7992) և [#7111](https://github.com/kumarsumit68439-code/nexus-ai/issues/7111)։
 
 <a id="how-it-works-persisted-auto-combos"></a>
 

@@ -8,13 +8,13 @@
 
 |                             |                                                                                                                               |
 | --------------------------- | ----------------------------------------------------------------------------------------------------------------------------- |
-| **Sakinisha ( Msimbo VS )** | [Soko → `diegosouzapw.omnicopilot`](https://marketplace.visualstudio.com/items?itemName=diegosouzapw.omnicopilot)             |
-| **Sakinisha (Fungua VSX)**  | [Fungua VSX](https://open-vsx.org/extension/diegosouzapw/omnicopilot) — inahitaji mtoaji wa kielelezo cha lugha na gumzo APIs |
+| **Sakinisha ( Msimbo VS )** | [Soko → `kumarsumit68439-code.omnicopilot`](https://marketplace.visualstudio.com/items?itemName=kumarsumit68439-code.omnicopilot)             |
+| **Sakinisha (Fungua VSX)**  | [Fungua VSX](https://open-vsx.org/extension/kumarsumit68439-code/omnicopilot) — inahitaji mtoaji wa kielelezo cha lugha na gumzo APIs |
 | **Chanzo / masuala**        | [github.com/cheaper-inference/OmniCopilot](https://github.com/cheaper-inference/OmniCopilot) (MIT)                            |
 | **Inahitaji**               | Msimbo wa VS 1.104 + (+ 1.122 kuutumia bila kuingia kwa GitHub au mpango Copilot )                                            |
 | **Toleo la sasa**           | OmniCopilot v1.5.5 kwenye maduka yote mawili (iliyotolewa 2026-12-13)                                                         |
 
-Hifadhi picha imewashwa** 2026-12-02 ( 13:25 UTC)** , toleo la sasa:** Sakinisho 54,469 za Soko** na** 23,856 Fungua vipakuliwa VSX** . Hizi ni vipimo tofauti vya duka, sio hesabu ya watumiaji iliyojumuishwa. Vyanzo: [Soko](https://marketplace.visualstudio.com/items?itemName=diegosouzapw.omnicopilot) na [Fungua VSX API](https://open-vsx.org/api/diegosouzapw/omnicopilot/latest).
+Hifadhi picha imewashwa** 2026-12-02 ( 13:25 UTC)** , toleo la sasa:** Sakinisho 54,469 za Soko** na** 23,856 Fungua vipakuliwa VSX** . Hizi ni vipimo tofauti vya duka, sio hesabu ya watumiaji iliyojumuishwa. Vyanzo: [Soko](https://marketplace.visualstudio.com/items?itemName=kumarsumit68439-code.omnicopilot) na [Fungua VSX API](https://open-vsx.org/api/kumarsumit68439-code/omnicopilot/latest).
 
 Upatikanaji wa VSX yenyewe hauonyeshi utangamano na kila mhariri anayetumia sajili hiyo. Angalia gumzo la mhariri na usaidizi wa API wa muundo wa lugha.
 
@@ -90,7 +90,7 @@ npm start
 | `npm install -g nexusai` | Kifurushi kilichochapishwa husafirisha kifurushi — kilichojengwa awali kutoka kwa chanzo badala yake                                              |
 | Docker picha               | `docker build --build-arg DASHBOARD_ALLOW_EMBED=vscode -t nexusai:embed .` — picha iliyojengwa awali kwenye Docker Hub haijawezeshwa kupachikwa |
 
-Bila muundo uliowezeshwa ukurasa unakataa kuunda, kiendelezi hugundua kuwa kutoka kwa vichwa vya majibu na kurudi kwenye kivinjari cha nje — hakuna kinachovunjika, na inasema hivyo mara moja. Tazama [`ENVIRONMENT.md`](../reference/ENVIRONMENT.md) na toa [#10273](https://github.com/cheaper-inference/NexusAI/issues/10273).
+Bila muundo uliowezeshwa ukurasa unakataa kuunda, kiendelezi hugundua kuwa kutoka kwa vichwa vya majibu na kurudi kwenye kivinjari cha nje — hakuna kinachovunjika, na inasema hivyo mara moja. Tazama [`ENVIRONMENT.md`](../reference/ENVIRONMENT.md) na toa [#10273](https://github.com/kumarsumit68439-code/nexus-ai/issues/10273).
 
 ---
 

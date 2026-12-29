@@ -481,7 +481,7 @@ Perintah yang mendasarinya:
   tidak pernah menyentuh tuntutan versi. Dengan `-- --check` ia tidak menulis apa-apa dan keluar dengan kod 1 apabila mana-mana fail
   akan berubah atau nilai terurus memerlukan suntingan manual (menyenaraikan kedua-duanya); keluar dengan kod 2 bagi
   kegagalan infrastruktur. `--json` mencetak hasil sebagai JSON. Langkah `docker-pulls` menjumlahkan
-  bilangan pull `diegosouzapw/nexusai` dan `cheaperinference/nexusai` di Docker Hub dan menulis
+  bilangan pull `kumarsumit68439-code/nexusai` dan `kumarsumit68439-code/nexusai` di Docker Hub dan menulis
   lencana yang diformatkan ke `docs/badges/docker-pulls.json`. Langkah tersebut dilangkau dalam `--check`, dan
   proses penyegaran diteruskan dengan fail lencana sedia ada yang tidak berubah jika permintaan Docker Hub gagal.
 - `docs/reference/derived-facts.json` ialah snapshot fakta yang digunakan oleh penyegaran terakhir. Hanya
@@ -776,7 +776,7 @@ yang menahan penggabungan. Pengukuran yang dilangkau kekal sebagai DRIFT. Menghi
 Tanpa kedua-duanya, ratchet akan melangkau dan item tersebut melaporkan "not measured".
 
 Skop keluaran membaca **keadaan repositori, yang disegarkan mengikut jadual — bukan bagi setiap PR.**
-`gh api repos/cheaper-inference/NexusAI/code-scanning/default-setup` melaporkan
+`gh api repos/kumarsumit68439-code/nexus-ai/code-scanning/default-setup` melaporkan
 `state: configured`, `schedule: weekly`: imbasan default-setup GitHub, bukan analisis bagi setiap push.
 Kesannya: selepas PR yang MEMBAIKI amaran digabungkan, skop keluaran terus membaca kiraan lama yang lebih tinggi
 sehingga imbasan berjadual seterusnya berjalan. PR terbuka dinilai dalam skop PR, jadi kiraan keluaran lapuk

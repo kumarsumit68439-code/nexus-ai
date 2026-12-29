@@ -36,7 +36,7 @@ npm run test:e2e           # opcionális, de ajánlott
 
 `npm-publish.yml` keresztül publikálja** npm Trusted Publishing (OIDC)** alapértelmezés szerint: a `stage-npm` job (github-hosted) kicseréli GitHub id-tokenjét egy rövid élettartamú npm hitelesítő adatra az adott futáshoz. — nincs hosszú életű npm token a lerakattitkokban, nincs 2FA prompt, származás csatolva. Ez a bypass npm szankció most, amikor a 2FA-t kihagyó tokeneket visszavonják; visszaállítja a projekt teljesen automatikus folyamatát a v3.8.48-ig, miközben megtartja a WS1.3 garanciát (a kiszivárgott token nem tud egyedül közzétenni — nincs token).
 
-**Egyszeri beállítás (tulajdonos):** npmjs.com → csomag `nexusai` → Beállítások → _Trusted Publisher_ → GitHub: tulajdonos `diegosouzapw`, repo `NexusAI`, munkafolyamat `npm-publish.yml` (környezet: nincs). Amíg ez nem létezik, az automatikus lépés meghiúsul `ENEEDAUTH`: re-dispatch `publish_mode=staged` (lent) vagy `direct` segítségével.
+**Egyszeri beállítás (tulajdonos):** npmjs.com → csomag `nexusai` → Beállítások → _Trusted Publisher_ → GitHub: tulajdonos `kumarsumit68439-code`, repo `NexusAI`, munkafolyamat `npm-publish.yml` (környezet: nincs). Amíg ez nem létezik, az automatikus lépés meghiúsul `ENEEDAUTH`: re-dispatch `publish_mode=staged` (lent) vagy `direct` segítségével.
 
 Küldje el `npm-publish.yml` a jelölt ref-re `dry_run=true` vel, hogy érvényesítse a tarballját, és telepítse a mátrixot közzététel nélkül. A futtatás összegzése rögzíti a SHA-256.
 
@@ -59,9 +59,9 @@ Az npm-publish munkafolyamat már nem tesz közzé közvetlenül: elindítja a c
 
 **Docker Hub `latest` (minden stabil SemVer közzétételhez szükséges):** a `docker-publish` munkafolyamatnak címkéznie kell** mindkét** `X.Y.Z` és ha `should-promote-latest.sh` egyetért, ez a legmagasabb stabil SemVer, `:latest` a** ugyanaz az emésztés** . A feladat elvégzése után: A Hub `latest` kivonat megegyezik az új SemVer kivonattal, és `last_updated` áthelyezve. Ne hagyja `:latest` egy régebbi builden, miközben a kiadási megjegyzések csak a git-en létező javításokról beszélnek. Gyorsindítások összeállítása használja `:latest`; GitOps folyamatosan rögzítenie kell `X.Y.Z`. Lásd [Docker kiadási csatornák](../guides/DOCKER_GUIDE.md#release-channels) és #10317.
 
-**Docker Hub szervezeti adattár (`cheaperinference/nexusai`):** Docker Hub nem tud áthelyezni egy adattárat a névterek között, ezért `diegosouzapw/nexusai` megőrzi lehívási előzményeit és minden kiadást, a `docker-publish` `mirror-org-dockerhub` feladata pedig minden egyes kiadott verziót (és előléptetéskor `:latest` ) átmásolja a `ghcr.io/cheaper-inference/nexusai` ból a szervezeti lerakatba. Szüksége van a `DOCKERHUB_ORG_USERNAME` / `DOCKERHUB_ORG_TOKEN` titkaira; nélkülük a feladat zöld marad, a "Docker Hub org mirror kihagyva" figyelmeztetéssel, és a többi registry normálisan publikál. A kiadott verzió későbbi közzétételéhez futtassa** Műveletek → Docker kép tükrözése a Docker Hub org-hoz → Munkafolyamat futtatása** `version=X.Y.Z` vel (és `promote_latest` a legmagasabb stabil verziónál): a meglévő képeket másolja, nincs újraépítés. Ennek a tárháznak Docker hub áttekintése kézzel van beállítva: az azt szerkesztõ API elutasítja a szervezeti hozzáférési tokeneket. Illessze be a `deploy/dockerhub/README.md` tartalmát, ugyanazt a fájlt, amelyet a közzétételi munkafolyamat küld a `diegosouzapw/nexusai` nek.
+**Docker Hub szervezeti adattár (`kumarsumit68439-code/nexusai`):** Docker Hub nem tud áthelyezni egy adattárat a névterek között, ezért `kumarsumit68439-code/nexusai` megőrzi lehívási előzményeit és minden kiadást, a `docker-publish` `mirror-org-dockerhub` feladata pedig minden egyes kiadott verziót (és előléptetéskor `:latest` ) átmásolja a `ghcr.io/cheaper-inference/nexusai` ból a szervezeti lerakatba. Szüksége van a `DOCKERHUB_ORG_USERNAME` / `DOCKERHUB_ORG_TOKEN` titkaira; nélkülük a feladat zöld marad, a "Docker Hub org mirror kihagyva" figyelmeztetéssel, és a többi registry normálisan publikál. A kiadott verzió későbbi közzétételéhez futtassa** Műveletek → Docker kép tükrözése a Docker Hub org-hoz → Munkafolyamat futtatása** `version=X.Y.Z` vel (és `promote_latest` a legmagasabb stabil verziónál): a meglévő képeket másolja, nincs újraépítés. Ennek a tárháznak Docker hub áttekintése kézzel van beállítva: az azt szerkesztõ API elutasítja a szervezeti hozzáférési tokeneket. Illessze be a `deploy/dockerhub/README.md` tartalmát, ugyanazt a fájlt, amelyet a közzétételi munkafolyamat küld a `kumarsumit68439-code/nexusai` nek.
 
-Ugyanez a munkafolyamat minden kiadást a `ghcr.io/diegosouzapw/nexusai` örökölt GHCR csomagba másol 2027-06-30-ig, így a még mindig hozzá rögzített telepítések folyamatosan frissülnek; indexe "mozgatott `ghcr.io/cheaper-inference/nexusai`" leírást tartalmaz. Szüksége van a `GHCR_LEGACY_TOKEN` secret-re (a `diegosouzapw` klasszikus személyes hozzáférési tokenje a `write:packages`); enélkül a feladat kihagyja a "Régi GHCR tükör kihagyva" figyelmeztetéssel.
+Ugyanez a munkafolyamat minden kiadást a `ghcr.io/kumarsumit68439-code/nexusai` örökölt GHCR csomagba másol 2027-06-30-ig, így a még mindig hozzá rögzített telepítések folyamatosan frissülnek; indexe "mozgatott `ghcr.io/cheaper-inference/nexusai`" leírást tartalmaz. Szüksége van a `GHCR_LEGACY_TOKEN` secret-re (a `kumarsumit68439-code` klasszikus személyes hozzáférési tokenje a `write:packages`); enélkül a feladat kihagyja a "Régi GHCR tükör kihagyva" figyelmeztetéssel.
 
 ### Jelölt kép egy fagyasztott kiadáshoz
 
@@ -71,7 +71,7 @@ Ugyanez a munkafolyamat minden kiadást a `ghcr.io/diegosouzapw/nexusai` örök�
 
 Amint a munkafolyamat eléri az alapértelmezett ágat, a [DigitalOcean Marketplace képfájl munkafolyamata](../../.github/workflows/digitalocean-marketplace.yml) sikeres lesz** Közzététel a Docker Hub-on** fuss egy stabil címkére. A `DO_MARKETPLACE_AUTO` lerakatváltozó alapértelmezés szerint csak kézi elküldést végez, ha nincs beállítva vagy `off`. Használja `build` a pillanatfelvételhez és HTTPS -füstteszthez, vagy `submit` a tesztelt pillanatkép elküldéséhez felülvizsgálatra. Az automatikus futtatás kihagyja a meglévő pillanatképekkel rendelkező verziókat.
 
-Kézzel küldje el a kiadási verzióval az újraépítéshez. Az alapértelmezett `submit=false` épít és füstöl; `submit=true` is benyújtja. Mindkét aktiválási szabályhoz egyező kivonatok szükségesek a kiadási címkéhez és `cheaperinference/nexusai:latest`. Tekintse meg a [képkészletet](../../deploy/digitalocean/README.md) a hitelesítő adatokért és a lista ellenőrzéséért.
+Kézzel küldje el a kiadási verzióval az újraépítéshez. Az alapértelmezett `submit=false` épít és füstöl; `submit=true` is benyújtja. Mindkét aktiválási szabályhoz egyező kivonatok szükségesek a kiadási címkéhez és `kumarsumit68439-code/nexusai:latest`. Tekintse meg a [képkészletet](../../deploy/digitalocean/README.md) a hitelesítő adatokért és a lista ellenőrzéséért.
 
 ## Gyorsított hotfix-folyamat (`hotfix` címke)
 
@@ -385,19 +385,19 @@ Futtassa az igazi vágást a szárazon, amíg a 3.9.0 kioldó fagyasztás még n
 
 ```bash
 # 1. Dry-run on the current tip with rehearsal parameters
-npm run release:dry-run-lts-cut -- --target-version 3.8.58 --previous-tag v3.8.57 \
+npm run release:dry-run-lts-cut -- --target-version 3.8.58 --previous-tag v1.0.0 \
   --advisory freeze,base-green
 
 # 2. Execute against a FORK remote (origin, or any remote whose URL is the canonical
 #    repository, is refused; every step asks for confirmation on the terminal)
 git remote add rehearsal https://github.com/<you>/NexusAI.git
 node scripts/release/dry-run-lts-cut.mjs --execute --remote rehearsal \
-  --target-version 3.8.58 --previous-tag v3.8.57 --advisory freeze,base-green
+  --target-version 3.8.58 --previous-tag v1.0.0 --advisory freeze,base-green
 
 # 3. Exercise the dormant workflows in the fork (workflow_dispatch where the dry-run
 #    reports a canonical-repository pin), then roll back
 node scripts/release/dry-run-lts-cut.mjs --execute --rollback --remote rehearsal \
-  --target-version 3.8.58 --previous-tag v3.8.57 --advisory freeze,base-green
+  --target-version 3.8.58 --previous-tag v1.0.0 --advisory freeze,base-green
 ```
 
 A fejlesztési bump commit git plumbing segítségével épül fel (nem érinti a működő fát), és ugyanazt az öt fájlt bumpolja ciklusnyitott véglegesítésként: `package.json`, `open-sse/package.json`, `electron/package.json`, `package-lock.json` és `docs/openapi.yaml`. A `[4.0.0]` CHANGELOG szakasz és i18n tükrei `develop` utólag, az első PR előtt nyílnak meg. A szkript — nem változik.
@@ -410,7 +410,7 @@ A fejlesztési bump commit git plumbing segítségével épül fel (nem érinti 
 gh workflow run preview-artifact.yml -f pr_number=<N>   # or add the `preview-artifact` label
 gh run download <run-id> --name preview-artifact-pr<N>-<sha7> --dir preview
 cd preview && sha256sum -c SHA256SUMS
-gh attestation verify nexusai-*.tgz --repo cheaper-inference/NexusAI
+gh attestation verify nexusai-*.tgz --repo kumarsumit68439-code/nexus-ai
 npm install -g ./nexusai-*.tgz                          # preview install
 ```
 

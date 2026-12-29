@@ -150,13 +150,13 @@ Auto-scoring selects best provider/model per request
 
 其 `name` 與純模型 ID 完全相同的組合（例如名為
 `gpt-5.5` 的組合）是**刻意且受支援的模式**，並非錯誤：這是
-[#6940](https://github.com/cheaper-inference/NexusAI/issues/6940) 中所記錄的
+[#6940](https://github.com/kumarsumit68439-code/nexus-ai/issues/6940) 中所記錄的
 針對每個模型 ID 進行提供者回退的機制。由於組合解析會先於純模型 ID 解析進行
 （`src/sse/services/model.ts` 中的 `getComboForModel()`），因此對純 ID
 `gpt-5.5` 的請求會經由組合的目標（例如
 `acme-responses/gpt-5.5`、`backup-responses/gpt-5.5`）路由，而不是直接傳送至
 單一提供者——這會重複使用為
-[#3227/#3233](https://github.com/cheaper-inference/NexusAI/issues/3227) 建立的
+[#3227/#3233](https://github.com/kumarsumit68439-code/nexus-ai/issues/3227) 建立的
 組合優先於重寫的優先順序，並由
 `tests/unit/responses-combo-resolution-3227.test.ts` 和
 `tests/unit/combo-name-codex-responses-rewrite.test.ts` 進行回歸測試。
@@ -195,7 +195,7 @@ curl -X POST http://localhost:20128/v1/chat/completions \
 - **`auto` 不會使用您的組合。** `auto`/`auto/*` 會建立自己的零設定候選池，只有在組合的名稱正好是 `auto` 時才會查詢持久化組合（不建議如此命名）。若要透過組合進行路由，請傳送其確切名稱 — 不要使用 `auto`。
 - **`openrouter/auto` 是 OpenRouter 的真實付費產品**（「Auto Best Available」），不是 NexusAI 的別名。它是 OpenRouter 登錄中的唯一靜態模型項目（`open-sse/config/providers/registry/openrouter/index.ts`），並會個別計費。使用 Settings → Routing → Hide paid models，將其排除在 `auto` 候選池之外。
 
-請參閱 [#7992](https://github.com/cheaper-inference/NexusAI/issues/7992) 和 [#7111](https://github.com/cheaper-inference/NexusAI/issues/7111)，瞭解本文件所記錄之原始混淆情況。
+請參閱 [#7992](https://github.com/kumarsumit68439-code/nexus-ai/issues/7992) 和 [#7111](https://github.com/kumarsumit68439-code/nexus-ai/issues/7111)，瞭解本文件所記錄之原始混淆情況。
 
 <a id="how-it-works-persisted-auto-combos"></a>
 

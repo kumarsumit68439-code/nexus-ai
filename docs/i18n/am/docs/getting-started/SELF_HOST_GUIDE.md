@@ -10,7 +10,7 @@
 
 ```bash
 mkdir nexusai && cd nexusai
-BASE=https://raw.githubusercontent.com/cheaper-inference/NexusAI/v3.8.56
+BASE=https://raw.githubusercontent.com/kumarsumit68439-code/nexus-ai/v1.0.0
 curl -fsSLO "$BASE/docker-compose.selfhost.yml"
 curl -fsSLO "$BASE/.env.selfhost.example"
 cp .env.selfhost.example .env      # then edit the 2 lines marked "EDIT ME"
@@ -51,7 +51,7 @@ NexusAI ከፕሮፋይሎች (`base`, `web`, `cli`, `host`, `cliproxyapi`, `mem
 
 ```bash
 mkdir nexusai && cd nexusai
-BASE=https://raw.githubusercontent.com/cheaper-inference/NexusAI/v3.8.56
+BASE=https://raw.githubusercontent.com/kumarsumit68439-code/nexus-ai/v1.0.0
 curl -fsSLO "$BASE/docker-compose.selfhost.yml"
 curl -fsSLO "$BASE/.env.selfhost.example"
 cp .env.selfhost.example .env
@@ -84,7 +84,7 @@ docker logs nexusai | grep BOOTSTRAP
 docker compose -f docker-compose.selfhost.yml up -d
 ```
 
-`cheaperinference/nexusai:latest` ይጎትታል (ባለብዙ ቅስት AMD64 + ARM64፣ ~ 530 MB compressed) እና `redis:8.8.5-alpine`፣ ሁለቱንም ይጀምራል እና Redis ጤናማ እንዲሆን መተግበሪያውን ከመጀመሩ በፊት ይጠብቃል።
+`kumarsumit68439-code/nexusai:latest` ይጎትታል (ባለብዙ ቅስት AMD64 + ARM64፣ ~ 530 MB compressed) እና `redis:8.8.5-alpine`፣ ሁለቱንም ይጀምራል እና Redis ጤናማ እንዲሆን መተግበሪያውን ከመጀመሩ በፊት ይጠብቃል።
 
 ### ደረጃ 3 — አረጋግጥ (30 ሰ)
 
@@ -134,7 +134,7 @@ http://127.0.0.1:20128/v1
 
 ## መያዣውን መጠን ማስተካከል
 
-ምስሉ ፒን `NEXUSAI_MEMORY_MB=1024`. ለዳሽቦርድ እና ለብርሃን ውይይት በቂ ነው።** የኮድ ወኪሎች** (`POST /v1/responses` ከ Claude ኮድ፣ Codex፣ Grok፣ …) በመጭመቅ ጊዜ በርካታ ትላልቅ አውድ ግራፎችን ይይዛል እና V8ን በ ~ 12 GiB አሮጌ ቦታ በሁለት ተደራራቢ ረጅም አውዶች ( [#7849](https://github.com/cheaper-inference/NexusAI/issues/7849) ) ስር ማስወረድ ይችላል።
+ምስሉ ፒን `NEXUSAI_MEMORY_MB=1024`. ለዳሽቦርድ እና ለብርሃን ውይይት በቂ ነው።** የኮድ ወኪሎች** (`POST /v1/responses` ከ Claude ኮድ፣ Codex፣ Grok፣ …) በመጭመቅ ጊዜ በርካታ ትላልቅ አውድ ግራፎችን ይይዛል እና V8ን በ ~ 12 GiB አሮጌ ቦታ በሁለት ተደራራቢ ረጅም አውዶች ( [#7849](https://github.com/kumarsumit68439-code/nexus-ai/issues/7849) ) ስር ማስወረድ ይችላል።
 
 `.env.selfhost.example` ነባሪ ለ `NEXUSAI_MEMORY_MB=2048` — ለአንድ ነጠላ ተጠቃሚ የኮዲንግ ወኪሎች ደህንነቱ የተጠበቀ ወለል። ብዙ ሞዴሎችን በትይዩ (fusion combos) ካፈሰሱ ወይም `FATAL ERROR: Reached heap limit` ከመቱ ከፍ ያድርጉት
 
@@ -160,7 +160,7 @@ nexusai
 ከምንጩ (ልማት ብቻ — ማሰማሪያ መንገድ አይደለም)፡-
 
 ```bash
-git clone https://github.com/cheaper-inference/NexusAI.git
+git clone https://github.com/kumarsumit68439-code/nexus-ai.git
 cd NexusAI
 npm install
 npm run build && npm start

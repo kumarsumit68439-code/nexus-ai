@@ -157,11 +157,11 @@ A konfigurált beállítások a fióktudatos automatikus elérési utat használ
 ## Valós modellazonosítóval egyező combo-nevek
 
 Az olyan combo, amelynek `name` értéke megegyezik egy csupasz modellazonosítóval (például egy `gpt-5.5` nevű combo), **szándékos, támogatott minta**, nem hiba: ez a modellenkénti azonosító szerinti szolgáltatói tartalékmechanizmus megvalósítása, amelyet a
-[#6940](https://github.com/cheaper-inference/NexusAI/issues/6940) dokumentál. Mivel a combo feloldása megelőzi a csupasz modellazonosító feloldását
+[#6940](https://github.com/kumarsumit68439-code/nexus-ai/issues/6940) dokumentál. Mivel a combo feloldása megelőzi a csupasz modellazonosító feloldását
 (`getComboForModel()` a `src/sse/services/model.ts` fájlban), a csupasz
 `gpt-5.5` azonosítóra irányuló kérés a combo célpontjain keresztül lesz
 irányítva (például `acme-responses/gpt-5.5`, `backup-responses/gpt-5.5`), nem pedig közvetlenül egyetlen szolgáltatóhoz — ez újra felhasználja a
-[#3227/#3233](https://github.com/cheaper-inference/NexusAI/issues/3227) számára kialakított combo-a-átírás-előtti elsőbbséget, és ezt a
+[#3227/#3233](https://github.com/kumarsumit68439-code/nexus-ai/issues/3227) számára kialakított combo-a-átírás-előtti elsőbbséget, és ezt a
 `tests/unit/responses-combo-resolution-3227.test.ts` és a
 `tests/unit/combo-name-codex-responses-rewrite.test.ts` regressziós tesztek
 ellenőrzik.
@@ -197,7 +197,7 @@ Két gyakori buktató:
 - **Az `auto` nem használja a saját kombinációit.** Az `auto`/`auto/*` létrehozza a saját, nulla konfigurációt igénylő jelöltkészletét, és csak akkor veszi figyelembe a mentett kombinációkat, ha egy kombináció szó szerint `auto` néven szerepel (ez nem ajánlott). Ha egy kombináción keresztül szeretnél irányítani, küldd annak pontos nevét — ne az `auto` értéket.
 - **Az `openrouter/auto` egy valódi, fizetős OpenRouter-termék** („Auto Best Available”), nem pedig NexusAI-alias. Ez az OpenRouter-regisztráció egyetlen statikus modellbejegyzése (`open-sse/config/providers/registry/openrouter/index.ts`), és külön kerül számlázásra. Használd a Beállítások → Útválasztás → Fizetős modellek elrejtése lehetőséget, hogy kizárd az `auto` készleteiből.
 
-Az eredeti félreértés dokumentációját lásd a [#7992](https://github.com/cheaper-inference/NexusAI/issues/7992) és [#7111](https://github.com/cheaper-inference/NexusAI/issues/7111) hivatkozásokban.
+Az eredeti félreértés dokumentációját lásd a [#7992](https://github.com/kumarsumit68439-code/nexus-ai/issues/7992) és [#7111](https://github.com/kumarsumit68439-code/nexus-ai/issues/7111) hivatkozásokban.
 
 <a id="how-it-works-persisted-auto-combos"></a>
 

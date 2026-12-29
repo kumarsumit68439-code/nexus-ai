@@ -33,7 +33,7 @@ docker buildx imagetools inspect ghcr.io/cheaper-inference/nexusai:<version> --f
 docker buildx imagetools inspect ghcr.io/cheaper-inference/nexusai:<version> --format '{{ json .Provenance }}'
 ```
 
-คำสั่งเดียวกันนี้ใช้ได้กับส่วนต่อท้ายแท็ก `-web`, `-bun` และ `-web-bun` และกับอิมเมจ `diegosouzapw/nexusai` บน Docker Hub
+คำสั่งเดียวกันนี้ใช้ได้กับส่วนต่อท้ายแท็ก `-web`, `-bun` และ `-web-bun` และกับอิมเมจ `kumarsumit68439-code/nexusai` บน Docker Hub
 
 ## ⚠️ ความผันผวนของ CVE (การบล็อกเกต osv/Trivy)
 

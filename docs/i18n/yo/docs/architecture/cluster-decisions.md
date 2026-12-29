@@ -4,7 +4,7 @@
 
 ---
 
-**Ipo:** igbero (nduro @diegosouzapw awotẹlẹ)** Ọjọ:** 2026-06-20** Awọn atunwo:** [#3932](https://github.com/cheaper-inference/NexusAI/issues/3932), PR #4381
+**Ipo:** igbero (nduro @kumarsumit68439-code awotẹlẹ)** Ọjọ:** 2026-06-20** Awọn atunwo:** [#3932](https://github.com/kumarsumit68439-code/nexus-ai/issues/3932), PR #4381
 
 ## TL;DR
 

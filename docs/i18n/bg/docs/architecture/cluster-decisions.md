@@ -4,7 +4,7 @@
 
 ---
 
-**Статус:** предложение (очаква преглед на @diegosouzapw)** дата:** 2026-06-20** препратки:** [#3932](https://github.com/cheaper-inference/NexusAI/issues/3932), PR #4381
+**Статус:** предложение (очаква преглед на @kumarsumit68439-code)** дата:** 2026-06-20** препратки:** [#3932](https://github.com/kumarsumit68439-code/nexus-ai/issues/3932), PR #4381
 
 ## Накратко
 

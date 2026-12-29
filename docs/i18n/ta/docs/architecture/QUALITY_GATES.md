@@ -537,7 +537,7 @@ base-ஐ resolve செய்ய முடியவில்லை. Exit 2 ஒ�
   மாற வேண்டியிருந்தால் அல்லது நிர்வகிக்கப்படும் மதிப்புக்கு கைமுறைத் திருத்தம் தேவைப்பட்டால் வெளியேறும்
   குறியீடு 1 உடன் முடியும் (இரண்டையும் பட்டியலிடும்); infrastructure தோல்விக்கு வெளியேறும் குறியீடு 2.
   `--json` முடிவை JSON ஆக அச்சிடும். `docker-pulls` படி Docker Hub-ல்
-  `diegosouzapw/nexusai` மற்றும் `cheaperinference/nexusai` ஆகியவற்றின் pull எண்ணிக்கைகளைச்
+  `kumarsumit68439-code/nexusai` மற்றும் `kumarsumit68439-code/nexusai` ஆகியவற்றின் pull எண்ணிக்கைகளைச்
   சேர்த்து, வடிவமைக்கப்பட்ட badge-ஐ `docs/badges/docker-pulls.json`-ல் எழுதும். `--check`-ல்
   அந்தப் படி தவிர்க்கப்படும்; Docker Hub கோரிக்கை தோல்வியடைந்தால், ஏற்கனவே உள்ள badge கோப்பை அப்படியே
   வைத்துக்கொண்டு refresh தொடரும்.
@@ -873,7 +873,7 @@ ceiling-ஐத் தாண்டிய அளவிடப்பட்ட எண
 "not measured" எனப் பதிவாகும்.
 
 Release scope, **ஒவ்வொரு PR-க்கும் அல்ல — அட்டவணைப்படி புதுப்பிக்கப்படும் repo state-ஐப் படிக்கிறது.**
-`gh api repos/cheaper-inference/NexusAI/code-scanning/default-setup` ஆனது
+`gh api repos/kumarsumit68439-code/nexus-ai/code-scanning/default-setup` ஆனது
 `state: configured`, `schedule: weekly` எனப் பதிவு செய்கிறது: இது GitHub-ன் default-setup scan,
 ஒவ்வொரு push-க்கும் நடக்கும் analysis அல்ல. இதன் விளைவாக, alerts-ஐ **சரிசெய்யும்** PR ஒன்று merge
 ஆன பிறகும், அடுத்த scheduled scan இயங்கும் வரை release scope பழைய, அதிக எண்ணிக்கையையே

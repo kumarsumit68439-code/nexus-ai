@@ -289,7 +289,7 @@ Le promozioni richiedono `live` nell'intestazione e restituiscono `wrong_tier` p
 
 `GET /health` del feed riporta `starGate` con `mode` (`off` o `enforce`) e `enforceAfter` (un timestamp o `null`). L'accesso cambia solo quando il server del feed imposta `mode` su `enforce` e viene raggiunto qualsiasi timestamp `enforceAfter`. Con `enforceAfter` impostato su `null`, l'applicazione inizia immediatamente.
 
-Una volta avviata l'applicazione, gli aggiornamenti del catalogo in tempo reale, le promozioni, le offerte e Intel richiedono una stella nel [repository NexusAI GitHub](https://github.com/cheaper-inference/NexusAI). Le pagine pubbliche, i totali e la metodologia del catalogo, i referral e lo stato dei feed sono aperti senza una stella. Rimane disponibile anche il catalogo delle versioni. Routing, `/v1/models` e `auto` utilizzano il catalogo delle versioni.
+Una volta avviata l'applicazione, gli aggiornamenti del catalogo in tempo reale, le promozioni, le offerte e Intel richiedono una stella nel [repository NexusAI GitHub](https://github.com/kumarsumit68439-code/nexus-ai). Le pagine pubbliche, i totali e la metodologia del catalogo, i referral e lo stato dei feed sono aperti senza una stella. Rimane disponibile anche il catalogo delle versioni. Routing, `/v1/models` e `auto` utilizzano il catalogo delle versioni.
 
 ### Autorizza e verifica
 
@@ -456,7 +456,7 @@ Tutti gli endpoint Radar richiedono l'autenticazione tramite `isAuthenticated()`
 
 ### Come inviare un lead di promozione
 
-Utilizza il [modulo per la promozione Radar su GitHub](https://github.com/cheaper-inference/NexusAI/issues/new?template=promotion_lead.yml) per informarci sull'offerta di un fornitore. Inserisci il nome del fornitore, il collegamento dell'offerta sul proprio sito e cosa include l'offerta. Se il fornitore non ha una pagina dell'offerta, collegati alla sua home page e spiega dove hai visto l'offerta nei dettagli.
+Utilizza il [modulo per la promozione Radar su GitHub](https://github.com/kumarsumit68439-code/nexus-ai/issues/new?template=promotion_lead.yml) per informarci sull'offerta di un fornitore. Inserisci il nome del fornitore, il collegamento dell'offerta sul proprio sito e cosa include l'offerta. Se il fornitore non ha una pagina dell'offerta, collegati alla sua home page e spiega dove hai visto l'offerta nei dettagli.
 
 Aggiungi la data di fine se la conosci, dove hai visto l'offerta e un collegamento alla fonte separato se ne hai uno. Completa entrambe le conferme. La casella di controllo della ricompensa è facoltativa. I campi del link di riferimento e dei termini del programma di riferimento sono entrambi facoltativi e pubblici.
 

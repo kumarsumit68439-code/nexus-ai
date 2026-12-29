@@ -70,7 +70,7 @@ El directorio de trabajo difiere entre máquinas, por lo que el mismo repositori
 | Encabezamiento             | Valor                                                                             |
 | -------------------------- | --------------------------------------------------------------------------------- |
 | `x-nexusai-project`      | Nombre del proyecto, por ejemplo `nexusai`                                      |
-| `x-nexusai-project-repo` | Control remoto normalizado, por ejemplo, `github.com/cheaper-inference/NexusAI` |
+| `x-nexusai-project-repo` | Control remoto normalizado, por ejemplo, `github.com/kumarsumit68439-code/nexus-ai` |
 
 Ambos sólo se leen para atribución; nunca se reenvían al proveedor ascendente.
 

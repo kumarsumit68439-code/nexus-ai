@@ -22,7 +22,7 @@ Jokainen laskeutuminen vaatii omistajan luvan ja vaadittavat tarkastukset. Käyt
 2. Avaa yksi vetopyyntö junahaaralle. Vahvista tämä PR omalla täydellä CI llä nykyisessä peruskärjessä. Tarkista alustan kärki ja hyväksytyt osat ennen laskeutumista. Päivitä juna ja sen CI kun validoitu ehdokas vaihtuu.
 3. Laske juna PR yhdistämissitoumuksella sovellettavaan jonotilaan. Live-tilassa jonon `merge-ff` laskutusmenetelmä säilyttää yhdistämistoimitukset. Alkuperäiset jäsenet ovat tavoitettavissa irrotushaaralta. GitHub merkitsee jäsenen PRs yhdistetyksi ja sitoumukset säilyttävät kirjoittajansa.
 
-Julkinen esimerkki on [PR #21071](https://github.com/cheaper-inference/NexusAI/pull/21071). Se yhdisti 18 jäsentä PRs ja saavutti yhdistämissitoumuksen 24.11.2026.
+Julkinen esimerkki on [PR #21071](https://github.com/kumarsumit68439-code/nexus-ai/pull/21071). Se yhdisti 18 jäsentä PRs ja saavutti yhdistämissitoumuksen 24.11.2026.
 
 Synkronointi takaisin `main` sta seuraavaan julkaisuhaaraan tapahtuu myös yhdistämistoimituksen kautta. `main` -perinnön säilyttäminen vaaditaan myöhempää synkronointia varten. Katso [Työpuun eristäminen](WORKTREE_ISOLATION.md#sync-back-landings-are-merge-commits-never-squash).
 

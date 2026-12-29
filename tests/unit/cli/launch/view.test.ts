@@ -51,7 +51,7 @@ test("catalog normalization: context, capabilities object, kinds, labels, type",
     ["a"]
   );
   const [mirror, plain] = normalizeCatalog([
-    { id: "cheaperinference/x", parent: "cinf/x", owned_by: "cheaperinference" },
+    { id: "kumarsumit68439-code/x", parent: "cinf/x", owned_by: "kumarsumit68439-code" },
     { id: "cinf/x", parent: null },
   ]);
   assert.equal(mirror.parent, "cinf/x", "the catalog parent passes through");

@@ -600,7 +600,7 @@ function pullRequestEvent({ base = {}, head = {}, ...rest } = {}) {
   return {
     pull_request: {
       base: { ref: "main", repo, ...base },
-      head: { ref: "release/v3.8.56", repo, ...head },
+      head: { ref: "release/v1.0.0", repo, ...head },
       ...rest,
     },
   };
@@ -662,18 +662,18 @@ const NOT_THE_RELEASE = {
   }),
   "a fork that was deleted": pullRequestEvent({ head: { repo: null } }),
   "a feature branch into main, whatever its title and labels say": pullRequestEvent({
-    head: { ref: "fix/release-v3.8.56" },
-    title: "Release v3.8.56",
+    head: { ref: "fix/release-v1.0.0" },
+    title: "Release v1.0.0",
     labels: [{ name: "release" }, { name: "protected-approved" }],
   }),
-  "a release name with a suffix": pullRequestEvent({ head: { ref: "release/v3.8.56-rc.1" } }),
-  "a release name with a prefix": pullRequestEvent({ head: { ref: "wip/release/v3.8.56" } }),
+  "a release name with a suffix": pullRequestEvent({ head: { ref: "release/v1.0.0-rc.1" } }),
+  "a release name with a prefix": pullRequestEvent({ head: { ref: "wip/release/v1.0.0" } }),
   "a release name without the patch number": pullRequestEvent({ head: { ref: "release/v3.8" } }),
   "a release branch into another release branch": pullRequestEvent({
-    base: { ref: "release/v3.8.57" },
+    base: { ref: "release/v1.0.0" },
   }),
   "a feature branch into a release branch": pullRequestEvent({
-    base: { ref: "release/v3.8.56" },
+    base: { ref: "release/v1.0.0" },
     head: { ref: "fix/something" },
   }),
   "a base whose name only starts with main": pullRequestEvent({ base: { ref: "main-next" } }),

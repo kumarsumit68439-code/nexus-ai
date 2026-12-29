@@ -71,7 +71,7 @@ Ang gumaganang direktoryo ay naiiba sa pagitan ng mga makina, kaya ang parehong 
 | Header                     | Halaga                                                          |
 | -------------------------- | --------------------------------------------------------------- |
 | `x-nexusai-project`      | Pangalan ng proyekto, hal `nexusai`                           |
-| `x-nexusai-project-repo` | Normalized remote, hal `github.com/cheaper-inference/NexusAI` |
+| `x-nexusai-project-repo` | Normalized remote, hal `github.com/kumarsumit68439-code/nexus-ai` |
 
 Parehong binabasa lamang para sa pagpapatungkol; hindi sila kailanman ipinapasa sa upstream provider.
 

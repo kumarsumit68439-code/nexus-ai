@@ -4,7 +4,7 @@
 
 ---
 
-> **Статус:** прийнято ·** контекст:** [#5670](https://github.com/cheaper-inference/NexusAI/issues/5670), [#5603](https://github.com/cheaper-inference/NexusAI/issues/5603) ·** Договір:** `domain/routing/routerBackends.ts` (введений код — реєстру містить [#5868](https://github.com/cheaper-inference/NexusAI/pull/5868) )
+> **Статус:** прийнято ·** контекст:** [#5670](https://github.com/kumarsumit68439-code/nexus-ai/issues/5670), [#5603](https://github.com/kumarsumit68439-code/nexus-ai/issues/5603) ·** Договір:** `domain/routing/routerBackends.ts` (введений код — реєстру містить [#5868](https://github.com/kumarsumit68439-code/nexus-ai/pull/5868) )
 
 Цей ADR визначає, як `ts` (нативний), `bifrost`, `cliproxy`, `9router` та VibeProxy-сумісні двигуни пов’язані один з одним, тому учасники перестають плутати дві речі, які є архітектурно різними. Він документує типізований реєстр, введений роботою реєстру маршрутизатора-сервера, як єдине джерело істини для цієї моделі.
 
@@ -32,7 +32,7 @@
 
 ## Єдине джерело правди в реєстрі —
 
-Контракт `domain/routing/routerBackends.ts` (код містить [#5868](https://github.com/cheaper-inference/NexusAI/pull/5868) ) один раз оголошує кожен механізм із його життєвим циклом, можливостями, ідентифікатором служби, портом за замовчуванням, конфігурацією працездатності та підтримкою телеметрії. Споживачі шукають двигуни за допомогою `getRouterBackend(id)`, `listRouterBackends()` і `listRouterBackendsByCapability(cap)` замість спеціального кожуха кожної коляски.
+Контракт `domain/routing/routerBackends.ts` (код містить [#5868](https://github.com/kumarsumit68439-code/nexus-ai/pull/5868) ) один раз оголошує кожен механізм із його життєвим циклом, можливостями, ідентифікатором служби, портом за замовчуванням, конфігурацією працездатності та підтримкою телеметрії. Споживачі шукають двигуни за допомогою `getRouterBackend(id)`, `listRouterBackends()` і `listRouterBackendsByCapability(cap)` замість спеціального кожуха кожної коляски.
 
 | Backend     | Життєвий цикл | Сервіс (вісь A) | Сервер реле (вісь B)   | Здоров'я      | Порт за замовчуванням |
 | ----------- | ------------- | --------------- | ---------------------- | ------------- | --------------------- |
@@ -42,7 +42,7 @@
 | `9router`   | `supervised`  | `9router`       | — (постачальник)       | `/api/health` | 20130                 |
 | `vibeproxy` | `external`    | —               | — (адаптер провайдера) | `/v1/models`  | —                     |
 
-¹ Перехід Bifrost до вбудованої служби `supervised` (installable/startable від `/api/services/bifrost/`) відстежується в [#5817](https://github.com/cheaper-inference/NexusAI/pull/5817) ; поки він не об’єднається, Bifrost є `external` -only (доступний лише через `BIFROST_BASE_URL`).
+¹ Перехід Bifrost до вбудованої служби `supervised` (installable/startable від `/api/services/bifrost/`) відстежується в [#5817](https://github.com/kumarsumit68439-code/nexus-ai/pull/5817) ; поки він не об’єднається, Bifrost є `external` -only (доступний лише через `BIFROST_BASE_URL`).
 
 `capabilities` (`chat`, `responses`, `streaming`, `tools`, `vision`, `oauth-backed`, `dashboard-embed`, `model-sync`, `native-hot-path`) дозволяє користувачам фільтрувати за тим, що насправді може зробити механізм, а не жорстко кодувати гілки за ідентифікаторами.
 
@@ -83,7 +83,7 @@
   - `ts` / post-fallback: власний конвеєр `open-sse` translator/executor.
 - **Зарядка:** per-`baseUrl` відмова відновлення в `bifrostCooldown.ts`.
 
-Відбір є** сьогодні на рівні естафети все або нічого** — немає заміни двигуна для кожного постачальника чи запиту на `release/v3.8.43`. Шлюз для кожного запиту додається роботою маніфесту побічної коляски ( [#5869](https://github.com/cheaper-inference/NexusAI/pull/5869) manifest + [#5870](https://github.com/cheaper-inference/NexusAI/pull/5870) `shouldTryBifrostForRequest`), яка дозволяє `auto` направляти через Bifrost лише постачальників, які відповідають вимогам маніфесту.
+Відбір є** сьогодні на рівні естафети все або нічого** — немає заміни двигуна для кожного постачальника чи запиту на `release/v3.8.43`. Шлюз для кожного запиту додається роботою маніфесту побічної коляски ( [#5869](https://github.com/kumarsumit68439-code/nexus-ai/pull/5869) manifest + [#5870](https://github.com/kumarsumit68439-code/nexus-ai/pull/5870) `shouldTryBifrostForRequest`), яка дозволяє `auto` направляти через Bifrost лише постачальників, які відповідають вимогам маніфесту.
 
 ## Інтеграція з панеллю керування
 

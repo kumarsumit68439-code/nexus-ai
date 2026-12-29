@@ -670,7 +670,7 @@ export async function registerNodejs(): Promise<void> {
   // that cause every connection to be skipped by getProviderCredentials(), making
   // all subsequent requests time out at Bottleneck's maxWaitMs (120 s default).
   // Terminal states (banned / expired / credits_exhausted) are intentionally kept.
-  // See: https://github.com/cheaper-inference/NexusAI/issues/3625 (Part A)
+  // See: https://github.com/kumarsumit68439-code/nexus-ai/issues/3625 (Part A)
   try {
     const { clearStaleCrashCooldowns, clearCoolingForOptedOutConnections } =
       await import("@/lib/db/providers");

@@ -21,15 +21,15 @@ npm install -g nexusai
 ### ရွေးချယ်မှု B: Docker
 
 ```bash
-docker run -d --name nexusai -p 20128:20128 cheaperinference/nexusai:latest
+docker run -d --name nexusai -p 20128:20128 kumarsumit68439-code/nexusai:latest
 ```
 
-`:latest` သည် အမြင့်ဆုံးဖြစ်သည်။** ထုတ်ဝေခဲ့သည်။** တည်ငြိမ်သော SemVer။ အဲဒါကိုပြောတာ** မဟုတ်ဘူး** git `main` ကို ခြေရာခံပါ။ GitOps အတွက် `cheaperinference/nexusai:X.Y.Z` ပင်ထိုးပါ။ [ပုံတဂ်များ / ဖြန့်ချိသည့်ချန်နယ်များကို](../guides/DOCKER_GUIDE.md#release-channels) ကြည့်ပါ။
+`:latest` သည် အမြင့်ဆုံးဖြစ်သည်။** ထုတ်ဝေခဲ့သည်။** တည်ငြိမ်သော SemVer။ အဲဒါကိုပြောတာ** မဟုတ်ဘူး** git `main` ကို ခြေရာခံပါ။ GitOps အတွက် `kumarsumit68439-code/nexusai:X.Y.Z` ပင်ထိုးပါ။ [ပုံတဂ်များ / ဖြန့်ချိသည့်ချန်နယ်များကို](../guides/DOCKER_GUIDE.md#release-channels) ကြည့်ပါ။
 
 ### ရွေးချယ်စရာ C- အရင်းအမြစ်မှ
 
 ```bash
-git clone https://github.com/cheaper-inference/NexusAI.git
+git clone https://github.com/kumarsumit68439-code/nexus-ai.git
 cd NexusAI
 npm install
 npm run dev
@@ -164,4 +164,4 @@ NexusAI သည် မအောင်မြင်သော provider များ�
 
 - **[ပြသာနာရှာဖွေရှင်းပေးခြင်း](../guides/TROUBLESHOOTING.md)** — အဖြစ်များသောပြဿနာများနှင့်ပြင်ဆင်မှုများ
 - **[Discord](https://discord.gg/U47eFqAXCn)** — အသိုင်းအဝိုင်းပံ့ပိုးမှု
-- **[GitHub ပြဿနာများ](https://github.com/cheaper-inference/NexusAI/issues)** — အမှားများကို သတင်းပို့ပါ။
+- **[GitHub ပြဿနာများ](https://github.com/kumarsumit68439-code/nexus-ai/issues)** — အမှားများကို သတင်းပို့ပါ။

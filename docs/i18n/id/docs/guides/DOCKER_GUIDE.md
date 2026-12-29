@@ -39,7 +39,7 @@ docker run -d \
   --stop-timeout 40 \
   -p 20128:20128 \
   -v nexusai-data:/app/data \
-  cheaperinference/nexusai:latest
+  kumarsumit68439-code/nexusai:latest
 ```
 
 ## Dengan File Lingkungan
@@ -55,7 +55,7 @@ docker run -d \
   --env-file .env \
   -p 20128:20128 \
   -v nexusai-data:/app/data \
-  cheaperinference/nexusai:latest
+  kumarsumit68439-code/nexusai:latest
 ```
 
 ## Docker Compose
@@ -322,7 +322,7 @@ Perilaku memori di Docker:
 
 ### RAM runtime untuk agen pengkodean
 
-Default 1 GiB Docker adalah dashboard/light-chat floor, bukan ukuran produksi. Badan `POST /v1/responses` yang panjang (ratusan pesan, puluhan alat) menyimpan beberapa grafik dalam memori selama kompresi. Dua permintaan token ~ 3 MiB / ~ 750k yang tumpang tindih telah membatalkan V8 di a** 12 GiB** ruang lama (`FATAL ERROR: Reached heap limit`) dan juga mencapai 16 GiB cgroup OOM. Lihat [#7849](https://github.com/cheaper-inference/NexusAI/issues/7849).
+Default 1 GiB Docker adalah dashboard/light-chat floor, bukan ukuran produksi. Badan `POST /v1/responses` yang panjang (ratusan pesan, puluhan alat) menyimpan beberapa grafik dalam memori selama kompresi. Dua permintaan token ~ 3 MiB / ~ 750k yang tumpang tindih telah membatalkan V8 di a** 12 GiB** ruang lama (`FATAL ERROR: Reached heap limit`) dan juga mencapai 16 GiB cgroup OOM. Lihat [#7849](https://github.com/kumarsumit68439-code/nexus-ai/issues/7849).
 
 Ukuran** cgroup `--memory` di atas heap** — buffer asli, SQLite, dan perantara kompresi berada di luar V8.
 
@@ -338,7 +338,7 @@ Ukuran** cgroup `--memory` di atas heap** — buffer asli, SQLite, dan perantara
 ```bash
 docker run -d --name nexusai --restart unless-stopped --stop-timeout 40 \
   -e NEXUSAI_MEMORY_MB=8192 --memory=10g \
-  -p 127.0.0.1:20128:20128 -v nexusai-data:/app/data cheaperinference/nexusai:latest
+  -p 127.0.0.1:20128:20128 -v nexusai-data:/app/data kumarsumit68439-code/nexusai:latest
 ```
 
 ## Variabel Lingkungan Penting
@@ -384,12 +384,12 @@ docker compose --profile base up -d --build
 
 ### Subjalur runtime + gambar root yang telah dibuat sebelumnya
 
-Gambar `cheaperinference/nexusai:*` yang dipublikasikan dibuat untuk root domain. Anda masih dapat mengatur `NEXUSAI_BASE_PATH` saat runtime; wadah menambal bundel satu kali saat startup. Pasangkan dengan asal publik yang cocok:
+Gambar `kumarsumit68439-code/nexusai:*` yang dipublikasikan dibuat untuk root domain. Anda masih dapat mengatur `NEXUSAI_BASE_PATH` saat runtime; wadah menambal bundel satu kali saat startup. Pasangkan dengan asal publik yang cocok:
 
 ```yaml
 services:
   nexusai:
-    image: cheaperinference/nexusai:latest
+    image: kumarsumit68439-code/nexusai:latest
     environment:
       NEXUSAI_BASE_PATH: /nexusai
       NEXT_PUBLIC_BASE_URL: https://myhostname.example.com/nexusai
@@ -416,7 +416,7 @@ NexusAI dapat diekspos dengan aman menggunakan penyediaan SSL otomatis Caddy. Pa
 ```yaml
 services:
   nexusai:
-    image: cheaperinference/nexusai:latest
+    image: kumarsumit68439-code/nexusai:latest
     container_name: nexusai
     restart: unless-stopped
     volumes:
@@ -463,10 +463,10 @@ Panel tunnel endpoint (Cloudflare, Tailscale, ngrok) dapat ditampilkan atau dise
 
 | Gambar                       | Menandai | Ukuran              | Keterangan                                                     |
 | ---------------------------- | -------- | ------------------- | -------------------------------------------------------------- |
-| `cheaperinference/nexusai` | `latest` | ~ 530 MB dikompresi | Paling tinggi** diterbitkan** SemVer stabil (bukan git `main`) |
-| `cheaperinference/nexusai` | `3.8.54` | ~ 530 MB dikompresi | Sematkan tag kelas ini untuk GitOps                            |
+| `kumarsumit68439-code/nexusai` | `latest` | ~ 530 MB dikompresi | Paling tinggi** diterbitkan** SemVer stabil (bukan git `main`) |
+| `kumarsumit68439-code/nexusai` | `3.8.54` | ~ 530 MB dikompresi | Sematkan tag kelas ini untuk GitOps                            |
 
-Gambar yang sama dipublikasikan ke tiga repositori, dengan intisari per-arsitektur yang sama: `cheaperinference/nexusai` (Docker Hub, organisasi Inferensi Lebih Murah, mulai versi 3.8.53 dan seterusnya), `ghcr.io/cheaper-inference/nexusai` dan warisan `diegosouzapw/nexusai`, yang menyimpan riwayat penarikannya dan masih menerima setiap rilis. Penerapan `diegosouzapw/nexusai` yang ada terus diperbarui; mengganti nama gambar adalah opsional. Saluran pra-rilis `:next` / `:next-web` di bawah ini dipublikasikan hanya untuk `diegosouzapw/nexusai` dan GHCR.
+Gambar yang sama dipublikasikan ke tiga repositori, dengan intisari per-arsitektur yang sama: `kumarsumit68439-code/nexusai` (Docker Hub, organisasi Inferensi Lebih Murah, mulai versi 3.8.53 dan seterusnya), `ghcr.io/cheaper-inference/nexusai` dan warisan `kumarsumit68439-code/nexusai`, yang menyimpan riwayat penarikannya dan masih menerima setiap rilis. Penerapan `kumarsumit68439-code/nexusai` yang ada terus diperbarui; mengganti nama gambar adalah opsional. Saluran pra-rilis `:next` / `:next-web` di bawah ini dipublikasikan hanya untuk `kumarsumit68439-code/nexusai` dan GHCR.
 
 Manifes multi-platform: `linux/amd64` + `linux/arm64` asli (Apple Silicon, AWS Graviton, Raspberry Pi). Docker memilih arsitektur yang cocok secara otomatis; lewati `--platform linux/amd64` jika Anda perlu memaksakan emulasi AMD64 pada host ARM.
 
@@ -501,8 +501,8 @@ Jika Anda menggunakan penyedia tersebut, tarik tag `-web` dari saluran tempat An
 Saluran `next` dibangun kembali setiap kali push ke cabang `release/v*` default saat ini dan diterbitkan untuk AMD64 dan ARM64. Cabang pemeliharaan yang lebih lama tidak dapat menimpanya. Saluran ini menyediakan gambar yang dapat ditarik untuk perbaikan yang telah digabungkan ke dalam cabang rilis aktif sebelum tag stabil berikutnya dipotong.
 
 ```bash
-docker pull diegosouzapw/nexusai:next
-docker pull diegosouzapw/nexusai:next-web
+docker pull kumarsumit68439-code/nexusai:next
+docker pull kumarsumit68439-code/nexusai:next-web
 ```
 
 Untuk Docker Compose, ganti tag gambar yang digunakan oleh profil yang dipilih, lalu tarik dan buat ulang layanan:
@@ -510,7 +510,7 @@ Untuk Docker Compose, ganti tag gambar yang digunakan oleh profil yang dipilih, 
 ```yaml
 services:
   nexusai:
-    image: diegosouzapw/nexusai:next
+    image: kumarsumit68439-code/nexusai:next
 ```
 
 ```bash
@@ -523,14 +523,14 @@ docker compose up -d
 `next` adalah saluran pra-rilis mengambang. Ini dapat berubah pada dorongan apa pun ke cabang rilis aktif dan memang demikian** tidak didukung untuk penggunaan produksi** . Sematkan intisari gambar saat mengevaluasi build tertentu:
 
 ```bash
-docker pull diegosouzapw/nexusai:next
-docker image inspect diegosouzapw/nexusai:next --format '{{index .RepoDigests 0}}'
+docker pull kumarsumit68439-code/nexusai:next
+docker image inspect kumarsumit68439-code/nexusai:next --format '{{index .RepoDigests 0}}'
 ```
 
 Sebelum pengujian, buat cadangan volume data NexusAI atau direktori data yang dipasang di bind. Untuk memutar kembali, pulihkan versi stabil yang digunakan sebelumnya atau cerna dan buat ulang penampung:
 
 ```bash
-docker pull cheaperinference/nexusai:<stable-version>
+docker pull kumarsumit68439-code/nexusai:<stable-version>
 docker compose up -d
 ```
 
@@ -667,7 +667,7 @@ spec:
 
 `preStop` sleep memungkinkan kube menjatuhkan titik akhir Layanan sebelum SIGTERM jadi** baru** lalu lintas berhenti mencapai proses kematian. `/v1/responses` SSE dalam penerbangan dikuras hingga `SHUTDOWN_TIMEOUT_MS` (default 30 detik) melalui sewa masuk kelas berat (#11015). Permintaan baru yang masih mencapai proses get `503` + `Retry-After: 5`. Buat ulang celah titik akhir kosong hingga penggantinya Siap tetap merupakan pemadaman keras — yang merupakan topologi SQLite, bukan kesalahan konfigurasi probe.
 
-Postgres eksternal / HA multi-penulis adalah** bukan** jalur stok yang terdokumentasi. Jika Anda memerlukan HA, simpan satu replika atau jalankan topologi yang telah diuji dan didokumentasikan oleh proyek secara terpisah. Pekerjaan Postgres/MySQL ada di [#8075](https://github.com/cheaper-inference/NexusAI/issues/8075). Hingga dikirimkan, satu-satunya cara yang didukung untuk berkembang biak** besar** kapasitas `/v1/responses` adalah N proses independen (bagian selanjutnya), bukan `replicas > 1` pada satu volume.
+Postgres eksternal / HA multi-penulis adalah** bukan** jalur stok yang terdokumentasi. Jika Anda memerlukan HA, simpan satu replika atau jalankan topologi yang telah diuji dan didokumentasikan oleh proyek secara terpisah. Pekerjaan Postgres/MySQL ada di [#8075](https://github.com/kumarsumit68439-code/nexus-ai/issues/8075). Hingga dikirimkan, satu-satunya cara yang didukung untuk berkembang biak** besar** kapasitas `/v1/responses` adalah N proses independen (bagian selanjutnya), bukan `replicas > 1` pada satu volume.
 
 ## Scale-out: N proses independen
 
@@ -677,11 +677,11 @@ Salinan satu akun Codex tidak boleh menggunakan token penyegaran sekali pakai se
 
 Contoh pasif membaca ulang koneksi ketika penyegaran diperlukan dan hanya mengadopsi token akses berbeda yang belum kedaluwarsa. Jika tidak, penyegaran dinonaktifkan tanpa kedaluwarsa atau menonaktifkan koneksi atau menghitung kegagalan pemutus penyegaran. Kegagalan otentikasi hulu yang sebenarnya masih menggunakan penghitungan kegagalan normal, cooldown eksponensial, dan kesalahan klien normal; penonaktifan akun tetap permanen. Sinkronkan token yang dirotasi pemilik sebelum token akses kedaluwarsa (proaktif refresh lead default adalah lima menit), atau impor ulang file autentikasi Codex. Impor pasif menyimpan token yang disediakan tanpa memvalidasinya di titik akhir token. Penyegaran dashboard/API manual mengembalikan `409 refresh_disabled`; login OAuth baru tidak berubah. Lihat [referensi lingkungan](../reference/ENVIRONMENT.md#passive-codex-token-refresh).
 
-Satu proses Node adalah** satu tumpukan V8** . Dua ~ 3 MiB / ~ 750k-token coding-agent `POST /v1/responses` (RTK + Caveman) yang tumpang tindih membatalkan tumpukan itu di ~ 12 Gi (`FATAL ERROR: Reached heap limit`) dan dapat OOM a 16 Gi cgroup. Lihat [#7849](https://github.com/cheaper-inference/NexusAI/issues/7849). Pengukuran tersebut adalah a** anggaran memori** peringatan, bukan produk hard-max dari dua `/v1/responses` panjang bersamaan. Penerimaan obrolan kelas berat dibatasi oleh anggaran byte penyerapan yang diturunkan secara otomatis (`NEXUSAI_CHAT_MAX_INFLIGHT_BYTES`, `src/shared/middleware/admissionBudget.ts`) yang berukuran dari batas atas V8/cgroup yang sama — menimpanya ke atas (atau menyetel batas jumlah permintaan `NEXUSAI_CHAT_MAX_HEAVY_IN_FLIGHT` lama) pada proses yang sudah berukuran besar sehingga membatalkan pembatalan. Obrolan kecil, `/healthz`, `/v1/models`, dan MCP adalah** bukan** di topi itu.
+Satu proses Node adalah** satu tumpukan V8** . Dua ~ 3 MiB / ~ 750k-token coding-agent `POST /v1/responses` (RTK + Caveman) yang tumpang tindih membatalkan tumpukan itu di ~ 12 Gi (`FATAL ERROR: Reached heap limit`) dan dapat OOM a 16 Gi cgroup. Lihat [#7849](https://github.com/kumarsumit68439-code/nexus-ai/issues/7849). Pengukuran tersebut adalah a** anggaran memori** peringatan, bukan produk hard-max dari dua `/v1/responses` panjang bersamaan. Penerimaan obrolan kelas berat dibatasi oleh anggaran byte penyerapan yang diturunkan secara otomatis (`NEXUSAI_CHAT_MAX_INFLIGHT_BYTES`, `src/shared/middleware/admissionBudget.ts`) yang berukuran dari batas atas V8/cgroup yang sama — menimpanya ke atas (atau menyetel batas jumlah permintaan `NEXUSAI_CHAT_MAX_HEAVY_IN_FLIGHT` lama) pada proses yang sudah berukuran besar sehingga membatalkan pembatalan. Obrolan kecil, `/healthz`, `/v1/models`, dan MCP adalah** bukan** di topi itu.
 
 ### Satu proses: lebih dari dua `/v1/responses` panjang
 
-A** sehat** proses (tumpukan di bawah `NEXUSAI_CHAT_ADMISSION_HEAP_SHED_RATIO`, default `0.75`)** mungkin** menjalankan lebih dari dua `POST /v1/responses` panjang secara bersamaan ketika anggaran byte dalam proses di seluruh proses (`NEXUSAI_CHAT_MAX_INFLIGHT_BYTES` / #10110) masih memiliki ruang. Badan pada atau di atas `NEXUSAI_CHAT_LARGE_BODY_BYTES` (default 256 KiB) mengambil sewa kelas berat yang sama dengan permintaan struktur-berat dan menggunakan pelarian [#10437](https://github.com/cheaper-inference/NexusAI/pull/10437) `tryAcquireHealthyHeadroom` (`NEXUSAI_CHAT_ADMISSION_HEALTHY_HEADROOM`). Puluhan klien SSE panjang secara bersamaan (operator sering kali membutuhkan 40–50) adalah a** anggaran memori** pertanyaan — ukuran heap + primary/headroom slot + `NEXUSAI_CHAT_MAX_INFLIGHT_BYTES` — bukan batas produk “maks 2” yang sulit. Tumpukan yang ditekan masih berisi `503` yang dapat dicoba ulang sehingga #7849 tidak kembali.
+A** sehat** proses (tumpukan di bawah `NEXUSAI_CHAT_ADMISSION_HEAP_SHED_RATIO`, default `0.75`)** mungkin** menjalankan lebih dari dua `POST /v1/responses` panjang secara bersamaan ketika anggaran byte dalam proses di seluruh proses (`NEXUSAI_CHAT_MAX_INFLIGHT_BYTES` / #10110) masih memiliki ruang. Badan pada atau di atas `NEXUSAI_CHAT_LARGE_BODY_BYTES` (default 256 KiB) mengambil sewa kelas berat yang sama dengan permintaan struktur-berat dan menggunakan pelarian [#10437](https://github.com/kumarsumit68439-code/nexus-ai/pull/10437) `tryAcquireHealthyHeadroom` (`NEXUSAI_CHAT_ADMISSION_HEALTHY_HEADROOM`). Puluhan klien SSE panjang secara bersamaan (operator sering kali membutuhkan 40–50) adalah a** anggaran memori** pertanyaan — ukuran heap + primary/headroom slot + `NEXUSAI_CHAT_MAX_INFLIGHT_BYTES` — bukan batas produk “maks 2” yang sulit. Tumpukan yang ditekan masih berisi `503` yang dapat dicoba ulang sehingga #7849 tidak kembali.
 
 Ke** perbanyak tumpukan** (ruang lama V8 independen)** Hari ini** :
 
@@ -702,7 +702,7 @@ Buat sketsa (dua tumpukan, dua volume — bukan `deploy.replicas: 2`):
 ```yaml
 services:
   nexusai-a:
-    image: diegosouzapw/nexusai:3.8.49
+    image: kumarsumit68439-code/nexusai:3.8.49
     environment:
       DATA_DIR: /app/data
       NEXUSAI_MEMORY_MB: "12288"
@@ -711,7 +711,7 @@ services:
     volumes: [nexusai-a-data:/app/data]
     ports: ["20128:20128"]
   nexusai-b:
-    image: diegosouzapw/nexusai:3.8.49
+    image: kumarsumit68439-code/nexusai:3.8.49
     environment:
       DATA_DIR: /app/data
       NEXUSAI_MEMORY_MB: "12288"
@@ -724,7 +724,7 @@ volumes:
   nexusai-b-data:
 ```
 
-Kepadatan dalam proses (kompresi dari isolat HTTP ) adalah [#11023](https://github.com/cheaper-inference/NexusAI/issues/11023). Satu klaster logis pada status tahan lama bersama adalah [#8075](https://github.com/cheaper-inference/NexusAI/issues/8075).
+Kepadatan dalam proses (kompresi dari isolat HTTP ) adalah [#11023](https://github.com/kumarsumit68439-code/nexus-ai/issues/11023). Satu klaster logis pada status tahan lama bersama adalah [#8075](https://github.com/kumarsumit68439-code/nexus-ai/issues/8075).
 
 ## kesalahan regional Gemini di dalam Docker
 
@@ -747,7 +747,7 @@ Ganti `nexusai` dengan layanan yang Anda jalankan (misalnya, `nexusai-web`). Per
 
 ### Alternatif tingkat host: IPv6 yang berfungsi dan kebijakan penyelesai
 
-Pelapor [#12762](https://github.com/cheaper-inference/NexusAI/issues/12762) memulihkan akses di lingkungannya dengan mengaktifkan container IPv6 dan mengubah pilihan alamat glibc. Perlakukan ini sebagai alternatif khusus lingkungan. Konfirmasikan aturan host IPv6, container egress/routing, dan firewall yang berfungsi sebelum menyesuaikan preferensi penyelesai. Alamat ULA pribadi dengan sendirinya tidak membentuk konektivitas IPv6 publik.
+Pelapor [#12762](https://github.com/kumarsumit68439-code/nexus-ai/issues/12762) memulihkan akses di lingkungannya dengan mengaktifkan container IPv6 dan mengubah pilihan alamat glibc. Perlakukan ini sebagai alternatif khusus lingkungan. Konfirmasikan aturan host IPv6, container egress/routing, dan firewall yang berfungsi sebelum menyesuaikan preferensi penyelesai. Alamat ULA pribadi dengan sendirinya tidak membentuk konektivitas IPv6 publik.
 
 Untuk layanan yang sudah terpasang ke jaringan default Compose, fragmen ini mengaktifkan IPv6 di jaringan tersebut; pertahankan sisa layanan, port, volume, dan konfigurasi Anda:
 

@@ -3,7 +3,7 @@
  * (`[Quick start](#install-connect-a-provider-then-route-through-one-endpoint)`), but GitHub
  * derives a heading's anchor from its text, and the mirror's heading is translated. Every
  * reference to a heading without an explicit `<a id>` lands nowhere (66 per locale on
- * release/v3.8.56). The mirror writer now pins the English anchor above the translated heading.
+ * release/v1.0.0). The mirror writer now pins the English anchor above the translated heading.
  *
  * The relative-path rebase from #20329 shipped as code, but the README mirrors on disk were
  * never rewritten (feature PRs may not carry docs/i18n), and run-translation only rebases what it

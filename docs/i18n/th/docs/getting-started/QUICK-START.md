@@ -21,15 +21,15 @@ npm install -g nexusai
 ### ตัวเลือก B: Docker
 
 ```bash
-docker run -d --name nexusai -p 20128:20128 cheaperinference/nexusai:latest
+docker run -d --name nexusai -p 20128:20128 kumarsumit68439-code/nexusai:latest
 ```
 
-`:latest` นั้นสูงที่สุด** ที่ตีพิมพ์** SemVer ที่มั่นคง มันทำ** ไม่** ติดตาม git `main` ปักหมุด `cheaperinference/nexusai:X.Y.Z` สำหรับ GitOps ดู [แท็กรูปภาพ / ช่องทางการเผยแพร่](../guides/DOCKER_GUIDE.md#release-channels)
+`:latest` นั้นสูงที่สุด** ที่ตีพิมพ์** SemVer ที่มั่นคง มันทำ** ไม่** ติดตาม git `main` ปักหมุด `kumarsumit68439-code/nexusai:X.Y.Z` สำหรับ GitOps ดู [แท็กรูปภาพ / ช่องทางการเผยแพร่](../guides/DOCKER_GUIDE.md#release-channels)
 
 ### ตัวเลือก C: จากแหล่งที่มา
 
 ```bash
-git clone https://github.com/cheaper-inference/NexusAI.git
+git clone https://github.com/kumarsumit68439-code/nexus-ai.git
 cd NexusAI
 npm install
 npm run dev
@@ -164,4 +164,4 @@ NexusAI จะข้ามผู้ให้บริการที่ล้ม
 
 - **[การแก้ไขปัญหา](../guides/TROUBLESHOOTING.md)** — ปัญหาทั่วไปและการแก้ไข
 - **[Discord](https://discord.gg/U47eFqAXCn)** การสนับสนุนชุมชน —
-- **[ปัญหา GitHub](https://github.com/cheaper-inference/NexusAI/issues)** — รายงานข้อบกพร่อง
+- **[ปัญหา GitHub](https://github.com/kumarsumit68439-code/nexus-ai/issues)** — รายงานข้อบกพร่อง

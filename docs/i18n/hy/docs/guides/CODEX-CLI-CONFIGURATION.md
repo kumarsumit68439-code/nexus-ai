@@ -479,7 +479,7 @@ codex debug models --bundled       # ցուցադրել ներկառուցված
 | Session-ը շարունակում է փոխել հաշիվները / հուշումների քեշի շարունակականությունը կորչում է հերթերի միջև | Աշխատաշրջանի հարակից TTL `0` է (անջատված)                                        | `sessionAffinityTtlMs`   |
 | Միացումն անհետանում է պատճառաբանության կեսին, առանց հաճախորդի ակնարկի                                  | Հոսքի անգործուն պահակ շունը կրակել է 10 րոպե հետո առանց հոսանքին հակառակ հատվածի | `STREAM_IDLE_TIMEOUT_MS` |
 
-[#7126](https://github.com/cheaper-inference/NexusAI/discussions/7126) [#5718](https://github.com/cheaper-inference/NexusAI/discussions/5718). Հետևում. [#7287](https://github.com/cheaper-inference/NexusAI/issues/7287).
+[#7126](https://github.com/kumarsumit68439-code/nexus-ai/discussions/7126) [#5718](https://github.com/kumarsumit68439-code/nexus-ai/discussions/5718). Հետևում. [#7287](https://github.com/kumarsumit68439-code/nexus-ai/issues/7287).
 
 ### 1. Նիստի հարաբերակցությունը — կապում է մեկ խոսակցություն մեկ հաշվում
 

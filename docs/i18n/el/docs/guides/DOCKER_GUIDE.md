@@ -39,7 +39,7 @@ docker run -d \
   --stop-timeout 40 \
   -p 20128:20128 \
   -v nexusai-data:/app/data \
-  cheaperinference/nexusai:latest
+  kumarsumit68439-code/nexusai:latest
 ```
 
 ## Με Αρχείο Περιβάλλοντος
@@ -55,7 +55,7 @@ docker run -d \
   --env-file .env \
   -p 20128:20128 \
   -v nexusai-data:/app/data \
-  cheaperinference/nexusai:latest
+  kumarsumit68439-code/nexusai:latest
 ```
 
 ## Docker Compose
@@ -322,7 +322,7 @@ docker build --target runner-base \
 
 ### Runtime RAM για πράκτορες κωδικοποίησης
 
-Η προεπιλογή 1 GiB Docker είναι ένας όροφος dashboard/light-chat, όχι ένα μέγεθος παραγωγής. Τα μεγάλα σώματα `POST /v1/responses` (εκατοντάδες μηνύματα, δεκάδες εργαλεία) διατηρούν πολλαπλά γραφήματα στη μνήμη κατά τη συμπίεση. Δύο επικαλυπτόμενα αιτήματα ~ 3 MiB / ~ 750k-token έχουν ματαιώσει το V8 σε** 12 GiB** old-space (`FATAL ERROR: Reached heap limit`) και επίσης χτύπησε ένα cgroup 16 GiB OOM. Δείτε [#7849](https://github.com/cheaper-inference/NexusAI/issues/7849).
+Η προεπιλογή 1 GiB Docker είναι ένας όροφος dashboard/light-chat, όχι ένα μέγεθος παραγωγής. Τα μεγάλα σώματα `POST /v1/responses` (εκατοντάδες μηνύματα, δεκάδες εργαλεία) διατηρούν πολλαπλά γραφήματα στη μνήμη κατά τη συμπίεση. Δύο επικαλυπτόμενα αιτήματα ~ 3 MiB / ~ 750k-token έχουν ματαιώσει το V8 σε** 12 GiB** old-space (`FATAL ERROR: Reached heap limit`) και επίσης χτύπησε ένα cgroup 16 GiB OOM. Δείτε [#7849](https://github.com/kumarsumit68439-code/nexus-ai/issues/7849).
 
 Μέγεθος** cgroup `--memory` πάνω από το σωρό** Τα εγγενή buffer —, SQLite και τα ενδιάμεσα συμπίεσης βρίσκονται έξω από το V8.
 
@@ -338,7 +338,7 @@ docker build --target runner-base \
 ```bash
 docker run -d --name nexusai --restart unless-stopped --stop-timeout 40 \
   -e NEXUSAI_MEMORY_MB=8192 --memory=10g \
-  -p 127.0.0.1:20128:20128 -v nexusai-data:/app/data cheaperinference/nexusai:latest
+  -p 127.0.0.1:20128:20128 -v nexusai-data:/app/data kumarsumit68439-code/nexusai:latest
 ```
 
 ## Κρίσιμες μεταβλητές περιβάλλοντος
@@ -384,12 +384,12 @@ docker compose --profile base up -d --build
 
 ### Προκατασκευασμένη εικόνα root + υποδιαδρομή χρόνου εκτέλεσης
 
-Οι δημοσιευμένες εικόνες `cheaperinference/nexusai:*` δημιουργούνται για τη ρίζα τομέα. Μπορείτε ακόμα να ρυθμίσετε `NEXUSAI_BASE_PATH` στο χρόνο εκτέλεσης. το δοχείο επιδιορθώνει το πακέτο μία φορά κατά την εκκίνηση. Συνδυάστε το με την αντίστοιχη δημόσια προέλευση:
+Οι δημοσιευμένες εικόνες `kumarsumit68439-code/nexusai:*` δημιουργούνται για τη ρίζα τομέα. Μπορείτε ακόμα να ρυθμίσετε `NEXUSAI_BASE_PATH` στο χρόνο εκτέλεσης. το δοχείο επιδιορθώνει το πακέτο μία φορά κατά την εκκίνηση. Συνδυάστε το με την αντίστοιχη δημόσια προέλευση:
 
 ```yaml
 services:
   nexusai:
-    image: cheaperinference/nexusai:latest
+    image: kumarsumit68439-code/nexusai:latest
     environment:
       NEXUSAI_BASE_PATH: /nexusai
       NEXT_PUBLIC_BASE_URL: https://myhostname.example.com/nexusai
@@ -416,7 +416,7 @@ NexusAI μπορεί να εκτεθεί με ασφάλεια χρησιμοπ�
 ```yaml
 services:
   nexusai:
-    image: cheaperinference/nexusai:latest
+    image: kumarsumit68439-code/nexusai:latest
     container_name: nexusai
     restart: unless-stopped
     volumes:
@@ -463,10 +463,10 @@ volumes:
 
 | Εικών                        | Ετικέτα  | Μέγεθος              | Περιγραφή                                                |
 | ---------------------------- | -------- | -------------------- | -------------------------------------------------------- |
-| `cheaperinference/nexusai` | `latest` | ~ 530 MB συμπιεσμένο | Υψιστος** δημοσιευμένο** σταθερό SemVer (όχι git `main`) |
-| `cheaperinference/nexusai` | `3.8.54` | ~ 530 MB συμπιεσμένο | Καρφιτσώστε αυτήν την κατηγορία ετικέτας για GitOps      |
+| `kumarsumit68439-code/nexusai` | `latest` | ~ 530 MB συμπιεσμένο | Υψιστος** δημοσιευμένο** σταθερό SemVer (όχι git `main`) |
+| `kumarsumit68439-code/nexusai` | `3.8.54` | ~ 530 MB συμπιεσμένο | Καρφιτσώστε αυτήν την κατηγορία ετικέτας για GitOps      |
 
-Οι ίδιες εικόνες δημοσιεύονται σε τρία αποθετήρια, με τις ίδιες αναλύσεις ανά αρχιτεκτονική: `cheaperinference/nexusai` (Docker Hub, ο οργανισμός Cheaper Inference, από 3.8.53 και μετά), `ghcr.io/cheaper-inference/nexusai` και το legacy `diegosouzapw/nexusai`, το οποίο διατηρεί το ιστορικό έλξης του και εξακολουθεί να λαμβάνει κάθε κυκλοφορία. Οι υπάρχουσες αναπτύξεις `diegosouzapw/nexusai` συνεχίζουν να ενημερώνονται. η εναλλαγή του ονόματος της εικόνας είναι προαιρετική. Το παρακάτω κανάλι προέκδοσης `:next` / `:next-web` δημοσιεύεται μόνο σε `diegosouzapw/nexusai` και GHCR.
+Οι ίδιες εικόνες δημοσιεύονται σε τρία αποθετήρια, με τις ίδιες αναλύσεις ανά αρχιτεκτονική: `kumarsumit68439-code/nexusai` (Docker Hub, ο οργανισμός Cheaper Inference, από 3.8.53 και μετά), `ghcr.io/cheaper-inference/nexusai` και το legacy `kumarsumit68439-code/nexusai`, το οποίο διατηρεί το ιστορικό έλξης του και εξακολουθεί να λαμβάνει κάθε κυκλοφορία. Οι υπάρχουσες αναπτύξεις `kumarsumit68439-code/nexusai` συνεχίζουν να ενημερώνονται. η εναλλαγή του ονόματος της εικόνας είναι προαιρετική. Το παρακάτω κανάλι προέκδοσης `:next` / `:next-web` δημοσιεύεται μόνο σε `kumarsumit68439-code/nexusai` και GHCR.
 
 Μανιφέστο πολλαπλών πλατφορμών: `linux/amd64` + `linux/arm64` native (Apple Silicon, AWS Graviton, Raspberry Pi). Docker επιλέγει αυτόματα την αντίστοιχη αρχιτεκτονική. περάστε `--platform linux/amd64` εάν χρειάζεται να εξαναγκάσετε την εξομοίωση AMD64 σε κεντρικούς υπολογιστές ARM.
 
@@ -501,8 +501,8 @@ NexusAI δημοσιεύει ξεχωριστά κανάλια Docker για σ�
 Το κανάλι `next` αναδημιουργείται σε κάθε ώθηση στον τρέχοντα προεπιλεγμένο κλάδο `release/v*` και δημοσιεύεται τόσο για AMD64 όσο και ARM64. Τα παλαιότερα υποκαταστήματα συντήρησης δεν μπορούν να το αντικαταστήσουν. Το κανάλι παρέχει μια τραβήσιμη εικόνα για διορθώσεις που έχουν συγχωνευθεί στον κλάδο ενεργής απελευθέρωσης πριν αποκοπεί η επόμενη σταθερή ετικέτα.
 
 ```bash
-docker pull diegosouzapw/nexusai:next
-docker pull diegosouzapw/nexusai:next-web
+docker pull kumarsumit68439-code/nexusai:next
+docker pull kumarsumit68439-code/nexusai:next-web
 ```
 
 Για το Docker Compose, παρακάμψτε την ετικέτα εικόνας που χρησιμοποιείται από το επιλεγμένο προφίλ και, στη συνέχεια, τραβήξτε και δημιουργήστε ξανά την υπηρεσία:
@@ -510,7 +510,7 @@ docker pull diegosouzapw/nexusai:next-web
 ```yaml
 services:
   nexusai:
-    image: diegosouzapw/nexusai:next
+    image: kumarsumit68439-code/nexusai:next
 ```
 
 ```bash
@@ -523,14 +523,14 @@ docker compose up -d
 `next` είναι ένα κυμαινόμενο κανάλι προέκδοσης. Μπορεί να αλλάξει σε οποιαδήποτε ώθηση στον κλάδο ενεργής απελευθέρωσης και είναι** δεν υποστηρίζεται για παραγωγική χρήση** . Καρφιτσώστε τη σύνοψη εικόνας κατά την αξιολόγηση μιας συγκεκριμένης κατασκευής:
 
 ```bash
-docker pull diegosouzapw/nexusai:next
-docker image inspect diegosouzapw/nexusai:next --format '{{index .RepoDigests 0}}'
+docker pull kumarsumit68439-code/nexusai:next
+docker image inspect kumarsumit68439-code/nexusai:next --format '{{index .RepoDigests 0}}'
 ```
 
 Πριν από τη δοκιμή, δημιουργήστε αντίγραφα ασφαλείας του τόμου δεδομένων NexusAI ή του καταλόγου δεδομένων που είναι προσαρτημένο σε bind. Για επαναφορά, επαναφέρετε τη σταθερή έκδοση που χρησιμοποιήσατε προηγουμένως ή χωνέψτε και δημιουργήστε ξανά το κοντέινερ:
 
 ```bash
-docker pull cheaperinference/nexusai:<stable-version>
+docker pull kumarsumit68439-code/nexusai:<stable-version>
 docker compose up -d
 ```
 
@@ -667,7 +667,7 @@ spec:
 
 Ο ύπνος `preStop` επιτρέπει στο Kube να ρίχνει τα τελικά σημεία της υπηρεσίας πριν από SIGTERM** νέος** η κυκλοφορία σταματά να χτυπά τη διαδικασία θανάτου. `/v1/responses` SSE κατά την πτήση αποστραγγίζεται έως `SHUTDOWN_TIMEOUT_MS` (προεπιλογή 30 δευτ.) μέσω βαρέων βαρών μισθώσεων εισδοχής (#11015). Τα νέα αιτήματα που εξακολουθούν να φθάνουν στη διαδικασία λαμβάνουν `503` + `Retry-After: 5`. Το κενό κενού τελικού σημείου Δημιουργία εκ νέου έως ότου η αντικατάσταση είναι έτοιμη παραμένει μια σκληρή διακοπή λειτουργίας — που είναι η τοπολογία SQLite και όχι μια εσφαλμένη διαμόρφωση ανιχνευτή.
 
-Το εξωτερικό Postgres / multi-writer HA είναι** δεν** μια τεκμηριωμένη διαδρομή αποθεμάτων. Εάν χρειάζεστε HA, κρατήστε ένα μόνο αντίγραφο ή εκτελέστε μια τοπολογία που το έργο έχει δοκιμάσει και τεκμηριώσει ξεχωριστά. Το έργο Postgres/MySQL ζει στο [#8075](https://github.com/cheaper-inference/NexusAI/issues/8075). Μέχρι να αποσταλεί, ο μόνος υποστηριζόμενος τρόπος πολλαπλασιασμού** μεγάλο** Η χωρητικότητα `/v1/responses` είναι N ανεξάρτητες διεργασίες (επόμενη ενότητα), όχι `replicas > 1` σε έναν τόμο.
+Το εξωτερικό Postgres / multi-writer HA είναι** δεν** μια τεκμηριωμένη διαδρομή αποθεμάτων. Εάν χρειάζεστε HA, κρατήστε ένα μόνο αντίγραφο ή εκτελέστε μια τοπολογία που το έργο έχει δοκιμάσει και τεκμηριώσει ξεχωριστά. Το έργο Postgres/MySQL ζει στο [#8075](https://github.com/kumarsumit68439-code/nexus-ai/issues/8075). Μέχρι να αποσταλεί, ο μόνος υποστηριζόμενος τρόπος πολλαπλασιασμού** μεγάλο** Η χωρητικότητα `/v1/responses` είναι N ανεξάρτητες διεργασίες (επόμενη ενότητα), όχι `replicas > 1` σε έναν τόμο.
 
 ## Scale-out: N ανεξάρτητες διαδικασίες
 
@@ -677,11 +677,11 @@ spec:
 
 Το παθητικό στιγμιότυπο ξαναδιαβάζει τη σύνδεση όταν χρειάζεται ανανέωση και υιοθετεί μόνο ένα διαφορετικό διακριτικό πρόσβασης που δεν έχει λήξει. Διαφορετικά, η ανανέωση απενεργοποιείται χωρίς να λήξει ή να απενεργοποιηθεί η σύνδεση ή να μετρηθεί η αποτυχία του διακόπτη ανανέωσης. Οι πραγματικές αποτυχίες ελέγχου ταυτότητας ανάντη εξακολουθούν να χρησιμοποιούν κανονική λογιστική αποτυχίας, εκθετική καθυστέρηση και το κανονικό σφάλμα πελάτη. Η απενεργοποίηση του λογαριασμού παραμένει μόνιμη. Συγχρονίστε τα περιστρεφόμενα διακριτικά του κατόχου προτού λήξουν τα διακριτικά πρόσβασης (το προεπιλεγμένο δυνητικό δικαίωμα προληπτικής ανανέωσης είναι πέντε λεπτά) ή εισαγάγετε ξανά το αρχείο εξουσιοδότησης Codex. Οι παθητικές εισαγωγές αποθηκεύουν τα παρεχόμενα διακριτικά χωρίς να τα επικυρώνουν στο τελικό σημείο του διακριτικού. Η μη αυτόματη ανανέωση dashboard/API επιστρέφει `409 refresh_disabled`; Οι νέες συνδέσεις OAuth παραμένουν αμετάβλητες. Δείτε [την αναφορά περιβάλλοντος](../reference/ENVIRONMENT.md#passive-codex-token-refresh).
 
-Η διαδικασία ενός κόμβου είναι** ένας σωρός V8** . Δύο αλληλοκαλυπτόμενα ~ 3 MiB / ~ 750k-token κωδικοποιητικός παράγοντας `POST /v1/responses` (RTK + Caveman) ματαιώνουν αυτόν τον σωρό σε ~ 12 Gi (`FATAL ERROR: Reached heap limit`) και μπορούν OOM μια cgroup 16 Gi. Δείτε [#7849](https://github.com/cheaper-inference/NexusAI/issues/7849). Αυτή η μέτρηση είναι α** μνήμη-προϋπολογισμός** προειδοποίηση, δεν είναι προϊόν hard-max δύο ταυτόχρονων long `/v1/responses`. Η βαριά αποδοχή συνομιλίας περιορίζεται από έναν προϋπολογισμό byte απορρόφησης που προέρχεται αυτόματα (`NEXUSAI_CHAT_MAX_INFLIGHT_BYTES`, `src/shared/middleware/admissionBudget.ts`) με μέγεθος από το ίδιο ανώτατο όριο V8/cgroup — παρακάμπτοντάς τον προς τα πάνω (ή ορίζοντας το όριο πλήθους αιτημάτων `NEXUSAI_CHAT_MAX_HEAVY_IN_FLIGHT` παλαιού τύπου) σε μια διαδικασία ήδη μεγέθους επαναφέρει τη ματαίωση. Μικρές συνομιλίες, `/healthz`, `/v1/models` και MCP είναι** δεν** σε αυτό το καπάκι.
+Η διαδικασία ενός κόμβου είναι** ένας σωρός V8** . Δύο αλληλοκαλυπτόμενα ~ 3 MiB / ~ 750k-token κωδικοποιητικός παράγοντας `POST /v1/responses` (RTK + Caveman) ματαιώνουν αυτόν τον σωρό σε ~ 12 Gi (`FATAL ERROR: Reached heap limit`) και μπορούν OOM μια cgroup 16 Gi. Δείτε [#7849](https://github.com/kumarsumit68439-code/nexus-ai/issues/7849). Αυτή η μέτρηση είναι α** μνήμη-προϋπολογισμός** προειδοποίηση, δεν είναι προϊόν hard-max δύο ταυτόχρονων long `/v1/responses`. Η βαριά αποδοχή συνομιλίας περιορίζεται από έναν προϋπολογισμό byte απορρόφησης που προέρχεται αυτόματα (`NEXUSAI_CHAT_MAX_INFLIGHT_BYTES`, `src/shared/middleware/admissionBudget.ts`) με μέγεθος από το ίδιο ανώτατο όριο V8/cgroup — παρακάμπτοντάς τον προς τα πάνω (ή ορίζοντας το όριο πλήθους αιτημάτων `NEXUSAI_CHAT_MAX_HEAVY_IN_FLIGHT` παλαιού τύπου) σε μια διαδικασία ήδη μεγέθους επαναφέρει τη ματαίωση. Μικρές συνομιλίες, `/healthz`, `/v1/models` και MCP είναι** δεν** σε αυτό το καπάκι.
 
 ### Μία διαδικασία: περισσότερα από δύο μεγάλα `/v1/responses`
 
-ΕΝΑ** υγιής** διεργασία (σωρός κάτω από `NEXUSAI_CHAT_ADMISSION_HEAP_SHED_RATIO`, προεπιλογή `0.75`)** Μάιος** εκτελέστε περισσότερα από δύο ταυτόχρονα μεγάλα `POST /v1/responses` όταν ο προϋπολογισμός byte κατά τη διάρκεια της πτήσης (`NEXUSAI_CHAT_MAX_INFLIGHT_BYTES` / #10110) έχει ακόμα χώρο. Τα σώματα στο ή πάνω από `NEXUSAI_CHAT_LARGE_BODY_BYTES` (προεπιλογή 256 KiB) λαμβάνουν την ίδια βαριά μίσθωση με αιτήματα βαριάς δομής και χρησιμοποιούν το ίδιο [#10437](https://github.com/cheaper-inference/NexusAI/pull/10437) `tryAcquireHealthyHeadroom` escape (`NEXUSAI_CHAT_ADMISSION_HEALTHY_HEADROOM`). Δεκάδες ταυτόχρονοι πελάτες μακράς διάρκειας SSE (οι χειριστές χρειάζονται συχνά 40–50) είναι α** μνήμη-προϋπολογισμός** ερώτηση — μέγεθος σωρού + primary/headroom υποδοχές + `NEXUSAI_CHAT_MAX_INFLIGHT_BYTES` — δεν είναι ένα σκληρό όριο προϊόντος "max 2". Ένας σωρός υπό πίεση εξακολουθεί να χύνεται με επαναδοκιμήσιμο `503` ώστε #7849 να μην επιστρέφει.
+ΕΝΑ** υγιής** διεργασία (σωρός κάτω από `NEXUSAI_CHAT_ADMISSION_HEAP_SHED_RATIO`, προεπιλογή `0.75`)** Μάιος** εκτελέστε περισσότερα από δύο ταυτόχρονα μεγάλα `POST /v1/responses` όταν ο προϋπολογισμός byte κατά τη διάρκεια της πτήσης (`NEXUSAI_CHAT_MAX_INFLIGHT_BYTES` / #10110) έχει ακόμα χώρο. Τα σώματα στο ή πάνω από `NEXUSAI_CHAT_LARGE_BODY_BYTES` (προεπιλογή 256 KiB) λαμβάνουν την ίδια βαριά μίσθωση με αιτήματα βαριάς δομής και χρησιμοποιούν το ίδιο [#10437](https://github.com/kumarsumit68439-code/nexus-ai/pull/10437) `tryAcquireHealthyHeadroom` escape (`NEXUSAI_CHAT_ADMISSION_HEALTHY_HEADROOM`). Δεκάδες ταυτόχρονοι πελάτες μακράς διάρκειας SSE (οι χειριστές χρειάζονται συχνά 40–50) είναι α** μνήμη-προϋπολογισμός** ερώτηση — μέγεθος σωρού + primary/headroom υποδοχές + `NEXUSAI_CHAT_MAX_INFLIGHT_BYTES` — δεν είναι ένα σκληρό όριο προϊόντος "max 2". Ένας σωρός υπό πίεση εξακολουθεί να χύνεται με επαναδοκιμήσιμο `503` ώστε #7849 να μην επιστρέφει.
 
 Να** πολλαπλασιάζω τους σωρούς** (ανεξάρτητοι V8 παλιοί χώροι)** σήμερα** :
 
@@ -702,7 +702,7 @@ spec:
 ```yaml
 services:
   nexusai-a:
-    image: diegosouzapw/nexusai:3.8.49
+    image: kumarsumit68439-code/nexusai:3.8.49
     environment:
       DATA_DIR: /app/data
       NEXUSAI_MEMORY_MB: "12288"
@@ -711,7 +711,7 @@ services:
     volumes: [nexusai-a-data:/app/data]
     ports: ["20128:20128"]
   nexusai-b:
-    image: diegosouzapw/nexusai:3.8.49
+    image: kumarsumit68439-code/nexusai:3.8.49
     environment:
       DATA_DIR: /app/data
       NEXUSAI_MEMORY_MB: "12288"
@@ -724,7 +724,7 @@ volumes:
   nexusai-b-data:
 ```
 
-Η πυκνότητα κατά τη διαδικασία (συμπίεση από την απομόνωση HTTP ) είναι [#11023](https://github.com/cheaper-inference/NexusAI/issues/11023). Ένα λογικό σύμπλεγμα σε κοινή ανθεκτική κατάσταση είναι [#8075](https://github.com/cheaper-inference/NexusAI/issues/8075).
+Η πυκνότητα κατά τη διαδικασία (συμπίεση από την απομόνωση HTTP ) είναι [#11023](https://github.com/kumarsumit68439-code/nexus-ai/issues/11023). Ένα λογικό σύμπλεγμα σε κοινή ανθεκτική κατάσταση είναι [#8075](https://github.com/kumarsumit68439-code/nexus-ai/issues/8075).
 
 ## Gemini περιφερειακά σφάλματα μέσα στο Docker
 
@@ -747,7 +747,7 @@ docker compose exec nexusai node -e 'require("node:dns").lookup("generativelangu
 
 ### Εναλλακτική λύση σε επίπεδο κεντρικού υπολογιστή: πολιτική λειτουργίας IPv6 και επίλυσης
 
-Ο αναφέρων του [#12762](https://github.com/cheaper-inference/NexusAI/issues/12762) αποκατέστησε την πρόσβαση στο περιβάλλον του ενεργοποιώντας το κοντέινερ IPv6 και αλλάζοντας την επιλογή διεύθυνσης glibc. Αντιμετωπίστε το ως μια συγκεκριμένη εναλλακτική για το περιβάλλον. Επιβεβαιώστε τους κανόνες λειτουργίας IPv6 κεντρικού υπολογιστή, egress/routing κοντέινερ και τείχους προστασίας πριν προσαρμόσετε τις προτιμήσεις του προγράμματος επίλυσης. Μια ιδιωτική διεύθυνση ULA από μόνη της δεν καθιερώνει δημόσια συνδεσιμότητα IPv6.
+Ο αναφέρων του [#12762](https://github.com/kumarsumit68439-code/nexus-ai/issues/12762) αποκατέστησε την πρόσβαση στο περιβάλλον του ενεργοποιώντας το κοντέινερ IPv6 και αλλάζοντας την επιλογή διεύθυνσης glibc. Αντιμετωπίστε το ως μια συγκεκριμένη εναλλακτική για το περιβάλλον. Επιβεβαιώστε τους κανόνες λειτουργίας IPv6 κεντρικού υπολογιστή, egress/routing κοντέινερ και τείχους προστασίας πριν προσαρμόσετε τις προτιμήσεις του προγράμματος επίλυσης. Μια ιδιωτική διεύθυνση ULA από μόνη της δεν καθιερώνει δημόσια συνδεσιμότητα IPv6.
 
 Για υπηρεσίες που είναι ήδη συνδεδεμένες στο προεπιλεγμένο δίκτυο του Compose, αυτό το τμήμα ενεργοποιεί IPv6 σε αυτό το δίκτυο. διατηρήστε την υπόλοιπη υπηρεσία, τις θύρες, τους τόμους και τη διαμόρφωσή σας:
 

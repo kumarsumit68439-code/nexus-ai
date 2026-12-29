@@ -120,15 +120,15 @@
       "configSource": "<custom-config>",
       "provider": "chatplayground"
     },
-    "cheaperinference": {
+    "kumarsumit68439-code": {
       "className": "CheaperInferenceExecutor",
-      "configSource": "cheaperinference",
-      "provider": "cheaperinference"
+      "configSource": "kumarsumit68439-code",
+      "provider": "kumarsumit68439-code"
     },
     "cinf": {
       "className": "CheaperInferenceExecutor",
-      "configSource": "cheaperinference",
-      "provider": "cheaperinference"
+      "configSource": "kumarsumit68439-code",
+      "provider": "kumarsumit68439-code"
     },
     "claude-web": {
       "className": "ClaudeWebExecutor",

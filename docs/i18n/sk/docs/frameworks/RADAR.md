@@ -294,7 +294,7 @@ Promá vyžadujú `live` v hlavičke a vrátia `wrong_tier` pre akúkoľvek inú
 
 `GET /health` informačného kanála hlási `starGate` so `mode` (`off` alebo `enforce`) a `enforceAfter` (časová pečiatka alebo `null`). Prístup sa zmení iba vtedy, keď server informačných kanálov nastaví `mode` na `enforce` a dosiahne sa akákoľvek časová značka `enforceAfter`. Keď je `enforceAfter` nastavený na `null`, presadzovanie sa začne okamžite.
 
-Po spustení presadzovania vyžadujú aktualizácie živého katalógu, propagačné akcie, ponuky a Intel hviezdičku na [úložisku NexusAI GitHub](https://github.com/cheaper-inference/NexusAI). Verejné stránky, súčty a metodika katalógu, odporúčania a stav krmiva sú otvorené bez hviezdičky. K dispozícii je aj katalóg verzií. Smerovanie, `/v1/models` a `auto` používajú katalóg vydania.
+Po spustení presadzovania vyžadujú aktualizácie živého katalógu, propagačné akcie, ponuky a Intel hviezdičku na [úložisku NexusAI GitHub](https://github.com/kumarsumit68439-code/nexus-ai). Verejné stránky, súčty a metodika katalógu, odporúčania a stav krmiva sú otvorené bez hviezdičky. K dispozícii je aj katalóg verzií. Smerovanie, `/v1/models` a `auto` používajú katalóg vydania.
 
 ### Autorizovať a overovať
 
@@ -478,7 +478,7 @@ Všetky koncové body Radaru vyžadujú autentifikáciu cez `isAuthenticated()` 
 
 ### Ako poslať propagačného potenciálneho zákazníka
 
-Ak nám chcete povedať o ponuke poskytovateľa, použite [formulár pre záujemcov o propagáciu radaru na GitHub](https://github.com/cheaper-inference/NexusAI/issues/new?template=promotion_lead.yml). Zadajte názov poskytovateľa, odkaz na ponuku na jeho vlastnej stránke a obsah ponuky. Ak poskytovateľ nemá žiadnu stránku s ponukou, uveďte odkaz na jeho domovskú stránku a v detailoch vysvetlite, kde ste ponuku videli.
+Ak nám chcete povedať o ponuke poskytovateľa, použite [formulár pre záujemcov o propagáciu radaru na GitHub](https://github.com/kumarsumit68439-code/nexus-ai/issues/new?template=promotion_lead.yml). Zadajte názov poskytovateľa, odkaz na ponuku na jeho vlastnej stránke a obsah ponuky. Ak poskytovateľ nemá žiadnu stránku s ponukou, uveďte odkaz na jeho domovskú stránku a v detailoch vysvetlite, kde ste ponuku videli.
 
 Pridajte dátum ukončenia, ak ho poznáte, kde ste ponuku videli, a samostatný odkaz na zdroj, ak ho máte. Vyplňte obe potvrdenia. Začiarkavacie políčko odmeny je voliteľné. Polia s odkazom na sprostredkovanie a s podmienkami programu sprostredkovania sú voliteľné aj verejné.
 

@@ -280,7 +280,7 @@ Il-promozzjonijiet jeħtieġu `live` fil-header u jirritorna `wrong_tier` għal 
 
 Iż `GET /health` tal-għalf jirrapporta `starGate` bi `mode` (`off` jew `enforce`) u `enforceAfter` (timestamp jew `null`). L-aċċess jinbidel biss meta s-server tal-għalf jissettja `mode` għal `enforce` u jkun intlaħaq kwalunkwe timestamp `enforceAfter`. `enforceAfter` issettjat għal `null`, l-infurzar jibda immedjatament.
 
-Ladarba jibda l-infurzar, l-aġġornamenti diretti tal-katalgu, il-promozzjonijiet, l-offerti, u l-Intel jeħtieġu stilla fuq ir- [repożitorju NexusAI GitHub](https://github.com/cheaper-inference/NexusAI). Il-paġni pubbliċi, it-totali tal-katalgu u l-metodoloġija, ir-referenzi, u s-saħħa tal-għalf huma miftuħa mingħajr stilla. Il-katalgu tar-rilaxx jibqa' disponibbli wkoll. Routing, `/v1/models`, u `auto` jużaw il-katalgu tar-rilaxx.
+Ladarba jibda l-infurzar, l-aġġornamenti diretti tal-katalgu, il-promozzjonijiet, l-offerti, u l-Intel jeħtieġu stilla fuq ir- [repożitorju NexusAI GitHub](https://github.com/kumarsumit68439-code/nexus-ai). Il-paġni pubbliċi, it-totali tal-katalgu u l-metodoloġija, ir-referenzi, u s-saħħa tal-għalf huma miftuħa mingħajr stilla. Il-katalgu tar-rilaxx jibqa' disponibbli wkoll. Routing, `/v1/models`, u `auto` jużaw il-katalgu tar-rilaxx.
 
 ### Awtorizza u tivverifika
 
@@ -414,7 +414,7 @@ L-endpoints kollha tar-Radar jeħtieġu awtentikazzjoni permezz ta `isAuthentica
 
 ### Kif tibgħat ċomb ta' promozzjoni
 
-Uża l- [formola taċ-ċomb tal-promozzjoni tar-Radar fuq GitHub](https://github.com/cheaper-inference/NexusAI/issues/new?template=promotion_lead.yml) biex tgħidilna dwar offerta tal-fornitur. Daħħal l-isem tal-fornitur, il-link tal-offerta fuq is-sit tiegħu stess, u x'tinkludi l-offerta. Jekk il-fornitur m'għandu l-ebda paġna tal-offerta, link għall-homepage tiegħu u spjega fejn rajt l-offerta fid-dettalji.
+Uża l- [formola taċ-ċomb tal-promozzjoni tar-Radar fuq GitHub](https://github.com/kumarsumit68439-code/nexus-ai/issues/new?template=promotion_lead.yml) biex tgħidilna dwar offerta tal-fornitur. Daħħal l-isem tal-fornitur, il-link tal-offerta fuq is-sit tiegħu stess, u x'tinkludi l-offerta. Jekk il-fornitur m'għandu l-ebda paġna tal-offerta, link għall-homepage tiegħu u spjega fejn rajt l-offerta fid-dettalji.
 
 Żid id-data tat-tmiem jekk tafha, fejn rajt l-offerta, u link tas-sors separat jekk għandek waħda. Imla ż-żewġ konfermi. Il-kaxxa ta' kontroll tal-premju hija fakultattiva. L-oqsma tal-link tar-riferiment u tat-termini tal-programm ta' riferiment huma kemm fakultattivi kif ukoll pubbliċi.
 

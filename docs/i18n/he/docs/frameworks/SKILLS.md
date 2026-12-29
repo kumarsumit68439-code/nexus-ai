@@ -133,7 +133,7 @@ enum SkillStatus {
 - **סמן כבוי (ברירת מחדל).** NexusAI מפעיל את המיומנות ומוסיף את התוצאה לתגובה, כמתואר ב- [Tool Call Interception](#tool-call-interception), אבל הוא לא קורא למודל שוב, כך שהמודל לעולם לא רואה את התוצאה. ב-Chat Completions התגובה עדיין מסתיימת בקריאה לכלי של המודל (`finish_reason: "tool_calls"`) והיא נושאת את הפלט ב- `tool_results`. כדי להמשיך, הלקוח צריך לשלוח את התוצאה בחזרה בעצמו.
 - **דגל דולק.** עבור השלמות צ'אט (`/v1/chat/completions`) ו- Anthropic Messages (`/v1/messages`), NexusAI שולח את תוצאות המיומנות בחזרה למודל ומחזיר את התשובה הבאה של המודל (`src/lib/skills/serverOwnedToolLoop.ts`). הוא מבצע לכל היותר 3 שיחות המשך (`MAX_FOLLOW_UPS`) בתוך תקציב של 120 שניות (`LOOP_BUDGET_MS`). הלולאה נעצרת מוקדם, והתגובה נושאת את תוצאות המיומנות שנאספו עד כה, כאשר המודל קורא גם לכלי שהלקוח הצהיר עליו, כאשר פלט הכלי מגיע למגבלת הגודל שלו, או כאשר ספירת המעקב או תקציב הזמן נגמרים.
 
-הלולאה פועלת רק עבור שני APIs האלה. זה אף פעם לא פועל עבור בקשות סטרימינג או עבור התגובות API (`/v1/responses`), מה שהדגל אומר (`open-sse/handlers/chatCore/serverOwnedToolLoopGate.ts`). הפעלתו בבקשות סטרימינג מתבצעת במעקב ב- [#22478](https://github.com/cheaper-inference/NexusAI/issues/22478).
+הלולאה פועלת רק עבור שני APIs האלה. זה אף פעם לא פועל עבור בקשות סטרימינג או עבור התגובות API (`/v1/responses`), מה שהדגל אומר (`open-sse/handlers/chatCore/serverOwnedToolLoopGate.ts`). הפעלתו בבקשות סטרימינג מתבצעת במעקב ב- [#22478](https://github.com/kumarsumit68439-code/nexus-ai/issues/22478).
 
 ---
 

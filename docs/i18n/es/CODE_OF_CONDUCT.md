@@ -46,8 +46,8 @@ en línea o presencial.
 ## Aplicación
 
 Los casos de comportamiento abusivo, acosador o de otro modo inaceptable se pueden informar a los líderes comunitarios responsables de hacer cumplir la ley abriendo un asesor de seguridad privado en
-<https://github.com/cheaper-inference/NexusAI/security/advisories/new>
-o enviando un correo electrónico al responsable de mantenimiento a diegosouza.pw@outlook.com. Para incidentes sensibles a la seguridad, consulte [`SECURITY.md`](SECURITY.md). Todas las quejas serán revisadas e investigadas de manera rápida y justa.
+<https://github.com/kumarsumit68439-code/nexus-ai/security/advisories/new>
+o enviando un correo electrónico al responsable de mantenimiento a sumitjilowa34@gmail.com. Para incidentes sensibles a la seguridad, consulte [`SECURITY.md`](SECURITY.md). Todas las quejas serán revisadas e investigadas de manera rápida y justa.
 
 Todos los líderes comunitarios están obligados a respetar la privacidad y seguridad de quien reporta cualquier incidente.
 

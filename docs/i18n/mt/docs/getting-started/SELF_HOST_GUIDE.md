@@ -10,7 +10,7 @@
 
 ```bash
 mkdir nexusai && cd nexusai
-BASE=https://raw.githubusercontent.com/cheaper-inference/NexusAI/v3.8.56
+BASE=https://raw.githubusercontent.com/kumarsumit68439-code/nexus-ai/v1.0.0
 curl -fsSLO "$BASE/docker-compose.selfhost.yml"
 curl -fsSLO "$BASE/.env.selfhost.example"
 cp .env.selfhost.example .env      # then edit the 2 lines marked "EDIT ME"
@@ -51,7 +51,7 @@ Niżżel iż-żewġ fajls awto-ospitanti f'direttorju vojt, imqabbad mat-tikkett
 
 ```bash
 mkdir nexusai && cd nexusai
-BASE=https://raw.githubusercontent.com/cheaper-inference/NexusAI/v3.8.56
+BASE=https://raw.githubusercontent.com/kumarsumit68439-code/nexus-ai/v1.0.0
 curl -fsSLO "$BASE/docker-compose.selfhost.yml"
 curl -fsSLO "$BASE/.env.selfhost.example"
 cp .env.selfhost.example .env
@@ -84,7 +84,7 @@ Il-varjabbli l-oħra (`DASHBOARD_PORT`, `API_PORT`, `LIVE_WS_PORT`, `NEXUSAI_MEM
 docker compose -f docker-compose.selfhost.yml up -d
 ```
 
-Jiġbed `cheaperinference/nexusai:latest` (multi-arch AMD64 + ARM64, ~ 530 MB kompressat) u `redis:8.8.5-alpine`, jibda t-tnejn, u jistenna li Redis ikun b'saħħtu qabel l-app boots.
+Jiġbed `kumarsumit68439-code/nexusai:latest` (multi-arch AMD64 + ARM64, ~ 530 MB kompressat) u `redis:8.8.5-alpine`, jibda t-tnejn, u jistenna li Redis ikun b'saħħtu qabel l-app boots.
 
 ### Pass 3 — Ivverifika (30 s)
 
@@ -134,7 +134,7 @@ Għall-għażla tal `model: "auto"` fornitur, ara l-Gwida — [il-Livelli Ħiele
 
 ## Id-daqs tal-kontenitur
 
-The image pins `NEXUSAI_MEMORY_MB=1024`. Dan huwa biżżejjed għad-dashboard u ċ-chat ħafif.** Aġenti ta' kodifikazzjoni** (`POST /v1/responses` minn Claude Code, Codex, Grok, …) iżomm graffs ta’ kuntesti kbar multipli waqt il-kompressjoni u tista’ tħassar V8 ~ 12 GiB spazju qadim taħt żewġ kuntesti twal li jikkoinċidu ( [#7849](https://github.com/cheaper-inference/NexusAI/issues/7849) ).
+The image pins `NEXUSAI_MEMORY_MB=1024`. Dan huwa biżżejjed għad-dashboard u ċ-chat ħafif.** Aġenti ta' kodifikazzjoni** (`POST /v1/responses` minn Claude Code, Codex, Grok, …) iżomm graffs ta’ kuntesti kbar multipli waqt il-kompressjoni u tista’ tħassar V8 ~ 12 GiB spazju qadim taħt żewġ kuntesti twal li jikkoinċidu ( [#7849](https://github.com/kumarsumit68439-code/nexus-ai/issues/7849) ).
 
 `.env.selfhost.example` defaults biex `NEXUSAI_MEMORY_MB=2048` — art sigura għal utent wieħed li jmexxi l-aġenti tal-kodifikazzjoni. Għollih jekk tgħolli ħafna mudelli b'mod parallel (fusion combos) jew tolqot `FATAL ERROR: Reached heap limit`:
 
@@ -160,7 +160,7 @@ Dan iħaddem is-server Next.js standalone direttament fuq il-host tiegħek, fuq 
 Mis-sors (żvilupp biss — mhux mogħdija tal-iskjerament):
 
 ```bash
-git clone https://github.com/cheaper-inference/NexusAI.git
+git clone https://github.com/kumarsumit68439-code/nexus-ai.git
 cd NexusAI
 npm install
 npm run build && npm start

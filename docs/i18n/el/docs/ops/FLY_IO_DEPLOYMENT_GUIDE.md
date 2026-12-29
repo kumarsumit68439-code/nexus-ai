@@ -89,7 +89,7 @@ flyctl version
 ### 4.1 Κλωνοποιήστε τον Κώδικα και εισαγάγετε τον Κατάλογο
 
 ```powershell
-git clone https://github.com/cheaper-inference/NexusAI.git
+git clone https://github.com/kumarsumit68439-code/nexus-ai.git
 cd NexusAI
 ```
 
@@ -293,7 +293,7 @@ flyctl secrets set KEY=value -a nexusai
 
 ### 9.1 Παρακολούθηση ενημερώσεων αποθετηρίου ανοδικής ροής ενώ διατηρείτε `fly.toml` του πιρουνιού σας
 
-Εάν το τρέχον αποθετήριο είναι διχάλα και θέλετε να συγχρονίσετε ενημερώσεις από το upstream `https://github.com/cheaper-inference/NexusAI`, ακολουθήστε τη ροή εργασίας παρακάτω.
+Εάν το τρέχον αποθετήριο είναι διχάλα και θέλετε να συγχρονίσετε ενημερώσεις από το upstream `https://github.com/kumarsumit68439-code/nexus-ai`, ακολουθήστε τη ροή εργασίας παρακάτω.
 
 Αρχικά, επαληθεύστε τα τηλεχειριστήρια σας:
 
@@ -309,7 +309,7 @@ git remote -v
 Εάν `upstream` δεν έχει ρυθμιστεί, προσθέστε το:
 
 ```powershell
-git remote add upstream https://github.com/cheaper-inference/NexusAI.git
+git remote add upstream https://github.com/kumarsumit68439-code/nexus-ai.git
 ```
 
 Πριν συγχρονίσετε με το upstream, ανακτήστε τις πιο πρόσφατες δεσμεύσεις και ετικέτες:

@@ -4,7 +4,7 @@
 
 ---
 
-> **Stare:** Acceptat ·** Context:** [#5670](https://github.com/cheaper-inference/NexusAI/issues/5670), [#5603](https://github.com/cheaper-inference/NexusAI/issues/5603) ·** Contracta:** `domain/routing/routerBackends.ts` (codul — de registru tastat aterizează cu [#5868](https://github.com/cheaper-inference/NexusAI/pull/5868) )
+> **Stare:** Acceptat ·** Context:** [#5670](https://github.com/kumarsumit68439-code/nexus-ai/issues/5670), [#5603](https://github.com/kumarsumit68439-code/nexus-ai/issues/5603) ·** Contracta:** `domain/routing/routerBackends.ts` (codul — de registru tastat aterizează cu [#5868](https://github.com/kumarsumit68439-code/nexus-ai/pull/5868) )
 
 Acest ADR stabilește modul în care motoarele `ts` (native), `bifrost`, `cliproxy`, `9router` și compatibile cu VibeProxy se relaționează între ele, astfel încât colaboratorii nu mai confundă două lucruri distincte din punct de vedere arhitectural. Documentează registrul tipizat introdus de munca router-backend-registry ca sursă unică de adevăr pentru acel model.
 
@@ -32,7 +32,7 @@ era exclusiv `external`.
 
 ## Registrul — sursă unică de adevăr
 
-Contractul `domain/routing/routerBackends.ts` (codul ajunge cu [#5868](https://github.com/cheaper-inference/NexusAI/pull/5868) ) declară fiecare motor o dată, cu ciclul său de viață, capabilități, identitatea serviciului, portul implicit, configurația de sănătate și suportul de telemetrie. Consumatorii caută motoarele prin `getRouterBackend(id)`, `listRouterBackends()`, și `listRouterBackendsByCapability(cap)` în loc să acopere fiecare sidecar.
+Contractul `domain/routing/routerBackends.ts` (codul ajunge cu [#5868](https://github.com/kumarsumit68439-code/nexus-ai/pull/5868) ) declară fiecare motor o dată, cu ciclul său de viață, capabilități, identitatea serviciului, portul implicit, configurația de sănătate și suportul de telemetrie. Consumatorii caută motoarele prin `getRouterBackend(id)`, `listRouterBackends()`, și `listRouterBackendsByCapability(cap)` în loc să acopere fiecare sidecar.
 
 | Backend     | Ciclu de viață | Serviciu (axa A) | Backend releu (axa B) | Sănătate      | Port implicit |
 | ----------- | -------------- | ---------------- | --------------------- | ------------- | ------------- |
@@ -42,7 +42,7 @@ Contractul `domain/routing/routerBackends.ts` (codul ajunge cu [#5868](https://g
 | `9router`   | `supervised`   | `9router`        | — (furnizor)          | `/api/health` | 20130         |
 | `vibeproxy` | `external`     | —                | — (adaptor furnizor)  | `/v1/models`  | —             |
 
-¹ Promovarea Bifrost la un serviciu încorporat `supervised` (installable/startable de la `/api/services/bifrost/`) este urmărită în [#5817](https://github.com/cheaper-inference/NexusAI/pull/5817) ; până când se îmbină, Bifrost este `external` -only (accesibil numai prin `BIFROST_BASE_URL`).
+¹ Promovarea Bifrost la un serviciu încorporat `supervised` (installable/startable de la `/api/services/bifrost/`) este urmărită în [#5817](https://github.com/kumarsumit68439-code/nexus-ai/pull/5817) ; până când se îmbină, Bifrost este `external` -only (accesibil numai prin `BIFROST_BASE_URL`).
 
 `capabilities` (`chat`, `responses`, `streaming`, `tools`, `vision`, `oauth-backed`, `dashboard-embed`, `model-sync`, `native-hot-path`) permite apelanților să filtreze după ceea ce poate face un motor, mai degrabă decât să codifice ramurile per-id.
 
@@ -100,7 +100,7 @@ Doar calea proxy de releu `/api/v1/relay/chat/completions` selectează un backen
   - `ts` / post-fallback: conducta nativă `open-sse` translator/executor.
 - **Răcire:** per-`baseUrl` eșec cooldown în `bifrostCooldown.ts`.
 
-Selectia este** totul sau nimic la nivel de ștafetă astăzi** — nu există nicio schimbare de motor per furnizor sau per cerere pe `release/v3.8.43`. Poarta per cerere este adăugată de lucrarea sidecar-manifest ( [#5869](https://github.com/cheaper-inference/NexusAI/pull/5869) manifest + [#5870](https://github.com/cheaper-inference/NexusAI/pull/5870) `shouldTryBifrostForRequest`), care îi permite `auto` să direcționeze numai furnizorii eligibili pentru manifest prin Bifrost.
+Selectia este** totul sau nimic la nivel de ștafetă astăzi** — nu există nicio schimbare de motor per furnizor sau per cerere pe `release/v3.8.43`. Poarta per cerere este adăugată de lucrarea sidecar-manifest ( [#5869](https://github.com/kumarsumit68439-code/nexus-ai/pull/5869) manifest + [#5870](https://github.com/kumarsumit68439-code/nexus-ai/pull/5870) `shouldTryBifrostForRequest`), care îi permite `auto` să direcționeze numai furnizorii eligibili pentru manifest prin Bifrost.
 
 ## Integrarea cu tabloul de bord
 

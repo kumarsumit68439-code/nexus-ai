@@ -27,7 +27,7 @@ UI/UX-ის, i18n-ის, CLI-ის, მონაცემთა ბაზი�
 ### კლონირება და ინსტალაცია
 
 ```bash
-git clone https://github.com/cheaper-inference/NexusAI.git
+git clone https://github.com/kumarsumit68439-code/nexus-ai.git
 cd NexusAI
 npm ci --ignore-scripts
 npm run setup:dev
@@ -407,7 +407,7 @@ docs/
 
 6. გახსენით PR და დაამატეთ `Closes #<issue>` მის აღწერას.
 
-[შეატყობინეთ ცვლილებას უფასო გეგმაში](https://github.com/cheaper-inference/NexusAI/issues/new?template=free_tier_change.yml). როდესაც საკითხის ჩაწერა ჩართულია, ყოველდღიური დეტექტორი ხსნის `catalog-drift` საკითხებს, რომელთა ამოღება ნებისმიერს შეუძლია.
+[შეატყობინეთ ცვლილებას უფასო გეგმაში](https://github.com/kumarsumit68439-code/nexus-ai/issues/new?template=free_tier_change.yml). როდესაც საკითხის ჩაწერა ჩართულია, ყოველდღიური დეტექტორი ხსნის `catalog-drift` საკითხებს, რომელთა ამოღება ნებისმიერს შეუძლია.
 
 ---
 
@@ -446,4 +446,4 @@ VPS-ზე განთავსებისთვის გამოიყე�
 - **API მითითება** : იხილეთ [`docs/reference/API_REFERENCE.md`](docs/reference/API_REFERENCE.md)
 - **უსაფრთხოების დოკუმენტები** : [`docs/security/CLI_TOKEN.md`](docs/security/CLI_TOKEN.md), [`docs/security/ROUTE_GUARD_TIERS.md`](docs/security/ROUTE_GUARD_TIERS.md), [`docs/security/ERROR_SANITIZATION.md`](docs/security/ERROR_SANITIZATION.md), [`docs/security/PUBLIC_CREDS.md`](docs/security/PUBLIC_CREDS.md)
 - **ოპერაციული დოკუმენტები** : [`docs/ops/SQLITE_RUNTIME.md`](docs/ops/SQLITE_RUNTIME.md)
-- **საკითხები** : [github.com/cheaper-inference/NexusAI/issues](https://github.com/cheaper-inference/NexusAI/issues)
+- **საკითხები** : [github.com/kumarsumit68439-code/nexus-ai/issues](https://github.com/kumarsumit68439-code/nexus-ai/issues)

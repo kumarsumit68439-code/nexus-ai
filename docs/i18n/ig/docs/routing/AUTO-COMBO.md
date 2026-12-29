@@ -162,13 +162,13 @@ Mmasị ahaziri ahazi na-eji ụzọ akpaaka maara akaụntụ: enweghị oghere
 Combo nke `name` ya na ID nlereanya efu dakọtara kpamkpam (dịka combo a kpọrọ
 `gpt-5.5`) bụ **ụkpụrụ a kpachapụrụ anya ma akwadoro**, ọ bụghị njehie: ọ bụ
 usoro maka ndaghachi onye na-eweta ọrụ dabere na ID nlereanya ọ bụla, nke e
-kọwara na [#6940](https://github.com/cheaper-inference/NexusAI/issues/6940).
+kọwara na [#6940](https://github.com/kumarsumit68439-code/nexus-ai/issues/6940).
 N’ihi na a na-enyocha mkpebi combo tupu mkpebi ID nlereanya efu
 (`getComboForModel()` na `src/sse/services/model.ts`), a na-esi na targets combo
 zi arịrịọ maka ID efu `gpt-5.5` (dịka
 `acme-responses/gpt-5.5`, `backup-responses/gpt-5.5`) kama iziga ya ozugbo na
 otu onye na-eweta ọrụ — nke a na-ejigharị usoro mkpa combo-tupu-rewrite e wuru
-maka [#3227/#3233](https://github.com/cheaper-inference/NexusAI/issues/3227),
+maka [#3227/#3233](https://github.com/kumarsumit68439-code/nexus-ai/issues/3227),
 ma `tests/unit/responses-combo-resolution-3227.test.ts` na
 `tests/unit/combo-name-codex-responses-rewrite.test.ts` na-enyocha ya ọzọ iji
 gbochie nlọghachi njehie.
@@ -210,7 +210,7 @@ curl -X POST http://localhost:20128/v1/chat/completions \
 - **`auto` anaghị eji ngwakọta gị.** `auto`/`auto/*` na-ewulite ọdọ mmiri nke ndị ga-abụ nhọrọ nke ya na-enweghị nhazi, ọ na-elekwa ngwakọta echekwara anya naanị ma ọ bụrụ na aha ngwakọta bụ kpọmkwem `auto` (anaghị atụ aro ya). Iji ziga arịrịọ site na ngwakọta, ziga aha ya kpọmkwem — ọ bụghị `auto`.
 - **`openrouter/auto` bụ ngwaahịa OpenRouter akwụ ụgwọ n’ezie** ("Auto Best Available"), ọ bụghị aha ọzọ NexusAI. Ọ bụ naanị ndenye model kwụ ọtọ dị na ndekọ OpenRouter (`open-sse/config/providers/registry/openrouter/index.ts`), a na-akwụkwa ụgwọ ya iche. Jiri Ntọala → Routing → Zoo ụdị akwụ ụgwọ iji wepụ ya na ọdọ mmiri `auto`.
 
-Lee [#7992](https://github.com/cheaper-inference/NexusAI/issues/7992) na [#7111](https://github.com/cheaper-inference/NexusAI/issues/7111) maka mgbagwoju anya mbụ akwụkwọ a na-akọwa.
+Lee [#7992](https://github.com/kumarsumit68439-code/nexus-ai/issues/7992) na [#7111](https://github.com/kumarsumit68439-code/nexus-ai/issues/7111) maka mgbagwoju anya mbụ akwụkwọ a na-akọwa.
 
 <a id="how-it-works-persisted-auto-combos"></a>
 

@@ -56,7 +56,7 @@ async function requestMessages(t: TestContext, stream: boolean, upstream: Respon
   };
   const result = await handleChatCore({
     body: structuredClone(body),
-    modelInfo: { provider: "cheaperinference", model: MODEL, extendedContext: false },
+    modelInfo: { provider: "kumarsumit68439-code", model: MODEL, extendedContext: false },
     credentials: { apiKey: "cinf-test-key" },
     log: { debug() {}, info() {}, warn() {}, error() {} },
     clientRawRequest: {
@@ -72,7 +72,7 @@ async function requestMessages(t: TestContext, stream: boolean, upstream: Respon
 
   assert.equal(fetch.mock.callCount(), 1);
   const [url, options] = fetch.mock.calls[0].arguments;
-  assert.equal(String(url), "https://api.cheaperinference.com/v1/messages");
+  assert.equal(String(url), "https://api.kumarsumit68439-code.com/v1/messages");
   assert.equal(new Headers(options?.headers).get("anthropic-beta"), CLIENT_BETA);
   const sent: { stream?: boolean; safeguards?: unknown } = JSON.parse(String(options?.body));
   assert.equal(sent.stream, stream);

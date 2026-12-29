@@ -225,8 +225,8 @@ Microsoft 365 プロバイダーの **接続を追加** または **接続を編
 
 ## 参考文献
 
-- 問題: [#12779](https://github.com/cheaper-inference/NexusAI/issues/12779)
-- ディスカッション: [#12756](https://github.com/cheaper-inference/NexusAI/discussions/12756)
+- 問題: [#12779](https://github.com/kumarsumit68439-code/nexus-ai/issues/12779)
+- ディスカッション: [#12756](https://github.com/kumarsumit68439-code/nexus-ai/discussions/12756)
 - 出典: `src/shared/constants/providers/web-cookie.ts` (プロバイダー定義)
 - HARインポート: `src/shared/utils/m365HarImport.ts`
 - 資格情報フィールド: `src/shared/providers/webSessionCredentials.ts`

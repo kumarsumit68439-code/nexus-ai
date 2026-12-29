@@ -53,7 +53,7 @@ Lokacin da ake sulhunta sakin, ana buɗe fitowar alama mai alamar `release-freez
 Bincika buɗaɗɗen daskare kafin ɗauka cewa reshen da kuke so yana haɗuwa:
 
 ```bash
-gh issue list --repo cheaper-inference/NexusAI --label release-freeze --state open
+gh issue list --repo kumarsumit68439-code/nexus-ai --label release-freeze --state open
 ```
 
 Haɗa makanikai (mai alamar `queue` → Mergify) an rubuta su a cikin [MERGE_TRAIN.md](./MERGE_TRAIN.md).

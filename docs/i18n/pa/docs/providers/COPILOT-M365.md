@@ -168,8 +168,8 @@ Microsoft 365 ਪ੍ਰਦਾਤਾ ਵਿੱਚ** ਕਨੈਕਸ਼ਨ ਜੋ�
 
 ## ਹਵਾਲੇ
 
-- ਮੁੱਦਾ: [#12779](https://github.com/cheaper-inference/NexusAI/issues/12779)
-- ਚਰਚਾ: [#12756](https://github.com/cheaper-inference/NexusAI/discussions/12756)
+- ਮੁੱਦਾ: [#12779](https://github.com/kumarsumit68439-code/nexus-ai/issues/12779)
+- ਚਰਚਾ: [#12756](https://github.com/kumarsumit68439-code/nexus-ai/discussions/12756)
 - ਸਰੋਤ: `src/shared/constants/providers/web-cookie.ts` (ਪ੍ਰਦਾਤਾ ਪਰਿਭਾਸ਼ਾ)
 - HAR ਆਯਾਤ: `src/shared/utils/m365HarImport.ts`
 - ਕ੍ਰੈਡੈਂਸ਼ੀਅਲ ਖੇਤਰ: `src/shared/providers/webSessionCredentials.ts`

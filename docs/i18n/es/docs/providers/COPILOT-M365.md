@@ -168,8 +168,8 @@ Asegúrese de que `copilot-m365-web` esté habilitado en** Proveedores de tabler
 
 ## Referencias
 
-- Problema: [#12779](https://github.com/cheaper-inference/NexusAI/issues/12779)
-- Discusión: [#12756](https://github.com/cheaper-inference/NexusAI/discussions/12756)
+- Problema: [#12779](https://github.com/kumarsumit68439-code/nexus-ai/issues/12779)
+- Discusión: [#12756](https://github.com/kumarsumit68439-code/nexus-ai/discussions/12756)
 - Fuente: `src/shared/constants/providers/web-cookie.ts` (definición de proveedor)
 - importación HAR : `src/shared/utils/m365HarImport.ts`
 - Campos de credenciales: `src/shared/providers/webSessionCredentials.ts`

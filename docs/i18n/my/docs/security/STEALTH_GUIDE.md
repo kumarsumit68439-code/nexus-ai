@@ -190,7 +190,7 @@ Please submit an appeal to continue using this product.
 
 - `open-sse/executors/antigravity.ts` — `process.env.ANTIGRAVITY_CREDITS` ဖတ်သည်။
 - `src/lib/oauth/providers/antigravity.ts` — ယုံကြည်စိတ်ချရသော ပိုက်ဆက်ခြင်း။
-- မူရင်းအဖြစ်အပျက်အစီရင်ခံစာ- ဆွေးနွေးချက် [#1183](https://github.com/cheaper-inference/NexusAI/discussions/1183)
+- မူရင်းအဖြစ်အပျက်အစီရင်ခံစာ- ဆွေးနွေးချက် [#1183](https://github.com/kumarsumit68439-code/nexus-ai/discussions/1183)
 
 ### `cli` ပရိုဖိုင်အတွက် ရွေးချယ်နိုင်သော Go TLS ဘေးတွဲကား
 

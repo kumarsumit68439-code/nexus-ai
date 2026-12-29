@@ -480,7 +480,7 @@ Dve predvolené hodnoty NexusAI môžu ticho sabotovať viachodinové relácie C
 | Relácia neustále prepína účty / medzi ťahmi sa stráca kontinuita rýchlej vyrovnávacej pamäte | Afinita relácie TTL je `0` (zakázané)                                                          | `sessionAffinityTtlMs`   |
 | Pripojenie zanikne uprostred dôvodov bez výzvy na strane klienta                             | Po 10 minútach sa spustil sledovací program nečinnosti streamu bez toho, aby došlo k upstreamu | `STREAM_IDLE_TIMEOUT_MS` |
 
-Súvisiace diskusie: [#7126](https://github.com/cheaper-inference/NexusAI/discussions/7126) (dlhá úloha klesá), [#5718](https://github.com/cheaper-inference/NexusAI/discussions/5718) (prečo je afinita predvolene vypnutá). Sledovanie: [#7287](https://github.com/cheaper-inference/NexusAI/issues/7287).
+Súvisiace diskusie: [#7126](https://github.com/kumarsumit68439-code/nexus-ai/discussions/7126) (dlhá úloha klesá), [#5718](https://github.com/kumarsumit68439-code/nexus-ai/discussions/5718) (prečo je afinita predvolene vypnutá). Sledovanie: [#7287](https://github.com/kumarsumit68439-code/nexus-ai/issues/7287).
 
 ### 1. Príbuznosť relácie — pripne jednu konverzáciu k jednému účtu
 

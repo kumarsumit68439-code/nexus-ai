@@ -35,7 +35,7 @@ test.after(async () => {
 });
 
 test("EVREN transcription preserves the existing bare-model route", () => {
-  assert.equal(parseTranscriptionModel("qwen3-asr-1.7b").provider, "cheaperinference");
+  assert.equal(parseTranscriptionModel("qwen3-asr-1.7b").provider, "kumarsumit68439-code");
   assert.equal(parseTranscriptionModel("evren/qwen3-asr-1.7b").provider, "evren");
 });
 

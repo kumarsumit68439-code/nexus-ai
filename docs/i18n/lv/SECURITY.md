@@ -9,7 +9,7 @@
 Ja atklājat NexusAI drošības ievainojamību, lūdzu, ziņojiet par to atbildīgi:
 
 1. **DO NOT** atveriet publisku GitHub problēmu
-2. Izmantojiet [GitHub drošības ieteikumus](https://github.com/cheaper-inference/NexusAI/security/advisories/new)
+2. Izmantojiet [GitHub drošības ieteikumus](https://github.com/kumarsumit68439-code/nexus-ai/security/advisories/new)
 3. Iekļauts: apraksts, reproducēšanas darbības un iespējamā ietekme
 
 ## Reaģēšanas termiņi
@@ -37,7 +37,7 @@ Pēc 3.8.59 nākamā versija ir** 3.9.0** , kas atver ilgtermiņa atbalsta līni
 
 - **Ko `stable/v3` saņem:** kļūdu labojumi, drošības ielāpi un pakalpojumu sniedzēja atjauninājumi. Jaunas funkcijas pāriet uz v4 kanālu; LTS līnija ir stabilitāte pirmajā vietā. `npm install nexusai` ( `latest` dist-tag) paliek uz v3 visa v4 cikla laikā.
 - **Loga ilgums:** `stable/v3` saņem** drošības labojumi un kritiskās regresijas 12 mēnešus pēc versijas 3.9.0 izgriezuma vai līdz 90 dienām pēc versijas 4.0.0 publicēšanas kā `latest` — atkarībā no tā, kurš datums ir vēlāks** . Iegūtais beigu datums tiek ierakstīts 3.9.0 izlaiduma piezīmēs un [`ROADMAP.md`](../../../ROADMAP.md), kad notiek izgriešana.
-- **Ziņošana par ievainojamību LTS rindā:** tāds pats kanāls kā jebkura cita versija — privāts [GitHub drošības padomdevējs](https://github.com/cheaper-inference/NexusAI/security/advisories/new), nekad nav publiska problēma. Sakiet, kuru versiju pārbaudījāt (piemēram `3.9.2`); labojumi nokļūst uz `stable/v3` un tiek pārsūtīti uz v4.
+- **Ziņošana par ievainojamību LTS rindā:** tāds pats kanāls kā jebkura cita versija — privāts [GitHub drošības padomdevējs](https://github.com/kumarsumit68439-code/nexus-ai/security/advisories/new), nekad nav publiska problēma. Sakiet, kuru versiju pārbaudījāt (piemēram `3.9.2`); labojumi nokļūst uz `stable/v3` un tiek pārsūtīti uz v4.
 - **Drošības bāzes līnija LTS griezumā:** izmērītais skenera stāvoklis, maršruta apsardzes un publisko akreditācijas datu pierādījumi tiek ierakstīti [`docs/security/LTS_SECURITY_BASELINE.md`](../../security/LTS_SECURITY_BASELINE.md).
 
 ---
@@ -202,7 +202,7 @@ docker run -d \
   -e JWT_SECRET="$(openssl rand -base64 48)" \
   -e API_KEY_SECRET="$(openssl rand -hex 32)" \
   -e STORAGE_ENCRYPTION_KEY="$(openssl rand -hex 32)" \
-  cheaperinference/nexusai:latest
+  kumarsumit68439-code/nexusai:latest
 ```
 
 ---

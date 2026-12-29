@@ -279,7 +279,7 @@ node scripts/quality/check-quality-ratchet.mjs --only coverage. --require-tighte
 背後的命令：
 
 - `npm run facts`將每個派生數字印為JSON (`scripts/release/facts.mjs`)。 `--key=code.mcpTools`列印一個值， `--snapshot`讀取已提交的快照而不是即時樹。當無法收集到事實時，退出2。
-- `npm run release:refresh-derived` (`scripts/release/refresh-derived.mjs`) 一次重新計算派生文件，按以下順序（ `--only=`的步驟 ID）： `provider-reference` (`docs/reference/PROVIDER_REFERENCE.md`)、 `facts` （快照）、 `docker-pulls`、 `numbers` （應用於文件的計數門重寫計劃，然後傳送到它們的`docs/i18n/`鏡像）、 `readme-diagrams` `skills`應用於文件`SKILL.md`計數門重寫計劃，然後傳送到它們的zqi `syncE2eTimings`）、 `e2e-timings` `ui-keys` （修剪`en.json`刪除的鍵，並且使用`--rewritten-since=<ref>` —預設`origin/main` —重新排隊自上次發布以來重寫的英文值；這些值由環境中或`.env` （`NEXUSAI_TRANSLATION_*`，僅讀取這些鍵）或Google引擎中配置的`check:agent-skills-sync` `__MISSING__` `llm-mirrors` `--allow-untranslated` `check:generated-artifacts` `verify-generated` `--check`跳過，當`--only`忽略它時；失敗是退出 2）。 `changelog`步驟是選擇加入的（`--with-changelog`，僅發布設定檔）。 `--profile=nightly`從不觸及版本聲明。使用`-- --check` ，當任何文件發生變更或託管值需要手動編輯（列出兩者）時，它不會寫入任何內容並退出 1；基礎設施故障時退出 2。 `--json`將結果印為JSON。 `docker-pulls`步驟將Docker Hub 上的`diegosouzapw/nexusai`和`cheaperinference/nexusai`的拉取計數相加，並將格式化的徽章寫入`docs/badges/docker-pulls.json`。在`--check`中會跳過該步驟，如果Docker Hub 請求失敗，則刷新將繼續，並且任何現有徽章檔案保持不變。
+- `npm run release:refresh-derived` (`scripts/release/refresh-derived.mjs`) 一次重新計算派生文件，按以下順序（ `--only=`的步驟 ID）： `provider-reference` (`docs/reference/PROVIDER_REFERENCE.md`)、 `facts` （快照）、 `docker-pulls`、 `numbers` （應用於文件的計數門重寫計劃，然後傳送到它們的`docs/i18n/`鏡像）、 `readme-diagrams` `skills`應用於文件`SKILL.md`計數門重寫計劃，然後傳送到它們的zqi `syncE2eTimings`）、 `e2e-timings` `ui-keys` （修剪`en.json`刪除的鍵，並且使用`--rewritten-since=<ref>` —預設`origin/main` —重新排隊自上次發布以來重寫的英文值；這些值由環境中或`.env` （`NEXUSAI_TRANSLATION_*`，僅讀取這些鍵）或Google引擎中配置的`check:agent-skills-sync` `__MISSING__` `llm-mirrors` `--allow-untranslated` `check:generated-artifacts` `verify-generated` `--check`跳過，當`--only`忽略它時；失敗是退出 2）。 `changelog`步驟是選擇加入的（`--with-changelog`，僅發布設定檔）。 `--profile=nightly`從不觸及版本聲明。使用`-- --check` ，當任何文件發生變更或託管值需要手動編輯（列出兩者）時，它不會寫入任何內容並退出 1；基礎設施故障時退出 2。 `--json`將結果印為JSON。 `docker-pulls`步驟將Docker Hub 上的`kumarsumit68439-code/nexusai`和`kumarsumit68439-code/nexusai`的拉取計數相加，並將格式化的徽章寫入`docs/badges/docker-pulls.json`。在`--check`中會跳過該步驟，如果Docker Hub 請求失敗，則刷新將繼續，並且任何現有徽章檔案保持不變。
 - `docs/reference/derived-facts.json`是上次刷新所使用的事實的快照。只有刷新才會寫它。 README SVG產生器讀取它，PR-time 單元測試將提交的文件和生成的文件與它進行比較— never 與實時代碼。此套件的單一即時比較是`tests/unit/check-docs-counts-sync.test.ts`中的「發布刷新關閉循環」：根據即時事實，應用於記憶體中的刷新重寫計畫不會留下任何未報告的STRICT漂移，並且重新規劃不會改變任何內容。
 
 要在本地重現（本地運行預設為`release`）：
@@ -498,7 +498,7 @@ git add quality-baseline.json
 measured」。
 
 發行範圍讀取的是**依排程重新整理的儲存庫狀態，而不是每個 PR 的狀態。**
-`gh api repos/cheaper-inference/NexusAI/code-scanning/default-setup` 會回報
+`gh api repos/kumarsumit68439-code/nexus-ai/code-scanning/default-setup` 會回報
 `state: configured`、`schedule: weekly`：這是 GitHub 的預設設定掃描，而不是每次推送時進行的
 分析。結果是：修正警示的 PR 合併後，發行範圍仍會讀取較舊、較高的數量，直到下一次排程掃描執行為止。
 開啟的 PR 會在 PR 範圍中判定，因此過時的發行數量不會再使它們變成紅色。

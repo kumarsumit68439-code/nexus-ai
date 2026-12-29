@@ -78,7 +78,7 @@ it("shows the device code, waits for GitHub, and rechecks the star without a new
     screen.getByText("We could not find your star yet. Star the repository, then check again.")
   ).toBeTruthy();
   expect(screen.getByRole("link", { name: "Star the repository" }).getAttribute("href")).toBe(
-    "https://github.com/cheaper-inference/NexusAI"
+    "https://github.com/kumarsumit68439-code/nexus-ai"
   );
 
   await click("Check again");

@@ -3,9 +3,9 @@
  *
  * The gateway call is synchronous: one POST returns the finished clip(s) as a
  * `videos` array of `{ url }` or `{ b64_video }` items. Its contract is
- * documented in the gateway's OpenAPI (https://api.cheaperinference.com/openapi.json):
+ * documented in the gateway's OpenAPI (https://api.kumarsumit68439-code.com/openapi.json):
  *
- *   POST https://api.cheaperinference.com/v1/videos/generations
+ *   POST https://api.kumarsumit68439-code.com/v1/videos/generations
  *   { model, prompt, duration | duration_seconds, resolution?, aspect_ratio?,
  *     audio?, image_url? | first_frame_image?, input_references?, n? }
  *   -> { id, status, videos: [{ url?, b64_video?, duration_seconds? }], ... }

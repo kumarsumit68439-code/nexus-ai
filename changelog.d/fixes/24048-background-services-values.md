@@ -1,1 +1,1 @@
-- **fix(env):** the server now starts with `NEXUSAI_DISABLE_BACKGROUND_SERVICES=1`, the value in the VM deployment guide. The start check accepts the same on/off words as the background-service switch. ([#24048](https://github.com/cheaper-inference/NexusAI/pull/24048))
+- **fix(env):** the server now starts with `NEXUSAI_DISABLE_BACKGROUND_SERVICES=1`, the value in the VM deployment guide. The start check accepts the same on/off words as the background-service switch. ([#24048](https://github.com/kumarsumit68439-code/nexus-ai/pull/24048))

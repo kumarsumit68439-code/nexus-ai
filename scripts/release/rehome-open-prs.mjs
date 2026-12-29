@@ -46,15 +46,15 @@
 //      thing a human does reliably at 2am mid-release.
 //   3. `gh pr list` defaults to **30 results**. A loop written without
 //      `--limit` silently re-homes the first 30 and reports success. A fixed
-//      `--limit 300` did the same at v3.8.55 (597 open PRs, 300 listed, "success"),
+//      `--limit 300` did the same at v1.0.0 (597 open PRs, 300 listed, "success"),
 //      so the list now uses a high limit and FAILS LOUD if it comes back full.
-//   4. Pacing (2026-12-06, v3.8.55 -> v3.8.56). 239 PRs were re-homed in 25 minutes with no
+//   4. Pacing (2026-12-06, v1.0.0 -> v1.0.0). 239 PRs were re-homed in 25 minutes with no
 //      pause. Every re-home triggers ~3 workflow runs (CI, Quality Gates, API Route
 //      Typecheck): ~330 runs sat queued at ~1.3 runs/min, and the merge queue, which shares
 //      the same runners, stood still for about an hour. Hence batches (--batch), a wait for
 //      the run queue before each batch (--max-queued), and an order (--first) so the PRs
 //      that need CI right away (merge-ready, the owner's) do not land in the middle.
-//   5. The test merge (2026-12-24, v3.8.56 -> v3.8.57). GitHub keeps the test merge of a
+//   5. The test merge (2026-12-24, v1.0.0 -> v1.0.0). GitHub keeps the test merge of a
 //      retargeted PR when it is younger than 12 hours, so its CI runs on the OLD base: 36 PRs
 //      went from green to red that way. Hence the age check right before each retarget (a PR whose
 //      test merge is too new stays, and the script prints when it is ready), the look at the new
@@ -76,7 +76,7 @@ import { realpathSync } from "node:fs";
 
 import { git, testMerges } from "./lib/test-merge.mjs";
 
-const REPO = "cheaper-inference/NexusAI";
+const REPO = "kumarsumit68439-code/nexus-ai";
 
 export const EXIT = Object.freeze({
   OK: 0,

@@ -99,7 +99,7 @@ test("schema_invalid does not throw when required_gates is missing", async () =>
     join(dir, "plan.json"),
     JSON.stringify({
       identity: {
-        repository: "cheaper-inference/NexusAI",
+        repository: "kumarsumit68439-code/nexus-ai",
         run_id: "1",
         run_attempt: 1,
         workflow: "release-acceptance.yml",
@@ -143,7 +143,7 @@ test("schema_invalid keeps FAILED when reduce already failed", async () => {
   const plan = {
     required_gates: [key("a")],
     identity: {
-      repository: "cheaper-inference/NexusAI",
+      repository: "kumarsumit68439-code/nexus-ai",
       run_id: "1",
       run_attempt: 1,
       workflow: "release-acceptance.yml",
@@ -214,7 +214,7 @@ for (const { exitCode, verdict } of [
       const out = join(dir, "receipt");
       const env = {
         ...process.env,
-        GITHUB_REPOSITORY: "cheaper-inference/NexusAI",
+        GITHUB_REPOSITORY: "kumarsumit68439-code/nexus-ai",
         GITHUB_RUN_ID: "2040601",
         GITHUB_RUN_ATTEMPT: "2",
         GITHUB_EVENT_NAME: "workflow_dispatch",

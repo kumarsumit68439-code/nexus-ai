@@ -4,7 +4,7 @@
 
 ---
 
-Ez a dokumentum rögzíti a [#7854 kiadás](https://github.com/cheaper-inference/NexusAI/issues/7854) végrehajtási döntését. A nyilvános termékek négy szolgáltatócsaládként jelennek meg. A régió kapcsolati adat, nem külön termék.
+Ez a dokumentum rögzíti a [#7854 kiadás](https://github.com/kumarsumit68439-code/nexus-ai/issues/7854) végrehajtási döntését. A nyilvános termékek négy szolgáltatócsaládként jelennek meg. A régió kapcsolati adat, nem külön termék.
 
 ## Döntés
 

@@ -125,7 +125,7 @@ linapowashwa.
 
 ## 4. `/v1/responses` ndefu ya mchakato mmoja (chumba cha kichwa chenye afya)
 
-[#10437](https://github.com/cheaper-inference/NexusAI/pull/10437) imeongezwa `tryAcquireHealthyHeadroom` kwa hivyo ombi la pili lenye uzito wa kimuundo linakubaliwa wakati lundo liko chini ya `NEXUSAI_CHAT_ADMISSION_HEAP_SHED_RATIO`. Njia BYTE inayotumiwa na `admitChatRequest` ( miili ≥ `NEXUSAI_CHAT_LARGE_BODY_BYTES`, chaguo-msingi 256 KiB, pamoja na `POST /v1/responses`) hutumia** sawa** kutoroka.
+[#10437](https://github.com/kumarsumit68439-code/nexus-ai/pull/10437) imeongezwa `tryAcquireHealthyHeadroom` kwa hivyo ombi la pili lenye uzito wa kimuundo linakubaliwa wakati lundo liko chini ya `NEXUSAI_CHAT_ADMISSION_HEAP_SHED_RATIO`. Njia BYTE inayotumiwa na `admitChatRequest` ( miili ≥ `NEXUSAI_CHAT_LARGE_BODY_BYTES`, chaguo-msingi 256 KiB, pamoja na `POST /v1/responses`) hutumia** sawa** kutoroka.
 
 Hii ndiyo inayoungwa mkono** mchakato mmoja** kichocheo cha zaidi ya SSE `/v1/responses` mbili ndefu zinazofanana : pandisha chumba cha msingi + kiafya kadri tu lundo na bajeti ya mchakato mzima wa inflight-byte (`NEXUSAI_CHAT_MAX_INFLIGHT_BYTES` / #10110) inavyoruhusu. Makumi ya wateja wa muda mrefu SSE (40-50) ni swali la bajeti ya kumbukumbu, sio kikomo cha bidhaa "max 2". Lundo lililoshinikizwa bado linamwaga na `503` inayoweza kujaribu tena ili #7849 isirudi.
 

@@ -276,7 +276,7 @@ Acest lucru se întâmplă o dată la prima pornire după upgrade. Utilizați `m
 
 ## 1 piață proxy gratuită
 
-> 🆕** Contribuție de [@oyi77](https://github.com/oyi77)** — PR [#1847](https://github.com/cheaper-inference/NexusAI/pull/1847) (Problema [#1788](https://github.com/cheaper-inference/NexusAI/issues/1788) )
+> 🆕** Contribuție de [@oyi77](https://github.com/oyi77)** — PR [#1847](https://github.com/kumarsumit68439-code/nexus-ai/pull/1847) (Problema [#1788](https://github.com/kumarsumit68439-code/nexus-ai/issues/1788) )
 
 NexusAI se integrează cu** [1 proxy](https://1proxy-api.aitradepulse.com)** platformă comunitară pentru a oferi acces la** sute de proxy-uri gratuite, validate** din întreaga lume. Acest lucru este perfect pentru utilizatorii care nu au propria infrastructură proxy.
 

@@ -478,7 +478,7 @@ codex debug models --bundled       # فهرست کردن کاتالوگ مدله
 | Session به تغییر حساب ها ادامه می دهد / تداوم حافظه پنهان بین نوبت ها از بین می رود | تشابه جلسه TTL `0` است (غیرفعال)                                 | `sessionAffinityTtlMs`   |
 | اتصال در اواسط استدلال بدون هیچ درخواستی برای مشتری قطع می شود                      | نگهبان بیکار جریان پس از 10 دقیقه بدون هیچ قطعه بالادستی شلیک شد | `STREAM_IDLE_TIMEOUT_MS` |
 
-بحثهای مرتبط: [#7126](https://github.com/cheaper-inference/NexusAI/discussions/7126) (کاهش کار طولانی)، [#5718](https://github.com/cheaper-inference/NexusAI/discussions/5718) (چرا قرابت پیشفرض خاموش میشود). ردیابی: [#7287](https://github.com/cheaper-inference/NexusAI/issues/7287).
+بحثهای مرتبط: [#7126](https://github.com/kumarsumit68439-code/nexus-ai/discussions/7126) (کاهش کار طولانی)، [#5718](https://github.com/kumarsumit68439-code/nexus-ai/discussions/5718) (چرا قرابت پیشفرض خاموش میشود). ردیابی: [#7287](https://github.com/kumarsumit68439-code/nexus-ai/issues/7287).
 
 ### 1. تشابه جلسه — یک مکالمه را به یک حساب پین کنید
 

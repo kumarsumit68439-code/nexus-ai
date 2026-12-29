@@ -4,7 +4,7 @@
 
 ---
 
-> **Status:** Hyväksytty ·** Konteksti:** [#5670](https://github.com/cheaper-inference/NexusAI/issues/5670), [#5603](https://github.com/cheaper-inference/NexusAI/issues/5603) ·** Sopimus:** `domain/routing/routerBackends.ts` (kirjoitettu rekisterin — -koodi laskeutuu [#5868](https://github.com/cheaper-inference/NexusAI/pull/5868) )
+> **Status:** Hyväksytty ·** Konteksti:** [#5670](https://github.com/kumarsumit68439-code/nexus-ai/issues/5670), [#5603](https://github.com/kumarsumit68439-code/nexus-ai/issues/5603) ·** Sopimus:** `domain/routing/routerBackends.ts` (kirjoitettu rekisterin — -koodi laskeutuu [#5868](https://github.com/kumarsumit68439-code/nexus-ai/pull/5868) )
 
 Tämä ADR osoittaa, miten `ts` (natiivi), `bifrost`, `cliproxy`, `9router` ja VibeProxy-yhteensopivat moottorit liittyvät toisiinsa, joten kirjoittajat lakkaavat sekoittamasta kahta arkkitehtonisesti erilaista asiaa. Se dokumentoi reititin-backend-rekisterin tuoman kirjoitetun rekisterin yhtenä totuuden lähteenä kyseiselle mallille.
 
@@ -32,7 +32,7 @@ vain `external`.
 
 ## Rekisteri — yksi totuuden lähde
 
-`domain/routing/routerBackends.ts` -sopimus (koodi laskeutuu [#5868](https://github.com/cheaper-inference/NexusAI/pull/5868) ) ilmoittaa jokaisen moottorin kerran ja sen elinkaaren, ominaisuudet, palveluiden identiteetin, oletusportin, kuntokonfiguraation ja telemetrian tuen. Kuluttajat etsivät moottoreita `getRouterBackend(id)`, `listRouterBackends()` ja `listRouterBackendsByCapability(cap)` kautta kunkin sivuvaunun erikoiskotelon sijaan.
+`domain/routing/routerBackends.ts` -sopimus (koodi laskeutuu [#5868](https://github.com/kumarsumit68439-code/nexus-ai/pull/5868) ) ilmoittaa jokaisen moottorin kerran ja sen elinkaaren, ominaisuudet, palveluiden identiteetin, oletusportin, kuntokonfiguraation ja telemetrian tuen. Kuluttajat etsivät moottoreita `getRouterBackend(id)`, `listRouterBackends()` ja `listRouterBackendsByCapability(cap)` kautta kunkin sivuvaunun erikoiskotelon sijaan.
 
 | Backend     | Elinkaari    | Palvelu (akseli A) | Rele backend (akseli B) | Terveys       | Oletusportti |
 | ----------- | ------------ | ------------------ | ----------------------- | ------------- | ------------ |
@@ -42,7 +42,7 @@ vain `external`.
 | `9router`   | `supervised` | `9router`          | — (palveluntarjoaja)    | `/api/health` | 20130        |
 | `vibeproxy` | `external`   | —                  | — (toimittajan sovitin) | `/v1/models`  | —            |
 
-¹ Bifrostin ylennystä `supervised` sulautetuksi palveluksi (installable/startable alkaen `/api/services/bifrost/`) seurataan [#5817](https://github.com/cheaper-inference/NexusAI/pull/5817) ssä; kunnes se sulautuu, Bifrost on `external` -only (saatavissa vain `BIFROST_BASE_URL` kautta).
+¹ Bifrostin ylennystä `supervised` sulautetuksi palveluksi (installable/startable alkaen `/api/services/bifrost/`) seurataan [#5817](https://github.com/kumarsumit68439-code/nexus-ai/pull/5817) ssä; kunnes se sulautuu, Bifrost on `external` -only (saatavissa vain `BIFROST_BASE_URL` kautta).
 
 `capabilities` (`chat`, `responses`, `streaming`, `tools`, `vision`, `oauth-backed`, `dashboard-embed`, `model-sync`, `native-hot-path`) anna soittajien suodattaa sen mukaan, mitä moottori voi todellisuudessa tehdä sen sijaan, että koodaa id-haaroja.
 
@@ -83,7 +83,7 @@ Vain välityspalvelimen polku `/api/v1/relay/chat/completions` valitsee lähetyk
   - `ts` / post-fallback: alkuperäinen `open-sse` translator/executor -liukuhihna.
 - **Jäähdytys:** per-`baseUrl` vikajäähdytys `bifrostCooldown.ts` ssä.
 
-Valinta on** kaikki tai ei mitään viestitasolla tänään** — `release/v3.8.43`:ssä ei ole toimittaja- tai pyyntökohtaista moottorinvaihtoa. Pyyntökohtaisen portin lisää sivuvaunumanifestityö ( [#5869](https://github.com/cheaper-inference/NexusAI/pull/5869) manifest + [#5870](https://github.com/cheaper-inference/NexusAI/pull/5870) `shouldTryBifrostForRequest`), joka sallii `auto` reitittää vain manifestiin kelpaavat palveluntarjoajat Bifrostin kautta.
+Valinta on** kaikki tai ei mitään viestitasolla tänään** — `release/v3.8.43`:ssä ei ole toimittaja- tai pyyntökohtaista moottorinvaihtoa. Pyyntökohtaisen portin lisää sivuvaunumanifestityö ( [#5869](https://github.com/kumarsumit68439-code/nexus-ai/pull/5869) manifest + [#5870](https://github.com/kumarsumit68439-code/nexus-ai/pull/5870) `shouldTryBifrostForRequest`), joka sallii `auto` reitittää vain manifestiin kelpaavat palveluntarjoajat Bifrostin kautta.
 
 ## Koontinäyttöintegraatio
 

@@ -36,7 +36,7 @@ npm run test:e2e           # ընտրովի է, բայց խորհուրդ է տ�
 
 `npm-publish.yml` հրապարակում է միջոցով** npm Trusted Publishing (OIDC)** լռելյայնորեն. `stage-npm` աշխատանքը (github-հոսթինգ) փոխանակում է GitHub ի id-token-ը կարճատև npm հավատարմագրով այդ գործարկման համար — ոչ երկարատև npm նշան պահոցի գաղտնիքներում, ոչ 2FA հուշում, կցված ծագում: Դա շրջանցող npm պատժամիջոցներն են, երբ 2FA-ն շրջանցող նշանները հեռացվում են. այն վերականգնում է լիովին ավտոմատ հոսքը, որն ուներ նախագիծը մինչև v3.8.48՝ պահպանելով WS1.3 երաշխիքը (արտահոսած նշանը չի կարող միայնակ հրապարակել — չկա նշան):
 
-**Միանգամյա կարգավորում (սեփականատեր).** npmjs.com → փաթեթ `nexusai` → Կարգավորումներ → _Trusted Publisher_ → GitHub. սեփականատեր `diegosouzapw`, repo `NexusAI`, աշխատանքային հոսք `npm-publish.yml` (միջավայր՝ ոչ մեկը): Քանի դեռ դա գոյություն չունի, ավտոմատ քայլը ձախողվում է `ENEEDAUTH` ով. նորից ուղարկել `publish_mode=staged` ով (ներքևում) կամ `direct`:
+**Միանգամյա կարգավորում (սեփականատեր).** npmjs.com → փաթեթ `nexusai` → Կարգավորումներ → _Trusted Publisher_ → GitHub. սեփականատեր `kumarsumit68439-code`, repo `NexusAI`, աշխատանքային հոսք `npm-publish.yml` (միջավայր՝ ոչ մեկը): Քանի դեռ դա գոյություն չունի, ավտոմատ քայլը ձախողվում է `ENEEDAUTH` ով. նորից ուղարկել `publish_mode=staged` ով (ներքևում) կամ `direct`:
 
 Ուղարկեք `npm-publish.yml` թեկնածուի վրա `dry_run=true` ով, որպեսզի վավերացնեք դրա tarball-ը և տեղադրեք մատրիցան առանց հրապարակման: Գործարկման ամփոփագիրը գրանցում է SHA-256 ը:
 
@@ -59,9 +59,9 @@ npm-publish աշխատանքային հոսքն այլևս ուղղակիորե�
 
 **Docker Hub `latest` (պահանջվում է յուրաքանչյուր կայուն SemVer հրապարակման համար).** `docker-publish` աշխատանքային հոսքը պետք է հատկորոշվի** երկուսն էլ** `X.Y.Z` եւ, երբ `should-promote-latest.sh` համաձայնում է սա ամենաբարձր կայուն SemVer, `:latest` հետ** նույն մարսողությունը** . Աշխատանքից հետո. Hub `latest` digest-ը հավասար է նոր SemVer digest-ին և `last_updated` տեղափոխվածին: Մի թողեք `:latest` ավելի հին նախագծում, մինչդեռ թողարկման նշումները խոսում են շտկումների մասին, որոնք գոյություն ունեն միայն git-ում: Կազմեք արագ մեկնարկներ, օգտագործեք `:latest`; GitOps պետք է շարունակի կապել `X.Y.Z`: Տես [Docker թողարկման ալիքները](../guides/DOCKER_GUIDE.md#release-channels) և #10317:
 
-**Docker Hub կազմակերպության պահոց (`cheaperinference/nexusai`):** Docker Hub-ը չի կարող պահեստը տեղափոխել անվանատարածքների միջև, ուստի `diegosouzapw/nexusai` պահպանում է իր ձգման պատմությունը և յուրաքանչյուր թողարկում, իսկ `docker-publish` ի `mirror-org-dockerhub` աշխատանքը պատճենում է յուրաքանչյուր թողարկված տարբերակը (և `:latest`, երբ առաջխաղացվում է) `ghcr.io/cheaper-inference/nexusai` ից կազմակերպության պահեստ: Դրան անհրաժեշտ են `DOCKERHUB_ORG_USERNAME` / `DOCKERHUB_ORG_TOKEN` գաղտնիքները; առանց դրանց աշխատանքը մնում է կանաչ՝ «Docker Hub org mirror-ը բաց է թողնվել» նախազգուշացումով, իսկ մյուս գրանցամատյանները սովորաբար հրապարակվում են: Ավելի ուշ այնտեղ թողարկված տարբերակը հրապարակելու համար գործարկեք** Գործողություններ → Հայելի Docker պատկերը Docker Hub org → Գործարկել աշխատանքային հոսքը** `version=X.Y.Z` ով (և `promote_latest` ամենաբարձր կայուն տարբերակի համար). այն պատճենում է առկա պատկերները, առանց վերակառուցման: Այդ պահեստի Docker Hub-ի ակնարկը սահմանվում է ձեռքով. API, որոնք այն խմբագրում են, մերժում են Կազմակերպության մուտքի նշանները: Տեղադրեք `deploy/dockerhub/README.md` ի բովանդակությունը, նույն ֆայլը, որը հրապարակման աշխատանքային հոսքն ուղարկում է `diegosouzapw/nexusai` ին:
+**Docker Hub կազմակերպության պահոց (`kumarsumit68439-code/nexusai`):** Docker Hub-ը չի կարող պահեստը տեղափոխել անվանատարածքների միջև, ուստի `kumarsumit68439-code/nexusai` պահպանում է իր ձգման պատմությունը և յուրաքանչյուր թողարկում, իսկ `docker-publish` ի `mirror-org-dockerhub` աշխատանքը պատճենում է յուրաքանչյուր թողարկված տարբերակը (և `:latest`, երբ առաջխաղացվում է) `ghcr.io/cheaper-inference/nexusai` ից կազմակերպության պահեստ: Դրան անհրաժեշտ են `DOCKERHUB_ORG_USERNAME` / `DOCKERHUB_ORG_TOKEN` գաղտնիքները; առանց դրանց աշխատանքը մնում է կանաչ՝ «Docker Hub org mirror-ը բաց է թողնվել» նախազգուշացումով, իսկ մյուս գրանցամատյանները սովորաբար հրապարակվում են: Ավելի ուշ այնտեղ թողարկված տարբերակը հրապարակելու համար գործարկեք** Գործողություններ → Հայելի Docker պատկերը Docker Hub org → Գործարկել աշխատանքային հոսքը** `version=X.Y.Z` ով (և `promote_latest` ամենաբարձր կայուն տարբերակի համար). այն պատճենում է առկա պատկերները, առանց վերակառուցման: Այդ պահեստի Docker Hub-ի ակնարկը սահմանվում է ձեռքով. API, որոնք այն խմբագրում են, մերժում են Կազմակերպության մուտքի նշանները: Տեղադրեք `deploy/dockerhub/README.md` ի բովանդակությունը, նույն ֆայլը, որը հրապարակման աշխատանքային հոսքն ուղարկում է `kumarsumit68439-code/nexusai` ին:
 
-The same workflow also copies every release to the legacy GHCR package `ghcr.io/diegosouzapw/nexusai` until 2027-06-30, so installs still pinned to it keep updating; its index carries a "moved to `ghcr.io/cheaper-inference/nexusai`" description. It needs the `GHCR_LEGACY_TOKEN` secret (a classic personal access token of `diegosouzapw` with `write:packages`); without it that job skips with a "Legacy GHCR mirror skipped" warning.
+The same workflow also copies every release to the legacy GHCR package `ghcr.io/kumarsumit68439-code/nexusai` until 2027-06-30, so installs still pinned to it keep updating; its index carries a "moved to `ghcr.io/cheaper-inference/nexusai`" description. It needs the `GHCR_LEGACY_TOKEN` secret (a classic personal access token of `kumarsumit68439-code` with `write:packages`); without it that job skips with a "Legacy GHCR mirror skipped" warning.
 
 ### Սառեցված թողարկման թեկնածուի պատկեր
 
@@ -71,7 +71,7 @@ The same workflow also copies every release to the legacy GHCR package `ghcr.io/
 
 Երբ աշխատանքային հոսքը հասնում է լռելյայն ճյուղին, [DigitalOcean Marketplace-ի պատկերի աշխատանքային հոսքը](../../.github/workflows/digitalocean-marketplace.yml) կարող է հետևել հաջող ընթացքին** Հրապարակել Docker Hub-ում** վազել կայուն պիտակի համար: Պահեստի `DO_MARKETPLACE_AUTO` փոփոխականը կանխադրված է ձեռքով ուղարկել միայն այն ժամանակ, երբ կարգավորված չէ կամ `off`: Օգտագործեք `build` լուսանկարի և HTTPS ծխի թեստի համար կամ `submit` ստուգված նկարը վերանայման ուղարկելու համար: Ավտոմատ կերպով գործարկում է բաց թողնված տարբերակները՝ առկա պատկերով:
 
-Ձեռքով ուղարկեք թողարկման տարբերակով վերակառուցելու համար: Լռելյայն `submit=false` կառուցումներ և ծխի թեստեր; `submit=true` նույնպես ներկայացնում է. Երկու գործարկիչներն էլ պահանջում են համապատասխանող ամփոփումներ թողարկման պիտակի և `cheaperinference/nexusai:latest` համար: Տեսեք [պատկերի հավաքածուն](../../deploy/digitalocean/README.md) ՝ հավատարմագրերի և ցուցակի ստուգման համար:
+Ձեռքով ուղարկեք թողարկման տարբերակով վերակառուցելու համար: Լռելյայն `submit=false` կառուցումներ և ծխի թեստեր; `submit=true` նույնպես ներկայացնում է. Երկու գործարկիչներն էլ պահանջում են համապատասխանող ամփոփումներ թողարկման պիտակի և `kumarsumit68439-code/nexusai:latest` համար: Տեսեք [պատկերի հավաքածուն](../../deploy/digitalocean/README.md) ՝ հավատարմագրերի և ցուցակի ստուգման համար:
 
 ## Թեժ շտկումների արագ ուղի (պիտակ՝ `hotfix`)
 
@@ -385,19 +385,19 @@ npm run release:dry-run-lts-cut -- --from <3.9.0-tip> # pin the source commit
 
 ```bash
 # 1. Dry-run on the current tip with rehearsal parameters
-npm run release:dry-run-lts-cut -- --target-version 3.8.58 --previous-tag v3.8.57 \
+npm run release:dry-run-lts-cut -- --target-version 3.8.58 --previous-tag v1.0.0 \
   --advisory freeze,base-green
 
 # 2. Execute against a FORK remote (origin, or any remote whose URL is the canonical
 #    repository, is refused; every step asks for confirmation on the terminal)
 git remote add rehearsal https://github.com/<you>/NexusAI.git
 node scripts/release/dry-run-lts-cut.mjs --execute --remote rehearsal \
-  --target-version 3.8.58 --previous-tag v3.8.57 --advisory freeze,base-green
+  --target-version 3.8.58 --previous-tag v1.0.0 --advisory freeze,base-green
 
 # 3. Exercise the dormant workflows in the fork (workflow_dispatch where the dry-run
 #    reports a canonical-repository pin), then roll back
 node scripts/release/dry-run-lts-cut.mjs --execute --rollback --remote rehearsal \
-  --target-version 3.8.58 --previous-tag v3.8.57 --advisory freeze,base-green
+  --target-version 3.8.58 --previous-tag v1.0.0 --advisory freeze,base-green
 ```
 
 Development bump commit-ը կառուցված է git plumbing-ով (աշխատող ծառ չի դիպչում) և բախվում է նույն հինգ ֆայլերին, ինչ ցիկլային բաց կոմիտը՝ `package.json`, `open-sse/package.json`, `electron/package.json`, `package-lock.json` և `docs/openapi.yaml`: `[4.0.0]` CHANGELOG հատվածը և նրա i18n հայելիները բացվում են `develop` վրա այնուհետև՝ նրա առաջին PR առաջ: Սցենարը երբեք չի փոխվում npm dist-tags — rehearse of a scratch փաթեթի վրա:
@@ -410,7 +410,7 @@ Development bump commit-ը կառուցված է git plumbing-ով (աշխատո
 gh workflow run preview-artifact.yml -f pr_number=<N>   # or add the `preview-artifact` label
 gh run download <run-id> --name preview-artifact-pr<N>-<sha7> --dir preview
 cd preview && sha256sum -c SHA256SUMS
-gh attestation verify nexusai-*.tgz --repo cheaper-inference/NexusAI
+gh attestation verify nexusai-*.tgz --repo kumarsumit68439-code/nexus-ai
 npm install -g ./nexusai-*.tgz                          # preview install
 ```
 

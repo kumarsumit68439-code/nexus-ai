@@ -41,8 +41,8 @@ Kode Etik ini berlaku di semua ruang komunitas, dan juga berlaku ketika seseoran
 ## Pelaksanaan
 
 Contoh perilaku yang kasar, melecehkan, atau perilaku yang tidak dapat diterima dapat dilaporkan kepada tokoh masyarakat yang bertanggung jawab atas penegakan hukum dengan membuka penasihat keamanan swasta di
-<https://github.com/cheaper-inference/NexusAI/security/advisories/new>
-atau dengan mengirim email kepada pengelola di diegosouza.pw@outlook.com. Untuk insiden sensitif keamanan, lihat [`SECURITY.md`](SECURITY.md). Semua keluhan akan ditinjau dan diselidiki dengan segera dan adil.
+<https://github.com/kumarsumit68439-code/nexus-ai/security/advisories/new>
+atau dengan mengirim email kepada pengelola di sumitjilowa34@gmail.com. Untuk insiden sensitif keamanan, lihat [`SECURITY.md`](SECURITY.md). Semua keluhan akan ditinjau dan diselidiki dengan segera dan adil.
 
 Semua tokoh masyarakat wajib menghormati privasi dan keamanan pelapor kejadian apa pun.
 

@@ -168,8 +168,8 @@ Microsoft 365 प्रदाता में** कनेक्शन जोड�
 
 ## संदर्भ
 
-- मुद्दा: [#12779](https://github.com/cheaper-inference/NexusAI/issues/12779)
-- चर्चा: [#12756](https://github.com/cheaper-inference/NexusAI/discussions/12756)
+- मुद्दा: [#12779](https://github.com/kumarsumit68439-code/nexus-ai/issues/12779)
+- चर्चा: [#12756](https://github.com/kumarsumit68439-code/nexus-ai/discussions/12756)
 - स्रोत: `src/shared/constants/providers/web-cookie.ts` (प्रदाता परिभाषा)
 - HAR आयात: `src/shared/utils/m365HarImport.ts`
 - क्रेडेंशियल फ़ील्ड: `src/shared/providers/webSessionCredentials.ts`

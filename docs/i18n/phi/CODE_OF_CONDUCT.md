@@ -56,8 +56,8 @@ kinatawan sa isang online o offline na kaganapan.
 ## Pagpapatupad
 
 Ang mga pagkakataon ng mapang-abuso, panliligalig, o kung hindi man ay hindi katanggap-tanggap na pag-uugali ay maaaring iulat sa mga pinuno ng komunidad na responsable para sa pagpapatupad sa pamamagitan ng pagbubukas ng pribadong advisory sa seguridad sa
-<https://github.com/cheaper-inference/NexusAI/security/advisories/new>
-o sa pamamagitan ng pag-email sa maintainer sa diegosouza.pw@outlook.com. Para sa mga insidenteng sensitibo sa seguridad, tingnan [`SECURITY.md`](SECURITY.md). Lahat ng reklamo ay susuriin at iimbestigahan kaagad at patas.
+<https://github.com/kumarsumit68439-code/nexus-ai/security/advisories/new>
+o sa pamamagitan ng pag-email sa maintainer sa sumitjilowa34@gmail.com. Para sa mga insidenteng sensitibo sa seguridad, tingnan [`SECURITY.md`](SECURITY.md). Lahat ng reklamo ay susuriin at iimbestigahan kaagad at patas.
 
 Ang lahat ng mga pinuno ng komunidad ay obligadong igalang ang privacy at seguridad ng reporter ng anumang insidente.
 

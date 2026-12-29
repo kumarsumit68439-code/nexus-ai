@@ -244,7 +244,7 @@ Mejeeji fọọmu kọ ọkan 5dive** profaili auth** , ati gbogbo ijoko `claude
 
 Bọtini API ti wa ni ọwọ si 5dive lori** stdin** (`--api-key=-`), nitorina ko han ni igbejade `ps`.
 
-Ntọkasi profaili ni ohun NexusAI** konbo** kuku ju awoṣe kan jẹ ohun ti n gba olupese ọkọ oju-omi ọkọ oju-omi kekere: nigbati aaye ipari akọkọ ti lọ lile-isalẹ aarin-tan ni ṣiṣe ti o gbasilẹ lori [#11578](https://github.com/cheaper-inference/NexusAI/issues/11578), aṣoju naa pari awọn igbesẹ ti o ku lori isubu ati pe ko jade kuro ni ita.
+Ntọkasi profaili ni ohun NexusAI** konbo** kuku ju awoṣe kan jẹ ohun ti n gba olupese ọkọ oju-omi ọkọ oju-omi kekere: nigbati aaye ipari akọkọ ti lọ lile-isalẹ aarin-tan ni ṣiṣe ti o gbasilẹ lori [#11578](https://github.com/kumarsumit68439-code/nexus-ai/issues/11578), aṣoju naa pari awọn igbesẹ ti o ku lori isubu ati pe ko jade kuro ni ita.
 
 ---
 

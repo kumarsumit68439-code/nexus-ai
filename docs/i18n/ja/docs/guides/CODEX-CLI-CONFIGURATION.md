@@ -467,7 +467,7 @@ codex debug models --bundled       # バンドルされたモデルカタログ�
 | セッションがアカウントの切り替えを繰り返す/ターン間でプロンプトキャッシュの連続性が失われる | セッション アフィニティTTLは`0` (無効)                                                  | `sessionAffinityTtlMs`   |
 | クライアント側のプロンプトが表示されず、推論の途中で接続が切断される                        | ストリーム アイドル ウォッチドッグがアップストリーム チャンクなしで 10 分後に起動される | `STREAM_IDLE_TIMEOUT_MS` |
 
-関連する議論: [#7126](https://github.com/cheaper-inference/NexusAI/discussions/7126) (長いタスクのドロップ)、 [#5718](https://github.com/cheaper-inference/NexusAI/discussions/5718) (アフィニティがデフォルトでオフになる理由)。追跡: [#7287](https://github.com/cheaper-inference/NexusAI/issues/7287) 。
+関連する議論: [#7126](https://github.com/kumarsumit68439-code/nexus-ai/discussions/7126) (長いタスクのドロップ)、 [#5718](https://github.com/kumarsumit68439-code/nexus-ai/discussions/5718) (アフィニティがデフォルトでオフになる理由)。追跡: [#7287](https://github.com/kumarsumit68439-code/nexus-ai/issues/7287) 。
 
 ### 1. セッション アフィニティ— 1 つの会話を 1 つのアカウントに固定します
 

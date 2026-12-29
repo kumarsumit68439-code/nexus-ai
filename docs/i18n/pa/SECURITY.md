@@ -9,7 +9,7 @@
 ਜੇਕਰ ਤੁਸੀਂ NexusAI ਵਿੱਚ ਸੁਰੱਖਿਆ ਕਮਜ਼ੋਰੀ ਲੱਭਦੇ ਹੋ, ਤਾਂ ਕਿਰਪਾ ਕਰਕੇ ਇਸਦੀ ਜ਼ਿੰਮੇਵਾਰੀ ਨਾਲ ਰਿਪੋਰਟ ਕਰੋ:
 
 1. **DO NOT** ਇੱਕ ਜਨਤਕ GitHub ਮੁੱਦਾ ਖੋਲ੍ਹੋ
-2. [GitHub ਸੁਰੱਖਿਆ ਸਲਾਹ ਦੀ](https://github.com/cheaper-inference/NexusAI/security/advisories/new) ਵਰਤੋਂ ਕਰੋ
+2. [GitHub ਸੁਰੱਖਿਆ ਸਲਾਹ ਦੀ](https://github.com/kumarsumit68439-code/nexus-ai/security/advisories/new) ਵਰਤੋਂ ਕਰੋ
 3. ਸ਼ਾਮਲ ਕਰੋ: ਵਰਣਨ, ਪ੍ਰਜਨਨ ਕਦਮ, ਅਤੇ ਸੰਭਾਵੀ ਪ੍ਰਭਾਵ
 
 ## ਜਵਾਬ ਦੀ ਸਮਾਂ-ਸੀਮਾ
@@ -37,7 +37,7 @@
 
 - **`stable/v3` ਕੀ ਪ੍ਰਾਪਤ ਹੁੰਦਾ ਹੈ:** ਬੱਗ ਫਿਕਸ, ਸੁਰੱਖਿਆ ਪੈਚ ਅਤੇ ਪ੍ਰਦਾਤਾ ਅੱਪਡੇਟ। ਨਵੀਆਂ ਵਿਸ਼ੇਸ਼ਤਾਵਾਂ v4 ਚੈਨਲ 'ਤੇ ਜਾਂਦੀਆਂ ਹਨ; LTS ਲਾਈਨ ਸਥਿਰਤਾ-ਪਹਿਲੀ ਹੈ। `npm install nexusai` ( `latest` ਡਿਸਟ-ਟੈਗ) ਪੂਰੇ v4 ਚੱਕਰ ਦੌਰਾਨ v3 'ਤੇ ਰਹਿੰਦਾ ਹੈ।
 - **ਵਿੰਡੋ ਦੀ ਮਿਆਦ:** `stable/v3` ਪ੍ਰਾਪਤ ਕਰਦਾ ਹੈ** 3.9.0 ਕੱਟ ਤੋਂ ਬਾਅਦ 12 ਮਹੀਨਿਆਂ ਲਈ, ਜਾਂ v4.0.0 ਤੋਂ 90 ਦਿਨਾਂ ਬਾਅਦ, ਜੋ ਵੀ ਬਾਅਦ ਵਿੱਚ ਹੋਵੇ, `latest` — ਵਜੋਂ ਪ੍ਰਕਾਸ਼ਿਤ ਹੋਣ ਤੱਕ ਸੁਰੱਖਿਆ ਫਿਕਸ ਅਤੇ ਗੰਭੀਰ ਰਿਗਰੈਸ਼ਨ** . ਨਤੀਜਾ ਸਮਾਪਤੀ ਮਿਤੀ 3.9.0 ਰੀਲੀਜ਼ ਨੋਟਸ ਅਤੇ [`ROADMAP.md`](../../../ROADMAP.md) ਵਿੱਚ ਰਿਕਾਰਡ ਕੀਤੀ ਜਾਂਦੀ ਹੈ ਜਦੋਂ ਕੱਟ ਹੁੰਦਾ ਹੈ।
-- **LTS ਲਾਈਨ ਵਿੱਚ ਇੱਕ ਕਮਜ਼ੋਰੀ ਦੀ ਰਿਪੋਰਟ ਕਰਨਾ:** ਉਹੀ ਚੈਨਲ ਜਿਵੇਂ ਕਿ ਕਿਸੇ ਹੋਰ ਸੰਸਕਰਣ — ਇੱਕ ਪ੍ਰਾਈਵੇਟ [GitHub ਸੁਰੱਖਿਆ ਸਲਾਹਕਾਰ](https://github.com/cheaper-inference/NexusAI/security/advisories/new), ਕਦੇ ਵੀ ਜਨਤਕ ਮੁੱਦਾ ਨਹੀਂ ਹੈ। ਦੱਸੋ ਕਿ ਤੁਸੀਂ ਕਿਹੜਾ ਸੰਸਕਰਣ ਟੈਸਟ ਕੀਤਾ ਹੈ (ਉਦਾਹਰਨ ਲਈ `3.9.2`); `stable/v3` ਤੇ ਜ਼ਮੀਨ ਨੂੰ ਫਿਕਸ ਕਰਦਾ ਹੈ ਅਤੇ v4 'ਤੇ ਅੱਗੇ-ਪੋਰਟ ਕੀਤਾ ਜਾਂਦਾ ਹੈ।
+- **LTS ਲਾਈਨ ਵਿੱਚ ਇੱਕ ਕਮਜ਼ੋਰੀ ਦੀ ਰਿਪੋਰਟ ਕਰਨਾ:** ਉਹੀ ਚੈਨਲ ਜਿਵੇਂ ਕਿ ਕਿਸੇ ਹੋਰ ਸੰਸਕਰਣ — ਇੱਕ ਪ੍ਰਾਈਵੇਟ [GitHub ਸੁਰੱਖਿਆ ਸਲਾਹਕਾਰ](https://github.com/kumarsumit68439-code/nexus-ai/security/advisories/new), ਕਦੇ ਵੀ ਜਨਤਕ ਮੁੱਦਾ ਨਹੀਂ ਹੈ। ਦੱਸੋ ਕਿ ਤੁਸੀਂ ਕਿਹੜਾ ਸੰਸਕਰਣ ਟੈਸਟ ਕੀਤਾ ਹੈ (ਉਦਾਹਰਨ ਲਈ `3.9.2`); `stable/v3` ਤੇ ਜ਼ਮੀਨ ਨੂੰ ਫਿਕਸ ਕਰਦਾ ਹੈ ਅਤੇ v4 'ਤੇ ਅੱਗੇ-ਪੋਰਟ ਕੀਤਾ ਜਾਂਦਾ ਹੈ।
 - **LTS ਕੱਟ 'ਤੇ ਸੁਰੱਖਿਆ ਬੇਸਲਾਈਨ:** ਮਾਪਿਆ ਸਕੈਨਰ ਸਟੇਟ, ਰੂਟ-ਗਾਰਡ ਅਤੇ ਜਨਤਕ-ਪ੍ਰਮਾਣਿਕ ਸਬੂਤ [`docs/security/LTS_SECURITY_BASELINE.md`](../../security/LTS_SECURITY_BASELINE.md) ਵਿੱਚ ਦਰਜ ਕੀਤੇ ਗਏ ਹਨ।
 
 ---
@@ -202,7 +202,7 @@ docker run -d \
   -e JWT_SECRET="$(openssl rand -base64 48)" \
   -e API_KEY_SECRET="$(openssl rand -hex 32)" \
   -e STORAGE_ENCRYPTION_KEY="$(openssl rand -hex 32)" \
-  cheaperinference/nexusai:latest
+  kumarsumit68439-code/nexusai:latest
 ```
 
 ---

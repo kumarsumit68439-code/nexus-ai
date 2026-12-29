@@ -50,7 +50,7 @@ Kun julkaisua sovitetaan, `release-freeze` -merkkiongelma avataan. Että** ei py
 Tarkista, onko avoin jäätyminen, ennen kuin oletat, että haluamasi haara on yhdistettävissä:
 
 ```bash
-gh issue list --repo cheaper-inference/NexusAI --label release-freeze --state open
+gh issue list --repo kumarsumit68439-code/nexus-ai --label release-freeze --state open
 ```
 
 Yhdistämismekaniikka (omistaja `queue` label → Mergify) on dokumentoitu [MERGE_TRAIN.md](./MERGE_TRAIN.md) -tiedostossa.

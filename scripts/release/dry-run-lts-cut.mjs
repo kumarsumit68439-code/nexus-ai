@@ -29,7 +29,7 @@
  *
  * Usage:
  *   npm run release:dry-run-lts-cut
- *   npm run release:dry-run-lts-cut -- --target-version 3.8.58 --previous-tag v3.8.57 \
+ *   npm run release:dry-run-lts-cut -- --target-version 3.8.58 --previous-tag v1.0.0 \
  *     --advisory freeze,base-green          # 3.8.58 rehearsal on the current tip
  *   node scripts/release/dry-run-lts-cut.mjs --execute --remote rehearsal
  *   node scripts/release/dry-run-lts-cut.mjs --execute --rollback --remote rehearsal
@@ -49,9 +49,9 @@ import {
 
 /** omni-queue's configuration, read at the cut source (rail gate G11). */
 const MERGE_QUEUE_CONFIG = "config/merge-queue/config.json";import { realpathSync } from "node:fs";
-export const CANONICAL_REPO = "cheaper-inference/NexusAI";
+export const CANONICAL_REPO = "kumarsumit68439-code/nexus-ai";
 /** Former names GitHub still redirects to the canonical repository (transfer of 2026-10-21). */
-export const LEGACY_REPOS = ["diegosouzapw/NexusAI"];
+export const LEGACY_REPOS = ["kumarsumit68439-code/NexusAI"];
 const PACKAGE_NAME = "nexusai";
 
 export const DEFAULTS = Object.freeze({

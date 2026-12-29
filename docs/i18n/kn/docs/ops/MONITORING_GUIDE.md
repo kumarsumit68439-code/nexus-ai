@@ -215,7 +215,7 @@ livenessProbe:
 
 **ಬೇಡ** ಪಾಯಿಂಟ್ ಕುಬೆಲೆಟ್** ಜೀವಂತಿಕೆ** `/api/monitoring/health` ನಲ್ಲಿ. ಆ ಮಾರ್ಗವು ನಿಜವಾದ DB/monitoring ಕೆಲಸವನ್ನು ಮಾಡುತ್ತದೆ ಮತ್ತು ಲೋಡ್ ಅಡಿಯಲ್ಲಿ ತಪ್ಪು-ಧನಾತ್ಮಕವಾಗಿರುತ್ತದೆ.
 
-ಸಂಬಂಧಿತ: [#10052](https://github.com/cheaper-inference/NexusAI/issues/10052) (ಈವೆಂಟ್ ಲೂಪ್ ಕಾರ್ಯನಿರತವಾಗಿರುವಾಗ ತನಿಖೆಗಳು), [#9685](https://github.com/cheaper-inference/NexusAI/issues/9685) / [#10055](https://github.com/cheaper-inference/NexusAI/pull/10055) (ಕ್ಯಾಟಲಾಗ್ ಬೆಲೆ ಹಂದಿ), [#10117](https://github.com/cheaper-inference/NexusAI/issues/10117) (ಸಂಕುಚಿತ ಟೋಕನ್-ಕೌಂಟ್ ಹಾಗ್).
+ಸಂಬಂಧಿತ: [#10052](https://github.com/kumarsumit68439-code/nexus-ai/issues/10052) (ಈವೆಂಟ್ ಲೂಪ್ ಕಾರ್ಯನಿರತವಾಗಿರುವಾಗ ತನಿಖೆಗಳು), [#9685](https://github.com/kumarsumit68439-code/nexus-ai/issues/9685) / [#10055](https://github.com/kumarsumit68439-code/nexus-ai/pull/10055) (ಕ್ಯಾಟಲಾಗ್ ಬೆಲೆ ಹಂದಿ), [#10117](https://github.com/kumarsumit68439-code/nexus-ai/issues/10117) (ಸಂಕುಚಿತ ಟೋಕನ್-ಕೌಂಟ್ ಹಾಗ್).
 
 ### systemd ವಾಚ್ಡಾಗ್ (ಫ್ರೋಜನ್ ಈವೆಂಟ್ ಲೂಪ್)
 

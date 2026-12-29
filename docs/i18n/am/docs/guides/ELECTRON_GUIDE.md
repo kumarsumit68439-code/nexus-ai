@@ -39,7 +39,7 @@ NexusAI አብሮገነብ የዴስክቶፕ አቋራጭ መተግበሪያ (W
 | `electron-builder` | `^26.18.0`                                                |
 | `electron-updater` | `^6.8.11`                                                 |
 | `better-sqlite3`   | root `^13.0.3` (Node-API prebuilds — no Electron rebuild) |
-| የመተግበሪያ ስሪት        | `3.8.56`                                                  |
+| የመተግበሪያ ስሪት        | `1.0.0`                                                  |
 | የመተግበሪያ መታወቂያ      | `online.nexusai.desktop`                                |
 | የምርት ስም            | `NexusAI`                                               |
 
@@ -208,7 +208,7 @@ spawn(process.execPath, [serverScript], {
 
 ## ራስ-አዘምን
 
-`electron-updater` ከ GitHub አቅራቢው (`cheaper-inference/NexusAI`) ጋር ይጠቀማል።
+`electron-updater` ከ GitHub አቅራቢው (`kumarsumit68439-code/nexus-ai`) ጋር ይጠቀማል።
 
 - `autoDownload = false`, `autoInstallOnAppQuit = true`
 - ክንውኖች በ `update-status` IPC `checking`፣ `available`፣ `not-available`፣ `downloading` (ከ `percent` ጋር)፣ `downloaded`፣ `error`
@@ -327,7 +327,7 @@ AppImage መፈረም ከተፈረመ — አዘጋጅ `LINUX_GPG_KEY` አማራ
 - `NexusAI-X.Y.Z-mac.dmg`, `NexusAI-X.Y.Z-arm64-mac.dmg` (macOS)
 - `NexusAI-X.Y.Z.AppImage`, `nexusai-desktop_X.Y.Z_amd64.deb` (Linux)
 
-ልቀቶች ወደ GitHub Releases (`cheaper-inference/NexusAI`) ታትመዋል፣ ይህ ደግሞ `electron-updater` አዳዲስ ስሪቶችን የሚፈትሽበት ነው።
+ልቀቶች ወደ GitHub Releases (`kumarsumit68439-code/nexus-ai`) ታትመዋል፣ ይህ ደግሞ `electron-updater` አዳዲስ ስሪቶችን የሚፈትሽበት ነው።
 
 ## መላ መፈለግ
 

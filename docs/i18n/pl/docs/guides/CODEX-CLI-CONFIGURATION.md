@@ -478,7 +478,7 @@ Dwie wartości domyślne NexusAI mogą po cichu sabotować wielogodzinne sesje C
 | Sesja ciągle przełącza konta/ciągłość pamięci podręcznej podpowiedzi zostaje utracona pomiędzy turami | Powinowactwo sesji TTL to `0` (wyłączone)                                                                   | `sessionAffinityTtlMs`   |
 | Połączenie zamiera w połowie rozumowania, bez monitu skierowanego do klienta                          | Watchdog bezczynności strumienia został uruchomiony po 10 minutach bez fragmentu przesyłania strumieniowego | `STREAM_IDLE_TIMEOUT_MS` |
 
-Powiązane dyskusje: [#7126](https://github.com/cheaper-inference/NexusAI/discussions/7126) (długie usuwanie zadań), [#5718](https://github.com/cheaper-inference/NexusAI/discussions/5718) (dlaczego powinowactwo jest domyślnie wyłączone). Śledzenie: [#7287](https://github.com/cheaper-inference/NexusAI/issues/7287).
+Powiązane dyskusje: [#7126](https://github.com/kumarsumit68439-code/nexus-ai/discussions/7126) (długie usuwanie zadań), [#5718](https://github.com/kumarsumit68439-code/nexus-ai/discussions/5718) (dlaczego powinowactwo jest domyślnie wyłączone). Śledzenie: [#7287](https://github.com/kumarsumit68439-code/nexus-ai/issues/7287).
 
 ### 1. Powinowactwo sesji — przypina jedną rozmowę do jednego konta
 

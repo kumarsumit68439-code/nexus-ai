@@ -22,7 +22,7 @@ Hər bir eniş sahibinin icazəsini və müvafiq tələb olunan yoxlamaları tə
 2. Qatar filialı üçün bir çəkmə sorğusu açın. Həmin PR cari əsas ucun öz tam CI ilə təsdiq edin. Enişdən əvvəl əsas ucunu və təsdiq edilmiş üzv başlıqlarını yenidən yoxlayın. Təsdiqlənmiş namizəd dəyişdikdə qatarı və onun CI yeniləyin.
 3. Land the train PR with a merge commit under the applicable queue mode. In live mode, the queue's `merge-ff` landing method preserves the merge commits. The original member heads become reachable from the release branch. GitHub marks the member PRs as merged and the commits retain their authors.
 
-İctimai bir nümunə [PR #21071](https://github.com/cheaper-inference/NexusAI/pull/21071) dir. O, 18 üzv PRs birləşdirdi və 2026-11-24 tarixində birləşmə öhdəliyi ilə endi.
+İctimai bir nümunə [PR #21071](https://github.com/kumarsumit68439-code/nexus-ai/pull/21071) dir. O, 18 üzv PRs birləşdirdi və 2026-11-24 tarixində birləşmə öhdəliyi ilə endi.
 
 `main` dan növbəti buraxılış filialına sinxronizasiya da birləşmə öhdəliyi vasitəsilə həyata keçirilir. Sonrakı sinxronizasiyalar üçün `main` nəslinin qorunması tələb olunur. [İş ağacının izolyasiyasına](WORKTREE_ISOLATION.md#sync-back-landings-are-merge-commits-never-squash) baxın.
 

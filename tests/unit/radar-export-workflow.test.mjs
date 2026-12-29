@@ -10,10 +10,10 @@ const WORKFLOW = load(
 );
 const SELECTOR = new URL("../../scripts/release/radar-export-target.mjs", import.meta.url);
 const SCHEDULE_GUARD =
-  "github.event_name != 'schedule' || github.repository == 'cheaper-inference/NexusAI'";
+  "github.event_name != 'schedule' || github.repository == 'kumarsumit68439-code/nexus-ai'";
 const TARGET = "${{ needs.resolve-target.outputs.target }}";
 const REMOTE_HEADS = [
-  `${"a".repeat(40)}\trefs/heads/release/v3.8.55`,
+  `${"a".repeat(40)}\trefs/heads/release/v1.0.0`,
   `${"b".repeat(40)}\trefs/heads/release/v3.9.0-rc`,
   `${"c".repeat(40)}\trefs/heads/release/v3.8.9`,
 ];
@@ -23,15 +23,15 @@ test("radar export chooses the highest stable release numerically", async () => 
   assert.equal(
     pickHighestReleaseBranch([
       "release/v3.8.9",
-      "release/v3.8.55",
+      "release/v1.0.0",
       "release/v3.8.54",
       "release/v3.9.0-rc",
       "main",
     ]),
-    "release/v3.8.55"
+    "release/v1.0.0"
   );
   assert.equal(pickHighestReleaseBranch(["release/v3.9.0", "release/v3.10.0"]), "release/v3.10.0");
-  assert.equal(pickHighestReleaseBranch(REMOTE_HEADS), "release/v3.8.55");
+  assert.equal(pickHighestReleaseBranch(REMOTE_HEADS), "release/v1.0.0");
   assert.equal(pickHighestReleaseBranch([]), null);
 });
 
@@ -44,7 +44,7 @@ test("radar export target CLI reads remote heads from stdin and fails without a 
 
   const selected = run(REMOTE_HEADS);
   assert.equal(selected.status, 0, selected.stderr);
-  assert.equal(selected.stdout.trim(), "release/v3.8.55");
+  assert.equal(selected.stdout.trim(), "release/v1.0.0");
 
   const noStable = run([REMOTE_HEADS[1]]);
   assert.equal(typeof noStable.status, "number");

@@ -10,7 +10,7 @@
 
 ```bash
 mkdir nexusai && cd nexusai
-BASE=https://raw.githubusercontent.com/cheaper-inference/NexusAI/v3.8.56
+BASE=https://raw.githubusercontent.com/kumarsumit68439-code/nexus-ai/v1.0.0
 curl -fsSLO "$BASE/docker-compose.selfhost.yml"
 curl -fsSLO "$BASE/.env.selfhost.example"
 cp .env.selfhost.example .env      # then edit the 2 lines marked "EDIT ME"
@@ -51,7 +51,7 @@ Laadige kaks isehosti faili alla tühja kataloogi, mis on kinnitatud väljalaske
 
 ```bash
 mkdir nexusai && cd nexusai
-BASE=https://raw.githubusercontent.com/cheaper-inference/NexusAI/v3.8.56
+BASE=https://raw.githubusercontent.com/kumarsumit68439-code/nexus-ai/v1.0.0
 curl -fsSLO "$BASE/docker-compose.selfhost.yml"
 curl -fsSLO "$BASE/.env.selfhost.example"
 cp .env.selfhost.example .env
@@ -84,7 +84,7 @@ Teistel muutujatel (`DASHBOARD_PORT`, `API_PORT`, `LIVE_WS_PORT`, `NEXUSAI_MEMOR
 docker compose -f docker-compose.selfhost.yml up -d
 ```
 
-Tõmbab `cheaperinference/nexusai:latest` (mitme kaarega AMD64 + ARM64, ~ 530 MB tihendatud) ja `redis:8.8.5-alpine`, käivitab mõlemad ja ootab, kuni Redis on terve, enne kui rakendus käivitub.
+Tõmbab `kumarsumit68439-code/nexusai:latest` (mitme kaarega AMD64 + ARM64, ~ 530 MB tihendatud) ja `redis:8.8.5-alpine`, käivitab mõlemad ja ootab, kuni Redis on terve, enne kui rakendus käivitub.
 
 ### 3. samm — kinnitamine (30 s)
 
@@ -134,7 +134,7 @@ Pakkuja valiku kohta vaadake [tasuta tasandite juhendit.](./FREE-TIERS-GUIDE.md)
 
 ## Konteineri suuruse määramine
 
-Pildi nööpnõelad `NEXUSAI_MEMORY_MB=1024`. Sellest piisab armatuurlaua ja kerge vestluse jaoks.** Kodeerivad ained** (`POST /v1/responses` alates Claude Code, Codex, Grok, …) säilitavad tihendamise ajal mitu suurt kontekstigraafikut ja võivad katkestada V8 ~ 12 GiB vana ruumi kahe kattuva pika konteksti ( [#7849](https://github.com/cheaper-inference/NexusAI/issues/7849) ) all.
+Pildi nööpnõelad `NEXUSAI_MEMORY_MB=1024`. Sellest piisab armatuurlaua ja kerge vestluse jaoks.** Kodeerivad ained** (`POST /v1/responses` alates Claude Code, Codex, Grok, …) säilitavad tihendamise ajal mitu suurt kontekstigraafikut ja võivad katkestada V8 ~ 12 GiB vana ruumi kahe kattuva pika konteksti ( [#7849](https://github.com/kumarsumit68439-code/nexus-ai/issues/7849) ) all.
 
 `.env.selfhost.example` vaikimisi on `NEXUSAI_MEMORY_MB=2048` — on turvaline põrand ühele kodeerimisagente käitavale kasutajale. Tõstke seda, kui levitate palju mudeleid paralleelselt (fusioonikombinatsioonid) või vajutate `FATAL ERROR: Reached heap limit`:
 
@@ -160,7 +160,7 @@ See käivitab Next.js eraldiseisva serveri otse teie hostis samades portides. Se
 Allikast (ainult arendus — mitte juurutustee):
 
 ```bash
-git clone https://github.com/cheaper-inference/NexusAI.git
+git clone https://github.com/kumarsumit68439-code/nexus-ai.git
 cd NexusAI
 npm install
 npm run build && npm start

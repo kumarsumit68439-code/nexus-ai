@@ -133,7 +133,7 @@ På en ikke-streaming-forespørsel, hva som skjer etter at modellen kaller en in
 - **Flagg av (standard).** NexusAI kjører ferdigheten og legger resultatet til responsen, som beskrevet i [Tool Call Interception](#tool-call-interception), men den kaller ikke modellen igjen, så modellen ser aldri resultatet. På Chat-fullføringer ender svaret fortsatt med modellens verktøykall (`finish_reason: "tool_calls"`) og bærer utdataene i `tool_results`. For å fortsette må klienten selv sende resultatet tilbake.
 - **Flagg på.** For chatfullføringer (`/v1/chat/completions`) og Anthropic -meldinger (`/v1/messages`), sender NexusAI ferdighetsresultatene tilbake til modellen og returnerer modellens neste svar (`src/lib/skills/serverOwnedToolLoop.ts`). Den foretar maksimalt 3 oppfølgingssamtaler (`MAX_FOLLOW_UPS`) innenfor et budsjett på 120 sekunder (`LOOP_BUDGET_MS`). Sløyfen stopper tidlig, og responsen bærer ferdighetsresultatene som er samlet så langt, når modellen også kaller et verktøy klienten deklarerte, når verktøyutgangen når sin størrelsesgrense, eller når oppfølgingstallene eller tidsbudsjettet går ut.
 
-Løkken kjører bare for de to APIs. Den kjører aldri for streamingforespørsler eller for svarene API (`/v1/responses`), uansett hva flagget sier (`open-sse/handlers/chatCore/serverOwnedToolLoopGate.ts`). Å kjøre den på strømmeforespørsler spores i [#22478](https://github.com/cheaper-inference/NexusAI/issues/22478).
+Løkken kjører bare for de to APIs. Den kjører aldri for streamingforespørsler eller for svarene API (`/v1/responses`), uansett hva flagget sier (`open-sse/handlers/chatCore/serverOwnedToolLoopGate.ts`). Å kjøre den på strømmeforespørsler spores i [#22478](https://github.com/kumarsumit68439-code/nexus-ai/issues/22478).
 
 ---
 

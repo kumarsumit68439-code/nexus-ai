@@ -21,15 +21,15 @@ npm install -g nexusai
 ### ვარიანტი B: Docker
 
 ```bash
-docker run -d --name nexusai -p 20128:20128 cheaperinference/nexusai:latest
+docker run -d --name nexusai -p 20128:20128 kumarsumit68439-code/nexusai:latest
 ```
 
-`:latest` არის უმაღლესი** გამოქვეყნდა** სტაბილური SemVer. ამას აკეთებს** არა** ტრეკი git `main`. PIN `cheaperinference/nexusai:X.Y.Z` GitOps სთვის. იხილეთ [სურათის ტეგები / გამოშვების არხები](../guides/DOCKER_GUIDE.md#release-channels).
+`:latest` არის უმაღლესი** გამოქვეყნდა** სტაბილური SemVer. ამას აკეთებს** არა** ტრეკი git `main`. PIN `kumarsumit68439-code/nexusai:X.Y.Z` GitOps სთვის. იხილეთ [სურათის ტეგები / გამოშვების არხები](../guides/DOCKER_GUIDE.md#release-channels).
 
 ### ვარიანტი C: წყაროდან
 
 ```bash
-git clone https://github.com/cheaper-inference/NexusAI.git
+git clone https://github.com/kumarsumit68439-code/nexus-ai.git
 cd NexusAI
 npm install
 npm run dev
@@ -164,4 +164,4 @@ NexusAI ავტომატურად გამოტოვებს გა�
 
 - **[პრობლემების მოგვარება](../guides/TROUBLESHOOTING.md)** — საერთო პრობლემები და გამოსწორებები
 - **[Discord](https://discord.gg/U47eFqAXCn)** — საზოგადოების მხარდაჭერა
-- **[GitHub საკითხები](https://github.com/cheaper-inference/NexusAI/issues)** — შეატყობინეთ შეცდომების შესახებ
+- **[GitHub საკითხები](https://github.com/kumarsumit68439-code/nexus-ai/issues)** — შეატყობინეთ შეცდომების შესახებ

@@ -276,7 +276,7 @@ Detta händer en gång vid första uppstart efter uppgradering. Använd `migrate
 
 ## 1proxy gratis proxymarknadsplats
 
-> 🆕** Bidragit av [@oyi77](https://github.com/oyi77)** — PR [#1847](https://github.com/cheaper-inference/NexusAI/pull/1847) (utgåva [#1788](https://github.com/cheaper-inference/NexusAI/issues/1788) )
+> 🆕** Bidragit av [@oyi77](https://github.com/oyi77)** — PR [#1847](https://github.com/kumarsumit68439-code/nexus-ai/pull/1847) (utgåva [#1788](https://github.com/kumarsumit68439-code/nexus-ai/issues/1788) )
 
 NexusAI integreras med** [1 proxy](https://1proxy-api.aitradepulse.com)** gemenskapsplattform att ge tillgång till** hundratals gratis, validerade proxyservrar** från hela världen. Detta är perfekt för användare som inte har sin egen proxyinfrastruktur.
 

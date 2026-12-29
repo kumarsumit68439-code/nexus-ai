@@ -225,7 +225,7 @@ Is codanna stoic iad na comhaid a luann sé de spleáchas foinse oscailte dearbh
      [System.IO.File]::ReadAllBytes("$PWD\NexusAI.Setup.<version>.exe"))
    [Convert]::ToBase64String($b)
    ```
-   Caithfidh an t-aschur a bheith ag teacht le `latest.yml` → `sha512`. Mura ndéanann sé, scrios an comhad agus ath-íoslódáil ó [leathanach eisiúintí GitHub](https://github.com/cheaper-inference/NexusAI/releases) amháin .
+   Caithfidh an t-aschur a bheith ag teacht le `latest.yml` → `sha512`. Mura ndéanann sé, scrios an comhad agus ath-íoslódáil ó [leathanach eisiúintí GitHub](https://github.com/kumarsumit68439-code/nexus-ai/releases) amháin .
 2. **Athchóirigh + eisiamh** — na hítimí ais-rollta ó coraintín a chur ar ais agus cuir eisiamh le haghaidh `%LOCALAPPDATA%\Programs\NexusAI` (Socruithe Kaspersky → → Bagairtí agus Eisiaimh), ansin athshuiteáil.
 3. **Tuairiscigh an dearfach bréagach** — <https://opentip.kaspersky.com/> Cuireann tuairiscí FP arna gcur isteach ag an úsáideoir dlús leis an liostú ceadaithe i ndáiríre.
 
@@ -409,7 +409,7 @@ féach [`docs/guides/KIRO_SETUP.md`](./KIRO_SETUP.md).
 2. **Réiteach buan:** Ceangail le IPv4 go sainráite trí `-p 127.0.0.1:20128:20128` a úsáid i do ordú `docker run`:
    ```bash
    docker run -d --name nexusai --restart unless-stopped --stop-timeout 40 \
-     -p 127.0.0.1:20128:20128 -v nexusai-data:/app/data cheaperinference/nexusai:latest
+     -p 127.0.0.1:20128:20128 -v nexusai-data:/app/data kumarsumit68439-code/nexusai:latest
    ```
    Cuireann sé seo an ceangal IPv4 i bhfeidhm agus seachnaíonn sé freisin an seachfhreastalaí a nochtadh ar chomhéadain uile an óstaigh.
 
@@ -814,7 +814,7 @@ Tuilleadh comharthaí:
 
 ## Fós i bhfostú?
 
-- **GitHub Saincheisteanna** : [github.com/cheaper-inference/NexusAI/issues](https://github.com/cheaper-inference/NexusAI/issues)
+- **GitHub Saincheisteanna** : [github.com/kumarsumit68439-code/nexus-ai/issues](https://github.com/kumarsumit68439-code/nexus-ai/issues)
 - **Ailtireacht** : Féach [`docs/architecture/ARCHITECTURE.md`](../architecture/ARCHITECTURE.md) le haghaidh sonraí inmheánacha
 - **Tagairt API** : Féach [`docs/reference/API_REFERENCE.md`](../reference/API_REFERENCE.md) do gach críochphointe
 - **Painéal na Sláinte** : Seiceáil** Dashboard → Sláinte** le haghaidh stádas córais fíor-ama

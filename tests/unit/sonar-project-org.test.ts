@@ -1,7 +1,7 @@
 /**
  * SonarCloud analyses go to the Cheaper Inference organization's project. Until 2026-11-19 the
- * scanner still sent every PR analysis to the personal project diegosouzapw_NexusAI
- * (CI log: "Project key: diegosouzapw_NexusAI", "Organization key: diegosouzapw"), a month
+ * scanner still sent every PR analysis to the personal project kumarsumit68439-code_NexusAI
+ * (CI log: "Project key: kumarsumit68439-code_NexusAI", "Organization key: kumarsumit68439-code"), a month
  * after the repository moved to the cheaper-inference GitHub organization.
  */
 import test from "node:test";

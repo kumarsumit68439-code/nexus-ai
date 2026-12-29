@@ -970,7 +970,7 @@
       "notRequired": "Radar hiện không yêu cầu ngôi sao GitHub.",
       "forgotten": "Đã xóa ủy quyền sao radar.",
       "not_starred": "Chúng tôi chưa thể tìm thấy ngôi sao của bạn. Gắn dấu sao cho kho lưu trữ, sau đó kiểm tra lại.",
-      "recheckHint": "Truy cập https://github.com/cheaper-inference/NexusAI, sau đó chạy radar star --recheck đa tuyến.",
+      "recheckHint": "Truy cập https://github.com/kumarsumit68439-code/nexus-ai, sau đó chạy radar star --recheck đa tuyến.",
       "expired": "ủy quyền GitHub đã hết hạn. Chạy lại lệnh.",
       "denied": "ủy quyền GitHub đã bị từ chối.",
       "tryLater": "Xác minh sao radar tạm thời không khả dụng. Hãy thử lại sau.",

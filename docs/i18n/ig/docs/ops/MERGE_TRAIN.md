@@ -22,7 +22,7 @@ Omni kwụ n'ahịrị na-achịkwa ọdịda n'ime `release/vX.Y.Z`. Gụọ `m
 2. Mepee arịrịọ ịdọrọ maka alaka ụgbọ oloko. Kwado PR ahụ jiri CI nke ya zuru oke n'ọnụ ntọala dị ugbu a. Lelee ntụzịaka isi na isi ndị otu akwadoro tupu ịdatuo. Mee ka ụgbọ oloko na CI nwee ume mgbe onye ndoro-ndoro anya gbanwere.
 3. Wetuo PR ụgbọ oloko ahụ na njikọ njikọta n'okpuru ọnọdụ kwụ n'ahịrị. N'ụdị ndụ, usoro mgbada `merge-ff` kwụ n'ahịrị na-echekwa njikọ aka. Ndị isi ndị otu mbụ na-aghọ ndị a na-enweta site na ngalaba ntọhapụ. GitHub na-akara onye otu PRs ka ejikọta ya na ihe omume ahụ na-ejigide ndị odee ha.
 
-Ihe atụ ọha bụ [PR #21071](https://github.com/cheaper-inference/NexusAI/pull/21071). Ọ jikọtara ndị otu PRs 18 wee rute na njikọta ọnụ na 2026-11-24.
+Ihe atụ ọha bụ [PR #21071](https://github.com/kumarsumit68439-code/nexus-ai/pull/21071). Ọ jikọtara ndị otu PRs 18 wee rute na njikọta ọnụ na 2026-11-24.
 
 Mmekọrịta-azụ si `main` gaa na ngalaba ntọhapụ na-esote ga-agbadata site na ntinye aka. Achọrọ ichekwa nna nna `main` maka mmekọ-azụ. Lee [Mwepu nke Worktree](WORKTREE_ISOLATION.md#sync-back-landings-are-merge-commits-never-squash).
 

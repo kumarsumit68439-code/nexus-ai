@@ -36,7 +36,7 @@ npm run test:e2e           # opsional tetapi disarankan
 
 `npm-publish.yml` menerbitkan melalui** npm Penerbitan Tepercaya (OIDC)** secara default: tugas `stage-npm` (dihosting di Github) menukar id-token GitHub dengan kredensial npm yang berumur pendek untuk proses tersebut — tidak ada token npm yang berumur panjang di rahasia repositori, tidak ada perintah 2FA, asal terlampir. Itu adalah sanksi bypass npm karena token yang melewati 2FA sudah dihentikan; itu memulihkan aliran otomatis sepenuhnya yang dimiliki proyek hingga v3.8.48 sambil menjaga jaminan WS1.3 (token yang bocor tidak dapat dipublikasikan sendiri — tidak ada token).
 
-**Penyiapan satu kali (pemilik):** npmjs.com paket → `nexusai` → Pengaturan → _Penerbit Tepercaya_ → GitHub: pemilik `diegosouzapw`, repo `NexusAI`, alur kerja `npm-publish.yml` (lingkungan: tidak ada). Sampai hal itu terjadi, langkah otomatis gagal dengan `ENEEDAUTH`: pengiriman ulang dengan `publish_mode=staged` (di bawah) atau `direct`.
+**Penyiapan satu kali (pemilik):** npmjs.com paket → `nexusai` → Pengaturan → _Penerbit Tepercaya_ → GitHub: pemilik `kumarsumit68439-code`, repo `NexusAI`, alur kerja `npm-publish.yml` (lingkungan: tidak ada). Sampai hal itu terjadi, langkah otomatis gagal dengan `ENEEDAUTH`: pengiriman ulang dengan `publish_mode=staged` (di bawah) atau `direct`.
 
 Kirimkan `npm-publish.yml` pada calon referensi dengan `dry_run=true` untuk memvalidasi tarballnya dan memasang matriks tanpa memublikasikan. Ringkasan proses mencatat SHA-256.
 
@@ -59,9 +59,9 @@ Alur kerja npm-publish tidak lagi diterbitkan secara langsung: ia mem-boot tarba
 
 **Docker Hub `latest` (diperlukan pada setiap penerbitan SemVer stabil):** alur kerja `docker-publish` harus diberi tag** keduanya** `X.Y.Z` dan, jika `should-promote-latest.sh` setuju, ini adalah SemVer stabil tertinggi, `:latest` dengan** intisari yang sama** . Setelah pekerjaan: Intisari `latest` hub sama dengan intisari SemVer baru dan `last_updated` dipindahkan. Jangan tinggalkan `:latest` di versi lama sementara catatan rilis membahas tentang perbaikan yang hanya ada di git. Mulai cepat penulisan menggunakan `:latest`; GitOps harus terus menyematkan `X.Y.Z`. Lihat [saluran rilis Docker](../guides/DOCKER_GUIDE.md#release-channels) dan #10317.
 
-**repositori organisasi Docker Hub (`cheaperinference/nexusai`):** Docker Hub tidak dapat memindahkan repositori antar namespace, jadi `diegosouzapw/nexusai` menyimpan riwayat penarikannya dan setiap rilis, dan tugas `mirror-org-dockerhub` dari `docker-publish` menyalin setiap versi yang dirilis (dan `:latest` saat dipromosikan) dari `ghcr.io/cheaper-inference/nexusai` ke repositori organisasi. Dibutuhkan rahasia `DOCKERHUB_ORG_USERNAME` / `DOCKERHUB_ORG_TOKEN` ; tanpa mereka, pekerjaan tetap hijau dengan peringatan "Docker Hub org mirror dilewati" dan pendaftar lainnya menerbitkan secara normal. Untuk menerbitkan versi rilis di sana nanti, jalankan** Tindakan → Cerminkan gambar Docker ke Docker Hub org → Jalankan alur kerja** dengan `version=X.Y.Z` (dan `promote_latest` untuk versi stabil tertinggi): ia menyalin gambar yang ada, tanpa membangun kembali. Ikhtisar Docker Hub repositori tersebut diatur secara manual: API yang mengeditnya menolak Token Akses Organisasi. Tempelkan konten `deploy/dockerhub/README.md`, file yang sama dengan alur kerja publikasikan yang dikirim ke `diegosouzapw/nexusai`.
+**repositori organisasi Docker Hub (`kumarsumit68439-code/nexusai`):** Docker Hub tidak dapat memindahkan repositori antar namespace, jadi `kumarsumit68439-code/nexusai` menyimpan riwayat penarikannya dan setiap rilis, dan tugas `mirror-org-dockerhub` dari `docker-publish` menyalin setiap versi yang dirilis (dan `:latest` saat dipromosikan) dari `ghcr.io/cheaper-inference/nexusai` ke repositori organisasi. Dibutuhkan rahasia `DOCKERHUB_ORG_USERNAME` / `DOCKERHUB_ORG_TOKEN` ; tanpa mereka, pekerjaan tetap hijau dengan peringatan "Docker Hub org mirror dilewati" dan pendaftar lainnya menerbitkan secara normal. Untuk menerbitkan versi rilis di sana nanti, jalankan** Tindakan → Cerminkan gambar Docker ke Docker Hub org → Jalankan alur kerja** dengan `version=X.Y.Z` (dan `promote_latest` untuk versi stabil tertinggi): ia menyalin gambar yang ada, tanpa membangun kembali. Ikhtisar Docker Hub repositori tersebut diatur secara manual: API yang mengeditnya menolak Token Akses Organisasi. Tempelkan konten `deploy/dockerhub/README.md`, file yang sama dengan alur kerja publikasikan yang dikirim ke `kumarsumit68439-code/nexusai`.
 
-Alur kerja yang sama juga menyalin setiap rilis ke paket GHCR lama `ghcr.io/diegosouzapw/nexusai` hingga 30-06-2027, sehingga instalasi yang masih disematkan padanya terus diperbarui; indeksnya membawa deskripsi "dipindahkan ke `ghcr.io/cheaper-inference/nexusai`". Itu memerlukan rahasia `GHCR_LEGACY_TOKEN` (token akses pribadi klasik `diegosouzapw` dengan `write:packages`); tanpanya pekerjaan itu akan dilewati dengan peringatan "Legacy GHCR mirror skipped".
+Alur kerja yang sama juga menyalin setiap rilis ke paket GHCR lama `ghcr.io/kumarsumit68439-code/nexusai` hingga 30-06-2027, sehingga instalasi yang masih disematkan padanya terus diperbarui; indeksnya membawa deskripsi "dipindahkan ke `ghcr.io/cheaper-inference/nexusai`". Itu memerlukan rahasia `GHCR_LEGACY_TOKEN` (token akses pribadi klasik `kumarsumit68439-code` dengan `write:packages`); tanpanya pekerjaan itu akan dilewati dengan peringatan "Legacy GHCR mirror skipped".
 
 ### Gambar kandidat untuk rilis beku
 
@@ -71,7 +71,7 @@ Alur kerja yang sama juga menyalin setiap rilis ke paket GHCR lama `ghcr.io/dieg
 
 Setelah alur kerja mencapai cabang default, [alur kerja gambar DigitalOcean Marketplace](../../.github/workflows/digitalocean-marketplace.yml) dapat mengikuti kesuksesan** Publikasikan ke Docker Hub** dijalankan untuk tag stabil. Variabel repositori `DO_MARKETPLACE_AUTO` defaultnya adalah pengiriman manual hanya jika tidak disetel atau `off`. Gunakan `build` untuk snapshot dan HTTPS smoke test atau `submit` untuk juga mengirim snapshot yang diuji untuk ditinjau. Otomatis menjalankan versi lewati dengan snapshot yang ada.
 
-Kirim secara manual dengan versi rilis untuk dibangun kembali. Pembuatan dan pengujian asap `submit=false` default; `submit=true` juga mengirimkan. Kedua pemicu memerlukan intisari yang cocok untuk tag rilis dan `cheaperinference/nexusai:latest`. Lihat [kit gambar](../../deploy/digitalocean/README.md) untuk kredensial dan verifikasi daftar.
+Kirim secara manual dengan versi rilis untuk dibangun kembali. Pembuatan dan pengujian asap `submit=false` default; `submit=true` juga mengirimkan. Kedua pemicu memerlukan intisari yang cocok untuk tag rilis dan `kumarsumit68439-code/nexusai:latest`. Lihat [kit gambar](../../deploy/digitalocean/README.md) untuk kredensial dan verifikasi daftar.
 
 ## Jalur Cepat Hotfix (label `hotfix`)
 
@@ -385,19 +385,19 @@ Jalankan proses kering pemotongan sebenarnya saat pembekuan rilis 3.9.0 masih te
 
 ```bash
 # 1. Dry-run on the current tip with rehearsal parameters
-npm run release:dry-run-lts-cut -- --target-version 3.8.58 --previous-tag v3.8.57 \
+npm run release:dry-run-lts-cut -- --target-version 3.8.58 --previous-tag v1.0.0 \
   --advisory freeze,base-green
 
 # 2. Execute against a FORK remote (origin, or any remote whose URL is the canonical
 #    repository, is refused; every step asks for confirmation on the terminal)
 git remote add rehearsal https://github.com/<you>/NexusAI.git
 node scripts/release/dry-run-lts-cut.mjs --execute --remote rehearsal \
-  --target-version 3.8.58 --previous-tag v3.8.57 --advisory freeze,base-green
+  --target-version 3.8.58 --previous-tag v1.0.0 --advisory freeze,base-green
 
 # 3. Exercise the dormant workflows in the fork (workflow_dispatch where the dry-run
 #    reports a canonical-repository pin), then roll back
 node scripts/release/dry-run-lts-cut.mjs --execute --rollback --remote rehearsal \
-  --target-version 3.8.58 --previous-tag v3.8.57 --advisory freeze,base-green
+  --target-version 3.8.58 --previous-tag v1.0.0 --advisory freeze,base-green
 ```
 
 Komitmen pengembangan dikembangkan dibuat dengan pipa git (tidak ada pohon kerja yang disentuh) dan menggabungkan lima file yang sama dengan komit siklus terbuka: `package.json`, `open-sse/package.json`, `electron/package.json`, `package-lock.json` dan `docs/openapi.yaml`. Bagian `[4.0.0]` CHANGELOG dan mirror i18nnya dibuka pada `develop` setelahnya, sebelum PR pertama. Skrip tidak pernah mengubah npm dist-tags — latih yang ada di paket awal.
@@ -410,7 +410,7 @@ Komitmen pengembangan dikembangkan dibuat dengan pipa git (tidak ada pohon kerja
 gh workflow run preview-artifact.yml -f pr_number=<N>   # or add the `preview-artifact` label
 gh run download <run-id> --name preview-artifact-pr<N>-<sha7> --dir preview
 cd preview && sha256sum -c SHA256SUMS
-gh attestation verify nexusai-*.tgz --repo cheaper-inference/NexusAI
+gh attestation verify nexusai-*.tgz --repo kumarsumit68439-code/nexus-ai
 npm install -g ./nexusai-*.tgz                          # preview install
 ```
 

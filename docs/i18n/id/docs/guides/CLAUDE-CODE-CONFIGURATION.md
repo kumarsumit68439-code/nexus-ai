@@ -71,7 +71,7 @@ Direktori kerja berbeda antar mesin, sehingga repositori yang sama dapat muncul 
 | Tajuk                      | Nilai                                                                        |
 | -------------------------- | ---------------------------------------------------------------------------- |
 | `x-nexusai-project`      | Nama proyek, misalnya `nexusai`                                            |
-| `x-nexusai-project-repo` | Remote yang dinormalisasi, misalnya `github.com/cheaper-inference/NexusAI` |
+| `x-nexusai-project-repo` | Remote yang dinormalisasi, misalnya `github.com/kumarsumit68439-code/nexus-ai` |
 
 Keduanya hanya dibaca untuk atribusi; mereka tidak pernah diteruskan ke penyedia hulu.
 

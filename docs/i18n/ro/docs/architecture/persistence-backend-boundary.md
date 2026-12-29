@@ -5,7 +5,7 @@
 ---
 
 - **Stare:** — propusă necesită aprobarea întreținătorului înainte de începerea lucrărilor de rulare
-- **Problemă de urmărire:** [#8075](https://github.com/cheaper-inference/NexusAI/issues/8075)
+- **Problemă de urmărire:** [#8075](https://github.com/kumarsumit68439-code/nexus-ai/issues/8075)
 - **Domeniu de aplicare:** Doar arhitectură de persistență; această decizie nu adaugă sau selectează o bază de date externă
 
 ## Context

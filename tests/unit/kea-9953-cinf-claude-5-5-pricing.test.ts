@@ -63,10 +63,10 @@ function expectedCostUsd(
 }
 
 for (const id of MODEL_IDS) {
-  test(`${id} on cheaperinference is priced for 1M input and 1M output`, async () => {
+  test(`${id} on kumarsumit68439-code is priced for 1M input and 1M output`, async () => {
     const row = rowFor(id);
     const tokens = { input: 1_000_000, output: 1_000_000 };
-    const result = await calculateCostDetailed("cheaperinference", id, tokens);
+    const result = await calculateCostDetailed("kumarsumit68439-code", id, tokens);
     assert.equal(result.priced, true, id);
     const expected = row.input + row.output;
     assert.ok(
@@ -79,7 +79,7 @@ for (const id of MODEL_IDS) {
     );
   });
 
-  test(`${id} on cheaperinference bills cache read and cache creation on their rates`, async () => {
+  test(`${id} on kumarsumit68439-code bills cache read and cache creation on their rates`, async () => {
     const row = rowFor(id);
     const tokens = {
       input: 1_000_000,
@@ -87,7 +87,7 @@ for (const id of MODEL_IDS) {
       cacheRead: 200_000,
       cacheCreation: 100_000,
     };
-    const result = await calculateCostDetailed("cheaperinference", id, tokens);
+    const result = await calculateCostDetailed("kumarsumit68439-code", id, tokens);
     assert.equal(result.priced, true, id);
     const expected = expectedCostUsd(row, tokens);
     assert.ok(

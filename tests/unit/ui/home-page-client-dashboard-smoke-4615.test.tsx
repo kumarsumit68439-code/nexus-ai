@@ -155,8 +155,8 @@ it("shows both versions and a restart notice when npm is already up to date", as
   version = {
     ...version,
     current: "3.8.55",
-    installedVersion: "3.8.56",
-    latest: "3.8.56",
+    installedVersion: "1.0.0",
+    latest: "1.0.0",
     channel: "npm",
     restartRequired: true,
   };
@@ -166,7 +166,7 @@ it("shows both versions and a restart notice when npm is already up to date", as
   });
 
   expect(container.querySelector('[role="status"]')?.textContent).toBe(
-    "NexusAI is running v3.8.55. Restart NexusAI to use the installed npm package (v3.8.56)."
+    "NexusAI is running v1.0.0. Restart NexusAI to use the installed npm package (v1.0.0)."
   );
   expect(container.textContent).not.toContain("Update Available");
 });

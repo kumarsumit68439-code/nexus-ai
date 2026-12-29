@@ -8,13 +8,13 @@
 
 |                                       |                                                                                                                                         |
 | ------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------- |
-| **ഇൻസ്റ്റാൾ ചെയ്യുക (VS കോഡ്)**       | [ചന്തസ്ഥലം → `diegosouzapw.omnicopilot`](https://marketplace.visualstudio.com/items?itemName=diegosouzapw.omnicopilot)                  |
-| **ഇൻസ്റ്റാൾ ചെയ്യുക ( VSX തുറക്കുക)** | [VSX](https://open-vsx.org/extension/diegosouzapw/omnicopilot) — തുറക്കുന്നതിന് അനുയോജ്യമായ ഭാഷാ മോഡൽ ദാതാവും ചാറ്റ് APIs യും ആവശ്യമാണ് |
+| **ഇൻസ്റ്റാൾ ചെയ്യുക (VS കോഡ്)**       | [ചന്തസ്ഥലം → `kumarsumit68439-code.omnicopilot`](https://marketplace.visualstudio.com/items?itemName=kumarsumit68439-code.omnicopilot)                  |
+| **ഇൻസ്റ്റാൾ ചെയ്യുക ( VSX തുറക്കുക)** | [VSX](https://open-vsx.org/extension/kumarsumit68439-code/omnicopilot) — തുറക്കുന്നതിന് അനുയോജ്യമായ ഭാഷാ മോഡൽ ദാതാവും ചാറ്റ് APIs യും ആവശ്യമാണ് |
 | **ഉറവിടം / പ്രശ്നങ്ങൾ**               | [github.com/cheaper-inference/OmniCopilot](https://github.com/cheaper-inference/OmniCopilot) (MIT)                                      |
 | **ആവശ്യമാണ്**                         | VS കോഡ് 1.104 + ( GitHub സൈൻ-ഇൻ അല്ലെങ്കിൽ Copilot പ്ലാൻ ഇല്ലാതെ ഇത് ഉപയോഗിക്കാൻ 1.122 + )                                              |
 | **നിലവിലെ റിലീസ്**                    | രണ്ട് സ്റ്റോറുകളിലുംOmniCopilot v1.5.5 (2026-12-13 റിലീസ് ചെയ്തു)                                                                       |
 
-സ്നാപ്പ്ഷോട്ട് സ്റ്റോർ ഓണാണ്** 2026-12-02 (13:25 UTC)** , നിലവിലെ റിലീസ്:** 54,469 മാർക്കറ്റ്പ്ലേസ് ഇൻസ്റ്റാൾ ചെയ്യുന്നു** ഒപ്പം** 23,856 VSX ഡൗൺലോഡുകൾ തുറക്കുക** . ഇവ വ്യത്യസ്ത സ്റ്റോർ മെട്രിക്കുകളാണ്, സംയോജിത ഉപയോക്തൃ എണ്ണമല്ല. ഉറവിടങ്ങൾ: [മാർക്കറ്റ്പ്ലേസും](https://marketplace.visualstudio.com/items?itemName=diegosouzapw.omnicopilot) [ഓപ്പൺ VSX API](https://open-vsx.org/api/diegosouzapw/omnicopilot/latest).
+സ്നാപ്പ്ഷോട്ട് സ്റ്റോർ ഓണാണ്** 2026-12-02 (13:25 UTC)** , നിലവിലെ റിലീസ്:** 54,469 മാർക്കറ്റ്പ്ലേസ് ഇൻസ്റ്റാൾ ചെയ്യുന്നു** ഒപ്പം** 23,856 VSX ഡൗൺലോഡുകൾ തുറക്കുക** . ഇവ വ്യത്യസ്ത സ്റ്റോർ മെട്രിക്കുകളാണ്, സംയോജിത ഉപയോക്തൃ എണ്ണമല്ല. ഉറവിടങ്ങൾ: [മാർക്കറ്റ്പ്ലേസും](https://marketplace.visualstudio.com/items?itemName=kumarsumit68439-code.omnicopilot) [ഓപ്പൺ VSX API](https://open-vsx.org/api/kumarsumit68439-code/omnicopilot/latest).
 
 ഓപ്പൺ VSX ലഭ്യത ആ രജിസ്ട്രി ഉപയോഗിക്കുന്ന എല്ലാ എഡിറ്ററുകളുമായും അനുയോജ്യത സ്ഥാപിക്കുന്നില്ല. എഡിറ്ററുടെ ചാറ്റും ഭാഷാ മോഡൽ API പിന്തുണയും പരിശോധിക്കുക.
 
@@ -90,7 +90,7 @@ npm start
 | `npm install -g nexusai`     | പ്രസിദ്ധീകരിച്ച പാക്കേജ്, പകരം ഉറവിടത്തിൽ നിന്ന് മുൻകൂട്ടി നിർമ്മിച്ച ഒരു ബണ്ടിൽ — നിർമ്മിക്കുന്നു                                                               |
 | Docker ചിത്രം                  | `docker build --build-arg DASHBOARD_ALLOW_EMBED=vscode -t nexusai:embed .` —, Docker ഹബിൽ മുൻകൂട്ടി നിർമ്മിച്ച ചിത്രം ഉൾച്ചേർത്ത് പ്രവർത്തനക്ഷമമാക്കിയിട്ടില്ല |
 
-എംബഡ്-പ്രാപ്തമാക്കിയ ബിൽഡ് ഇല്ലാതെ, പേജ് ഫ്രെയിം ചെയ്യാൻ വിസമ്മതിക്കുന്നു, പ്രതികരണ തലക്കെട്ടുകളിൽ നിന്ന് എക്സ്റ്റൻഷൻ കണ്ടെത്തുകയും ബാഹ്യ ബ്രൗസറിലേക്ക് മടങ്ങുകയും ചെയ്യുന്നു — ഒന്നും തകരുന്നില്ല, അത് ഒരിക്കൽ പറയുന്നു. [`ENVIRONMENT.md`](../reference/ENVIRONMENT.md) കാണുക, [#10273](https://github.com/cheaper-inference/NexusAI/issues/10273) നൽകുക.
+എംബഡ്-പ്രാപ്തമാക്കിയ ബിൽഡ് ഇല്ലാതെ, പേജ് ഫ്രെയിം ചെയ്യാൻ വിസമ്മതിക്കുന്നു, പ്രതികരണ തലക്കെട്ടുകളിൽ നിന്ന് എക്സ്റ്റൻഷൻ കണ്ടെത്തുകയും ബാഹ്യ ബ്രൗസറിലേക്ക് മടങ്ങുകയും ചെയ്യുന്നു — ഒന്നും തകരുന്നില്ല, അത് ഒരിക്കൽ പറയുന്നു. [`ENVIRONMENT.md`](../reference/ENVIRONMENT.md) കാണുക, [#10273](https://github.com/kumarsumit68439-code/nexus-ai/issues/10273) നൽകുക.
 
 ---
 

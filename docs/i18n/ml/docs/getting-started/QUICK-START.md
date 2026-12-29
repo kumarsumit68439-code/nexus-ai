@@ -21,15 +21,15 @@ npm install -g nexusai
 ### ഓപ്ഷൻ ബി: Docker
 
 ```bash
-docker run -d --name nexusai -p 20128:20128 cheaperinference/nexusai:latest
+docker run -d --name nexusai -p 20128:20128 kumarsumit68439-code/nexusai:latest
 ```
 
-`:latest` ആണ് ഏറ്റവും ഉയർന്നത്** പ്രസിദ്ധീകരിച്ചു** സ്ഥിരതയുള്ള SemVer. അത് ചെയ്യുന്നു** അല്ല** ട്രാക്ക് git `main`. GitOps യ്ക്ക് `cheaperinference/nexusai:X.Y.Z` പിൻ ചെയ്യുക. [ഇമേജ് ടാഗുകൾ / റിലീസ് ചാനലുകൾ](../guides/DOCKER_GUIDE.md#release-channels) കാണുക .
+`:latest` ആണ് ഏറ്റവും ഉയർന്നത്** പ്രസിദ്ധീകരിച്ചു** സ്ഥിരതയുള്ള SemVer. അത് ചെയ്യുന്നു** അല്ല** ട്രാക്ക് git `main`. GitOps യ്ക്ക് `kumarsumit68439-code/nexusai:X.Y.Z` പിൻ ചെയ്യുക. [ഇമേജ് ടാഗുകൾ / റിലീസ് ചാനലുകൾ](../guides/DOCKER_GUIDE.md#release-channels) കാണുക .
 
 ### ഓപ്ഷൻ സി: ഉറവിടത്തിൽ നിന്ന്
 
 ```bash
-git clone https://github.com/cheaper-inference/NexusAI.git
+git clone https://github.com/kumarsumit68439-code/nexus-ai.git
 cd NexusAI
 npm install
 npm run dev
@@ -164,4 +164,4 @@ NexusAI തന്നെ **സൗജന്യവും ഓപ്പൺ സോഴ�
 
 - **[ട്രബിൾഷൂട്ടിംഗ്](../guides/TROUBLESHOOTING.md)** — പൊതുവായ പ്രശ്നങ്ങളും പരിഹാരങ്ങളും
 - **[Discord](https://discord.gg/U47eFqAXCn)** — കമ്മ്യൂണിറ്റി പിന്തുണ
-- **[GitHub പ്രശ്നങ്ങൾ](https://github.com/cheaper-inference/NexusAI/issues)** — ബഗുകൾ റിപ്പോർട്ട് ചെയ്യുക
+- **[GitHub പ്രശ്നങ്ങൾ](https://github.com/kumarsumit68439-code/nexus-ai/issues)** — ബഗുകൾ റിപ്പോർട്ട് ചെയ്യുക

@@ -215,7 +215,7 @@ livenessProbe:
 
 **不要**库贝莱特角**活力**在`/api/monitoring/health`。该路径确实可以DB/monitoring工作，并且在负载下会出现误报。
 
-相关： [#10052](https://github.com/cheaper-inference/NexusAI/issues/10052) （事件循环繁忙时进行探测）、 [#9685](https://github.com/cheaper-inference/NexusAI/issues/9685) / [#10055](https://github.com/cheaper-inference/NexusAI/pull/10055) （目录定价猪）、 [#10117](https://github.com/cheaper-inference/NexusAI/issues/10117) （压缩令牌计数猪）。
+相关： [#10052](https://github.com/kumarsumit68439-code/nexus-ai/issues/10052) （事件循环繁忙时进行探测）、 [#9685](https://github.com/kumarsumit68439-code/nexus-ai/issues/9685) / [#10055](https://github.com/kumarsumit68439-code/nexus-ai/pull/10055) （目录定价猪）、 [#10117](https://github.com/kumarsumit68439-code/nexus-ai/issues/10117) （压缩令牌计数猪）。
 
 ### systemd 看门狗（冻结事件循环）
 

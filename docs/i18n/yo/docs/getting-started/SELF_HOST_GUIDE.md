@@ -10,7 +10,7 @@
 
 ```bash
 mkdir nexusai && cd nexusai
-BASE=https://raw.githubusercontent.com/cheaper-inference/NexusAI/v3.8.56
+BASE=https://raw.githubusercontent.com/kumarsumit68439-code/nexus-ai/v1.0.0
 curl -fsSLO "$BASE/docker-compose.selfhost.yml"
 curl -fsSLO "$BASE/.env.selfhost.example"
 cp .env.selfhost.example .env      # then edit the 2 lines marked "EDIT ME"
@@ -51,7 +51,7 @@ Ko si ohun elo irinṣẹ kọ, ko si Node, ko si git clone ti o nilo: o ṣe ig
 
 ```bash
 mkdir nexusai && cd nexusai
-BASE=https://raw.githubusercontent.com/cheaper-inference/NexusAI/v3.8.56
+BASE=https://raw.githubusercontent.com/kumarsumit68439-code/nexus-ai/v1.0.0
 curl -fsSLO "$BASE/docker-compose.selfhost.yml"
 curl -fsSLO "$BASE/.env.selfhost.example"
 cp .env.selfhost.example .env
@@ -84,7 +84,7 @@ Awọn oniyipada miiran (`DASHBOARD_PORT`, `API_PORT`, `LIVE_WS_PORT`, `NEXUSAI_
 docker compose -f docker-compose.selfhost.yml up -d
 ```
 
-Fa `cheaperinference/nexusai:latest` (multi-arch AMD64 + ARM64, ~ 530 MB fisinuirindigbindigbin) ati `redis:8.8.5-alpine`, bẹrẹ mejeeji, o si duro fun Redis lati wa ni ilera ṣaaju ki awọn app bata bata.
+Fa `kumarsumit68439-code/nexusai:latest` (multi-arch AMD64 + ARM64, ~ 530 MB fisinuirindigbindigbin) ati `redis:8.8.5-alpine`, bẹrẹ mejeeji, o si duro fun Redis lati wa ni ilera ṣaaju ki awọn app bata bata.
 
 ### Igbesẹ 3 — Jẹri (awọn iṣẹju 30)
 
@@ -134,7 +134,7 @@ Fun yiyan olupese, wo [Itọsọna Tiers Ọfẹ](./FREE-TIERS-GUIDE.md) — Nex
 
 ## Titobi apoti naa
 
-Aworan naa pin `NEXUSAI_MEMORY_MB=1024`. Iyẹn to fun dasibodu ati iwiregbe ina.** Awọn aṣoju ifaminsi** (`POST /v1/responses` lati koodu Claude, Codex, Grok, …) da duro ọpọ awọn aworan ọrọ-ọrọ titobi nla lakoko titẹkuro ati pe o le fagi V8 ni ~ 12 GiB aaye atijọ labẹ awọn ipo agbekọja meji ti o gun ( [#7849](https://github.com/cheaper-inference/NexusAI/issues/7849) ).
+Aworan naa pin `NEXUSAI_MEMORY_MB=1024`. Iyẹn to fun dasibodu ati iwiregbe ina.** Awọn aṣoju ifaminsi** (`POST /v1/responses` lati koodu Claude, Codex, Grok, …) da duro ọpọ awọn aworan ọrọ-ọrọ titobi nla lakoko titẹkuro ati pe o le fagi V8 ni ~ 12 GiB aaye atijọ labẹ awọn ipo agbekọja meji ti o gun ( [#7849](https://github.com/kumarsumit68439-code/nexus-ai/issues/7849) ).
 
 `.env.selfhost.example` aiyipada si `NEXUSAI_MEMORY_MB=2048` — ilẹ ailewu fun olumulo kan ti nṣiṣẹ awọn aṣoju ifaminsi. Gbe soke ti o ba ṣe afẹfẹ ọpọlọpọ awọn awoṣe ni afiwe (combos fusion) tabi lu `FATAL ERROR: Reached heap limit`:
 
@@ -160,7 +160,7 @@ Eyi nṣiṣẹ olupin standalone Next.js taara lori agbalejo rẹ, lori awọn 
 Lati orisun (idagbasoke nikan — kii ṣe ọna imuṣiṣẹ):
 
 ```bash
-git clone https://github.com/cheaper-inference/NexusAI.git
+git clone https://github.com/kumarsumit68439-code/nexus-ai.git
 cd NexusAI
 npm install
 npm run build && npm start

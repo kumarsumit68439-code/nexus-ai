@@ -515,7 +515,7 @@ Iwu ndị dị n'azụ ya:
   adịghị emetụ nkwupụta ụdị aka. Site na `-- --check` ọ dịghị ede ihe ọ bụla, ọ na-apụ 1 mgbe faịlụ ọ bụla
   ga-agbanwe ma ọ bụ uru a na-achịkwa chọrọ ndezi aka (na-edepụta ha abụọ); ọ na-apụ 2 mgbe
   ọdịda akụrụngwa mere. `--json` na-ebipụta nsonaazụ ahụ dị ka JSON. Nzọụkwụ `docker-pulls` na-agbakọta
-  ọnụọgụ pulls nke `diegosouzapw/nexusai` na `cheaperinference/nexusai` na Docker Hub ma dee
+  ọnụọgụ pulls nke `kumarsumit68439-code/nexusai` na `kumarsumit68439-code/nexusai` na Docker Hub ma dee
   badge ahaziri na `docs/badges/docker-pulls.json`. A na-amapụ nzọụkwụ a na `--check`, na
   refresh na-aga n'ihu na faịlụ badge dị adị emetụtaghị ma arịrịọ Docker Hub daa.
 - `docs/reference/derived-facts.json` bụ snapshot nke facts refresh ikpeazụ jiri. Naanị refresh na-ede ya.
@@ -814,7 +814,7 @@ ya mere ọ na-emepe base-red issue nke na-ejide merges. Measurement a gafere na
 measured".
 
 Release scope na-agụ **ọnọdụ repo, nke a na-emegharị n’usoro oge — ọ bụghị kwa PR.**
-`gh api repos/cheaper-inference/NexusAI/code-scanning/default-setup` na-akọ
+`gh api repos/kumarsumit68439-code/nexus-ai/code-scanning/default-setup` na-akọ
 `state: configured`, `schedule: weekly`: nyocha default-setup nke GitHub, ọ bụghị nyocha
 kwa push. Ihe ga-esi na ya pụta bụ na mgbe PR na-edozi alerts jikọtara, release scope na-aga n’ihu
 ịgụ ọnụ ọgụgụ ochie nke dị elu ruo mgbe nyocha a haziri oge ọzọ ga-agba. A na-enyocha PR ndị

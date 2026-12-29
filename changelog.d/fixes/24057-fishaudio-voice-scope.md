@@ -1,1 +1,1 @@
-- Fish Audio voice routes (`/v1/providers/fishaudio/voices`) now follow the API key endpoint limits: they belong to the `audio` category. ([#24057](https://github.com/cheaper-inference/NexusAI/pull/24057))
+- Fish Audio voice routes (`/v1/providers/fishaudio/voices`) now follow the API key endpoint limits: they belong to the `audio` category. ([#24057](https://github.com/kumarsumit68439-code/nexus-ai/pull/24057))

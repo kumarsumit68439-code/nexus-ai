@@ -39,7 +39,7 @@ NexusAI ഒരു ക്രോസ്-പ്ലാറ്റ്ഫോം ഡെസ
 | `electron-builder`    | `^26.18.0`                                                   |
 | `electron-updater`    | `^6.8.11`                                                    |
 | `better-sqlite3`      | റൂട്ട് `^13.0.3` (നോഡ്-എപിഐ പ്രീബിൽഡ് — നോ Electron റീബിൽഡ്) |
-| ആപ്പ് പതിപ്പ്         | `3.8.56`                                                     |
+| ആപ്പ് പതിപ്പ്         | `1.0.0`                                                     |
 | ആപ്പ് ഐഡി             | `online.nexusai.desktop`                                   |
 | ഉൽപ്പന്നത്തിൻ്റെ പേര് | `NexusAI`                                                  |
 
@@ -208,7 +208,7 @@ spawn(process.execPath, [serverScript], {
 
 ## സ്വയമേവ അപ്ഡേറ്റ്
 
-GitHub ദാതാവിനൊപ്പം (`cheaper-inference/NexusAI`) `electron-updater` ഉപയോഗിക്കുന്നു.
+GitHub ദാതാവിനൊപ്പം (`kumarsumit68439-code/nexus-ai`) `electron-updater` ഉപയോഗിക്കുന്നു.
 
 - `autoDownload = false`, `autoInstallOnAppQuit = true`
 - ഇവൻ്റുകൾ `update-status` IPC വഴി റെൻഡറർക്ക് കൈമാറി: `checking`, `available`, `not-available`, `downloading` ( `percent` ഉള്ളത് ), `downloaded`, `error`
@@ -327,7 +327,7 @@ AppImage സൈനിംഗ് എന്നത് ഓപ്ഷണൽ ആണ് �
 - `NexusAI-X.Y.Z-mac.dmg`, `NexusAI-X.Y.Z-arm64-mac.dmg` (macOS)
 - `NexusAI-X.Y.Z.AppImage`, `nexusai-desktop_X.Y.Z_amd64.deb` (Linux)
 
-റിലീസുകൾ GitHub റിലീസുകളിൽ (`cheaper-inference/NexusAI`) പ്രസിദ്ധീകരിക്കുന്നു, അവിടെയാണ് `electron-updater` പുതിയ പതിപ്പുകൾക്കായി പരിശോധിക്കുന്നത്.
+റിലീസുകൾ GitHub റിലീസുകളിൽ (`kumarsumit68439-code/nexus-ai`) പ്രസിദ്ധീകരിക്കുന്നു, അവിടെയാണ് `electron-updater` പുതിയ പതിപ്പുകൾക്കായി പരിശോധിക്കുന്നത്.
 
 ## ട്രബിൾഷൂട്ടിംഗ്
 

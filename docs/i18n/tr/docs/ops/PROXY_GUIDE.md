@@ -277,7 +277,7 @@ Bu, yükseltmeden sonraki ilk açılışta bir kez gerçekleşir. Yeniden çalı
 
 ## 1proxy Ücretsiz Proxy Pazarı
 
-> 🆕** Contributed by [@oyi77](https://github.com/oyi77)** — PR [#1847](https://github.com/cheaper-inference/NexusAI/pull/1847) (Sayı [#1788](https://github.com/cheaper-inference/NexusAI/issues/1788) )
+> 🆕** Contributed by [@oyi77](https://github.com/oyi77)** — PR [#1847](https://github.com/kumarsumit68439-code/nexus-ai/pull/1847) (Sayı [#1788](https://github.com/kumarsumit68439-code/nexus-ai/issues/1788) )
 
 NexusAI ile entegre olur** [1proxy](https://1proxy-api.aitradepulse.com)** erişim sağlamak için topluluk platformu** yüzlerce ücretsiz, doğrulanmış proxy** from around the world. Bu, kendi proxy altyapısına sahip olmayan kullanıcılar için mükemmeldir.
 

@@ -4,7 +4,7 @@
 
 ---
 
-**Katayuan:** panukala (naghihintay ng pagsusuri sa @diegosouzapw)** Petsa:** 2026-06-20** Mga Ref:** [#3932](https://github.com/cheaper-inference/NexusAI/issues/3932), PR #4381
+**Katayuan:** panukala (naghihintay ng pagsusuri sa @kumarsumit68439-code)** Petsa:** 2026-06-20** Mga Ref:** [#3932](https://github.com/kumarsumit68439-code/nexus-ai/issues/3932), PR #4381
 
 ## TL;DR
 

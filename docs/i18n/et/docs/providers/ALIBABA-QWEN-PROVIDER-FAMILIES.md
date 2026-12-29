@@ -4,7 +4,7 @@
 
 ---
 
-Selles dokumendis on kirjas [#7854 väljaande](https://github.com/cheaper-inference/NexusAI/issues/7854) rakendusotsus. Avalikud tooted on esindatud nelja pakkujaperena. Piirkond on ühenduse andmed, mitte eraldi toode.
+Selles dokumendis on kirjas [#7854 väljaande](https://github.com/kumarsumit68439-code/nexus-ai/issues/7854) rakendusotsus. Avalikud tooted on esindatud nelja pakkujaperena. Piirkond on ühenduse andmed, mitte eraldi toode.
 
 ## Otsus
 

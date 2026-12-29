@@ -140,7 +140,7 @@ Geconfigureerde voorkeuren gebruiken het accountbewuste automatische pad: ongebo
 
 ## Combinatienamen die overeenkomen met een echte model-ID
 
-Een combo waarvan `name` identiek is aan een kale model-ID (bijvoorbeeld een combo met de naam `gpt-5.5`) is een** opzettelijk, ondersteund patroon** , geen bug: het is het mechanisme voor terugval per model-id-provider gedocumenteerd in [#6940](https://github.com/cheaper-inference/NexusAI/issues/6940). Omdat de combo-resolutie wordt gecontroleerd vóór de bare-model-id-resolutie (`getComboForModel()` in `src/sse/services/model.ts`), wordt een verzoek om de kale id `gpt-5.5` doorgestuurd via de doelen van de combo (bijv. `acme-responses/gpt-5.5`, `backup-responses/gpt-5.5`) in plaats van rechtstreeks naar een enkele provider — Dit hergebruikt de combo-before-rewrite-voorrang die is gebouwd voor [#3227/#3233](https://github.com/cheaper-inference/NexusAI/issues/3227) en wordt op regressie getest door `tests/unit/responses-combo-resolution-3227.test.ts` en `tests/unit/combo-name-codex-responses-rewrite.test.ts`.
+Een combo waarvan `name` identiek is aan een kale model-ID (bijvoorbeeld een combo met de naam `gpt-5.5`) is een** opzettelijk, ondersteund patroon** , geen bug: het is het mechanisme voor terugval per model-id-provider gedocumenteerd in [#6940](https://github.com/kumarsumit68439-code/nexus-ai/issues/6940). Omdat de combo-resolutie wordt gecontroleerd vóór de bare-model-id-resolutie (`getComboForModel()` in `src/sse/services/model.ts`), wordt een verzoek om de kale id `gpt-5.5` doorgestuurd via de doelen van de combo (bijv. `acme-responses/gpt-5.5`, `backup-responses/gpt-5.5`) in plaats van rechtstreeks naar een enkele provider — Dit hergebruikt de combo-before-rewrite-voorrang die is gebouwd voor [#3227/#3233](https://github.com/kumarsumit68439-code/nexus-ai/issues/3227) en wordt op regressie getest door `tests/unit/responses-combo-resolution-3227.test.ts` en `tests/unit/combo-name-codex-responses-rewrite.test.ts`.
 
 Het maken of hernoemen van een combo naar een naam die een echte model-ID in de schaduw stelt** nooit afgewezen** — dit zou doen, zou deze gedocumenteerde workflow worden verbroken. In plaats daarvan (#8530), `POST /api/combos` en `PUT /api/combos/[id]` koppelen een niet-blokkerend `warning` veld aan het antwoord wanneer de (nieuwe) naam botst met een echte model-ID:
 
@@ -170,7 +170,7 @@ Twee veelvoorkomende valkuilen:
 - **`auto` gebruikt uw combo's niet.** `auto`/`auto/*` bouwt zijn eigen zero-config kandidaat-pool en raadpleegt alleen persistente combo's als een combo letterlijk `auto` heet (niet aanbevolen). Om door een combo te routeren, verzendt u de exacte naam — niet `auto`.
 - **`openrouter/auto` is een echt betaald OpenRouter -product** ("Auto Best Available"), geen NexusAI alias. Het is de enige statische modelinvoer van het OpenRouter -register (`open-sse/config/providers/registry/openrouter/index.ts`) en wordt afzonderlijk gefactureerd. Gebruik Instellingen → Routing → Verberg betaalde modellen om deze uit te sluiten van `auto` pools.
 
-Zie [#7992](https://github.com/cheaper-inference/NexusAI/issues/7992) en [#7111](https://github.com/cheaper-inference/NexusAI/issues/7111) voor de oorspronkelijke verwarring die in dit document wordt beschreven.
+Zie [#7992](https://github.com/kumarsumit68439-code/nexus-ai/issues/7992) en [#7111](https://github.com/kumarsumit68439-code/nexus-ai/issues/7111) voor de oorspronkelijke verwarring die in dit document wordt beschreven.
 
 <a id="how-it-works-persisted-auto-combos"></a>
 

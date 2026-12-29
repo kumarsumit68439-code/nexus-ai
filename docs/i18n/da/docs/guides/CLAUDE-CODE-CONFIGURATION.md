@@ -71,7 +71,7 @@ Arbejdsbiblioteket er forskelligt mellem maskiner, så det samme lager kan dukke
 | Overskrift                 | Værdi                                                                    |
 | -------------------------- | ------------------------------------------------------------------------ |
 | `x-nexusai-project`      | Projektnavn, fx `nexusai`                                              |
-| `x-nexusai-project-repo` | Normaliseret fjernbetjening, fx `github.com/cheaper-inference/NexusAI` |
+| `x-nexusai-project-repo` | Normaliseret fjernbetjening, fx `github.com/kumarsumit68439-code/nexus-ai` |
 
 Begge læses kun for tilskrivning; de videresendes aldrig til upstream-udbyderen.
 

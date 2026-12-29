@@ -140,7 +140,7 @@ Awọn ayanfẹ ti a tunto lo ipa ọna aifọwọyi-mọ akọọlẹ: kaṣe �
 
 ## Awọn orukọ Konbo Ti o baamu Id Awoṣe gidi kan
 
-Konbo ti `name` jẹ aami si id awoṣe igboro (fun apẹẹrẹ konbo ti a npè ni `gpt-5.5`) jẹ ẹya** imomose, ni atilẹyin Àpẹẹrẹ** , kii ṣe kokoro: o jẹ ilana fun olupese-awoṣe-id fallback ti a ṣe akọsilẹ ni [#6940](https://github.com/cheaper-inference/NexusAI/issues/6940). Nitoripe ipinnu konbo ni a ṣayẹwo ṣaaju ipinnu bare-model-id (`getComboForModel()` in `src/sse/services/model.ts`), ibeere fun id `gpt-5.5` agan ni a darí nipasẹ awọn ibi-afẹde konbo (fun apẹẹrẹ `acme-responses/gpt-5.5`, `backup-responses/gpt-5.5`) dipo taara si olupese kan — eyi tun lo iṣaju iṣaju iṣaju iṣaju ti a ṣe fun [#3227/#3233](https://github.com/cheaper-inference/NexusAI/issues/3227) - `tests/unit/responses-combo-resolution-3227.test.ts` ati `tests/unit/combo-name-codex-responses-rewrite.test.ts`
+Konbo ti `name` jẹ aami si id awoṣe igboro (fun apẹẹrẹ konbo ti a npè ni `gpt-5.5`) jẹ ẹya** imomose, ni atilẹyin Àpẹẹrẹ** , kii ṣe kokoro: o jẹ ilana fun olupese-awoṣe-id fallback ti a ṣe akọsilẹ ni [#6940](https://github.com/kumarsumit68439-code/nexus-ai/issues/6940). Nitoripe ipinnu konbo ni a ṣayẹwo ṣaaju ipinnu bare-model-id (`getComboForModel()` in `src/sse/services/model.ts`), ibeere fun id `gpt-5.5` agan ni a darí nipasẹ awọn ibi-afẹde konbo (fun apẹẹrẹ `acme-responses/gpt-5.5`, `backup-responses/gpt-5.5`) dipo taara si olupese kan — eyi tun lo iṣaju iṣaju iṣaju iṣaju ti a ṣe fun [#3227/#3233](https://github.com/kumarsumit68439-code/nexus-ai/issues/3227) - `tests/unit/responses-combo-resolution-3227.test.ts` ati `tests/unit/combo-name-codex-responses-rewrite.test.ts`
 
 Ṣiṣẹda tabi fun lorukọmii konbo si orukọ kan ti o ojiji id awoṣe gidi jẹ** kò kọ** — ṣiṣe bẹ yoo fọ ṣiṣiṣẹsẹhin ti akọsilẹ yii. Dipo (#8530), `POST /api/combos` ati `PUT /api/combos/[id]` so aaye `warning` ti kii ṣe idilọwọ si idahun nigbati orukọ (titun) ba kọlu pẹlu id awoṣe gidi kan:
 
@@ -170,7 +170,7 @@ Awọn ipalara ti o wọpọ meji:
 - **`auto` ko lo awọn combos rẹ.** `auto`/`auto/*` kọ awọn oniwe-ara odo-konfigi pool oludije ati ki o kan kan si alagbawo tẹpẹlẹ combos ti o ba ti a konbo ti wa ni gangan ti a npè ni `auto` (ko niyanju). Lati lọ nipasẹ akojọpọ kan, firanṣẹ orukọ gangan — kii ṣe `auto`.
 - **`openrouter/auto` jẹ ọja OpenRouter ti o sanwo gidi** ("Aifọwọyi Ti o dara julọ Wa"), kii ṣe inagijẹ NexusAI. O jẹ titẹsi awoṣe aimi ẹyọkan ti iforukọsilẹ OpenRouter (`open-sse/config/providers/registry/openrouter/index.ts`) ati pe o jẹ owo ni lọtọ. Lo Eto → Ipa ọna → Tọju awọn awoṣe isanwo lati yọkuro kuro ninu awọn adagun omi `auto`.
 
-Wo [#7992](https://github.com/cheaper-inference/NexusAI/issues/7992) ati [#7111](https://github.com/cheaper-inference/NexusAI/issues/7111) fun iruju atilẹba awọn iwe aṣẹ yii.
+Wo [#7992](https://github.com/kumarsumit68439-code/nexus-ai/issues/7992) ati [#7111](https://github.com/kumarsumit68439-code/nexus-ai/issues/7111) fun iruju atilẹba awọn iwe aṣẹ yii.
 
 <a id="how-it-works-persisted-auto-combos"></a>
 

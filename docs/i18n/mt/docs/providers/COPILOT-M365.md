@@ -168,8 +168,8 @@ Aċċerta li `copilot-m365-web` huwa attivat in** Dashboard → Fornituri** . Il
 
 ## Referenzi
 
-- Ħarġa: [#12779](https://github.com/cheaper-inference/NexusAI/issues/12779)
-- Diskussjoni: [#12756](https://github.com/cheaper-inference/NexusAI/discussions/12756)
+- Ħarġa: [#12779](https://github.com/kumarsumit68439-code/nexus-ai/issues/12779)
+- Diskussjoni: [#12756](https://github.com/kumarsumit68439-code/nexus-ai/discussions/12756)
 - Sors: `src/shared/constants/providers/web-cookie.ts` (definizzjoni tal-fornitur)
 - HAR importazzjoni: `src/shared/utils/m365HarImport.ts`
 - Oqsma tal-kredenzjali: `src/shared/providers/webSessionCredentials.ts`

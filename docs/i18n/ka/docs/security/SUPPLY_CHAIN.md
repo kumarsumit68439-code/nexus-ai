@@ -33,7 +33,7 @@ docker buildx imagetools inspect ghcr.io/cheaper-inference/nexusai:<version> --f
 docker buildx imagetools inspect ghcr.io/cheaper-inference/nexusai:<version> --format '{{ json .Provenance }}'
 ```
 
-იგივე ბრძანებები მუშაობს `-web`, `-bun` და `-web-bun` ტეგის სუფიქსებთან და `diegosouzapw/nexusai` სურათთან Docker Hub-ზე.
+იგივე ბრძანებები მუშაობს `-web`, `-bun` და `-web-bun` ტეგის სუფიქსებთან და `kumarsumit68439-code/nexusai` სურათთან Docker Hub-ზე.
 
 ## ⚠️ CVE ვარიაცია (osv/Trivy კარიბჭეების ბლოკირება)
 

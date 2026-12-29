@@ -10,7 +10,7 @@
 
 # NexusAI — 무료 AI 게이트웨이
 
-**[Diego Souza](https://github.com/diegosouzapw)가 제작**
+**[Sumit Jilowa](https://github.com/kumarsumit68439-code)가 제작**
 
 <img src="../../diagrams/readme-hero.svg" width="100%" alt="NexusAI — 코딩을 멈추지 마세요. 모든 AI 도구 → 541개 제공업체 — 140개 이상이 무료 혜택 제공 — 를 하나의 엔드포인트로 연결합니다. Claude Code, Codex, Cursor, Cline, Copilot 및 Antigravity를 자동 폴백을 지원하는 무료 Claude / GPT / Gemini로 연결합니다. RTK + Caveman 스택 압축으로 토큰을 15–95% 절약(~89% 평균)하여 한도에 도달하지 않습니다. 541개 AI 제공업체 · 140개 이상이 무료 혜택 제공 · 22개 라우팅 전략 · $0부터 시작. 카탈로그의 모든 행을 합산하면 월 ~11.8B 무료 토큰, 종료된 혜택 포함"/>
 
@@ -31,19 +31,19 @@ NexusAI는 수십 개 AI 제공업체의 무료 티어를 단일 `/v1` API 뒤�
 
 [![npm 버전](https://img.shields.io/npm/v/nexusai?logo=npm&color=e5ac82&labelColor=20211c)](https://www.npmjs.com/package/nexusai)
 [![월간 npm 다운로드 수](https://img.shields.io/npm/dm/nexusai?label=npm%2Fmonth&logo=npm&color=e5ac82&labelColor=20211c)](https://www.npmjs.com/package/nexusai)
-[![Docker Hub](https://img.shields.io/docker/v/cheaperinference/nexusai?label=Docker%20Hub&logo=docker&color=e5ac82&labelColor=20211c)](https://hub.docker.com/r/cheaperinference/nexusai)
-[![Docker 풀 수](https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2Fcheaper-inference%2FNexusAI%2FHEAD%2Fdocs%2Fbadges%2Fdocker-pulls.json&color=e5ac82&labelColor=20211c)](https://hub.docker.com/r/cheaperinference/nexusai)
-[![최신 릴리스](https://img.shields.io/github/v/release/cheaper-inference/NexusAI?label=latest%20release&logo=github&color=e5ac82&labelColor=20211c)](https://github.com/cheaper-inference/NexusAI/releases/latest)
-[![릴리스 자산 다운로드 수](https://img.shields.io/github/downloads/cheaper-inference/NexusAI/total?style=flat&label=release%20asset%20downloads&logo=github&color=e5ac82&labelColor=20211c)](https://github.com/cheaper-inference/NexusAI/releases)
-[![별](https://img.shields.io/github/stars/cheaper-inference/NexusAI?style=flat&logo=github&logoColor=white&label=Stars&color=e5ac82&labelColor=20211c)](https://github.com/cheaper-inference/NexusAI)
+[![Docker Hub](https://img.shields.io/docker/v/kumarsumit68439-code/nexusai?label=Docker%20Hub&logo=docker&color=e5ac82&labelColor=20211c)](https://hub.docker.com/r/kumarsumit68439-code/nexusai)
+[![Docker 풀 수](https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2Fcheaper-inference%2FNexusAI%2FHEAD%2Fdocs%2Fbadges%2Fdocker-pulls.json&color=e5ac82&labelColor=20211c)](https://hub.docker.com/r/kumarsumit68439-code/nexusai)
+[![최신 릴리스](https://img.shields.io/github/v/release/kumarsumit68439-code/nexus-ai?label=latest%20release&logo=github&color=e5ac82&labelColor=20211c)](https://github.com/kumarsumit68439-code/nexus-ai/releases/latest)
+[![릴리스 자산 다운로드 수](https://img.shields.io/github/downloads/kumarsumit68439-code/nexus-ai/total?style=flat&label=release%20asset%20downloads&logo=github&color=e5ac82&labelColor=20211c)](https://github.com/kumarsumit68439-code/nexus-ai/releases)
+[![별](https://img.shields.io/github/stars/kumarsumit68439-code/nexus-ai?style=flat&logo=github&logoColor=white&label=Stars&color=e5ac82&labelColor=20211c)](https://github.com/kumarsumit68439-code/nexus-ai)
 [![라이선스: MIT](https://img.shields.io/badge/License-MIT-yellow.svg?style=flat-square&color=e5ac82&labelColor=20211c)](../../../LICENSE)
 
 <p align="center">
   <a href="https://www.npmjs.com/package/nexusai"><img src="../../assets/badges/npm.svg" height="48" alt="npm으로 NexusAI 설치"/></a>
-  <a href="https://hub.docker.com/r/cheaperinference/nexusai"><img src="../../assets/badges/docker.svg" height="48" alt="Docker로 NexusAI 실행"/></a>
-  <a href="https://github.com/cheaper-inference/NexusAI/releases/latest"><img src="../../assets/badges/macos.svg" height="48" alt="macOS용 NexusAI 다운로드"/></a>
-  <a href="https://github.com/cheaper-inference/NexusAI/releases/latest"><img src="../../assets/badges/windows.svg" height="48" alt="Windows용 NexusAI 다운로드"/></a>
-  <a href="https://github.com/cheaper-inference/NexusAI/releases/latest"><img src="../../assets/badges/linux.svg" height="48" alt="Linux용 NexusAI 다운로드"/></a>
+  <a href="https://hub.docker.com/r/kumarsumit68439-code/nexusai"><img src="../../assets/badges/docker.svg" height="48" alt="Docker로 NexusAI 실행"/></a>
+  <a href="https://github.com/kumarsumit68439-code/nexus-ai/releases/latest"><img src="../../assets/badges/macos.svg" height="48" alt="macOS용 NexusAI 다운로드"/></a>
+  <a href="https://github.com/kumarsumit68439-code/nexus-ai/releases/latest"><img src="../../assets/badges/windows.svg" height="48" alt="Windows용 NexusAI 다운로드"/></a>
+  <a href="https://github.com/kumarsumit68439-code/nexus-ai/releases/latest"><img src="../../assets/badges/linux.svg" height="48" alt="Linux용 NexusAI 다운로드"/></a>
 </p>
 
 <br/>
@@ -151,8 +151,8 @@ NexusAI는 수십 개 AI 제공업체의 무료 티어를 단일 `/v1` API 뒤�
 
 **👋 유지 관리자 팔로우 — 새로운 제공업체, 릴리스 및 팁을 가장 먼저 확인하세요:**
 
-[![LinkedIn에서 Diego 팔로우](https://img.shields.io/badge/Follow_Diego_on-LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white&color=e5ac82&labelColor=20211c)](https://www.linkedin.com/in/diegosouzapw/)
-[![GitHub에서 @diegosouzapw 팔로우](https://img.shields.io/github/followers/diegosouzapw?style=for-the-badge&logo=github&logoColor=white&label=Follow%20on%20GitHub&color=e5ac82&labelColor=20211c)](https://github.com/diegosouzapw)
+[![LinkedIn에서 Diego 팔로우](https://img.shields.io/badge/Follow_Diego_on-LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white&color=e5ac82&labelColor=20211c)](https://www.linkedin.com/in/kumarsumit68439-code/)
+[![GitHub에서 @kumarsumit68439-code 팔로우](https://img.shields.io/github/followers/kumarsumit68439-code?style=for-the-badge&logo=github&logoColor=white&label=Follow%20on%20GitHub&color=e5ac82&labelColor=20211c)](https://github.com/kumarsumit68439-code)
 
 [![Discord](https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white&color=e5ac82&labelColor=20211c)](https://discord.gg/U47eFqAXCn)
 [![Telegram](https://img.shields.io/badge/Telegram-26A5E4?style=for-the-badge&logo=telegram&logoColor=white&color=e5ac82&labelColor=20211c)](https://t.me/nexusaiOficial)
@@ -162,10 +162,10 @@ NexusAI는 수십 개 AI 제공업체의 무료 티어를 단일 `/v1` API 뒤�
 
 **질문, 제공업체 팁, 로드맵 및 지원 → [Discord](https://discord.gg/U47eFqAXCn) · [Telegram](https://t.me/nexusaiOficial) · WhatsApp [🌍 Global](https://chat.whatsapp.com/FvuCbrpZmQ6I85n2vW5QIC?s=cl&p=a&mlu=4) / [🇧🇷 Brasil](https://chat.whatsapp.com/KWgatljAjmbELQory59Oti?s=cl&p=a&mlu=4) / [📢 Official Channel](https://whatsapp.com/channel/0029VbDwC7A3wtb5PN6a5t2R) / [Portal](https://portal.sthub.com.br/communities/groups/st-hub/channels/Nexusai-World-8kRjmK)**
 
-[![별](https://img.shields.io/github/stars/cheaper-inference/NexusAI?style=flat&logo=github&logoColor=white&label=Stars&color=e5ac82&labelColor=20211c)](https://github.com/cheaper-inference/NexusAI)
+[![별](https://img.shields.io/github/stars/kumarsumit68439-code/nexus-ai?style=flat&logo=github&logoColor=white&label=Stars&color=e5ac82&labelColor=20211c)](https://github.com/kumarsumit68439-code/nexus-ai)
 <a href="https://trendshift.io/repositories/23589" target="_blank"><img src="https://trendshift.io/api/badge/repositories/23589" alt="cheaper-inference%2FNexusAI | Trendshift" style="width: 250px; height: 55px;" width="250" height="55"/></a>
-[![별 기록 순위](https://api.star-history.com/badge?repo=cheaper-inference/NexusAI&theme=dark)](https://www.star-history.com/cheaper-inference/nexusai)
-[![olud.ai](https://olud.ai/badge.php?tool=diegosouzapw-nexusai)](https://olud.ai/project/diegosouzapw-nexusai.html)
+[![별 기록 순위](https://api.star-history.com/badge?repo=kumarsumit68439-code/nexus-ai&theme=dark)](https://www.star-history.com/cheaper-inference/nexusai)
+[![olud.ai](https://olud.ai/badge.php?tool=kumarsumit68439-code-nexusai)](https://olud.ai/project/kumarsumit68439-code-nexusai.html)
 [![GitHub 순위](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fwww.nexusai.online%2Fdata%2Franking-badges.json&query=%24.values.globalRank&label=GitHub%20rank&logo=github&logoColor=white&color=e5ac82&labelColor=20211c)](https://www.nexusai.online/community/#ranking)
 [![오픈 소스 LLM 게이트웨이](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fwww.nexusai.online%2Fdata%2Franking-badges.json&query=%24.values.nichePosition&label=Open-source%20LLM%20gateways&color=e5ac82&labelColor=20211c)](https://www.nexusai.online/community/#ranking)
 
@@ -179,7 +179,7 @@ NexusAI는 수십 개 AI 제공업체의 무료 티어를 단일 `/v1` API 뒤�
 
 ## 게이트웨이는 계속 성장합니다
 
-<img src="../../diagrams/readme-lts-rail.svg" width="100%" alt="NexusAI 릴리스 레일. 준비 기간: v3.8.50~v3.8.53 (레지스트리, 분해, 헤드리스 모드) 및 v3.8.54 (릴리스 인프라, 마지막 준비 릴리스). 검증 기간: 개선 사항이 계속 반영되는 가운데 수정 사항을 우선 적용합니다. v3.8.55 특성화 테스트 및 경계 조건, v3.8.56 카나리 및 성능 기준선, v3.8.57 보안 및 규정 준수 점검, v3.8.58 3.9.0 릴리스의 드라이 런, v3.8.59 최종 동결 및 GO/NO-GO. 이후 v3.9.0 LTS: stable/v3 라인이 되며, v4는 develop에서 시작됩니다. v3.8.60은 없습니다."/>
+<img src="../../diagrams/readme-lts-rail.svg" width="100%" alt="NexusAI 릴리스 레일. 준비 기간: v3.8.50~v3.8.53 (레지스트리, 분해, 헤드리스 모드) 및 v3.8.54 (릴리스 인프라, 마지막 준비 릴리스). 검증 기간: 개선 사항이 계속 반영되는 가운데 수정 사항을 우선 적용합니다. v1.0.0 특성화 테스트 및 경계 조건, v1.0.0 카나리 및 성능 기준선, v1.0.0 보안 및 규정 준수 점검, v3.8.58 3.9.0 릴리스의 드라이 런, v3.8.59 최종 동결 및 GO/NO-GO. 이후 v3.9.0 LTS: stable/v3 라인이 되며, v4는 develop에서 시작됩니다. v3.8.60은 없습니다."/>
 
 <p align="center"><b><a href="../../../ROADMAP.md">로드맵</a></b> · <a href="../../ops/RELEASE_STRATEGY.md">릴리스 전략</a> · <a href="../../ops/LTS_GO_NO_GO.md">LTS GO/NO-GO 체크리스트</a> · <a href="SECURITY.md#lts-support-window-v39x">LTS 지원 기간</a></p>
 
@@ -386,7 +386,7 @@ CLI는 22가지 전략 중 15가지를 지원합니다. 대시보드와 콤보 A
   </a>
 </p>
 
-> **오픈 소스 친구로 참여하고 싶으신가요?** 오픈 소스를 지원하고 NexusAI가 계속 발전할 수 있도록 돕는 기업들입니다. 또한 이들이 제공하는 모든 토큰이 어디에 사용되는지 공개적으로 밝히고 있습니다. 문의: [diegosouza.pw@outlook.com](mailto:diegosouza.pw@outlook.com)
+> **오픈 소스 친구로 참여하고 싶으신가요?** 오픈 소스를 지원하고 NexusAI가 계속 발전할 수 있도록 돕는 기업들입니다. 또한 이들이 제공하는 모든 토큰이 어디에 사용되는지 공개적으로 밝히고 있습니다. 문의: [sumitjilowa34@gmail.com](mailto:sumitjilowa34@gmail.com)
 
 <table>
   <tr>
@@ -408,16 +408,16 @@ CLI는 22가지 전략 중 15가지를 지원합니다. 대시보드와 콤보 A
   </tr>
   <tr>
     <td align="center" width="150">
-      <a href="https://cheaperinference.com/?utm_source=nexusai">
+      <a href="https://kumarsumit68439-code.com/?utm_source=nexusai">
         <img src="../../../public/providers/cli-generic.svg" width="64" alt="Cheaper Inference"/>
       </a>
-      <br/><b>Cheaper Inference</b><br/><sub>cheaperinference.com</sub><br/><br/>
+      <br/><b>Cheaper Inference</b><br/><sub>kumarsumit68439-code.com</sub><br/><br/>
       <img src="https://img.shields.io/badge/Open_Source_Friend-31f889?style=flat-square&labelColor=04170d" alt="오픈 소스 친구"/>
     </td>
     <td>
       프로젝트를 지원해 주신 NexusAI 오픈 소스 친구 <b>Cheaper Inference</b>에 감사드립니다! Cheaper Inference는 42개의 최첨단 모델(Claude, GPT-5.x, Gemini, Kimi K3, GLM, DeepSeek, Grok 및 MiniMax)을 재판매하는 비용 순위 기반 게이트웨이입니다. 하나의 OpenAI 호환 엔드포인트를 통해 각 요청을 적격 제공자 중 가장 저렴한 곳으로 라우팅하며, 모델 제작사의 정가보다 높은 금액을 청구하지 않습니다.
       <br/><br/>
-      <b>NexusAI의 일급 지원:</b> Chat Completions, 네이티브 <code>/v1/responses</code> 엔드포인트, 비전, 도구 호출 및 3개의 이미지 모델(<code>grok-imagine</code>, <code>nano-banana-pro</code>, <code>nano-banana-2</code>, <code>cheaperinference/&lt;model&gt;</code>로 사용 가능)을 지원합니다. <a href="https://cheaperinference.com/?utm_source=nexusai"><b>API 키 받기 →</b></a>
+      <b>NexusAI의 일급 지원:</b> Chat Completions, 네이티브 <code>/v1/responses</code> 엔드포인트, 비전, 도구 호출 및 3개의 이미지 모델(<code>grok-imagine</code>, <code>nano-banana-pro</code>, <code>nano-banana-2</code>, <code>kumarsumit68439-code/&lt;model&gt;</code>로 사용 가능)을 지원합니다. <a href="https://kumarsumit68439-code.com/?utm_source=nexusai"><b>API 키 받기 →</b></a>
     </td>
   </tr>
 </table>
@@ -464,11 +464,11 @@ NexusAI는 MIT 라이선스를 따르며 공개적으로 유지 관리됩니다.
 
 <table>
   <tr><th align="left">방법</th><th align="left">적합한 경우</th><th align="left">링크</th></tr>
-  <tr><td nowrap><b>저장소에 Star 남기기</b></td><td>무료이며 노출에 도움이 됩니다</td><td><a href="https://github.com/cheaper-inference/NexusAI">NexusAI에 Star 남기기</a></td></tr>
-  <tr><td nowrap><b>GitHub Sponsors</b></td><td>일회성 또는 월간 후원. 개인 계정에서 이루어진 후원에는 플랫폼 수수료가 없습니다</td><td><a href="https://github.com/sponsors/diegosouzapw">github.com/sponsors/diegosouzapw</a></td></tr>
-  <tr><td nowrap><b>Ko-fi</b></td><td>간편한 일회성 후원이며 후원자는 가입할 필요가 없습니다</td><td><a href="https://ko-fi.com/diegosouzapw">ko-fi.com/diegosouzapw</a></td></tr>
-  <tr><td nowrap><b>Buy Me a Coffee</b></td><td>소액의 비공식적인 후원</td><td><a href="https://www.buymeacoffee.com/diegosouzapw">buymeacoffee.com/diegosouzapw</a></td></tr>
-  <tr><td nowrap><b>Liberapay</b></td><td>비영리 단체가 운영하는 정기 후원</td><td><a href="https://liberapay.com/diegosouzapw">liberapay.com/diegosouzapw</a></td></tr>
+  <tr><td nowrap><b>저장소에 Star 남기기</b></td><td>무료이며 노출에 도움이 됩니다</td><td><a href="https://github.com/kumarsumit68439-code/nexus-ai">NexusAI에 Star 남기기</a></td></tr>
+  <tr><td nowrap><b>GitHub Sponsors</b></td><td>일회성 또는 월간 후원. 개인 계정에서 이루어진 후원에는 플랫폼 수수료가 없습니다</td><td><a href="https://github.com/sponsors/kumarsumit68439-code">github.com/sponsors/kumarsumit68439-code</a></td></tr>
+  <tr><td nowrap><b>Ko-fi</b></td><td>간편한 일회성 후원이며 후원자는 가입할 필요가 없습니다</td><td><a href="https://ko-fi.com/kumarsumit68439-code">ko-fi.com/kumarsumit68439-code</a></td></tr>
+  <tr><td nowrap><b>Buy Me a Coffee</b></td><td>소액의 비공식적인 후원</td><td><a href="https://www.buymeacoffee.com/kumarsumit68439-code">buymeacoffee.com/kumarsumit68439-code</a></td></tr>
+  <tr><td nowrap><b>Liberapay</b></td><td>비영리 단체가 운영하는 정기 후원</td><td><a href="https://liberapay.com/kumarsumit68439-code">liberapay.com/kumarsumit68439-code</a></td></tr>
   <tr><td nowrap><b>Open Collective</b><br/><sub>기업, 청구서</sub></td><td>곧 개설 예정: 현재 재정 호스트 승인을 기다리고 있으며 아직 기부를 받지 않습니다</td><td><a href="https://opencollective.com/nexusai">opencollective.com/nexusai</a></td></tr>
   <tr><td nowrap><b>PIX</b> (브라질)</td><td>즉시 처리되며 수수료가 없습니다</td><td>아래의 키 및 QR</td></tr>
   <tr><td nowrap><b>Crypto</b></td><td>BTC, ETH, USDT-TRC20, USDC-Solana (Monero는 곧 지원 예정)</td><td>아래의 주소</td></tr>
@@ -506,7 +506,7 @@ Pix 복사 및 붙여넣기:
 > [!IMPORTANT]
 > 각 코인은 표시된 네트워크에서만 전송하세요. 잘못된 네트워크로 전송하면 자금을 잃을 수 있습니다.
 
-버그를 발견했거나 의견이 있으신가요? [Discussion](https://github.com/cheaper-inference/NexusAI/discussions)을 열어 주세요.
+버그를 발견했거나 의견이 있으신가요? [Discussion](https://github.com/kumarsumit68439-code/nexus-ai/discussions)을 열어 주세요.
 
 <br/>
 
@@ -528,53 +528,53 @@ Radar는 릴리스 사이에도 서명된 무료 티어 카탈로그를 최신 �
 
 <a id="v3856"></a>
 
-### v3.8.56 (2026-12-24)
+### v1.0.0 (2026-12-24)
 
-최신 릴리스입니다. [릴리스 노트](https://github.com/cheaper-inference/NexusAI/releases/tag/v3.8.56).
+최신 릴리스입니다. [릴리스 노트](https://github.com/kumarsumit68439-code/nexus-ai/releases/tag/v1.0.0).
 
-- **예산 규칙.** API 키 그룹에서 사용자별 지출 한도를 설정하고, 공유 풀과 개인별 재정의를 사용할 수 있습니다. 규칙을 만들기 전까지는 아무것도 변경되지 않습니다. [예산 규칙](../../guides/BUDGET_RULES.md) · [PR #22334](https://github.com/cheaper-inference/NexusAI/pull/22334)
-- **Claude 5.6 모델.** Claude Opus 5.6 및 Claude Sonnet 5.6을 Anthropic, Claude Code, Amazon Bedrock 및 Vertex AI에서 사용할 수 있습니다. 기본 모델은 그대로 유지됩니다. [PR #23794](https://github.com/cheaper-inference/NexusAI/pull/23794)
-- **지속적 추론.** Codex app-server 및 OpenAI API 키 연결에서 `/v1/responses`의 Persistent 모드를 선택하면 하나의 요청에서 최대 24시간 동안 추론을 계속할 수 있습니다. 이 버전에서는 스트리밍을 사용하세요. [PR #23118](https://github.com/cheaper-inference/NexusAI/pull/23118)
-- **Oh My Pi.** CLI에서 `omp`를 설정하고 실행한 다음, 대시보드에서 각 역할에 사용할 모델을 선택할 수 있습니다. [CLI 통합](docs/guides/CLI-INTEGRATIONS.md) · [PR #12816](https://github.com/cheaper-inference/NexusAI/pull/12816)
-- **검색 및 OCR.** DeepSeek Search 및 Fetch API를 사용하거나, 문서를 OCR.space, LlamaParse, Datalab, Unstructured 및 Nutrient로 보낼 수 있습니다. [Search Tools Studio](docs/frameworks/SEARCH_TOOLS_STUDIO.md#deepseek-search-and-fetch) · [PR #22790](https://github.com/cheaper-inference/NexusAI/pull/22790)
-- **음성 및 로컬 모델.** 텍스트 음성 변환에 Azure AI Speech, Vercel AI Gateway 및 로컬 Ollama가 추가됩니다. Jan, KoboldCpp, GPT4All, SGLang 및 TabbyAPI가 로컬 채팅 런타임으로 추가됩니다. [PR #18786](https://github.com/cheaper-inference/NexusAI/pull/18786) · [PR #22465](https://github.com/cheaper-inference/NexusAI/pull/22465)
-- **운영.** 웹훅에서 인증에 실패한 계정의 이름을 표시합니다. 서버 리소스가 부족하면 백그라운드 요청이 대화형 요청보다 먼저 거부됩니다. [웹훅](docs/frameworks/WEBHOOKS.md#connectionauth_failed) · [PR #22647](https://github.com/cheaper-inference/NexusAI/pull/22647)
+- **예산 규칙.** API 키 그룹에서 사용자별 지출 한도를 설정하고, 공유 풀과 개인별 재정의를 사용할 수 있습니다. 규칙을 만들기 전까지는 아무것도 변경되지 않습니다. [예산 규칙](../../guides/BUDGET_RULES.md) · [PR #22334](https://github.com/kumarsumit68439-code/nexus-ai/pull/22334)
+- **Claude 5.6 모델.** Claude Opus 5.6 및 Claude Sonnet 5.6을 Anthropic, Claude Code, Amazon Bedrock 및 Vertex AI에서 사용할 수 있습니다. 기본 모델은 그대로 유지됩니다. [PR #23794](https://github.com/kumarsumit68439-code/nexus-ai/pull/23794)
+- **지속적 추론.** Codex app-server 및 OpenAI API 키 연결에서 `/v1/responses`의 Persistent 모드를 선택하면 하나의 요청에서 최대 24시간 동안 추론을 계속할 수 있습니다. 이 버전에서는 스트리밍을 사용하세요. [PR #23118](https://github.com/kumarsumit68439-code/nexus-ai/pull/23118)
+- **Oh My Pi.** CLI에서 `omp`를 설정하고 실행한 다음, 대시보드에서 각 역할에 사용할 모델을 선택할 수 있습니다. [CLI 통합](docs/guides/CLI-INTEGRATIONS.md) · [PR #12816](https://github.com/kumarsumit68439-code/nexus-ai/pull/12816)
+- **검색 및 OCR.** DeepSeek Search 및 Fetch API를 사용하거나, 문서를 OCR.space, LlamaParse, Datalab, Unstructured 및 Nutrient로 보낼 수 있습니다. [Search Tools Studio](docs/frameworks/SEARCH_TOOLS_STUDIO.md#deepseek-search-and-fetch) · [PR #22790](https://github.com/kumarsumit68439-code/nexus-ai/pull/22790)
+- **음성 및 로컬 모델.** 텍스트 음성 변환에 Azure AI Speech, Vercel AI Gateway 및 로컬 Ollama가 추가됩니다. Jan, KoboldCpp, GPT4All, SGLang 및 TabbyAPI가 로컬 채팅 런타임으로 추가됩니다. [PR #18786](https://github.com/kumarsumit68439-code/nexus-ai/pull/18786) · [PR #22465](https://github.com/kumarsumit68439-code/nexus-ai/pull/22465)
+- **운영.** 웹훅에서 인증에 실패한 계정의 이름을 표시합니다. 서버 리소스가 부족하면 백그라운드 요청이 대화형 요청보다 먼저 거부됩니다. [웹훅](docs/frameworks/WEBHOOKS.md#connectionauth_failed) · [PR #22647](https://github.com/kumarsumit68439-code/nexus-ai/pull/22647)
 
 <a id="v3855"></a>
 
-### v3.8.55 (2026-12-06)
+### v1.0.0 (2026-12-06)
 
-코딩 도구를 위한 `nexusai launch`, API 키별 비용 및 토큰 한도, 선택적 패스키 로그인, 키 보유자를 위한 선택적 할당량 페이지, 시간 기반 콤보 일정, 그리고 더 이상 supporter key가 필요하지 않은 Radar. [릴리스 노트](https://github.com/cheaper-inference/NexusAI/releases/tag/v3.8.55).
+코딩 도구를 위한 `nexusai launch`, API 키별 비용 및 토큰 한도, 선택적 패스키 로그인, 키 보유자를 위한 선택적 할당량 페이지, 시간 기반 콤보 일정, 그리고 더 이상 supporter key가 필요하지 않은 Radar. [릴리스 노트](https://github.com/kumarsumit68439-code/nexus-ai/releases/tag/v1.0.0).
 
 <a id="v3854"></a>
 
 ### v3.8.54 (2026-11-17)
 
-Auto 콤보의 계정 환경설정, `expiry-first` 및 `jev` 전략, 엔드포인트별 콤보, 재사용 가능한 API 키 정책, ChatGPT 또는 Microsoft 365 Copilot을 통한 로그인. [릴리스 노트](https://github.com/cheaper-inference/NexusAI/releases/tag/v3.8.54).
+Auto 콤보의 계정 환경설정, `expiry-first` 및 `jev` 전략, 엔드포인트별 콤보, 재사용 가능한 API 키 정책, ChatGPT 또는 Microsoft 365 Copilot을 통한 로그인. [릴리스 노트](https://github.com/kumarsumit68439-code/nexus-ai/releases/tag/v3.8.54).
 
 <a id="v3853"></a>
 
 ### v3.8.53 (2026-11-06)
 
-대시보드 재설계, 팀 비용 센터, API 액세스를 위한 Entra ID, 대시보드 2단계 로그인 및 Kubernetes 매니페스트가 추가되었습니다. [릴리스 노트](https://github.com/cheaper-inference/NexusAI/releases/tag/v3.8.53).
+대시보드 재설계, 팀 비용 센터, API 액세스를 위한 Entra ID, 대시보드 2단계 로그인 및 Kubernetes 매니페스트가 추가되었습니다. [릴리스 노트](https://github.com/kumarsumit68439-code/nexus-ai/releases/tag/v3.8.53).
 
 <a id="v3852"></a>
 
 ### v3.8.52 (2026-10-19)
 
-헤드리스 모드, 모델 검색 필터, 키별 모델 고정, Nadir 라우터 및 LLMLingua 압축 사이드카가 추가되었습니다. [릴리스 노트](https://github.com/cheaper-inference/NexusAI/releases/tag/v3.8.52).
+헤드리스 모드, 모델 검색 필터, 키별 모델 고정, Nadir 라우터 및 LLMLingua 압축 사이드카가 추가되었습니다. [릴리스 노트](https://github.com/kumarsumit68439-code/nexus-ai/releases/tag/v3.8.52).
 
 <a id="v3851"></a>
 
 ### v3.8.51 (2026-09-30)
 
-구독 우선 라우팅, `quota-weighted` 전략, 오케스트레이션 대시보드, 확장된 언어 지원 및 OpenCode v2 플러그인이 추가되었습니다. [릴리스 노트](https://github.com/cheaper-inference/NexusAI/releases/tag/v3.8.51).
+구독 우선 라우팅, `quota-weighted` 전략, 오케스트레이션 대시보드, 확장된 언어 지원 및 OpenCode v2 플러그인이 추가되었습니다. [릴리스 노트](https://github.com/kumarsumit68439-code/nexus-ai/releases/tag/v3.8.51).
 
 <a id="v3850"></a>
 
 ### v3.8.50 (2026-08-26)
 
-Modality Bridge, 옵트인 Radar 카탈로그, OmniConductor 플릿 위임 및 데스크톱 앱을 실행 중인 서버에 연결하는 기능이 추가되었습니다. [릴리스 노트](https://github.com/cheaper-inference/NexusAI/releases/tag/v3.8.50).
+Modality Bridge, 옵트인 Radar 카탈로그, OmniConductor 플릿 위임 및 데스크톱 앱을 실행 중인 서버에 연결하는 기능이 추가되었습니다. [릴리스 노트](https://github.com/kumarsumit68439-code/nexus-ai/releases/tag/v3.8.50).
 
 모든 변경 사항은 [CHANGELOG.md](CHANGELOG.md)에서, 예정된 작업은 [ROADMAP.md](../../../ROADMAP.md)에서 확인할 수 있습니다.
 
@@ -825,9 +825,9 @@ deyin.ai와 Zoo Code는 카탈로그나 CLI 매니페스트에 포함되어 있�
 
 <p align="center">
   <a href="https://www.npmjs.com/package/nexusai"><img src="https://img.shields.io/npm/dm/nexusai?logo=npm&label=npm%20downloads&color=e5ac82&labelColor=20211c" alt="월간 npm 다운로드"/></a>
-  <a href="https://hub.docker.com/r/cheaperinference/nexusai"><img src="https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2Fcheaper-inference%2FNexusAI%2FHEAD%2Fdocs%2Fbadges%2Fdocker-pulls.json&color=e5ac82&labelColor=20211c" alt="diegosouzapw/nexusai 및 cheaperinference/nexusai의 Docker 풀 합계"/></a>
-  <a href="https://github.com/cheaper-inference/NexusAI/releases"><img src="https://img.shields.io/github/downloads/cheaper-inference/NexusAI/total?logo=github&label=release%20asset%20downloads&color=e5ac82&labelColor=20211c" alt="GitHub 릴리스 자산 다운로드"/></a>
-  <a href="https://open-vsx.org/extension/diegosouzapw/omnicopilot"><img src="https://img.shields.io/open-vsx/v/diegosouzapw/omnicopilot?label=OmniCopilot%20on%20Open%20VSX&color=e5ac82&labelColor=20211c" alt="Open VSX의 OmniCopilot 버전"/></a>
+  <a href="https://hub.docker.com/r/kumarsumit68439-code/nexusai"><img src="https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2Fcheaper-inference%2FNexusAI%2FHEAD%2Fdocs%2Fbadges%2Fdocker-pulls.json&color=e5ac82&labelColor=20211c" alt="kumarsumit68439-code/nexusai 및 kumarsumit68439-code/nexusai의 Docker 풀 합계"/></a>
+  <a href="https://github.com/kumarsumit68439-code/nexus-ai/releases"><img src="https://img.shields.io/github/downloads/kumarsumit68439-code/nexus-ai/total?logo=github&label=release%20asset%20downloads&color=e5ac82&labelColor=20211c" alt="GitHub 릴리스 자산 다운로드"/></a>
+  <a href="https://open-vsx.org/extension/kumarsumit68439-code/omnicopilot"><img src="https://img.shields.io/open-vsx/v/kumarsumit68439-code/omnicopilot?label=OmniCopilot%20on%20Open%20VSX&color=e5ac82&labelColor=20211c" alt="Open VSX의 OmniCopilot 버전"/></a>
   <a href="https://github.com/zoispag/nexusai-tray/releases"><img src="https://img.shields.io/github/downloads/zoispag/nexusai-tray/total?logo=apple&label=NexusAITray%20downloads&color=e5ac82&labelColor=20211c" alt="NexusAITray DMG 다운로드"/></a>
 </p>
 
@@ -836,10 +836,10 @@ deyin.ai와 Zoo Code는 카탈로그나 CLI 매니페스트에 포함되어 있�
 <table>
   <tr><th align="left">플랫폼</th><th align="left">설치</th><th align="left">참고</th></tr>
   <tr><td align="left" nowrap><b>npm (Node.js)</b></td><td align="left" nowrap><code>npm install -g --ignore-scripts --include=optional nexusai</code> → <code>nexusai</code></td><td align="left">Windows, macOS 및 Linux. Node.js <code>&gt;=22.22.2 &lt;23</code> 또는 <code>&gt;=24 &lt;27</code></td></tr>
-  <tr><td align="left" nowrap><b>Docker</b></td><td align="left"><code>docker run -d -p 20128:20128 -v nexusai-data:/app/data cheaperinference/nexusai:latest</code></td><td align="left"><code>linux/amd64</code> 및 <code>linux/arm64</code>. 이전 이미지와 <code>next</code> 채널은 계속 <code>diegosouzapw/nexusai</code>에 있습니다</td></tr>
+  <tr><td align="left" nowrap><b>Docker</b></td><td align="left"><code>docker run -d -p 20128:20128 -v nexusai-data:/app/data kumarsumit68439-code/nexusai:latest</code></td><td align="left"><code>linux/amd64</code> 및 <code>linux/arm64</code>. 이전 이미지와 <code>next</code> 채널은 계속 <code>kumarsumit68439-code/nexusai</code>에 있습니다</td></tr>
   <tr><td align="left" nowrap><b>Podman</b></td><td align="left" nowrap><code>podman compose</code> 또는 Quadlet</td><td align="left"><a href="../../../contrib/podman/README.md"><code>contrib/podman</code></a>에 바로 사용할 수 있는 단위 파일 제공</td></tr>
   <tr><td align="left" nowrap><b>헤드리스 서버 / VPS</b></td><td align="left" nowrap><code>nexusai serve --headless</code></td><td align="left">API만 활성화되고 대시보드는 비활성화됩니다. 강화된 Compose 번들은 <a href="../../../contrib/vps/README.md"><code>contrib/vps</code></a>에 있습니다</td></tr>
-  <tr><td align="left" nowrap><b>데스크톱 앱 (Electron)</b></td><td align="left" nowrap><a href="https://github.com/cheaper-inference/NexusAI/releases/latest">Releases에서 다운로드</a></td><td align="left">Windows <code>.exe</code>, macOS <code>.dmg</code> (Intel 및 Apple Silicon), Linux <code>.AppImage</code> 및 <code>.deb</code> (x64 및 arm64)</td></tr>
+  <tr><td align="left" nowrap><b>데스크톱 앱 (Electron)</b></td><td align="left" nowrap><a href="https://github.com/kumarsumit68439-code/nexus-ai/releases/latest">Releases에서 다운로드</a></td><td align="left">Windows <code>.exe</code>, macOS <code>.dmg</code> (Intel 및 Apple Silicon), Linux <code>.AppImage</code> 및 <code>.deb</code> (x64 및 arm64)</td></tr>
   <tr><td align="left" nowrap><b>CLI에서 시스템 트레이 실행</b></td><td align="left" nowrap><code>nexusai serve --tray</code></td><td align="left">macOS, Windows 및 그래픽 Linux. 트레이 메뉴에서 대시보드와 로그를 열고, 자동 시작을 전환하며, 서버를 중지할 수 있습니다</td></tr>
   <tr><td align="left" nowrap><b>macOS 메뉴 막대 (NexusAITray)</b></td><td align="left" nowrap><code>brew install --cask zoispag/tap/nexusai-tray</code></td><td align="left">커뮤니티 앱입니다. 서버를 감독하고 자동으로 업데이트합니다. Apple Silicon, macOS 13 이상. <a href="#nexusaitray">자세한 내용은 아래 참조</a></td></tr>
   <tr><td align="left" nowrap><b>Linux 트레이 (nexusai-tray-linux)</b></td><td align="left" nowrap><a href="https://github.com/Susanthakuri92/nexusai-tray-linux">리포지토리에서 설치</a></td><td align="left">커뮤니티 앱입니다. KDE Plasma 6 위젯과 GNOME, XFCE 및 타일링 창 관리자를 위한 Qt 트레이를 제공합니다. 서버를 감독하고 할당량과 로그를 표시합니다. 작성자가 KDE Plasma 6에서 테스트했습니다.</td></tr>
@@ -866,14 +866,14 @@ deyin.ai와 Zoo Code는 카탈로그나 CLI 매니페스트에 포함되어 있�
 | 측정 항목                        |       수치 | 범위                                                                                              |
 | -------------------------------- | ---------: | ------------------------------------------------------------------------------------------------- |
 | 최근 30일간 npm 다운로드         |   249,000+ | `nexusai`, 수집일 이전 30일                                                                     |
-| Docker 풀, 두 이미지 모두        | 2,688,000+ | `diegosouzapw/nexusai` 및 `cheaperinference/nexusai`, 2026년 2월부터                          |
+| Docker 풀, 두 이미지 모두        | 2,688,000+ | `kumarsumit68439-code/nexusai` 및 `kumarsumit68439-code/nexusai`, 2026년 2월부터                          |
 | 모든 GitHub 릴리스 자산 다운로드 |   775,000+ | 설치 프로그램 및 업데이트 매니페스트, 소스 아카이브, SBOM 및 선택적 팩                            |
 | Discord 멤버                     |      2,578 | 프로젝트의 Discord 서버 멤버                                                                      |
 | Telegram 멤버                    |      2,414 | 프로젝트의 Telegram 그룹 멤버                                                                     |
 | WhatsApp 팔로워                  |        379 | 프로젝트의 WhatsApp 채널 팔로워                                                                   |
 | 최초 게시 이후 npm 다운로드      | 1,450,000+ | `nexusai`, 2026년 2월 14일 – 11월 15일                                                          |
-| Docker 풀, 기존 이미지           |  2,167,893 | `diegosouzapw/nexusai`, 2026년 2월 – 11월 29일                                                  |
-| Docker 풀, 조직 이미지           |      7,906 | `cheaperinference/nexusai`, 공식 이미지, 2026년 11월 16일 – 29일                                |
+| Docker 풀, 기존 이미지           |  2,167,893 | `kumarsumit68439-code/nexusai`, 2026년 2월 – 11월 29일                                                  |
+| Docker 풀, 조직 이미지           |      7,906 | `kumarsumit68439-code/nexusai`, 공식 이미지, 2026년 11월 16일 – 29일                                |
 | 데스크톱 설치 프로그램 다운로드  |   201,000+ | `.exe`, `.dmg`, `.AppImage` 또는 `.deb`로 끝나는 릴리스 자산, 283개 릴리스, 2026년 11월 16일 기준 |
 | OmniCopilot, VS Code Marketplace |    54,400+ | Marketplace `install` 통계, 2026년 12월 2일 기준                                                  |
 | OmniCopilot, Open VSX            |    23,800+ | Open VSX `downloadCount`, 2026년 12월 2일 기준                                                    |
@@ -897,8 +897,8 @@ deyin.ai와 Zoo Code는 카탈로그나 CLI 매니페스트에 포함되어 있�
 
 <table>
   <tr><th align="left">스토어</th><th align="left">설치</th><th align="left">편집기</th><th align="right">스냅샷, 2026년 12월 2일</th></tr>
-  <tr><td align="left" nowrap><b>VS Code Marketplace</b></td><td align="left"><a href="https://marketplace.visualstudio.com/items?itemName=diegosouzapw.omnicopilot">diegosouzapw.omnicopilot</a></td><td align="left">VS Code 안정 버전 및 Insiders</td><td align="right">54,400+ 설치</td></tr>
-  <tr><td align="left" nowrap><b>Open VSX Registry</b></td><td align="left"><a href="https://open-vsx.org/extension/diegosouzapw/omnicopilot">diegosouzapw/omnicopilot</a></td><td align="left">Cursor, Windsurf, VSCodium, Theia, code-server, Gitpod, Antigravity, Kiro</td><td align="right">23,800+ 다운로드</td></tr>
+  <tr><td align="left" nowrap><b>VS Code Marketplace</b></td><td align="left"><a href="https://marketplace.visualstudio.com/items?itemName=kumarsumit68439-code.omnicopilot">kumarsumit68439-code.omnicopilot</a></td><td align="left">VS Code 안정 버전 및 Insiders</td><td align="right">54,400+ 설치</td></tr>
+  <tr><td align="left" nowrap><b>Open VSX Registry</b></td><td align="left"><a href="https://open-vsx.org/extension/kumarsumit68439-code/omnicopilot">kumarsumit68439-code/omnicopilot</a></td><td align="left">Cursor, Windsurf, VSCodium, Theia, code-server, Gitpod, Antigravity, Kiro</td><td align="right">23,800+ 다운로드</td></tr>
 </table>
 
 <sub>두 스토어의 현재 릴리스: <b>1.5.5</b> (2026년 12월 13일 게시). Marketplace 설치 수와 Open VSX 다운로드 수는 서로 다른 지표이므로 합산하지 않습니다. 포크에서 모델이 표시되도록 하려면 VS Code의 채팅 공급자 API를 구현해야 합니다.</sub>
@@ -1256,7 +1256,7 @@ Ollama tags:      http://localhost:20128/vscode/YOUR_KEY/api/tags
 
 ```bash
 docker run -d --name nexusai --restart unless-stopped --stop-timeout 40 \
-  -p 127.0.0.1:20128:20128 -v nexusai-data:/app/data cheaperinference/nexusai:latest
+  -p 127.0.0.1:20128:20128 -v nexusai-data:/app/data kumarsumit68439-code/nexusai:latest
 ```
 
 `:latest`는 가장 높은 **게시된** 안정적인 SemVer를 따릅니다. git `main`은 추적하지 않습니다. GitOps에는 `:X.Y.Z`를 고정해서 사용하세요. [Docker 릴리스 채널](docs/guides/DOCKER_GUIDE.md#release-channels)을 참조하세요. 이미지는 **`NEXUSAI_MEMORY_MB=1024`**로 고정되어 있습니다. 대시보드와 가벼운 채팅에는 충분합니다. **코딩 에이전트**(Claude Code, Codex, Grok, …에서 `POST /v1/responses`)는 훨씬 더 큰 V8 힙이 필요합니다. 그렇지 않으면 겹치는 긴 컨텍스트 두 개가 실행될 때 프로세스에서 약 12 GiB 지점에 `FATAL ERROR`가 발생합니다. 네이티브 버퍼는 V8 외부에 있으므로 컨테이너 크기를 힙보다 크게 설정하세요.
@@ -1270,13 +1270,13 @@ docker run -d --name nexusai --restart unless-stopped --stop-timeout 40 \
 ```bash
 docker run -d --name nexusai --restart unless-stopped --stop-timeout 40 \
   -e NEXUSAI_MEMORY_MB=8192 --memory=10g \
-  -p 127.0.0.1:20128:20128 -v nexusai-data:/app/data cheaperinference/nexusai:latest
+  -p 127.0.0.1:20128:20128 -v nexusai-data:/app/data kumarsumit68439-code/nexusai:latest
 ```
 
 전체 표: [Docker 가이드 — 런타임 RAM](docs/guides/DOCKER_GUIDE.md#runtime-ram-for-coding-agents).
 
-> **시험판 Docker 채널:** `diegosouzapw/nexusai:next` 및
-> `diegosouzapw/nexusai:next-web`은 현재 기본 `release/v*`
+> **시험판 Docker 채널:** `kumarsumit68439-code/nexusai:next` 및
+> `kumarsumit68439-code/nexusai:next-web`은 현재 기본 `release/v*`
 > 브랜치를 따릅니다. 이러한 변경 가능한 태그는 출시되지 않은 수정 사항을 테스트할 때만
 > 사용해야 하며 **프로덕션에서는 지원되지 않습니다**. [Docker 릴리스 채널](docs/guides/DOCKER_GUIDE.md#release-channels)을
 > 참조하세요.
@@ -1435,7 +1435,7 @@ Husky 훅을 설치합니다. `npm run dev`로 앱을 시작하세요.
 
 ### 동영상을 제작했다면
 
-**NexusAI에 관한 동영상을 제작하셨나요?** 링크와 함께 [이슈](https://github.com/cheaper-inference/NexusAI/issues/new) 또는 [토론](https://github.com/cheaper-inference/NexusAI/discussions)을 열어 주시면 여기에 추가하겠습니다.
+**NexusAI에 관한 동영상을 제작하셨나요?** 링크와 함께 [이슈](https://github.com/kumarsumit68439-code/nexus-ai/issues/new) 또는 [토론](https://github.com/kumarsumit68439-code/nexus-ai/discussions)을 열어 주시면 여기에 추가하겠습니다.
 
 <br/>
 
@@ -1451,18 +1451,18 @@ Husky 훅을 설치합니다. `npm run dev`로 앱을 시작하세요.
 
 | 채널                                           | 위치 / 방법                                                                                                         |
 | ---------------------------------------------- | ------------------------------------------------------------------------------------------------------------------- |
-| 💼 **LinkedIn — 유지 관리자 팔로우**           | [linkedin.com/in/diegosouzapw](https://www.linkedin.com/in/diegosouzapw/)                                           |
-| 🐙 **GitHub — 릴리스 및 팁을 받으려면 팔로우** | [@diegosouzapw](https://github.com/diegosouzapw)                                                                    |
+| 💼 **LinkedIn — 유지 관리자 팔로우**           | [linkedin.com/in/kumarsumit68439-code](https://www.linkedin.com/in/kumarsumit68439-code/)                                           |
+| 🐙 **GitHub — 릴리스 및 팁을 받으려면 팔로우** | [@kumarsumit68439-code](https://github.com/kumarsumit68439-code)                                                                    |
 | 💬 **Discord**                                 | [discord.gg/U47eFqAXCn](https://discord.gg/U47eFqAXCn)                                                              |
 | ✈️ **Telegram**                                | [t.me/nexusaiOficial](https://t.me/nexusaiOficial)                                                              |
 | 🟢 **WhatsApp — 🌍 글로벌**                    | [그룹 참여](https://chat.whatsapp.com/FvuCbrpZmQ6I85n2vW5QIC?s=cl&p=a&mlu=4)                                        |
 | 🟢 **WhatsApp — 🇧🇷 브라질**                    | [그룹 참여](https://chat.whatsapp.com/KWgatljAjmbELQory59Oti?s=cl&p=a&mlu=4)                                        |
 | 🌍 **웹사이트**                                | [nexusai.online](https://nexusai.online)                                                                        |
 | 🌍 **🌍StHub NexusAI 커뮤니티(무료)**        | [sthub 포털](https://portal.sthub.com.br/communities/groups/st-hub/channels/Nexusai-World-8kRjmK)                 |
-| 📦 **소스 코드**                               | [github.com/cheaper-inference/NexusAI](https://github.com/cheaper-inference/NexusAI)                            |
-| 🐛 **버그 신고**                               | [이슈 열기](https://github.com/cheaper-inference/NexusAI/issues) — `npm run system-info` 출력 첨부                |
+| 📦 **소스 코드**                               | [github.com/kumarsumit68439-code/nexus-ai](https://github.com/kumarsumit68439-code/nexus-ai)                            |
+| 🐛 **버그 신고**                               | [이슈 열기](https://github.com/kumarsumit68439-code/nexus-ai/issues) — `npm run system-info` 출력 첨부                |
 | 🤝 **기여하기**                                | [CONTRIBUTING.md](CONTRIBUTING.md) · [브랜치 및 릴리스 모델](docs/ops/BRANCHING_MODEL.md) · `good first issue` 선택 |
-| 💚 **프로젝트 후원**                           | [후원 방법 ↑](#-support-nexusai) · [GitHub Sponsors](https://github.com/sponsors/diegosouzapw)                    |
+| 💚 **프로젝트 후원**                           | [후원 방법 ↑](#-support-nexusai) · [GitHub Sponsors](https://github.com/sponsors/kumarsumit68439-code)                    |
 
 </div>
 
@@ -1475,7 +1475,7 @@ Husky 훅을 설치합니다. `npm run dev`로 앱을 시작하세요.
 
 ## 기술 스택
 
-`release/v3.8.56`의 [`package.json`](../../../package.json)에 선언된 NexusAI의 구성 기술입니다.
+`release/v1.0.0`의 [`package.json`](../../../package.json)에 선언된 NexusAI의 구성 기술입니다.
 
 <table>
   <tr><th align="left">계층</th><th align="left">기술</th></tr>
@@ -1495,7 +1495,7 @@ Husky 훅을 설치합니다. `npm run dev`로 앱을 시작하세요.
   <tr><td nowrap><b>테스트</b></td><td>Node.js 테스트 러너 + Vitest + Playwright — <code>tests/</code> 아래 9,500개 이상의 테스트 파일(단위, 통합, E2E, 보안, 생태계)</td></tr>
   <tr><td nowrap><b>플랫폼</b></td><td>npm (Windows / macOS / Linux) · Docker (linux/amd64, linux/arm64) · Kubernetes (Kustomize + Helm) · 데스크톱(Electron) · Android (Termux) · PWA</td></tr>
   <tr><td nowrap><b>CI/CD</b></td><td>GitHub Actions — Trusted Publishing(OIDC)을 통한 npm 게시 및 릴리스 시 Docker Hub 이미지 게시</td></tr>
-  <tr><td nowrap><b>링크</b></td><td><a href="https://nexusai.online">웹사이트</a> · <a href="https://www.npmjs.com/package/nexusai">npm</a> · <a href="https://hub.docker.com/r/cheaperinference/nexusai">Docker Hub</a></td></tr>
+  <tr><td nowrap><b>링크</b></td><td><a href="https://nexusai.online">웹사이트</a> · <a href="https://www.npmjs.com/package/nexusai">npm</a> · <a href="https://hub.docker.com/r/kumarsumit68439-code/nexusai">Docker Hub</a></td></tr>
 </table>
 
 <br/>
@@ -2203,7 +2203,7 @@ NexusAI를 자비로 후원해 주시는 모든 분께 진심으로 감사드립
 
 <sub>2026-11-17에 GitHub Sponsors GraphQL API를 통해 공개 GitHub Sponsors 후원 내역을 재검증했습니다. 전체 17건 중 공개 후원은 13건(현재 후원 4건, 과거 후원 9건)입니다. 위의 현재 후원자 라벨은 GitHub의 <code>isActive</code> 상태에 따라 결정됩니다. 과거 공개 일회성 후원자에게도 계속 감사의 뜻을 전하며, 비공개 후원자는 익명으로 표시됩니다. Ko-fi, Buy Me a Coffee, Liberapay, PIX 및 암호화폐 후원은 공개 후원자 기록이 없으므로 표시되지 않습니다.</sub>
 
-<b><a href="https://github.com/sponsors/diegosouzapw">💖 후원자가 되어 주세요 →</a></b> — 여러분의 모든 후원이 NexusAI를 무료이자 독립적으로 유지합니다.
+<b><a href="https://github.com/sponsors/kumarsumit68439-code">💖 후원자가 되어 주세요 →</a></b> — 여러분의 모든 후원이 NexusAI를 무료이자 독립적으로 유지합니다.
 
 </div>
 
@@ -2217,7 +2217,7 @@ NexusAI를 자비로 후원해 주시는 모든 분께 진심으로 감사드립
 
 </div>
 
-[![기여자](https://contrib.rocks/image?repo=cheaper-inference/NexusAI&max=1317&columns=20&anon=1)](https://github.com/cheaper-inference/NexusAI/graphs/contributors)
+[![기여자](https://contrib.rocks/image?repo=kumarsumit68439-code/nexus-ai&max=1317&columns=20&anon=1)](https://github.com/kumarsumit68439-code/nexus-ai/graphs/contributors)
 
 <sub>2026-11-17에 <code>release/v3.8.54</code> 커밋 <code>a9539085bd</code>에서 감사됨(13,520개 커밋, 전체 기록): <b>정규화된 인간 Git ID 1,317개</b> — 943개는 커밋 작성자(메인테이너 포함)로 나타나며, 374개는 명시적인 <code>Co-authored-by</code> 트레일러에만 나타납니다. 이 집계에는 <code>.mailmap</code>이 적용되고, 이메일 주소를 대소문자를 구분하지 않고 비교하며, 숫자 형식과 일반 GitHub noreply 주소는 동일한 핸들을 인코딩하는 경우에만 통합합니다. 또한 138개의 봇/에이전트/서비스/자리 표시자 ID와 이메일 주소가 아닌 트레일러 값을 제외하며, 표시 이름이 일치한다는 이유만으로 일반 이메일 주소를 병합하지 않습니다. 이전 수치(<code>1c7135e0fb</code>에서 1,074개)는 해당 커밋의 12,041개 커밋 중 7,972개만 포함된 기록에서 측정되었습니다. 이 방법을 <code>1c7135e0fb</code>의 전체 기록에 다시 적용하면 1,235개가 되므로, 이후의 증가는 느슨한 방법 때문이 아니라 새로운 기여자 때문입니다. 위 이미지는 GitHub Contributors API(944개 ID)에서 생성되었으며 Git 집계보다 적은 수의 얼굴을 보여 줍니다.</sub>
 
@@ -2254,9 +2254,9 @@ gh release create "v${VERSION}" --title "v${VERSION}" --generate-notes
 
 <a href="https://www.star-history.com/?repos=cheaper-inference%2FNexusAI&type=date&legend=top-left">
  <picture>
-   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=cheaper-inference/NexusAI&type=date&theme=dark&legend=top-left" />
-   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=cheaper-inference/NexusAI&type=date&legend=top-left" />
-   <img alt="별표 기록 차트" src="https://api.star-history.com/chart?repos=cheaper-inference/NexusAI&type=date&legend=top-left" />
+   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=kumarsumit68439-code/nexus-ai&type=date&theme=dark&legend=top-left" />
+   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=kumarsumit68439-code/nexus-ai&type=date&legend=top-left" />
+   <img alt="별표 기록 차트" src="https://api.star-history.com/chart?repos=kumarsumit68439-code/nexus-ai&type=date&legend=top-left" />
  </picture>
 </a>
 
@@ -2268,11 +2268,11 @@ gh release create "v${VERSION}" --title "v${VERSION}" --generate-notes
 
 ## StarMapper
 
-<a href="https://starmapper.bruniaux.com/diegosouzapw/nexusai">
+<a href="https://starmapper.bruniaux.com/kumarsumit68439-code/nexusai">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://starmapper.bruniaux.com/api/map-image/diegosouzapw/nexusai?theme=dark" />
-    <source media="(prefers-color-scheme: light)" srcset="https://starmapper.bruniaux.com/api/map-image/diegosouzapw/nexusai?theme=light" />
-    <img alt="StarMapper" src="https://starmapper.bruniaux.com/api/map-image/diegosouzapw/nexusai" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://starmapper.bruniaux.com/api/map-image/kumarsumit68439-code/nexusai?theme=dark" />
+    <source media="(prefers-color-scheme: light)" srcset="https://starmapper.bruniaux.com/api/map-image/kumarsumit68439-code/nexusai?theme=light" />
+    <img alt="StarMapper" src="https://starmapper.bruniaux.com/api/map-image/kumarsumit68439-code/nexusai" />
   </picture>
 </a>
 </div>
@@ -2416,7 +2416,7 @@ MIT 라이선스 - 자세한 내용은 [LICENSE](../../../LICENSE)를 참조하�
 
 **[⬆ 맨 위로 돌아가기](#nexusai--the-free-ai-gateway)** · 오픈 소스 AI 커뮤니티를 위해 ❤️로 만들었습니다.
 
-<sub><a href="https://github.com/diegosouzapw">Diego Souza</a>가 제작 · NexusAI v3.8.57 · Node ≥22.22.2 · MIT 라이선스 · <a href="https://nexusai.online">nexusai.online</a></sub>
+<sub><a href="https://github.com/kumarsumit68439-code">Sumit Jilowa</a>가 제작 · NexusAI v1.0.0 · Node ≥22.22.2 · MIT 라이선스 · <a href="https://nexusai.online">nexusai.online</a></sub>
 
 </div>
 <!-- 커뮤니티 Q&A를 위한 GitHub Discussions가 활성화되어 있습니다 -->

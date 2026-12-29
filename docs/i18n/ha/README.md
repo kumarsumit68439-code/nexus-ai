@@ -10,7 +10,7 @@
 
 # NexusAI — Ƙofar AI ta Kyauta
 
-**Diego Souza ne ya ƙirƙira shi [Diego Souza](https://github.com/diegosouzapw)**
+**Sumit Jilowa ne ya ƙirƙira shi [Sumit Jilowa](https://github.com/kumarsumit68439-code)**
 
 <img src="../../diagrams/readme-hero.svg" width="100%" alt="NexusAI — Kada ka taɓa dakatar da rubuta lamba. Kowane kayan aikin AI → masu samarwa 541 — 140+ masu bayar da tayin kyauta — ta hanyar endpoint guda. Claude Code, Codex, Cursor, Cline, Copilot & Antigravity zuwa FREE Claude / GPT / Gemini tare da canzawa ta atomatik idan ɗaya ya kasa. RTK + Caveman stacked compression yana adana 15–95% na tokens (~89% a matsakaici) — kada ka taɓa kaiwa iyaka. Masu samar da AI 541 · 140+ masu bayar da tayin kyauta · dabarun routing 22 · $0 don farawa. ~11.8B free tokens a wata, ana tara su daga kowane layin kundin, har da tayin da aka daina"/>
 
@@ -31,19 +31,19 @@ NexusAI yana sanya matakan kyauta na masu samar da AI da dama a bayan API guda `
 
 [![sigar npm](https://img.shields.io/npm/v/nexusai?logo=npm&color=e5ac82&labelColor=20211c)](https://www.npmjs.com/package/nexusai)
 [![zazzagewar npm a kowane wata](https://img.shields.io/npm/dm/nexusai?label=npm%2Fmonth&logo=npm&color=e5ac82&labelColor=20211c)](https://www.npmjs.com/package/nexusai)
-[![Docker Hub](https://img.shields.io/docker/v/cheaperinference/nexusai?label=Docker%20Hub&logo=docker&color=e5ac82&labelColor=20211c)](https://hub.docker.com/r/cheaperinference/nexusai)
-[![zazzagewar Docker](https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2Fcheaper-inference%2FNexusAI%2FHEAD%2Fdocs%2Fbadges%2Fdocker-pulls.json&color=e5ac82&labelColor=20211c)](https://hub.docker.com/r/cheaperinference/nexusai)
-[![saki na baya-bayan nan](https://img.shields.io/github/v/release/cheaper-inference/NexusAI?label=latest%20release&logo=github&color=e5ac82&labelColor=20211c)](https://github.com/cheaper-inference/NexusAI/releases/latest)
-[![zazzage kadarorin saki](https://img.shields.io/github/downloads/cheaper-inference/NexusAI/total?style=flat&label=release%20asset%20downloads&logo=github&color=e5ac82&labelColor=20211c)](https://github.com/cheaper-inference/NexusAI/releases)
-[![Taurari](https://img.shields.io/github/stars/cheaper-inference/NexusAI?style=flat&logo=github&logoColor=white&label=Stars&color=e5ac82&labelColor=20211c)](https://github.com/cheaper-inference/NexusAI)
+[![Docker Hub](https://img.shields.io/docker/v/kumarsumit68439-code/nexusai?label=Docker%20Hub&logo=docker&color=e5ac82&labelColor=20211c)](https://hub.docker.com/r/kumarsumit68439-code/nexusai)
+[![zazzagewar Docker](https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2Fcheaper-inference%2FNexusAI%2FHEAD%2Fdocs%2Fbadges%2Fdocker-pulls.json&color=e5ac82&labelColor=20211c)](https://hub.docker.com/r/kumarsumit68439-code/nexusai)
+[![saki na baya-bayan nan](https://img.shields.io/github/v/release/kumarsumit68439-code/nexus-ai?label=latest%20release&logo=github&color=e5ac82&labelColor=20211c)](https://github.com/kumarsumit68439-code/nexus-ai/releases/latest)
+[![zazzage kadarorin saki](https://img.shields.io/github/downloads/kumarsumit68439-code/nexus-ai/total?style=flat&label=release%20asset%20downloads&logo=github&color=e5ac82&labelColor=20211c)](https://github.com/kumarsumit68439-code/nexus-ai/releases)
+[![Taurari](https://img.shields.io/github/stars/kumarsumit68439-code/nexus-ai?style=flat&logo=github&logoColor=white&label=Stars&color=e5ac82&labelColor=20211c)](https://github.com/kumarsumit68439-code/nexus-ai)
 [![Lasisi: MIT](https://img.shields.io/badge/License-MIT-yellow.svg?style=flat-square&color=e5ac82&labelColor=20211c)](../../../LICENSE)
 
 <p align="center">
   <a href="https://www.npmjs.com/package/nexusai"><img src="../../assets/badges/npm.svg" height="48" alt="Sanya NexusAI da npm"/></a>
-  <a href="https://hub.docker.com/r/cheaperinference/nexusai"><img src="../../assets/badges/docker.svg" height="48" alt="Gudanar da NexusAI da Docker"/></a>
-  <a href="https://github.com/cheaper-inference/NexusAI/releases/latest"><img src="../../assets/badges/macos.svg" height="48" alt="Sauke NexusAI don macOS"/></a>
-  <a href="https://github.com/cheaper-inference/NexusAI/releases/latest"><img src="../../assets/badges/windows.svg" height="48" alt="Sauke NexusAI don Windows"/></a>
-  <a href="https://github.com/cheaper-inference/NexusAI/releases/latest"><img src="../../assets/badges/linux.svg" height="48" alt="Sauke NexusAI don Linux"/></a>
+  <a href="https://hub.docker.com/r/kumarsumit68439-code/nexusai"><img src="../../assets/badges/docker.svg" height="48" alt="Gudanar da NexusAI da Docker"/></a>
+  <a href="https://github.com/kumarsumit68439-code/nexus-ai/releases/latest"><img src="../../assets/badges/macos.svg" height="48" alt="Sauke NexusAI don macOS"/></a>
+  <a href="https://github.com/kumarsumit68439-code/nexus-ai/releases/latest"><img src="../../assets/badges/windows.svg" height="48" alt="Sauke NexusAI don Windows"/></a>
+  <a href="https://github.com/kumarsumit68439-code/nexus-ai/releases/latest"><img src="../../assets/badges/linux.svg" height="48" alt="Sauke NexusAI don Linux"/></a>
 </p>
 
 <br/>
@@ -151,8 +151,8 @@ NexusAI yana sanya matakan kyauta na masu samar da AI da dama a bayan API guda `
 
 **👋 Bi mai kula da aikin — ka fara samun sababbin masu samarwa, fitarwa da shawarwari:**
 
-[![Bi Diego a LinkedIn](https://img.shields.io/badge/Follow_Diego_on-LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white&color=e5ac82&labelColor=20211c)](https://www.linkedin.com/in/diegosouzapw/)
-[![Bi @diegosouzapw a GitHub](https://img.shields.io/github/followers/diegosouzapw?style=for-the-badge&logo=github&logoColor=white&label=Follow%20on%20GitHub&color=e5ac82&labelColor=20211c)](https://github.com/diegosouzapw)
+[![Bi Diego a LinkedIn](https://img.shields.io/badge/Follow_Diego_on-LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white&color=e5ac82&labelColor=20211c)](https://www.linkedin.com/in/kumarsumit68439-code/)
+[![Bi @kumarsumit68439-code a GitHub](https://img.shields.io/github/followers/kumarsumit68439-code?style=for-the-badge&logo=github&logoColor=white&label=Follow%20on%20GitHub&color=e5ac82&labelColor=20211c)](https://github.com/kumarsumit68439-code)
 
 [![Discord](https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white&color=e5ac82&labelColor=20211c)](https://discord.gg/U47eFqAXCn)
 [![Telegram](https://img.shields.io/badge/Telegram-26A5E4?style=for-the-badge&logo=telegram&logoColor=white&color=e5ac82&labelColor=20211c)](https://t.me/nexusaiOficial)
@@ -162,10 +162,10 @@ NexusAI yana sanya matakan kyauta na masu samar da AI da dama a bayan API guda `
 
 **Tambayoyi, shawarwarin masu samarwa, taswirar hanya da tallafi → [Discord](https://discord.gg/U47eFqAXCn) · [Telegram](https://t.me/nexusaiOficial) · WhatsApp [🌍 Duniya](https://chat.whatsapp.com/FvuCbrpZmQ6I85n2vW5QIC?s=cl&p=a&mlu=4) / [🇧🇷 Brazil](https://chat.whatsapp.com/KWgatljAjmbELQory59Oti?s=cl&p=a&mlu=4) / [📢 Tashar hukuma](https://whatsapp.com/channel/0029VbDwC7A3wtb5PN6a5t2R) / [Portal](https://portal.sthub.com.br/communities/groups/st-hub/channels/Nexusai-World-8kRjmK)**
 
-[![Taurari](https://img.shields.io/github/stars/cheaper-inference/NexusAI?style=flat&logo=github&logoColor=white&label=Stars&color=e5ac82&labelColor=20211c)](https://github.com/cheaper-inference/NexusAI)
+[![Taurari](https://img.shields.io/github/stars/kumarsumit68439-code/nexus-ai?style=flat&logo=github&logoColor=white&label=Stars&color=e5ac82&labelColor=20211c)](https://github.com/kumarsumit68439-code/nexus-ai)
 <a href="https://trendshift.io/repositories/23589" target="_blank"><img src="https://trendshift.io/api/badge/repositories/23589" alt="cheaper-inference%2FNexusAI | Trendshift" style="width: 250px; height: 55px;" width="250" height="55"/></a>
-[![Matsayin Tarihin Taurari](https://api.star-history.com/badge?repo=cheaper-inference/NexusAI&theme=dark)](https://www.star-history.com/cheaper-inference/nexusai)
-[![olud.ai](https://olud.ai/badge.php?tool=diegosouzapw-nexusai)](https://olud.ai/project/diegosouzapw-nexusai.html)
+[![Matsayin Tarihin Taurari](https://api.star-history.com/badge?repo=kumarsumit68439-code/nexus-ai&theme=dark)](https://www.star-history.com/cheaper-inference/nexusai)
+[![olud.ai](https://olud.ai/badge.php?tool=kumarsumit68439-code-nexusai)](https://olud.ai/project/kumarsumit68439-code-nexusai.html)
 [![Matsayin GitHub](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fwww.nexusai.online%2Fdata%2Franking-badges.json&query=%24.values.globalRank&label=GitHub%20rank&logo=github&logoColor=white&color=e5ac82&labelColor=20211c)](https://www.nexusai.online/community/#ranking)
 [![Ƙofofin LLM na buɗaɗɗen tushe](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fwww.nexusai.online%2Fdata%2Franking-badges.json&query=%24.values.nichePosition&label=Open-source%20LLM%20gateways&color=e5ac82&labelColor=20211c)](https://www.nexusai.online/community/#ranking)
 
@@ -179,7 +179,7 @@ NexusAI yana sanya matakan kyauta na masu samar da AI da dama a bayan API guda `
 
 ## Ƙofar Yana Ci gaba da Girma
 
-<img src="../../diagrams/readme-lts-rail.svg" width="100%" alt="Layin fitar da sigogin NexusAI. Lokacin shiri: v3.8.50 zuwa v3.8.53 (rajista, rarrabawa, yanayin headless) da v3.8.54 (ababen more rayuwa na fitarwa, sigar shiri ta ƙarshe). Lokacin tabbatarwa, gyare-gyare da farko yayin da ingantawa ke ci gaba da shigowa: v3.8.55 gwaje-gwajen siffanta hali da iyakoki, v3.8.56 canary da ma'aunin aikin farko, v3.8.57 duba tsaro da bin ƙa'ida, v3.8.58 gwajin kwaikwayo na yanke 3.9.0, v3.8.59 daskarewa ta ƙarshe da GO/NO-GO. Sannan v3.9.0 LTS: layin stable/v3, yayin da v4 ke buɗewa a develop. Babu v3.8.60."/>
+<img src="../../diagrams/readme-lts-rail.svg" width="100%" alt="Layin fitar da sigogin NexusAI. Lokacin shiri: v3.8.50 zuwa v3.8.53 (rajista, rarrabawa, yanayin headless) da v3.8.54 (ababen more rayuwa na fitarwa, sigar shiri ta ƙarshe). Lokacin tabbatarwa, gyare-gyare da farko yayin da ingantawa ke ci gaba da shigowa: v1.0.0 gwaje-gwajen siffanta hali da iyakoki, v1.0.0 canary da ma'aunin aikin farko, v1.0.0 duba tsaro da bin ƙa'ida, v3.8.58 gwajin kwaikwayo na yanke 3.9.0, v3.8.59 daskarewa ta ƙarshe da GO/NO-GO. Sannan v3.9.0 LTS: layin stable/v3, yayin da v4 ke buɗewa a develop. Babu v3.8.60."/>
 
 <p align="center"><b><a href="../../../ROADMAP.md">Taswirar hanya</a></b> · <a href="../../ops/RELEASE_STRATEGY.md">Dabarun saki</a> · <a href="../../ops/LTS_GO_NO_GO.md">Jerin duba GO/NO-GO na LTS</a> · <a href="SECURITY.md#lts-support-window-v39x">Lokacin tallafin LTS</a></p>
 
@@ -386,7 +386,7 @@ Haɗin da aka hana, wanda wa’adinsa ya ƙare ko wanda ƙiredit ɗinsa ya ƙare
   </a>
 </p>
 
-> **Kana son shiga a matsayin Abokin Buɗaɗɗen Tushe?** Waɗannan su ne kamfanonin da ke tallafa wa buɗaɗɗen tushe kuma suke taimaka wa NexusAI ya ci gaba — kuma muna faɗin a bainar jama'a inda kowanne token da suka ba mu yake tafiya. Tuntuɓe mu: [diegosouza.pw@outlook.com](mailto:diegosouza.pw@outlook.com)
+> **Kana son shiga a matsayin Abokin Buɗaɗɗen Tushe?** Waɗannan su ne kamfanonin da ke tallafa wa buɗaɗɗen tushe kuma suke taimaka wa NexusAI ya ci gaba — kuma muna faɗin a bainar jama'a inda kowanne token da suka ba mu yake tafiya. Tuntuɓe mu: [sumitjilowa34@gmail.com](mailto:sumitjilowa34@gmail.com)
 
 <table>
   <tr>
@@ -408,16 +408,16 @@ Haɗin da aka hana, wanda wa’adinsa ya ƙare ko wanda ƙiredit ɗinsa ya ƙare
   </tr>
   <tr>
     <td align="center" width="150">
-      <a href="https://cheaperinference.com/?utm_source=nexusai">
+      <a href="https://kumarsumit68439-code.com/?utm_source=nexusai">
         <img src="../../../public/providers/cli-generic.svg" width="64" alt="Cheaper Inference"/>
       </a>
-      <br/><b>Cheaper Inference</b><br/><sub>cheaperinference.com</sub><br/><br/>
+      <br/><b>Cheaper Inference</b><br/><sub>kumarsumit68439-code.com</sub><br/><br/>
       <img src="https://img.shields.io/badge/Open_Source_Friend-31f889?style=flat-square&labelColor=04170d" alt="Abokin Buɗaɗɗen Tushe"/>
     </td>
     <td>
       Godiya ga <b>Cheaper Inference</b>, Abokin NexusAI na Buɗaɗɗen Tushe, saboda tallafa wa wannan aiki! Cheaper Inference wata hanya ce ta shiga da aka jera bisa farashi wadda ke sake sayar da samfuran kan iyaka 42 — Claude, GPT-5.x, Gemini, Kimi K3, GLM, DeepSeek, Grok da MiniMax — a bayan maƙarƙashiyar ƙarshen OpenAI guda ɗaya mai jituwa, tana tura kowace bukata zuwa mai samarwa mafi arha da ya cancanta ba tare da ta taɓa caji fiye da farashin da mai samfurin ya ayyana ba.
       <br/><br/>
-      <b>Tallafin matakin farko a NexusAI:</b> Kammala Hirarraki, maƙarƙashiyar ƙarshen <code>/v1/responses</code> ta asali, hangen nesa, kiran kayan aiki da samfuran hoto 3 (<code>grok-imagine</code>, <code>nano-banana-pro</code>, <code>nano-banana-2</code>, ana iya samunsu a matsayin <code>cheaperinference/&lt;model&gt;</code>). <a href="https://cheaperinference.com/?utm_source=nexusai"><b>Samu maɓallin API →</b></a>
+      <b>Tallafin matakin farko a NexusAI:</b> Kammala Hirarraki, maƙarƙashiyar ƙarshen <code>/v1/responses</code> ta asali, hangen nesa, kiran kayan aiki da samfuran hoto 3 (<code>grok-imagine</code>, <code>nano-banana-pro</code>, <code>nano-banana-2</code>, ana iya samunsu a matsayin <code>kumarsumit68439-code/&lt;model&gt;</code>). <a href="https://kumarsumit68439-code.com/?utm_source=nexusai"><b>Samu maɓallin API →</b></a>
     </td>
   </tr>
 </table>
@@ -464,11 +464,11 @@ NexusAI yana da lasisin MIT kuma ana kula da shi a buɗe. Idan yana ceton lokaci
 
 <table>
   <tr><th align="left">Hanya</th><th align="left">Mafi dacewa da</th><th align="left">Haɗi</th></tr>
-  <tr><td nowrap><b>Yi wa repo alama</b></td><td>Kyauta ne, kuma yana taimaka wa ganuwa</td><td><a href="https://github.com/cheaper-inference/NexusAI">Yi wa NexusAI alama</a></td></tr>
-  <tr><td nowrap><b>GitHub Sponsors</b></td><td>Sau ɗaya ko kowane wata. Babu kuɗin dandamali kan tallafin da ake bayarwa daga asusun mutum</td><td><a href="https://github.com/sponsors/diegosouzapw">github.com/sponsors/diegosouzapw</a></td></tr>
-  <tr><td nowrap><b>Ko-fi</b></td><td>Ƙaramin tallafi na lokaci ɗaya cikin sauri, mai bayarwa ba ya buƙatar yin rajista</td><td><a href="https://ko-fi.com/diegosouzapw">ko-fi.com/diegosouzapw</a></td></tr>
-  <tr><td nowrap><b>Buy Me a Coffee</b></td><td>Ƙaramar gudummawa ta sada zumunci</td><td><a href="https://www.buymeacoffee.com/diegosouzapw">buymeacoffee.com/diegosouzapw</a></td></tr>
-  <tr><td nowrap><b>Liberapay</b></td><td>Na maimaituwa, ƙungiyar mai zaman kanta ce ke gudanar da shi</td><td><a href="https://liberapay.com/diegosouzapw">liberapay.com/diegosouzapw</a></td></tr>
+  <tr><td nowrap><b>Yi wa repo alama</b></td><td>Kyauta ne, kuma yana taimaka wa ganuwa</td><td><a href="https://github.com/kumarsumit68439-code/nexus-ai">Yi wa NexusAI alama</a></td></tr>
+  <tr><td nowrap><b>GitHub Sponsors</b></td><td>Sau ɗaya ko kowane wata. Babu kuɗin dandamali kan tallafin da ake bayarwa daga asusun mutum</td><td><a href="https://github.com/sponsors/kumarsumit68439-code">github.com/sponsors/kumarsumit68439-code</a></td></tr>
+  <tr><td nowrap><b>Ko-fi</b></td><td>Ƙaramin tallafi na lokaci ɗaya cikin sauri, mai bayarwa ba ya buƙatar yin rajista</td><td><a href="https://ko-fi.com/kumarsumit68439-code">ko-fi.com/kumarsumit68439-code</a></td></tr>
+  <tr><td nowrap><b>Buy Me a Coffee</b></td><td>Ƙaramar gudummawa ta sada zumunci</td><td><a href="https://www.buymeacoffee.com/kumarsumit68439-code">buymeacoffee.com/kumarsumit68439-code</a></td></tr>
+  <tr><td nowrap><b>Liberapay</b></td><td>Na maimaituwa, ƙungiyar mai zaman kanta ce ke gudanar da shi</td><td><a href="https://liberapay.com/kumarsumit68439-code">liberapay.com/kumarsumit68439-code</a></td></tr>
   <tr><td nowrap><b>Open Collective</b><br/><sub>kamfanoni, takardun kuɗi</sub></td><td>Za a buɗe nan ba da daɗewa ba: ƙungiyar tana jiran amincewar mai masaukin kuɗaɗe kuma ba ta karɓar gudummawa tukuna</td><td><a href="https://opencollective.com/nexusai">opencollective.com/nexusai</a></td></tr>
   <tr><td nowrap><b>PIX</b> (Brazil)</td><td>Nan take, ba tare da kuɗaɗe ba</td><td>Maɓalli da QR a ƙasa</td></tr>
   <tr><td nowrap><b>Crypto</b></td><td>BTC, ETH, USDT-TRC20, USDC-Solana (Monero na zuwa nan ba da daɗewa ba)</td><td>Adireshi a ƙasa</td></tr>
@@ -506,7 +506,7 @@ Pix copia-e-cola:
 > [!IMPORTANT]
 > A aika kowanne kuɗi ne kawai ta network ɗin da aka nuna. Canja wuri ta network mara daidai na iya sa a rasa kuɗin.
 
-Ka samu kuskure ko kana da ra’ayi? Buɗe [Tattaunawa](https://github.com/cheaper-inference/NexusAI/discussions).
+Ka samu kuskure ko kana da ra’ayi? Buɗe [Tattaunawa](https://github.com/kumarsumit68439-code/nexus-ai/discussions).
 
 <br/>
 
@@ -528,53 +528,53 @@ Lambobin da ke sama sun fito ne daga kundin bayanan da aka haɗa da wannan sakin
 
 <a id="v3856"></a>
 
-### v3.8.56 (2026-12-24)
+### v1.0.0 (2026-12-24)
 
-Sabon sakin. [Bayanan sakin](https://github.com/cheaper-inference/NexusAI/releases/tag/v3.8.56).
+Sabon sakin. [Bayanan sakin](https://github.com/kumarsumit68439-code/nexus-ai/releases/tag/v1.0.0).
 
-- **Dokokin kasafi.** Saita iyakokin kashe kuɗi ga kowane mutum a kan ƙungiyoyin API-key, tare da wuraren adana kuɗi na bai ɗaya da keɓaɓɓun gyare-gyare. Babu abin da zai canza sai ka ƙirƙiri doka. [Dokokin Kasafi](../../guides/BUDGET_RULES.md) · [PR #22334](https://github.com/cheaper-inference/NexusAI/pull/22334)
-- **Samfurorin Claude 5.6.** Claude Opus 5.6 da Claude Sonnet 5.6 suna samuwa a Anthropic, Claude Code, Amazon Bedrock da Vertex AI. Tsoffin samfurorin suna nan yadda suke. [PR #23794](https://github.com/cheaper-inference/NexusAI/pull/23794)
-- **Dorewar tunani.** Zaɓi yanayin Persistent a kan `/v1/responses` don Codex app-server da haɗin maɓallan API na OpenAI, domin buƙata guda ta iya ci gaba da tunani har zuwa sa’o’i 24. Yi amfani da streaming a wannan sigar. [PR #23118](https://github.com/cheaper-inference/NexusAI/pull/23118)
-- **Oh My Pi.** Kafa kuma ƙaddamar da `omp` daga CLI, sannan ka zaɓi model ga kowane matsayi nasa a dashboard. [Haɗin CLI](docs/guides/CLI-INTEGRATIONS.md) · [PR #12816](https://github.com/cheaper-inference/NexusAI/pull/12816)
-- **Bincike da OCR.** Yi amfani da DeepSeek Search da Fetch APIs, ko aika takardu zuwa OCR.space, LlamaParse, Datalab, Unstructured da Nutrient. [Studio na Kayan Aikin Bincike](docs/frameworks/SEARCH_TOOLS_STUDIO.md#deepseek-search-and-fetch) · [PR #22790](https://github.com/cheaper-inference/NexusAI/pull/22790)
-- **Magana da samfurorin gida.** Canza rubutu zuwa magana ya ƙara Azure AI Speech, Vercel AI Gateway da Ollama na gida. Jan, KoboldCpp, GPT4All, SGLang da TabbyAPI sun shiga cikin injunan tattaunawa na gida. [PR #18786](https://github.com/cheaper-inference/NexusAI/pull/18786) · [PR #22465](https://github.com/cheaper-inference/NexusAI/pull/22465)
-- **Ayyukan gudanarwa.** Wani webhook yana bayyana asusun da ya gaza tantancewa. Lokacin da sabar ba ta da isassun albarkatu, ana ƙi buƙatun bango kafin na hulɗa. [Webhooks](docs/frameworks/WEBHOOKS.md#connectionauth_failed) · [PR #22647](https://github.com/cheaper-inference/NexusAI/pull/22647)
+- **Dokokin kasafi.** Saita iyakokin kashe kuɗi ga kowane mutum a kan ƙungiyoyin API-key, tare da wuraren adana kuɗi na bai ɗaya da keɓaɓɓun gyare-gyare. Babu abin da zai canza sai ka ƙirƙiri doka. [Dokokin Kasafi](../../guides/BUDGET_RULES.md) · [PR #22334](https://github.com/kumarsumit68439-code/nexus-ai/pull/22334)
+- **Samfurorin Claude 5.6.** Claude Opus 5.6 da Claude Sonnet 5.6 suna samuwa a Anthropic, Claude Code, Amazon Bedrock da Vertex AI. Tsoffin samfurorin suna nan yadda suke. [PR #23794](https://github.com/kumarsumit68439-code/nexus-ai/pull/23794)
+- **Dorewar tunani.** Zaɓi yanayin Persistent a kan `/v1/responses` don Codex app-server da haɗin maɓallan API na OpenAI, domin buƙata guda ta iya ci gaba da tunani har zuwa sa’o’i 24. Yi amfani da streaming a wannan sigar. [PR #23118](https://github.com/kumarsumit68439-code/nexus-ai/pull/23118)
+- **Oh My Pi.** Kafa kuma ƙaddamar da `omp` daga CLI, sannan ka zaɓi model ga kowane matsayi nasa a dashboard. [Haɗin CLI](docs/guides/CLI-INTEGRATIONS.md) · [PR #12816](https://github.com/kumarsumit68439-code/nexus-ai/pull/12816)
+- **Bincike da OCR.** Yi amfani da DeepSeek Search da Fetch APIs, ko aika takardu zuwa OCR.space, LlamaParse, Datalab, Unstructured da Nutrient. [Studio na Kayan Aikin Bincike](docs/frameworks/SEARCH_TOOLS_STUDIO.md#deepseek-search-and-fetch) · [PR #22790](https://github.com/kumarsumit68439-code/nexus-ai/pull/22790)
+- **Magana da samfurorin gida.** Canza rubutu zuwa magana ya ƙara Azure AI Speech, Vercel AI Gateway da Ollama na gida. Jan, KoboldCpp, GPT4All, SGLang da TabbyAPI sun shiga cikin injunan tattaunawa na gida. [PR #18786](https://github.com/kumarsumit68439-code/nexus-ai/pull/18786) · [PR #22465](https://github.com/kumarsumit68439-code/nexus-ai/pull/22465)
+- **Ayyukan gudanarwa.** Wani webhook yana bayyana asusun da ya gaza tantancewa. Lokacin da sabar ba ta da isassun albarkatu, ana ƙi buƙatun bango kafin na hulɗa. [Webhooks](docs/frameworks/WEBHOOKS.md#connectionauth_failed) · [PR #22647](https://github.com/kumarsumit68439-code/nexus-ai/pull/22647)
 
 <a id="v3855"></a>
 
-### v3.8.55 (2026-12-06)
+### v1.0.0 (2026-12-06)
 
-`nexusai launch` don kayan aikin coding, iyakokin kuɗi da token ga kowane API key, shiga da passkey na zaɓi, shafin quota na son rai ga masu riƙe da key, jadawalin haɗe-haɗe bisa lokaci da Radar wanda ba ya ƙara buƙatar supporter key. [Bayanan sakin sigar](https://github.com/cheaper-inference/NexusAI/releases/tag/v3.8.55).
+`nexusai launch` don kayan aikin coding, iyakokin kuɗi da token ga kowane API key, shiga da passkey na zaɓi, shafin quota na son rai ga masu riƙe da key, jadawalin haɗe-haɗe bisa lokaci da Radar wanda ba ya ƙara buƙatar supporter key. [Bayanan sakin sigar](https://github.com/kumarsumit68439-code/nexus-ai/releases/tag/v1.0.0).
 
 <a id="v3854"></a>
 
 ### v3.8.54 (2026-11-17)
 
-Zaɓuɓɓukan asusu don Auto combos, dabarun `expiry-first` da `jev`, combos bisa endpoint, manufofin API key da za a sake amfani da su da shiga ta ChatGPT ko Microsoft 365 Copilot. [Bayanan sakin sigar](https://github.com/cheaper-inference/NexusAI/releases/tag/v3.8.54).
+Zaɓuɓɓukan asusu don Auto combos, dabarun `expiry-first` da `jev`, combos bisa endpoint, manufofin API key da za a sake amfani da su da shiga ta ChatGPT ko Microsoft 365 Copilot. [Bayanan sakin sigar](https://github.com/kumarsumit68439-code/nexus-ai/releases/tag/v3.8.54).
 
 <a id="v3853"></a>
 
 ### v3.8.53 (2026-11-06)
 
-An sake tsara dashboard, cibiyoyin kuɗin ƙungiya, Entra ID don samun damar API, tabbatar da shiga dashboard ta matakai biyu da bayanan Kubernetes. [Bayanan sakin](https://github.com/cheaper-inference/NexusAI/releases/tag/v3.8.53).
+An sake tsara dashboard, cibiyoyin kuɗin ƙungiya, Entra ID don samun damar API, tabbatar da shiga dashboard ta matakai biyu da bayanan Kubernetes. [Bayanan sakin](https://github.com/kumarsumit68439-code/nexus-ai/releases/tag/v3.8.53).
 
 <a id="v3852"></a>
 
 ### v3.8.52 (2026-10-19)
 
-Yanayin marar allo, matatun gano samfurai, liƙa samfurin ga kowane maɓalli, mai kewaya Nadir da sidecar na matse LLMLingua. [Bayanan sakin](https://github.com/cheaper-inference/NexusAI/releases/tag/v3.8.52).
+Yanayin marar allo, matatun gano samfurai, liƙa samfurin ga kowane maɓalli, mai kewaya Nadir da sidecar na matse LLMLingua. [Bayanan sakin](https://github.com/kumarsumit68439-code/nexus-ai/releases/tag/v3.8.52).
 
 <a id="v3851"></a>
 
 ### v3.8.51 (2026-09-30)
 
-Kewayawa da ke fifita biyan kuɗi, dabarar `quota-weighted`, dashboard na tsara ayyuka, faɗaɗɗen tallafin harsuna da plugin na OpenCode v2. [Bayanan sakin](https://github.com/cheaper-inference/NexusAI/releases/tag/v3.8.51).
+Kewayawa da ke fifita biyan kuɗi, dabarar `quota-weighted`, dashboard na tsara ayyuka, faɗaɗɗen tallafin harsuna da plugin na OpenCode v2. [Bayanan sakin](https://github.com/kumarsumit68439-code/nexus-ai/releases/tag/v3.8.51).
 
 <a id="v3850"></a>
 
 ### v3.8.50 (2026-08-26)
 
-Modality Bridge, kundin Radar na zaɓin shiga, wakiltar rundunar OmniConductor da tallafin haɗa manhajar tebur da uwar garken da ke aiki. [Bayanan sakin](https://github.com/cheaper-inference/NexusAI/releases/tag/v3.8.50).
+Modality Bridge, kundin Radar na zaɓin shiga, wakiltar rundunar OmniConductor da tallafin haɗa manhajar tebur da uwar garken da ke aiki. [Bayanan sakin](https://github.com/kumarsumit68439-code/nexus-ai/releases/tag/v3.8.50).
 
 Duba [CHANGELOG.md](CHANGELOG.md) don duk canje-canje da [ROADMAP.md](../../../ROADMAP.md) don ayyukan da aka tsara.
 
@@ -825,9 +825,9 @@ Iyakoki da cancantar masu samarwa suna canzawa; bincika mai samarwar kafin ka do
 
 <p align="center">
   <a href="https://www.npmjs.com/package/nexusai"><img src="https://img.shields.io/npm/dm/nexusai?logo=npm&label=npm%20downloads&color=e5ac82&labelColor=20211c" alt="Zazzagewar npm a kowane wata"/></a>
-  <a href="https://hub.docker.com/r/cheaperinference/nexusai"><img src="https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2Fcheaper-inference%2FNexusAI%2FHEAD%2Fdocs%2Fbadges%2Fdocker-pulls.json&color=e5ac82&labelColor=20211c" alt="Haɗaɗɗun sauke Docker na diegosouzapw/nexusai da cheaperinference/nexusai"/></a>
-  <a href="https://github.com/cheaper-inference/NexusAI/releases"><img src="https://img.shields.io/github/downloads/cheaper-inference/NexusAI/total?logo=github&label=release%20asset%20downloads&color=e5ac82&labelColor=20211c" alt="Sauke kadarorin fitarwar GitHub"/></a>
-  <a href="https://open-vsx.org/extension/diegosouzapw/omnicopilot"><img src="https://img.shields.io/open-vsx/v/diegosouzapw/omnicopilot?label=OmniCopilot%20on%20Open%20VSX&color=e5ac82&labelColor=20211c" alt="Sigar OmniCopilot a Open VSX"/></a>
+  <a href="https://hub.docker.com/r/kumarsumit68439-code/nexusai"><img src="https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2Fcheaper-inference%2FNexusAI%2FHEAD%2Fdocs%2Fbadges%2Fdocker-pulls.json&color=e5ac82&labelColor=20211c" alt="Haɗaɗɗun sauke Docker na kumarsumit68439-code/nexusai da kumarsumit68439-code/nexusai"/></a>
+  <a href="https://github.com/kumarsumit68439-code/nexus-ai/releases"><img src="https://img.shields.io/github/downloads/kumarsumit68439-code/nexus-ai/total?logo=github&label=release%20asset%20downloads&color=e5ac82&labelColor=20211c" alt="Sauke kadarorin fitarwar GitHub"/></a>
+  <a href="https://open-vsx.org/extension/kumarsumit68439-code/omnicopilot"><img src="https://img.shields.io/open-vsx/v/kumarsumit68439-code/omnicopilot?label=OmniCopilot%20on%20Open%20VSX&color=e5ac82&labelColor=20211c" alt="Sigar OmniCopilot a Open VSX"/></a>
   <a href="https://github.com/zoispag/nexusai-tray/releases"><img src="https://img.shields.io/github/downloads/zoispag/nexusai-tray/total?logo=apple&label=NexusAITray%20downloads&color=e5ac82&labelColor=20211c" alt="Sauke DMG na NexusAITray"/></a>
 </p>
 
@@ -836,10 +836,10 @@ Iyakoki da cancantar masu samarwa suna canzawa; bincika mai samarwar kafin ka do
 <table>
   <tr><th align="left">Dandali</th><th align="left">Shigarwa</th><th align="left">Bayanan kula</th></tr>
   <tr><td align="left" nowrap><b>npm (Node.js)</b></td><td align="left" nowrap><code>npm install -g --ignore-scripts --include=optional nexusai</code> → <code>nexusai</code></td><td align="left">Windows, macOS da Linux. Node.js <code>&gt;=22.22.2 &lt;23</code> ko <code>&gt;=24 &lt;27</code></td></tr>
-  <tr><td align="left" nowrap><b>Docker</b></td><td align="left"><code>docker run -d -p 20128:20128 -v nexusai-data:/app/data cheaperinference/nexusai:latest</code></td><td align="left"><code>linux/amd64</code> da <code>linux/arm64</code>. Tsofaffin hotuna da tashar <code>next</code> suna nan a <code>diegosouzapw/nexusai</code></td></tr>
+  <tr><td align="left" nowrap><b>Docker</b></td><td align="left"><code>docker run -d -p 20128:20128 -v nexusai-data:/app/data kumarsumit68439-code/nexusai:latest</code></td><td align="left"><code>linux/amd64</code> da <code>linux/arm64</code>. Tsofaffin hotuna da tashar <code>next</code> suna nan a <code>kumarsumit68439-code/nexusai</code></td></tr>
   <tr><td align="left" nowrap><b>Podman</b></td><td align="left" nowrap><code>podman compose</code> ko Quadlet</td><td align="left">Raka'o'in da aka shirya suna cikin <a href="../../../contrib/podman/README.md"><code>contrib/podman</code></a></td></tr>
   <tr><td align="left" nowrap><b>Sabar mara allo / VPS</b></td><td align="left" nowrap><code>nexusai serve --headless</code></td><td align="left">API kawai, an kashe dashboard. Ƙunshin Compose mai ƙarfafa tsaro yana cikin <a href="../../../contrib/vps/README.md"><code>contrib/vps</code></a></td></tr>
-  <tr><td align="left" nowrap><b>Manhajar tebur (Electron)</b></td><td align="left" nowrap><a href="https://github.com/cheaper-inference/NexusAI/releases/latest">Sauke daga Fitarwa</a></td><td align="left">Windows <code>.exe</code>, macOS <code>.dmg</code> (Intel da Apple Silicon), Linux <code>.AppImage</code> da <code>.deb</code> (x64 da arm64)</td></tr>
+  <tr><td align="left" nowrap><b>Manhajar tebur (Electron)</b></td><td align="left" nowrap><a href="https://github.com/kumarsumit68439-code/nexus-ai/releases/latest">Sauke daga Fitarwa</a></td><td align="left">Windows <code>.exe</code>, macOS <code>.dmg</code> (Intel da Apple Silicon), Linux <code>.AppImage</code> da <code>.deb</code> (x64 da arm64)</td></tr>
   <tr><td align="left" nowrap><b>System tray daga CLI</b></td><td align="left" nowrap><code>nexusai serve --tray</code></td><td align="left">macOS, Windows da Linux mai zane. Menu na tray yana buɗe dashboard da rajistoci, yana kunna ko kashe farawa ta atomatik, yana dakatar da sabar</td></tr>
   <tr><td align="left" nowrap><b>Sandar menu ta macOS (NexusAITray)</b></td><td align="left" nowrap><code>brew install --cask zoispag/tap/nexusai-tray</code></td><td align="left">Manhajar al'umma. Tana sa ido kan sabar kuma tana sabunta ta ta atomatik. Apple Silicon, macOS 13+. <a href="#nexusaitray">Cikakkun bayanai a ƙasa</a></td></tr>
   <tr><td align="left" nowrap><b>Tray na Linux (nexusai-tray-linux)</b></td><td align="left" nowrap><a href="https://github.com/Susanthakuri92/nexusai-tray-linux">Sanya daga ma'ajiyar sa</a></td><td align="left">Manhajar al'umma. Widget na KDE Plasma 6, tare da tray na Qt don GNOME, XFCE da masu sarrafa tagogin tiling. Yana sa ido kan uwar garken kuma yana nuna ƙididdigar amfani da rajistan ayyuka. Marubucinsa ya gwada shi a KDE Plasma 6</td></tr>
@@ -866,14 +866,14 @@ An tattara a 2026-12-23.
 | Ma'auni                                     |      Ƙirga | Iyakar bayanai                                                                                                |
 | ------------------------------------------- | ---------: | ------------------------------------------------------------------------------------------------------------- |
 | Zazzagewar npm, kwanaki 30 na ƙarshe        |   249,000+ | `nexusai`, kwanaki 30 kafin ranar tattarawa                                                                 |
-| Ja daga Docker, hotuna biyun                | 2,688,000+ | `diegosouzapw/nexusai` da `cheaperinference/nexusai`, tun daga Fabrairu 2026                              |
+| Ja daga Docker, hotuna biyun                | 2,688,000+ | `kumarsumit68439-code/nexusai` da `kumarsumit68439-code/nexusai`, tun daga Fabrairu 2026                              |
 | Duk zazzagewar kadarorin sakin GitHub       |   775,000+ | Masu sakawa da fayilolin bayyanawa na sabuntawa, rumbunan tushen lamba, SBOMs da fakitoci na zaɓi             |
 | Membobin Discord                            |      2,578 | Membobin uwar garken Discord na aikin                                                                         |
 | Membobin Telegram                           |      2,414 | Membobin rukunin Telegram na aikin                                                                            |
 | Masu bibiyar WhatsApp                       |        379 | Masu bibiyar tashar WhatsApp ta aikin                                                                         |
 | Zazzagewar npm tun lokacin wallafa na farko | 1,450,000+ | `nexusai`, 14 ga Fabrairu – 15 ga Nuwamba 2026                                                              |
-| Ja daga Docker, hoton tarihi                |  2,167,893 | `diegosouzapw/nexusai`, Fabrairu – 29 ga Nuwamba 2026                                                       |
-| Ja daga Docker, hoton ƙungiya               |      7,906 | `cheaperinference/nexusai`, hoton hukuma, 16 – 29 ga Nuwamba 2026                                           |
+| Ja daga Docker, hoton tarihi                |  2,167,893 | `kumarsumit68439-code/nexusai`, Fabrairu – 29 ga Nuwamba 2026                                                       |
+| Ja daga Docker, hoton ƙungiya               |      7,906 | `kumarsumit68439-code/nexusai`, hoton hukuma, 16 – 29 ga Nuwamba 2026                                           |
 | Zazzagewar mai sakawar tebur                |   201,000+ | Kadarorin sakin da suka ƙare da `.exe`, `.dmg`, `.AppImage` ko `.deb`, sakin 283, har zuwa 16 ga Nuwamba 2026 |
 | OmniCopilot, Kasuwar VS Code                |    54,400+ | Ƙididdigar `install` ta kasuwa, har zuwa 2 ga Disamba 2026                                                    |
 | OmniCopilot, Open VSX                       |    23,800+ | `downloadCount` na Open VSX, har zuwa 2 ga Disamba 2026                                                       |
@@ -897,8 +897,8 @@ Sanya **OmniCopilot**, fara sabar NexusAI ɗinku (tsawo yana amfani da `http://l
 
 <table>
   <tr><th align="left">Shago</th><th align="left">Sanyawa</th><th align="left">Editoci</th><th align="right">Hoton bayanai, 2 ga Disamba 2026</th></tr>
-  <tr><td align="left" nowrap><b>Kasuwar VS Code</b></td><td align="left"><a href="https://marketplace.visualstudio.com/items?itemName=diegosouzapw.omnicopilot">diegosouzapw.omnicopilot</a></td><td align="left">VS Code stable da Insiders</td><td align="right">sanyawa 54,400+</td></tr>
-  <tr><td align="left" nowrap><b>Rijistar Open VSX</b></td><td align="left"><a href="https://open-vsx.org/extension/diegosouzapw/omnicopilot">diegosouzapw/omnicopilot</a></td><td align="left">Cursor, Windsurf, VSCodium, Theia, code-server, Gitpod, Antigravity, Kiro</td><td align="right">zazzagewa 23,800+</td></tr>
+  <tr><td align="left" nowrap><b>Kasuwar VS Code</b></td><td align="left"><a href="https://marketplace.visualstudio.com/items?itemName=kumarsumit68439-code.omnicopilot">kumarsumit68439-code.omnicopilot</a></td><td align="left">VS Code stable da Insiders</td><td align="right">sanyawa 54,400+</td></tr>
+  <tr><td align="left" nowrap><b>Rijistar Open VSX</b></td><td align="left"><a href="https://open-vsx.org/extension/kumarsumit68439-code/omnicopilot">kumarsumit68439-code/omnicopilot</a></td><td align="left">Cursor, Windsurf, VSCodium, Theia, code-server, Gitpod, Antigravity, Kiro</td><td align="right">zazzagewa 23,800+</td></tr>
 </table>
 
 <sub>Sakin yanzu a kan shagunan biyu: <b>1.5.5</b> (an wallafa shi a ranar 13 ga Disamba 2026). Shigarwar Marketplace da zazzagewar Open VSX ma'aunai ne daban, kuma ba a haɗa su wuri guda. Dole ne fork ya aiwatar da VS Code's chat-provider API domin samfuran su bayyana.</sub>
@@ -1259,7 +1259,7 @@ Yi amfani da waɗannan ne kawai ga abokan cinikin da ba za su iya haɗa `Authori
 
 ```bash
 docker run -d --name nexusai --restart unless-stopped --stop-timeout 40 \
-  -p 127.0.0.1:20128:20128 -v nexusai-data:/app/data cheaperinference/nexusai:latest
+  -p 127.0.0.1:20128:20128 -v nexusai-data:/app/data kumarsumit68439-code/nexusai:latest
 ```
 
 `:latest` yana bin mafi girman **bugun** SemVer mai ɗorewa. Ba ya bin git `main`. Sanya `:X.Y.Z` a matsayin ƙayyadadden sigar don GitOps. Duba [Tashoshin Sakin Docker](docs/guides/DOCKER_GUIDE.md#release-channels). Hoton yana ƙayyade **`NEXUSAI_MEMORY_MB=1024`**. Wannan ya isa ga dashboard da tattaunawa mai sauƙi. **Mataimakan shirye-shirye** (`POST /v1/responses` daga Claude Code, Codex, Grok, …) suna buƙatar babban V8 heap sosai, in ba haka ba tsarin zai yi `FATAL ERROR` a kusan ~12 GiB yayin da manyan mahallai biyu masu tsawo ke jere. Ka sa girman akwati ya fi heap (native buffers suna wajen V8):
@@ -1273,13 +1273,13 @@ docker run -d --name nexusai --restart unless-stopped --stop-timeout 40 \
 ```bash
 docker run -d --name nexusai --restart unless-stopped --stop-timeout 40 \
   -e NEXUSAI_MEMORY_MB=8192 --memory=10g \
-  -p 127.0.0.1:20128:20128 -v nexusai-data:/app/data cheaperinference/nexusai:latest
+  -p 127.0.0.1:20128:20128 -v nexusai-data:/app/data kumarsumit68439-code/nexusai:latest
 ```
 
 Cikakken tebur: [Jagorar Docker — RAM na lokacin aiki](docs/guides/DOCKER_GUIDE.md#runtime-ram-for-coding-agents).
 
-> **Tashar Docker kafin sakin hukuma:** `diegosouzapw/nexusai:next` da
-> `diegosouzapw/nexusai:next-web` suna bin reshen `release/v*` na tsohon
+> **Tashar Docker kafin sakin hukuma:** `kumarsumit68439-code/nexusai:next` da
+> `kumarsumit68439-code/nexusai:next-web` suna bin reshen `release/v*` na tsohon
 > sakin yanzu. An tanadi waɗannan alamomin masu canzawa ne kawai don gwajin gyare-gyaren da ba a saki ba, kuma
 > **ba a tallafa musu don amfanin samarwa ba**. Duba
 > [Tashoshin Sakin Docker](docs/guides/DOCKER_GUIDE.md#release-channels).
@@ -1437,7 +1437,7 @@ Bayanan da aka ɗauka a 2026-12-23: **bidiyoyi 4,065 na musamman** (YouTube 2,54
 
 ### Idan kun yi bidiyo
 
-**Kun yi bidiyo game da NexusAI?** Ku buɗe [batun](https://github.com/cheaper-inference/NexusAI/issues/new) ko [tattaunawa](https://github.com/cheaper-inference/NexusAI/discussions) tare da hanyar haɗin, kuma za mu ƙara shi a nan.
+**Kun yi bidiyo game da NexusAI?** Ku buɗe [batun](https://github.com/kumarsumit68439-code/nexus-ai/issues/new) ko [tattaunawa](https://github.com/kumarsumit68439-code/nexus-ai/discussions) tare da hanyar haɗin, kuma za mu ƙara shi a nan.
 
 <br/>
 
@@ -1453,18 +1453,18 @@ Bayanan da aka ɗauka a 2026-12-23: **bidiyoyi 4,065 na musamman** (YouTube 2,54
 
 | Tashar                                            | Inda / yadda                                                                                                       |
 | ------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------ |
-| 💼 **LinkedIn** — ku bi mai kula da aikin         | [linkedin.com/in/diegosouzapw](https://www.linkedin.com/in/diegosouzapw/)                                          |
-| 🐙 **GitHub** — ku bi don sabuntawa da shawarwari | [@diegosouzapw](https://github.com/diegosouzapw)                                                                   |
+| 💼 **LinkedIn** — ku bi mai kula da aikin         | [linkedin.com/in/kumarsumit68439-code](https://www.linkedin.com/in/kumarsumit68439-code/)                                          |
+| 🐙 **GitHub** — ku bi don sabuntawa da shawarwari | [@kumarsumit68439-code](https://github.com/kumarsumit68439-code)                                                                   |
 | 💬 **Discord**                                    | [discord.gg/U47eFqAXCn](https://discord.gg/U47eFqAXCn)                                                             |
 | ✈️ **Telegram**                                   | [t.me/nexusaiOficial](https://t.me/nexusaiOficial)                                                             |
 | 🟢 **WhatsApp — 🌍 Na duniya**                    | [ku shiga ƙungiyar](https://chat.whatsapp.com/FvuCbrpZmQ6I85n2vW5QIC?s=cl&p=a&mlu=4)                               |
 | 🟢 **WhatsApp — 🇧🇷 Brasil**                       | [ku shiga ƙungiyar](https://chat.whatsapp.com/KWgatljAjmbELQory59Oti?s=cl&p=a&mlu=4)                               |
 | 🌍 **Gidan yanar gizo**                           | [nexusai.online](https://nexusai.online)                                                                       |
 | 🌍 **🌍StHub NexusAI Community (kyauta)**       | [portal sthub](https://portal.sthub.com.br/communities/groups/st-hub/channels/Nexusai-World-8kRjmK)              |
-| 📦 **Lambar tushe**                               | [github.com/cheaper-inference/NexusAI](https://github.com/cheaper-inference/NexusAI)                           |
-| 🐛 **Ba da rahoton matsala**                      | [buɗe batun](https://github.com/cheaper-inference/NexusAI/issues) — haɗa fitowar `npm run system-info`           |
+| 📦 **Lambar tushe**                               | [github.com/kumarsumit68439-code/nexus-ai](https://github.com/kumarsumit68439-code/nexus-ai)                           |
+| 🐛 **Ba da rahoton matsala**                      | [buɗe batun](https://github.com/kumarsumit68439-code/nexus-ai/issues) — haɗa fitowar `npm run system-info`           |
 | 🤝 **Ba da gudummawa**                            | [CONTRIBUTING.md](CONTRIBUTING.md) · [Tsarin Rassa da Saki](docs/ops/BRANCHING_MODEL.md) · zaɓi `good first issue` |
-| 💚 **Tallafa wa aikin**                           | [Hanyoyin tallafawa ↑](#-support-nexusai) · [Masu tallafa wa GitHub](https://github.com/sponsors/diegosouzapw)   |
+| 💚 **Tallafa wa aikin**                           | [Hanyoyin tallafawa ↑](#-support-nexusai) · [Masu tallafa wa GitHub](https://github.com/sponsors/kumarsumit68439-code)   |
 
 </div>
 
@@ -1477,7 +1477,7 @@ Bayanan da aka ɗauka a 2026-12-23: **bidiyoyi 4,065 na musamman** (YouTube 2,54
 
 ## Tarin Fasaha
 
-Abubuwan da aka gina NexusAI da su, kamar yadda aka bayyana a cikin [`package.json`](../../../package.json) na `release/v3.8.56`.
+Abubuwan da aka gina NexusAI da su, kamar yadda aka bayyana a cikin [`package.json`](../../../package.json) na `release/v1.0.0`.
 
 <table>
   <tr><th align="left">Ƙirƙira</th><th align="left">Fasaha</th></tr>
@@ -1497,7 +1497,7 @@ Abubuwan da aka gina NexusAI da su, kamar yadda aka bayyana a cikin [`package.js
   <tr><td nowrap><b>Gwaji</b></td><td>Mai gudanar da gwajin Node.js + Vitest + Playwright — fayilolin gwaji sama da 9,500 a ƙarƙashin <code>tests/</code> (naúrar, haɗewa, E2E, tsaro, yanayin halittu)</td></tr>
   <tr><td nowrap><b>Tsarukan aiki</b></td><td>npm (Windows / macOS / Linux) · Docker (linux/amd64, linux/arm64) · Kubernetes (Kustomize + Helm) · Desktop (Electron) · Android (Termux) · PWA</td></tr>
   <tr><td nowrap><b>CI/CD</b></td><td>GitHub Actions — wallafa npm ta Trusted Publishing (OIDC) da hotunan Docker Hub yayin fitar da sigar</td></tr>
-  <tr><td nowrap><b>Hanyoyin haɗi</b></td><td><a href="https://nexusai.online">Gidan yanar gizo</a> · <a href="https://www.npmjs.com/package/nexusai">npm</a> · <a href="https://hub.docker.com/r/cheaperinference/nexusai">Docker Hub</a></td></tr>
+  <tr><td nowrap><b>Hanyoyin haɗi</b></td><td><a href="https://nexusai.online">Gidan yanar gizo</a> · <a href="https://www.npmjs.com/package/nexusai">npm</a> · <a href="https://hub.docker.com/r/kumarsumit68439-code/nexusai">Docker Hub</a></td></tr>
 </table>
 
 <br/>
@@ -2205,7 +2205,7 @@ Godiya ta musamman ga mutanen da ke tallafa wa NexusAI daga aljihunsu — kowace
 
 <sub>An sake tabbatar da Masu Tallafa wa GitHub na jama'a a ranar 2026-11-17 ta hanyar GitHub Sponsors GraphQL API: tallafawa 13 na jama'a (4 masu aiki, 9 na baya) cikin 17 gaba ɗaya. Matsayin <code>isActive</code> na GitHub ne ke ƙayyade alamun masu aiki da ke sama; ana ci gaba da gode wa tsofaffin masu tallafa wa jama'a na lokaci ɗaya, yayin da masu tallafa wa masu zaman kansu suke kasancewa ba a bayyana su ba. Ba a jera gudummawar Ko-fi, Buy Me a Coffee, Liberapay, PIX da crypto ba saboda ba su da bayanan masu tallafa wa jama'a.</sub>
 
-<b><a href="https://github.com/sponsors/diegosouzapw">💖 Zama mai tallafa wa aikin →</a></b> — kowace dala tana taimaka wa NexusAI ya kasance kyauta kuma mai cin gashin kansa.
+<b><a href="https://github.com/sponsors/kumarsumit68439-code">💖 Zama mai tallafa wa aikin →</a></b> — kowace dala tana taimaka wa NexusAI ya kasance kyauta kuma mai cin gashin kansa.
 
 </div>
 
@@ -2219,7 +2219,7 @@ Godiya ta musamman ga mutanen da ke tallafa wa NexusAI daga aljihunsu — kowace
 
 </div>
 
-[![Masu ba da gudummawa](https://contrib.rocks/image?repo=cheaper-inference/NexusAI&max=1317&columns=20&anon=1)](https://github.com/cheaper-inference/NexusAI/graphs/contributors)
+[![Masu ba da gudummawa](https://contrib.rocks/image?repo=kumarsumit68439-code/nexus-ai&max=1317&columns=20&anon=1)](https://github.com/kumarsumit68439-code/nexus-ai/graphs/contributors)
 
 <sub>An gudanar da bincike a ranar 2026-11-17 a kan commit <code>a9539085bd</code> na <code>release/v3.8.54</code> (commits 13,520, cikakken tarihi): <b>mutane 1,317 da aka daidaita alamun Git</b> — 943 sun bayyana a matsayin marubutan commit (ciki har da mai kula da aikin), yayin da 374 suka bayyana ne kawai a cikin bayanan <code>Co-authored-by</code> bayyanannu. Ƙididdigar ta yi amfani da <code>.mailmap</code>, ta kwatanta adiresoshin imel ba tare da la’akari da manyan ko ƙananan haruffa ba, ta haɗa adiresoshin GitHub noreply masu lamba da marasa lamba ne kawai idan suna ƙunshe da handle iri ɗaya, ta cire sunayen bot/agent/service/placeholder guda 138 da kuma ƙimomin trailer waɗanda ba adiresoshin imel ba ne, kuma ba ta haɗa adiresoshin imel na yau da kullum ba kawai saboda sunayen nunawarsu sun yi daidai. Adadin da ya gabata (1,074 a <code>1c7135e0fb</code>) an auna shi ne a kan tarihi da ke da commits 7,972 kawai daga cikin commits 12,041 na wannan commit; sake gudanar da wannan hanya a kan cikakken tarihin <code>1c7135e0fb</code> ya ba da 1,235, don haka ƙarin tun daga lokacin ya samo asali ne daga sababbin masu ba da gudummawa, ba daga wata hanya mai sassauci ba. Hoton da ke sama an samo shi ne daga GitHub Contributors API (sunaye 944) kuma yana nuna fuskoki kaɗan fiye da ƙididdigar Git.</sub>
 
@@ -2256,9 +2256,9 @@ gh release create "v${VERSION}" --title "v${VERSION}" --generate-notes
 
 <a href="https://www.star-history.com/?repos=cheaper-inference%2FNexusAI&type=date&legend=top-left">
  <picture>
-   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=cheaper-inference/NexusAI&type=date&theme=dark&legend=top-left" />
-   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=cheaper-inference/NexusAI&type=date&legend=top-left" />
-   <img alt="Jadawalin tarihin taurari" src="https://api.star-history.com/chart?repos=cheaper-inference/NexusAI&type=date&legend=top-left" />
+   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=kumarsumit68439-code/nexus-ai&type=date&theme=dark&legend=top-left" />
+   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=kumarsumit68439-code/nexus-ai&type=date&legend=top-left" />
+   <img alt="Jadawalin tarihin taurari" src="https://api.star-history.com/chart?repos=kumarsumit68439-code/nexus-ai&type=date&legend=top-left" />
  </picture>
 </a>
 
@@ -2270,11 +2270,11 @@ gh release create "v${VERSION}" --title "v${VERSION}" --generate-notes
 
 ## StarMapper
 
-<a href="https://starmapper.bruniaux.com/diegosouzapw/nexusai">
+<a href="https://starmapper.bruniaux.com/kumarsumit68439-code/nexusai">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://starmapper.bruniaux.com/api/map-image/diegosouzapw/nexusai?theme=dark" />
-    <source media="(prefers-color-scheme: light)" srcset="https://starmapper.bruniaux.com/api/map-image/diegosouzapw/nexusai?theme=light" />
-    <img alt="StarMapper" src="https://starmapper.bruniaux.com/api/map-image/diegosouzapw/nexusai" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://starmapper.bruniaux.com/api/map-image/kumarsumit68439-code/nexusai?theme=dark" />
+    <source media="(prefers-color-scheme: light)" srcset="https://starmapper.bruniaux.com/api/map-image/kumarsumit68439-code/nexusai?theme=light" />
+    <img alt="StarMapper" src="https://starmapper.bruniaux.com/api/map-image/kumarsumit68439-code/nexusai" />
   </picture>
 </a>
 </div>
@@ -2418,7 +2418,7 @@ Lasisi na MIT - duba [LICENSE](../../../LICENSE) don ƙarin bayani.
 
 **[⬆ Koma saman shafi](#nexusai--the-free-ai-gateway)** · An gina shi da ❤️ domin al'ummar AI mai buɗaɗɗen tushe.
 
-<sub>Diego Souza ne ya ƙirƙira ta <a href="https://github.com/diegosouzapw">Diego Souza</a> · NexusAI v3.8.57 · Node ≥22.22.2 · MIT License · <a href="https://nexusai.online">nexusai.online</a></sub>
+<sub>Sumit Jilowa ne ya ƙirƙira ta <a href="https://github.com/kumarsumit68439-code">Sumit Jilowa</a> · NexusAI v1.0.0 · Node ≥22.22.2 · MIT License · <a href="https://nexusai.online">nexusai.online</a></sub>
 
 </div>
 <!-- An kunna GitHub Discussions don tambayoyi da amsoshi na al'umma -->

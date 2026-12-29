@@ -200,7 +200,7 @@ Berøringspunkter:
 
 - `open-sse/executors/antigravity.ts` — læser `process.env.ANTIGRAVITY_CREDITS`
 - `src/lib/oauth/providers/antigravity.ts` — legitimation VVS
-- Original hændelsesrapport: Diskussion [#1183](https://github.com/cheaper-inference/NexusAI/discussions/1183)
+- Original hændelsesrapport: Diskussion [#1183](https://github.com/kumarsumit68439-code/nexus-ai/discussions/1183)
 
 ### Valgfri Go TLS sidevogn til `cli` profilen
 

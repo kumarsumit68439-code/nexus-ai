@@ -226,7 +226,7 @@ Faili, kurus tas atzīmē, ir deklarēto atvērtā koda atkarību krājumi, kas 
      [System.IO.File]::ReadAllBytes("$PWD\NexusAI.Setup.<version>.exe"))
    [Convert]::ToBase64String($b)
    ```
-   Izvadei ir jāatbilst `latest.yml` → `sha512`. Ja tā nav, izdzēsiet failu un atkārtoti lejupielādējiet tikai no [GitHub izlaidumu lapas](https://github.com/cheaper-inference/NexusAI/releases).
+   Izvadei ir jāatbilst `latest.yml` → `sha512`. Ja tā nav, izdzēsiet failu un atkārtoti lejupielādējiet tikai no [GitHub izlaidumu lapas](https://github.com/kumarsumit68439-code/nexus-ai/releases).
 2. **Atjaunot + izslēgt** — atjaunojiet atsauktos vienumus no karantīnas un pievienojiet `%LOCALAPPDATA%\Programs\NexusAI` izņēmumu (Kaspersky → Settings → Threats and Exclusions), pēc tam instalējiet atkārtoti.
 3. **Ziņojiet par viltus pozitīvu rezultātu** — <https://opentip.kaspersky.com/>. Lietotāju iesniegtie FP pārskati patiesi paātrina iekļaušanu atļauto sarakstā.
 
@@ -410,7 +410,7 @@ skatiet failā [`docs/guides/KIRO_SETUP.md`](./KIRO_SETUP.md).
 2. **Pastāvīgs risinājums:** Veiciet tiešu piesaisti IPv4, savā `docker run` komandā izmantojot `-p 127.0.0.1:20128:20128`:
    ```bash
    docker run -d --name nexusai --restart unless-stopped --stop-timeout 40 \
-     -p 127.0.0.1:20128:20128 -v nexusai-data:/app/data cheaperinference/nexusai:latest
+     -p 127.0.0.1:20128:20128 -v nexusai-data:/app/data kumarsumit68439-code/nexusai:latest
    ```
    Tas piespiedu kārtā izmanto IPv4 piesaisti un arī novērš starpniekservera pieejamību visās resursdatora saskarnēs.
 
@@ -815,7 +815,7 @@ Vairāk simptomu:
 
 ## Joprojām iestrēdzis?
 
-- **GitHub problēmas** : [github.com/cheaper-inference/NexusAI/issues](https://github.com/cheaper-inference/NexusAI/issues)
+- **GitHub problēmas** : [github.com/kumarsumit68439-code/nexus-ai/issues](https://github.com/kumarsumit68439-code/nexus-ai/issues)
 - **Arhitektūra** : Skatiet [`docs/architecture/ARCHITECTURE.md`](../architecture/ARCHITECTURE.md) iekšējo informāciju
 - **API atsauce** : skatiet [`docs/reference/API_REFERENCE.md`](../reference/API_REFERENCE.md) par visiem galapunktiem
 - **Veselības informācijas panelis** : Pārbaudiet** Informācijas panelis → Health** reāllaika sistēmas statusam

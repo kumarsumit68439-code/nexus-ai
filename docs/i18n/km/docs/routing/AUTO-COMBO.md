@@ -163,12 +163,12 @@ Auto-scoring selects best provider/model per request
 Combo ដែលមាន `name` ដូចគ្នាបេះបិទនឹង bare model id (ឧ. combo ដែលមានឈ្មោះ
 `gpt-5.5`) គឺជា **លំនាំដែលមានចេតនា និងត្រូវបានគាំទ្រ** មិនមែនជាកំហុសទេ៖ វាគឺជា
 យន្តការសម្រាប់ provider fallback តាម model id ដែលបានចងក្រងជាឯកសារនៅក្នុង
-[#6940](https://github.com/cheaper-inference/NexusAI/issues/6940)។ ដោយសារតែការដោះស្រាយ combo
+[#6940](https://github.com/kumarsumit68439-code/nexus-ai/issues/6940)។ ដោយសារតែការដោះស្រាយ combo
 ត្រូវបានពិនិត្យមុនការដោះស្រាយ bare-model-id
 (`getComboForModel()` នៅក្នុង `src/sse/services/model.ts`) សំណើសម្រាប់ bare id
 `gpt-5.5` នឹងត្រូវបញ្ជូនតាម targets របស់ combo (ឧ.
 `acme-responses/gpt-5.5`, `backup-responses/gpt-5.5`) ជំនួសឱ្យបញ្ជូនត្រង់ទៅកាន់ provider តែមួយ — វាប្រើឡើងវិញនូវអាទិភាព combo-before-rewrite ដែលបានបង្កើតសម្រាប់
-[#3227/#3233](https://github.com/cheaper-inference/NexusAI/issues/3227) ហើយត្រូវបាន
+[#3227/#3233](https://github.com/kumarsumit68439-code/nexus-ai/issues/3227) ហើយត្រូវបាន
 ធ្វើតេស្តការថយក្រោយដោយ `tests/unit/responses-combo-resolution-3227.test.ts` និង
 `tests/unit/combo-name-codex-responses-rewrite.test.ts`។
 
@@ -208,7 +208,7 @@ curl -X POST http://localhost:20128/v1/chat/completions \
 - **`auto` មិនប្រើ combo របស់អ្នកទេ។** `auto`/`auto/*` បង្កើតបណ្តុំជម្រើសផ្ទាល់ខ្លួនដែលមិនត្រូវការការកំណត់ ហើយពិនិត្យមើល combo ដែលបានរក្សាទុកតែប្រសិនបើមាន combo មួយដែលមានឈ្មោះពិតប្រាកដថា `auto` (មិនណែនាំឱ្យប្រើទេ)។ ដើម្បីបញ្ជូនតាម combo សូមផ្ញើឈ្មោះពិតប្រាកដរបស់វា — មិនមែន `auto` ទេ។
 - **`openrouter/auto` គឺជាផលិតផល OpenRouter ដែលមានតម្លៃពិតប្រាកដ** ("Auto Best Available") មិនមែនជា alias របស់ NexusAI ទេ។ វាជាធាតុ model ឋិតិវន្តតែមួយគត់ក្នុងបញ្ជីឈ្មោះ OpenRouter (`open-sse/config/providers/registry/openrouter/index.ts`) ហើយត្រូវបានគិតថ្លៃដាច់ដោយឡែក។ សូមប្រើ Settings → Routing → Hide paid models ដើម្បីដកវាចេញពីបណ្តុំ `auto`។
 
-សូមមើល [#7992](https://github.com/cheaper-inference/NexusAI/issues/7992) និង [#7111](https://github.com/cheaper-inference/NexusAI/issues/7111) សម្រាប់ប្រភពនៃការយល់ច្រឡំដើមដែលឯកសារនេះមានគោលបំណងបកស្រាយ។
+សូមមើល [#7992](https://github.com/kumarsumit68439-code/nexus-ai/issues/7992) និង [#7111](https://github.com/kumarsumit68439-code/nexus-ai/issues/7111) សម្រាប់ប្រភពនៃការយល់ច្រឡំដើមដែលឯកសារនេះមានគោលបំណងបកស្រាយ។
 
 <a id="how-it-works-persisted-auto-combos"></a>
 

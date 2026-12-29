@@ -1453,8 +1453,8 @@ app.whenReady().then(async () => {
   // Creator credit in the native About panel ("About NexusAI" in the macOS app menu).
   // `credits` is read on macOS/Windows, `authors` on Linux.
   app.setAboutPanelOptions({
-    credits: "Created by Diego Souza (https://github.com/diegosouzapw)",
-    authors: ["Diego Souza (https://github.com/diegosouzapw)"],
+    credits: "Created by Sumit Jilowa (https://github.com/kumarsumit68439-code)",
+    authors: ["Sumit Jilowa (https://github.com/kumarsumit68439-code)"],
   });
 
   // Headless mode check: supports running without any UI windows or tray icons

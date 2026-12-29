@@ -39,7 +39,7 @@ NexusAI یک برنامه دسکتاپ بین پلتفرمی (Windows / macOS / 
 | `electron-builder` | `^26.18.0`                                                              |
 | `electron-updater` | `^6.8.11`                                                               |
 | `better-sqlite3`   | root `^13.0.3` (Node-API از پیش ساخت — بدون Electron را بازسازی می کند) |
-| نسخه برنامه        | `3.8.56`                                                                |
+| نسخه برنامه        | `1.0.0`                                                                |
 | شناسه برنامه       | `online.nexusai.desktop`                                              |
 | نام محصول          | `NexusAI`                                                             |
 
@@ -208,7 +208,7 @@ spawn(process.execPath, [serverScript], {
 
 ## به روز رسانی خودکار
 
-`electron-updater` با ارائه دهنده GitHub (`cheaper-inference/NexusAI`) استفاده می کند.
+`electron-updater` با ارائه دهنده GitHub (`kumarsumit68439-code/nexus-ai`) استفاده می کند.
 
 - `autoDownload = false`, `autoInstallOnAppQuit = true`
 - رویدادهای ارسال شده به رندر از طریق `update-status` IPC: `checking`، `available`، `not-available`، `downloading` (با `percent`)، `downloaded`، `error`
@@ -327,7 +327,7 @@ npm run electron:build:win
 - `NexusAI-X.Y.Z-mac.dmg`, `NexusAI-X.Y.Z-arm64-mac.dmg` (macOS)
 - `NexusAI-X.Y.Z.AppImage`, `nexusai-desktop_X.Y.Z_amd64.deb` (Linux)
 
-نسخهها در GitHub Releases (`cheaper-inference/NexusAI`) منتشر میشوند، که همچنین جایی است که `electron-updater` نسخههای جدید را بررسی میکند.
+نسخهها در GitHub Releases (`kumarsumit68439-code/nexus-ai`) منتشر میشوند، که همچنین جایی است که `electron-updater` نسخههای جدید را بررسی میکند.
 
 ## عیب یابی
 

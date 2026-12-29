@@ -45,8 +45,8 @@
 ## 시행
 
 욕설, 희롱 또는 기타 용납할 수 없는 행위의 사례는 개인 보안 자문을 열어 집행을 담당하는 커뮤니티 리더에게 보고될 수 있습니다.
-<https://github.com/cheaper-inference/NexusAI/security/advisories/new>
-또는 diegosouza.pw@outlook.com으로 관리자에게 이메일을 보내세요. 보안에 민감한 사건의 경우 [`SECURITY.md`](SECURITY.md) 참조하세요. 모든 불만사항은 신속하고 공정하게 검토되고 조사됩니다.
+<https://github.com/kumarsumit68439-code/nexus-ai/security/advisories/new>
+또는 sumitjilowa34@gmail.com으로 관리자에게 이메일을 보내세요. 보안에 민감한 사건의 경우 [`SECURITY.md`](SECURITY.md) 참조하세요. 모든 불만사항은 신속하고 공정하게 검토되고 조사됩니다.
 
 모든 지역 사회 지도자는 사건 신고자의 개인 정보 보호와 보안을 존중할 의무가 있습니다.
 

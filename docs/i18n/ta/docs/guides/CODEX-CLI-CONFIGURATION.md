@@ -482,7 +482,7 @@ codex debug models --bundled       # தொகுக்கப்பட்ட ம
 | அமர்வு கணக்குகளை மாற்றிக்கொண்டே இருக்கும் / ப்ராம்ட்-கேச் தொடர்ச்சி திருப்பங்களுக்கு இடையில் இழக்கப்படுகிறது | அமர்வு தொடர்பு TTL என்பது `0` (முடக்கப்பட்டது)                                              | `sessionAffinityTtlMs`   |
 | க்ளையன்ட்-பேசிங் ப்ராம்ட் இல்லாததால், இணைப்பு நடுவில் இறந்துவிடுகிறது                                        | ஸ்ட்ரீம் செயலற்ற கண்காணிப்பு 10 நிமிடங்களுக்குப் பிறகு அப்ஸ்ட்ரீம் துண்டின்றி நீக்கப்பட்டது | `STREAM_IDLE_TIMEOUT_MS` |
 
-தொடர்புடைய விவாதங்கள்: [#7126](https://github.com/cheaper-inference/NexusAI/discussions/7126) (நீண்ட டாஸ்க் டிராப்கள்), [#5718](https://github.com/cheaper-inference/NexusAI/discussions/5718) (ஏன் தொடர்பு இயல்புநிலையாகிறது). கண்காணிப்பு: [#7287](https://github.com/cheaper-inference/NexusAI/issues/7287).
+தொடர்புடைய விவாதங்கள்: [#7126](https://github.com/kumarsumit68439-code/nexus-ai/discussions/7126) (நீண்ட டாஸ்க் டிராப்கள்), [#5718](https://github.com/kumarsumit68439-code/nexus-ai/discussions/5718) (ஏன் தொடர்பு இயல்புநிலையாகிறது). கண்காணிப்பு: [#7287](https://github.com/kumarsumit68439-code/nexus-ai/issues/7287).
 
 ### 1. அமர்வு தொடர்பு — ஒரு உரையாடலை ஒரு கணக்கில் பின் செய்யவும்
 

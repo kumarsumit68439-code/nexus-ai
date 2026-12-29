@@ -39,7 +39,7 @@ docker run -d \
   --stop-timeout 40 \
   -p 20128:20128 \
   -v nexusai-data:/app/data \
-  cheaperinference/nexusai:latest
+  kumarsumit68439-code/nexusai:latest
 ```
 
 ## S datotekom okruženja
@@ -55,7 +55,7 @@ docker run -d \
   --env-file .env \
   -p 20128:20128 \
   -v nexusai-data:/app/data \
-  cheaperinference/nexusai:latest
+  kumarsumit68439-code/nexusai:latest
 ```
 
 ## Docker Compose
@@ -322,7 +322,7 @@ Ponašanje memorije u Docker:
 
 ### Runtime RAM za agente kodiranja
 
-Zadana vrijednost 1 GiB Docker je dashboard/light-chat kat, a ne proizvodna veličina. Duga `POST /v1/responses` tijela (stotine poruka, deseci alata) zadržavaju višestruke grafove u memoriji tijekom kompresije. Dva preklapajuća zahtjeva ~ 3 MiB / ~ 750k-tokena prekinuli su V8 u** 12 GiB** old-space (`FATAL ERROR: Reached heap limit`) i također pogodio 16 GiB cgroup OOM. Pogledajte [#7849](https://github.com/cheaper-inference/NexusAI/issues/7849).
+Zadana vrijednost 1 GiB Docker je dashboard/light-chat kat, a ne proizvodna veličina. Duga `POST /v1/responses` tijela (stotine poruka, deseci alata) zadržavaju višestruke grafove u memoriji tijekom kompresije. Dva preklapajuća zahtjeva ~ 3 MiB / ~ 750k-tokena prekinuli su V8 u** 12 GiB** old-space (`FATAL ERROR: Reached heap limit`) i također pogodio 16 GiB cgroup OOM. Pogledajte [#7849](https://github.com/kumarsumit68439-code/nexus-ai/issues/7849).
 
 Veličina** cgroup `--memory` iznad gomile** izvorni međuspremnici —, SQLite i međuprodukti kompresije nalaze se izvan V8.
 
@@ -338,7 +338,7 @@ Veličina** cgroup `--memory` iznad gomile** izvorni međuspremnici —, SQLite 
 ```bash
 docker run -d --name nexusai --restart unless-stopped --stop-timeout 40 \
   -e NEXUSAI_MEMORY_MB=8192 --memory=10g \
-  -p 127.0.0.1:20128:20128 -v nexusai-data:/app/data cheaperinference/nexusai:latest
+  -p 127.0.0.1:20128:20128 -v nexusai-data:/app/data kumarsumit68439-code/nexusai:latest
 ```
 
 ## Ključne varijable okruženja
@@ -384,12 +384,12 @@ docker compose --profile base up -d --build
 
 ### Unaprijed izgrađena korijenska slika + podput vremena izvođenja
 
-Objavljene `cheaperinference/nexusai:*` slike izgrađene su za korijen domene. Još uvijek možete postaviti `NEXUSAI_BASE_PATH` tijekom izvođenja; spremnik krpa paket jednom prilikom pokretanja. Uparite ga s odgovarajućim javnim izvorom:
+Objavljene `kumarsumit68439-code/nexusai:*` slike izgrađene su za korijen domene. Još uvijek možete postaviti `NEXUSAI_BASE_PATH` tijekom izvođenja; spremnik krpa paket jednom prilikom pokretanja. Uparite ga s odgovarajućim javnim izvorom:
 
 ```yaml
 services:
   nexusai:
-    image: cheaperinference/nexusai:latest
+    image: kumarsumit68439-code/nexusai:latest
     environment:
       NEXUSAI_BASE_PATH: /nexusai
       NEXT_PUBLIC_BASE_URL: https://myhostname.example.com/nexusai
@@ -416,7 +416,7 @@ NexusAI se može sigurno izložiti korištenjem Caddyjevog automatskog SSL opskr
 ```yaml
 services:
   nexusai:
-    image: cheaperinference/nexusai:latest
+    image: kumarsumit68439-code/nexusai:latest
     container_name: nexusai
     restart: unless-stopped
     volumes:
@@ -463,10 +463,10 @@ Paneli tunela krajnjih točaka (Cloudflare, Tailscale, ngrok) mogu se prikazati 
 
 | Slika                        | Označiti | Veličina              | Opis                                                   |
 | ---------------------------- | -------- | --------------------- | ------------------------------------------------------ |
-| `cheaperinference/nexusai` | `latest` | ~ 530 MB komprimirano | Najviša** objavljeno** stabilni SemVer (ne git `main`) |
-| `cheaperinference/nexusai` | `3.8.54` | ~ 530 MB komprimirano | Prikvačite ovu klasu oznake za GitOps                  |
+| `kumarsumit68439-code/nexusai` | `latest` | ~ 530 MB komprimirano | Najviša** objavljeno** stabilni SemVer (ne git `main`) |
+| `kumarsumit68439-code/nexusai` | `3.8.54` | ~ 530 MB komprimirano | Prikvačite ovu klasu oznake za GitOps                  |
 
-Iste slike objavljuju se u tri repozitorija, s istim pregledima po arhitekturi: `cheaperinference/nexusai` (Docker Hub, organizacija Cheaper Inference, od 3.8.53 nadalje), `ghcr.io/cheaper-inference/nexusai` i naslijeđeni `diegosouzapw/nexusai`, koji čuva svoju povijest povlačenja i još uvijek prima svako izdanje. Postojeće `diegosouzapw/nexusai` implementacije stalno se ažuriraju; promjena naziva slike nije obavezna. `:next` / `:next-web` kanal prije izdanja u nastavku objavljen je samo na `diegosouzapw/nexusai` i GHCR.
+Iste slike objavljuju se u tri repozitorija, s istim pregledima po arhitekturi: `kumarsumit68439-code/nexusai` (Docker Hub, organizacija Cheaper Inference, od 3.8.53 nadalje), `ghcr.io/cheaper-inference/nexusai` i naslijeđeni `kumarsumit68439-code/nexusai`, koji čuva svoju povijest povlačenja i još uvijek prima svako izdanje. Postojeće `kumarsumit68439-code/nexusai` implementacije stalno se ažuriraju; promjena naziva slike nije obavezna. `:next` / `:next-web` kanal prije izdanja u nastavku objavljen je samo na `kumarsumit68439-code/nexusai` i GHCR.
 
 Multi-platformski manifest: `linux/amd64` + `linux/arm64` native (Apple Silicon, AWS Graviton, Raspberry Pi). Docker automatski odabire odgovarajuću arhitekturu; proslijedite `--platform linux/amd64` ako trebate forsirati AMD64 emulaciju na ARM hostovima.
 
@@ -501,8 +501,8 @@ Ako koristite te pružatelje, povucite `-web` oznaku kanala na kojem ste već �
 `next` kanal se ponovno gradi pri svakom pritisku na trenutnu zadanu granu `release/v*` i objavljuje se i za AMD64 i ARM64. Starije grane održavanja ne mogu ga prebrisati. Kanal pruža sliku koja se može povući za popravke koji su spojeni u granu aktivnog izdanja prije nego što se izreže sljedeća stabilna oznaka.
 
 ```bash
-docker pull diegosouzapw/nexusai:next
-docker pull diegosouzapw/nexusai:next-web
+docker pull kumarsumit68439-code/nexusai:next
+docker pull kumarsumit68439-code/nexusai:next-web
 ```
 
 Za Docker Compose, poništite oznaku slike koju koristi odabrani profil, zatim povucite i ponovno kreirajte uslugu:
@@ -510,7 +510,7 @@ Za Docker Compose, poništite oznaku slike koju koristi odabrani profil, zatim p
 ```yaml
 services:
   nexusai:
-    image: diegosouzapw/nexusai:next
+    image: kumarsumit68439-code/nexusai:next
 ```
 
 ```bash
@@ -523,14 +523,14 @@ docker compose up -d
 `next` je plutajući kanal prije izdanja. Može se promijeniti bilo kojim pritiskom na granu aktivnog izdanja i jest** nije podržan za proizvodnu upotrebu** . Prikvačite sažetak slike dok procjenjujete određenu verziju:
 
 ```bash
-docker pull diegosouzapw/nexusai:next
-docker image inspect diegosouzapw/nexusai:next --format '{{index .RepoDigests 0}}'
+docker pull kumarsumit68439-code/nexusai:next
+docker image inspect kumarsumit68439-code/nexusai:next --format '{{index .RepoDigests 0}}'
 ```
 
 Prije testiranja napravite sigurnosnu kopiju NexusAI volumena podataka ili direktorija podataka montiranog vezanjem. Za vraćanje, vratite prethodno korištenu stabilnu verziju ili sažetak i ponovno izradite spremnik:
 
 ```bash
-docker pull cheaperinference/nexusai:<stable-version>
+docker pull kumarsumit68439-code/nexusai:<stable-version>
 docker compose up -d
 ```
 
@@ -667,7 +667,7 @@ spec:
 
 `preStop` spavanje dopušta kubeu ispuštanje krajnjih točaka usluge prije SIGTERM tako** novi** promet prestaje udarati u proces umiranja. `/v1/responses` SSE tijekom leta troši se do `SHUTDOWN_TIMEOUT_MS` (zadano 30s) putem zakupa ulaznice teške kategorije (#11015). Novi zahtjevi koji još uvijek stignu do procesa dobivaju `503` + `Retry-After: 5`. Ponovno kreiraj prazninu krajnje točke sve dok zamjena ne bude spremna ostaje težak prekid — koji je SQLite topologija, a ne pogrešna konfiguracija sonde.
 
-Vanjski Postgres / HA za više pisaca je** ne** dokumentirani dionički put. Ako trebate HA, zadržite jednu repliku ili pokrenite topologiju koju je projekt testirao i zasebno dokumentirao. Djelo Postgres/MySQL živi u [#8075](https://github.com/cheaper-inference/NexusAI/issues/8075). Dok se ne isporuči, jedini podržani način množenja** velika** `/v1/responses` kapacitet je N neovisnih procesa (sljedeći odjeljak), a ne `replicas > 1` na jednom volumenu.
+Vanjski Postgres / HA za više pisaca je** ne** dokumentirani dionički put. Ako trebate HA, zadržite jednu repliku ili pokrenite topologiju koju je projekt testirao i zasebno dokumentirao. Djelo Postgres/MySQL živi u [#8075](https://github.com/kumarsumit68439-code/nexus-ai/issues/8075). Dok se ne isporuči, jedini podržani način množenja** velika** `/v1/responses` kapacitet je N neovisnih procesa (sljedeći odjeljak), a ne `replicas > 1` na jednom volumenu.
 
 ## Skaliranje: N neovisnih procesa
 
@@ -677,11 +677,11 @@ Kopije jednog Codex računa ne smiju samostalno trošiti svoj token za jednokrat
 
 Pasivna instanca ponovno čita vezu kada je potrebno osvježenje i usvaja samo drugačiji pristupni token koji nije istekao. Inače je osvježavanje onemogućeno bez isteka ili deaktivacije veze ili brojanja neuspjeha prekidača osvježavanja. Pravi uzvodni neuspjesi provjere autentičnosti i dalje koriste normalno obračunavanje neuspjeha, eksponencijalno hlađenje i normalnu pogrešku klijenta; deaktivacija računa ostaje trajna. Sinkronizirajte vlasnikove rotirane tokene prije nego što pristupni tokeni isteknu (zadano proaktivno osvježavanje je pet minuta) ili ponovno uvezite Codex autent datoteku. Pasivni uvozi pohranjuju isporučene tokene bez njihove provjere na krajnjoj točki tokena. Ručno dashboard/API osvježavanje vraća `409 refresh_disabled`; nove OAuth prijave su nepromijenjene. Vidi [referencu okoline](../reference/ENVIRONMENT.md#passive-codex-token-refresh).
 
-Proces One Node je** jedna hrpa V8** . Dva preklapajuća ~ 3 MiB / ~ 750k-tokena agenta za kodiranje `POST /v1/responses` (RTK + Caveman) prekidaju tu gomilu na ~ 12 Gi (`FATAL ERROR: Reached heap limit`) i mogu OOM 16 Gi cgrupu. Vidi [#7849](https://github.com/cheaper-inference/NexusAI/issues/7849). To mjerenje je a** memorijski proračun** upozorenje, nije proizvod hard-max od dva istovremena duga `/v1/responses`. Pristup teškom chatu ograničen je automatski izvedenim proračunom za unos bajtova (`NEXUSAI_CHAT_MAX_INFLIGHT_BYTES`, `src/shared/middleware/admissionBudget.ts`) veličine tog istog V8/cgroup stropa — nadjačavanjem prema gore (ili postavljanjem naslijeđenog `NEXUSAI_CHAT_MAX_HEAVY_IN_FLIGHT` ograničenja broja zahtjeva) na proces već veličine ponovno uvodi prekid. Mali chatovi, `/healthz`, `/v1/models` i MCP su** ne** u toj kapi.
+Proces One Node je** jedna hrpa V8** . Dva preklapajuća ~ 3 MiB / ~ 750k-tokena agenta za kodiranje `POST /v1/responses` (RTK + Caveman) prekidaju tu gomilu na ~ 12 Gi (`FATAL ERROR: Reached heap limit`) i mogu OOM 16 Gi cgrupu. Vidi [#7849](https://github.com/kumarsumit68439-code/nexus-ai/issues/7849). To mjerenje je a** memorijski proračun** upozorenje, nije proizvod hard-max od dva istovremena duga `/v1/responses`. Pristup teškom chatu ograničen je automatski izvedenim proračunom za unos bajtova (`NEXUSAI_CHAT_MAX_INFLIGHT_BYTES`, `src/shared/middleware/admissionBudget.ts`) veličine tog istog V8/cgroup stropa — nadjačavanjem prema gore (ili postavljanjem naslijeđenog `NEXUSAI_CHAT_MAX_HEAVY_IN_FLIGHT` ograničenja broja zahtjeva) na proces već veličine ponovno uvodi prekid. Mali chatovi, `/healthz`, `/v1/models` i MCP su** ne** u toj kapi.
 
 ### Jednoprocesni: više od dva duga `/v1/responses`
 
-A** zdrav** proces (hrpa ispod `NEXUSAI_CHAT_ADMISSION_HEAP_SHED_RATIO`, zadana `0.75`)** svibanj** pokrenuti više od dva istovremena duga `POST /v1/responses` kada proračun inflight-bajta za cijeli proces (`NEXUSAI_CHAT_MAX_INFLIGHT_BYTES` / #10110) još ima mjesta. Tijela na ili iznad `NEXUSAI_CHAT_LARGE_BODY_BYTES` (zadano 256 KiB) uzimaju isti teški najam kao i strukturno teški zahtjevi i koriste isti [#10437](https://github.com/cheaper-inference/NexusAI/pull/10437) `tryAcquireHealthyHeadroom` escape (`NEXUSAI_CHAT_ADMISSION_HEALTHY_HEADROOM`). Deseci istodobnih dugih SSE klijenata (operatorima je često potrebno 40–50) je a** memorijski proračun** pitanje — veličina heap + primary/headroom utori + `NEXUSAI_CHAT_MAX_INFLIGHT_BYTES` — nije teško ograničenje proizvoda "max 2". Hrpa pod pritiskom i dalje se odbacuje sa `503` koji se može ponovno pokušati tako da se #7849 ne vraća.
+A** zdrav** proces (hrpa ispod `NEXUSAI_CHAT_ADMISSION_HEAP_SHED_RATIO`, zadana `0.75`)** svibanj** pokrenuti više od dva istovremena duga `POST /v1/responses` kada proračun inflight-bajta za cijeli proces (`NEXUSAI_CHAT_MAX_INFLIGHT_BYTES` / #10110) još ima mjesta. Tijela na ili iznad `NEXUSAI_CHAT_LARGE_BODY_BYTES` (zadano 256 KiB) uzimaju isti teški najam kao i strukturno teški zahtjevi i koriste isti [#10437](https://github.com/kumarsumit68439-code/nexus-ai/pull/10437) `tryAcquireHealthyHeadroom` escape (`NEXUSAI_CHAT_ADMISSION_HEALTHY_HEADROOM`). Deseci istodobnih dugih SSE klijenata (operatorima je često potrebno 40–50) je a** memorijski proračun** pitanje — veličina heap + primary/headroom utori + `NEXUSAI_CHAT_MAX_INFLIGHT_BYTES` — nije teško ograničenje proizvoda "max 2". Hrpa pod pritiskom i dalje se odbacuje sa `503` koji se može ponovno pokušati tako da se #7849 ne vraća.
 
 Do** umnožiti gomile** (neovisni stari prostori V8)** danas** :
 
@@ -702,7 +702,7 @@ Sastavite skicu (dvije hrpe, dva sveska — ne `deploy.replicas: 2`):
 ```yaml
 services:
   nexusai-a:
-    image: diegosouzapw/nexusai:3.8.49
+    image: kumarsumit68439-code/nexusai:3.8.49
     environment:
       DATA_DIR: /app/data
       NEXUSAI_MEMORY_MB: "12288"
@@ -711,7 +711,7 @@ services:
     volumes: [nexusai-a-data:/app/data]
     ports: ["20128:20128"]
   nexusai-b:
-    image: diegosouzapw/nexusai:3.8.49
+    image: kumarsumit68439-code/nexusai:3.8.49
     environment:
       DATA_DIR: /app/data
       NEXUSAI_MEMORY_MB: "12288"
@@ -724,7 +724,7 @@ volumes:
   nexusai-b-data:
 ```
 
-Gustoća u procesu (kompresija HTTP izolata) je [#11023](https://github.com/cheaper-inference/NexusAI/issues/11023). Jedan logički klaster u zajedničkom trajnom stanju je [#8075](https://github.com/cheaper-inference/NexusAI/issues/8075).
+Gustoća u procesu (kompresija HTTP izolata) je [#11023](https://github.com/kumarsumit68439-code/nexus-ai/issues/11023). Jedan logički klaster u zajedničkom trajnom stanju je [#8075](https://github.com/kumarsumit68439-code/nexus-ai/issues/8075).
 
 ## Gemini regionalne pogreške unutar Docker
 
@@ -747,7 +747,7 @@ Zamijenite `nexusai` uslugom koju pokrećete (na primjer, `nexusai-web`). Ove na
 
 ### Alternativa na razini glavnog računala: radna politika IPv6 i rezolvera
 
-Izvjestitelj [#12762](https://github.com/cheaper-inference/NexusAI/issues/12762) vratio je pristup u svom okruženju omogućivši spremnik IPv6 i promijenivši odabir glibc adrese. Tretirajte ovo kao alternativu specifičnu za okoliš. Potvrdite radni host IPv6, spremnik egress/routing i pravila vatrozida prije podešavanja preferenci razrješitelja. Privatna ULA adresa sama po sebi ne uspostavlja javnu IPv6 vezu.
+Izvjestitelj [#12762](https://github.com/kumarsumit68439-code/nexus-ai/issues/12762) vratio je pristup u svom okruženju omogućivši spremnik IPv6 i promijenivši odabir glibc adrese. Tretirajte ovo kao alternativu specifičnu za okoliš. Potvrdite radni host IPv6, spremnik egress/routing i pravila vatrozida prije podešavanja preferenci razrješitelja. Privatna ULA adresa sama po sebi ne uspostavlja javnu IPv6 vezu.
 
 Za usluge koje su već priključene na zadanu mrežu Composea, ovaj fragment omogućuje IPv6 na toj mreži; zadržite ostatak svoje usluge, portova, volumena i konfiguracije:
 

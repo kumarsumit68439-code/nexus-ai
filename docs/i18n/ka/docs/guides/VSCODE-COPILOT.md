@@ -8,13 +8,13 @@
 
 |                               |                                                                                                                                 |
 | ----------------------------- | ------------------------------------------------------------------------------------------------------------------------------- |
-| **დააინსტალირე (VS Code)**    | [ბაზარი → `diegosouzapw.omnicopilot`](https://marketplace.visualstudio.com/items?itemName=diegosouzapw.omnicopilot)             |
-| **ინსტალაცია (გახსენით VSX)** | [Open VSX](https://open-vsx.org/extension/diegosouzapw/omnicopilot) — requires compatible language-model provider and chat APIs |
+| **დააინსტალირე (VS Code)**    | [ბაზარი → `kumarsumit68439-code.omnicopilot`](https://marketplace.visualstudio.com/items?itemName=kumarsumit68439-code.omnicopilot)             |
+| **ინსტალაცია (გახსენით VSX)** | [Open VSX](https://open-vsx.org/extension/kumarsumit68439-code/omnicopilot) — requires compatible language-model provider and chat APIs |
 | **წყარო / საკითხები**         | [github.com/cheaper-inference/OmniCopilot](https://github.com/cheaper-inference/OmniCopilot) (MIT)                              |
 | **მოითხოვს**                  | VS კოდი 1.104 + (1.122 + მისი გამოსაყენებლად GitHub შესვლის ან Copilot გეგმის გარეშე)                                           |
 | **მიმდინარე გამოშვება**       | OmniCopilot v1.5.5 ორივე მაღაზიაში (გამოშვებულია 2026-12-13)                                                                    |
 
-ჩართულია შენახვის სნეპშოტი** 2026-12-02 (13:25 UTC)** , მიმდინარე გამოშვება:** 54,469 Marketplace-ის ინსტალაცია** და** 23,856 გახსენით VSX ჩამოტვირთვები** . ეს არის სხვადასხვა მაღაზიის მეტრიკა და არა მომხმარებლის კომბინირებული რაოდენობა. წყაროები: [Marketplace](https://marketplace.visualstudio.com/items?itemName=diegosouzapw.omnicopilot) და [Open VSX API](https://open-vsx.org/api/diegosouzapw/omnicopilot/latest).
+ჩართულია შენახვის სნეპშოტი** 2026-12-02 (13:25 UTC)** , მიმდინარე გამოშვება:** 54,469 Marketplace-ის ინსტალაცია** და** 23,856 გახსენით VSX ჩამოტვირთვები** . ეს არის სხვადასხვა მაღაზიის მეტრიკა და არა მომხმარებლის კომბინირებული რაოდენობა. წყაროები: [Marketplace](https://marketplace.visualstudio.com/items?itemName=kumarsumit68439-code.omnicopilot) და [Open VSX API](https://open-vsx.org/api/kumarsumit68439-code/omnicopilot/latest).
 
 ღია VSX ხელმისაწვდომობა თავისთავად არ ადგენს თავსებადობას ამ რეესტრის გამოყენებით ყველა რედაქტორთან. შეამოწმეთ რედაქტორის ჩატი და ენის მოდელი API მხარდაჭერა.
 
@@ -90,7 +90,7 @@ npm start
 | `npm install -g nexusai` | გამოქვეყნებული პაკეტი სანაცვლოდ აგზავნის წინასწარ ჩაშენებულ — build-ს წყაროდან                                                          |
 | Docker სურათი              | `docker build --build-arg DASHBOARD_ALLOW_EMBED=vscode -t nexusai:embed .` — წინასწარ ჩაშენებული სურათი Docker Hub-ზე არ არის ჩართული |
 
-ჩაშენებული კონსტრუქციის გარეშე, გვერდი უარს ამბობს ჩარჩოზე, გაფართოება აღმოაჩენს, რომ პასუხის სათაურებიდან და ბრუნდება გარე ბრაუზერში — არაფერი იშლება და ასე ამბობს ერთხელ. იხილეთ [`ENVIRONMENT.md`](../reference/ENVIRONMENT.md) და გამოუშვით [#10273](https://github.com/cheaper-inference/NexusAI/issues/10273).
+ჩაშენებული კონსტრუქციის გარეშე, გვერდი უარს ამბობს ჩარჩოზე, გაფართოება აღმოაჩენს, რომ პასუხის სათაურებიდან და ბრუნდება გარე ბრაუზერში — არაფერი იშლება და ასე ამბობს ერთხელ. იხილეთ [`ENVIRONMENT.md`](../reference/ENVIRONMENT.md) და გამოუშვით [#10273](https://github.com/kumarsumit68439-code/nexus-ai/issues/10273).
 
 ---
 

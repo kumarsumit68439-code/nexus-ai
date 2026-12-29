@@ -9,16 +9,16 @@ test("KEA-10841: a non-stream OpenAI JSON answer becomes one Ollama /api/chat ob
     JSON.stringify({
       id: "x",
       object: "chat.completion",
-      model: "cheaperinference/gpt-5.4-nano",
+      model: "kumarsumit68439-code/gpt-5.4-nano",
       choices: [{ index: 0, message: { role: "assistant", content: "OK" }, finish_reason: "stop" }],
       usage: { prompt_tokens: 5, completion_tokens: 1, total_tokens: 6 },
     }),
     { headers: { "Content-Type": "application/json" } }
   );
-  const res = await transformToOllama(upstream, "cheaperinference/gpt-5.4-nano");
+  const res = await transformToOllama(upstream, "kumarsumit68439-code/gpt-5.4-nano");
   const body = (await res.json()) as Record<string, unknown>;
   assert.equal(body.object, undefined, "no OpenAI object field");
-  assert.equal(body.model, "cheaperinference/gpt-5.4-nano");
+  assert.equal(body.model, "kumarsumit68439-code/gpt-5.4-nano");
   assert.deepEqual(body.message, { role: "assistant", content: "OK" });
   assert.equal(body.done, true);
 });

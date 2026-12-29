@@ -309,7 +309,7 @@ export async function runUpdateCommand(opts = {}) {
   }
 
   if (showChangelog) {
-    const releaseLink = `Changelog: https://github.com/cheaper-inference/NexusAI/releases/tag/v${latest}`;
+    const releaseLink = `Changelog: https://github.com/kumarsumit68439-code/nexus-ai/releases/tag/v${latest}`;
     try {
       const { stdout } = await execFileAsync(
         ...npmExecInvocation(process.platform, npmBin(), ["view", "nexusai", "changelog"], {

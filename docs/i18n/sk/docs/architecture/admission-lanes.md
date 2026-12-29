@@ -85,7 +85,7 @@ Pruhy na úrovni bajtov obmedzujú pamäťovo náročnú cestu parsovania/kompre
 
 ## 4. Jednoprocesová dlhá `/v1/responses` (zdravý priestor)
 
-[#10437](https://github.com/cheaper-inference/NexusAI/pull/10437) pridal `tryAcquireHealthyHeadroom` takže druhá štrukturálne náročná požiadavka je prijatá, keď je halda pod `NEXUSAI_CHAT_ADMISSION_HEAP_SHED_RATIO`. Cesta BYTE ktorú používa `admitChatRequest` (body ≥ `NEXUSAI_CHAT_LARGE_BODY_BYTES`, predvolená hodnota 256 KiB, vrátane `POST /v1/responses`) používa** rovnaký** uniknúť.
+[#10437](https://github.com/kumarsumit68439-code/nexus-ai/pull/10437) pridal `tryAcquireHealthyHeadroom` takže druhá štrukturálne náročná požiadavka je prijatá, keď je halda pod `NEXUSAI_CHAT_ADMISSION_HEAP_SHED_RATIO`. Cesta BYTE ktorú používa `admitChatRequest` (body ≥ `NEXUSAI_CHAT_LARGE_BODY_BYTES`, predvolená hodnota 256 KiB, vrátane `POST /v1/responses`) používa** rovnaký** uniknúť.
 
 Toto je podporované** jednoprocesová** recept na viac ako dve súbežné dlhé SSE `/v1/responses`: zvýšiť primárnu + zdravú rezervu len do tej miery, do akej to umožňuje halda a celý procesný letový bajtový rozpočet (`NEXUSAI_CHAT_MAX_INFLIGHT_BYTES` / #10110). Desiatky dlhých klientov SSE (40 – 50) predstavujú otázku týkajúcu sa pamäťového rozpočtu, nie tvrdý limit produktu „max 2“. Natlakovaná hromada sa stále sype s opakovaným `503`, takže #7849 sa nevracia.
 

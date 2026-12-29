@@ -226,7 +226,7 @@ Fișierele pe care le semnalează sunt părți stoc ale dependențelor declarate
      [System.IO.File]::ReadAllBytes("$PWD\NexusAI.Setup.<version>.exe"))
    [Convert]::ToBase64String($b)
    ```
-   Ieșirea trebuie să se potrivească `latest.yml` → `sha512`. Dacă nu, ștergeți fișierul și re-descărcați numai de pe [pagina versiuni GitHub](https://github.com/cheaper-inference/NexusAI/releases).
+   Ieșirea trebuie să se potrivească `latest.yml` → `sha512`. Dacă nu, ștergeți fișierul și re-descărcați numai de pe [pagina versiuni GitHub](https://github.com/kumarsumit68439-code/nexus-ai/releases).
 2. **Restaurare + exclude** — restabilește elementele anulate din carantină și adaugă o excludere pentru `%LOCALAPPDATA%\Programs\NexusAI` (Setări Kaspersky → → Amenințări și excluderi), apoi reinstalează.
 3. **Raportați fals pozitiv** — <https://opentip.kaspersky.com/>. Rapoartele FP trimise de utilizatori accelerează cu adevărat listarea permisă.
 
@@ -410,7 +410,7 @@ consultați [`docs/guides/KIRO_SETUP.md`](./KIRO_SETUP.md).
 2. **Remediere permanentă:** Asociați explicit adresa IPv4 utilizând `-p 127.0.0.1:20128:20128` în comanda `docker run`:
    ```bash
    docker run -d --name nexusai --restart unless-stopped --stop-timeout 40 \
-     -p 127.0.0.1:20128:20128 -v nexusai-data:/app/data cheaperinference/nexusai:latest
+     -p 127.0.0.1:20128:20128 -v nexusai-data:/app/data kumarsumit68439-code/nexusai:latest
    ```
    Aceasta forțează asocierea IPv4 și evită, de asemenea, expunerea proxy-ului pe toate interfețele gazdei.
 
@@ -816,7 +816,7 @@ Mai multe simptome:
 
 ## Încă blocat?
 
-- **GitHub Probleme** : [github.com/cheaper-inference/NexusAI/issues](https://github.com/cheaper-inference/NexusAI/issues)
+- **GitHub Probleme** : [github.com/kumarsumit68439-code/nexus-ai/issues](https://github.com/kumarsumit68439-code/nexus-ai/issues)
 - **Arhitectură** : Consultați [`docs/architecture/ARCHITECTURE.md`](../architecture/ARCHITECTURE.md) pentru detalii interne
 - **API Referință** : Consultați [`docs/reference/API_REFERENCE.md`](../reference/API_REFERENCE.md) pentru toate punctele finale
 - **Tabloul de bord pentru sănătate** : Verificați** Tabloul de bord → Health** pentru starea sistemului în timp real

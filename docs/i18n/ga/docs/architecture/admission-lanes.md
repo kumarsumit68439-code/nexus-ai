@@ -124,7 +124,7 @@ faoi deara 503 do sheisiún eile") i bhfeidhm gan choinníoll, agus cuireann có
 
 ## 4. `/v1/responses` fada aonphróiseas (seomra ceann sláintiúil)
 
-Chuir [#10437](https://github.com/cheaper-inference/NexusAI/pull/10437) `tryAcquireHealthyHeadroom` leis mar sin glactar leis an dara hiarratas atá trom ó thaobh struchtúir de nuair a bhíonn an gcarn faoi bhun `NEXUSAI_CHAT_ADMISSION_HEAP_SHED_RATIO`. Úsáideann an cosán BYTE a úsáideann `admitChatRequest` ( comhlachtaí ≥ `NEXUSAI_CHAT_LARGE_BODY_BYTES`, réamhshocraithe 256 KiB, lena n - áirítear `POST /v1/responses`) an** céanna** éalú.
+Chuir [#10437](https://github.com/kumarsumit68439-code/nexus-ai/pull/10437) `tryAcquireHealthyHeadroom` leis mar sin glactar leis an dara hiarratas atá trom ó thaobh struchtúir de nuair a bhíonn an gcarn faoi bhun `NEXUSAI_CHAT_ADMISSION_HEAP_SHED_RATIO`. Úsáideann an cosán BYTE a úsáideann `admitChatRequest` ( comhlachtaí ≥ `NEXUSAI_CHAT_LARGE_BODY_BYTES`, réamhshocraithe 256 KiB, lena n - áirítear `POST /v1/responses`) an** céanna** éalú.
 
 Is é seo an tacaíocht** aon-phróiseas** oideas ar feadh níos mó ná dhá chomhthráthach fada SSE `/v1/responses`: ardú + bunscoile sláintiúil-seomra ceann ach amháin chomh fada agus is féidir leis an gcarn agus an próiseas ar fud an inflight-beart bhuiséad (`NEXUSAI_CHAT_MAX_INFLIGHT_BYTES` / #10110) . Is í na mílte cliant SSE fada (40–50) an cheist sin maidir le buiséad cuimhne, ní teorainn chrua táirge “2 ar a mhéad”. Cailleann carn faoi bhrú fós le `503` in-athraithe ionas nach bhfilleann #7849.
 

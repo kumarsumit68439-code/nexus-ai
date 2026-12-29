@@ -63,8 +63,8 @@ rappreżentant maħtur f’avveniment online jew offline.
 ## Infurzar
 
 Każijiet ta' mġieba abbużiva, ta' fastidju, jew mod ieħor inaċċettabbli jistgħu jiġu rrappurtati lill-mexxejja tal-komunità responsabbli għall-infurzar billi jinfetaħ konsulenza tas-sigurtà privata fuq
-<https://github.com/cheaper-inference/NexusAI/security/advisories/new>
-jew billi tibgħat email lill-mantenitur fuq diegosouza.pw@outlook.com. Għal inċidenti sensittivi għas-sigurtà, ara [`SECURITY.md`](SECURITY.md). L-ilmenti kollha se jiġu riveduti u investigati fil-pront u b'mod ġust.
+<https://github.com/kumarsumit68439-code/nexus-ai/security/advisories/new>
+jew billi tibgħat email lill-mantenitur fuq sumitjilowa34@gmail.com. Għal inċidenti sensittivi għas-sigurtà, ara [`SECURITY.md`](SECURITY.md). L-ilmenti kollha se jiġu riveduti u investigati fil-pront u b'mod ġust.
 
 Il-mexxejja kollha tal-komunità huma obbligati li jirrispettaw il-privatezza u s-sigurtà tar-reporter ta’ kwalunkwe inċident.
 

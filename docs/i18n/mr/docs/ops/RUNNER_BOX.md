@@ -65,7 +65,7 @@ ssh root@192.168.0.113 'chmod +x /opt/nexusai-ops/runner-janitor.sh; apt-get ins
 रनरचा डीफॉल्ट `KillMode=process`, युनिट थांबवले किंवा रीस्टार्ट केले असता
 `Runner.Worker → npm → next-build` चालूच ठेवतो — कोणताही जॉब जोडलेला नसताना अनाथ बिल्ड
 RAM आणि CPU वापरत राहतो. प्रत्येक NexusAI युनिटमध्ये
-(`/etc/systemd/system/actions.runner.diegosouzapw-NexusAI.<name>.service.d/10-killmode.conf`)
+(`/etc/systemd/system/actions.runner.kumarsumit68439-code-NexusAI.<name>.service.d/10-killmode.conf`)
 येथे `KillMode=mixed` असलेला drop-in आहे: प्रथम listener ला SIGTERM, त्यानंतर
 `TimeoutStop` वेळी संपूर्ण cgroup ला SIGKILL. युनिटच्या पुढील रीस्टार्टवेळी तो लागू होतो —
 **एकावेळी फक्त एक रनर आणि तो निष्क्रिय असतानाच** रीस्टार्ट करा, तसेच निष्क्रियता तपासणे आणि

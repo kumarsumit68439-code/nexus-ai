@@ -102,7 +102,7 @@ test("fetchConnectedProviders: union of prefixes, provider ids and nested prefix
     prefixes: ["zeta", "", 7, "alpha"],
     providers: [
       { id: "openai", prefixes: ["oa", "openai", ""] },
-      { id: "cheaperinference", prefixes: ["cinf"] },
+      { id: "kumarsumit68439-code", prefixes: ["cinf"] },
       { id: "", prefixes: "not-a-list" },
       null,
       { prefixes: ["gemini"] },
@@ -111,7 +111,7 @@ test("fetchConnectedProviders: union of prefixes, provider ids and nested prefix
   const { fetch } = fakeFetch(() => json(body));
   assert.deepEqual(await fetchConnectedProviders({ rootUrl: ROOT, fetch }), {
     ok: true,
-    prefixes: ["alpha", "cheaperinference", "cinf", "gemini", "oa", "openai", "zeta"],
+    prefixes: ["alpha", "kumarsumit68439-code", "cinf", "gemini", "oa", "openai", "zeta"],
   });
 });
 

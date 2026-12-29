@@ -215,7 +215,7 @@ livenessProbe:
 
 **କରନ୍ତୁ ନାହିଁ।** ପଏଣ୍ଟ କୁବେଲେଟ୍।** ଜୀବନ୍ତତା** `/api/monitoring/health` ସେହି ପଥ ପ୍ରକୃତ DB/monitoring କାମ କରେ ଏବଂ ଭାରରେ ମିଥ୍ୟା-ପଜିଟିଭ୍ ହେବ।
 
-ସମ୍ବନ୍ଧିତ: [#10052](https://github.com/cheaper-inference/NexusAI/issues/10052) (ଇଭେଣ୍ଟ ଲୁପ୍ ବ୍ୟସ୍ତ ଥିବାବେଳେ ଅନୁସନ୍ଧାନ), [#9685](https://github.com/cheaper-inference/NexusAI/issues/9685) / [#10055](https://github.com/cheaper-inference/NexusAI/pull/10055) (କାଟାଲଗ୍ ମୂଲ୍ୟ ନିର୍ଧାରଣ ହଗ୍), [#10117](https://github.com/cheaper-inference/NexusAI/issues/10117) (ସଙ୍କୋଚନ ଟୋକେନ୍-ଗଣନା ହଗ୍)।
+ସମ୍ବନ୍ଧିତ: [#10052](https://github.com/kumarsumit68439-code/nexus-ai/issues/10052) (ଇଭେଣ୍ଟ ଲୁପ୍ ବ୍ୟସ୍ତ ଥିବାବେଳେ ଅନୁସନ୍ଧାନ), [#9685](https://github.com/kumarsumit68439-code/nexus-ai/issues/9685) / [#10055](https://github.com/kumarsumit68439-code/nexus-ai/pull/10055) (କାଟାଲଗ୍ ମୂଲ୍ୟ ନିର୍ଧାରଣ ହଗ୍), [#10117](https://github.com/kumarsumit68439-code/nexus-ai/issues/10117) (ସଙ୍କୋଚନ ଟୋକେନ୍-ଗଣନା ହଗ୍)।
 
 ### systemd watchdog (ଫ୍ରିଜ୍ ଇଭେଣ୍ଟ ଲୁପ୍)
 

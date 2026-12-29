@@ -207,7 +207,7 @@ See the full OpenAPI specification at `GET /api/openapi/spec` or `docs/openapi.y
 
 # NexusAI — Routing & Combos
 
-Requires `NEXUSAI_URL` and `NEXUSAI_KEY`. See [entry-point SKILL](https://raw.githubusercontent.com/cheaper-inference/NexusAI/main/skills/omni-auth/SKILL.md) for setup.
+Requires `NEXUSAI_URL` and `NEXUSAI_KEY`. See [entry-point SKILL](https://raw.githubusercontent.com/kumarsumit68439-code/nexus-ai/main/skills/omni-auth/SKILL.md) for setup.
 
 ## What is a combo?
 

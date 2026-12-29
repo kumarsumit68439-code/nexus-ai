@@ -193,7 +193,7 @@ Pointi za kugusa:
 
 - `open-sse/executors/antigravity.ts` — inasoma `process.env.ANTIGRAVITY_CREDITS`
 - `src/lib/oauth/providers/antigravity.ts` — mabomba ya sifa
-- Ripoti ya tukio asilia: Majadiliano [#1183](https://github.com/cheaper-inference/NexusAI/discussions/1183)
+- Ripoti ya tukio asilia: Majadiliano [#1183](https://github.com/kumarsumit68439-code/nexus-ai/discussions/1183)
 
 ### Hiari Go TLS sidecar kwa wasifu wa `cli`
 

@@ -22,7 +22,7 @@ Thank you for your interest in contributing! This guide covers everything you ne
 ### شبیه سازی و نصب
 
 ```bash
-git clone https://github.com/cheaper-inference/NexusAI.git
+git clone https://github.com/kumarsumit68439-code/nexus-ai.git
 cd NexusAI
 npm ci --ignore-scripts
 npm run setup:dev
@@ -403,7 +403,7 @@ docs/
 
 6. PR را باز کنید و `Closes #<issue>` را به توضیحات آن اضافه کنید.
 
-[تغییر یک طرح رایگان را گزارش دهید](https://github.com/cheaper-inference/NexusAI/issues/new?template=free_tier_change.yml). هنگامی که نوشتن شماره فعال است، آشکارساز روزانه مسائل `catalog-drift` را باز می کند که هر کسی می تواند آن را دریافت کند.
+[تغییر یک طرح رایگان را گزارش دهید](https://github.com/kumarsumit68439-code/nexus-ai/issues/new?template=free_tier_change.yml). هنگامی که نوشتن شماره فعال است، آشکارساز روزانه مسائل `catalog-drift` را باز می کند که هر کسی می تواند آن را دریافت کند.
 
 ---
 
@@ -441,4 +441,4 @@ docs/
 - **مرجع API** : رجوع به [`docs/reference/API_REFERENCE.md`](docs/reference/API_REFERENCE.md)
 - **اسناد امنیتی** : [`docs/security/CLI_TOKEN.md`](docs/security/CLI_TOKEN.md), [`docs/security/ROUTE_GUARD_TIERS.md`](docs/security/ROUTE_GUARD_TIERS.md), [`docs/security/ERROR_SANITIZATION.md`](docs/security/ERROR_SANITIZATION.md), [`docs/security/PUBLIC_CREDS.md`](docs/security/PUBLIC_CREDS.md)
 - **اسناد عملیاتی** : [`docs/ops/SQLITE_RUNTIME.md`](docs/ops/SQLITE_RUNTIME.md)
-- **مسائل** : [github.com/cheaper-inference/NexusAI/issues](https://github.com/cheaper-inference/NexusAI/issues)
+- **مسائل** : [github.com/kumarsumit68439-code/nexus-ai/issues](https://github.com/kumarsumit68439-code/nexus-ai/issues)

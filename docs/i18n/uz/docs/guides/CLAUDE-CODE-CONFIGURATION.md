@@ -71,7 +71,7 @@ Ishchi katalog mashinalar orasida farq qiladi, shuning uchun bir xil ombor turli
 | Sarlavha                   | Qiymat                                                                                          |
 | -------------------------- | ----------------------------------------------------------------------------------------------- |
 | `x-nexusai-project`      | Loyiha nomi, masalan `nexusai`                                                                |
-| `x-nexusai-project-repo` | Normallashtirilgan masofadan boshqarish pulti, masalan `github.com/cheaper-inference/NexusAI` |
+| `x-nexusai-project-repo` | Normallashtirilgan masofadan boshqarish pulti, masalan `github.com/kumarsumit68439-code/nexus-ai` |
 
 Ikkalasi ham faqat atribut uchun o'qiladi; ular hech qachon yuqori oqim provayderiga yuborilmaydi.
 

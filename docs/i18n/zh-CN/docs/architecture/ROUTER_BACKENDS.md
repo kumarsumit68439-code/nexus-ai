@@ -4,7 +4,7 @@
 
 ---
 
-> **地位：**已接受·**语境：** [#5670](https://github.com/cheaper-inference/NexusAI/issues/5670), , [#5603](https://github.com/cheaper-inference/NexusAI/issues/5603) ·**合同：** `domain/routing/routerBackends.ts` （键入的注册表—代码带有[#5868](https://github.com/cheaper-inference/NexusAI/pull/5868) ）
+> **地位：**已接受·**语境：** [#5670](https://github.com/kumarsumit68439-code/nexus-ai/issues/5670), , [#5603](https://github.com/kumarsumit68439-code/nexus-ai/issues/5603) ·**合同：** `domain/routing/routerBackends.ts` （键入的注册表—代码带有[#5868](https://github.com/kumarsumit68439-code/nexus-ai/pull/5868) ）
 
 此ADR确定了`ts` （本机）、 `bifrost`、 `cliproxy`、 `9router`和 VibeProxy 兼容引擎如何相互关联，因此贡献者不再将架构上不同的两个事物混为一谈。它记录了由 router-backend-registry 工作引入的类型化注册表，作为该模型的单一事实来源。
 
@@ -30,7 +30,7 @@
 
 ## 注册表—单一事实来源
 
-`domain/routing/routerBackends.ts`合约（代码以[#5868](https://github.com/cheaper-inference/NexusAI/pull/5868)命名）声明每个引擎一次，及其生命周期、功能、服务标识、默认端口、运行状况配置和遥测支持。消费者通过`getRouterBackend(id)`、 `listRouterBackends()`和`listRouterBackendsByCapability(cap)`查找引擎，而不是对每个 sidecar 进行特殊封装。
+`domain/routing/routerBackends.ts`合约（代码以[#5868](https://github.com/kumarsumit68439-code/nexus-ai/pull/5868)命名）声明每个引擎一次，及其生命周期、功能、服务标识、默认端口、运行状况配置和遥测支持。消费者通过`getRouterBackend(id)`、 `listRouterBackends()`和`listRouterBackendsByCapability(cap)`查找引擎，而不是对每个 sidecar 进行特殊封装。
 
 | 后端        | 生命周期     | 服务（A 轴） | 中继后端（B轴）    | 健康          | 默认端口 |
 | ----------- | ------------ | ------------ | ------------------ | ------------- | -------- |
@@ -40,7 +40,7 @@
 | `9router`   | `supervised` | `9router`    | — （提供者）       | `/api/health` | 20130    |
 | `vibeproxy` | `external`   | —            | — （提供者适配器） | `/v1/models`  | —        |
 
-¹ Bifrost 升级为`supervised`嵌入式服务（来自`/api/services/bifrost/`的installable/startable ）在[#5817](https://github.com/cheaper-inference/NexusAI/pull/5817)中进行跟踪；在合并之前，Bifrost 是`external` -only （只能通过`BIFROST_BASE_URL`访问）。
+¹ Bifrost 升级为`supervised`嵌入式服务（来自`/api/services/bifrost/`的installable/startable ）在[#5817](https://github.com/kumarsumit68439-code/nexus-ai/pull/5817)中进行跟踪；在合并之前，Bifrost 是`external` -only （只能通过`BIFROST_BASE_URL`访问）。
 
 `capabilities` (`chat`, `responses`, `streaming`, `tools`, `vision`, `oauth-backed`, `dashboard-embed`, `model-sync`, `native-hot-path`) 让调用者根据引擎实际可以执行的操作进行过滤，而不是对每个 id 分支进行硬编码。
 
@@ -96,7 +96,7 @@
   - `ts` / post-fallback：本机`open-sse` translator/executor管道。
 - **冷却：** `bifrostCooldown.ts`中的 per-`baseUrl`失败冷却时间。
 
-选择是**今天的接力赛级别要么全有要么全无**— `release/v3.8.43`上没有每个提供者或每个请求的引擎交换。每个请求的门是由 sidecar-manifest 工作（ [#5869](https://github.com/cheaper-inference/NexusAI/pull/5869) manifest + [#5870](https://github.com/cheaper-inference/NexusAI/pull/5870) `shouldTryBifrostForRequest`）添加的，它允许`auto`通过 Bifrost 仅路由符合清单条件的提供者。
+选择是**今天的接力赛级别要么全有要么全无**— `release/v3.8.43`上没有每个提供者或每个请求的引擎交换。每个请求的门是由 sidecar-manifest 工作（ [#5869](https://github.com/kumarsumit68439-code/nexus-ai/pull/5869) manifest + [#5870](https://github.com/kumarsumit68439-code/nexus-ai/pull/5870) `shouldTryBifrostForRequest`）添加的，它允许`auto`通过 Bifrost 仅路由符合清单条件的提供者。
 
 ## 仪表盘集成
 

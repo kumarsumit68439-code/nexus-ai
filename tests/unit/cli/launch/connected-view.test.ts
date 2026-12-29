@@ -1,6 +1,6 @@
 // Default launch view = models of the providers the user has a stored key for (contract 1.3).
 // Fixture shaped like the operator's live catalog: 3 keyed providers (openai, gemini and
-// cheaperinference served under its alias `cinf`), keyless noAuth providers (a `dva/*`-like bulk
+// kumarsumit68439-code served under its alias `cinf`), keyless noAuth providers (a `dva/*`-like bulk
 // provider, cloudflare-playground, uncloseai), many built-in `auto/*` rows and one user combo.
 import { test } from "node:test";
 import assert from "node:assert/strict";
@@ -44,17 +44,17 @@ function operatorCatalog() {
   rows.push(model("uncloseai/hermes", "uncloseai"));
   for (let i = 0; i < 40; i++) rows.push(model(`openai/gpt-${i}`, "openai"));
   for (let i = 0; i < 40; i++) rows.push(model(`gemini/gemini-${i}`, "gemini"));
-  for (let i = 0; i < 20; i++) rows.push(model(`cinf/model-${i}`, "cheaperinference"));
+  for (let i = 0; i < 20; i++) rows.push(model(`cinf/model-${i}`, "kumarsumit68439-code"));
   return rows;
 }
 
 const CONNECTED = {
   providers: [
-    { id: "cheaperinference", prefixes: ["cheaperinference", "cinf"] },
+    { id: "kumarsumit68439-code", prefixes: ["kumarsumit68439-code", "cinf"] },
     { id: "gemini", prefixes: ["gemini"] },
     { id: "openai", prefixes: ["openai"] },
   ],
-  prefixes: ["cheaperinference", "cinf", "gemini", "openai"],
+  prefixes: ["kumarsumit68439-code", "cinf", "gemini", "openai"],
 };
 const CONNECTED_PREFIXES = ["cinf", "gemini", "openai"];
 
@@ -220,7 +220,7 @@ test("fetchConnectedProviders: union of ids and prefixes; 404 is a fallback, not
   const stub = await startStubGateway({ connectedProviders: CONNECTED });
   try {
     const ok = await fetchConnectedProviders({ rootUrl: stub.url });
-    assert.deepEqual(ok, { ok: true, prefixes: ["cheaperinference", "cinf", "gemini", "openai"] });
+    assert.deepEqual(ok, { ok: true, prefixes: ["kumarsumit68439-code", "cinf", "gemini", "openai"] });
     stub.setConnectedProviders(null);
     const missing = await fetchConnectedProviders({ rootUrl: stub.url });
     assert.equal(missing.ok, false);

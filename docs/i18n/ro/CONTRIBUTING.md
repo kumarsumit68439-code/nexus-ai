@@ -22,7 +22,7 @@ Thank you for your interest in contributing! This guide covers everything you ne
 ### Clonează și instalează
 
 ```bash
-git clone https://github.com/cheaper-inference/NexusAI.git
+git clone https://github.com/kumarsumit68439-code/nexus-ai.git
 cd NexusAI
 npm ci --ignore-scripts
 npm run setup:dev
@@ -408,7 +408,7 @@ Scrieți teste unitare în `tests/unit/` care să acopere cel puțin:
 
 6. Deschideți PR și adăugați `Closes #<issue>` la descrierea acestuia.
 
-[Raportați o modificare a unui plan gratuit](https://github.com/cheaper-inference/NexusAI/issues/new?template=free_tier_change.yml). Când scrierea problemelor este activată, detectorul zilnic deschide probleme `catalog-drift` pe care oricine le poate detecta.
+[Raportați o modificare a unui plan gratuit](https://github.com/kumarsumit68439-code/nexus-ai/issues/new?template=free_tier_change.yml). Când scrierea problemelor este activată, detectorul zilnic deschide probleme `catalog-drift` pe care oricine le poate detecta.
 
 ---
 
@@ -447,4 +447,4 @@ Apoi utilizați abilitățile `/deploy-vps-*-cc`, care sincronizează prin rsync
 - **API Referință** : Vezi [`docs/reference/API_REFERENCE.md`](docs/reference/API_REFERENCE.md)
 - **Documente de securitate** : [`docs/security/CLI_TOKEN.md`](docs/security/CLI_TOKEN.md), [`docs/security/ROUTE_GUARD_TIERS.md`](docs/security/ROUTE_GUARD_TIERS.md), [`docs/security/ERROR_SANITIZATION.md`](docs/security/ERROR_SANITIZATION.md), [`docs/security/PUBLIC_CREDS.md`](docs/security/PUBLIC_CREDS.md)
 - **Documente operaționale** : [`docs/ops/SQLITE_RUNTIME.md`](docs/ops/SQLITE_RUNTIME.md)
-- **Probleme** : [github.com/cheaper-inference/NexusAI/issues](https://github.com/cheaper-inference/NexusAI/issues)
+- **Probleme** : [github.com/kumarsumit68439-code/nexus-ai/issues](https://github.com/kumarsumit68439-code/nexus-ai/issues)

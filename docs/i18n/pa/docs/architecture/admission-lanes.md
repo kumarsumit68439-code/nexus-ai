@@ -128,7 +128,7 @@ NexusAI ਵਿੱਚ ਵੱਖ-ਵੱਖ ਦਾਇਰਿਆਂ ਵਾਲੀਆ�
 
 ## 4. ਇੱਕ-ਪ੍ਰਕਿਰਿਆ ਲੰਬੀ `/v1/responses` (ਸਿਹਤਮੰਦ-ਹੈੱਡਰੂਮ)
 
-[#10437](https://github.com/cheaper-inference/NexusAI/pull/10437) `tryAcquireHealthyHeadroom` ਜੋੜਿਆ ਹੈ ਤਾਂ ਜਦੋਂ ਹੀਪ `NEXUSAI_CHAT_ADMISSION_HEAP_SHED_RATIO` ਤੋਂ ਹੇਠਾਂ ਹੋਵੇ ਤਾਂ ਦੂਜੀ ਢਾਂਚਾਗਤ-ਭਾਰੀ ਬੇਨਤੀ ਨੂੰ ਸਵੀਕਾਰ ਕੀਤਾ ਜਾਂਦਾ ਹੈ। `admitChatRequest` ਦੁਆਰਾ ਵਰਤਿਆ ਗਿਆ BYTE ਮਾਰਗ (bodies ≥ `NEXUSAI_CHAT_LARGE_BODY_BYTES`, ਡਿਫਾਲਟ 256 KiB, `POST /v1/responses` ਸਮੇਤ) ਦੀ ਵਰਤੋਂ ਕਰਦਾ ਹੈ** ਸਮਾਨ** ਬਚਣਾ
+[#10437](https://github.com/kumarsumit68439-code/nexus-ai/pull/10437) `tryAcquireHealthyHeadroom` ਜੋੜਿਆ ਹੈ ਤਾਂ ਜਦੋਂ ਹੀਪ `NEXUSAI_CHAT_ADMISSION_HEAP_SHED_RATIO` ਤੋਂ ਹੇਠਾਂ ਹੋਵੇ ਤਾਂ ਦੂਜੀ ਢਾਂਚਾਗਤ-ਭਾਰੀ ਬੇਨਤੀ ਨੂੰ ਸਵੀਕਾਰ ਕੀਤਾ ਜਾਂਦਾ ਹੈ। `admitChatRequest` ਦੁਆਰਾ ਵਰਤਿਆ ਗਿਆ BYTE ਮਾਰਗ (bodies ≥ `NEXUSAI_CHAT_LARGE_BODY_BYTES`, ਡਿਫਾਲਟ 256 KiB, `POST /v1/responses` ਸਮੇਤ) ਦੀ ਵਰਤੋਂ ਕਰਦਾ ਹੈ** ਸਮਾਨ** ਬਚਣਾ
 
 ਇਹ ਸਮਰਥਿਤ ਹੈ** ਇੱਕ-ਪ੍ਰਕਿਰਿਆ** ਦੋ ਤੋਂ ਵੱਧ ਸਮਕਾਲੀ ਲੰਬੇ SSE `/v1/responses` ਲਈ ਵਿਅੰਜਨ : ਪ੍ਰਾਇਮਰੀ + ਸਿਹਤਮੰਦ-ਹੈੱਡਰੂਮ ਨੂੰ ਸਿਰਫ ਢੇਰ ਤੱਕ ਵਧਾਓ ਅਤੇ ਪ੍ਰਕਿਰਿਆ-ਵਿਆਪਕ ਇਨਫਲਾਈਟ-ਬਾਈਟ ਬਜਟ (`NEXUSAI_CHAT_MAX_INFLIGHT_BYTES` / #10110) ਇਜਾਜ਼ਤ ਦਿੰਦਾ ਹੈ। ਦਸਾਂ ਲੰਬੇ SSE ਕਲਾਇੰਟਸ (40-50) ਉਹ ਮੈਮੋਰੀ-ਬਜਟ ਸਵਾਲ ਹੈ, ਨਾ ਕਿ ਇੱਕ ਸਖ਼ਤ "ਅਧਿਕਤਮ 2" ਉਤਪਾਦ ਸੀਮਾ। ਇੱਕ ਦਬਾਅ ਵਾਲਾ ਢੇਰ ਅਜੇ ਵੀ ਦੁਬਾਰਾ ਕੋਸ਼ਿਸ਼ ਕਰਨ ਯੋਗ `503` ਨਾਲ ਸ਼ੈੱਡ ਹੁੰਦਾ ਹੈ ਤਾਂ ਕਿ #7849 ਵਾਪਸ ਨਹੀਂ ਆਉਂਦਾ।
 

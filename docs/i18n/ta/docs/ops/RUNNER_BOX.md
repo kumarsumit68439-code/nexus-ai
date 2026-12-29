@@ -70,7 +70,7 @@ Runner-இன் இயல்புநிலை `KillMode=process`, ஒரு un
 செய்யப்படும்போதோ `Runner.Worker → npm → next-build`-ஐ இயங்கிக்கொண்டே விட்டுவிடுகிறது —
 எந்தப் பணியும் இணைக்கப்படாமல் ஒரு orphan build தொடர்ந்து RAM மற்றும் CPU-ஐப்
 பயன்படுத்தும். ஒவ்வொரு NexusAI unit-லும்
-(`/etc/systemd/system/actions.runner.diegosouzapw-NexusAI.<name>.service.d/10-killmode.conf`)
+(`/etc/systemd/system/actions.runner.kumarsumit68439-code-NexusAI.<name>.service.d/10-killmode.conf`)
 என்ற drop-in உடன் `KillMode=mixed` உள்ளது: முதலில் listener-க்கு SIGTERM, பின்னர்
 `TimeoutStop` நேரத்தில் முழு cgroup-க்கும் SIGKILL. Unit அடுத்த முறை மறுதொடக்கம்
 செய்யப்படும்போது இது செயல்படும் — **ஒரு நேரத்தில் ஒரு runner-ஐ மட்டும், அது செயலற்றிருக்கும்போது

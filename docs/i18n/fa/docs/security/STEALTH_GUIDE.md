@@ -190,7 +190,7 @@ Please submit an appeal to continue using this product.
 
 - `open-sse/executors/antigravity.ts` — می خواند `process.env.ANTIGRAVITY_CREDITS`
 - لوله کشی اعتباری `src/lib/oauth/providers/antigravity.ts` —
-- گزارش اصلی حادثه: بحث [#1183](https://github.com/cheaper-inference/NexusAI/discussions/1183)
+- گزارش اصلی حادثه: بحث [#1183](https://github.com/kumarsumit68439-code/nexus-ai/discussions/1183)
 
 ### اختیاری Go TLS sidecar برای نمایه `cli`
 

@@ -72,7 +72,7 @@ Radni direktorij se razlikuje između strojeva, tako da se isto spremište može
 | Zaglavlje                  | Vrijednost                                                             |
 | -------------------------- | ---------------------------------------------------------------------- |
 | `x-nexusai-project`      | Naziv projekta, npr. `nexusai`                                       |
-| `x-nexusai-project-repo` | Normalizovani daljinski, npr. `github.com/cheaper-inference/NexusAI` |
+| `x-nexusai-project-repo` | Normalizovani daljinski, npr. `github.com/kumarsumit68439-code/nexus-ai` |
 
 Oba se čitaju samo radi atribucije; nikada se ne prosljeđuju upstream provajderu.
 

@@ -10,7 +10,7 @@
 
 # NexusAI — Gateway-ul AI gratuit
 
-**Creat de [Diego Souza](https://github.com/diegosouzapw)**
+**Creat de [Sumit Jilowa](https://github.com/kumarsumit68439-code)**
 
 <img src="../../diagrams/readme-hero.svg" width="100%" alt="NexusAI — Nu opri niciodată programarea. Fiecare instrument AI → 541 de furnizori — 140+ cu o ofertă gratuită — printr-un singur endpoint. Claude Code, Codex, Cursor, Cline, Copilot și Antigravity către Claude / GPT / Gemini GRATUITE, cu fallback automat. Compresia RTK + Caveman suprapusă economisește 15–95% din tokenuri (~89% în medie) — nu atinge niciodată limitele. 541 de furnizori AI · 140+ cu o ofertă gratuită · 22 de strategii de rutare · $0 pentru început. ~11,8B de tokenuri gratuite pe lună, însumând fiecare rând din catalog, inclusiv ofertele expirate"/>
 
@@ -31,19 +31,19 @@ NexusAI pune nivelurile gratuite ale zecilor de furnizori AI în spatele unui si
 
 [![versiunea npm](https://img.shields.io/npm/v/nexusai?logo=npm&color=e5ac82&labelColor=20211c)](https://www.npmjs.com/package/nexusai)
 [![descărcări npm pe lună](https://img.shields.io/npm/dm/nexusai?label=npm%2Fmonth&logo=npm&color=e5ac82&labelColor=20211c)](https://www.npmjs.com/package/nexusai)
-[![Docker Hub](https://img.shields.io/docker/v/cheaperinference/nexusai?label=Docker%20Hub&logo=docker&color=e5ac82&labelColor=20211c)](https://hub.docker.com/r/cheaperinference/nexusai)
-[![descărcări Docker](https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2Fcheaper-inference%2FNexusAI%2FHEAD%2Fdocs%2Fbadges%2Fdocker-pulls.json&color=e5ac82&labelColor=20211c)](https://hub.docker.com/r/cheaperinference/nexusai)
-[![cea mai recentă versiune](https://img.shields.io/github/v/release/cheaper-inference/NexusAI?label=latest%20release&logo=github&color=e5ac82&labelColor=20211c)](https://github.com/cheaper-inference/NexusAI/releases/latest)
-[![descărcări ale artefactelor versiunilor](https://img.shields.io/github/downloads/cheaper-inference/NexusAI/total?style=flat&label=release%20asset%20downloads&logo=github&color=e5ac82&labelColor=20211c)](https://github.com/cheaper-inference/NexusAI/releases)
-[![Stele](https://img.shields.io/github/stars/cheaper-inference/NexusAI?style=flat&logo=github&logoColor=white&label=Stars&color=e5ac82&labelColor=20211c)](https://github.com/cheaper-inference/NexusAI)
+[![Docker Hub](https://img.shields.io/docker/v/kumarsumit68439-code/nexusai?label=Docker%20Hub&logo=docker&color=e5ac82&labelColor=20211c)](https://hub.docker.com/r/kumarsumit68439-code/nexusai)
+[![descărcări Docker](https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2Fcheaper-inference%2FNexusAI%2FHEAD%2Fdocs%2Fbadges%2Fdocker-pulls.json&color=e5ac82&labelColor=20211c)](https://hub.docker.com/r/kumarsumit68439-code/nexusai)
+[![cea mai recentă versiune](https://img.shields.io/github/v/release/kumarsumit68439-code/nexus-ai?label=latest%20release&logo=github&color=e5ac82&labelColor=20211c)](https://github.com/kumarsumit68439-code/nexus-ai/releases/latest)
+[![descărcări ale artefactelor versiunilor](https://img.shields.io/github/downloads/kumarsumit68439-code/nexus-ai/total?style=flat&label=release%20asset%20downloads&logo=github&color=e5ac82&labelColor=20211c)](https://github.com/kumarsumit68439-code/nexus-ai/releases)
+[![Stele](https://img.shields.io/github/stars/kumarsumit68439-code/nexus-ai?style=flat&logo=github&logoColor=white&label=Stars&color=e5ac82&labelColor=20211c)](https://github.com/kumarsumit68439-code/nexus-ai)
 [![Licență: MIT](https://img.shields.io/badge/License-MIT-yellow.svg?style=flat-square&color=e5ac82&labelColor=20211c)](../../../LICENSE)
 
 <p align="center">
   <a href="https://www.npmjs.com/package/nexusai"><img src="../../assets/badges/npm.svg" height="48" alt="Instalează NexusAI cu npm"/></a>
-  <a href="https://hub.docker.com/r/cheaperinference/nexusai"><img src="../../assets/badges/docker.svg" height="48" alt="Rulează NexusAI cu Docker"/></a>
-  <a href="https://github.com/cheaper-inference/NexusAI/releases/latest"><img src="../../assets/badges/macos.svg" height="48" alt="Descarcă NexusAI pentru macOS"/></a>
-  <a href="https://github.com/cheaper-inference/NexusAI/releases/latest"><img src="../../assets/badges/windows.svg" height="48" alt="Descarcă NexusAI pentru Windows"/></a>
-  <a href="https://github.com/cheaper-inference/NexusAI/releases/latest"><img src="../../assets/badges/linux.svg" height="48" alt="Descarcă NexusAI pentru Linux"/></a>
+  <a href="https://hub.docker.com/r/kumarsumit68439-code/nexusai"><img src="../../assets/badges/docker.svg" height="48" alt="Rulează NexusAI cu Docker"/></a>
+  <a href="https://github.com/kumarsumit68439-code/nexus-ai/releases/latest"><img src="../../assets/badges/macos.svg" height="48" alt="Descarcă NexusAI pentru macOS"/></a>
+  <a href="https://github.com/kumarsumit68439-code/nexus-ai/releases/latest"><img src="../../assets/badges/windows.svg" height="48" alt="Descarcă NexusAI pentru Windows"/></a>
+  <a href="https://github.com/kumarsumit68439-code/nexus-ai/releases/latest"><img src="../../assets/badges/linux.svg" height="48" alt="Descarcă NexusAI pentru Linux"/></a>
 </p>
 
 <br/>
@@ -151,8 +151,8 @@ NexusAI pune nivelurile gratuite ale zecilor de furnizori AI în spatele unui si
 
 **👋 Urmărește maintainerul — află primul despre furnizori noi, versiuni și sfaturi:**
 
-[![Urmărește-l pe Diego pe LinkedIn](https://img.shields.io/badge/Follow_Diego_on-LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white&color=e5ac82&labelColor=20211c)](https://www.linkedin.com/in/diegosouzapw/)
-[![Urmărește @diegosouzapw pe GitHub](https://img.shields.io/github/followers/diegosouzapw?style=for-the-badge&logo=github&logoColor=white&label=Follow%20on%20GitHub&color=e5ac82&labelColor=20211c)](https://github.com/diegosouzapw)
+[![Urmărește-l pe Diego pe LinkedIn](https://img.shields.io/badge/Follow_Diego_on-LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white&color=e5ac82&labelColor=20211c)](https://www.linkedin.com/in/kumarsumit68439-code/)
+[![Urmărește @kumarsumit68439-code pe GitHub](https://img.shields.io/github/followers/kumarsumit68439-code?style=for-the-badge&logo=github&logoColor=white&label=Follow%20on%20GitHub&color=e5ac82&labelColor=20211c)](https://github.com/kumarsumit68439-code)
 
 [![Discord](https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white&color=e5ac82&labelColor=20211c)](https://discord.gg/U47eFqAXCn)
 [![Telegram](https://img.shields.io/badge/Telegram-26A5E4?style=for-the-badge&logo=telegram&logoColor=white&color=e5ac82&labelColor=20211c)](https://t.me/nexusaiOficial)
@@ -162,10 +162,10 @@ NexusAI pune nivelurile gratuite ale zecilor de furnizori AI în spatele unui si
 
 **Întrebări, sugestii despre furnizori, roadmap și asistență → [Discord](https://discord.gg/U47eFqAXCn) · [Telegram](https://t.me/nexusaiOficial) · WhatsApp [🌍 Global](https://chat.whatsapp.com/FvuCbrpZmQ6I85n2vW5QIC?s=cl&p=a&mlu=4) / [🇧🇷 Brazilia](https://chat.whatsapp.com/KWgatljAjmbELQory59Oti?s=cl&p=a&mlu=4) / [📢 Canal oficial](https://whatsapp.com/channel/0029VbDwC7A3wtb5PN6a5t2R) / [Portal](https://portal.sthub.com.br/communities/groups/st-hub/channels/Nexusai-World-8kRjmK)**
 
-[![Stele](https://img.shields.io/github/stars/cheaper-inference/NexusAI?style=flat&logo=github&logoColor=white&label=Stars&color=e5ac82&labelColor=20211c)](https://github.com/cheaper-inference/NexusAI)
+[![Stele](https://img.shields.io/github/stars/kumarsumit68439-code/nexus-ai?style=flat&logo=github&logoColor=white&label=Stars&color=e5ac82&labelColor=20211c)](https://github.com/kumarsumit68439-code/nexus-ai)
 <a href="https://trendshift.io/repositories/23589" target="_blank"><img src="https://trendshift.io/api/badge/repositories/23589" alt="cheaper-inference%2FNexusAI | Trendshift" style="width: 250px; height: 55px;" width="250" height="55"/></a>
-[![Clasamentul istoricului stelelor](https://api.star-history.com/badge?repo=cheaper-inference/NexusAI&theme=dark)](https://www.star-history.com/cheaper-inference/nexusai)
-[![olud.ai](https://olud.ai/badge.php?tool=diegosouzapw-nexusai)](https://olud.ai/project/diegosouzapw-nexusai.html)
+[![Clasamentul istoricului stelelor](https://api.star-history.com/badge?repo=kumarsumit68439-code/nexus-ai&theme=dark)](https://www.star-history.com/cheaper-inference/nexusai)
+[![olud.ai](https://olud.ai/badge.php?tool=kumarsumit68439-code-nexusai)](https://olud.ai/project/kumarsumit68439-code-nexusai.html)
 [![Clasamentul GitHub](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fwww.nexusai.online%2Fdata%2Franking-badges.json&query=%24.values.globalRank&label=GitHub%20rank&logo=github&logoColor=white&color=e5ac82&labelColor=20211c)](https://www.nexusai.online/community/#ranking)
 [![Gateway-uri LLM open-source](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fwww.nexusai.online%2Fdata%2Franking-badges.json&query=%24.values.nichePosition&label=Open-source%20LLM%20gateways&color=e5ac82&labelColor=20211c)](https://www.nexusai.online/community/#ranking)
 
@@ -179,7 +179,7 @@ NexusAI pune nivelurile gratuite ale zecilor de furnizori AI în spatele unui si
 
 ## Gateway-ul continuă să crească
 
-<img src="../../diagrams/readme-lts-rail.svg" width="100%" alt="Etapele lansărilor NexusAI. Fereastra de pregătire: v3.8.50 până la v3.8.53 (registru, descompunere, mod headless) și v3.8.54 (infrastructura lansării, ultima versiune de pregătire). Fereastra de validare, mai întâi remedierile, cu îmbunătățiri care continuă să fie adăugate: v3.8.55 teste de caracterizare și limite, v3.8.56 canary și bază de referință pentru performanță, v3.8.57 verificare de securitate și conformitate, v3.8.58 simularea lansării versiunii 3.9.0, v3.8.59 înghețare finală și GO/NO-GO. Apoi v3.9.0 LTS: linia stable/v3, cu v4 deschizându-se pe develop. Nu există v3.8.60."/>
+<img src="../../diagrams/readme-lts-rail.svg" width="100%" alt="Etapele lansărilor NexusAI. Fereastra de pregătire: v3.8.50 până la v3.8.53 (registru, descompunere, mod headless) și v3.8.54 (infrastructura lansării, ultima versiune de pregătire). Fereastra de validare, mai întâi remedierile, cu îmbunătățiri care continuă să fie adăugate: v1.0.0 teste de caracterizare și limite, v1.0.0 canary și bază de referință pentru performanță, v1.0.0 verificare de securitate și conformitate, v3.8.58 simularea lansării versiunii 3.9.0, v3.8.59 înghețare finală și GO/NO-GO. Apoi v3.9.0 LTS: linia stable/v3, cu v4 deschizându-se pe develop. Nu există v3.8.60."/>
 
 <p align="center"><b><a href="../../../ROADMAP.md">Planul de parcurs</a></b> · <a href="../../ops/RELEASE_STRATEGY.md">Strategia de lansare</a> · <a href="../../ops/LTS_GO_NO_GO.md">Lista de verificare LTS GO/NO-GO</a> · <a href="SECURITY.md#lts-support-window-v39x">Fereastra de asistență LTS</a></p>
 
@@ -386,7 +386,7 @@ Conexiunile banate, expirate și fără credite sunt stări terminale, nu perioa
   </a>
 </p>
 
-> **Vrei să ni te alături ca prieten din Open Source?** Acestea sunt companiile care susțin open source și ajută la menținerea NexusAI în mișcare — iar noi spunem public unde ajunge fiecare token pe care ni-l oferă. Contactează-ne: [diegosouza.pw@outlook.com](mailto:diegosouza.pw@outlook.com)
+> **Vrei să ni te alături ca prieten din Open Source?** Acestea sunt companiile care susțin open source și ajută la menținerea NexusAI în mișcare — iar noi spunem public unde ajunge fiecare token pe care ni-l oferă. Contactează-ne: [sumitjilowa34@gmail.com](mailto:sumitjilowa34@gmail.com)
 
 <table>
   <tr>
@@ -408,16 +408,16 @@ Conexiunile banate, expirate și fără credite sunt stări terminale, nu perioa
   </tr>
   <tr>
     <td align="center" width="150">
-      <a href="https://cheaperinference.com/?utm_source=nexusai">
+      <a href="https://kumarsumit68439-code.com/?utm_source=nexusai">
         <img src="../../../public/providers/cli-generic.svg" width="64" alt="Cheaper Inference"/>
       </a>
-      <br/><b>Cheaper Inference</b><br/><sub>cheaperinference.com</sub><br/><br/>
+      <br/><b>Cheaper Inference</b><br/><sub>kumarsumit68439-code.com</sub><br/><br/>
       <img src="https://img.shields.io/badge/Open_Source_Friend-31f889?style=flat-square&labelColor=04170d" alt="Prieten din Open Source"/>
     </td>
     <td>
       Mulțumim <b>Cheaper Inference</b>, un prieten NexusAI din Open Source, pentru susținerea acestui proiect! Cheaper Inference este un gateway clasificat după cost, care revinde 42 de modele de frontieră — Claude, GPT-5.x, Gemini, Kimi K3, GLM, DeepSeek, Grok și MiniMax — printr-un singur endpoint compatibil cu OpenAI, direcționând fiecare solicitare către cel mai ieftin furnizor eligibil fără a percepe vreodată mai mult decât prețul de listă al creatorului modelului.
       <br/><br/>
-      <b>Suport de primă clasă în NexusAI:</b> Chat Completions, endpoint-ul nativ <code>/v1/responses</code>, viziune, apelarea instrumentelor și 3 modele de imagini (<code>grok-imagine</code>, <code>nano-banana-pro</code>, <code>nano-banana-2</code>, accesibile ca <code>cheaperinference/&lt;model&gt;</code>). <a href="https://cheaperinference.com/?utm_source=nexusai"><b>Obține o cheie API →</b></a>
+      <b>Suport de primă clasă în NexusAI:</b> Chat Completions, endpoint-ul nativ <code>/v1/responses</code>, viziune, apelarea instrumentelor și 3 modele de imagini (<code>grok-imagine</code>, <code>nano-banana-pro</code>, <code>nano-banana-2</code>, accesibile ca <code>kumarsumit68439-code/&lt;model&gt;</code>). <a href="https://kumarsumit68439-code.com/?utm_source=nexusai"><b>Obține o cheie API →</b></a>
     </td>
   </tr>
 </table>
@@ -464,11 +464,11 @@ NexusAI este licențiat sub MIT și este întreținut în mod deschis. Dacă vă
 
 <table>
   <tr><th align="left">Metodă</th><th align="left">Potrivită pentru</th><th align="left">Link</th></tr>
-  <tr><td nowrap><b>Acordă o stea repo-ului</b></td><td>Gratuit și ajută la vizibilitate</td><td><a href="https://github.com/cheaper-inference/NexusAI">Acordă o stea NexusAI</a></td></tr>
-  <tr><td nowrap><b>GitHub Sponsors</b></td><td>Contribuție unică sau lunară. Fără comision al platformei pentru sponsorizările din conturi personale</td><td><a href="https://github.com/sponsors/diegosouzapw">github.com/sponsors/diegosouzapw</a></td></tr>
-  <tr><td nowrap><b>Ko-fi</b></td><td>Contribuție rapidă, unică, fără înregistrare pentru donator</td><td><a href="https://ko-fi.com/diegosouzapw">ko-fi.com/diegosouzapw</a></td></tr>
-  <tr><td nowrap><b>Buy Me a Coffee</b></td><td>Gest mic, informal</td><td><a href="https://www.buymeacoffee.com/diegosouzapw">buymeacoffee.com/diegosouzapw</a></td></tr>
-  <tr><td nowrap><b>Liberapay</b></td><td>Recurent, administrat de o organizație non-profit</td><td><a href="https://liberapay.com/diegosouzapw">liberapay.com/diegosouzapw</a></td></tr>
+  <tr><td nowrap><b>Acordă o stea repo-ului</b></td><td>Gratuit și ajută la vizibilitate</td><td><a href="https://github.com/kumarsumit68439-code/nexus-ai">Acordă o stea NexusAI</a></td></tr>
+  <tr><td nowrap><b>GitHub Sponsors</b></td><td>Contribuție unică sau lunară. Fără comision al platformei pentru sponsorizările din conturi personale</td><td><a href="https://github.com/sponsors/kumarsumit68439-code">github.com/sponsors/kumarsumit68439-code</a></td></tr>
+  <tr><td nowrap><b>Ko-fi</b></td><td>Contribuție rapidă, unică, fără înregistrare pentru donator</td><td><a href="https://ko-fi.com/kumarsumit68439-code">ko-fi.com/kumarsumit68439-code</a></td></tr>
+  <tr><td nowrap><b>Buy Me a Coffee</b></td><td>Gest mic, informal</td><td><a href="https://www.buymeacoffee.com/kumarsumit68439-code">buymeacoffee.com/kumarsumit68439-code</a></td></tr>
+  <tr><td nowrap><b>Liberapay</b></td><td>Recurent, administrat de o organizație non-profit</td><td><a href="https://liberapay.com/kumarsumit68439-code">liberapay.com/kumarsumit68439-code</a></td></tr>
   <tr><td nowrap><b>Open Collective</b><br/><sub>companii, facturi</sub></td><td>Disponibil în curând: colectivul așteaptă aprobarea administratorului fiscal și nu acceptă încă contribuții</td><td><a href="https://opencollective.com/nexusai">opencollective.com/nexusai</a></td></tr>
   <tr><td nowrap><b>PIX</b> (Brazilia)</td><td>Instant, fără comisioane</td><td>Codul și codul QR de mai jos</td></tr>
   <tr><td nowrap><b>Criptomonede</b></td><td>BTC, ETH, USDT-TRC20, USDC-Solana (Monero în curând)</td><td>Adresele de mai jos</td></tr>
@@ -506,7 +506,7 @@ Pix copia-e-cola:
 > [!IMPORTANT]
 > Trimiteți fiecare monedă numai prin rețeaua indicată. Un transfer prin rețeaua greșită poate duce la pierderea fondurilor.
 
-Ați găsit o eroare sau aveți sugestii? Deschideți o [discuție](https://github.com/cheaper-inference/NexusAI/discussions).
+Ați găsit o eroare sau aveți sugestii? Deschideți o [discuție](https://github.com/kumarsumit68439-code/nexus-ai/discussions).
 
 <br/>
 
@@ -528,53 +528,53 @@ Numerele de mai sus provin din catalogul inclus în această versiune. Radar poa
 
 <a id="v3856"></a>
 
-### v3.8.56 (2026-12-24)
+### v1.0.0 (2026-12-24)
 
-Cea mai recentă versiune. [Note de lansare](https://github.com/cheaper-inference/NexusAI/releases/tag/v3.8.56).
+Cea mai recentă versiune. [Note de lansare](https://github.com/kumarsumit68439-code/nexus-ai/releases/tag/v1.0.0).
 
-- **Reguli de buget.** Setați limite de cheltuieli per persoană pentru grupurile de chei API, cu fonduri comune și suprascrieri personale. Nimic nu se schimbă până când nu creați o regulă. [Reguli de buget](../../guides/BUDGET_RULES.md) · [PR #22334](https://github.com/cheaper-inference/NexusAI/pull/22334)
-- **Modelele Claude 5.6.** Claude Opus 5.6 și Claude Sonnet 5.6 sunt disponibile pe Anthropic, Claude Code, Amazon Bedrock și Vertex AI. Modelele implicite rămân neschimbate. [PR #23794](https://github.com/cheaper-inference/NexusAI/pull/23794)
-- **Raționament persistent.** Activați modul Persistent pentru conexiunile Codex app-server și OpenAI API-key pe `/v1/responses`, astfel încât o singură solicitare să poată continua raționamentul timp de până la 24 de ore. Utilizați transmiterea în flux în această versiune. [PR #23118](https://github.com/cheaper-inference/NexusAI/pull/23118)
-- **Oh My Pi.** Configurați și lansați `omp` din CLI și alegeți un model pentru fiecare dintre rolurile sale în tabloul de bord. [Integrări CLI](docs/guides/CLI-INTEGRATIONS.md) · [PR #12816](https://github.com/cheaper-inference/NexusAI/pull/12816)
-- **Căutare și OCR.** Utilizați API-urile DeepSeek Search și Fetch sau trimiteți documente către OCR.space, LlamaParse, Datalab, Unstructured și Nutrient. [Studio pentru instrumente de căutare](docs/frameworks/SEARCH_TOOLS_STUDIO.md#deepseek-search-and-fetch) · [PR #22790](https://github.com/cheaper-inference/NexusAI/pull/22790)
-- **Vorbire și modele locale.** Conversia textului în vorbire adaugă Azure AI Speech, Vercel AI Gateway și Ollama local. Jan, KoboldCpp, GPT4All, SGLang și TabbyAPI se alătură ca motoare locale de chat. [PR #18786](https://github.com/cheaper-inference/NexusAI/pull/18786) · [PR #22465](https://github.com/cheaper-inference/NexusAI/pull/22465)
-- **Operațiuni.** Un webhook identifică contul a cărui autentificare a eșuat. Când serverul are resurse insuficiente, solicitările de fundal sunt refuzate înaintea celor interactive. [Webhooks](docs/frameworks/WEBHOOKS.md#connectionauth_failed) · [PR #22647](https://github.com/cheaper-inference/NexusAI/pull/22647)
+- **Reguli de buget.** Setați limite de cheltuieli per persoană pentru grupurile de chei API, cu fonduri comune și suprascrieri personale. Nimic nu se schimbă până când nu creați o regulă. [Reguli de buget](../../guides/BUDGET_RULES.md) · [PR #22334](https://github.com/kumarsumit68439-code/nexus-ai/pull/22334)
+- **Modelele Claude 5.6.** Claude Opus 5.6 și Claude Sonnet 5.6 sunt disponibile pe Anthropic, Claude Code, Amazon Bedrock și Vertex AI. Modelele implicite rămân neschimbate. [PR #23794](https://github.com/kumarsumit68439-code/nexus-ai/pull/23794)
+- **Raționament persistent.** Activați modul Persistent pentru conexiunile Codex app-server și OpenAI API-key pe `/v1/responses`, astfel încât o singură solicitare să poată continua raționamentul timp de până la 24 de ore. Utilizați transmiterea în flux în această versiune. [PR #23118](https://github.com/kumarsumit68439-code/nexus-ai/pull/23118)
+- **Oh My Pi.** Configurați și lansați `omp` din CLI și alegeți un model pentru fiecare dintre rolurile sale în tabloul de bord. [Integrări CLI](docs/guides/CLI-INTEGRATIONS.md) · [PR #12816](https://github.com/kumarsumit68439-code/nexus-ai/pull/12816)
+- **Căutare și OCR.** Utilizați API-urile DeepSeek Search și Fetch sau trimiteți documente către OCR.space, LlamaParse, Datalab, Unstructured și Nutrient. [Studio pentru instrumente de căutare](docs/frameworks/SEARCH_TOOLS_STUDIO.md#deepseek-search-and-fetch) · [PR #22790](https://github.com/kumarsumit68439-code/nexus-ai/pull/22790)
+- **Vorbire și modele locale.** Conversia textului în vorbire adaugă Azure AI Speech, Vercel AI Gateway și Ollama local. Jan, KoboldCpp, GPT4All, SGLang și TabbyAPI se alătură ca motoare locale de chat. [PR #18786](https://github.com/kumarsumit68439-code/nexus-ai/pull/18786) · [PR #22465](https://github.com/kumarsumit68439-code/nexus-ai/pull/22465)
+- **Operațiuni.** Un webhook identifică contul a cărui autentificare a eșuat. Când serverul are resurse insuficiente, solicitările de fundal sunt refuzate înaintea celor interactive. [Webhooks](docs/frameworks/WEBHOOKS.md#connectionauth_failed) · [PR #22647](https://github.com/kumarsumit68439-code/nexus-ai/pull/22647)
 
 <a id="v3855"></a>
 
-### v3.8.55 (2026-12-06)
+### v1.0.0 (2026-12-06)
 
-`nexusai launch` pentru instrumente de programare, limite de cost și tokeni pentru fiecare cheie API, autentificare opțională cu passkey, o pagină de cote disponibilă opțional pentru deținătorii cheilor, programări combo bazate pe timp și un Radar care nu mai necesită o cheie de supporter. [Note de lansare](https://github.com/cheaper-inference/NexusAI/releases/tag/v3.8.55).
+`nexusai launch` pentru instrumente de programare, limite de cost și tokeni pentru fiecare cheie API, autentificare opțională cu passkey, o pagină de cote disponibilă opțional pentru deținătorii cheilor, programări combo bazate pe timp și un Radar care nu mai necesită o cheie de supporter. [Note de lansare](https://github.com/kumarsumit68439-code/nexus-ai/releases/tag/v1.0.0).
 
 <a id="v3854"></a>
 
 ### v3.8.54 (2026-11-17)
 
-Preferințe de cont pentru combo-urile Auto, strategiile `expiry-first` și `jev`, combo-uri în funcție de endpoint, politici reutilizabile pentru cheile API și autentificare cu ChatGPT sau Microsoft 365 Copilot. [Note de lansare](https://github.com/cheaper-inference/NexusAI/releases/tag/v3.8.54).
+Preferințe de cont pentru combo-urile Auto, strategiile `expiry-first` și `jev`, combo-uri în funcție de endpoint, politici reutilizabile pentru cheile API și autentificare cu ChatGPT sau Microsoft 365 Copilot. [Note de lansare](https://github.com/kumarsumit68439-code/nexus-ai/releases/tag/v3.8.54).
 
 <a id="v3853"></a>
 
 ### v3.8.53 (2026-11-06)
 
-Tablou de bord reproiectat, centre de cost pentru echipe, Entra ID pentru accesul API, autentificare în doi factori în tabloul de bord și manifesturi Kubernetes. [Note de lansare](https://github.com/cheaper-inference/NexusAI/releases/tag/v3.8.53).
+Tablou de bord reproiectat, centre de cost pentru echipe, Entra ID pentru accesul API, autentificare în doi factori în tabloul de bord și manifesturi Kubernetes. [Note de lansare](https://github.com/kumarsumit68439-code/nexus-ai/releases/tag/v3.8.53).
 
 <a id="v3852"></a>
 
 ### v3.8.52 (2026-10-19)
 
-Mod headless, filtre pentru descoperirea modelelor, fixarea modelelor pentru fiecare cheie, routerul Nadir și sidecar-ul de comprimare LLMLingua. [Note de lansare](https://github.com/cheaper-inference/NexusAI/releases/tag/v3.8.52).
+Mod headless, filtre pentru descoperirea modelelor, fixarea modelelor pentru fiecare cheie, routerul Nadir și sidecar-ul de comprimare LLMLingua. [Note de lansare](https://github.com/kumarsumit68439-code/nexus-ai/releases/tag/v3.8.52).
 
 <a id="v3851"></a>
 
 ### v3.8.51 (2026-09-30)
 
-Rutare cu prioritate pentru abonamente, strategia `quota-weighted`, tabloul de bord pentru orchestrare, suport extins pentru limbi și pluginul OpenCode v2. [Note de lansare](https://github.com/cheaper-inference/NexusAI/releases/tag/v3.8.51).
+Rutare cu prioritate pentru abonamente, strategia `quota-weighted`, tabloul de bord pentru orchestrare, suport extins pentru limbi și pluginul OpenCode v2. [Note de lansare](https://github.com/kumarsumit68439-code/nexus-ai/releases/tag/v3.8.51).
 
 <a id="v3850"></a>
 
 ### v3.8.50 (2026-08-26)
 
-Modality Bridge, catalogul Radar opțional, delegarea flotelor OmniConductor și suport pentru conectarea aplicației desktop la un server aflat în execuție. [Note de lansare](https://github.com/cheaper-inference/NexusAI/releases/tag/v3.8.50).
+Modality Bridge, catalogul Radar opțional, delegarea flotelor OmniConductor și suport pentru conectarea aplicației desktop la un server aflat în execuție. [Note de lansare](https://github.com/kumarsumit68439-code/nexus-ai/releases/tag/v3.8.50).
 
 Consultați [CHANGELOG.md](CHANGELOG.md) pentru toate modificările și [ROADMAP.md](../../../ROADMAP.md) pentru lucrările planificate.
 
@@ -825,9 +825,9 @@ Limitele și eligibilitatea furnizorilor se schimbă; verifică furnizorul înai
 
 <p align="center">
   <a href="https://www.npmjs.com/package/nexusai"><img src="https://img.shields.io/npm/dm/nexusai?logo=npm&label=npm%20downloads&color=e5ac82&labelColor=20211c" alt="descărcări npm pe lună"/></a>
-  <a href="https://hub.docker.com/r/cheaperinference/nexusai"><img src="https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2Fcheaper-inference%2FNexusAI%2FHEAD%2Fdocs%2Fbadges%2Fdocker-pulls.json&color=e5ac82&labelColor=20211c" alt="extrageri Docker pentru diegosouzapw/nexusai și cheaperinference/nexusai combinate"/></a>
-  <a href="https://github.com/cheaper-inference/NexusAI/releases"><img src="https://img.shields.io/github/downloads/cheaper-inference/NexusAI/total?logo=github&label=release%20asset%20downloads&color=e5ac82&labelColor=20211c" alt="descărcări ale resurselor de lansare GitHub"/></a>
-  <a href="https://open-vsx.org/extension/diegosouzapw/omnicopilot"><img src="https://img.shields.io/open-vsx/v/diegosouzapw/omnicopilot?label=OmniCopilot%20on%20Open%20VSX&color=e5ac82&labelColor=20211c" alt="versiunea OmniCopilot pe Open VSX"/></a>
+  <a href="https://hub.docker.com/r/kumarsumit68439-code/nexusai"><img src="https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2Fcheaper-inference%2FNexusAI%2FHEAD%2Fdocs%2Fbadges%2Fdocker-pulls.json&color=e5ac82&labelColor=20211c" alt="extrageri Docker pentru kumarsumit68439-code/nexusai și kumarsumit68439-code/nexusai combinate"/></a>
+  <a href="https://github.com/kumarsumit68439-code/nexus-ai/releases"><img src="https://img.shields.io/github/downloads/kumarsumit68439-code/nexus-ai/total?logo=github&label=release%20asset%20downloads&color=e5ac82&labelColor=20211c" alt="descărcări ale resurselor de lansare GitHub"/></a>
+  <a href="https://open-vsx.org/extension/kumarsumit68439-code/omnicopilot"><img src="https://img.shields.io/open-vsx/v/kumarsumit68439-code/omnicopilot?label=OmniCopilot%20on%20Open%20VSX&color=e5ac82&labelColor=20211c" alt="versiunea OmniCopilot pe Open VSX"/></a>
   <a href="https://github.com/zoispag/nexusai-tray/releases"><img src="https://img.shields.io/github/downloads/zoispag/nexusai-tray/total?logo=apple&label=NexusAITray%20downloads&color=e5ac82&labelColor=20211c" alt="descărcări DMG NexusAITray"/></a>
 </p>
 
@@ -836,10 +836,10 @@ Limitele și eligibilitatea furnizorilor se schimbă; verifică furnizorul înai
 <table>
   <tr><th align="left">Platformă</th><th align="left">Instalare</th><th align="left">Note</th></tr>
   <tr><td align="left" nowrap><b>npm (Node.js)</b></td><td align="left" nowrap><code>npm install -g --ignore-scripts --include=optional nexusai</code> → <code>nexusai</code></td><td align="left">Windows, macOS și Linux. Node.js <code>&gt;=22.22.2 &lt;23</code> sau <code>&gt;=24 &lt;27</code></td></tr>
-  <tr><td align="left" nowrap><b>Docker</b></td><td align="left"><code>docker run -d -p 20128:20128 -v nexusai-data:/app/data cheaperinference/nexusai:latest</code></td><td align="left"><code>linux/amd64</code> și <code>linux/arm64</code>. Imaginile anterioare și canalul <code>next</code> rămân pe <code>diegosouzapw/nexusai</code></td></tr>
+  <tr><td align="left" nowrap><b>Docker</b></td><td align="left"><code>docker run -d -p 20128:20128 -v nexusai-data:/app/data kumarsumit68439-code/nexusai:latest</code></td><td align="left"><code>linux/amd64</code> și <code>linux/arm64</code>. Imaginile anterioare și canalul <code>next</code> rămân pe <code>kumarsumit68439-code/nexusai</code></td></tr>
   <tr><td align="left" nowrap><b>Podman</b></td><td align="left" nowrap><code>podman compose</code> sau Quadlet</td><td align="left">Unități gata de utilizare în <a href="../../../contrib/podman/README.md"><code>contrib/podman</code></a></td></tr>
   <tr><td align="left" nowrap><b>Server headless / VPS</b></td><td align="left" nowrap><code>nexusai serve --headless</code></td><td align="left">Doar API-ul, tabloul de bord este dezactivat. Pachet Compose consolidat în <a href="../../../contrib/vps/README.md"><code>contrib/vps</code></a></td></tr>
-  <tr><td align="left" nowrap><b>Aplicație desktop (Electron)</b></td><td align="left" nowrap><a href="https://github.com/cheaper-inference/NexusAI/releases/latest">Descarcă din Releases</a></td><td align="left">Windows <code>.exe</code>, macOS <code>.dmg</code> (Intel și Apple Silicon), Linux <code>.AppImage</code> și <code>.deb</code> (x64 și arm64)</td></tr>
+  <tr><td align="left" nowrap><b>Aplicație desktop (Electron)</b></td><td align="left" nowrap><a href="https://github.com/kumarsumit68439-code/nexus-ai/releases/latest">Descarcă din Releases</a></td><td align="left">Windows <code>.exe</code>, macOS <code>.dmg</code> (Intel și Apple Silicon), Linux <code>.AppImage</code> și <code>.deb</code> (x64 și arm64)</td></tr>
   <tr><td align="left" nowrap><b>Tavă de sistem din CLI</b></td><td align="left" nowrap><code>nexusai serve --tray</code></td><td align="left">macOS, Windows și Linux cu interfață grafică. Meniul tăvii deschide tabloul de bord și jurnalele, activează sau dezactivează pornirea automată și oprește serverul</td></tr>
   <tr><td align="left" nowrap><b>Bara de meniu macOS (NexusAITray)</b></td><td align="left" nowrap><code>brew install --cask zoispag/tap/nexusai-tray</code></td><td align="left">Aplicație creată de comunitate. Monitorizează și actualizează automat serverul. Apple Silicon, macOS 13+. <a href="#nexusaitray">Detalii mai jos</a></td></tr>
   <tr><td align="left" nowrap><b>Tavă Linux (nexusai-tray-linux)</b></td><td align="left" nowrap><a href="https://github.com/Susanthakuri92/nexusai-tray-linux">Instalați din propriul repository</a></td><td align="left">Aplicație a comunității. Widget pentru KDE Plasma 6, plus o tavă Qt pentru GNOME, XFCE și managerii de ferestre de tip tiling. Monitorizează serverul și afișează cotele și jurnalele. Testată de autorul său pe KDE Plasma 6</td></tr>
@@ -866,14 +866,14 @@ Colectat la 2026-12-23.
 | Măsurătoare                                      |      Număr | Domeniu                                                                                                                  |
 | ------------------------------------------------ | ---------: | ------------------------------------------------------------------------------------------------------------------------ |
 | descărcări npm, ultimele 30 de zile              |   249,000+ | `nexusai`, cele 30 de zile anterioare datei colectării                                                                 |
-| extrageri Docker, ambele imagini                 | 2,688,000+ | `diegosouzapw/nexusai` și `cheaperinference/nexusai`, din februarie 2026                                             |
+| extrageri Docker, ambele imagini                 | 2,688,000+ | `kumarsumit68439-code/nexusai` și `kumarsumit68439-code/nexusai`, din februarie 2026                                             |
 | toate descărcările resurselor versiunilor GitHub |   775,000+ | instalatoare plus manifeste de actualizare, arhive sursă, SBOM-uri și pachete opționale                                  |
 | Membri Discord                                   |      2,578 | Membrii serverului Discord al proiectului                                                                                |
 | Membri Telegram                                  |      2,414 | Membrii grupului Telegram al proiectului                                                                                 |
 | Urmăritori WhatsApp                              |        379 | Urmăritorii canalului WhatsApp al proiectului                                                                            |
 | descărcări npm de la prima publicare             | 1,450,000+ | `nexusai`, 14 februarie – 15 noiembrie 2026                                                                            |
-| extrageri Docker, imagine istorică               |  2,167,893 | `diegosouzapw/nexusai`, februarie – 29 noiembrie 2026                                                                  |
-| extrageri Docker, imaginea organizației          |      7,906 | `cheaperinference/nexusai`, imaginea oficială, 16 – 29 noiembrie 2026                                                  |
+| extrageri Docker, imagine istorică               |  2,167,893 | `kumarsumit68439-code/nexusai`, februarie – 29 noiembrie 2026                                                                  |
+| extrageri Docker, imaginea organizației          |      7,906 | `kumarsumit68439-code/nexusai`, imaginea oficială, 16 – 29 noiembrie 2026                                                  |
 | descărcări ale instalatorului desktop            |   201,000+ | resurse ale versiunilor care se termină în `.exe`, `.dmg`, `.AppImage` sau `.deb`, 283 de versiuni, la 16 noiembrie 2026 |
 | OmniCopilot, VS Code Marketplace                 |    54,400+ | statistica Marketplace `install`, la 2 decembrie 2026                                                                    |
 | OmniCopilot, Open VSX                            |    23,800+ | `downloadCount` Open VSX, la 2 decembrie 2026                                                                            |
@@ -897,8 +897,8 @@ Instalați **OmniCopilot**, porniți serverul NexusAI (extensia folosește impli
 
 <table>
   <tr><th align="left">Magazin</th><th align="left">Instalare</th><th align="left">Editoare</th><th align="right">Instantaneu, 2 dec. 2026</th></tr>
-  <tr><td align="left" nowrap><b>VS Code Marketplace</b></td><td align="left"><a href="https://marketplace.visualstudio.com/items?itemName=diegosouzapw.omnicopilot">diegosouzapw.omnicopilot</a></td><td align="left">VS Code stabil și Insiders</td><td align="right">54,400+ instalări</td></tr>
-  <tr><td align="left" nowrap><b>Open VSX Registry</b></td><td align="left"><a href="https://open-vsx.org/extension/diegosouzapw/omnicopilot">diegosouzapw/omnicopilot</a></td><td align="left">Cursor, Windsurf, VSCodium, Theia, code-server, Gitpod, Antigravity, Kiro</td><td align="right">23,800+ descărcări</td></tr>
+  <tr><td align="left" nowrap><b>VS Code Marketplace</b></td><td align="left"><a href="https://marketplace.visualstudio.com/items?itemName=kumarsumit68439-code.omnicopilot">kumarsumit68439-code.omnicopilot</a></td><td align="left">VS Code stabil și Insiders</td><td align="right">54,400+ instalări</td></tr>
+  <tr><td align="left" nowrap><b>Open VSX Registry</b></td><td align="left"><a href="https://open-vsx.org/extension/kumarsumit68439-code/omnicopilot">kumarsumit68439-code/omnicopilot</a></td><td align="left">Cursor, Windsurf, VSCodium, Theia, code-server, Gitpod, Antigravity, Kiro</td><td align="right">23,800+ descărcări</td></tr>
 </table>
 
 <sub>Lansarea curentă în ambele magazine: <b>1.5.5</b> (publicată pe 13 decembrie 2026). Instalările din Marketplace și descărcările Open VSX sunt metrici diferite și nu sunt adunate. Un fork trebuie să implementeze API-ul de furnizori de chat al VS Code pentru ca modelele să apară.</sub>
@@ -1259,7 +1259,7 @@ Folosiți-le numai pentru clienții care nu pot atașa `Authorization: Bearer ..
 
 ```bash
 docker run -d --name nexusai --restart unless-stopped --stop-timeout 40 \
-  -p 127.0.0.1:20128:20128 -v nexusai-data:/app/data cheaperinference/nexusai:latest
+  -p 127.0.0.1:20128:20128 -v nexusai-data:/app/data kumarsumit68439-code/nexusai:latest
 ```
 
 `:latest` urmărește cea mai înaltă versiune SemVer stabilă **publicată**. Nu urmărește git `main`. Folosiți `:X.Y.Z` pentru GitOps. Consultați [Canalele de lansare Docker](docs/guides/DOCKER_GUIDE.md#release-channels). Imaginea fixează **`NEXUSAI_MEMORY_MB=1024`**. Acest nivel este suficient pentru tabloul de bord și o sesiune de chat ușoară. **Agenții de programare** (`POST /v1/responses` din Claude Code, Codex, Grok, …) au nevoie de un heap V8 mult mai mare; în caz contrar, procesul generează `FATAL ERROR` la aproximativ 12 GiB în cazul a două contexte lungi suprapuse. Dimensionați containerul peste dimensiunea heap-ului (bufferele native sunt în afara V8):
@@ -1273,13 +1273,13 @@ docker run -d --name nexusai --restart unless-stopped --stop-timeout 40 \
 ```bash
 docker run -d --name nexusai --restart unless-stopped --stop-timeout 40 \
   -e NEXUSAI_MEMORY_MB=8192 --memory=10g \
-  -p 127.0.0.1:20128:20128 -v nexusai-data:/app/data cheaperinference/nexusai:latest
+  -p 127.0.0.1:20128:20128 -v nexusai-data:/app/data kumarsumit68439-code/nexusai:latest
 ```
 
 Tabel complet: [Ghidul Docker — RAM în timpul execuției](docs/guides/DOCKER_GUIDE.md#runtime-ram-for-coding-agents).
 
-> **Canal Docker de pre-lansare:** `diegosouzapw/nexusai:next` și
-> `diegosouzapw/nexusai:next-web` urmăresc ramura implicită curentă `release/v*`.
+> **Canal Docker de pre-lansare:** `kumarsumit68439-code/nexusai:next` și
+> `kumarsumit68439-code/nexusai:next-web` urmăresc ramura implicită curentă `release/v*`.
 > Aceste etichete mutabile sunt destinate exclusiv testării corecțiilor nelansate și
 > **nu sunt acceptate pentru producție**. Consultați
 > [Canalele de lansare Docker](docs/guides/DOCKER_GUIDE.md#release-channels).
@@ -1437,7 +1437,7 @@ Instantaneu din 2026-12-23: **4,065 de videoclipuri unice** (YouTube 2,547 · Ti
 
 ### Dacă ați realizat un videoclip
 
-**Ați realizat un videoclip despre NexusAI?** Deschideți un [issue](https://github.com/cheaper-inference/NexusAI/issues/new) sau o [discuție](https://github.com/cheaper-inference/NexusAI/discussions) cu linkul, iar noi îl vom adăuga aici.
+**Ați realizat un videoclip despre NexusAI?** Deschideți un [issue](https://github.com/kumarsumit68439-code/nexus-ai/issues/new) sau o [discuție](https://github.com/kumarsumit68439-code/nexus-ai/discussions) cu linkul, iar noi îl vom adăuga aici.
 
 <br/>
 
@@ -1453,18 +1453,18 @@ Instantaneu din 2026-12-23: **4,065 de videoclipuri unice** (YouTube 2,547 · Ti
 
 | Canal                                              | Unde / cum                                                                                                                           |
 | -------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------ |
-| 💼 **LinkedIn** — urmăriți maintainerul            | [linkedin.com/in/diegosouzapw](https://www.linkedin.com/in/diegosouzapw/)                                                            |
-| 🐙 **GitHub** — urmăriți pentru lansări și sfaturi | [@diegosouzapw](https://github.com/diegosouzapw)                                                                                     |
+| 💼 **LinkedIn** — urmăriți maintainerul            | [linkedin.com/in/kumarsumit68439-code](https://www.linkedin.com/in/kumarsumit68439-code/)                                                            |
+| 🐙 **GitHub** — urmăriți pentru lansări și sfaturi | [@kumarsumit68439-code](https://github.com/kumarsumit68439-code)                                                                                     |
 | 💬 **Discord**                                     | [discord.gg/U47eFqAXCn](https://discord.gg/U47eFqAXCn)                                                                               |
 | ✈️ **Telegram**                                    | [t.me/nexusaiOficial](https://t.me/nexusaiOficial)                                                                               |
 | 🟢 **WhatsApp — 🌍 Global**                        | [intrați în grup](https://chat.whatsapp.com/FvuCbrpZmQ6I85n2vW5QIC?s=cl&p=a&mlu=4)                                                   |
 | 🟢 **WhatsApp — 🇧🇷 Brazilia**                      | [intrați în grup](https://chat.whatsapp.com/KWgatljAjmbELQory59Oti?s=cl&p=a&mlu=4)                                                   |
 | 🌍 **Website**                                     | [nexusai.online](https://nexusai.online)                                                                                         |
 | 🌍 **🌍StHub NexusAI Community (gratuit)**       | [portal sthub](https://portal.sthub.com.br/communities/groups/st-hub/channels/Nexusai-World-8kRjmK)                                |
-| 📦 **Cod sursă**                                   | [github.com/cheaper-inference/NexusAI](https://github.com/cheaper-inference/NexusAI)                                             |
-| 🐛 **Raportați o eroare**                          | [deschideți un issue](https://github.com/cheaper-inference/NexusAI/issues) — atașați rezultatul `npm run system-info`              |
+| 📦 **Cod sursă**                                   | [github.com/kumarsumit68439-code/nexus-ai](https://github.com/kumarsumit68439-code/nexus-ai)                                             |
+| 🐛 **Raportați o eroare**                          | [deschideți un issue](https://github.com/kumarsumit68439-code/nexus-ai/issues) — atașați rezultatul `npm run system-info`              |
 | 🤝 **Contribuiți**                                 | [CONTRIBUTING.md](CONTRIBUTING.md) · [Modelul de ramificare și lansare](docs/ops/BRANCHING_MODEL.md) · alegeți un `good first issue` |
-| 💚 **Susțineți proiectul**                         | [Modalități de susținere ↑](#-support-nexusai) · [GitHub Sponsors](https://github.com/sponsors/diegosouzapw)                       |
+| 💚 **Susțineți proiectul**                         | [Modalități de susținere ↑](#-support-nexusai) · [GitHub Sponsors](https://github.com/sponsors/kumarsumit68439-code)                       |
 
 </div>
 
@@ -1477,7 +1477,7 @@ Instantaneu din 2026-12-23: **4,065 de videoclipuri unice** (YouTube 2,547 · Ti
 
 ## Stiva tehnologică
 
-Cu ce este construit NexusAI, conform declarațiilor din [`package.json`](../../../package.json) de pe `release/v3.8.56`.
+Cu ce este construit NexusAI, conform declarațiilor din [`package.json`](../../../package.json) de pe `release/v1.0.0`.
 
 <table>
   <tr><th align="left">Strat</th><th align="left">Tehnologie</th></tr>
@@ -1497,7 +1497,7 @@ Cu ce este construit NexusAI, conform declarațiilor din [`package.json`](../../
   <tr><td nowrap><b>Testare</b></td><td>Rulătorul de teste Node.js + Vitest + Playwright — peste 9.500 de fișiere de testare în <code>tests/</code> (unitare, de integrare, E2E, de securitate, pentru ecosistem)</td></tr>
   <tr><td nowrap><b>Platforme</b></td><td>npm (Windows / macOS / Linux) · Docker (linux/amd64, linux/arm64) · Kubernetes (Kustomize + Helm) · Desktop (Electron) · Android (Termux) · PWA</td></tr>
   <tr><td nowrap><b>CI/CD</b></td><td>GitHub Actions — publicarea npm prin Trusted Publishing (OIDC) și imaginile Docker Hub la lansare</td></tr>
-  <tr><td nowrap><b>Linkuri</b></td><td><a href="https://nexusai.online">Site web</a> · <a href="https://www.npmjs.com/package/nexusai">npm</a> · <a href="https://hub.docker.com/r/cheaperinference/nexusai">Docker Hub</a></td></tr>
+  <tr><td nowrap><b>Linkuri</b></td><td><a href="https://nexusai.online">Site web</a> · <a href="https://www.npmjs.com/package/nexusai">npm</a> · <a href="https://hub.docker.com/r/kumarsumit68439-code/nexusai">Docker Hub</a></td></tr>
 </table>
 
 <br/>
@@ -2205,7 +2205,7 @@ Mulțumiri din inimă persoanelor care finanțează NexusAI din propriul buzunar
 
 <sub>Sponsorii publici GitHub Sponsors au fost reverificați la 2026-11-17 prin API-ul GraphQL GitHub Sponsors: 13 sponsorizări publice (4 active, 9 trecute) dintr-un total de 17. Starea <code>isActive</code> a GitHub determină etichetele active de mai sus; susținătorii publici cu contribuție unică din trecut continuă să fie menționați, iar sponsorii privați rămân anonimi. Donațiile prin Ko-fi, Buy Me a Coffee, Liberapay, PIX și criptomonede nu sunt listate, deoarece nu au o înregistrare publică de sponsor.</sub>
 
-<b><a href="https://github.com/sponsors/diegosouzapw">💖 Devino sponsor →</a></b> — fiecare dolar menține NexusAI gratuit și independent.
+<b><a href="https://github.com/sponsors/kumarsumit68439-code">💖 Devino sponsor →</a></b> — fiecare dolar menține NexusAI gratuit și independent.
 
 </div>
 
@@ -2219,7 +2219,7 @@ Mulțumiri din inimă persoanelor care finanțează NexusAI din propriul buzunar
 
 </div>
 
-[![Contributors](https://contrib.rocks/image?repo=cheaper-inference/NexusAI&max=1317&columns=20&anon=1)](https://github.com/cheaper-inference/NexusAI/graphs/contributors)
+[![Contributors](https://contrib.rocks/image?repo=kumarsumit68439-code/nexus-ai&max=1317&columns=20&anon=1)](https://github.com/kumarsumit68439-code/nexus-ai/graphs/contributors)
 
 <sub>Auditat la 2026-11-17 la commitul <code>release/v3.8.54</code> <code>a9539085bd</code> (13.520 de commituri, istoric complet): <b>1.317 identități Git umane normalizate</b> — 943 apar ca autori ai commiturilor (inclusiv maintainerul), iar 374 apar doar în trailere explicite <code>Co-authored-by</code>. Recensământul aplică <code>.mailmap</code>, compară adresele de e-mail fără a ține cont de litere mari și mici, asociază adresele GitHub noreply numerice și simple doar atunci când codifică același identificator, exclude 138 de identități de bot/agent/serviciu/placeholder și valorile trailerelor care nu sunt adrese de e-mail și nu combină adresele de e-mail obișnuite doar pentru că numele afișate coincid. Cifra anterioară (1.074 la <code>1c7135e0fb</code>) a fost măsurată pe un istoric care conținea doar 7.972 din cele 12.041 de commituri ale acelui commit; reluarea acestei metode pe istoricul complet al <code>1c7135e0fb</code> oferă 1.235, astfel că creșterea de atunci provine de la contribuitori noi, nu de la o metodă mai permisivă. Imaginea de mai sus este generată din API-ul GitHub Contributors (944 de identități) și afișează mai puține fețe decât recensământul Git.</sub>
 
@@ -2256,9 +2256,9 @@ gh release create "v${VERSION}" --title "v${VERSION}" --generate-notes
 
 <a href="https://www.star-history.com/?repos=cheaper-inference%2FNexusAI&type=date&legend=top-left">
  <picture>
-   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=cheaper-inference/NexusAI&type=date&theme=dark&legend=top-left" />
-   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=cheaper-inference/NexusAI&type=date&legend=top-left" />
-   <img alt="Graficul istoricului stelelor" src="https://api.star-history.com/chart?repos=cheaper-inference/NexusAI&type=date&legend=top-left" />
+   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=kumarsumit68439-code/nexus-ai&type=date&theme=dark&legend=top-left" />
+   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=kumarsumit68439-code/nexus-ai&type=date&legend=top-left" />
+   <img alt="Graficul istoricului stelelor" src="https://api.star-history.com/chart?repos=kumarsumit68439-code/nexus-ai&type=date&legend=top-left" />
  </picture>
 </a>
 
@@ -2270,11 +2270,11 @@ gh release create "v${VERSION}" --title "v${VERSION}" --generate-notes
 
 ## StarMapper
 
-<a href="https://starmapper.bruniaux.com/diegosouzapw/nexusai">
+<a href="https://starmapper.bruniaux.com/kumarsumit68439-code/nexusai">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://starmapper.bruniaux.com/api/map-image/diegosouzapw/nexusai?theme=dark" />
-    <source media="(prefers-color-scheme: light)" srcset="https://starmapper.bruniaux.com/api/map-image/diegosouzapw/nexusai?theme=light" />
-    <img alt="StarMapper" src="https://starmapper.bruniaux.com/api/map-image/diegosouzapw/nexusai" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://starmapper.bruniaux.com/api/map-image/kumarsumit68439-code/nexusai?theme=dark" />
+    <source media="(prefers-color-scheme: light)" srcset="https://starmapper.bruniaux.com/api/map-image/kumarsumit68439-code/nexusai?theme=light" />
+    <img alt="StarMapper" src="https://starmapper.bruniaux.com/api/map-image/kumarsumit68439-code/nexusai" />
   </picture>
 </a>
 </div>
@@ -2418,7 +2418,7 @@ Licență MIT - consultați [LICENSE](../../../LICENSE) pentru detalii.
 
 **[⬆ Înapoi sus](#nexusai--the-free-ai-gateway)** · Creat cu ❤️ pentru comunitatea AI open-source.
 
-<sub>Creat de <a href="https://github.com/diegosouzapw">Diego Souza</a> · NexusAI v3.8.57 · Node ≥22.22.2 · Licență MIT · <a href="https://nexusai.online">nexusai.online</a></sub>
+<sub>Creat de <a href="https://github.com/kumarsumit68439-code">Sumit Jilowa</a> · NexusAI v1.0.0 · Node ≥22.22.2 · Licență MIT · <a href="https://nexusai.online">nexusai.online</a></sub>
 
 </div>
 <!-- Discuțiile GitHub sunt activate pentru întrebări și răspunsuri ale comunității -->

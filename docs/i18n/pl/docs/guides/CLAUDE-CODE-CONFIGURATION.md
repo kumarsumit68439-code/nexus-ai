@@ -78,7 +78,7 @@ Katalog roboczy różni się na różnych komputerach, więc to samo repozytoriu
 | Chodnikowiec               | Wartość                                                           |
 | -------------------------- | ----------------------------------------------------------------- |
 | `x-nexusai-project`      | Nazwa projektu, np. `nexusai`                                   |
-| `x-nexusai-project-repo` | Znormalizowany pilot, np `github.com/cheaper-inference/NexusAI` |
+| `x-nexusai-project-repo` | Znormalizowany pilot, np `github.com/kumarsumit68439-code/nexus-ai` |
 
 Obydwa są czytane wyłącznie w celu przypisania; nigdy nie są one przekazywane do dostawcy wyższego szczebla.
 

@@ -125,7 +125,7 @@ sustav 1, a sustav 2 nakon što se omogući uključivanjem.
 
 ## 4. Jednoprocesni dugi `/v1/responses` (zdravi prostor za glavu)
 
-[#10437](https://github.com/cheaper-inference/NexusAI/pull/10437) je dodao `tryAcquireHealthyHeadroom` tako da je drugi strukturno težak zahtjev primljen kada je gomila ispod `NEXUSAI_CHAT_ADMISSION_HEAP_SHED_RATIO`. Putanja BYTE koju koristi `admitChatRequest` (tijela ≥ `NEXUSAI_CHAT_LARGE_BODY_BYTES`, zadano 256 KiB, uključujući `POST /v1/responses`) koristi** isti** pobjeći.
+[#10437](https://github.com/kumarsumit68439-code/nexus-ai/pull/10437) je dodao `tryAcquireHealthyHeadroom` tako da je drugi strukturno težak zahtjev primljen kada je gomila ispod `NEXUSAI_CHAT_ADMISSION_HEAP_SHED_RATIO`. Putanja BYTE koju koristi `admitChatRequest` (tijela ≥ `NEXUSAI_CHAT_LARGE_BODY_BYTES`, zadano 256 KiB, uključujući `POST /v1/responses`) koristi** isti** pobjeći.
 
 Ovo je podržano** jednoprocesni** recept za više od dva istovremena duga SSE `/v1/responses`: podignite primarni + zdravi prostor samo onoliko koliko dopušta hrpa i proračun inflight-bajta za cijeli proces (`NEXUSAI_CHAT_MAX_INFLIGHT_BYTES` / #10110). Deseci dugih SSE klijenata (40–50) pitanje je proračuna memorije, a ne čvrsto ograničenje proizvoda "najviše 2". Hrpa pod pritiskom i dalje se odbacuje sa `503` koji se može ponovno pokušati tako da se #7849 ne vraća.
 

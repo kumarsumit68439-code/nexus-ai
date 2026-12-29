@@ -39,7 +39,7 @@ NexusAI បញ្ជូនកម្មវិធីផ្ទៃតុឆ្លង
 | `electron-builder` | `^26.18.0`                                                |
 | `electron-updater` | `^6.8.11`                                                 |
 | `better-sqlite3`   | root `^13.0.3` (Node-API prebuilds — no Electron rebuild) |
-| កំណែកម្មវិធី       | `3.8.56`                                                  |
+| កំណែកម្មវិធី       | `1.0.0`                                                  |
 | លេខសម្គាល់កម្មវិធី | `online.nexusai.desktop`                                |
 | ឈ្មោះផលិតផល        | `NexusAI`                                               |
 
@@ -208,7 +208,7 @@ spawn(process.execPath, [serverScript], {
 
 ## ធ្វើបច្ចុប្បន្នភាពដោយស្វ័យប្រវត្តិ
 
-ប្រើ `electron-updater` ជាមួយអ្នកផ្តល់ GitHub (`cheaper-inference/NexusAI`) ។
+ប្រើ `electron-updater` ជាមួយអ្នកផ្តល់ GitHub (`kumarsumit68439-code/nexus-ai`) ។
 
 - `autoDownload = false`, `autoInstallOnAppQuit = true`
 - ព្រឹត្តិការណ៍ត្រូវបានបញ្ជូនបន្តទៅអ្នកបង្ហាញតាមរយៈ `update-status` IPC: `checking`, `available`, `not-available`, `downloading` (ជាមួយ `percent`), `downloaded`, `error`
@@ -327,7 +327,7 @@ npm run electron:build:win
 - `NexusAI-X.Y.Z-mac.dmg`, `NexusAI-X.Y.Z-arm64-mac.dmg` (macOS)
 - `NexusAI-X.Y.Z.AppImage`, `nexusai-desktop_X.Y.Z_amd64.deb` (Linux)
 
-ការចេញផ្សាយត្រូវបានបោះពុម្ពទៅ GitHub Releases (`cheaper-inference/NexusAI`) ដែលជាកន្លែង `electron-updater` ពិនិត្យមើលកំណែថ្មីផងដែរ។
+ការចេញផ្សាយត្រូវបានបោះពុម្ពទៅ GitHub Releases (`kumarsumit68439-code/nexus-ai`) ដែលជាកន្លែង `electron-updater` ពិនិត្យមើលកំណែថ្មីផងដែរ។
 
 ## ការដោះស្រាយបញ្ហា
 

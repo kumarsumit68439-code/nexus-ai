@@ -244,7 +244,7 @@ Iż-żewġ forom jiktbu 5 dive waħda** profil awth** , u kull seat `claude` mar
 
 Iċ-ċavetta API tingħata biex 5dive fuq** stdin** (`--api-key=-`), għalhekk qatt ma jidher fl-output `ps`.
 
-Tipponta l-profil lejn NexusAI** kombo** aktar milli mudell wieħed huwa dak li jġib il-falliment tal-fornitur tal-flotta: meta l-endpoint primarju mar hard-down f'nofs dawran fil-ġirja rreġistrata fuq [#11578](https://github.com/cheaper-inference/NexusAI/issues/11578), l-aġent lest il-passi li kien fadal tiegħu fuq il-fallback u qatt ma ħareġ il-wiċċ.
+Tipponta l-profil lejn NexusAI** kombo** aktar milli mudell wieħed huwa dak li jġib il-falliment tal-fornitur tal-flotta: meta l-endpoint primarju mar hard-down f'nofs dawran fil-ġirja rreġistrata fuq [#11578](https://github.com/kumarsumit68439-code/nexus-ai/issues/11578), l-aġent lest il-passi li kien fadal tiegħu fuq il-fallback u qatt ma ħareġ il-wiċċ.
 
 ---
 

@@ -36,7 +36,7 @@ npm run test:e2e           # προαιρετικό αλλά συνιστάτα�
 
 `npm-publish.yml` δημοσιεύει μέσω** npm Trusted Publishing (OIDC)** από προεπιλογή: η εργασία `stage-npm` (φιλοξενείται από το github) ανταλλάσσει το αναγνωριστικό του GitHub με ένα βραχύβιο διαπιστευτήριο npm για αυτήν την —. Αυτές είναι οι κυρώσεις παράκαμψης npm τώρα που τα token που παραλείπουν το 2FA αποσύρονται. αποκαθιστά την πλήρως αυτόματη ροή που είχε το έργο μέχρι την έκδοση 3.8.48, διατηρώντας παράλληλα την εγγύηση WS1.3 (ένα διακριτικό που έχει διαρρεύσει δεν μπορεί να δημοσιευτεί μόνο — δεν υπάρχει διακριτικό).
 
-**Εφάπαξ εγκατάσταση (κάτοχος):** npmjs.com → πακέτο `nexusai` → Ρυθμίσεις → _Trusted Publisher_ → GitHub: κάτοχος `diegosouzapw`, repo `NexusAI`, ροή εργασιών `npm-publish.yml` (περιβάλλον: κανένας). Μέχρι να υπάρξει αυτό, το αυτόματο βήμα αποτυγχάνει με `ENEEDAUTH`: εκ νέου αποστολή με `publish_mode=staged` (κάτω) ή `direct`.
+**Εφάπαξ εγκατάσταση (κάτοχος):** npmjs.com → πακέτο `nexusai` → Ρυθμίσεις → _Trusted Publisher_ → GitHub: κάτοχος `kumarsumit68439-code`, repo `NexusAI`, ροή εργασιών `npm-publish.yml` (περιβάλλον: κανένας). Μέχρι να υπάρξει αυτό, το αυτόματο βήμα αποτυγχάνει με `ENEEDAUTH`: εκ νέου αποστολή με `publish_mode=staged` (κάτω) ή `direct`.
 
 Στείλτε `npm-publish.yml` στον υποψήφιο ref με `dry_run=true` για να επικυρώσετε το tarball του και να εγκαταστήσετε τον πίνακα χωρίς δημοσίευση. Η περίληψη εκτέλεσης καταγράφει το SHA-256.
 
@@ -59,9 +59,9 @@ npm run test:e2e           # προαιρετικό αλλά συνιστάτα�
 
 **Docker Hub `latest` (απαιτείται σε κάθε σταθερή δημοσίευση SemVer ):** η ροή εργασίας `docker-publish` πρέπει να έχει ετικέτα** και οι δύο** `X.Y.Z` και, όταν `should-promote-latest.sh` συμφωνεί, αυτό είναι το υψηλότερο σταθερό SemVer, `:latest` με το** ίδια πέψη** . Μετά την εργασία: Το Hub `latest` digest ισοδυναμεί με το νέο SemVer digest και `last_updated` moved. Μην αφήνετε `:latest` σε παλαιότερη έκδοση, ενώ οι σημειώσεις έκδοσης μιλούν για διορθώσεις που υπάρχουν μόνο στο git. Σύνταξη γρήγορων εκκινήσεων χρησιμοποιήστε `:latest`; GitOps θα πρέπει να συνεχίσει να καρφιτσώνει `X.Y.Z`. Δείτε [τα κανάλια έκδοσης Docker](../guides/DOCKER_GUIDE.md#release-channels) και #10317.
 
-**Αποθετήριο οργανισμού Docker Hub (`cheaperinference/nexusai`):** Docker Hub δεν μπορεί να μετακινήσει ένα αποθετήριο μεταξύ χώρων ονομάτων, επομένως `diegosouzapw/nexusai` διατηρεί το ιστορικό έλξης του και κάθε κυκλοφορία και η εργασία `mirror-org-dockerhub` του `docker-publish` αντιγράφει κάθε έκδοση που έχει κυκλοφορήσει (και `:latest` όταν προωθείται) από το `ghcr.io/cheaper-inference/nexusai` στο αποθετήριο του οργανισμού. Χρειάζεται τα μυστικά `DOCKERHUB_ORG_USERNAME` / `DOCKERHUB_ORG_TOKEN`. χωρίς αυτά η εργασία παραμένει πράσινη με μια προειδοποίηση "Docker Hub org mirror skipped" και τα άλλα μητρώα δημοσιεύονται κανονικά. Για να δημοσιεύσετε μια έκδοση που έχει κυκλοφορήσει εκεί αργότερα, εκτελέστε** Ενέργειες → Αντικατοπτρίστε την εικόνα Docker στο Docker Hub org → Εκτέλεση ροής εργασίας** με `version=X.Y.Z` (και `promote_latest` για την υψηλότερη σταθερή έκδοση): αντιγράφει τις υπάρχουσες εικόνες, χωρίς ανακατασκευή. Η επισκόπηση Docker Hub αυτού του αποθετηρίου ρυθμίζεται με το χέρι: τα API που το επεξεργάζονται απορρίπτουν τα διακριτικά πρόσβασης οργανισμού. Επικολλήστε τα περιεχόμενα του `deploy/dockerhub/README.md`, το ίδιο αρχείο που στέλνει η ροή εργασίας δημοσίευσης στο `diegosouzapw/nexusai`.
+**Αποθετήριο οργανισμού Docker Hub (`kumarsumit68439-code/nexusai`):** Docker Hub δεν μπορεί να μετακινήσει ένα αποθετήριο μεταξύ χώρων ονομάτων, επομένως `kumarsumit68439-code/nexusai` διατηρεί το ιστορικό έλξης του και κάθε κυκλοφορία και η εργασία `mirror-org-dockerhub` του `docker-publish` αντιγράφει κάθε έκδοση που έχει κυκλοφορήσει (και `:latest` όταν προωθείται) από το `ghcr.io/cheaper-inference/nexusai` στο αποθετήριο του οργανισμού. Χρειάζεται τα μυστικά `DOCKERHUB_ORG_USERNAME` / `DOCKERHUB_ORG_TOKEN`. χωρίς αυτά η εργασία παραμένει πράσινη με μια προειδοποίηση "Docker Hub org mirror skipped" και τα άλλα μητρώα δημοσιεύονται κανονικά. Για να δημοσιεύσετε μια έκδοση που έχει κυκλοφορήσει εκεί αργότερα, εκτελέστε** Ενέργειες → Αντικατοπτρίστε την εικόνα Docker στο Docker Hub org → Εκτέλεση ροής εργασίας** με `version=X.Y.Z` (και `promote_latest` για την υψηλότερη σταθερή έκδοση): αντιγράφει τις υπάρχουσες εικόνες, χωρίς ανακατασκευή. Η επισκόπηση Docker Hub αυτού του αποθετηρίου ρυθμίζεται με το χέρι: τα API που το επεξεργάζονται απορρίπτουν τα διακριτικά πρόσβασης οργανισμού. Επικολλήστε τα περιεχόμενα του `deploy/dockerhub/README.md`, το ίδιο αρχείο που στέλνει η ροή εργασίας δημοσίευσης στο `kumarsumit68439-code/nexusai`.
 
-Η ίδια ροή εργασίας αντιγράφει επίσης κάθε κυκλοφορία στο πακέτο GHCR παλαιού τύπου `ghcr.io/diegosouzapw/nexusai` μέχρι τις 30-06-2027, επομένως οι εγκαταστάσεις που είναι ακόμα καρφιτσωμένες σε αυτό συνεχίζουν να ενημερώνονται. Το ευρετήριό του φέρει μια περιγραφή "μετακινήθηκε στο `ghcr.io/cheaper-inference/nexusai`". Χρειάζεται το μυστικό `GHCR_LEGACY_TOKEN` (ένα κλασικό διακριτικό προσωπικής πρόσβασης του `diegosouzapw` με `write:packages`). Χωρίς αυτό, η εργασία παραλείπεται με μια προειδοποίηση "Παράβλεψη καθρέφτη GHCR παλαιού τύπου".
+Η ίδια ροή εργασίας αντιγράφει επίσης κάθε κυκλοφορία στο πακέτο GHCR παλαιού τύπου `ghcr.io/kumarsumit68439-code/nexusai` μέχρι τις 30-06-2027, επομένως οι εγκαταστάσεις που είναι ακόμα καρφιτσωμένες σε αυτό συνεχίζουν να ενημερώνονται. Το ευρετήριό του φέρει μια περιγραφή "μετακινήθηκε στο `ghcr.io/cheaper-inference/nexusai`". Χρειάζεται το μυστικό `GHCR_LEGACY_TOKEN` (ένα κλασικό διακριτικό προσωπικής πρόσβασης του `kumarsumit68439-code` με `write:packages`). Χωρίς αυτό, η εργασία παραλείπεται με μια προειδοποίηση "Παράβλεψη καθρέφτη GHCR παλαιού τύπου".
 
 ### Εικόνα υποψηφίου για παγωμένη απελευθέρωση
 
@@ -71,7 +71,7 @@ npm run test:e2e           # προαιρετικό αλλά συνιστάτα�
 
 Μόλις η ροή εργασίας φτάσει στον προεπιλεγμένο κλάδο, η [ροή εργασίας εικόνας DigitalOcean Marketplace](../../.github/workflows/digitalocean-marketplace.yml) μπορεί να ακολουθήσει μια επιτυχημένη πορεία** Δημοσίευση στο Docker Hub** τρέξτε για μια σταθερή ετικέτα. Η μεταβλητή χώρου αποθήκευσης `DO_MARKETPLACE_AUTO` ορίζει ως προεπιλογή τη μη αυτόματη αποστολή μόνο όταν δεν έχει οριστεί ή `off`. Χρησιμοποιήστε `build` για τη δοκιμή στιγμιότυπου και HTTPS καπνού ή `submit` για να στείλετε επίσης το δοκιμασμένο στιγμιότυπο για έλεγχο. Αυτόματη εκτέλεση εκδόσεων παράλειψης με υπάρχον στιγμιότυπο.
 
-Αποστολή με μη αυτόματο τρόπο με την έκδοση έκδοσης για ανακατασκευή. Οι προεπιλεγμένες δομές `submit=false` και δοκιμές καπνού. `submit=true` υποβάλλει επίσης. Και οι δύο κανόνες απαιτούν αντίστοιχες αναλύσεις για την ετικέτα κυκλοφορίας και `cheaperinference/nexusai:latest`. Δείτε το [κιτ εικόνας](../../deploy/digitalocean/README.md) για διαπιστευτήρια και επαλήθευση καταχώρισης.
+Αποστολή με μη αυτόματο τρόπο με την έκδοση έκδοσης για ανακατασκευή. Οι προεπιλεγμένες δομές `submit=false` και δοκιμές καπνού. `submit=true` υποβάλλει επίσης. Και οι δύο κανόνες απαιτούν αντίστοιχες αναλύσεις για την ετικέτα κυκλοφορίας και `kumarsumit68439-code/nexusai:latest`. Δείτε το [κιτ εικόνας](../../deploy/digitalocean/README.md) για διαπιστευτήρια και επαλήθευση καταχώρισης.
 
 ## Γρήγορη λωρίδα επειγουσών διορθώσεων (ετικέτα `hotfix`)
 
@@ -385,19 +385,19 @@ npm run release:dry-run-lts-cut -- --from <3.9.0-tip> # pin the source commit
 
 ```bash
 # 1. Dry-run on the current tip with rehearsal parameters
-npm run release:dry-run-lts-cut -- --target-version 3.8.58 --previous-tag v3.8.57 \
+npm run release:dry-run-lts-cut -- --target-version 3.8.58 --previous-tag v1.0.0 \
   --advisory freeze,base-green
 
 # 2. Execute against a FORK remote (origin, or any remote whose URL is the canonical
 #    repository, is refused; every step asks for confirmation on the terminal)
 git remote add rehearsal https://github.com/<you>/NexusAI.git
 node scripts/release/dry-run-lts-cut.mjs --execute --remote rehearsal \
-  --target-version 3.8.58 --previous-tag v3.8.57 --advisory freeze,base-green
+  --target-version 3.8.58 --previous-tag v1.0.0 --advisory freeze,base-green
 
 # 3. Exercise the dormant workflows in the fork (workflow_dispatch where the dry-run
 #    reports a canonical-repository pin), then roll back
 node scripts/release/dry-run-lts-cut.mjs --execute --rollback --remote rehearsal \
-  --target-version 3.8.58 --previous-tag v3.8.57 --advisory freeze,base-green
+  --target-version 3.8.58 --previous-tag v1.0.0 --advisory freeze,base-green
 ```
 
 Το develop bump commit είναι χτισμένο με git plumbing (δεν αγγίζεται δέντρο που λειτουργεί) και προσκρούει τα ίδια πέντε αρχεία με μια δέσμευση κυκλικού ανοιχτού: `package.json`, `open-sse/package.json`, `electron/package.json`, `package-lock.json` και `docs/openapi.yaml`. Το τμήμα `[4.0.0]` CHANGELOG και οι καθρέφτες του i18n ανοίγουν στο `develop` μετά, πριν από το πρώτο PR. Το σενάριο δεν αλλάζει ποτέ npm dist-tags — προβάρετε εκείνες σε πακέτο scratch.
@@ -410,7 +410,7 @@ node scripts/release/dry-run-lts-cut.mjs --execute --rollback --remote rehearsal
 gh workflow run preview-artifact.yml -f pr_number=<N>   # or add the `preview-artifact` label
 gh run download <run-id> --name preview-artifact-pr<N>-<sha7> --dir preview
 cd preview && sha256sum -c SHA256SUMS
-gh attestation verify nexusai-*.tgz --repo cheaper-inference/NexusAI
+gh attestation verify nexusai-*.tgz --repo kumarsumit68439-code/nexus-ai
 npm install -g ./nexusai-*.tgz                          # preview install
 ```
 

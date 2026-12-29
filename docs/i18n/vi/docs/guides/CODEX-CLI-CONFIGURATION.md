@@ -482,7 +482,7 @@ Hai giá trị mặc định của NexusAI có thể âm thầm phá hoại các
 | Phiên tiếp tục chuyển đổi tài khoản/mất tính liên tục của bộ đệm nhắc nhở giữa các lượt | Mối quan hệ của phiên TTL là `0` (bị vô hiệu hóa)                                             | `sessionAffinityTtlMs`   |
 | Kết nối bị ngắt giữa chừng mà không có lời nhắc nào từ phía máy khách                   | Cơ quan giám sát luồng không hoạt động được kích hoạt sau 10 phút mà không có đoạn ngược dòng | `STREAM_IDLE_TIMEOUT_MS` |
 
-Các cuộc thảo luận liên quan: [#7126](https://github.com/cheaper-inference/NexusAI/discussions/7126) (giảm nhiệm vụ dài), [#5718](https://github.com/cheaper-inference/NexusAI/discussions/5718) (tại sao mối quan hệ mặc định tắt). Theo dõi: [#7287](https://github.com/cheaper-inference/NexusAI/issues/7287).
+Các cuộc thảo luận liên quan: [#7126](https://github.com/kumarsumit68439-code/nexus-ai/discussions/7126) (giảm nhiệm vụ dài), [#5718](https://github.com/kumarsumit68439-code/nexus-ai/discussions/5718) (tại sao mối quan hệ mặc định tắt). Theo dõi: [#7287](https://github.com/kumarsumit68439-code/nexus-ai/issues/7287).
 
 ### 1. Mối quan hệ phiên — ghim một cuộc trò chuyện vào một tài khoản
 

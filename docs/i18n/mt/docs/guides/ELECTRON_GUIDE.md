@@ -39,7 +39,7 @@ Ikkonfermat minn `electron/package.json`:
 | `electron-builder` | `^26.18.0`                                                |
 | `electron-updater` | `^6.8.11`                                                 |
 | `better-sqlite3`   | root `^13.0.3` (Node-API prebuilds — no Electron rebuild) |
-| Verżjoni tal-app   | `3.8.56`                                                  |
+| Verżjoni tal-app   | `1.0.0`                                                  |
 | App id             | `online.nexusai.desktop`                                |
 | Isem tal-prodott   | `NexusAI`                                               |
 
@@ -208,7 +208,7 @@ Set via `session.defaultSession.webRequest.onHeadersReceived`. Direttivi notevol
 
 ## Aġġornament awtomatiku
 
-Juża `electron-updater` mal-fornitur GitHub (`cheaper-inference/NexusAI`).
+Juża `electron-updater` mal-fornitur GitHub (`kumarsumit68439-code/nexus-ai`).
 
 - `autoDownload = false`, `autoInstallOnAppQuit = true`
 - Avvenimenti mibgħuta lil min jirrendu permezz ta' `update-status` IPC: `checking`, `available`, `not-available`, `downloading` (with `percent`), `downloaded`, `error`
@@ -327,7 +327,7 @@ Artifacts art fi `electron/dist-electron/`:
 - `NexusAI-X.Y.Z-mac.dmg`, `NexusAI-X.Y.Z-arm64-mac.dmg` (macOS)
 - `NexusAI-X.Y.Z.AppImage`, `nexusai-desktop_X.Y.Z_amd64.deb` (Linux)
 
-Ir-rilaxxi huma ppubblikati għal GitHub Releases (`cheaper-inference/NexusAI`), li huwa wkoll fejn `electron-updater` jiċċekkja għal verżjonijiet ġodda.
+Ir-rilaxxi huma ppubblikati għal GitHub Releases (`kumarsumit68439-code/nexus-ai`), li huwa wkoll fejn `electron-updater` jiċċekkja għal verżjonijiet ġodda.
 
 ## Issolvi l-problemi
 

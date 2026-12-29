@@ -21,15 +21,15 @@ npm install -g nexusai
 ### Opțiunea B: Docker
 
 ```bash
-docker run -d --name nexusai -p 20128:20128 cheaperinference/nexusai:latest
+docker run -d --name nexusai -p 20128:20128 kumarsumit68439-code/nexusai:latest
 ```
 
-`:latest` este cel mai înalt** publicat** SemVer stabil . Da** nu** urmăriți git `main`. Pin `cheaperinference/nexusai:X.Y.Z` pentru GitOps. Vedeți [Etichete de imagine/Canale de lansare](../guides/DOCKER_GUIDE.md#release-channels).
+`:latest` este cel mai înalt** publicat** SemVer stabil . Da** nu** urmăriți git `main`. Pin `kumarsumit68439-code/nexusai:X.Y.Z` pentru GitOps. Vedeți [Etichete de imagine/Canale de lansare](../guides/DOCKER_GUIDE.md#release-channels).
 
 ### Opțiunea C: Din sursă
 
 ```bash
-git clone https://github.com/cheaper-inference/NexusAI.git
+git clone https://github.com/kumarsumit68439-code/nexus-ai.git
 cd NexusAI
 npm install
 npm run dev
@@ -164,4 +164,4 @@ NexusAI omite automat furnizorii care nu funcționează și îl încearcă pe ur
 
 - **[Depanare](../guides/TROUBLESHOOTING.md)** — Probleme comune și remedieri
 - **[Discord](https://discord.gg/U47eFqAXCn)** — Asistență comunitară
-- **[GitHub Probleme](https://github.com/cheaper-inference/NexusAI/issues)** — Raportați erori
+- **[GitHub Probleme](https://github.com/kumarsumit68439-code/nexus-ai/issues)** — Raportați erori

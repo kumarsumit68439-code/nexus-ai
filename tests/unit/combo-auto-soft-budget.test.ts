@@ -30,7 +30,7 @@ test.before(async () => {
   await updatePricing({
     openai: { "gpt-4o-mini": { input: 2, output: 2 } },
     claude: { "claude-sonnet-4-6": { input: 1_000, output: 1_000 } },
-    cheaperinference: { "deepseek-v4-flash": { input: 1_000, output: 1_000 } },
+    kumarsumit68439-code: { "deepseek-v4-flash": { input: 1_000, output: 1_000 } },
   });
 });
 
@@ -194,7 +194,7 @@ test("chat completions applies the request cap to fallback dispatches", async (t
     testStatus: "active",
   });
   await createProviderConnection({
-    provider: "cheaperinference",
+    provider: "kumarsumit68439-code",
     authType: "apikey",
     name: "Second fixture connection",
     apiKey: "fixture-only",
@@ -205,14 +205,14 @@ test("chat completions applies the request cap to fallback dispatches", async (t
   await createCombo({
     name,
     strategy: "auto",
-    models: ["cheaperinference/deepseek-v4-flash", cheap],
+    models: ["kumarsumit68439-code/deepseek-v4-flash", cheap],
     config: { maxRetries: 0, auto: { explorationRate: 0 } },
   });
 
   const attempts: string[] = [];
   t.mock.method(globalThis, "fetch", async (input: RequestInfo | URL, init?: RequestInit) => {
     const { model } = JSON.parse(String(init?.body));
-    const host = model === "gpt-4o-mini" ? "api.openai.com" : "api.cheaperinference.com";
+    const host = model === "gpt-4o-mini" ? "api.openai.com" : "api.kumarsumit68439-code.com";
     assert.equal(String(input), `https://${host}/v1/chat/completions`);
     attempts.push(model);
     if (model === "gpt-4o-mini") {

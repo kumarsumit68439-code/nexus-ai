@@ -97,7 +97,7 @@ Combo (ลำดับความสำคัญ / วนรอบ) และ f
 
 ## 4. `/v1/responses` ยาวหนึ่งกระบวนการ (เฮดรูมที่ดีต่อสุขภาพ)
 
-[#10437](https://github.com/cheaper-inference/NexusAI/pull/10437) เพิ่ม `tryAcquireHealthyHeadroom` ดังนั้นคำขอที่มีโครงสร้างหนักครั้งที่สองจะได้รับการยอมรับเมื่อฮีปอยู่ต่ำกว่า `NEXUSAI_CHAT_ADMISSION_HEAP_SHED_RATIO` เส้นทาง BYTE ที่ใช้โดย `admitChatRequest` (ร่างกาย ≥ `NEXUSAI_CHAT_LARGE_BODY_BYTES` ค่าเริ่มต้น 256 KiB รวมถึง `POST /v1/responses`) ใช้** เดียวกัน** หนี.
+[#10437](https://github.com/kumarsumit68439-code/nexus-ai/pull/10437) เพิ่ม `tryAcquireHealthyHeadroom` ดังนั้นคำขอที่มีโครงสร้างหนักครั้งที่สองจะได้รับการยอมรับเมื่อฮีปอยู่ต่ำกว่า `NEXUSAI_CHAT_ADMISSION_HEAP_SHED_RATIO` เส้นทาง BYTE ที่ใช้โดย `admitChatRequest` (ร่างกาย ≥ `NEXUSAI_CHAT_LARGE_BODY_BYTES` ค่าเริ่มต้น 256 KiB รวมถึง `POST /v1/responses`) ใช้** เดียวกัน** หนี.
 
 นี่คือที่รองรับ** หนึ่งกระบวนการ** สูตรสำหรับ SSE `/v1/responses` แบบยาวพร้อมกันมากกว่าสองตัว : เพิ่ม + หลัก healthy-headroom เท่าที่ฮีปและงบประมาณไบต์บนเที่ยวบินทั่วทั้งกระบวนการ (`NEXUSAI_CHAT_MAX_INFLIGHT_BYTES` / #10110) อนุญาตเท่านั้น ไคลเอนต์ SSE ที่ยาวหลายสิบราย (40–50) คือคำถามเกี่ยวกับงบประมาณหน่วยความจำ ไม่ใช่ขีดจำกัดผลิตภัณฑ์ "สูงสุด 2" ที่ยาก ฮีปที่ถูกกดดันยังคงหายไปพร้อมกับ `503` ที่ลองใหม่ได้ ดังนั้น #7849 จะไม่ส่งคืน
 

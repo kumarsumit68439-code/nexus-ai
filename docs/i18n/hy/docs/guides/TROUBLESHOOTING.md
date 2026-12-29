@@ -226,7 +226,7 @@ Avast-ը և AVG գործարկում են էվրիստիկա, որը դրոշա�
      [System.IO.File]::ReadAllBytes("$PWD\NexusAI.Setup.<version>.exe"))
    [Convert]::ToBase64String($b)
    ```
-   Արդյունքը պետք է համապատասխանի `latest.yml` → `sha512`: Եթե դա այդպես չէ, ջնջեք ֆայլը և նորից ներբեռնեք միայն [GitHub թողարկումների էջից](https://github.com/cheaper-inference/NexusAI/releases) :
+   Արդյունքը պետք է համապատասխանի `latest.yml` → `sha512`: Եթե դա այդպես չէ, ջնջեք ֆայլը և նորից ներբեռնեք միայն [GitHub թողարկումների էջից](https://github.com/kumarsumit68439-code/nexus-ai/releases) :
 2. **Վերականգնել + բացառել** — վերականգնում է վերադարձված տարրերը կարանտինից և ավելացնում է բացառում `%LOCALAPPDATA%\Programs\NexusAI` համար (Kaspersky → Settings → Threats and Exclusions), ապա նորից տեղադրիր:
 3. **Հաղորդեք կեղծ դրականի մասին** — <https://opentip.kaspersky.com/>. Օգտագործողի կողմից ներկայացված FP հաշվետվություններն իսկապես արագացնում են թույլտվությունների ցուցակը:
 
@@ -410,7 +410,7 @@ v3.8.0-ից _առաջ_ ներմուծված կապերը չունեն յուրա
 2. **Մշտական ուղղում․** Հստակորեն կապակցեք IPv4-ին՝ ձեր `docker run` հրամանում օգտագործելով `-p 127.0.0.1:20128:20128`․
    ```bash
    docker run -d --name nexusai --restart unless-stopped --stop-timeout 40 \
-     -p 127.0.0.1:20128:20128 -v nexusai-data:/app/data cheaperinference/nexusai:latest
+     -p 127.0.0.1:20128:20128 -v nexusai-data:/app/data kumarsumit68439-code/nexusai:latest
    ```
    Սա պարտադրում է IPv4 կապակցում և նաև կանխում է պրոքսիի հասանելիությունը հոսթի բոլոր ինտերֆեյսներում։
 
@@ -813,7 +813,7 @@ nexusai serve --ready-timeout 180000
 
 ## Դեռ խրված?
 
-- **GitHub հարցեր** ՝ [github.com/cheaper-inference/NexusAI/issues](https://github.com/cheaper-inference/NexusAI/issues)
+- **GitHub հարցեր** ՝ [github.com/kumarsumit68439-code/nexus-ai/issues](https://github.com/kumarsumit68439-code/nexus-ai/issues)
 - **Ճարտարապետություն** Ներքին մանրամասների համար տե՛ս [`docs/architecture/ARCHITECTURE.md`](../architecture/ARCHITECTURE.md)
 - **API Հղում** Տես [`docs/reference/API_REFERENCE.md`](../reference/API_REFERENCE.md) բոլոր վերջնակետերի համար
 - **Առողջության վահանակ** : Ստուգեք** Վահանակ → Health** իրական ժամանակի համակարգի կարգավիճակի համար

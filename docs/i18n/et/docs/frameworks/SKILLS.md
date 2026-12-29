@@ -133,7 +133,7 @@ Mittevoogedastuspäringu puhul sõltub see, mis juhtub pärast seda, kui mudel k
 - **Lipp väljas (vaikimisi).** NexusAI käivitab oskuse ja lisab tulemuse vastusele, nagu on kirjeldatud [jaotises Tööriista kõne pealtkuulamine](#tool-call-interception), kuid see ei kutsu mudelit uuesti, seega ei näe mudel kunagi tulemust. Vestluse lõpetamisel lõpeb vastus ikkagi mudeli tööriistakutsega (`finish_reason: "tool_calls"`) ja edastab väljundi `tool_results`. Jätkamiseks peab klient tulemuse ise tagasi saatma.
 - **Lipp peal.** Vestluse lõpetamise (`/v1/chat/completions`) ja Anthropic sõnumite (`/v1/messages`) puhul saadab NexusAI oskuste tulemused mudelile tagasi ja tagastab mudeli järgmise vastuse (`src/lib/skills/serverOwnedToolLoop.ts`). See teeb kuni 3 järelkõnet (`MAX_FOLLOW_UPS`) 120-sekundilise eelarve (`LOOP_BUDGET_MS`) piires. Silmus peatub varakult ja vastus kannab seni kogutud oskuste tulemusi, kui mudel kutsub välja ka kliendi deklareeritud tööriista, kui tööriista väljund jõuab oma suuruse piirini või kui järelmeetmete arv või ajaeelarve saab otsa.
 
-Silmus töötab ainult nende kahe APIs jaoks. See ei tööta kunagi voogesituse taotluste ega vastuste API (`/v1/responses`) jaoks, olenemata sellest, mida lipp ütleb (`open-sse/handlers/chatCore/serverOwnedToolLoopGate.ts`). Selle voogesituse päringutel käitamist jälgitakse [#22478](https://github.com/cheaper-inference/NexusAI/issues/22478).
+Silmus töötab ainult nende kahe APIs jaoks. See ei tööta kunagi voogesituse taotluste ega vastuste API (`/v1/responses`) jaoks, olenemata sellest, mida lipp ütleb (`open-sse/handlers/chatCore/serverOwnedToolLoopGate.ts`). Selle voogesituse päringutel käitamist jälgitakse [#22478](https://github.com/kumarsumit68439-code/nexus-ai/issues/22478).
 
 ---
 

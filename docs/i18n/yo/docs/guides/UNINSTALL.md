@@ -71,7 +71,7 @@ koodu Claude yẹ ki o dahun ni lilo iṣeto ti a mu pada. Ti o ba tun tọka si
 
 > [Yi atunto alabara pada](#revert-client-configuration) ni akọkọ, lakoko ti NexusAI ṣi nṣiṣẹ.
 
-Fifi sori ẹrọ npm agbaye ni aṣẹ `nexusai uninstall` (v3.8.56 +). O npa ilana `nexusai` PM2 rẹ, ti ọkan ba wa, o si yọ package npm agbaye kuro. Lati ibi isanwo orisun kan, yiyọ kuro kanna nṣiṣẹ bi `npm run uninstall` ati `npm run uninstall:full`. `npm run uninstall` fo package agbaye, nitorinaa yọ ọkan kuro pẹlu `npm uninstall -g nexusai`.
+Fifi sori ẹrọ npm agbaye ni aṣẹ `nexusai uninstall` (v1.0.0 +). O npa ilana `nexusai` PM2 rẹ, ti ọkan ba wa, o si yọ package npm agbaye kuro. Lati ibi isanwo orisun kan, yiyọ kuro kanna nṣiṣẹ bi `npm run uninstall` ati `npm run uninstall:full`. `npm run uninstall` fo package agbaye, nitorinaa yọ ọkan kuro pẹlu `npm uninstall -g nexusai`.
 
 ### Jeki rẹ Data
 
@@ -139,9 +139,9 @@ docker rm nexusai
 docker volume rm nexusai-data
 
 # (Optional) Remove the image
-docker rmi cheaperinference/nexusai:latest
+docker rmi kumarsumit68439-code/nexusai:latest
 # Older installs pulled the legacy name:
-docker rmi diegosouzapw/nexusai:latest
+docker rmi kumarsumit68439-code/nexusai:latest
 ```
 
 ### Docker Kọ

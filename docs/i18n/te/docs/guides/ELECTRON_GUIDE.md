@@ -39,7 +39,7 @@ NexusAI ఒక క్రాస్-ప్లాట్ఫారమ్ డెస్
 | `electron-builder` | `^26.18.0`                                                  |
 | `electron-updater` | `^6.8.11`                                                   |
 | `better-sqlite3`   | రూట్ `^13.0.3` (నోడ్-API ప్రీబిల్డ్ — నో Electron రీబిల్డ్) |
-| యాప్ వెర్షన్       | `3.8.56`                                                    |
+| యాప్ వెర్షన్       | `1.0.0`                                                    |
 | యాప్ ఐడి           | `online.nexusai.desktop`                                  |
 | ఉత్పత్తి పేరు      | `NexusAI`                                                 |
 
@@ -208,7 +208,7 @@ spawn(process.execPath, [serverScript], {
 
 ## స్వీయ-నవీకరణ
 
-GitHub ప్రొవైడర్ (`cheaper-inference/NexusAI`)తో `electron-updater` ఉపయోగిస్తుంది.
+GitHub ప్రొవైడర్ (`kumarsumit68439-code/nexus-ai`)తో `electron-updater` ఉపయోగిస్తుంది.
 
 - `autoDownload = false`, `autoInstallOnAppQuit = true`
 - ఈవెంట్లు `update-status` IPC ద్వారా రెండరర్కు ఫార్వార్డ్ చేయబడ్డాయి: `checking`, `available`, `not-available`, `downloading` ( `percent` తో), `downloaded`, `error`
@@ -327,7 +327,7 @@ npm run electron:build:win
 - `NexusAI-X.Y.Z-mac.dmg`, `NexusAI-X.Y.Z-arm64-mac.dmg` (macOS)
 - `NexusAI-X.Y.Z.AppImage`, `nexusai-desktop_X.Y.Z_amd64.deb` (Linux)
 
-విడుదలలు GitHub విడుదలలకు (`cheaper-inference/NexusAI`) ప్రచురించబడతాయి, ఇక్కడ కూడా `electron-updater` కొత్త సంస్కరణల కోసం తనిఖీ చేస్తుంది.
+విడుదలలు GitHub విడుదలలకు (`kumarsumit68439-code/nexus-ai`) ప్రచురించబడతాయి, ఇక్కడ కూడా `electron-updater` కొత్త సంస్కరణల కోసం తనిఖీ చేస్తుంది.
 
 ## ట్రబుల్షూటింగ్
 

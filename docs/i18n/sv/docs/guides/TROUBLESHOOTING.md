@@ -226,7 +226,7 @@ Filerna som den flaggar är lagerdelar av deklarerade, öppen källkodsberoenden
      [System.IO.File]::ReadAllBytes("$PWD\NexusAI.Setup.<version>.exe"))
    [Convert]::ToBase64String($b)
    ```
-   Utdata måste matcha `latest.yml` → `sha512`. Om den inte gör det, radera filen och ladda ner den igen från [sidan GitHub -utgåvor](https://github.com/cheaper-inference/NexusAI/releases).
+   Utdata måste matcha `latest.yml` → `sha512`. Om den inte gör det, radera filen och ladda ner den igen från [sidan GitHub -utgåvor](https://github.com/kumarsumit68439-code/nexus-ai/releases).
 2. **Återställ + exclude** — återställ de återställda objekten från karantänen och lägg till en uteslutning för `%LOCALAPPDATA%\Programs\NexusAI` (Kaspersky → Settings → Threats and Exclusions), installera sedan om.
 3. **Rapportera det falska positiva** — <https://opentip.kaspersky.com/>. Användarinlämnade FP -rapporter påskyndar verkligen godkännandet.
 
@@ -410,7 +410,7 @@ finns i [`docs/guides/KIRO_SETUP.md`](./KIRO_SETUP.md).
 2. **Permanent åtgärd:** Bind uttryckligen till IPv4 genom att använda `-p 127.0.0.1:20128:20128` i ditt `docker run`-kommando:
    ```bash
    docker run -d --name nexusai --restart unless-stopped --stop-timeout 40 \
-     -p 127.0.0.1:20128:20128 -v nexusai-data:/app/data cheaperinference/nexusai:latest
+     -p 127.0.0.1:20128:20128 -v nexusai-data:/app/data kumarsumit68439-code/nexusai:latest
    ```
    Detta tvingar fram IPv4-bindning och förhindrar dessutom att proxyn exponeras på värdens alla nätverksgränssnitt.
 
@@ -816,7 +816,7 @@ Fler symtom:
 
 ## Fortfarande fast?
 
-- **GitHub frågor** : [github.com/cheaper-inference/NexusAI/issues](https://github.com/cheaper-inference/NexusAI/issues)
+- **GitHub frågor** : [github.com/kumarsumit68439-code/nexus-ai/issues](https://github.com/kumarsumit68439-code/nexus-ai/issues)
 - **Arkitektur** : Se [`docs/architecture/ARCHITECTURE.md`](../architecture/ARCHITECTURE.md) för interna detaljer
 - **API referens** : Se [`docs/reference/API_REFERENCE.md`](../reference/API_REFERENCE.md) för alla slutpunkter
 - **Hälsa instrumentpanel** : Kontrollera** Dashboard → Health** för systemstatus i realtid

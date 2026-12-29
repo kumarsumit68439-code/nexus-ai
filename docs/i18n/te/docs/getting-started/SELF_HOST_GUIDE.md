@@ -10,7 +10,7 @@
 
 ```bash
 mkdir nexusai && cd nexusai
-BASE=https://raw.githubusercontent.com/cheaper-inference/NexusAI/v3.8.56
+BASE=https://raw.githubusercontent.com/kumarsumit68439-code/nexus-ai/v1.0.0
 curl -fsSLO "$BASE/docker-compose.selfhost.yml"
 curl -fsSLO "$BASE/.env.selfhost.example"
 cp .env.selfhost.example .env      # then edit the 2 lines marked "EDIT ME"
@@ -51,7 +51,7 @@ NexusAI ప్రొఫైల్లతో కూడిన అధునాతన 
 
 ```bash
 mkdir nexusai && cd nexusai
-BASE=https://raw.githubusercontent.com/cheaper-inference/NexusAI/v3.8.56
+BASE=https://raw.githubusercontent.com/kumarsumit68439-code/nexus-ai/v1.0.0
 curl -fsSLO "$BASE/docker-compose.selfhost.yml"
 curl -fsSLO "$BASE/.env.selfhost.example"
 cp .env.selfhost.example .env
@@ -84,7 +84,7 @@ docker logs nexusai | grep BOOTSTRAP
 docker compose -f docker-compose.selfhost.yml up -d
 ```
 
-`cheaperinference/nexusai:latest` (మల్టీ-ఆర్చ్ AMD64 + ARM64, ~ 530 MB కంప్రెస్డ్) మరియు `redis:8.8.5-alpine` లాగుతుంది, రెండింటినీ ప్రారంభిస్తుంది మరియు యాప్ బూట్ అయ్యే ముందు Redis ఆరోగ్యంగా ఉండటానికి వేచి ఉంటుంది.
+`kumarsumit68439-code/nexusai:latest` (మల్టీ-ఆర్చ్ AMD64 + ARM64, ~ 530 MB కంప్రెస్డ్) మరియు `redis:8.8.5-alpine` లాగుతుంది, రెండింటినీ ప్రారంభిస్తుంది మరియు యాప్ బూట్ అయ్యే ముందు Redis ఆరోగ్యంగా ఉండటానికి వేచి ఉంటుంది.
 
 ### దశ 3 — ధృవీకరించండి (30 సె)
 
@@ -134,7 +134,7 @@ http://127.0.0.1:20128/v1
 
 ## కంటైనర్ పరిమాణం
 
-చిత్రం పిన్స్ `NEXUSAI_MEMORY_MB=1024`. డాష్బోర్డ్ మరియు లైట్ చాట్ కోసం ఇది సరిపోతుంది.** కోడింగ్ ఏజెంట్లు** ( Claude కోడ్ నుండి`POST /v1/responses`, Codex, Grok, …) కుదింపు సమయంలో బహుళ పెద్ద కాంటెక్స్ట్ గ్రాఫ్లను కలిగి ఉంటుంది మరియు V8ని ~ 12 GiB పాత-స్పేస్లో రెండు అతివ్యాప్తి చెందుతున్న పొడవైన సందర్భాల ( [#7849](https://github.com/cheaper-inference/NexusAI/issues/7849) ) కింద నిలిపివేయవచ్చు.
+చిత్రం పిన్స్ `NEXUSAI_MEMORY_MB=1024`. డాష్బోర్డ్ మరియు లైట్ చాట్ కోసం ఇది సరిపోతుంది.** కోడింగ్ ఏజెంట్లు** ( Claude కోడ్ నుండి`POST /v1/responses`, Codex, Grok, …) కుదింపు సమయంలో బహుళ పెద్ద కాంటెక్స్ట్ గ్రాఫ్లను కలిగి ఉంటుంది మరియు V8ని ~ 12 GiB పాత-స్పేస్లో రెండు అతివ్యాప్తి చెందుతున్న పొడవైన సందర్భాల ( [#7849](https://github.com/kumarsumit68439-code/nexus-ai/issues/7849) ) కింద నిలిపివేయవచ్చు.
 
 `.env.selfhost.example` డిఫాల్ట్గా `NEXUSAI_MEMORY_MB=2048` — కి ఒక సింగిల్ యూజర్ రన్నింగ్ కోడింగ్ ఏజెంట్లకు సురక్షితమైన అంతస్తు. మీరు సమాంతరంగా (ఫ్యూజన్ కాంబోలు) అనేక మోడల్లను ఇష్టపడితే లేదా `FATAL ERROR: Reached heap limit` నొక్కితే దాన్ని పెంచండి:
 
@@ -160,7 +160,7 @@ nexusai
 మూలం నుండి (అభివృద్ధి మాత్రమే — విస్తరణ మార్గం కాదు):
 
 ```bash
-git clone https://github.com/cheaper-inference/NexusAI.git
+git clone https://github.com/kumarsumit68439-code/nexus-ai.git
 cd NexusAI
 npm install
 npm run build && npm start

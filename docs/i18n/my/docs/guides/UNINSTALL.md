@@ -71,7 +71,7 @@ Claude ကုဒ်သည် ပြန်လည်ရယူထားသော �
 
 > NexusAI လုပ်ဆောင်နေချိန်တွင် [ကလိုင်းယင့်ဖွဲ့စည်းမှုပုံစံကို ဦးစွာပြန်ပြောင်းပါ](#revert-client-configuration) ။
 
-ကမ္ဘာလုံးဆိုင်ရာ npm ထည့်သွင်းမှုတွင် `nexusai uninstall` အမိန့် (v3.8.56 +) ပါရှိသည်။ တစ်ခုရှိလျှင် `nexusai` PM2 လုပ်ငန်းစဉ်ကို ဖျက်ပြီး global npm package ကို ဖယ်ရှားသည်။ အရင်းအမြစ်ငွေရှင်းခြင်းမှ၊ တူညီသော uninstaller သည် `npm run uninstall` နှင့် `npm run uninstall:full` ကဲ့သို့အလုပ်လုပ်သည်။ `npm run uninstall` ကမ္ဘာလုံးဆိုင်ရာ ပက်ကေ့ဂျ်ကို ကျော်သွားသည်၊ ထို့ကြောင့် `npm uninstall -g nexusai` ဖြင့် တစ်ခုကို ဖယ်ရှားပါ။
+ကမ္ဘာလုံးဆိုင်ရာ npm ထည့်သွင်းမှုတွင် `nexusai uninstall` အမိန့် (v1.0.0 +) ပါရှိသည်။ တစ်ခုရှိလျှင် `nexusai` PM2 လုပ်ငန်းစဉ်ကို ဖျက်ပြီး global npm package ကို ဖယ်ရှားသည်။ အရင်းအမြစ်ငွေရှင်းခြင်းမှ၊ တူညီသော uninstaller သည် `npm run uninstall` နှင့် `npm run uninstall:full` ကဲ့သို့အလုပ်လုပ်သည်။ `npm run uninstall` ကမ္ဘာလုံးဆိုင်ရာ ပက်ကေ့ဂျ်ကို ကျော်သွားသည်၊ ထို့ကြောင့် `npm uninstall -g nexusai` ဖြင့် တစ်ခုကို ဖယ်ရှားပါ။
 
 ### သင်၏ဒေတာကိုသိမ်းဆည်းပါ။
 
@@ -139,9 +139,9 @@ docker rm nexusai
 docker volume rm nexusai-data
 
 # (Optional) Remove the image
-docker rmi cheaperinference/nexusai:latest
+docker rmi kumarsumit68439-code/nexusai:latest
 # Older installs pulled the legacy name:
-docker rmi diegosouzapw/nexusai:latest
+docker rmi kumarsumit68439-code/nexusai:latest
 ```
 
 ### Docker ရေးဖွဲ့ပါ။

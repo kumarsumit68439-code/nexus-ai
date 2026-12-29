@@ -4,7 +4,7 @@
 
 ---
 
-Wannan daftarin aiki ya rubuta hukuncin aiwatarwa game da [batun #7854](https://github.com/cheaper-inference/NexusAI/issues/7854). Ana wakilta samfuran jama'a azaman iyalai huɗu masu bayarwa. Yankin bayanan haɗin kai ne, ba samfuri daban ba.
+Wannan daftarin aiki ya rubuta hukuncin aiwatarwa game da [batun #7854](https://github.com/kumarsumit68439-code/nexus-ai/issues/7854). Ana wakilta samfuran jama'a azaman iyalai huɗu masu bayarwa. Yankin bayanan haɗin kai ne, ba samfuri daban ba.
 
 ## Shawara
 

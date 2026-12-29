@@ -36,7 +36,7 @@ npm run test:e2e           # មិនចាំបាច់ ប៉ុន្ត�
 
 `npm-publish.yml` បោះពុម្ពផ្សាយតាមរយៈ** npm ការបោះពុម្ពដែលជឿទុកចិត្ត (OIDC)** តាមលំនាំដើម៖ ការងារ `stage-npm` (github-hosted) ផ្លាស់ប្តូរលេខសម្គាល់របស់ GitHub សម្រាប់ព័ត៌មានសម្ងាត់ npm រយៈពេលខ្លីសម្រាប់ការដំណើរការ — មិនមានសញ្ញាសម្ងាត់ npm ដែលមានអាយុយូរនៅក្នុងឃ្លាំងសម្ងាត់ គ្មានប្រអប់បញ្ចូល 2FA ភស្តុតាងដែលភ្ជាប់មកជាមួយ។ នោះគឺជាការរំលងទណ្ឌកម្ម npm ឥឡូវនេះដែលសញ្ញាសម្ងាត់ដែលរំលង 2FA ត្រូវបានចូលនិវត្តន៍។ វាស្តារលំហូរដោយស្វ័យប្រវត្តិយ៉ាងពេញលេញដែលគម្រោងមានរហូតដល់ v3.8.48 ខណៈពេលដែលរក្សាការធានា WS1.3 (និមិត្តសញ្ញាលេចធ្លាយមិនអាចបោះពុម្ព — តែម្នាក់ឯងមិនមានសញ្ញាសម្ងាត់ទេ) ។
 
-**ការរៀបចំតែមួយដង (ម្ចាស់)៖** npmjs.com → កញ្ចប់ `nexusai` → ការកំណត់ → _Trusted Publisher_ → GitHub: ម្ចាស់ `diegosouzapw`, repo `NexusAI`, workflow `npm-publish.yml` (បរិស្ថាន៖ គ្មាន)។ រហូតទាល់តែមាន ជំហានស្វ័យប្រវត្តិនឹងបរាជ័យជាមួយ `ENEEDAUTH`: បញ្ជូនម្តងទៀតជាមួយ `publish_mode=staged` (ខាងក្រោម) ឬ `direct`។
+**ការរៀបចំតែមួយដង (ម្ចាស់)៖** npmjs.com → កញ្ចប់ `nexusai` → ការកំណត់ → _Trusted Publisher_ → GitHub: ម្ចាស់ `kumarsumit68439-code`, repo `NexusAI`, workflow `npm-publish.yml` (បរិស្ថាន៖ គ្មាន)។ រហូតទាល់តែមាន ជំហានស្វ័យប្រវត្តិនឹងបរាជ័យជាមួយ `ENEEDAUTH`: បញ្ជូនម្តងទៀតជាមួយ `publish_mode=staged` (ខាងក្រោម) ឬ `direct`។
 
 បញ្ជូន `npm-publish.yml` លើបេក្ខជន ref ជាមួយ `dry_run=true` ដើម្បីធ្វើសុពលភាព tarball របស់វា និងដំឡើងម៉ាទ្រីសដោយមិនចាំបាច់បោះពុម្ព។ សេចក្តីសង្ខេបការរត់កត់ត្រា SHA-256។
 
@@ -59,9 +59,9 @@ npm run test:e2e           # មិនចាំបាច់ ប៉ុន្ត�
 
 **Docker Hub `latest` (តម្រូវឱ្យមាននៅលើរាល់ការបោះពុម្ពផ្សាយ SemVer មានស្ថិរភាព):** លំហូរការងារ `docker-publish` ត្រូវតែដាក់ស្លាក** ទាំងពីរ** `X.Y.Z` ហើយនៅពេលដែល `should-promote-latest.sh` យល់ព្រម នេះគឺជា SemVer ដែលមានស្ថេរភាពខ្ពស់បំផុត , `:latest` ជាមួយ** ការសង្ខេបដូចគ្នា។** . បន្ទាប់ពីការងារ៖ Hub `latest` digest ស្មើនឹង SemVer digest ថ្មី ហើយ `last_updated` បានផ្លាស់ប្តូរ។ កុំទុក `:latest` នៅលើ build ចាស់ ខណៈពេលដែលការចេញផ្សាយកំណត់ចំណាំនិយាយអំពីការជួសជុលដែលមាននៅលើ git ប៉ុណ្ណោះ។ សរសេរការចាប់ផ្ដើមរហ័សប្រើ `:latest`; GitOps គួរតែបន្តខ្ទាស់ `X.Y.Z`។ មើល [បណ្តាញចេញផ្សាយ Docker](../guides/DOCKER_GUIDE.md#release-channels) និង #10317។
 
-**ឃ្លាំងអង្គការ Docker Hub (`cheaperinference/nexusai`):** Docker Hub មិនអាចផ្លាស់ទីឃ្លាំងរវាង namespaces បានទេ ដូច្នេះ `diegosouzapw/nexusai` រក្សាប្រវត្តិទាញរបស់វា និងរាល់ការចេញផ្សាយ ហើយការងារ `mirror-org-dockerhub` របស់ `docker-publish` ចម្លងរាល់កំណែដែលបានចេញផ្សាយ (និង `:latest` នៅពេលដំឡើង) ពី `ghcr.io/cheaper-inference/nexusai` ទៅកាន់ឃ្លាំងអង្គការ។ វាត្រូវការអាថ៌កំបាំង `DOCKERHUB_ORG_USERNAME` / `DOCKERHUB_ORG_TOKEN` ; បើគ្មានពួកគេទេ ការងារនៅតែមានពណ៌បៃតងជាមួយនឹងការព្រមាន "Docker Hub org mirror រំលង" ហើយបញ្ជីឈ្មោះផ្សេងទៀតបោះពុម្ពជាធម្មតា។ ដើម្បីបោះពុម្ពកំណែដែលបានចេញផ្សាយនៅទីនោះនៅពេលក្រោយ សូមដំណើរការ** សកម្មភាព → កញ្ចក់ Docker រូបភាពទៅ Docker Hub org → ដំណើរការលំហូរការងារ** ជាមួយ `version=X.Y.Z` (និង `promote_latest` សម្រាប់កំណែដែលមានស្ថេរភាពខ្ពស់បំផុត): វាចម្លងរូបភាពដែលមានស្រាប់ មិនចាំបាច់បង្កើតឡើងវិញទេ។ ទិដ្ឋភាពទូទៅ Docker Hub របស់ឃ្លាំងត្រូវបានកំណត់ដោយដៃ៖ API ដែលកែសម្រួលវាបដិសេធ Organization Access Tokens។ បិទភ្ជាប់មាតិការបស់ `deploy/dockerhub/README.md` ដែលជាឯកសារដូចគ្នាដែលលំហូរការងារបោះផ្សាយផ្ញើទៅ `diegosouzapw/nexusai`។
+**ឃ្លាំងអង្គការ Docker Hub (`kumarsumit68439-code/nexusai`):** Docker Hub មិនអាចផ្លាស់ទីឃ្លាំងរវាង namespaces បានទេ ដូច្នេះ `kumarsumit68439-code/nexusai` រក្សាប្រវត្តិទាញរបស់វា និងរាល់ការចេញផ្សាយ ហើយការងារ `mirror-org-dockerhub` របស់ `docker-publish` ចម្លងរាល់កំណែដែលបានចេញផ្សាយ (និង `:latest` នៅពេលដំឡើង) ពី `ghcr.io/cheaper-inference/nexusai` ទៅកាន់ឃ្លាំងអង្គការ។ វាត្រូវការអាថ៌កំបាំង `DOCKERHUB_ORG_USERNAME` / `DOCKERHUB_ORG_TOKEN` ; បើគ្មានពួកគេទេ ការងារនៅតែមានពណ៌បៃតងជាមួយនឹងការព្រមាន "Docker Hub org mirror រំលង" ហើយបញ្ជីឈ្មោះផ្សេងទៀតបោះពុម្ពជាធម្មតា។ ដើម្បីបោះពុម្ពកំណែដែលបានចេញផ្សាយនៅទីនោះនៅពេលក្រោយ សូមដំណើរការ** សកម្មភាព → កញ្ចក់ Docker រូបភាពទៅ Docker Hub org → ដំណើរការលំហូរការងារ** ជាមួយ `version=X.Y.Z` (និង `promote_latest` សម្រាប់កំណែដែលមានស្ថេរភាពខ្ពស់បំផុត): វាចម្លងរូបភាពដែលមានស្រាប់ មិនចាំបាច់បង្កើតឡើងវិញទេ។ ទិដ្ឋភាពទូទៅ Docker Hub របស់ឃ្លាំងត្រូវបានកំណត់ដោយដៃ៖ API ដែលកែសម្រួលវាបដិសេធ Organization Access Tokens។ បិទភ្ជាប់មាតិការបស់ `deploy/dockerhub/README.md` ដែលជាឯកសារដូចគ្នាដែលលំហូរការងារបោះផ្សាយផ្ញើទៅ `kumarsumit68439-code/nexusai`។
 
-ដំណើរការការងារដូចគ្នានេះក៏ចម្លងរាល់ការចេញផ្សាយទៅកាន់កញ្ចប់ GHCR កេរ្តិ៍ដំណែល `ghcr.io/diegosouzapw/nexusai` រហូតដល់ឆ្នាំ 2027-06-30 ដូច្នេះការដំឡើងនៅតែភ្ជាប់ទៅវាបន្តធ្វើបច្ចុប្បន្នភាព។ លិបិក្រមរបស់វាមានការពិពណ៌នា "ផ្លាស់ទីទៅ `ghcr.io/cheaper-inference/nexusai`" ។ វាត្រូវការសម្ងាត់ `GHCR_LEGACY_TOKEN` (និមិត្តសញ្ញាចូលប្រើផ្ទាល់ខ្លួនបុរាណរបស់ `diegosouzapw` ជាមួយ `write:packages`); បើគ្មានវាទេ ការងារនឹងរំលងជាមួយការព្រមាន "legacy GHCR mirror រំលង"។
+ដំណើរការការងារដូចគ្នានេះក៏ចម្លងរាល់ការចេញផ្សាយទៅកាន់កញ្ចប់ GHCR កេរ្តិ៍ដំណែល `ghcr.io/kumarsumit68439-code/nexusai` រហូតដល់ឆ្នាំ 2027-06-30 ដូច្នេះការដំឡើងនៅតែភ្ជាប់ទៅវាបន្តធ្វើបច្ចុប្បន្នភាព។ លិបិក្រមរបស់វាមានការពិពណ៌នា "ផ្លាស់ទីទៅ `ghcr.io/cheaper-inference/nexusai`" ។ វាត្រូវការសម្ងាត់ `GHCR_LEGACY_TOKEN` (និមិត្តសញ្ញាចូលប្រើផ្ទាល់ខ្លួនបុរាណរបស់ `kumarsumit68439-code` ជាមួយ `write:packages`); បើគ្មានវាទេ ការងារនឹងរំលងជាមួយការព្រមាន "legacy GHCR mirror រំលង"។
 
 ### រូបភាពបេក្ខជនសម្រាប់ការចេញផ្សាយដែលបង្កក
 
@@ -71,7 +71,7 @@ npm run test:e2e           # មិនចាំបាច់ ប៉ុន្ត�
 
 នៅពេលដែលលំហូរការងារឈានដល់សាខាលំនាំដើម [លំហូរការងាររូបភាព DigitalOcean Marketplace](../../.github/workflows/digitalocean-marketplace.yml) អាចធ្វើតាមការជោគជ័យ** បោះផ្សាយទៅ Docker Hub** រត់សម្រាប់ស្លាកដែលមានស្ថេរភាព។ `DO_MARKETPLACE_AUTO` អថេរឃ្លាំងកំណត់លំនាំដើមទៅការបញ្ជូនដោយដៃតែនៅពេលដែលមិនបានកំណត់ ឬ `off`។ ប្រើ `build` សម្រាប់រូបថត និងការធ្វើតេស្តផ្សែង HTTPS ឬ `submit` ដើម្បីផ្ញើរូបថតដែលបានសាកល្បងសម្រាប់ការពិនិត្យឡើងវិញផងដែរ។ ដំណើរការដោយស្វ័យប្រវត្តិរំលងកំណែជាមួយនឹងរូបថតដែលមានស្រាប់។
 
-បញ្ជូនដោយដៃជាមួយនឹងកំណែចេញផ្សាយដើម្បីបង្កើតឡើងវិញ។ លំនាំដើម `submit=false` បង្កើត និងការធ្វើតេស្តផ្សែង; `submit=true` ក៏ដាក់ស្នើផងដែរ។ គន្លឹះទាំងពីរទាមទារការសង្ខេបដែលត្រូវគ្នាសម្រាប់ស្លាកចេញផ្សាយ និង `cheaperinference/nexusai:latest`។ សូមមើល [ឧបករណ៍រូបភាព](../../deploy/digitalocean/README.md) សម្រាប់ការបញ្ជាក់អត្តសញ្ញាណ និងការផ្ទៀងផ្ទាត់បញ្ជី។
+បញ្ជូនដោយដៃជាមួយនឹងកំណែចេញផ្សាយដើម្បីបង្កើតឡើងវិញ។ លំនាំដើម `submit=false` បង្កើត និងការធ្វើតេស្តផ្សែង; `submit=true` ក៏ដាក់ស្នើផងដែរ។ គន្លឹះទាំងពីរទាមទារការសង្ខេបដែលត្រូវគ្នាសម្រាប់ស្លាកចេញផ្សាយ និង `kumarsumit68439-code/nexusai:latest`។ សូមមើល [ឧបករណ៍រូបភាព](../../deploy/digitalocean/README.md) សម្រាប់ការបញ្ជាក់អត្តសញ្ញាណ និងការផ្ទៀងផ្ទាត់បញ្ជី។
 
 ## ផ្លូវលឿនសម្រាប់ Hotfix (ស្លាក `hotfix`)
 
@@ -385,19 +385,19 @@ npm run release:dry-run-lts-cut -- --from <3.9.0-tip> # pin the source commit
 
 ```bash
 # 1. Dry-run on the current tip with rehearsal parameters
-npm run release:dry-run-lts-cut -- --target-version 3.8.58 --previous-tag v3.8.57 \
+npm run release:dry-run-lts-cut -- --target-version 3.8.58 --previous-tag v1.0.0 \
   --advisory freeze,base-green
 
 # 2. Execute against a FORK remote (origin, or any remote whose URL is the canonical
 #    repository, is refused; every step asks for confirmation on the terminal)
 git remote add rehearsal https://github.com/<you>/NexusAI.git
 node scripts/release/dry-run-lts-cut.mjs --execute --remote rehearsal \
-  --target-version 3.8.58 --previous-tag v3.8.57 --advisory freeze,base-green
+  --target-version 3.8.58 --previous-tag v1.0.0 --advisory freeze,base-green
 
 # 3. Exercise the dormant workflows in the fork (workflow_dispatch where the dry-run
 #    reports a canonical-repository pin), then roll back
 node scripts/release/dry-run-lts-cut.mjs --execute --rollback --remote rehearsal \
-  --target-version 3.8.58 --previous-tag v3.8.57 --advisory freeze,base-green
+  --target-version 3.8.58 --previous-tag v1.0.0 --advisory freeze,base-green
 ```
 
 ការប្តេជ្ញាចិត្តនៃការអភិវឌ្ឍន៍ត្រូវបានបង្កើតឡើងដោយប្រើប្រាស់ប្រព័ន្ធ git (មិនមានដើមឈើធ្វើការត្រូវបានប៉ះ) និងធ្វើឱ្យមានឯកសារចំនួនប្រាំដូចគ្នាជាមួយនឹងការប្តេជ្ញាចិត្តបើកវដ្តៈ `package.json`, `open-sse/package.json`, `electron/package.json`, `package-lock.json` និង `docs/openapi.yaml`។ ផ្នែក `[4.0.0]` CHANGELOG និងកញ្ចក់ i18n របស់វាត្រូវបានបើកនៅលើ `develop` បន្ទាប់ពីនោះ មុនពេល PR ដំបូងរបស់វា។ ស្គ្រីបមិនដែលផ្លាស់ប្តូរ npm dist-tags — ហាត់សមនៅលើកញ្ចប់កោសទេ។
@@ -410,7 +410,7 @@ node scripts/release/dry-run-lts-cut.mjs --execute --rollback --remote rehearsal
 gh workflow run preview-artifact.yml -f pr_number=<N>   # or add the `preview-artifact` label
 gh run download <run-id> --name preview-artifact-pr<N>-<sha7> --dir preview
 cd preview && sha256sum -c SHA256SUMS
-gh attestation verify nexusai-*.tgz --repo cheaper-inference/NexusAI
+gh attestation verify nexusai-*.tgz --repo kumarsumit68439-code/nexus-ai
 npm install -g ./nexusai-*.tgz                          # preview install
 ```
 

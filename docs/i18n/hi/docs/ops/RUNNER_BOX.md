@@ -43,7 +43,7 @@ ssh root@192.168.0.113 'chmod +x /opt/nexusai-ops/runner-janitor.sh; apt-get ins
 
 ## रनर यूनिट्स: KillMode
 
-रनर का डिफ़ॉल्ट `KillMode=process`, किसी यूनिट को रोकने या पुनः आरंभ करने पर `Runner.Worker → npm → next-build` को चालू छोड़ देता है — कोई अनाथ बिल्ड बिना संलग्न जॉब के RAM और CPU का उपयोग करता रहता है। प्रत्येक NexusAI यूनिट में एक drop-in (`/etc/systemd/system/actions.runner.diegosouzapw-NexusAI.<name>.service.d/10-killmode.conf`) होता है, जिसमें `KillMode=mixed` सेट है: पहले listener को SIGTERM, फिर `TimeoutStop` पर पूरे cgroup को SIGKILL। यह यूनिट के अगले पुनः आरंभ पर प्रभावी होता है — निष्क्रियता की जाँच और पुनः आरंभ को एक ही कमांड में रखते हुए, **एक समय में केवल एक रनर और केवल उसके निष्क्रिय होने पर** पुनः आरंभ करें।
+रनर का डिफ़ॉल्ट `KillMode=process`, किसी यूनिट को रोकने या पुनः आरंभ करने पर `Runner.Worker → npm → next-build` को चालू छोड़ देता है — कोई अनाथ बिल्ड बिना संलग्न जॉब के RAM और CPU का उपयोग करता रहता है। प्रत्येक NexusAI यूनिट में एक drop-in (`/etc/systemd/system/actions.runner.kumarsumit68439-code-NexusAI.<name>.service.d/10-killmode.conf`) होता है, जिसमें `KillMode=mixed` सेट है: पहले listener को SIGTERM, फिर `TimeoutStop` पर पूरे cgroup को SIGKILL। यह यूनिट के अगले पुनः आरंभ पर प्रभावी होता है — निष्क्रियता की जाँच और पुनः आरंभ को एक ही कमांड में रखते हुए, **एक समय में केवल एक रनर और केवल उसके निष्क्रिय होने पर** पुनः आरंभ करें।
 
 ## परिचालन नियम
 

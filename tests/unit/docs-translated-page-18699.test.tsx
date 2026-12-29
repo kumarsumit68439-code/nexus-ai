@@ -263,10 +263,10 @@ describe("translated /docs pages (#18699)", () => {
     const html = await renderDoc(["getting-started", "QUICK-START"], "pt-BR");
     expect(html).toContain('href="/docs/routing/AUTO-COMBO#fatores"');
     expect(html).toContain(
-      'href="https://github.com/cheaper-inference/NexusAI/blob/main/src/lib/db/core.ts"'
+      'href="https://github.com/kumarsumit68439-code/nexus-ai/blob/main/src/lib/db/core.ts"'
     );
     expect(html).toContain(
-      'src="https://raw.githubusercontent.com/cheaper-inference/NexusAI/main/docs/diagrams/exported/request-pipeline.svg"'
+      'src="https://raw.githubusercontent.com/kumarsumit68439-code/nexus-ai/main/docs/diagrams/exported/request-pipeline.svg"'
     );
   });
 
@@ -275,7 +275,7 @@ describe("translated /docs pages (#18699)", () => {
     try {
       const html = await renderDoc(["getting-started", "QUICK-START"], "pt-BR");
       expect(html).toContain('href="/omni/docs/routing/AUTO-COMBO#fatores"');
-      expect(html).toContain('href="https://github.com/cheaper-inference/NexusAI/blob/main/');
+      expect(html).toContain('href="https://github.com/kumarsumit68439-code/nexus-ai/blob/main/');
     } finally {
       vi.unstubAllEnvs();
     }

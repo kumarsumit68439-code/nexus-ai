@@ -215,7 +215,7 @@ livenessProbe:
 
 **ਨਾਂ ਕਰੋ** ਬਿੰਦੂ kubelet** ਜੀਵੰਤਤਾ** `/api/monitoring/health` ਤੇ . ਉਹ ਮਾਰਗ ਅਸਲ DB/monitoring ਕੰਮ ਕਰਦਾ ਹੈ ਅਤੇ ਲੋਡ ਦੇ ਹੇਠਾਂ ਗਲਤ-ਸਕਾਰਾਤਮਕ ਹੋਵੇਗਾ।
 
-ਸੰਬੰਧਿਤ: [#10052](https://github.com/cheaper-inference/NexusAI/issues/10052) (ਜਦੋਂ ਇਵੈਂਟ ਲੂਪ ਰੁੱਝਿਆ ਹੋਇਆ ਹੈ ਤਾਂ ਪੜਤਾਲ), [#9685](https://github.com/cheaper-inference/NexusAI/issues/9685) / [#10055](https://github.com/cheaper-inference/NexusAI/pull/10055) (ਕੈਟਲਾਗ ਪ੍ਰਾਈਸਿੰਗ ਹੋਗ), [#10117](https://github.com/cheaper-inference/NexusAI/issues/10117) (ਕੰਪਰੈਸ਼ਨ ਟੋਕਨ-ਕਾਉਂਟ ਹੌਗ)।
+ਸੰਬੰਧਿਤ: [#10052](https://github.com/kumarsumit68439-code/nexus-ai/issues/10052) (ਜਦੋਂ ਇਵੈਂਟ ਲੂਪ ਰੁੱਝਿਆ ਹੋਇਆ ਹੈ ਤਾਂ ਪੜਤਾਲ), [#9685](https://github.com/kumarsumit68439-code/nexus-ai/issues/9685) / [#10055](https://github.com/kumarsumit68439-code/nexus-ai/pull/10055) (ਕੈਟਲਾਗ ਪ੍ਰਾਈਸਿੰਗ ਹੋਗ), [#10117](https://github.com/kumarsumit68439-code/nexus-ai/issues/10117) (ਕੰਪਰੈਸ਼ਨ ਟੋਕਨ-ਕਾਉਂਟ ਹੌਗ)।
 
 ### ਸਿਸਟਮਡ ਵਾਚਡੌਗ (ਫਰੋਜ਼ਨ ਇਵੈਂਟ ਲੂਪ)
 

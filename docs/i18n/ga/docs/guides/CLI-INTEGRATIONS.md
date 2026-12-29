@@ -242,7 +242,7 @@ Scríobhann an dá fhoirm 5 tumadh amháin** próifíl údaráis** , agus bíonn
 
 Tugtar an eochair API do 5dive on** stdin** (`--api-key=-`), mar sin ní fheictear riamh é in aschur `ps`.
 
-An phróifíl a dhíriú ar NexusAI** teaglama** seachas múnla aonair is é an rud a fhaigheann teip ar sholáthraí an chabhlaigh: nuair a chuaigh an críochphointe príomhúil go mór i lár an tslua sa rith a taifeadadh ar [#11578](https://github.com/cheaper-inference/NexusAI/issues/11578), chríochnaigh an gníomhaire a chuid céimeanna a bhí fágtha ar an gcúl-ais agus níor thug sé dromchla ar an briseadh amach riamh.
+An phróifíl a dhíriú ar NexusAI** teaglama** seachas múnla aonair is é an rud a fhaigheann teip ar sholáthraí an chabhlaigh: nuair a chuaigh an críochphointe príomhúil go mór i lár an tslua sa rith a taifeadadh ar [#11578](https://github.com/kumarsumit68439-code/nexus-ai/issues/11578), chríochnaigh an gníomhaire a chuid céimeanna a bhí fágtha ar an gcúl-ais agus níor thug sé dromchla ar an briseadh amach riamh.
 
 ---
 

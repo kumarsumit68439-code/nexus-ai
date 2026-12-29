@@ -22,7 +22,7 @@ Ir-regoli "Jeħtieġu gradi ħodor fuq ir-rilaxx attiv" jeħtieġ `Gate / CI` a�
 2. Iftaħ talba waħda tal-ġibda għall-fergħa tal-ferrovija. Ivvalida dik PR biż CI sħiħ tagħha stess fuq il-ponta bażi kurrenti. Iċċekkja mill-ġdid il-ponta tal-bażi u l-irjus tal-membri approvati qabel l-inżul. Aġġorna l-ferrovija u CI tagħha meta l-kandidat validat jinbidel.
 3. Inżul il-ferrovija PR b'merge commit taħt il-modalità kju applikabbli. Fil-modalità live, il-metodu tal-inżul `merge-ff` tal-kju jippreserva l-commits tal-merge. L-irjus tal-membri oriġinali jsiru aċċessibbli mill-fergħa tar-rilaxx. GitHub jimmarka l-membru PRs bħala magħqud u l-kommessi jżommu l-awturi tagħhom.
 
-Eżempju pubbliku huwa [PR #21071](https://github.com/cheaper-inference/NexusAI/pull/21071). Hija għaqqad 18-il membru PRs u niżel b'commit ta' merger fl-2026-11-24.
+Eżempju pubbliku huwa [PR #21071](https://github.com/kumarsumit68439-code/nexus-ai/pull/21071). Hija għaqqad 18-il membru PRs u niżel b'commit ta' merger fl-2026-11-24.
 
 Sinkronizzazzjoni lura minn `main` għall-fergħa tar-rilaxx li jmiss tinżel ukoll permezz ta 'commit ta' merge. Il-preservazzjoni tal-antenati `main` hija meħtieġa għal sync-backs aktar tard. Ara [l-Iżolament tas-Siġar tax-Xogħol](WORKTREE_ISOLATION.md#sync-back-landings-are-merge-commits-never-squash).
 

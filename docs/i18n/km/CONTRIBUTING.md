@@ -27,7 +27,7 @@ UI/UX, i18n, CLI, មូលដ្ឋានទិន្នន័យ និង bui
 ### ក្លូន និងដំឡើង
 
 ```bash
-git clone https://github.com/cheaper-inference/NexusAI.git
+git clone https://github.com/kumarsumit68439-code/nexus-ai.git
 cd NexusAI
 npm ci --ignore-scripts
 npm run setup:dev
@@ -413,7 +413,7 @@ docs/
 
 6. បើក PR ហើយបន្ថែម `Closes #<issue>` ទៅការពិពណ៌នារបស់វា។
 
-[រាយការណ៍ពីការផ្លាស់ប្តូរទៅគម្រោងឥតគិតថ្លៃ](https://github.com/cheaper-inference/NexusAI/issues/new?template=free_tier_change.yml) ។ នៅពេលដែលការសរសេរបញ្ហាត្រូវបានបើក ឧបករណ៍រាវរកប្រចាំថ្ងៃបើកបញ្ហា `catalog-drift` ដែលនរណាម្នាក់អាចយកបាន។
+[រាយការណ៍ពីការផ្លាស់ប្តូរទៅគម្រោងឥតគិតថ្លៃ](https://github.com/kumarsumit68439-code/nexus-ai/issues/new?template=free_tier_change.yml) ។ នៅពេលដែលការសរសេរបញ្ហាត្រូវបានបើក ឧបករណ៍រាវរកប្រចាំថ្ងៃបើកបញ្ហា `catalog-drift` ដែលនរណាម្នាក់អាចយកបាន។
 
 ---
 
@@ -451,4 +451,4 @@ docs/
 - **API ឯកសារយោង** ៖ សូមមើល [`docs/reference/API_REFERENCE.md`](docs/reference/API_REFERENCE.md)
 - **ឯកសារសុវត្ថិភាព** ៖ [`docs/security/CLI_TOKEN.md`](docs/security/CLI_TOKEN.md), [`docs/security/ROUTE_GUARD_TIERS.md`](docs/security/ROUTE_GUARD_TIERS.md), [`docs/security/ERROR_SANITIZATION.md`](docs/security/ERROR_SANITIZATION.md), [`docs/security/PUBLIC_CREDS.md`](docs/security/PUBLIC_CREDS.md)
 - **ឯកសារ Ops** : [`docs/ops/SQLITE_RUNTIME.md`](docs/ops/SQLITE_RUNTIME.md)
-- **បញ្ហា** : [github.com/cheaper-inference/NexusAI/issues](https://github.com/cheaper-inference/NexusAI/issues)
+- **បញ្ហា** : [github.com/kumarsumit68439-code/nexus-ai/issues](https://github.com/kumarsumit68439-code/nexus-ai/issues)

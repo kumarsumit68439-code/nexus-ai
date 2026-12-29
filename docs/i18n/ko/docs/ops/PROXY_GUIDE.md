@@ -275,7 +275,7 @@ Legacy key_value store → proxy_registry + proxy_assignments
 
 ## 1proxy 무료 프록시 마켓플레이스
 
-> 🆕** 작성자: [@oyi77](https://github.com/oyi77)** — PR [#1847](https://github.com/cheaper-inference/NexusAI/pull/1847) (문제 [#1788](https://github.com/cheaper-inference/NexusAI/issues/1788) )
+> 🆕** 작성자: [@oyi77](https://github.com/oyi77)** — PR [#1847](https://github.com/kumarsumit68439-code/nexus-ai/pull/1847) (문제 [#1788](https://github.com/kumarsumit68439-code/nexus-ai/issues/1788) )
 
 NexusAI 다음과 통합됩니다.** [1프록시](https://1proxy-api.aitradepulse.com)** 액세스를 제공하는 커뮤니티 플랫폼** 수백 개의 검증된 무료 프록시** 전 세계에서. 이는 자체 프록시 인프라가 없는 사용자에게 적합합니다.
 

@@ -478,7 +478,7 @@ Zwei NexusAI Standardeinstellungen können mehrstündige Codex CLI Sitzungen sti
 | Die Sitzung wechselt ständig das Konto / die Kontinuität des Prompt-Cache geht zwischen den Runden verloren    | Sitzungsaffinität TTL ist `0` (deaktiviert)                                  | `sessionAffinityTtlMs`   |
 | Die Verbindung bricht mitten in der Argumentation ab, ohne dass eine Eingabeaufforderung an den Client erfolgt | Stream-Leerlauf-Watchdog wurde nach 10 Minuten ohne Upstream-Block ausgelöst | `STREAM_IDLE_TIMEOUT_MS` |
 
-Verwandte Diskussionen: [#7126](https://github.com/cheaper-inference/NexusAI/discussions/7126) (lange Task-Drops), [#5718](https://github.com/cheaper-inference/NexusAI/discussions/5718) (warum Affinität standardmäßig deaktiviert ist). Tracking: [#7287](https://github.com/cheaper-inference/NexusAI/issues/7287).
+Verwandte Diskussionen: [#7126](https://github.com/kumarsumit68439-code/nexus-ai/discussions/7126) (lange Task-Drops), [#5718](https://github.com/kumarsumit68439-code/nexus-ai/discussions/5718) (warum Affinität standardmäßig deaktiviert ist). Tracking: [#7287](https://github.com/kumarsumit68439-code/nexus-ai/issues/7287).
 
 ### 1. Sitzungsaffinität — um eine Konversation einem Konto zuzuordnen
 

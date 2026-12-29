@@ -226,7 +226,7 @@ Avast и AVG изпълняват евристика, която маркира 
      [System.IO.File]::ReadAllBytes("$PWD\NexusAI.Setup.<version>.exe"))
    [Convert]::ToBase64String($b)
    ```
-   Резултатът трябва да съответства `latest.yml` → `sha512`. Ако не стане, изтрийте файла и го изтеглете отново само от [страницата за версии GitHub](https://github.com/cheaper-inference/NexusAI/releases).
+   Резултатът трябва да съответства `latest.yml` → `sha512`. Ако не стане, изтрийте файла и го изтеглете отново само от [страницата за версии GitHub](https://github.com/kumarsumit68439-code/nexus-ai/releases).
 2. **Възстановяване + изключване** — възстановете върнатите елементи от карантина и добавете изключение за `%LOCALAPPDATA%\Programs\NexusAI` (Настройки на Kaspersky → → Заплахи и изключения), след което преинсталирайте.
 3. **Докладвайте фалшивия положителен резултат** — <https://opentip.kaspersky.com/>. Изпратените от потребителите FP отчети наистина ускоряват поставянето в списък с разрешени.
 
@@ -410,7 +410,7 @@ NexusAI автоматично опреснява токените. Ако пр�
 2. **Трайно решение:** Обвържете изрично с IPv4, като използвате `-p 127.0.0.1:20128:20128` във вашата команда `docker run`:
    ```bash
    docker run -d --name nexusai --restart unless-stopped --stop-timeout 40 \
-     -p 127.0.0.1:20128:20128 -v nexusai-data:/app/data cheaperinference/nexusai:latest
+     -p 127.0.0.1:20128:20128 -v nexusai-data:/app/data kumarsumit68439-code/nexusai:latest
    ```
    Това налага обвързване с IPv4 и също така предотвратява излагането на прокси сървъра на всички мрежови интерфейси на хоста.
 
@@ -816,7 +816,7 @@ nexusai serve --ready-timeout 180000
 
 ## Все още сте заседнали?
 
-- **GitHub проблеми** : [github.com/cheaper-inference/NexusAI/issues](https://github.com/cheaper-inference/NexusAI/issues)
+- **GitHub проблеми** : [github.com/kumarsumit68439-code/nexus-ai/issues](https://github.com/kumarsumit68439-code/nexus-ai/issues)
 - **Архитектура** : Вижте [`docs/architecture/ARCHITECTURE.md`](../architecture/ARCHITECTURE.md) за вътрешни подробности
 - **справка API** : Вижте [`docs/reference/API_REFERENCE.md`](../reference/API_REFERENCE.md) за всички крайни точки
 - **Здравно табло** : Проверете** Табло за управление → Health** за състоянието на системата в реално време

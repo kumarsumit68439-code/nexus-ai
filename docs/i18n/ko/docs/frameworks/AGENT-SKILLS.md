@@ -17,7 +17,7 @@
 - 에이** 정식 ID** (`omni-auth`, `cli-serve` 등)
 - 에이**SKILL.md** YAML 프론트매터(`name`, `description`) + 리치 마크다운 본문이 포함된 `skills/{id}/SKILL.md` 의 파일
 - **REST 엔드포인트** (API 기술) 또는**CLI 하위 명령** (CLI 기술) OpenAPI 사양 및 CLI 레지스트리에서 파생됨
-- 에이**GitHub 원시 URL** 실시간 가져오기: `https://raw.githubusercontent.com/cheaper-inference/NexusAI/refs/heads/main/skills/{id}/SKILL.md`
+- 에이**GitHub 원시 URL** 실시간 가져오기: `https://raw.githubusercontent.com/kumarsumit68439-code/nexus-ai/refs/heads/main/skills/{id}/SKILL.md`
 
 ---
 
@@ -243,7 +243,7 @@ table = resp.json()["result"]["artifacts"][0]["content"]
 ### 4. 직접 GitHub 원시 가져오기(서버가 필요하지 않음)
 
 ```bash
-BASE="https://raw.githubusercontent.com/cheaper-inference/NexusAI/refs/heads/main/skills"
+BASE="https://raw.githubusercontent.com/kumarsumit68439-code/nexus-ai/refs/heads/main/skills"
 curl "${BASE}/omni-providers/SKILL.md"
 ```
 

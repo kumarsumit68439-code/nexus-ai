@@ -33,7 +33,7 @@ docker buildx imagetools inspect ghcr.io/cheaper-inference/nexusai:<version> --f
 docker buildx imagetools inspect ghcr.io/cheaper-inference/nexusai:<version> --format '{{ json .Provenance }}'
 ```
 
-Xuddi shu buyruqlar `-web`, `-bun` va `-web-bun` teg qo'shimchalari va Docker Hub'dagi `diegosouzapw/nexusai` tasviri bilan ishlaydi.
+Xuddi shu buyruqlar `-web`, `-bun` va `-web-bun` teg qo'shimchalari va Docker Hub'dagi `kumarsumit68439-code/nexusai` tasviri bilan ishlaydi.
 
 ## ⚠️ CVE farqi (osv/Trivy darvozalarini bloklash)
 

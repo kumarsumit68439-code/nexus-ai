@@ -27,7 +27,7 @@ qamrovi va muvofiqlashtirish bosqichlari bilan bogʻlangan.
 ### Klonlash va o'rnatish
 
 ```bash
-git clone https://github.com/cheaper-inference/NexusAI.git
+git clone https://github.com/kumarsumit68439-code/nexus-ai.git
 cd NexusAI
 npm ci --ignore-scripts
 npm run setup:dev
@@ -413,7 +413,7 @@ Model taʼriflarini `open-sse/config/providerRegistry.ts` fayliga qoʻshing.
 
 6. PR ni oching va uning tavsifiga `Closes #<issue>` qo'shing.
 
-[Bepul rejaga o'zgartirish haqida xabar bering](https://github.com/cheaper-inference/NexusAI/issues/new?template=free_tier_change.yml). Muammoni yozish yoqilgan bo'lsa, kundalik detektor har kim ko'rishi mumkin bo'lgan `catalog-drift` masalalarini ochadi.
+[Bepul rejaga o'zgartirish haqida xabar bering](https://github.com/kumarsumit68439-code/nexus-ai/issues/new?template=free_tier_change.yml). Muammoni yozish yoqilgan bo'lsa, kundalik detektor har kim ko'rishi mumkin bo'lgan `catalog-drift` masalalarini ochadi.
 
 ---
 
@@ -452,4 +452,4 @@ So‘ng `dist/` tarkibini masofaviy `app/` katalogiga rsync orqali sinxronlaydig
 - **API havolasi** : [`docs/reference/API_REFERENCE.md`](docs/reference/API_REFERENCE.md) ga qarang
 - **Xavfsizlik hujjatlari** : [`docs/security/CLI_TOKEN.md`](docs/security/CLI_TOKEN.md), [`docs/security/ROUTE_GUARD_TIERS.md`](docs/security/ROUTE_GUARD_TIERS.md), [`docs/security/ERROR_SANITIZATION.md`](docs/security/ERROR_SANITIZATION.md), [`docs/security/PUBLIC_CREDS.md`](docs/security/PUBLIC_CREDS.md)
 - **Operatsiya hujjatlari** : [`docs/ops/SQLITE_RUNTIME.md`](docs/ops/SQLITE_RUNTIME.md)
-- **Muammolar** : [github.com/cheaper-inference/NexusAI/issues](https://github.com/cheaper-inference/NexusAI/issues)
+- **Muammolar** : [github.com/kumarsumit68439-code/nexus-ai/issues](https://github.com/kumarsumit68439-code/nexus-ai/issues)

@@ -478,7 +478,7 @@ codex debug models --bundled       # elenka l-katalgu ta’ mudelli inklużi bħ
 | Is-sessjoni żżomm taqleb il-kontijiet / il-kontinwità fil-pront-cache tintilef bejn id-dawriet | L-affinità tas-sessjoni TTL hija `0` (diżattivata)                      | `sessionAffinityTtlMs`   |
 | Konnessjoni tmut nofs ir-raġunament mingħajr l-ebda pront li jiffaċċja l-klijent               | Stream idle watchdog sparat wara 10 minuti mingħajr ebda biċċa upstream | `STREAM_IDLE_TIMEOUT_MS` |
 
-Diskussjonijiet relatati: [#7126](https://github.com/cheaper-inference/NexusAI/discussions/7126) (waqgħat twal ta' xogħol), [#5718](https://github.com/cheaper-inference/NexusAI/discussions/5718) (għaliex l-affinità tiddiżattiva). Traċċar: [#7287](https://github.com/cheaper-inference/NexusAI/issues/7287).
+Diskussjonijiet relatati: [#7126](https://github.com/kumarsumit68439-code/nexus-ai/discussions/7126) (waqgħat twal ta' xogħol), [#5718](https://github.com/kumarsumit68439-code/nexus-ai/discussions/5718) (għaliex l-affinità tiddiżattiva). Traċċar: [#7287](https://github.com/kumarsumit68439-code/nexus-ai/issues/7287).
 
 ### 1. Sessjoni affinità — pin konverżazzjoni waħda għal kont wieħed
 

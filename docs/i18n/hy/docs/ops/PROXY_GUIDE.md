@@ -276,7 +276,7 @@ Legacy key_value store → proxy_registry + proxy_assignments
 
 ## 1 վստահված անձի անվճար շուկա
 
-> 🆕** Աջակցել է [@oyi77](https://github.com/oyi77)** — PR [#1847](https://github.com/cheaper-inference/NexusAI/pull/1847) (Թողարկում [#1788](https://github.com/cheaper-inference/NexusAI/issues/1788) )
+> 🆕** Աջակցել է [@oyi77](https://github.com/oyi77)** — PR [#1847](https://github.com/kumarsumit68439-code/nexus-ai/pull/1847) (Թողարկում [#1788](https://github.com/kumarsumit68439-code/nexus-ai/issues/1788) )
 
 NexusAI ինտեգրվում է** [1 վստահված անձ](https://1proxy-api.aitradepulse.com)** համայնքային հարթակ՝ մուտք ապահովելու համար** հարյուրավոր անվճար, վավերացված վստահված անձինք** ամբողջ աշխարհից: Սա կատարյալ է այն օգտվողների համար, ովքեր չունեն իրենց սեփական վստահված անձի ենթակառուցվածքը:
 

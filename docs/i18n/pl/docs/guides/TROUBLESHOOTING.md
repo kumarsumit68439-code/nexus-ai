@@ -228,7 +228,7 @@ Pliki, które oznacza, są podstawowymi częściami zadeklarowanych zależności
      [System.IO.File]::ReadAllBytes("$PWD\NexusAI.Setup.<version>.exe"))
    [Convert]::ToBase64String($b)
    ```
-   Dane wyjściowe muszą odpowiadać `latest.yml` → `sha512`. Jeśli tak się nie stanie, usuń plik i pobierz ponownie tylko ze [strony wydań GitHub](https://github.com/cheaper-inference/NexusAI/releases).
+   Dane wyjściowe muszą odpowiadać `latest.yml` → `sha512`. Jeśli tak się nie stanie, usuń plik i pobierz ponownie tylko ze [strony wydań GitHub](https://github.com/kumarsumit68439-code/nexus-ai/releases).
 2. **Przywróć wykluczenie +** — przywróć wycofane elementy z kwarantanny i dodaj wykluczenie dla `%LOCALAPPDATA%\Programs\NexusAI` (Kaspersky → Ustawienia → Zagrożenia i wykluczenia), a następnie zainstaluj ponownie.
 3. **Zgłoś fałszywie pozytywny wynik** — <https://opentip.kaspersky.com/>. Raporty FP przesłane przez użytkowników naprawdę przyspieszają umieszczanie na liście dozwolonych.
 
@@ -412,7 +412,7 @@ znajdziesz w pliku [`docs/guides/KIRO_SETUP.md`](./KIRO_SETUP.md).
 2. **Trwałe rozwiązanie:** Jawnie powiąż port z IPv4, używając `-p 127.0.0.1:20128:20128` w poleceniu `docker run`:
    ```bash
    docker run -d --name nexusai --restart unless-stopped --stop-timeout 40 \
-     -p 127.0.0.1:20128:20128 -v nexusai-data:/app/data cheaperinference/nexusai:latest
+     -p 127.0.0.1:20128:20128 -v nexusai-data:/app/data kumarsumit68439-code/nexusai:latest
    ```
    Wymusza to powiązanie z IPv4, a także zapobiega udostępnianiu serwera proxy na wszystkich interfejsach hosta.
 
@@ -817,7 +817,7 @@ Więcej objawów:
 
 ## Nadal utknąłeś?
 
-- **Problemy GitHub** : [github.com/cheaper-inference/NexusAI/issues](https://github.com/cheaper-inference/NexusAI/issues)
+- **Problemy GitHub** : [github.com/kumarsumit68439-code/nexus-ai/issues](https://github.com/kumarsumit68439-code/nexus-ai/issues)
 - **Architektura** : Zobacz [`docs/architecture/ARCHITECTURE.md`](../architecture/ARCHITECTURE.md), aby poznać szczegóły wewnętrzne
 - **API Odniesienie** : Zobacz [`docs/reference/API_REFERENCE.md`](../reference/API_REFERENCE.md) dla wszystkich punktów końcowych
 - **Panel zdrowia** : Sprawdzać** Deska rozdzielcza → Health** dla stanu systemu w czasie rzeczywistym

@@ -55,7 +55,7 @@ export function parseProxyFamily(value: unknown): ProxyFamily {
 
 ## Por qué existe
 
-Introducido en PR [#3777](https://github.com/cheaper-inference/NexusAI/pull/3777). Los problemas motivadores:
+Introducido en PR [#3777](https://github.com/kumarsumit68439-code/nexus-ai/pull/3777). Los problemas motivadores:
 
 | Problema                                         | Lo que arregla la directiva                                                                                                                                                                                                                                                                                                                                                      |
 | ------------------------------------------------ | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |

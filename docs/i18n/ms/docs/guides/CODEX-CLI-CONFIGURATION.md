@@ -478,7 +478,7 @@ Dua lalai NexusAI boleh mensabotaj CLI Codex berbilang jam secara senyap. Begitu
 | Sesi terus menukar akaun / kesinambungan cache segera hilang antara giliran    | Perkaitan sesi TTL ialah `0` (dilumpuhkan)                          | `sessionAffinityTtlMs`   |
 | Sambungan terputus pada pertengahan sebab tanpa gesaan yang dihadapi pelanggan | Pengawas terbiar strim dipecat selepas 10 minit tanpa bahagian hulu | `STREAM_IDLE_TIMEOUT_MS` |
 
-Perbincangan berkaitan: [#7126](https://github.com/cheaper-inference/NexusAI/discussions/7126) (tugas lama digugurkan), [#5718](https://github.com/cheaper-inference/NexusAI/discussions/5718) (mengapa pertalian dimatikan secara lalai). Penjejakan: [#7287](https://github.com/cheaper-inference/NexusAI/issues/7287).
+Perbincangan berkaitan: [#7126](https://github.com/kumarsumit68439-code/nexus-ai/discussions/7126) (tugas lama digugurkan), [#5718](https://github.com/kumarsumit68439-code/nexus-ai/discussions/5718) (mengapa pertalian dimatikan secara lalai). Penjejakan: [#7287](https://github.com/kumarsumit68439-code/nexus-ai/issues/7287).
 
 ### 1. Perkaitan sesi — pin satu perbualan pada satu akaun
 

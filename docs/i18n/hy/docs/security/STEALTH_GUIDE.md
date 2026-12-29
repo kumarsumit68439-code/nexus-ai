@@ -193,7 +193,7 @@ Please submit an appeal to continue using this product.
 
 - `open-sse/executors/antigravity.ts` — կարդում է `process.env.ANTIGRAVITY_CREDITS`
 - `src/lib/oauth/providers/antigravity.ts` — հավատարմագրային սանտեխնիկա
-- Միջադեպի սկզբնական զեկույց. Քննարկում [#1183](https://github.com/cheaper-inference/NexusAI/discussions/1183)
+- Միջադեպի սկզբնական զեկույց. Քննարկում [#1183](https://github.com/kumarsumit68439-code/nexus-ai/discussions/1183)
 
 ### Ընտրովի Go TLS կողային կառք `cli` պրոֆիլի համար
 

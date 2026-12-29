@@ -71,7 +71,7 @@ Delovni imenik se med stroji razlikuje, zato se lahko isti repozitorij prikaže 
 | Glava                      | Vrednost                                                                          |
 | -------------------------- | --------------------------------------------------------------------------------- |
 | `x-nexusai-project`      | Ime projekta, npr. `nexusai`                                                    |
-| `x-nexusai-project-repo` | Normaliziran daljinski upravljalnik, npr `github.com/cheaper-inference/NexusAI` |
+| `x-nexusai-project-repo` | Normaliziran daljinski upravljalnik, npr `github.com/kumarsumit68439-code/nexus-ai` |
 
 Oboje se bere samo zaradi pripisa; nikoli niso posredovani zgornjemu ponudniku.
 

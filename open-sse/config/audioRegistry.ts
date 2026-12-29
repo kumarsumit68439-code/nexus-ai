@@ -424,9 +424,9 @@ export const AUDIO_TRANSCRIPTION_PROVIDERS: Record<string, AudioProvider> = {
     autoSelect: false,
     models: [{ id: "transcribe", name: "Codex Transcribe (OAuth)" }],
   },
-  cheaperinference: {
-    id: "cheaperinference",
-    baseUrl: "https://api.cheaperinference.com/v1/audio/transcriptions",
+  kumarsumit68439-code: {
+    id: "kumarsumit68439-code",
+    baseUrl: "https://api.kumarsumit68439-code.com/v1/audio/transcriptions",
     authType: "apikey",
     authHeader: "bearer",
     format: "openai",
@@ -1028,9 +1028,9 @@ export const AUDIO_SPEECH_PROVIDERS: Record<string, AudioProvider> = {
     format: "syntx-audio",
     models: toSyntxSpeechModels(),
   },
-  cheaperinference: {
-    id: "cheaperinference",
-    baseUrl: "https://api.cheaperinference.com/v1/audio/speech",
+  kumarsumit68439-code: {
+    id: "kumarsumit68439-code",
+    baseUrl: "https://api.kumarsumit68439-code.com/v1/audio/speech",
     authType: "apikey",
     authHeader: "bearer",
     format: "openai",

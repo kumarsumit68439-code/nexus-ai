@@ -22,7 +22,7 @@ Thank you for your interest in contributing! This guide covers everything you ne
 ### Clone & Sakinisha
 
 ```bash
-git clone https://github.com/cheaper-inference/NexusAI.git
+git clone https://github.com/kumarsumit68439-code/nexus-ai.git
 cd NexusAI
 npm ci --ignore-scripts
 npm run setup:dev
@@ -408,7 +408,7 @@ Andika majaribio ya vipengele katika `tests/unit/` yanayojumuisha angalau:
 
 6. Fungua PR na uongeze `Closes #<issue>` kwa maelezo yake.
 
-[Ripoti mabadiliko kwenye mpango usiolipishwa](https://github.com/cheaper-inference/NexusAI/issues/new?template=free_tier_change.yml). Wakati uandishi wa suala umewezeshwa, kigunduzi cha kila siku hufungua masuala `catalog-drift` ambayo mtu yeyote anaweza kuchukua.
+[Ripoti mabadiliko kwenye mpango usiolipishwa](https://github.com/kumarsumit68439-code/nexus-ai/issues/new?template=free_tier_change.yml). Wakati uandishi wa suala umewezeshwa, kigunduzi cha kila siku hufungua masuala `catalog-drift` ambayo mtu yeyote anaweza kuchukua.
 
 ---
 
@@ -446,4 +446,4 @@ Kisha tumia stadi za `/deploy-vps-*-cc` ambazo husawazisha `dist/` kupitia rsync
 - **API Rejea** : Angalia [`docs/reference/API_REFERENCE.md`](docs/reference/API_REFERENCE.md)
 - **Hati za usalama** : [`docs/security/CLI_TOKEN.md`](docs/security/CLI_TOKEN.md), [`docs/security/ROUTE_GUARD_TIERS.md`](docs/security/ROUTE_GUARD_TIERS.md), [`docs/security/ERROR_SANITIZATION.md`](docs/security/ERROR_SANITIZATION.md), [`docs/security/PUBLIC_CREDS.md`](docs/security/PUBLIC_CREDS.md)
 - **Hati za Ops** : [`docs/ops/SQLITE_RUNTIME.md`](docs/ops/SQLITE_RUNTIME.md)
-- **Masuala** : [github.com/cheaper-inference/NexusAI/issues](https://github.com/cheaper-inference/NexusAI/issues)
+- **Masuala** : [github.com/kumarsumit68439-code/nexus-ai/issues](https://github.com/kumarsumit68439-code/nexus-ai/issues)

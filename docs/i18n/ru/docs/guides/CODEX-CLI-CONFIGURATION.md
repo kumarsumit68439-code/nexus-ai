@@ -469,7 +469,7 @@ codex debug models --bundled       # вывести каталог встрое�
 | Сеанс продолжает переключать учетные записи / непрерывность кэша запросов теряется между ходами | Привязка сеансов TTL — `0` (отключена).                                             | `sessionAffinityTtlMs`   |
 | Соединение прекращается на середине рассуждения без какого-либо запроса к клиенту               | Контрольный таймер простоя потока сработал через 10 минут без восходящего фрагмента | `STREAM_IDLE_TIMEOUT_MS` |
 
-Связанные обсуждения: [#7126](https://github.com/cheaper-inference/NexusAI/discussions/7126) (длительное удаление задач), [#5718](https://github.com/cheaper-inference/NexusAI/discussions/5718) (почему близость по умолчанию отключена). Отслеживание: [#7287](https://github.com/cheaper-inference/NexusAI/issues/7287).
+Связанные обсуждения: [#7126](https://github.com/kumarsumit68439-code/nexus-ai/discussions/7126) (длительное удаление задач), [#5718](https://github.com/kumarsumit68439-code/nexus-ai/discussions/5718) (почему близость по умолчанию отключена). Отслеживание: [#7287](https://github.com/kumarsumit68439-code/nexus-ai/issues/7287).
 
 ### 1. Привязка сеансов — привязывает один разговор к одной учетной записи
 

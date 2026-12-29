@@ -89,7 +89,7 @@ flyctl version
 ### 4.1 کد را شبیه سازی کنید و دایرکتوری را وارد کنید
 
 ```powershell
-git clone https://github.com/cheaper-inference/NexusAI.git
+git clone https://github.com/kumarsumit68439-code/nexus-ai.git
 cd NexusAI
 ```
 
@@ -293,7 +293,7 @@ Fly بهطور خودکار بهروزرسانی چرخشی ماشینها را 
 
 ### 9.1 پیگیری بهروزرسانیهای مخزن بالادست با حفظ `fly.toml` فورک شما
 
-اگر مخزن فعلی یک فورک است و میخواهید بهروزرسانیها را از بالادست `https://github.com/cheaper-inference/NexusAI` همگامسازی کنید، گردش کار زیر را دنبال کنید.
+اگر مخزن فعلی یک فورک است و میخواهید بهروزرسانیها را از بالادست `https://github.com/kumarsumit68439-code/nexus-ai` همگامسازی کنید، گردش کار زیر را دنبال کنید.
 
 ابتدا ریموت های خود را تأیید کنید:
 
@@ -309,7 +309,7 @@ git remote -v
 اگر `upstream` پیکربندی نشده است، آن را اضافه کنید:
 
 ```powershell
-git remote add upstream https://github.com/cheaper-inference/NexusAI.git
+git remote add upstream https://github.com/kumarsumit68439-code/nexus-ai.git
 ```
 
 قبل از همگام سازی با upstream، آخرین commit ها و برچسب ها را واکشی کنید:

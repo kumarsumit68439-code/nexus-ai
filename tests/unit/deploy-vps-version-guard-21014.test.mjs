@@ -108,7 +108,7 @@ test("Resolve expected NexusAI version selects workflow_run.head_sha or github.s
           ...process.env,
           PATH: `${dir}:${process.env.PATH}`,
           GH_TOKEN: "stub-token",
-          REPO: "cheaper-inference/NexusAI",
+          REPO: "kumarsumit68439-code/nexus-ai",
           EVENT_NAME: eventName,
           WORKFLOW_RUN_SHA: workflowRunSha,
           DISPATCH_SHA: dispatchSha,

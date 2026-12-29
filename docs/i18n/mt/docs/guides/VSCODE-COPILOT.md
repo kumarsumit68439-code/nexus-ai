@@ -8,13 +8,13 @@
 
 |                           |                                                                                                                                      |
 | ------------------------- | ------------------------------------------------------------------------------------------------------------------------------------ |
-| **Installa (Kodiċi VS )** | [Marketplace → `diegosouzapw.omnicopilot`](https://marketplace.visualstudio.com/items?itemName=diegosouzapw.omnicopilot)             |
-| **Installa (Open VSX)**   | [Open VSX](https://open-vsx.org/extension/diegosouzapw/omnicopilot) — jeħtieġ fornitur kompatibbli tal-mudell tal-lingwa u chat APIs |
+| **Installa (Kodiċi VS )** | [Marketplace → `kumarsumit68439-code.omnicopilot`](https://marketplace.visualstudio.com/items?itemName=kumarsumit68439-code.omnicopilot)             |
+| **Installa (Open VSX)**   | [Open VSX](https://open-vsx.org/extension/kumarsumit68439-code/omnicopilot) — jeħtieġ fornitur kompatibbli tal-mudell tal-lingwa u chat APIs |
 | **Sors / kwistjonijiet**  | [github.com/cheaper-inference/OmniCopilot](https://github.com/cheaper-inference/OmniCopilot) (MIT)                                   |
 | **Jeħtieġ**               | VS Code 1.104 + (1.122 + biex tużah mingħajr GitHub sign-in jew Copilot plan)                                                        |
 | **Rilaxx kurrenti**       | OmniCopilot v1.5.5 fuq iż-żewġ ħwienet (rilaxxat 2026-12-13)                                                                         |
 
-Aħżen snapshot fuq** 2026-12-02 (13:25 UTC)** , rilaxx kurrenti:** 54,469 installazzjonijiet fis-suq** u** 23,856 Miftuħ VSX downloads** . Dawn huma metriċi differenti tal-maħżen, mhux għadd ta' utenti magħqud. Sorsi: [Marketplace](https://marketplace.visualstudio.com/items?itemName=diegosouzapw.omnicopilot) u [Open VSX API](https://open-vsx.org/api/diegosouzapw/omnicopilot/latest).
+Aħżen snapshot fuq** 2026-12-02 (13:25 UTC)** , rilaxx kurrenti:** 54,469 installazzjonijiet fis-suq** u** 23,856 Miftuħ VSX downloads** . Dawn huma metriċi differenti tal-maħżen, mhux għadd ta' utenti magħqud. Sorsi: [Marketplace](https://marketplace.visualstudio.com/items?itemName=kumarsumit68439-code.omnicopilot) u [Open VSX API](https://open-vsx.org/api/kumarsumit68439-code/omnicopilot/latest).
 
 Id-disponibbiltà VSX miftuħa waħedha ma tistabbilixxix kompatibilità ma' kull editur li juża dak ir-reġistru. Iċċekkja ċ-chat tal-editur u l-appoġġ API tal-mudell tal-lingwa.
 
@@ -90,7 +90,7 @@ npm start
 | `npm install -g nexusai` | Il-pakkett ippubblikat iwassal pakkett mibni minn qabel — build mis-sors minflok                                                                               |
 | Docker image               | `docker build --build-arg DASHBOARD_ALLOW_EMBED=vscode -t nexusai:embed .` — l-immaġni mibnija minn qabel fuq Docker Hub mhix attivata għall-inkorporazzjoni |
 
-Mingħajr bini embed-enabled il-paġna tirrifjuta li qafas, l-estensjoni tiskopri li mill-headers tar-rispons u taqa 'lura għall-browser estern — xejn jinkiser, u jgħid hekk darba. Ara [`ENVIRONMENT.md`](../reference/ENVIRONMENT.md) u ħarġet [#10273](https://github.com/cheaper-inference/NexusAI/issues/10273).
+Mingħajr bini embed-enabled il-paġna tirrifjuta li qafas, l-estensjoni tiskopri li mill-headers tar-rispons u taqa 'lura għall-browser estern — xejn jinkiser, u jgħid hekk darba. Ara [`ENVIRONMENT.md`](../reference/ENVIRONMENT.md) u ħarġet [#10273](https://github.com/kumarsumit68439-code/nexus-ai/issues/10273).
 
 ---
 

@@ -226,7 +226,7 @@ Avast និង AVG ដំណើរការ heuristic ដែលដាក់ទ�
      [System.IO.File]::ReadAllBytes("$PWD\NexusAI.Setup.<version>.exe"))
    [Convert]::ToBase64String($b)
    ```
-   លទ្ធផលត្រូវតែផ្គូផ្គង `latest.yml` → `sha512`។ ប្រសិនបើវាមិនដំណើរការទេ សូមលុបឯកសារ ហើយទាញយកឡើងវិញពី [ទំព័រចេញផ្សាយ GitHub](https://github.com/cheaper-inference/NexusAI/releases) ប៉ុណ្ណោះ។
+   លទ្ធផលត្រូវតែផ្គូផ្គង `latest.yml` → `sha512`។ ប្រសិនបើវាមិនដំណើរការទេ សូមលុបឯកសារ ហើយទាញយកឡើងវិញពី [ទំព័រចេញផ្សាយ GitHub](https://github.com/kumarsumit68439-code/nexus-ai/releases) ប៉ុណ្ណោះ។
 2. **ស្តារ + មិនរាប់បញ្ចូល** — ស្តារធាតុដែលបានវិលត្រឡប់មកវិញពីការដាច់ដោយឡែក និងបន្ថែមការដកសម្រាប់ `%LOCALAPPDATA%\Programs\NexusAI` (ការកំណត់ Kaspersky → → ការគំរាមកំហែង និងការបដិសេធ) បន្ទាប់មកដំឡើងឡើងវិញ។
 3. **រាយការណ៍ពីភាពវិជ្ជមានមិនពិត** — <https://opentip.kaspersky.com/>។ របាយការណ៍ FP ដែលបានបញ្ជូនដោយអ្នកប្រើប្រាស់ពិតជាបង្កើនល្បឿនការចុះបញ្ជីអនុញ្ញាត។
 
@@ -410,7 +410,7 @@ Connection ដែលបាន import _មុន_ v3.8.0 មិនមានកា
 2. **ដំណោះស្រាយអចិន្ត្រៃយ៍៖** Bind ទៅ IPv4 ជាក់លាក់ដោយប្រើ `-p 127.0.0.1:20128:20128` នៅក្នុង command `docker run` របស់អ្នក៖
    ```bash
    docker run -d --name nexusai --restart unless-stopped --stop-timeout 40 \
-     -p 127.0.0.1:20128:20128 -v nexusai-data:/app/data cheaperinference/nexusai:latest
+     -p 127.0.0.1:20128:20128 -v nexusai-data:/app/data kumarsumit68439-code/nexusai:latest
    ```
    វាបង្ខំឱ្យ bind ទៅ IPv4 ហើយក៏ជៀសវាងការបង្ហាញ proxy នៅលើ interface ទាំងអស់របស់ host ផងដែរ។
 
@@ -816,7 +816,7 @@ nexusai serve --ready-timeout 180000
 
 ## នៅតែជាប់គាំង?
 
-- **GitHub បញ្ហា** ៖ [github.com/cheaper-inference/NexusAI/issues](https://github.com/cheaper-inference/NexusAI/issues)
+- **GitHub បញ្ហា** ៖ [github.com/kumarsumit68439-code/nexus-ai/issues](https://github.com/kumarsumit68439-code/nexus-ai/issues)
 - **ស្ថាបត្យកម្ម** ៖ សូមមើល [`docs/architecture/ARCHITECTURE.md`](../architecture/ARCHITECTURE.md) សម្រាប់ព័ត៌មានលម្អិតផ្ទៃក្នុង
 - **API ឯកសារយោង** ៖ សូមមើល [`docs/reference/API_REFERENCE.md`](../reference/API_REFERENCE.md) សម្រាប់ចំណុចបញ្ចប់ទាំងអស់។
 - **ផ្ទាំងគ្រប់គ្រងសុខភាព** ៖ ពិនិត្យ** ផ្ទាំង → សុខភាព** សម្រាប់ស្ថានភាពប្រព័ន្ធពេលវេលាពិត

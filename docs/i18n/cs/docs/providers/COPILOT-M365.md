@@ -168,8 +168,8 @@ Ujistěte se, že `copilot-m365-web` je povoleno v** Poskytovatelé Dashboard �
 
 ## Reference
 
-- Vydání: [#12779](https://github.com/cheaper-inference/NexusAI/issues/12779)
-- Diskuze: [#12756](https://github.com/cheaper-inference/NexusAI/discussions/12756)
+- Vydání: [#12779](https://github.com/kumarsumit68439-code/nexus-ai/issues/12779)
+- Diskuze: [#12756](https://github.com/kumarsumit68439-code/nexus-ai/discussions/12756)
 - Zdroj: `src/shared/constants/providers/web-cookie.ts` (definice poskytovatele)
 - HAR import: `src/shared/utils/m365HarImport.ts`
 - Pole pověření: `src/shared/providers/webSessionCredentials.ts`

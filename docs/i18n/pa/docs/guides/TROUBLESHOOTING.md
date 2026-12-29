@@ -226,7 +226,7 @@ Avast ਅਤੇ AVG ਇੱਕ ਹਿਉਰਿਸਟਿਕ ਚਲਾਉਂਦੇ 
      [System.IO.File]::ReadAllBytes("$PWD\NexusAI.Setup.<version>.exe"))
    [Convert]::ToBase64String($b)
    ```
-   ਆਉਟਪੁੱਟ ਦਾ `latest.yml` → `sha512` ਨਾਲ ਮੇਲ ਹੋਣਾ ਚਾਹੀਦਾ ਹੈ। ਜੇਕਰ ਅਜਿਹਾ ਨਹੀਂ ਹੁੰਦਾ, ਤਾਂ ਫਾਈਲ ਨੂੰ ਮਿਟਾਓ ਅਤੇ ਸਿਰਫ [GitHub ਰੀਲੀਜ਼ ਪੰਨੇ](https://github.com/cheaper-inference/NexusAI/releases) ਤੋਂ ਮੁੜ-ਡਾਊਨਲੋਡ ਕਰੋ।
+   ਆਉਟਪੁੱਟ ਦਾ `latest.yml` → `sha512` ਨਾਲ ਮੇਲ ਹੋਣਾ ਚਾਹੀਦਾ ਹੈ। ਜੇਕਰ ਅਜਿਹਾ ਨਹੀਂ ਹੁੰਦਾ, ਤਾਂ ਫਾਈਲ ਨੂੰ ਮਿਟਾਓ ਅਤੇ ਸਿਰਫ [GitHub ਰੀਲੀਜ਼ ਪੰਨੇ](https://github.com/kumarsumit68439-code/nexus-ai/releases) ਤੋਂ ਮੁੜ-ਡਾਊਨਲੋਡ ਕਰੋ।
 2. **+ ਬਹਾਲ ਕਰੋ** — ਕੁਆਰੰਟੀਨ ਤੋਂ ਰੋਲਡ-ਬੈਕ ਆਈਟਮਾਂ ਨੂੰ ਬਹਾਲ ਕਰਦਾ ਹੈ ਅਤੇ `%LOCALAPPDATA%\Programs\NexusAI` (ਕੈਸਪਰਸਕੀ → ਸੈਟਿੰਗਾਂ → ਧਮਕੀਆਂ ਅਤੇ ਅਲਹਿਦਗੀ) ਲਈ ਇੱਕ ਬੇਦਖਲੀ ਜੋੜਦਾ ਹੈ, ਫਿਰ ਮੁੜ ਸਥਾਪਿਤ ਕਰੋ।
 3. **ਗਲਤ ਸਕਾਰਾਤਮਕ ਰਿਪੋਰਟ ਕਰੋ** — <https://opentip.kaspersky.com/> ਉਪਭੋਗਤਾ ਦੁਆਰਾ ਸਪੁਰਦ ਕੀਤੀਆਂ FP ਰਿਪੋਰਟਾਂ ਅਸਲ ਵਿੱਚ ਅਨੁਮਤੀ ਸੂਚੀ ਨੂੰ ਤੇਜ਼ ਕਰਦੀਆਂ ਹਨ।
 
@@ -410,7 +410,7 @@ v3.8.0 ਤੋਂ _ਪਹਿਲਾਂ_ ਇੰਪੋਰਟ ਕੀਤੇ ਕਨੈ�
 2. **ਸਥਾਈ ਹੱਲ:** ਆਪਣੀ `docker run` ਕਮਾਂਡ ਵਿੱਚ `-p 127.0.0.1:20128:20128` ਦੀ ਵਰਤੋਂ ਕਰਕੇ ਸਪਸ਼ਟ ਤੌਰ ਉੱਤੇ IPv4 ਨਾਲ ਬਾਈਂਡ ਕਰੋ:
    ```bash
    docker run -d --name nexusai --restart unless-stopped --stop-timeout 40 \
-     -p 127.0.0.1:20128:20128 -v nexusai-data:/app/data cheaperinference/nexusai:latest
+     -p 127.0.0.1:20128:20128 -v nexusai-data:/app/data kumarsumit68439-code/nexusai:latest
    ```
    ਇਹ IPv4 ਬਾਈਂਡ ਨੂੰ ਲਾਜ਼ਮੀ ਬਣਾਉਂਦਾ ਹੈ ਅਤੇ ਪ੍ਰੌਕਸੀ ਨੂੰ ਹੋਸਟ ਦੇ ਸਾਰੇ ਇੰਟਰਫੇਸਾਂ ਉੱਤੇ ਉਪਲਬਧ ਕਰਵਾਉਣ ਤੋਂ ਵੀ ਬਚਾਉਂਦਾ ਹੈ।
 
@@ -815,7 +815,7 @@ nexusai serve --ready-timeout 180000
 
 ## ਅਜੇ ਵੀ ਫਸਿਆ ਹੋਇਆ ਹੈ?
 
-- **GitHub ਮੁੱਦੇ** : [github.com/cheaper-inference/NexusAI/issues](https://github.com/cheaper-inference/NexusAI/issues)
+- **GitHub ਮੁੱਦੇ** : [github.com/kumarsumit68439-code/nexus-ai/issues](https://github.com/kumarsumit68439-code/nexus-ai/issues)
 - **ਆਰਕੀਟੈਕਚਰ** : ਅੰਦਰੂਨੀ ਵੇਰਵਿਆਂ ਲਈ [`docs/architecture/ARCHITECTURE.md`](../architecture/ARCHITECTURE.md) ਦੇਖੋ
 - **API ਹਵਾਲਾ** : ਸਾਰੇ ਅੰਤਮ ਬਿੰਦੂਆਂ ਲਈ [`docs/reference/API_REFERENCE.md`](../reference/API_REFERENCE.md) ਵੇਖੋ
 - **ਸਿਹਤ ਡੈਸ਼ਬੋਰਡ** : ਚੈੱਕ ਕਰੋ** ਡੈਸ਼ਬੋਰਡ → ਸਿਹਤ** ਰੀਅਲ-ਟਾਈਮ ਸਿਸਟਮ ਸਥਿਤੀ ਲਈ

@@ -479,7 +479,7 @@ codex debug models --bundled       # समाविष्ट मॉडेल �
 | सत्र खाते बदलत राहते / वळणांच्या दरम्यान प्रॉम्प्ट-कॅशे सातत्य गमावले जाते | सेशन ॲफिनिटी TTL `0` आहे (अक्षम)                                  | `sessionAffinityTtlMs`   |
 | कोणत्याही क्लायंट-फेसिंग प्रॉम्प्टशिवाय कनेक्शन मध्य-तर्कवादाने मरते       | स्ट्रीम निष्क्रिय वॉचडॉग 10 मिनिटांनंतर अपस्ट्रीम भागाशिवाय उडाला | `STREAM_IDLE_TIMEOUT_MS` |
 
-संबंधित चर्चा: [#7126](https://github.com/cheaper-inference/NexusAI/discussions/7126) (लाँग टास्क ड्रॉप), [#5718](https://github.com/cheaper-inference/NexusAI/discussions/5718) (ॲफिनिटी डीफॉल्ट का बंद आहे). ट्रॅकिंग: [#7287](https://github.com/cheaper-inference/NexusAI/issues/7287).
+संबंधित चर्चा: [#7126](https://github.com/kumarsumit68439-code/nexus-ai/discussions/7126) (लाँग टास्क ड्रॉप), [#5718](https://github.com/kumarsumit68439-code/nexus-ai/discussions/5718) (ॲफिनिटी डीफॉल्ट का बंद आहे). ट्रॅकिंग: [#7287](https://github.com/kumarsumit68439-code/nexus-ai/issues/7287).
 
 ### 1. सेशन ॲफिनिटी — एका खात्यावर एक संभाषण पिन करा
 

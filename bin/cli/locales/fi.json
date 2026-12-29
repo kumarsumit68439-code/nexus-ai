@@ -970,7 +970,7 @@
       "notRequired": "Tutka ei tällä hetkellä vaadi GitHub -tähteä.",
       "forgotten": "Tutkatähtien valtuutus poistettu.",
       "not_starred": "Emme löytäneet tähteäsi vielä. Merkitse arkisto tähdellä ja tarkista sitten uudelleen.",
-      "recheckHint": "Vieraile https://github.com/cheaper-inference/NexusAI, ja suorita sitten nexusai radar star --recheck.",
+      "recheckHint": "Vieraile https://github.com/kumarsumit68439-code/nexus-ai, ja suorita sitten nexusai radar star --recheck.",
       "expired": "GitHub -valtuutus vanhentunut. Suorita komento uudelleen.",
       "denied": "GitHub -lupa evättiin.",
       "tryLater": "Tutkatähtivahvistus ei ole tilapäisesti käytettävissä. Yritä myöhemmin uudelleen.",

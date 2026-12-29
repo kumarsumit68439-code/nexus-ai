@@ -326,7 +326,7 @@ test("sha256Hex matches node:crypto", () => {
 
 test("filter.providers keeps model rows by id prefix or provider (owned_by); combos untouched", () => {
   const rows = [
-    row("cinf/a", { provider: "cheaperinference" }),
+    row("cinf/a", { provider: "kumarsumit68439-code" }),
     row("openai/b", { provider: "openai" }),
     row("dva/c", { provider: "dva" }),
     row("bare-model", { provider: "openai" }),
@@ -335,7 +335,7 @@ test("filter.providers keeps model rows by id prefix or provider (owned_by); com
   ];
   const byPrefix = selectView(rows, spec({ providers: ["cinf", "openai"] }));
   assert.deepEqual(byPrefix.ids, ["cinf/a", "openai/b", "bare-model", "my-combo", "auto/best"]);
-  const byOwner = selectView(rows, spec({ providers: ["cheaperinference"] }));
+  const byOwner = selectView(rows, spec({ providers: ["kumarsumit68439-code"] }));
   assert.deepEqual(byOwner.ids, ["cinf/a", "my-combo", "auto/best"]);
   assert.deepEqual(selectView(rows, spec({ providers: [] })).ids, ["my-combo", "auto/best"]);
 });
@@ -368,12 +368,12 @@ test("spread provider: a cut keeps every provider, preferred rows first, view or
 test("mirror dedupe: a row whose parent is in the view is dropped, the parent stays", () => {
   const rows = [
     row("cinf/x", { provider: "cinf" }),
-    row("cheaperinference/x", { parent: "cinf/x", provider: "cheaperinference" }),
+    row("kumarsumit68439-code/x", { parent: "cinf/x", provider: "kumarsumit68439-code" }),
     row("no-think/cinf/x", { provider: "cinf" }),
     // The catalog copies the base row's parent onto the no-think variant.
-    row("no-think/cheaperinference/x", { parent: "cinf/x", provider: "cheaperinference" }),
+    row("no-think/kumarsumit68439-code/x", { parent: "cinf/x", provider: "kumarsumit68439-code" }),
     // Same mirror, with the parent written in its no-think form.
-    row("no-think/cheaperinference/y", { parent: "no-think/cinf/y" }),
+    row("no-think/kumarsumit68439-code/y", { parent: "no-think/cinf/y" }),
     row("no-think/cinf/y"),
     row("other/z"),
   ];
@@ -385,35 +385,35 @@ test("mirror dedupe: a row whose parent is in the view is dropped, the parent st
 test("mirror dedupe: a mirror whose parent is filtered out stays", () => {
   const rows = [
     row("cinf/x", { contextTokens: 1000 }),
-    row("cheaperinference/x", { parent: "cinf/x", contextTokens: 200000 }),
+    row("kumarsumit68439-code/x", { parent: "cinf/x", contextTokens: 200000 }),
     row("no-think/cinf/x", { contextTokens: 1000 }),
-    row("no-think/cheaperinference/x", { parent: "cinf/x", contextTokens: 200000 }),
+    row("no-think/kumarsumit68439-code/x", { parent: "cinf/x", contextTokens: 200000 }),
   ];
   assert.deepEqual(selectView(rows, spec({ minContextTokens: 100000 })).ids, [
-    "cheaperinference/x",
-    "no-think/cheaperinference/x",
+    "kumarsumit68439-code/x",
+    "no-think/kumarsumit68439-code/x",
   ]);
   // A no-think mirror is not dropped for the base (thinking) row: only for its no-think parent.
   assert.deepEqual(selectView(rows, spec({ excludeIds: ["no-think/cinf/*"] })).ids, [
     "cinf/x",
-    "no-think/cheaperinference/x",
+    "no-think/kumarsumit68439-code/x",
   ]);
-  assert.deepEqual(selectView(rows, spec({ providers: ["cheaperinference"] })).ids, [
-    "cheaperinference/x",
+  assert.deepEqual(selectView(rows, spec({ providers: ["kumarsumit68439-code"] })).ids, [
+    "kumarsumit68439-code/x",
   ]);
 });
 
 test("mirror dedupe runs before the limit, so a cap never spends slots on mirrors", () => {
   const rows = ["a", "b", "c", "d"].flatMap((m) => [
     row(`cinf/${m}`),
-    row(`cheaperinference/${m}`, { parent: `cinf/${m}` }),
+    row(`kumarsumit68439-code/${m}`, { parent: `cinf/${m}` }),
   ]);
   const head = selectView(rows, spec({}, { limit: 3 }));
   assert.deepEqual(head.ids, ["cinf/a", "cinf/b", "cinf/c"]);
   const spread = selectView(rows, spec({}, { limit: 3, spread: "provider" }));
   assert.deepEqual(spread.ids, ["cinf/a", "cinf/b", "cinf/c"]);
   // A favorite mirror does not survive when its parent is in the view.
-  const fav = selectView(rows, spec({}, { limit: 2 }), { favorites: ["cheaperinference/d"] });
+  const fav = selectView(rows, spec({}, { limit: 2 }), { favorites: ["kumarsumit68439-code/d"] });
   assert.deepEqual(fav.ids, ["cinf/a", "cinf/b"]);
 });
 

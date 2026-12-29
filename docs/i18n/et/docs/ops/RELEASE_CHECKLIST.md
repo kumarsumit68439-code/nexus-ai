@@ -36,7 +36,7 @@ npm run test:e2e           # valikuline, kuid soovitatav
 
 `npm-publish.yml` avaldab läbi** npm Trusted Publishing (OIDC)** vaikimisi: `stage-npm` töö (github-hostitud) vahetab GitHub ID-märgi selle käigu lühiajalise npm-mandaadi vastu. — hoidlas ei ole pikaealist npm-luba, 2FA viipa puudub, päritolu on lisatud. See on ümbersõit npm-sanktsioonidest nüüd, mil 2FA vahele jätvad märgid eemaldatakse; see taastab täisautomaatse voo, mis projektil oli kuni v3.8.48-ni, säilitades samal ajal WS1.3 garantii (lekkinud tunnus ei saa üksi avaldada — pole luba).
 
-**Ühekordne seadistamine (omanik):** npmjs.com → pakett `nexusai` → Seaded → _Usaldusväärne väljaandja_ → GitHub: omanik `diegosouzapw`, repo `NexusAI`, töövoog `npm-publish.yml` (keskkond: puudub). Kuni see pole olemas, nurjub automaatne samm `ENEEDAUTH`: uuesti saatmine `publish_mode=staged` (allpool) või `direct` abil.
+**Ühekordne seadistamine (omanik):** npmjs.com → pakett `nexusai` → Seaded → _Usaldusväärne väljaandja_ → GitHub: omanik `kumarsumit68439-code`, repo `NexusAI`, töövoog `npm-publish.yml` (keskkond: puudub). Kuni see pole olemas, nurjub automaatne samm `ENEEDAUTH`: uuesti saatmine `publish_mode=staged` (allpool) või `direct` abil.
 
 Saatke `npm-publish.yml` kandidaadi viitele koos `dry_run=true`, et kinnitada selle tarball ja installida maatriks ilma avaldamata. Käitamise kokkuvõte salvestab SHA-256.
 
@@ -59,9 +59,9 @@ Töövoog npm-publish ei avalda enam otse: see käivitab pakitud tarballi (`chec
 
 **Docker Hub `latest` (nõutav iga stabiilse SemVer avaldamise korral):** `docker-publish` töövoog peab märgistama** mõlemad** `X.Y.Z` ja kui `should-promote-latest.sh` nõustub, on see kõrgeim stabiilne SemVer, `:latest` koos** sama kokkuvõte** . Pärast tööd: jaoturi `latest` kokkuvõte võrdub uue SemVer kokkuvõttega ja `last_updated` teisaldamine. Ärge jätke `:latest` vanemale järgule, kui väljalaskemärkmed räägivad parandustest, mis eksisteerivad ainult gitis. Koostamise kiirkäivituste kasutamine `:latest`; GitOps peaks jätkama `X.Y.Z` kinnitamist. Vaadake [Docker vabastuskanaleid](../guides/DOCKER_GUIDE.md#release-channels) ja #10317.
 
-**Docker Hubi organisatsiooni hoidla (`cheaperinference/nexusai`):** Docker Hub ei saa hoidlat nimeruumide vahel teisaldada, seega säilitab `diegosouzapw/nexusai` oma tõmbamisajaloo ja iga väljalaske ning `mirror-org-dockerhub` töö `docker-publish` kopeerib iga välja antud versiooni (ja `:latest` kui seda edendatakse) `ghcr.io/cheaper-inference/nexusai` -st organisatsiooni hoidlasse. See vajab `DOCKERHUB_ORG_USERNAME` / `DOCKERHUB_ORG_TOKEN` saladusi; ilma nendeta jääb töö roheliseks koos hoiatusega "Docker Hub org peegel jäi vahele" ja teised registrid avaldavad tavapäraselt. Välja antud versiooni seal hiljem avaldamiseks käivitage** Toimingud → Peegelda Docker pilt Docker Hubi org-i → Käivitage töövoog** `version=X.Y.Z` (ja `promote_latest` kõrgeima stabiilse versiooni jaoks): see kopeerib olemasolevad pildid, ilma ümberehituseta. Selle hoidla Docker Hubi ülevaade on käsitsi määratud: seda redigeeriv API lükkab tagasi organisatsiooni juurdepääsulubad. Kleepige faili `deploy/dockerhub/README.md` sisu, sama fail, mille avaldamise töövoog saadab `diegosouzapw/nexusai`.
+**Docker Hubi organisatsiooni hoidla (`kumarsumit68439-code/nexusai`):** Docker Hub ei saa hoidlat nimeruumide vahel teisaldada, seega säilitab `kumarsumit68439-code/nexusai` oma tõmbamisajaloo ja iga väljalaske ning `mirror-org-dockerhub` töö `docker-publish` kopeerib iga välja antud versiooni (ja `:latest` kui seda edendatakse) `ghcr.io/cheaper-inference/nexusai` -st organisatsiooni hoidlasse. See vajab `DOCKERHUB_ORG_USERNAME` / `DOCKERHUB_ORG_TOKEN` saladusi; ilma nendeta jääb töö roheliseks koos hoiatusega "Docker Hub org peegel jäi vahele" ja teised registrid avaldavad tavapäraselt. Välja antud versiooni seal hiljem avaldamiseks käivitage** Toimingud → Peegelda Docker pilt Docker Hubi org-i → Käivitage töövoog** `version=X.Y.Z` (ja `promote_latest` kõrgeima stabiilse versiooni jaoks): see kopeerib olemasolevad pildid, ilma ümberehituseta. Selle hoidla Docker Hubi ülevaade on käsitsi määratud: seda redigeeriv API lükkab tagasi organisatsiooni juurdepääsulubad. Kleepige faili `deploy/dockerhub/README.md` sisu, sama fail, mille avaldamise töövoog saadab `kumarsumit68439-code/nexusai`.
 
-Sama töövoog kopeerib ka kõik väljaanded GHCR pärandpaketti `ghcr.io/diegosouzapw/nexusai` kuni 2027-06-30, nii et selle külge kinnitatud installid värskendatakse pidevalt; selle indeks kannab kirjeldust "teisaldatud `ghcr.io/cheaper-inference/nexusai` sse". See vajab `GHCR_LEGACY_TOKEN` saladust (klassikaline `diegosouzapw` isiklik juurdepääsuluba koos `write:packages`); ilma selleta jääb töö vahele hoiatusega "Pärandi GHCR peegel jäeti vahele".
+Sama töövoog kopeerib ka kõik väljaanded GHCR pärandpaketti `ghcr.io/kumarsumit68439-code/nexusai` kuni 2027-06-30, nii et selle külge kinnitatud installid värskendatakse pidevalt; selle indeks kannab kirjeldust "teisaldatud `ghcr.io/cheaper-inference/nexusai` sse". See vajab `GHCR_LEGACY_TOKEN` saladust (klassikaline `kumarsumit68439-code` isiklik juurdepääsuluba koos `write:packages`); ilma selleta jääb töö vahele hoiatusega "Pärandi GHCR peegel jäeti vahele".
 
 ### Külmutatud väljaande kandidaatpilt
 
@@ -71,7 +71,7 @@ Sama töövoog kopeerib ka kõik väljaanded GHCR pärandpaketti `ghcr.io/diegos
 
 Kui töövoog jõuab vaikeharuni, võib [DigitalOcean Marketplace'i pildi töövoog](../../.github/workflows/digitalocean-marketplace.yml) edukalt toimida** Avalda Docker Hubis** jooksma stabiilse sildi järele. Hoidla muutuja `DO_MARKETPLACE_AUTO` kasutab vaikimisi käsitsi saatmist ainult siis, kui see on määramata või `off`. Kasutage `build` hetktõmmise jaoks ja HTTPS suitsutesti või `submit`, et saata ka testitud hetktõmmis ülevaatamiseks. Automaatne käivitab olemasoleva hetktõmmisega versioonid vahele.
 
-Saatke uuesti koos väljalaskeversiooniga käsitsi. Vaikimisi `submit=false` ehitab ja testib suitsu; `submit=true` esitab samuti. Mõlemad päästikud nõuavad väljalaskemärgendi ja `cheaperinference/nexusai:latest` kokkuvõtteid. Mandaate ja kirje kinnitamiseks vaadake [pildikomplekti](../../deploy/digitalocean/README.md).
+Saatke uuesti koos väljalaskeversiooniga käsitsi. Vaikimisi `submit=false` ehitab ja testib suitsu; `submit=true` esitab samuti. Mõlemad päästikud nõuavad väljalaskemärgendi ja `kumarsumit68439-code/nexusai:latest` kokkuvõtteid. Mandaate ja kirje kinnitamiseks vaadake [pildikomplekti](../../deploy/digitalocean/README.md).
 
 ## Kiirparanduse kiirrada (silt `hotfix`)
 
@@ -385,19 +385,19 @@ Käivitage tõeline lõikamine kuivalt, kuni 3.9.0 vabastuskülm on veel avatud 
 
 ```bash
 # 1. Dry-run on the current tip with rehearsal parameters
-npm run release:dry-run-lts-cut -- --target-version 3.8.58 --previous-tag v3.8.57 \
+npm run release:dry-run-lts-cut -- --target-version 3.8.58 --previous-tag v1.0.0 \
   --advisory freeze,base-green
 
 # 2. Execute against a FORK remote (origin, or any remote whose URL is the canonical
 #    repository, is refused; every step asks for confirmation on the terminal)
 git remote add rehearsal https://github.com/<you>/NexusAI.git
 node scripts/release/dry-run-lts-cut.mjs --execute --remote rehearsal \
-  --target-version 3.8.58 --previous-tag v3.8.57 --advisory freeze,base-green
+  --target-version 3.8.58 --previous-tag v1.0.0 --advisory freeze,base-green
 
 # 3. Exercise the dormant workflows in the fork (workflow_dispatch where the dry-run
 #    reports a canonical-repository pin), then roll back
 node scripts/release/dry-run-lts-cut.mjs --execute --rollback --remote rehearsal \
-  --target-version 3.8.58 --previous-tag v3.8.57 --advisory freeze,base-green
+  --target-version 3.8.58 --previous-tag v1.0.0 --advisory freeze,base-green
 ```
 
 Arendamise tõkestus on üles ehitatud git torustikuga (tööpuud pole puudutatud) ja tõrjub samad viis faili nagu tsükliliselt avatud tagatis: `package.json`, `open-sse/package.json`, `electron/package.json`, `package-lock.json` ja `docs/openapi.yaml`. Sektsioon `[4.0.0]` CHANGELOG ja selle i18n peeglid avatakse `develop` hiljem, enne selle esimest PR. Skript ei muutu kunagi npm dist-tags — harjutab neid, mis on kriimustatud pakendil.
@@ -410,7 +410,7 @@ Arendamise tõkestus on üles ehitatud git torustikuga (tööpuud pole puudutatu
 gh workflow run preview-artifact.yml -f pr_number=<N>   # or add the `preview-artifact` label
 gh run download <run-id> --name preview-artifact-pr<N>-<sha7> --dir preview
 cd preview && sha256sum -c SHA256SUMS
-gh attestation verify nexusai-*.tgz --repo cheaper-inference/NexusAI
+gh attestation verify nexusai-*.tgz --repo kumarsumit68439-code/nexus-ai
 npm install -g ./nexusai-*.tgz                          # preview install
 ```
 

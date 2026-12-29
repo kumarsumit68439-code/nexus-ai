@@ -8,7 +8,7 @@ import type {
 
 // Canonical ids and aliases from the provider registry and the dashboard's featuredProviders.ts.
 export const SPONSOR_PROVIDER_IDS = [
-  "cheaperinference",
+  "kumarsumit68439-code",
   "cinf",
   "kimi",
   "kimi-coding",
@@ -21,7 +21,7 @@ export const SPONSOR_PROVIDER_IDS = [
 
 // Match the resilience category and the registry's passthrough-model capability.
 export const SPONSOR_RESILIENCE_PEERS = {
-  cheaperinference: "synthetic",
+  kumarsumit68439-code: "synthetic",
   cinf: "synthetic",
   kimi: "openai",
   "kimi-coding": "cursor",

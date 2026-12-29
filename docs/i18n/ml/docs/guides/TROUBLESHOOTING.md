@@ -219,7 +219,7 @@ Avast and AVG run a heuristic that flags plain-text/Markdown files containing ma
      [System.IO.File]::ReadAllBytes("$PWD\NexusAI.Setup.<version>.exe"))
    [Convert]::ToBase64String($b)
    ```
-   ഔട്ട്പുട്ട് `latest.yml` → `sha512` മായി പൊരുത്തപ്പെടണം. ഇല്ലെങ്കിൽ, ഫയൽ ഇല്ലാതാക്കി [GitHub റിലീസ് പേജിൽ](https://github.com/cheaper-inference/NexusAI/releases) നിന്ന് മാത്രം വീണ്ടും ഡൗൺലോഡ് ചെയ്യുക.
+   ഔട്ട്പുട്ട് `latest.yml` → `sha512` മായി പൊരുത്തപ്പെടണം. ഇല്ലെങ്കിൽ, ഫയൽ ഇല്ലാതാക്കി [GitHub റിലീസ് പേജിൽ](https://github.com/kumarsumit68439-code/nexus-ai/releases) നിന്ന് മാത്രം വീണ്ടും ഡൗൺലോഡ് ചെയ്യുക.
 2. **+ ഒഴിവാക്കൽ പുനഃസ്ഥാപിക്കുക** — ക്വാറൻ്റൈനിൽ നിന്ന് റോൾഡ്-ബാക്ക് ഇനങ്ങൾ പുനഃസ്ഥാപിക്കുകയും `%LOCALAPPDATA%\Programs\NexusAI` (Kaspersky → ക്രമീകരണങ്ങൾ → ഭീഷണികളും ഒഴിവാക്കലുകളും) എന്നതിനായി ഒരു ഒഴിവാക്കൽ ചേർക്കുകയും തുടർന്ന് വീണ്ടും ഇൻസ്റ്റാൾ ചെയ്യുക.
 3. **തെറ്റായ പോസിറ്റീവ് റിപ്പോർട്ട് ചെയ്യുക** — <https://opentip.kaspersky.com/>. ഉപയോക്താവ് സമർപ്പിച്ച FP റിപ്പോർട്ടുകൾ യഥാർത്ഥത്തിൽ അനുവദനീയമായ ലിസ്റ്റിംഗ് വേഗത്തിലാക്കുന്നു.
 
@@ -403,7 +403,7 @@ v3.8.0-ന് _മുമ്പ്_ ഇംപോർട്ട് ചെയ്ത �
 2. **സ്ഥിരമായ പരിഹാരം:** നിങ്ങളുടെ `docker run` കമാൻഡിൽ `-p 127.0.0.1:20128:20128` ഉപയോഗിച്ച് IPv4-ലേക്ക് വ്യക്തമായി ബൈൻഡ് ചെയ്യുക:
    ```bash
    docker run -d --name nexusai --restart unless-stopped --stop-timeout 40 \
-     -p 127.0.0.1:20128:20128 -v nexusai-data:/app/data cheaperinference/nexusai:latest
+     -p 127.0.0.1:20128:20128 -v nexusai-data:/app/data kumarsumit68439-code/nexusai:latest
    ```
    ഇത് IPv4 ബൈൻഡ് നിർബന്ധമാക്കുകയും എല്ലാ ഹോസ്റ്റ് ഇന്റർഫേസുകളിലും പ്രോക്സി തുറന്നുകാട്ടുന്നത് ഒഴിവാക്കുകയും ചെയ്യുന്നു.
 
@@ -807,7 +807,7 @@ nexusai serve --ready-timeout 180000
 
 ## ഇപ്പോഴും കുടുങ്ങിയിട്ടുണ്ടോ?
 
-- **GitHub പ്രശ്നങ്ങൾ** : [github.com/cheaper-inference/NexusAI/issues](https://github.com/cheaper-inference/NexusAI/issues)
+- **GitHub പ്രശ്നങ്ങൾ** : [github.com/kumarsumit68439-code/nexus-ai/issues](https://github.com/kumarsumit68439-code/nexus-ai/issues)
 - **വാസ്തുവിദ്യ** : ആന്തരിക വിശദാംശങ്ങൾക്ക് [`docs/architecture/ARCHITECTURE.md`](../architecture/ARCHITECTURE.md) കാണുക
 - **API റഫറൻസ്** : എല്ലാ അവസാന പോയിൻ്റുകൾക്കും [`docs/reference/API_REFERENCE.md`](../reference/API_REFERENCE.md) കാണുക
 - **ആരോഗ്യ ഡാഷ്ബോർഡ്** : പരിശോധിക്കുക** ഡാഷ്ബോർഡ് → ആരോഗ്യം** തത്സമയ സിസ്റ്റം സ്റ്റാറ്റസിനായി

@@ -10,7 +10,7 @@
 
 ```bash
 mkdir nexusai && cd nexusai
-BASE=https://raw.githubusercontent.com/cheaper-inference/NexusAI/v3.8.56
+BASE=https://raw.githubusercontent.com/kumarsumit68439-code/nexus-ai/v1.0.0
 curl -fsSLO "$BASE/docker-compose.selfhost.yml"
 curl -fsSLO "$BASE/.env.selfhost.example"
 cp .env.selfhost.example .env      # then edit the 2 lines marked "EDIT ME"
@@ -51,7 +51,7 @@ I-download ang dalawang self-host na file sa isang walang laman na direktoryo, n
 
 ```bash
 mkdir nexusai && cd nexusai
-BASE=https://raw.githubusercontent.com/cheaper-inference/NexusAI/v3.8.56
+BASE=https://raw.githubusercontent.com/kumarsumit68439-code/nexus-ai/v1.0.0
 curl -fsSLO "$BASE/docker-compose.selfhost.yml"
 curl -fsSLO "$BASE/.env.selfhost.example"
 cp .env.selfhost.example .env
@@ -84,7 +84,7 @@ Ang iba pang mga variable (`DASHBOARD_PORT`, `API_PORT`, `LIVE_WS_PORT`, `NEXUSA
 docker compose -f docker-compose.selfhost.yml up -d
 ```
 
-Hilahin ang `cheaperinference/nexusai:latest` (multi-arch AMD64 + ARM64, ~ 530 MB compressed) at `redis:8.8.5-alpine`, magsisimula pareho, at hintaying maging malusog Redis bago mag-boot ang app.
+Hilahin ang `kumarsumit68439-code/nexusai:latest` (multi-arch AMD64 + ARM64, ~ 530 MB compressed) at `redis:8.8.5-alpine`, magsisimula pareho, at hintaying maging malusog Redis bago mag-boot ang app.
 
 ### Hakbang 3 — I-verify (30 s)
 
@@ -134,7 +134,7 @@ Para sa pagpipilian ng provider, tingnan ang [Free Tiers Guide](./FREE-TIERS-GUI
 
 ## Pagsusukat ng lalagyan
 
-Ang imahe ay pins `NEXUSAI_MEMORY_MB=1024`. Sapat na iyon para sa dashboard at light chat.** Mga ahente ng coding** (`POST /v1/responses` mula sa Claude Code, Codex, Grok, …) ay nagpapanatili ng maraming malalaking context graph sa panahon ng compression at maaaring i-abort ang V8 sa ~ 12 GiB old-space sa ilalim ng dalawang magkakapatong na mahabang konteksto ( [#7849](https://github.com/cheaper-inference/NexusAI/issues/7849) ).
+Ang imahe ay pins `NEXUSAI_MEMORY_MB=1024`. Sapat na iyon para sa dashboard at light chat.** Mga ahente ng coding** (`POST /v1/responses` mula sa Claude Code, Codex, Grok, …) ay nagpapanatili ng maraming malalaking context graph sa panahon ng compression at maaaring i-abort ang V8 sa ~ 12 GiB old-space sa ilalim ng dalawang magkakapatong na mahabang konteksto ( [#7849](https://github.com/kumarsumit68439-code/nexus-ai/issues/7849) ).
 
 Nagde-default `.env.selfhost.example` sa `NEXUSAI_MEMORY_MB=2048` — isang ligtas na palapag para sa isang user na nagpapatakbo ng mga ahente ng coding. Itaas ito kung nagpapaypay ka ng maraming modelo nang magkatulad (fusion combos) o pindutin ang `FATAL ERROR: Reached heap limit`:
 
@@ -160,7 +160,7 @@ Direkta nitong pinapatakbo ang Next.js standalone server sa iyong host, sa pareh
 Mula sa pinagmulan (development lang — hindi isang deploy path):
 
 ```bash
-git clone https://github.com/cheaper-inference/NexusAI.git
+git clone https://github.com/kumarsumit68439-code/nexus-ai.git
 cd NexusAI
 npm install
 npm run build && npm start

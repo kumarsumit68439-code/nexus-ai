@@ -41,8 +41,8 @@ Bu Davranış Kuralları tüm topluluk alanlarında geçerlidir ve ayrıca bir b
 ## Yaptırım
 
 Taciz edici, taciz edici veya başka bir şekilde kabul edilemez davranış örnekleri, şu adreste özel bir güvenlik danışmanlığı açarak yaptırımdan sorumlu topluluk liderlerine bildirilebilir:
-<https://github.com/cheaper-inference/NexusAI/security/advisories/new>
-veya bakımcıya diegosouza.pw@outlook.com adresinden e-posta göndererek. Güvenlik açısından hassas olaylar için bkz [`SECURITY.md`](SECURITY.md). Tüm şikayetler derhal ve adil bir şekilde incelenecek ve soruşturulacaktır.
+<https://github.com/kumarsumit68439-code/nexus-ai/security/advisories/new>
+veya bakımcıya sumitjilowa34@gmail.com adresinden e-posta göndererek. Güvenlik açısından hassas olaylar için bkz [`SECURITY.md`](SECURITY.md). Tüm şikayetler derhal ve adil bir şekilde incelenecek ve soruşturulacaktır.
 
 Tüm topluluk liderleri, herhangi bir olayı bildiren kişinin mahremiyetine ve güvenliğine saygı göstermekle yükümlüdür.
 

@@ -39,7 +39,7 @@ NexusAI שולחת אפליקציית שולחן עבודה חוצת פלטפו�
 | `electron-builder` | `^26.18.0`                                                        |
 | `electron-updater` | `^6.8.11`                                                         |
 | `better-sqlite3`   | root `^13.0.3` (Node-API בונה מראש של — ללא בנייה מחדש Electron ) |
-| גרסת האפליקציה     | `3.8.56`                                                          |
+| גרסת האפליקציה     | `1.0.0`                                                          |
 | מזהה אפליקציה      | `online.nexusai.desktop`                                        |
 | שם המוצר           | `NexusAI`                                                       |
 
@@ -208,7 +208,7 @@ spawn(process.execPath, [serverScript], {
 
 ## עדכון אוטומטי
 
-משתמש `electron-updater` עם ספק GitHub (`cheaper-inference/NexusAI`).
+משתמש `electron-updater` עם ספק GitHub (`kumarsumit68439-code/nexus-ai`).
 
 - `autoDownload = false`, `autoInstallOnAppQuit = true`
 - אירועים שהועברו למעבד באמצעות `update-status` IPC: `checking`, `available`, `not-available`, `downloading` (עם `percent`), `downloaded`, `error`
@@ -327,7 +327,7 @@ npm run electron:build:win
 - `NexusAI-X.Y.Z-mac.dmg`, `NexusAI-X.Y.Z-arm64-mac.dmg` (macOS)
 - `NexusAI-X.Y.Z.AppImage`, `nexusai-desktop_X.Y.Z_amd64.deb` (Linux)
 
-מהדורות מתפרסמות ל- GitHub Releases (`cheaper-inference/NexusAI`), וזה גם המקום שבו `electron-updater` בודק אם יש גרסאות חדשות.
+מהדורות מתפרסמות ל- GitHub Releases (`kumarsumit68439-code/nexus-ai`), וזה גם המקום שבו `electron-updater` בודק אם יש גרסאות חדשות.
 
 ## פתרון בעיות
 

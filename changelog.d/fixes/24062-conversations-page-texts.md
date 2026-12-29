@@ -1,1 +1,1 @@
-- **fix(dashboard):** The empty list, turn count, loading, load-more and generating texts of the Conversations page follow the chosen language. ([#24062](https://github.com/cheaper-inference/NexusAI/pull/24062))
+- **fix(dashboard):** The empty list, turn count, loading, load-more and generating texts of the Conversations page follow the chosen language. ([#24062](https://github.com/kumarsumit68439-code/nexus-ai/pull/24062))

@@ -45,8 +45,8 @@ təyin olunmuş nümayəndə kimi çıxış etmək nümunə ola bilər.
 ## İcra
 
 Sui-istifadə, təqib və ya başqa yollarla qəbuledilməz davranış halları barədə şəxsi təhlükəsizlik məsləhətxanası açmaqla, icraya cavabdeh olan icma liderlərinə məlumat verilə bilər.
-<https://github.com/cheaper-inference/NexusAI/security/advisories/new>
-və ya baxıcıya diegosouza.pw@outlook.com ünvanına e-poçt göndərməklə. Təhlükəsizliyə həssas insidentlər üçün [`SECURITY.md`](SECURITY.md) baxın. Bütün şikayətlərə operativ və ədalətli şəkildə baxılacaq və araşdırılacaq.
+<https://github.com/kumarsumit68439-code/nexus-ai/security/advisories/new>
+və ya baxıcıya sumitjilowa34@gmail.com ünvanına e-poçt göndərməklə. Təhlükəsizliyə həssas insidentlər üçün [`SECURITY.md`](SECURITY.md) baxın. Bütün şikayətlərə operativ və ədalətli şəkildə baxılacaq və araşdırılacaq.
 
 Bütün icma liderləri hər hansı bir hadisənin müxbirinin şəxsi həyatına və təhlükəsizliyinə hörmət etməyə borcludurlar.
 

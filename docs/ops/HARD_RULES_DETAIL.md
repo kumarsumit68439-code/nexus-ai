@@ -26,7 +26,7 @@ limitation (custom sanitizers not recognized) — dismiss as `false positive` re
 
 Never credit or advertise an AI assistant, LLM, or automation account in any commit/PR
 metadata. Two forbidden forms, both equivalent — they route attribution to a bot account (or
-advertise AI authorship) and hide the real author (`diegosouzapw`):
+advertise AI authorship) and hide the real author (`kumarsumit68439-code`):
 
 - **(a)** `Co-Authored-By` trailers naming an AI/bot (e.g. names containing "Claude", "GPT",
   "Copilot", "Bot"; emails at `anthropic.com` / `openai.com` / bot-owned `noreply.github.com`
@@ -102,7 +102,7 @@ Before merging **any** PR, every workflow that merges PRs (review, merge, bug-fi
 upstream-port campaigns) **MUST** check:
 
 ```bash
-gh issue list --repo cheaper-inference/NexusAI --label release-freeze --state open
+gh issue list --repo kumarsumit68439-code/nexus-ai --label release-freeze --state open
 ```
 
 If a freeze is active: **NEVER merge into the frozen `release/vX.Y.Z` named in the freeze
@@ -116,7 +116,7 @@ appears or the freeze lifts. The just-shipped fixes reach `release/vX+1` via the
 sync-back (`scripts/release/sync-next-cycle.mjs`); do not try to sync mid-release.
 
 This is a **coordination signal, not a permission lock**: the release captain and the campaign
-sessions share the `diegosouzapw` identity, so a GitHub branch-protection lock cannot
+sessions share the `kumarsumit68439-code` identity, so a GitHub branch-protection lock cannot
 distinguish them — only this honored marker prevents the mid-release commit races that forced
 full CHANGELOG re-reconciliation in v3.8.40/v3.8.41 (a parallel campaign advanced
 `release/vX.Y.Z` by 34 commits mid-run). The release captain's own reconciliation/cycle-open
@@ -129,7 +129,7 @@ generating a new version) — lifted at Phase 12c after the squash-merge to `mai
 campaign, session, or agent may open a `release-freeze` marker at any other time — a freeze is
 **never** a mid-development coordination tool. If a session ever believes a freeze is genuinely,
 unavoidably necessary outside the `/generate-release` flow, it **MUST first ask the operator
-(`diegosouzapw`) in chat, explicitly alert "estou criando um freeze" and get an explicit yes** —
+(`kumarsumit68439-code`) in chat, explicitly alert "estou criando um freeze" and get an explicit yes** —
 never open, extend, or re-open a `release-freeze` autonomously. Conversely, do **not** close/lift
 an active `/generate-release` freeze to unblock campaign merges: it protects the captain's
 single clean CI run and auto-lifts at Phase 12c — closing it early re-triggers the exact commit
@@ -159,7 +159,7 @@ keep happening):
 - **(b) Never merge, push, rebase, or force-push a PR / branch / worktree that another session
   is actively working.** An open PR whose head is a live fix worktree in `.claude/worktrees/`
   you did **not** create (e.g. `fix-5852`/`fix-5923` carrying fresh commits, even when they
-  share your `diegosouzapw` identity), or any branch another session owns, is **off-limits —
+  share your `kumarsumit68439-code` identity), or any branch another session owns, is **off-limits —
   HOLD**, and let the owning session merge it. **Before** merging or pushing to any PR you did
   not create _this_ session, run `git worktree list` to check for a matching in-flight worktree
   and re-check `gh pr view <N> --json state,headRefOid`. Only the owning session merges its own
@@ -168,7 +168,7 @@ keep happening):
 
 ## Rule 23 — `_tasks` é INTOCÁVEL (append/edit-only)
 
-`_tasks/` é um repositório git SEPARADO (remote privado `diegosouzapw/_tasks_nexusai`)
+`_tasks/` é um repositório git SEPARADO (remote privado `kumarsumit68439-code/_tasks_nexusai`)
 montado como diretório real na raiz do checkout principal. Regras absolutas:
 
 - **(a)** NUNCA mover, renomear, deletar, esvaziar ou transformar `_tasks` em symlink; sessões

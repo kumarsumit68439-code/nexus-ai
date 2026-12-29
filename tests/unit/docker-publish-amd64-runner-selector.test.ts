@@ -159,7 +159,7 @@ test("the omni-build preflight is skipped once amd64 leaves the slot", () => {
   const base: Context = {
     "github.event_name": "push",
     "needs.prepare.outputs.skip": "false",
-    "github.repository": "cheaper-inference/NexusAI",
+    "github.repository": "kumarsumit68439-code/nexus-ai",
     ...VPS_ON,
   };
   assert.equal(evaluate(condition, base), true);

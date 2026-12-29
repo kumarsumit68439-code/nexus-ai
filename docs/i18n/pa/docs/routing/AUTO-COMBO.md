@@ -164,10 +164,10 @@ Auto-scoring selects best provider/model per request
 ## ਅਸਲ ਮਾਡਲ ID ਨਾਲ ਮੇਲ ਖਾਂਦੇ Combo ਨਾਮ
 
 ਜਿਸ Combo ਦਾ `name` ਕਿਸੇ bare model id (ਉਦਾਹਰਨ ਵਜੋਂ, ਇੱਕ Combo ਜਿਸਦਾ ਨਾਮ
-`gpt-5.5` ਹੈ) ਨਾਲ ਇਕਸਾਰ ਹੋਵੇ, ਉਹ **ਜਾਣ-ਬੁੱਝ ਕੇ ਵਰਤਿਆ ਜਾਣ ਵਾਲਾ ਅਤੇ ਸਮਰਥਿਤ ਪੈਟਰਨ** ਹੈ, ਕੋਈ ਬੱਗ ਨਹੀਂ: ਇਹ [#6940](https://github.com/cheaper-inference/NexusAI/issues/6940) ਵਿੱਚ ਦਸਤਾਵੇਜ਼ਬੱਧ per-model-id provider fallback ਦਾ ਢੰਗ ਹੈ। ਕਿਉਂਕਿ Combo resolution, bare-model-id resolution ਤੋਂ ਪਹਿਲਾਂ ਜਾਂਚਿਆ ਜਾਂਦਾ ਹੈ
+`gpt-5.5` ਹੈ) ਨਾਲ ਇਕਸਾਰ ਹੋਵੇ, ਉਹ **ਜਾਣ-ਬੁੱਝ ਕੇ ਵਰਤਿਆ ਜਾਣ ਵਾਲਾ ਅਤੇ ਸਮਰਥਿਤ ਪੈਟਰਨ** ਹੈ, ਕੋਈ ਬੱਗ ਨਹੀਂ: ਇਹ [#6940](https://github.com/kumarsumit68439-code/nexus-ai/issues/6940) ਵਿੱਚ ਦਸਤਾਵੇਜ਼ਬੱਧ per-model-id provider fallback ਦਾ ਢੰਗ ਹੈ। ਕਿਉਂਕਿ Combo resolution, bare-model-id resolution ਤੋਂ ਪਹਿਲਾਂ ਜਾਂਚਿਆ ਜਾਂਦਾ ਹੈ
 (`getComboForModel()` in `src/sse/services/model.ts`), ਇਸ ਲਈ bare id
 `gpt-5.5` ਲਈ ਕੀਤੀ ਗਈ ਬੇਨਤੀ ਸਿੱਧੀ ਕਿਸੇ ਇੱਕ provider ਕੋਲ ਜਾਣ ਦੀ ਬਜਾਏ Combo ਦੇ targets (ਜਿਵੇਂ
-`acme-responses/gpt-5.5`, `backup-responses/gpt-5.5`) ਰਾਹੀਂ ਰੂਟ ਕੀਤੀ ਜਾਂਦੀ ਹੈ — ਇਸ ਨਾਲ [#3227/#3233](https://github.com/cheaper-inference/NexusAI/issues/3227) ਲਈ ਬਣਾਈ ਗਈ combo-before-rewrite precedence ਦੁਬਾਰਾ ਵਰਤੀ ਜਾਂਦੀ ਹੈ ਅਤੇ ਇਸ ਦੀ regression ਜਾਂਚ `tests/unit/responses-combo-resolution-3227.test.ts` ਅਤੇ `tests/unit/combo-name-codex-responses-rewrite.test.ts` ਦੁਆਰਾ ਕੀਤੀ ਜਾਂਦੀ ਹੈ।
+`acme-responses/gpt-5.5`, `backup-responses/gpt-5.5`) ਰਾਹੀਂ ਰੂਟ ਕੀਤੀ ਜਾਂਦੀ ਹੈ — ਇਸ ਨਾਲ [#3227/#3233](https://github.com/kumarsumit68439-code/nexus-ai/issues/3227) ਲਈ ਬਣਾਈ ਗਈ combo-before-rewrite precedence ਦੁਬਾਰਾ ਵਰਤੀ ਜਾਂਦੀ ਹੈ ਅਤੇ ਇਸ ਦੀ regression ਜਾਂਚ `tests/unit/responses-combo-resolution-3227.test.ts` ਅਤੇ `tests/unit/combo-name-codex-responses-rewrite.test.ts` ਦੁਆਰਾ ਕੀਤੀ ਜਾਂਦੀ ਹੈ।
 
 ਕਿਸੇ Combo ਨੂੰ ਅਜਿਹੇ ਨਾਮ ਨਾਲ ਬਣਾਉਣਾ ਜਾਂ ਉਸਦਾ ਨਾਮ ਬਦਲਣਾ ਜੋ ਕਿਸੇ ਅਸਲ ਮਾਡਲ id ਨੂੰ ਛਾਂਹ ਦੇਵੇ, **ਕਦੇ ਵੀ ਰੱਦ ਨਹੀਂ ਕੀਤਾ ਜਾਂਦਾ** — ਅਜਿਹਾ ਕਰਨਾ ਇਸ ਦਸਤਾਵੇਜ਼ਬੱਧ workflow ਨੂੰ ਤੋੜ ਦੇਵੇਗਾ। ਇਸ ਦੀ ਬਜਾਏ
 (#8530), `POST /api/combos` ਅਤੇ `PUT /api/combos/[id]` response ਵਿੱਚ ਇੱਕ non-blocking
@@ -201,7 +201,7 @@ curl -X POST http://localhost:20128/v1/chat/completions \
 - **`auto` ਤੁਹਾਡੇ ਕੰਬੋਜ਼ ਦੀ ਵਰਤੋਂ ਨਹੀਂ ਕਰਦਾ।** `auto`/`auto/*` ਆਪਣਾ zero-config ਉਮੀਦਵਾਰ ਪੂਲ ਬਣਾਉਂਦਾ ਹੈ ਅਤੇ ਸਥਾਈ ਕੰਬੋਜ਼ ਨਾਲ ਤਾਂ ਹੀ ਸਲਾਹ ਕਰਦਾ ਹੈ ਜੇ ਕਿਸੇ ਕੰਬੋ ਦਾ ਨਾਮ ਸ਼ਾਬਦਿਕ ਤੌਰ 'ਤੇ `auto` ਹੋਵੇ (ਇਸ ਦੀ ਸਿਫ਼ਾਰਸ਼ ਨਹੀਂ ਕੀਤੀ ਜਾਂਦੀ)। ਕਿਸੇ ਕੰਬੋ ਰਾਹੀਂ ਰੂਟ ਕਰਨ ਲਈ ਉਸਦਾ ਬਿਲਕੁਲ ਸਹੀ ਨਾਮ ਭੇਜੋ — `auto` ਨਹੀਂ।
 - **`openrouter/auto` ਇੱਕ ਅਸਲ ਭੁਗਤਾਨਯੋਗ OpenRouter ਉਤਪਾਦ ਹੈ** ("Auto Best Available"), NexusAI ਦਾ alias ਨਹੀਂ। ਇਹ OpenRouter ਰਜਿਸਟਰੀ (`open-sse/config/providers/registry/openrouter/index.ts`) ਦੀ ਇਕੱਲੀ ਸਥਿਰ ਮਾਡਲ ਐਂਟਰੀ ਹੈ ਅਤੇ ਇਸ ਦਾ ਬਿਲ ਵੱਖਰੇ ਤੌਰ 'ਤੇ ਲਿਆ ਜਾਂਦਾ ਹੈ। ਇਸਨੂੰ `auto` ਪੂਲਾਂ ਵਿੱਚੋਂ ਬਾਹਰ ਰੱਖਣ ਲਈ ਸੈਟਿੰਗਾਂ → ਰੂਟਿੰਗ → ਭੁਗਤਾਨਯੋਗ ਮਾਡਲ ਲੁਕਾਓ ਦੀ ਵਰਤੋਂ ਕਰੋ।
 
-ਇਸ ਦਸਤਾਵੇਜ਼ ਵਿੱਚ ਦਰਜ ਕੀਤੀ ਗਈ ਮੂਲ ਉਲਝਣ ਲਈ [#7992](https://github.com/cheaper-inference/NexusAI/issues/7992) ਅਤੇ [#7111](https://github.com/cheaper-inference/NexusAI/issues/7111) ਵੇਖੋ।
+ਇਸ ਦਸਤਾਵੇਜ਼ ਵਿੱਚ ਦਰਜ ਕੀਤੀ ਗਈ ਮੂਲ ਉਲਝਣ ਲਈ [#7992](https://github.com/kumarsumit68439-code/nexus-ai/issues/7992) ਅਤੇ [#7111](https://github.com/kumarsumit68439-code/nexus-ai/issues/7111) ਵੇਖੋ।
 
 <a id="how-it-works-persisted-auto-combos"></a>
 

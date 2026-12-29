@@ -43,7 +43,7 @@ Ir-regola tal-75 minuta ma taqbadx build li GitHub ikun diġà qata’ qalbu min
 
 ## Unitajiet tar-runner: KillMode
 
-Il-`KillMode=process` default tar-runner iħalli `Runner.Worker → npm → next-build` jaħdem meta unità titwaqqaf jew terġa’ tinbeda — build orfni jibqa’ jikkonsma r-RAM u s-CPU mingħajr job marbut miegħu. Kull unità ta’ NexusAI għandha drop-in (`/etc/systemd/system/actions.runner.diegosouzapw-NexusAI.<name>.service.d/10-killmode.conf`) b’`KillMode=mixed`: l-ewwel jintbagħat SIGTERM lil-listener, imbagħad SIGKILL liċ-cgroup kollu f’`TimeoutStop`. Dan jidħol fis-seħħ meta l-unità terġa’ tinbeda — erġa’ ibda **runner wieħed kull darba, u biss meta ma jkunx qed jintuża**, bil-verifika li mhuwiex qed jintuża u r-restart fl-istess command.
+Il-`KillMode=process` default tar-runner iħalli `Runner.Worker → npm → next-build` jaħdem meta unità titwaqqaf jew terġa’ tinbeda — build orfni jibqa’ jikkonsma r-RAM u s-CPU mingħajr job marbut miegħu. Kull unità ta’ NexusAI għandha drop-in (`/etc/systemd/system/actions.runner.kumarsumit68439-code-NexusAI.<name>.service.d/10-killmode.conf`) b’`KillMode=mixed`: l-ewwel jintbagħat SIGTERM lil-listener, imbagħad SIGKILL liċ-cgroup kollu f’`TimeoutStop`. Dan jidħol fis-seħħ meta l-unità terġa’ tinbeda — erġa’ ibda **runner wieħed kull darba, u biss meta ma jkunx qed jintuża**, bil-verifika li mhuwiex qed jintuża u r-restart fl-istess command.
 
 ## Regoli operattivi
 

@@ -22,7 +22,7 @@ Thank you for your interest in contributing! This guide covers everything you ne
 ### Klon og installer
 
 ```bash
-git clone https://github.com/cheaper-inference/NexusAI.git
+git clone https://github.com/kumarsumit68439-code/nexus-ai.git
 cd NexusAI
 npm ci --ignore-scripts
 npm run setup:dev
@@ -408,7 +408,7 @@ Skriv enhetstester i `tests/unit/` som minst dekker:
 
 6. Åpne PR og legg til `Closes #<issue>` i beskrivelsen.
 
-[Rapporter en endring til en gratis plan](https://github.com/cheaper-inference/NexusAI/issues/new?template=free_tier_change.yml). Når problemskriving er aktivert, åpner den daglige detektoren `catalog-drift` problemer som alle kan plukke opp.
+[Rapporter en endring til en gratis plan](https://github.com/kumarsumit68439-code/nexus-ai/issues/new?template=free_tier_change.yml). Når problemskriving er aktivert, åpner den daglige detektoren `catalog-drift` problemer som alle kan plukke opp.
 
 ---
 
@@ -447,4 +447,4 @@ Bruk deretter `/deploy-vps-*-cc`-ferdighetene, som synkroniserer `dist/` til den
 - **API Referanse** : Se [`docs/reference/API_REFERENCE.md`](docs/reference/API_REFERENCE.md)
 - **Sikkerhetsdokumenter** : [`docs/security/CLI_TOKEN.md`](docs/security/CLI_TOKEN.md), [`docs/security/ROUTE_GUARD_TIERS.md`](docs/security/ROUTE_GUARD_TIERS.md), [`docs/security/ERROR_SANITIZATION.md`](docs/security/ERROR_SANITIZATION.md), [`docs/security/PUBLIC_CREDS.md`](docs/security/PUBLIC_CREDS.md)
 - **Ops-dokumenter** : [`docs/ops/SQLITE_RUNTIME.md`](docs/ops/SQLITE_RUNTIME.md)
-- **Problemer** : [github.com/cheaper-inference/NexusAI/issues](https://github.com/cheaper-inference/NexusAI/issues)
+- **Problemer** : [github.com/kumarsumit68439-code/nexus-ai/issues](https://github.com/kumarsumit68439-code/nexus-ai/issues)

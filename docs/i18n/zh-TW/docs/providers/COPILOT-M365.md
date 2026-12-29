@@ -168,8 +168,8 @@ NexusAI掃描HAR中的 Chathub WebSocket URL，提取`access_token`和`chathubPa
 
 ## 參考
 
-- 問題： [#12779](https://github.com/cheaper-inference/NexusAI/issues/12779)
-- 討論： [#12756](https://github.com/cheaper-inference/NexusAI/discussions/12756)
+- 問題： [#12779](https://github.com/kumarsumit68439-code/nexus-ai/issues/12779)
+- 討論： [#12756](https://github.com/kumarsumit68439-code/nexus-ai/discussions/12756)
 - 來源： `src/shared/constants/providers/web-cookie.ts` （提供者定義）
 - HAR導入： `src/shared/utils/m365HarImport.ts`
 - 憑證欄位： `src/shared/providers/webSessionCredentials.ts`

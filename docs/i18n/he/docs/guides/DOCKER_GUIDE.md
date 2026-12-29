@@ -39,7 +39,7 @@ docker run -d \
   --stop-timeout 40 \
   -p 20128:20128 \
   -v nexusai-data:/app/data \
-  cheaperinference/nexusai:latest
+  kumarsumit68439-code/nexusai:latest
 ```
 
 ## עם קובץ סביבה
@@ -55,7 +55,7 @@ docker run -d \
   --env-file .env \
   -p 20128:20128 \
   -v nexusai-data:/app/data \
-  cheaperinference/nexusai:latest
+  kumarsumit68439-code/nexusai:latest
 ```
 
 ## Docker Compose
@@ -322,7 +322,7 @@ docker build --target runner-base \
 
 ### זמן ריצה RAM עבור סוכני קידוד
 
-ברירת המחדל של 1 GiB Docker היא רצפת dashboard/light-chat, לא גודל ייצור. גופי `POST /v1/responses` ארוכים (מאות הודעות, עשרות כלים) שומרים על גרפים מרובים בזיכרון במהלך הדחיסה. שתי בקשות חופפות ~ 3 MiB / ~ 750k-token ביטלו את V8 בשעה** 12 GiB** old-space (`FATAL ERROR: Reached heap limit`) וגם פגע ב-16 GiB cgroup OOM. ראה [#7849](https://github.com/cheaper-inference/NexusAI/issues/7849).
+ברירת המחדל של 1 GiB Docker היא רצפת dashboard/light-chat, לא גודל ייצור. גופי `POST /v1/responses` ארוכים (מאות הודעות, עשרות כלים) שומרים על גרפים מרובים בזיכרון במהלך הדחיסה. שתי בקשות חופפות ~ 3 MiB / ~ 750k-token ביטלו את V8 בשעה** 12 GiB** old-space (`FATAL ERROR: Reached heap limit`) וגם פגע ב-16 GiB cgroup OOM. ראה [#7849](https://github.com/kumarsumit68439-code/nexus-ai/issues/7849).
 
 גוֹדֶל** cgroup `--memory` מעל הערימה** חוצצים מקוריים של —, SQLite וחומרי ביניים דחיסה יושבים מחוץ ל-V8.
 
@@ -338,7 +338,7 @@ docker build --target runner-base \
 ```bash
 docker run -d --name nexusai --restart unless-stopped --stop-timeout 40 \
   -e NEXUSAI_MEMORY_MB=8192 --memory=10g \
-  -p 127.0.0.1:20128:20128 -v nexusai-data:/app/data cheaperinference/nexusai:latest
+  -p 127.0.0.1:20128:20128 -v nexusai-data:/app/data kumarsumit68439-code/nexusai:latest
 ```
 
 ## משתני סביבה קריטיים
@@ -384,12 +384,12 @@ docker compose --profile base up -d --build
 
 ### תת נתיב זמן ריצה + תמונת שורש בנויה מראש
 
-תמונות `cheaperinference/nexusai:*` שפורסמו בנויות עבור שורש הדומיין. אתה עדיין יכול להגדיר `NEXUSAI_BASE_PATH` בזמן ריצה; המיכל מתקן את החבילה פעם אחת בעת ההפעלה. הצמד אותו למקור הציבורי התואם:
+תמונות `kumarsumit68439-code/nexusai:*` שפורסמו בנויות עבור שורש הדומיין. אתה עדיין יכול להגדיר `NEXUSAI_BASE_PATH` בזמן ריצה; המיכל מתקן את החבילה פעם אחת בעת ההפעלה. הצמד אותו למקור הציבורי התואם:
 
 ```yaml
 services:
   nexusai:
-    image: cheaperinference/nexusai:latest
+    image: kumarsumit68439-code/nexusai:latest
     environment:
       NEXUSAI_BASE_PATH: /nexusai
       NEXT_PUBLIC_BASE_URL: https://myhostname.example.com/nexusai
@@ -416,7 +416,7 @@ services:
 ```yaml
 services:
   nexusai:
-    image: cheaperinference/nexusai:latest
+    image: kumarsumit68439-code/nexusai:latest
     container_name: nexusai
     restart: unless-stopped
     volumes:
@@ -463,10 +463,10 @@ Caddy מגדיר את כותרות ההעברה הסטנדרטיות עבור ה
 
 | תְמוּנָה                        | תָג       | גוֹדֶל          | תֵאוּר                                           |
 | ---------------------------- | -------- | ------------- | ---------------------------------------------- |
-| `cheaperinference/nexusai` | `latest` | ~ 530 MB דחוס | הֲכִי גָבוֹהַ** פורסם** SemVer יציב (לא git `main`) |
-| `cheaperinference/nexusai` | `3.8.54` | ~ 530 MB דחוס | הצמד מחלקה זו של תג עבור GitOps                |
+| `kumarsumit68439-code/nexusai` | `latest` | ~ 530 MB דחוס | הֲכִי גָבוֹהַ** פורסם** SemVer יציב (לא git `main`) |
+| `kumarsumit68439-code/nexusai` | `3.8.54` | ~ 530 MB דחוס | הצמד מחלקה זו של תג עבור GitOps                |
 
-אותן תמונות מתפרסמות בשלושה מאגרים, עם אותם תקצירים לכל ארכיטקטורה: `cheaperinference/nexusai` (Docker Hub, ארגון Cheaper Inference, מ-3.8.53 ואילך), `ghcr.io/cheaper-inference/nexusai` וה- `diegosouzapw/nexusai` מדור קודם, ששומר על היסטוריית המשיכה שלו ועדיין מקבל כל מהדורה. פריסות `diegosouzapw/nexusai` קיימות ממשיכות להתעדכן; החלפת שם התמונה היא אופציונלית. ערוץ `:next` / `:next-web` לפני ההפצה למטה מפורסם ל- `diegosouzapw/nexusai` ו- GHCR בלבד.
+אותן תמונות מתפרסמות בשלושה מאגרים, עם אותם תקצירים לכל ארכיטקטורה: `kumarsumit68439-code/nexusai` (Docker Hub, ארגון Cheaper Inference, מ-3.8.53 ואילך), `ghcr.io/cheaper-inference/nexusai` וה- `kumarsumit68439-code/nexusai` מדור קודם, ששומר על היסטוריית המשיכה שלו ועדיין מקבל כל מהדורה. פריסות `kumarsumit68439-code/nexusai` קיימות ממשיכות להתעדכן; החלפת שם התמונה היא אופציונלית. ערוץ `:next` / `:next-web` לפני ההפצה למטה מפורסם ל- `kumarsumit68439-code/nexusai` ו- GHCR בלבד.
 
 מניפסט מרובה פלטפורמות: `linux/amd64` + `linux/arm64` native (Apple Silicon, AWS Graviton, Raspberry Pi). Docker בוחר את הארכיטקטורה המתאימה באופן אוטומטי; העבר `--platform linux/amd64` אם אתה צריך לכפות אמולציית AMD64 על מארחי ARM.
 
@@ -501,8 +501,8 @@ NexusAI מפרסמת ערוצי Docker נפרדים עבור מהדורות יצ
 ערוץ `next` נבנה מחדש בכל דחיפה לסניף ברירת המחדל הנוכחי `release/v*` ומתפרסם הן עבור AMD64 והן ARM64. ענפי תחזוקה ישנים יותר אינם יכולים לדרוס אותו. הערוץ מספק תמונה ניתנת למשיכה עבור תיקונים שהתמזגו בענף השחרור הפעיל לפני חיתוך התג היציב הבא.
 
 ```bash
-docker pull diegosouzapw/nexusai:next
-docker pull diegosouzapw/nexusai:next-web
+docker pull kumarsumit68439-code/nexusai:next
+docker pull kumarsumit68439-code/nexusai:next-web
 ```
 
 עבור Docker Compose, עוקף את תג התמונה המשמש את הפרופיל הנבחר, ולאחר מכן משוך וצור מחדש את השירות:
@@ -510,7 +510,7 @@ docker pull diegosouzapw/nexusai:next-web
 ```yaml
 services:
   nexusai:
-    image: diegosouzapw/nexusai:next
+    image: kumarsumit68439-code/nexusai:next
 ```
 
 ```bash
@@ -523,14 +523,14 @@ docker compose up -d
 `next` הוא ערוץ טרום שחרור צף. זה עשוי להשתנות בכל דחיפה לסניף השחרור הפעיל והוא** לא נתמך לשימוש בייצור** . הצמד את תקציר התמונה בעת הערכת מבנה ספציפי:
 
 ```bash
-docker pull diegosouzapw/nexusai:next
-docker image inspect diegosouzapw/nexusai:next --format '{{index .RepoDigests 0}}'
+docker pull kumarsumit68439-code/nexusai:next
+docker image inspect kumarsumit68439-code/nexusai:next --format '{{index .RepoDigests 0}}'
 ```
 
 לפני הבדיקה, גבה את נפח הנתונים NexusAI או ספריית הנתונים המותאמים ל-bind. כדי לחזור אחורה, שחזר את הגרסה היציבה בעבר או עכל וצור מחדש את המיכל:
 
 ```bash
-docker pull cheaperinference/nexusai:<stable-version>
+docker pull kumarsumit68439-code/nexusai:<stable-version>
 docker compose up -d
 ```
 
@@ -667,7 +667,7 @@ spec:
 
 `preStop` sleep מאפשר ל-kube להוריד את נקודות הקצה של השירות לפני SIGTERM** חָדָשׁ** התנועה מפסיקה לפגוע בתהליך הגוסס. בטיסות `/v1/responses` SSE מתנקז עד `SHUTDOWN_TIMEOUT_MS` (ברירת מחדל של 30s) באמצעות חוזי קבלה במשקל כבד (#11015). בקשות חדשות שעדיין מגיעות לתהליך מקבלות `503` + `Retry-After: 5`. הפער מחדש של נקודת קצה ריקה עד שההחלפה תהיה מוכנה נותרה הפסקה קשה — שהיא טופולוגיית SQLite, לא תצורת בדיקה שגויה.
 
-Postgres חיצוני / multi-writer HA הוא** לֹא** נתיב מלאי מתועד. אם אתה צריך HA, שמור העתק בודד או הפעל טופולוגיה שהפרויקט נבדק ותיעד בנפרד. עבודת Postgres/MySQL גרה ב- [#8075](https://github.com/cheaper-inference/NexusAI/issues/8075). עד שזה יישלח, הדרך הנתמכת היחידה להתרבות** גָדוֹל** קיבולת `/v1/responses` היא N תהליכים עצמאיים (הסעיף הבא), לא `replicas > 1` על כרך אחד.
+Postgres חיצוני / multi-writer HA הוא** לֹא** נתיב מלאי מתועד. אם אתה צריך HA, שמור העתק בודד או הפעל טופולוגיה שהפרויקט נבדק ותיעד בנפרד. עבודת Postgres/MySQL גרה ב- [#8075](https://github.com/kumarsumit68439-code/nexus-ai/issues/8075). עד שזה יישלח, הדרך הנתמכת היחידה להתרבות** גָדוֹל** קיבולת `/v1/responses` היא N תהליכים עצמאיים (הסעיף הבא), לא `replicas > 1` על כרך אחד.
 
 ## קנה מידה: N תהליכים עצמאיים
 
@@ -677,11 +677,11 @@ Postgres חיצוני / multi-writer HA הוא** לֹא** נתיב מלאי מת
 
 המופע הפסיבי קורא מחדש את החיבור כאשר יש צורך ברענון ומאמץ רק אסימון גישה אחר שלא פג. אחרת, הרענון מושבת מבלי לפוג או לבטל את החיבור או לספור כשל מפסק הרענון. כשלי אימות אמיתיים במעלה הזרם עדיין משתמשים בחשבונאות כשלים רגילה, צינון אקספוננציאלי ובשגיאת הלקוח הרגילה; השבתת החשבון נשארת לצמיתות. סנכרן את האסימונים המסובבים של הבעלים לפני שפג תוקפם של אסימוני הגישה (ברירת המחדל של הפקת הרענון הפרואקטיבית היא חמש דקות), או ייבא מחדש את קובץ Codex Auth. יבוא פסיבי מאחסן את האסימונים שסופקו מבלי לאמת אותם בנקודת הקצה של האסימון. רענון dashboard/API ידני מחזיר את `409 refresh_disabled`; כניסות OAuth חדשות לא השתנו. ראה [התייחסות לסביבה](../reference/ENVIRONMENT.md#passive-codex-token-refresh).
 
-תהליך צומת אחד הוא** ערימת V8 אחת** . שניים חופפים ~ 3 MiB / ~ 750k-token-coding agent `POST /v1/responses` (RTK + Caveman) מבטלים את הערימה הזו ב- ~ 12 Gi (`FATAL ERROR: Reached heap limit`) ויכולים OOM ל-16 Gi cgroup. ראה [#7849](https://github.com/cheaper-inference/NexusAI/issues/7849). המדידה הזו היא א** זיכרון-תקציב** אזהרה, לא מוצר hard-max של שניים בו-זמנית ארוכה `/v1/responses`. כניסת צ'אט במשקל כבד מסודרת על ידי תקציב בייט אינטגרציה הנגזר אוטומטית (`NEXUSAI_CHAT_MAX_INFLIGHT_BYTES`, `src/shared/middleware/admissionBudget.ts`) בגודל מאותה תקרה V8/cgroup — עוקף אותו כלפי מעלה (או הגדרת מכסת ספירת בקשות `NEXUSAI_CHAT_MAX_HEAVY_IN_FLIGHT` מדור קודם) בתהליך שכבר גודלו כבר מציג את ההפסקה. צ'אטים קטנים, `/healthz`, `/v1/models` ו- MCP הם** לֹא** בכובע הזה.
+תהליך צומת אחד הוא** ערימת V8 אחת** . שניים חופפים ~ 3 MiB / ~ 750k-token-coding agent `POST /v1/responses` (RTK + Caveman) מבטלים את הערימה הזו ב- ~ 12 Gi (`FATAL ERROR: Reached heap limit`) ויכולים OOM ל-16 Gi cgroup. ראה [#7849](https://github.com/kumarsumit68439-code/nexus-ai/issues/7849). המדידה הזו היא א** זיכרון-תקציב** אזהרה, לא מוצר hard-max של שניים בו-זמנית ארוכה `/v1/responses`. כניסת צ'אט במשקל כבד מסודרת על ידי תקציב בייט אינטגרציה הנגזר אוטומטית (`NEXUSAI_CHAT_MAX_INFLIGHT_BYTES`, `src/shared/middleware/admissionBudget.ts`) בגודל מאותה תקרה V8/cgroup — עוקף אותו כלפי מעלה (או הגדרת מכסת ספירת בקשות `NEXUSAI_CHAT_MAX_HEAVY_IN_FLIGHT` מדור קודם) בתהליך שכבר גודלו כבר מציג את ההפסקה. צ'אטים קטנים, `/healthz`, `/v1/models` ו- MCP הם** לֹא** בכובע הזה.
 
 ### תהליך אחד: יותר משני `/v1/responses` ארוכים
 
-א** בָּרִיא** תהליך (ערימה מתחת ל- `NEXUSAI_CHAT_ADMISSION_HEAP_SHED_RATIO`, ברירת המחדל `0.75`)** מַאִי** להריץ יותר משני `POST /v1/responses` ארוכים בו-זמנית כאשר לתקציב בתים בטיסה (`NEXUSAI_CHAT_MAX_INFLIGHT_BYTES` / #10110) בכל התהליך יש עדיין מקום. גופים בגובה `NEXUSAI_CHAT_LARGE_BODY_BYTES` או מעל (ברירת מחדל 256 KiB) לוקחים את אותה חכירה כבדה כמו בקשות כבדות מבנה ומשתמשות באותו [#10437](https://github.com/cheaper-inference/NexusAI/pull/10437) `tryAcquireHealthyHeadroom` escape (`NEXUSAI_CHAT_ADMISSION_HEALTHY_HEADROOM`). עשרות לקוחות SSE ארוכים במקביל (המפעילים צריכים לעתים קרובות 40–50) הוא א** זיכרון-תקציב** שאלה גודל — heap + primary/headroom חריצים + `NEXUSAI_CHAT_MAX_INFLIGHT_BYTES` — לא מגבלת מוצר קשה "מקסימום 2". ערימה בלחץ עדיין נשפכת עם `503` שניתן לנסות שוב אז #7849 לא חוזר.
+א** בָּרִיא** תהליך (ערימה מתחת ל- `NEXUSAI_CHAT_ADMISSION_HEAP_SHED_RATIO`, ברירת המחדל `0.75`)** מַאִי** להריץ יותר משני `POST /v1/responses` ארוכים בו-זמנית כאשר לתקציב בתים בטיסה (`NEXUSAI_CHAT_MAX_INFLIGHT_BYTES` / #10110) בכל התהליך יש עדיין מקום. גופים בגובה `NEXUSAI_CHAT_LARGE_BODY_BYTES` או מעל (ברירת מחדל 256 KiB) לוקחים את אותה חכירה כבדה כמו בקשות כבדות מבנה ומשתמשות באותו [#10437](https://github.com/kumarsumit68439-code/nexus-ai/pull/10437) `tryAcquireHealthyHeadroom` escape (`NEXUSAI_CHAT_ADMISSION_HEALTHY_HEADROOM`). עשרות לקוחות SSE ארוכים במקביל (המפעילים צריכים לעתים קרובות 40–50) הוא א** זיכרון-תקציב** שאלה גודל — heap + primary/headroom חריצים + `NEXUSAI_CHAT_MAX_INFLIGHT_BYTES` — לא מגבלת מוצר קשה "מקסימום 2". ערימה בלחץ עדיין נשפכת עם `503` שניתן לנסות שוב אז #7849 לא חוזר.
 
 אֶל** להרבות ערימות** (חללי V8 עצמאיים)** הַיוֹם** :
 
@@ -702,7 +702,7 @@ Postgres חיצוני / multi-writer HA הוא** לֹא** נתיב מלאי מת
 ```yaml
 services:
   nexusai-a:
-    image: diegosouzapw/nexusai:3.8.49
+    image: kumarsumit68439-code/nexusai:3.8.49
     environment:
       DATA_DIR: /app/data
       NEXUSAI_MEMORY_MB: "12288"
@@ -711,7 +711,7 @@ services:
     volumes: [nexusai-a-data:/app/data]
     ports: ["20128:20128"]
   nexusai-b:
-    image: diegosouzapw/nexusai:3.8.49
+    image: kumarsumit68439-code/nexusai:3.8.49
     environment:
       DATA_DIR: /app/data
       NEXUSAI_MEMORY_MB: "12288"
@@ -724,7 +724,7 @@ volumes:
   nexusai-b-data:
 ```
 
-צפיפות בתהליך (דחיסה מחוץ ל- HTTP isolate) היא [#11023](https://github.com/cheaper-inference/NexusAI/issues/11023). אשכול לוגי אחד במצב עמיד משותף הוא [#8075](https://github.com/cheaper-inference/NexusAI/issues/8075).
+צפיפות בתהליך (דחיסה מחוץ ל- HTTP isolate) היא [#11023](https://github.com/kumarsumit68439-code/nexus-ai/issues/11023). אשכול לוגי אחד במצב עמיד משותף הוא [#8075](https://github.com/kumarsumit68439-code/nexus-ai/issues/8075).
 
 ## שגיאות אזוריות Gemini בתוך Docker
 
@@ -747,7 +747,7 @@ docker compose exec nexusai node -e 'require("node:dns").lookup("generativelangu
 
 ### אלטרנטיבה ברמת המארח: מדיניות IPv6 ו-Resolver פועלת
 
-הכתב של [#12762](https://github.com/cheaper-inference/NexusAI/issues/12762) החזיר את הגישה לסביבתם על ידי הפעלת ה- IPv6 של מיכל ושינוי בחירת כתובת glibc. התייחס לזה כאל חלופה ספציפית לסביבה. אשר את כללי המארח העובד IPv6, container egress/routing וחומת אש לפני התאמת העדפות הפותר. כתובת ULA פרטית בפני עצמה אינה מייצרת קישוריות IPv6 ציבורית.
+הכתב של [#12762](https://github.com/kumarsumit68439-code/nexus-ai/issues/12762) החזיר את הגישה לסביבתם על ידי הפעלת ה- IPv6 של מיכל ושינוי בחירת כתובת glibc. התייחס לזה כאל חלופה ספציפית לסביבה. אשר את כללי המארח העובד IPv6, container egress/routing וחומת אש לפני התאמת העדפות הפותר. כתובת ULA פרטית בפני עצמה אינה מייצרת קישוריות IPv6 ציבורית.
 
 עבור שירותים שכבר מחוברים לרשת ברירת המחדל של Compose, קטע זה מאפשר IPv6 ברשת זו; שמור על שאר השירות, היציאות, אמצעי האחסון והתצורה שלך:
 

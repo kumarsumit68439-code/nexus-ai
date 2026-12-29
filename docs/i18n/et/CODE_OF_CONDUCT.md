@@ -63,8 +63,8 @@ esindajana tegutsemist veebi- või füüsilisel üritusel.
 ## Jõustamine
 
 Kuritarvitamise, ahistamise või muul viisil vastuvõetamatu käitumise juhtudest võidakse teavitada jõustamise eest vastutavaid kogukonna juhte, avades privaatse turvateatise aadressil
-<https://github.com/cheaper-inference/NexusAI/security/advisories/new>
-või saates hooldajale meili aadressil diegosouza.pw@outlook.com. Turvatundlike vahejuhtumite kohta vt [`SECURITY.md`](SECURITY.md). Kõik kaebused vaadatakse läbi ja uuritakse kiiresti ja õiglaselt.
+<https://github.com/kumarsumit68439-code/nexus-ai/security/advisories/new>
+või saates hooldajale meili aadressil sumitjilowa34@gmail.com. Turvatundlike vahejuhtumite kohta vt [`SECURITY.md`](SECURITY.md). Kõik kaebused vaadatakse läbi ja uuritakse kiiresti ja õiglaselt.
 
 Kõik kogukonna juhid on kohustatud austama iga intsidendi reporteri privaatsust ja turvalisust.
 

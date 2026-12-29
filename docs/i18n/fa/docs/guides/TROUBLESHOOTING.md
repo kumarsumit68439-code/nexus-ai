@@ -226,7 +226,7 @@ Avast و AVG یک اکتشافی را اجرا می کنند که فایل ها�
      [System.IO.File]::ReadAllBytes("$PWD\NexusAI.Setup.<version>.exe"))
    [Convert]::ToBase64String($b)
    ```
-   خروجی باید با `latest.yml` → `sha512` مطابقت داشته باشد. اگر اینطور نیست، فایل را حذف کنید و فقط از [صفحه انتشارات GitHub](https://github.com/cheaper-inference/NexusAI/releases) دوباره دانلود کنید.
+   خروجی باید با `latest.yml` → `sha512` مطابقت داشته باشد. اگر اینطور نیست، فایل را حذف کنید و فقط از [صفحه انتشارات GitHub](https://github.com/kumarsumit68439-code/nexus-ai/releases) دوباره دانلود کنید.
 2. **بازیابی + حذف** — موارد بازگردانده شده را از قرنطینه بازیابی می کند و یک استثنا برای `%LOCALAPPDATA%\Programs\NexusAI` اضافه می کند (تنظیمات Kaspersky → → Threats and Exclusions)، سپس دوباره نصب کنید.
 3. **مثبت کاذب را گزارش دهید** — <https://opentip.kaspersky.com/>. گزارشهای FP ارسال شده توسط کاربر واقعاً فهرست مجاز را سرعت میبخشد.
 
@@ -410,7 +410,7 @@ NexusAI توکنها را بهطور خودکار نوسازی میکند. اگ�
 2. **راهحل دائمی:** با استفاده از `-p 127.0.0.1:20128:20128` در دستور `docker run`، اتصال را صراحتاً به IPv4 محدود کنید:
    ```bash
    docker run -d --name nexusai --restart unless-stopped --stop-timeout 40 \
-     -p 127.0.0.1:20128:20128 -v nexusai-data:/app/data cheaperinference/nexusai:latest
+     -p 127.0.0.1:20128:20128 -v nexusai-data:/app/data kumarsumit68439-code/nexusai:latest
    ```
    این کار اتصال IPv4 را اجباری میکند و همچنین از در معرض قرار گرفتن پراکسی روی تمام رابطهای میزبان جلوگیری میکند.
 
@@ -812,7 +812,7 @@ nexusai serve --ready-timeout 180000
 
 ## هنوز گیر کرده اید؟
 
-- **مسائل GitHub** : [github.com/cheaper-inference/NexusAI/issues](https://github.com/cheaper-inference/NexusAI/issues)
+- **مسائل GitHub** : [github.com/kumarsumit68439-code/nexus-ai/issues](https://github.com/kumarsumit68439-code/nexus-ai/issues)
 - **معماری** : برای جزئیات داخلی به [`docs/architecture/ARCHITECTURE.md`](../architecture/ARCHITECTURE.md) مراجعه کنید
 - **مرجع API** : برای همه نقاط پایانی [`docs/reference/API_REFERENCE.md`](../reference/API_REFERENCE.md) ببینید
 - **داشبورد سلامت** : بررسی کنید** داشبورد → Health** برای وضعیت بلادرنگ سیستم

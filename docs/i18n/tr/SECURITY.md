@@ -9,7 +9,7 @@
 NexusAI bir güvenlik açığı keşfederseniz lütfen bunu sorumlu bir şekilde bildirin:
 
 1. **DO NOT** herkese açık bir GitHub sorunu açın
-2. [GitHub Güvenlik Önerilerini](https://github.com/cheaper-inference/NexusAI/security/advisories/new) Kullanın
+2. [GitHub Güvenlik Önerilerini](https://github.com/kumarsumit68439-code/nexus-ai/security/advisories/new) Kullanın
 3. Şunları ekleyin: açıklama, çoğaltma adımları ve potansiyel etki
 
 ## Yanıt Zaman Çizelgesi
@@ -37,7 +37,7 @@ NexusAI bir güvenlik açığı keşfederseniz lütfen bunu sorumlu bir şekilde
 
 - **`stable/v3` aldığı şeyler:** hata düzeltmeleri, güvenlik yamaları ve sağlayıcı güncellemeleri. Yeni özellikler v4 kanalına gidiyor; LTS çizgisi istikrar önceliklidir. `npm install nexusai` ( `latest` dağıtım etiketi), tüm v4 döngüsü boyunca v3'te kalır.
 - **Pencere süresi:** `stable/v3` alır** 3.9.0 kesintisinden sonraki 12 ay boyunca veya v4.0.0'ın `latest` — olarak yayınlanmasından 90 gün sonrasına (hangisi daha sonraysa) kadar güvenlik düzeltmeleri ve kritik gerilemeler** . Ortaya çıkan bitiş tarihi, kesinti gerçekleştiğinde 3.9.0 sürüm notlarına ve [`ROADMAP.md`](../../../ROADMAP.md) kaydedilir.
-- **LTS hattındaki bir güvenlik açığını bildirme:** — diğer sürümleriyle aynı kanal, özel bir [GitHub Güvenlik Danışmanlığıdır](https://github.com/cheaper-inference/NexusAI/security/advisories/new) ; asla kamuya açık bir sorun değildir. Hangi sürümü test ettiğinizi söyleyin (örneğin `3.9.2`); düzeltmeler `stable/v3` ulaşır ve v4'e iletilir.
+- **LTS hattındaki bir güvenlik açığını bildirme:** — diğer sürümleriyle aynı kanal, özel bir [GitHub Güvenlik Danışmanlığıdır](https://github.com/kumarsumit68439-code/nexus-ai/security/advisories/new) ; asla kamuya açık bir sorun değildir. Hangi sürümü test ettiğinizi söyleyin (örneğin `3.9.2`); düzeltmeler `stable/v3` ulaşır ve v4'e iletilir.
 - **LTS kesiminde güvenlik temeli:** Ölçülen tarayıcı durumu, rota koruması ve kamuya açık kimlik bilgileri kanıtları [`docs/security/LTS_SECURITY_BASELINE.md`](../../security/LTS_SECURITY_BASELINE.md) kaydedilir.
 
 ---
@@ -202,7 +202,7 @@ docker run -d \
   -e JWT_SECRET="$(openssl rand -base64 48)" \
   -e API_KEY_SECRET="$(openssl rand -hex 32)" \
   -e STORAGE_ENCRYPTION_KEY="$(openssl rand -hex 32)" \
-  cheaperinference/nexusai:latest
+  kumarsumit68439-code/nexusai:latest
 ```
 
 ---

@@ -71,7 +71,7 @@ Codex (`<environment_context><cwd>`) و OpenCode (`x-opencode-session`) به ه�
 | سربرگ                      | ارزش                                                                          |
 | -------------------------- | ----------------------------------------------------------------------------- |
 | `x-nexusai-project`      | نام پروژه، به عنوان مثال `nexusai`                                          |
-| `x-nexusai-project-repo` | کنترل از راه دور عادی، به عنوان مثال `github.com/cheaper-inference/NexusAI` |
+| `x-nexusai-project-repo` | کنترل از راه دور عادی، به عنوان مثال `github.com/kumarsumit68439-code/nexus-ai` |
 
 هر دو فقط برای انتساب خوانده می شوند. آنها هرگز به ارائه دهنده بالادستی ارسال نمی شوند.
 

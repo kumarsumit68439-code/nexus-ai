@@ -66,11 +66,11 @@ test("only Cheaper Inference's structured 429 upload quota bypasses fallback and
     }
   }
   assert.deepEqual(bypasses, [
-    ["cheaperinference", 429, "payload_upload_quota"],
+    ["kumarsumit68439-code", 429, "payload_upload_quota"],
     ["cinf", 429, "payload_upload_quota"],
   ]);
 
-  const normalThrottle = checkFallbackError(429, "Too many requests", 0, null, "cheaperinference");
+  const normalThrottle = checkFallbackError(429, "Too many requests", 0, null, "kumarsumit68439-code");
   assert.equal(normalThrottle.shouldFallback, true);
   assert.ok(normalThrottle.cooldownMs > 0);
 

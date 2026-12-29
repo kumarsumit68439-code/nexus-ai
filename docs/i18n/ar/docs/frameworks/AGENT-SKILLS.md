@@ -17,7 +17,7 @@
 - أ** ID الكنسي** (`omni-auth`، `cli-serve`، الخ.)
 - أ**SKILL.md** ملف في `skills/{id}/SKILL.md` مع YAML frontmatter (`name`، `description`) + rich markdown body
 - **نقاط النهاية REST** (مهارات API ) أو** الأوامر الفرعية CLI** (مهارات CLI ) المستمدة من مواصفات OpenAPI وتسجيل CLI
-- أ**GitHub الخام URL** للجلب المباشر: `https://raw.githubusercontent.com/cheaper-inference/NexusAI/refs/heads/main/skills/{id}/SKILL.md`
+- أ**GitHub الخام URL** للجلب المباشر: `https://raw.githubusercontent.com/kumarsumit68439-code/nexus-ai/refs/heads/main/skills/{id}/SKILL.md`
 
 ---
 
@@ -243,7 +243,7 @@ table = resp.json()["result"]["artifacts"][0]["content"]
 ### 4. الجلب المباشر GitHub الخام (لا يلزم وجود خادم)
 
 ```bash
-BASE="https://raw.githubusercontent.com/cheaper-inference/NexusAI/refs/heads/main/skills"
+BASE="https://raw.githubusercontent.com/kumarsumit68439-code/nexus-ai/refs/heads/main/skills"
 curl "${BASE}/omni-providers/SKILL.md"
 ```
 

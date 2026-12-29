@@ -9,7 +9,7 @@
 यदि तपाईंले NexusAI मा सुरक्षा कमजोरी फेला पार्नुभयो भने, कृपया जिम्मेवारीपूर्वक रिपोर्ट गर्नुहोस्:
 
 1. **DO NOT** सार्वजनिक GitHub मुद्दा खोल्नुहोस्
-2. [GitHub सुरक्षा सल्लाहहरू](https://github.com/cheaper-inference/NexusAI/security/advisories/new) प्रयोग गर्नुहोस्
+2. [GitHub सुरक्षा सल्लाहहरू](https://github.com/kumarsumit68439-code/nexus-ai/security/advisories/new) प्रयोग गर्नुहोस्
 3. समावेश गर्नुहोस्: वर्णन, प्रजनन चरणहरू, र सम्भावित प्रभाव
 
 ## प्रतिक्रिया समयरेखा
@@ -37,7 +37,7 @@
 
 - **`stable/v3` ले के प्राप्त गर्छ:** बग समाधान, सुरक्षा प्याच र प्रदायक अद्यावधिकहरू। नयाँ सुविधाहरू v4 च्यानलमा जान्छन्; LTS रेखा स्थिरता-पहिलो हो। `npm install nexusai` ( `latest` dist-tag) सम्पूर्ण v4 चक्रमा v3 मा रहन्छ।
 - **सञ्झ्याल अवधि:** `stable/v3` ले प्राप्त गर्दछ** 3.9.0 कटौती पछि 12 महिनाको लागि सुरक्षा समाधान र महत्वपूर्ण प्रतिगमनहरू, वा v4.0.0 पछि `latest` — रूपमा प्रकाशित 90 दिन सम्म जुन पछि होस्।** । नतिजा समाप्त हुने मिति 3.9.0 रिलीज नोटहरूमा र [`ROADMAP.md`](../../../ROADMAP.md) मा रेकर्ड गरिएको छ जब कटौती हुन्छ।
-- **LTS लाईनमा कमजोरी रिपोर्ट गर्दै:** एउटै च्यानल कुनै पनि अन्य संस्करण — एक निजी [GitHub सुरक्षा सल्लाहकार](https://github.com/cheaper-inference/NexusAI/security/advisories/new), सार्वजनिक मुद्दा कहिल्यै। भन्नुहोस् कुन संस्करण तपाईंले परीक्षण गर्नुभयो (उदाहरणका लागि `3.9.2`); `stable/v3` मा भूमि फिक्स गर्दछ र v4 मा फर्वार्ड-पोर्ट गरिएको छ।
+- **LTS लाईनमा कमजोरी रिपोर्ट गर्दै:** एउटै च्यानल कुनै पनि अन्य संस्करण — एक निजी [GitHub सुरक्षा सल्लाहकार](https://github.com/kumarsumit68439-code/nexus-ai/security/advisories/new), सार्वजनिक मुद्दा कहिल्यै। भन्नुहोस् कुन संस्करण तपाईंले परीक्षण गर्नुभयो (उदाहरणका लागि `3.9.2`); `stable/v3` मा भूमि फिक्स गर्दछ र v4 मा फर्वार्ड-पोर्ट गरिएको छ।
 - **LTS कट मा सुरक्षा आधारभूत:** मापन गरिएको स्क्यानर राज्य, मार्ग-गार्ड र सार्वजनिक-प्रमाणपत्र प्रमाणहरू [`docs/security/LTS_SECURITY_BASELINE.md`](../../security/LTS_SECURITY_BASELINE.md) मा रेकर्ड गरिएका छन्।
 
 ---
@@ -202,7 +202,7 @@ docker run -d \
   -e JWT_SECRET="$(openssl rand -base64 48)" \
   -e API_KEY_SECRET="$(openssl rand -hex 32)" \
   -e STORAGE_ENCRYPTION_KEY="$(openssl rand -hex 32)" \
-  cheaperinference/nexusai:latest
+  kumarsumit68439-code/nexusai:latest
 ```
 
 ---

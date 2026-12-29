@@ -22,7 +22,7 @@ Il set di regole "Richiedi porte verdi al rilascio attivo" richiede `Gate / CI` 
 2. Apri una richiesta pull per la filiale del treno. Convalida PR con il proprio CI completo sul suggerimento base corrente. Ricontrollare la punta della base e le teste dei membri approvati prima dell'atterraggio. Aggiorna il treno e il suo CI quando cambia il candidato validato.
 3. Fai atterrare il treno PR con un commit di unione nella modalità coda applicabile. In modalità live, il metodo di destinazione `merge-ff` della coda preserva i commit di unione. Le teste dei membri originali diventano raggiungibili dal ramo di rilascio. GitHub contrassegna il membro PRs come unito e i commit mantengono i propri autori.
 
-Un esempio pubblico è [PR #21071](https://github.com/cheaper-inference/NexusAI/pull/21071). Ha combinato 18 membri PRs ed è arrivato con un commit di fusione il 24-11-2026.
+Un esempio pubblico è [PR #21071](https://github.com/kumarsumit68439-code/nexus-ai/pull/21071). Ha combinato 18 membri PRs ed è arrivato con un commit di fusione il 24-11-2026.
 
 Anche una sincronizzazione da `main` al ramo di rilascio successivo avviene tramite un commit di unione. La conservazione dell'ascendenza `main` è necessaria per i successivi sync-back. Vedere [Isolamento dell'albero di lavoro](WORKTREE_ISOLATION.md#sync-back-landings-are-merge-commits-never-squash).
 

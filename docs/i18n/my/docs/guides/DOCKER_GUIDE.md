@@ -39,7 +39,7 @@ docker run -d \
   --stop-timeout 40 \
   -p 20128:20128 \
   -v nexusai-data:/app/data \
-  cheaperinference/nexusai:latest
+  kumarsumit68439-code/nexusai:latest
 ```
 
 ## Environment File ဖြင့်
@@ -55,7 +55,7 @@ docker run -d \
   --env-file .env \
   -p 20128:20128 \
   -v nexusai-data:/app/data \
-  cheaperinference/nexusai:latest
+  kumarsumit68439-code/nexusai:latest
 ```
 
 ## Docker Compose
@@ -322,7 +322,7 @@ Docker ရှိ မှတ်ဉာဏ်အပြုအမူ
 
 ### coding အေးဂျင့်များအတွက် runtime RAM
 
-1 GiB Docker မူရင်းသည် ထုတ်လုပ်မှုအရွယ်အစားမဟုတ်ဘဲ dashboard/light-chat ကြမ်းခင်းဖြစ်သည်။ ရှည်လျားသော `POST /v1/responses` ကောင်များ (မက်ဆေ့ချ် ရာနှင့်ချီ၊ ကိရိယာ ဆယ်ဂဏန်း) သည် ချုံ့နေစဉ်အတွင်း မမ်မိုရီဂရပ်အများအပြားကို ထိန်းသိမ်းထားသည်။ ထပ်နေသော ~ 3 MiB / ~ 750k-တိုကင် တောင်းဆိုချက်နှစ်ခုသည် V8 ကို ဖျက်သိမ်းလိုက်သည်** 12 GiB** old-space (`FATAL ERROR: Reached heap limit`) နှင့် 16 GiB cgroup OOM ကို လည်း ရိုက်သည် ။ [#7849](https://github.com/cheaper-inference/NexusAI/issues/7849) ကြည့်ပါ။
+1 GiB Docker မူရင်းသည် ထုတ်လုပ်မှုအရွယ်အစားမဟုတ်ဘဲ dashboard/light-chat ကြမ်းခင်းဖြစ်သည်။ ရှည်လျားသော `POST /v1/responses` ကောင်များ (မက်ဆေ့ချ် ရာနှင့်ချီ၊ ကိရိယာ ဆယ်ဂဏန်း) သည် ချုံ့နေစဉ်အတွင်း မမ်မိုရီဂရပ်အများအပြားကို ထိန်းသိမ်းထားသည်။ ထပ်နေသော ~ 3 MiB / ~ 750k-တိုကင် တောင်းဆိုချက်နှစ်ခုသည် V8 ကို ဖျက်သိမ်းလိုက်သည်** 12 GiB** old-space (`FATAL ERROR: Reached heap limit`) နှင့် 16 GiB cgroup OOM ကို လည်း ရိုက်သည် ။ [#7849](https://github.com/kumarsumit68439-code/nexus-ai/issues/7849) ကြည့်ပါ။
 
 အရွယ်အစား** အမှိုက်ပုံအထက် cgroup `--memory`** — ဇာတိ buffers၊ SQLite နှင့် compression ကြားခံများသည် V8 အပြင်ဘက်တွင် ထိုင်သည်။
 
@@ -338,7 +338,7 @@ Docker ရှိ မှတ်ဉာဏ်အပြုအမူ
 ```bash
 docker run -d --name nexusai --restart unless-stopped --stop-timeout 40 \
   -e NEXUSAI_MEMORY_MB=8192 --memory=10g \
-  -p 127.0.0.1:20128:20128 -v nexusai-data:/app/data cheaperinference/nexusai:latest
+  -p 127.0.0.1:20128:20128 -v nexusai-data:/app/data kumarsumit68439-code/nexusai:latest
 ```
 
 ## အရေးကြီးသော Environment Variable များ
@@ -384,12 +384,12 @@ docker compose --profile base up -d --build
 
 ### ကြိုတင်တည်ဆောက်ထားသော root image + runtime subpath
 
-ထုတ်ဝေထားသော `cheaperinference/nexusai:*` ပုံများကို domain root အတွက် တည်ဆောက်ထားသည်။ သင် runtime တွင် `NEXUSAI_BASE_PATH` သတ်မှတ်နိုင်သေးသည်။ ကွန်တိန်နာသည် စတင်ချိန်တွင် အစုအစည်းကို ဖာထေးပေးသည်။ ၎င်းကို ကိုက်ညီသော အများသူငှာ မူရင်းနှင့် တွဲချိတ်ပါ-
+ထုတ်ဝေထားသော `kumarsumit68439-code/nexusai:*` ပုံများကို domain root အတွက် တည်ဆောက်ထားသည်။ သင် runtime တွင် `NEXUSAI_BASE_PATH` သတ်မှတ်နိုင်သေးသည်။ ကွန်တိန်နာသည် စတင်ချိန်တွင် အစုအစည်းကို ဖာထေးပေးသည်။ ၎င်းကို ကိုက်ညီသော အများသူငှာ မူရင်းနှင့် တွဲချိတ်ပါ-
 
 ```yaml
 services:
   nexusai:
-    image: cheaperinference/nexusai:latest
+    image: kumarsumit68439-code/nexusai:latest
     environment:
       NEXUSAI_BASE_PATH: /nexusai
       NEXT_PUBLIC_BASE_URL: https://myhostname.example.com/nexusai
@@ -416,7 +416,7 @@ NexusAI Caddy ၏ အလိုအလျောက် SSL စီမံဆောင
 ```yaml
 services:
   nexusai:
-    image: cheaperinference/nexusai:latest
+    image: kumarsumit68439-code/nexusai:latest
     container_name: nexusai
     restart: unless-stopped
     volumes:
@@ -467,10 +467,10 @@ Endpoint tunnel panel များကို (Cloudflare၊ Tailscale၊ ngrok) �
 
 | ပုံ                            | တက်ဂ်      | အရွယ်အစား            | ဖော်ပြချက်                                               |
 | ---------------------------- | -------- | ------------------ | ------------------------------------------------------ |
-| `cheaperinference/nexusai` | `latest` | ~ 530 MB ဖိသိပ်ထားသည်။ | အမြင့်ဆုံး** ထုတ်ဝေခဲ့သည်။** တည်ငြိမ်သော SemVer (git `main` မဟုတ်ပါ) |
-| `cheaperinference/nexusai` | `3.8.54` | ~ 530 MB ဖိသိပ်ထားသည်။ | GitOps အတွက် ဤတက်ဂ်အတန်းအစားကို ပင်ထိုးပါ။                       |
+| `kumarsumit68439-code/nexusai` | `latest` | ~ 530 MB ဖိသိပ်ထားသည်။ | အမြင့်ဆုံး** ထုတ်ဝေခဲ့သည်။** တည်ငြိမ်သော SemVer (git `main` မဟုတ်ပါ) |
+| `kumarsumit68439-code/nexusai` | `3.8.54` | ~ 530 MB ဖိသိပ်ထားသည်။ | GitOps အတွက် ဤတက်ဂ်အတန်းအစားကို ပင်ထိုးပါ။                       |
 
-တူညီသောပုံများကို တစ်ခုတည်းသော ဗိသုကာတစ်ခုချင်းအလိုက် စုစည်းချက်များ- `cheaperinference/nexusai` (Docker Hub၊ စျေးသက်သာသော Inference အဖွဲ့အစည်း၊ 3.8.53 မှစတင်၍) `ghcr.io/cheaper-inference/nexusai` နှင့် legacy `diegosouzapw/nexusai`၊ ၎င်း၏ဆွဲယူမှုမှတ်တမ်းကို ထိန်းသိမ်းထားပြီး ထုတ်ဝေမှုတိုင်းကို ဆက်လက်ရရှိနေပါသည်။ လက်ရှိ `diegosouzapw/nexusai` ဖြန့်ကျက်မှုများကို အပ်ဒိတ်လုပ်နေပါသည်။ ပုံအမည်ကို ပြောင်းခြင်းသည် စိတ်ကြိုက်ရွေးချယ်နိုင်သည်။ အောက်ပါ `:next` / `:next-web` အကြိုထုတ်ချန်နယ်ကို `diegosouzapw/nexusai` နှင့် GHCR တို့အတွက်သာ ထုတ်ဝေထားပါသည်။
+တူညီသောပုံများကို တစ်ခုတည်းသော ဗိသုကာတစ်ခုချင်းအလိုက် စုစည်းချက်များ- `kumarsumit68439-code/nexusai` (Docker Hub၊ စျေးသက်သာသော Inference အဖွဲ့အစည်း၊ 3.8.53 မှစတင်၍) `ghcr.io/cheaper-inference/nexusai` နှင့် legacy `kumarsumit68439-code/nexusai`၊ ၎င်း၏ဆွဲယူမှုမှတ်တမ်းကို ထိန်းသိမ်းထားပြီး ထုတ်ဝေမှုတိုင်းကို ဆက်လက်ရရှိနေပါသည်။ လက်ရှိ `kumarsumit68439-code/nexusai` ဖြန့်ကျက်မှုများကို အပ်ဒိတ်လုပ်နေပါသည်။ ပုံအမည်ကို ပြောင်းခြင်းသည် စိတ်ကြိုက်ရွေးချယ်နိုင်သည်။ အောက်ပါ `:next` / `:next-web` အကြိုထုတ်ချန်နယ်ကို `kumarsumit68439-code/nexusai` နှင့် GHCR တို့အတွက်သာ ထုတ်ဝေထားပါသည်။
 
 Multi-platform manifest- `linux/amd64` + `linux/arm64` (Apple Silicon, AWS Graviton, Raspberry Pi)။ Docker လိုက်ဖက်သော ဗိသုကာလက်ရာကို အလိုအလျောက် ရွေးချယ်သည်။ ARM hosts များပေါ်တွင် AMD64 emulation ကို တွန်းအားပေးရန် လိုအပ်ပါက `--platform linux/amd64` ဖြတ်ပါ။
 
@@ -505,8 +505,8 @@ NexusAI တည်ငြိမ်သော ထုတ်ဝေမှုမျာ�
 `next` ချန်နယ်ကို လက်ရှိမူလ `release/v*` ဌာနခွဲသို့ တွန်းအားပေးမှုတိုင်းတွင် ပြန်လည်တည်ဆောက်ထားပြီး AMD64 နှင့် ARM64 နှစ်မျိုးလုံးအတွက် ထုတ်ဝေထားသည်။ ပြုပြင်ထိန်းသိမ်းမှု အကိုင်းအခက်ဟောင်းများက ၎င်းကို ထပ်မရေးနိုင်ပါ။ ချန်နယ်သည် နောက်တည်ငြိမ်သောတက်ဂ်ကို မဖြတ်မီ တက်ကြွသောထုတ်လွှတ်မှုဌာနခွဲသို့ ပေါင်းစည်းထားသည့် ပြုပြင်မှုများအတွက် ဆွဲနိုင်သောရုပ်ပုံတစ်ပုံကို ထောက်ပံ့ပေးသည်။
 
 ```bash
-docker pull diegosouzapw/nexusai:next
-docker pull diegosouzapw/nexusai:next-web
+docker pull kumarsumit68439-code/nexusai:next
+docker pull kumarsumit68439-code/nexusai:next-web
 ```
 
 Docker Compose အတွက်၊ ရွေးချယ်ထားသော ပရိုဖိုင်မှအသုံးပြုသော ပုံတဂ်ကို အစားထိုးပြီးနောက် ဝန်ဆောင်မှုကို ဆွဲထုတ်ပြီး ပြန်လည်ဖန်တီးပါ-
@@ -514,7 +514,7 @@ Docker Compose အတွက်၊ ရွေးချယ်ထားသော ပ
 ```yaml
 services:
   nexusai:
-    image: diegosouzapw/nexusai:next
+    image: kumarsumit68439-code/nexusai:next
 ```
 
 ```bash
@@ -527,14 +527,14 @@ docker compose up -d
 `next` သည် ရေပေါ်ကြိုတင်ဖြန့်ချိသည့်ချန်နယ်တစ်ခုဖြစ်သည်။ ၎င်းသည် တက်ကြွသော ဖြန့်ချိရေးဌာနခွဲသို့ တွန်းအားပေးမှုအပေါ် ပြောင်းလဲနိုင်သည်။** ထုတ်လုပ်မှုအတွက် အသုံးမပြုပါ။** . တိကျသောတည်ဆောက်မှုကို အကဲဖြတ်နေစဉ် ပုံအညွှန်းကို ပင်ထိုးပါ-
 
 ```bash
-docker pull diegosouzapw/nexusai:next
-docker image inspect diegosouzapw/nexusai:next --format '{{index .RepoDigests 0}}'
+docker pull kumarsumit68439-code/nexusai:next
+docker image inspect kumarsumit68439-code/nexusai:next --format '{{index .RepoDigests 0}}'
 ```
 
 စမ်းသပ်ခြင်းမပြုမီ၊ NexusAI ဒေတာပမာဏ သို့မဟုတ် bind-mounted data directory ကို အရန်ကူးပါ။ ပြန်လှည့်ရန်၊ ယခင်အသုံးပြုထားသော တည်ငြိမ်သောဗားရှင်းကို ပြန်ယူပါ သို့မဟုတ် ချေဖျက်ပြီး ကွန်တိန်နာကို ပြန်လည်ဖန်တီးပါ-
 
 ```bash
-docker pull cheaperinference/nexusai:<stable-version>
+docker pull kumarsumit68439-code/nexusai:<stable-version>
 docker compose up -d
 ```
 
@@ -659,7 +659,7 @@ spec:
 
 `preStop` sleep သည် SIGTERM မတိုင်မီ kube သည် ဝန်ဆောင်မှု အဆုံးမှတ်များကို ချပေးနိုင်သည်။** အသစ်** ယာဉ်ကြောပိတ်ဆို့မှုသည် သေလုမြောပါးဖြစ်စဉ်ကို ထိခိုက်စေသည်။ လေယာဉ်တွင်း `/v1/responses` SSE ဟဲဗီးဝိတ်ဝင်ခွင့်ရငှားရမ်းမှုများ (#11015) မှတစ်ဆင့် `SHUTDOWN_TIMEOUT_MS` (မူလ 30 နှစ်များ) အထိ ကုန်ဆုံးသည်။ လုပ်ငန်းစဉ်သို့ရောက်ရှိဆဲ တောင်းဆိုချက်အသစ်များကို `503` + `Retry-After: 5` ရယူပါ။ အစားထိုးခြင်း အဆင်သင့်မဖြစ်မချင်း ပြန်လည်ဖန်တီးခြင်းသည် ခက်ခဲသော — ပြတ်တောက်မှုတစ်ခုဖြစ်ပြီး၊ probe misconfig မဟုတ်ဘဲ SQLite topology ဖြစ်သည်။
 
-External Postgres / multi-writer HA is** မဟုတ်ဘူး** မှတ်တမ်းတင်ထားသော စတော့လမ်းကြောင်းတစ်ခု။ အကယ်၍ သင်သည် HA လိုအပ်ပါက၊ တစ်ခုတည်းသော ပုံတူတစ်ခုကို သိမ်းဆည်းထားပါ သို့မဟုတ် သီးခြားစီပြုလုပ်ထားသော ပရောဂျက်မှ စမ်းသပ်ပြီး မှတ်တမ်းတင်ထားသော topology ကို လုပ်ဆောင်ပါ။ Postgres/MySQL အလုပ်သည် [#8075](https://github.com/cheaper-inference/NexusAI/issues/8075) တွင်နေထိုင်သည်။ ထိုသင်္ဘောများ မရောက်မချင်း ပွားများရန် တစ်ခုတည်းသော နည်းလမ်းမှာ အထောက်အကူ ဖြစ်သည်။** ကြီးမားသော** `/v1/responses` စွမ်းရည်သည် Volume တစ်ခုတွင် `replicas > 1` မဟုတ်ဘဲ N အမှီအခိုကင်းသော လုပ်ငန်းစဉ်များ (နောက်အပိုင်း) ဖြစ်သည်။
+External Postgres / multi-writer HA is** မဟုတ်ဘူး** မှတ်တမ်းတင်ထားသော စတော့လမ်းကြောင်းတစ်ခု။ အကယ်၍ သင်သည် HA လိုအပ်ပါက၊ တစ်ခုတည်းသော ပုံတူတစ်ခုကို သိမ်းဆည်းထားပါ သို့မဟုတ် သီးခြားစီပြုလုပ်ထားသော ပရောဂျက်မှ စမ်းသပ်ပြီး မှတ်တမ်းတင်ထားသော topology ကို လုပ်ဆောင်ပါ။ Postgres/MySQL အလုပ်သည် [#8075](https://github.com/kumarsumit68439-code/nexus-ai/issues/8075) တွင်နေထိုင်သည်။ ထိုသင်္ဘောများ မရောက်မချင်း ပွားများရန် တစ်ခုတည်းသော နည်းလမ်းမှာ အထောက်အကူ ဖြစ်သည်။** ကြီးမားသော** `/v1/responses` စွမ်းရည်သည် Volume တစ်ခုတွင် `replicas > 1` မဟုတ်ဘဲ N အမှီအခိုကင်းသော လုပ်ငန်းစဉ်များ (နောက်အပိုင်း) ဖြစ်သည်။
 
 ## အတိုင်းအတာ- N သီးခြား လုပ်ငန်းစဉ်များ
 
@@ -669,11 +669,11 @@ Codex အကောင့်တစ်ခု၏ မိတ္တူများသ�
 
 ပြန်လည်ဆန်းသစ်ရန် လိုအပ်သောအခါတွင် passive instance သည် ချိတ်ဆက်မှုကို ပြန်လည်ဖတ်ရှုပြီး မတူညီသော၊ သက်တမ်းမကုန်သေးသော အသုံးပြုခွင့်တိုကင်တစ်ခုကိုသာ လက်ခံပါသည်။ သို့မဟုတ်ပါက ပြန်လည်စတင်ခြင်းအား သက်တမ်းကုန်ဆုံးခြင်း သို့မဟုတ် ချိတ်ဆက်မှုကို ပိတ်ခြင်း သို့မဟုတ် ပြန်လည်စတင်ခြင်းဆိုင်ရာ ချို့ယွင်းမှုတို့ကို ရေတွက်ခြင်းမရှိဘဲ ပြန်လည်စတင်ခြင်းကို ပိတ်ထားသည်။ စစ်မှန်သော အထက်ပိုင်း စစ်မှန်ကြောင်း အထောက်အထား မခိုင်လုံသော ချို့ယွင်းချက်များသည် ပုံမှန် ပျက်ကွက်မှု စာရင်းအင်း၊ ကိန်းဂဏန်း အအေးခံစနစ် နှင့် ပုံမှန် ဖောက်သည် အမှားကို ဆက်လက် အသုံးပြုနေဆဲ ဖြစ်သည်။ အကောင့်ပိတ်ခြင်းသည် အမြဲတမ်းရှိနေပါသည်။ အသုံးပြုခွင့် တိုကင်များ သက်တမ်းမကုန်မီ ပိုင်ရှင်၏ အလှည့်ကျ တိုကင်များကို စင့်ခ်လုပ်ပါ (မူရင်း တက်ကြွသော ပြန်လည်ဆန်းသစ်မှု ဦးဆောင်မှုမှာ ငါးမိနစ်ဖြစ်သည်) သို့မဟုတ် Codex auth ဖိုင်ကို ပြန်လည်တင်သွင်းပါ။ Passive တင်သွင်းမှုများသည် တိုကင်အမှတ်အသားတွင် ၎င်းတို့ကို သက်သေမပြဘဲ ပေးထားသော တိုကင်များကို သိမ်းဆည်းထားသည်။ လူကိုယ်တိုင် dashboard/API refresh သည် `409 refresh_disabled` ကို ပြန်ပေးသည် ; OAuth အကောင့်အသစ်များသည် မပြောင်းလဲပါ။ [ပတ်ဝန်းကျင်ကို ကိုးကား](../reference/ENVIRONMENT.md#passive-codex-token-refresh) ကြည့်ပါ။
 
-Node ဖြစ်စဉ်တစ်ခုဖြစ်ပါတယ်။** V8 အမှိုက်ပုံတစ်ခု** . ထပ်နေသော ~ 3 MiB / ~ 750k-တိုကင် ကုတ်ဒ်-အေးဂျင့် `POST /v1/responses` (RTK + Caveman) နှစ်ခုသည် ~ 12 Gi (`FATAL ERROR: Reached heap limit`) တွင် ထိုအမှိုက်ပုံအား ဖျက်သိမ်းလိုက်ပြီး OOM a 16 Gi cgroup လုပ်နိုင်သည် ။ [#7849](https://github.com/cheaper-inference/NexusAI/issues/7849) ကြည့်ပါ။ ထိုအတိုင်းအတာသည် တစ်ခုဖြစ်သည်။** မှတ်ဉာဏ်-ဘတ်ဂျက်** သတိပေးချက်၊ တစ်ပြိုင်တည်း ရှည်လျားသော `/v1/responses` နှစ်ခု၏ hard-max မဟုတ်ပါ။ Heavyweight ချတ်ဝင်ခွင့်ကို အလိုအလျောက်ရရှိသော စားသုံးလိုက်သော ဘိုက်ဘတ်ဂျက် (`NEXUSAI_CHAT_MAX_INFLIGHT_BYTES`, `src/shared/middleware/admissionBudget.ts`) သည် ၎င်းကို အပေါ်မှ ဖုံးအုပ်ထားသော အဆိုပါ V8/cgroup မျက်နှာကျက် — မှ အရွယ်အစား (သို့မဟုတ် အမွေဆက်ခံ `NEXUSAI_CHAT_MAX_HEAVY_IN_FLIGHT` တောင်းဆိုမှု-အရေအတွက်ထုပ်ကို သတ်မှတ်ခြင်း) ဖြင့် တံခါးပိတ်သည် အရွယ်အစားရှိ လုပ်ငန်းစဉ်တစ်ခုတွင် ဖျက်ချခြင်းကို ပြန်လည်မိတ်ဆက်သည်။ ချတ်အသေးများ၊ `/healthz`၊ `/v1/models` နှင့် MCP ဖြစ်သည်။** မဟုတ်ဘူး** ထိုဦးထုပ်၌။
+Node ဖြစ်စဉ်တစ်ခုဖြစ်ပါတယ်။** V8 အမှိုက်ပုံတစ်ခု** . ထပ်နေသော ~ 3 MiB / ~ 750k-တိုကင် ကုတ်ဒ်-အေးဂျင့် `POST /v1/responses` (RTK + Caveman) နှစ်ခုသည် ~ 12 Gi (`FATAL ERROR: Reached heap limit`) တွင် ထိုအမှိုက်ပုံအား ဖျက်သိမ်းလိုက်ပြီး OOM a 16 Gi cgroup လုပ်နိုင်သည် ။ [#7849](https://github.com/kumarsumit68439-code/nexus-ai/issues/7849) ကြည့်ပါ။ ထိုအတိုင်းအတာသည် တစ်ခုဖြစ်သည်။** မှတ်ဉာဏ်-ဘတ်ဂျက်** သတိပေးချက်၊ တစ်ပြိုင်တည်း ရှည်လျားသော `/v1/responses` နှစ်ခု၏ hard-max မဟုတ်ပါ။ Heavyweight ချတ်ဝင်ခွင့်ကို အလိုအလျောက်ရရှိသော စားသုံးလိုက်သော ဘိုက်ဘတ်ဂျက် (`NEXUSAI_CHAT_MAX_INFLIGHT_BYTES`, `src/shared/middleware/admissionBudget.ts`) သည် ၎င်းကို အပေါ်မှ ဖုံးအုပ်ထားသော အဆိုပါ V8/cgroup မျက်နှာကျက် — မှ အရွယ်အစား (သို့မဟုတ် အမွေဆက်ခံ `NEXUSAI_CHAT_MAX_HEAVY_IN_FLIGHT` တောင်းဆိုမှု-အရေအတွက်ထုပ်ကို သတ်မှတ်ခြင်း) ဖြင့် တံခါးပိတ်သည် အရွယ်အစားရှိ လုပ်ငန်းစဉ်တစ်ခုတွင် ဖျက်ချခြင်းကို ပြန်လည်မိတ်ဆက်သည်။ ချတ်အသေးများ၊ `/healthz`၊ `/v1/models` နှင့် MCP ဖြစ်သည်။** မဟုတ်ဘူး** ထိုဦးထုပ်၌။
 
 ### လုပ်ငန်းစဉ်တစ်ခု- ရှည်လျားသော `/v1/responses` နှစ်ခုထက်ပိုသည်။
 
-တစ်** ကျန်းမာသည်။** လုပ်ငန်းစဉ် ( `NEXUSAI_CHAT_ADMISSION_HEAP_SHED_RATIO` အောက်တွင် အစုအပုံ၊ မူရင်း `0.75`)** မေ** လုပ်ငန်းစဉ်ကျယ်ပြန့်သော inflight-byte ဘတ်ဂျက် (`NEXUSAI_CHAT_MAX_INFLIGHT_BYTES` / #10110) တွင် နေရာလွတ်ကျန်နေချိန်တွင် တစ်ပြိုင်တည်း long `POST /v1/responses` နှစ်ခုထက်ပို၍ လုပ်ဆောင်ပါ။ `NEXUSAI_CHAT_LARGE_BODY_BYTES` (မူလ 256 KiB) တွင် သို့မဟုတ် အထက်တွင်ရှိသော ကောင်များသည် တူညီသော ဟဲဗီးဝိတ် ငှားရမ်းခကို ဖွဲ့စည်းပုံ-လေးလံသော တောင်းဆိုမှုများအတိုင်း ရယူပြီး တူညီသော [#10437](https://github.com/cheaper-inference/NexusAI/pull/10437) `tryAcquireHealthyHeadroom` escape (`NEXUSAI_CHAT_ADMISSION_HEALTHY_HEADROOM`) ကို အသုံးပြုပါ။ တစ်ပြိုင်တည်း SSE ဖောက်သည် ဆယ်ဂဏန်း (အော်ပရေတာများ မကြာခဏ 40-50 လိုအပ်သည်) သည် တစ်ခုဖြစ်သည်။** မှတ်ဉာဏ်-ဘတ်ဂျက်** မေးခွန်း — အရွယ်အစား အမှိုက်ပုံ + primary/headroom အကွက်များ + `NEXUSAI_CHAT_MAX_INFLIGHT_BYTES` — ခက်ခဲသော “max 2” ထုတ်ကုန်ကန့်သတ်ချက်မဟုတ်ပါ။ ဖိအားပေးထားသော အမှိုက်ပုံသည် ပြန်စမ်းနိုင်သော `503` ပါနေသေးသောကြောင့် #7849 ပြန်မလာပါ။
+တစ်** ကျန်းမာသည်။** လုပ်ငန်းစဉ် ( `NEXUSAI_CHAT_ADMISSION_HEAP_SHED_RATIO` အောက်တွင် အစုအပုံ၊ မူရင်း `0.75`)** မေ** လုပ်ငန်းစဉ်ကျယ်ပြန့်သော inflight-byte ဘတ်ဂျက် (`NEXUSAI_CHAT_MAX_INFLIGHT_BYTES` / #10110) တွင် နေရာလွတ်ကျန်နေချိန်တွင် တစ်ပြိုင်တည်း long `POST /v1/responses` နှစ်ခုထက်ပို၍ လုပ်ဆောင်ပါ။ `NEXUSAI_CHAT_LARGE_BODY_BYTES` (မူလ 256 KiB) တွင် သို့မဟုတ် အထက်တွင်ရှိသော ကောင်များသည် တူညီသော ဟဲဗီးဝိတ် ငှားရမ်းခကို ဖွဲ့စည်းပုံ-လေးလံသော တောင်းဆိုမှုများအတိုင်း ရယူပြီး တူညီသော [#10437](https://github.com/kumarsumit68439-code/nexus-ai/pull/10437) `tryAcquireHealthyHeadroom` escape (`NEXUSAI_CHAT_ADMISSION_HEALTHY_HEADROOM`) ကို အသုံးပြုပါ။ တစ်ပြိုင်တည်း SSE ဖောက်သည် ဆယ်ဂဏန်း (အော်ပရေတာများ မကြာခဏ 40-50 လိုအပ်သည်) သည် တစ်ခုဖြစ်သည်။** မှတ်ဉာဏ်-ဘတ်ဂျက်** မေးခွန်း — အရွယ်အစား အမှိုက်ပုံ + primary/headroom အကွက်များ + `NEXUSAI_CHAT_MAX_INFLIGHT_BYTES` — ခက်ခဲသော “max 2” ထုတ်ကုန်ကန့်သတ်ချက်မဟုတ်ပါ။ ဖိအားပေးထားသော အမှိုက်ပုံသည် ပြန်စမ်းနိုင်သော `503` ပါနေသေးသောကြောင့် #7849 ပြန်မလာပါ။
 
 ရန်** အမှိုက်များကို ပွားပါ။** (လွတ်လပ်သော V8 အဟောင်းနေရာများ)** ဒီနေ့** :
 
@@ -694,7 +694,7 @@ Node ဖြစ်စဉ်တစ်ခုဖြစ်ပါတယ်။** V8 အ
 ```yaml
 services:
   nexusai-a:
-    image: diegosouzapw/nexusai:3.8.49
+    image: kumarsumit68439-code/nexusai:3.8.49
     environment:
       DATA_DIR: /app/data
       NEXUSAI_MEMORY_MB: "12288"
@@ -703,7 +703,7 @@ services:
     volumes: [nexusai-a-data:/app/data]
     ports: ["20128:20128"]
   nexusai-b:
-    image: diegosouzapw/nexusai:3.8.49
+    image: kumarsumit68439-code/nexusai:3.8.49
     environment:
       DATA_DIR: /app/data
       NEXUSAI_MEMORY_MB: "12288"
@@ -716,7 +716,7 @@ volumes:
   nexusai-b-data:
 ```
 
-လုပ်ငန်းစဉ်အတွင်း သိပ်သည်းဆ ( HTTP isolate ကို ဖယ်ထုတ်ခြင်း) သည် [#11023](https://github.com/cheaper-inference/NexusAI/issues/11023) ဖြစ်သည်။ မျှဝေထားသော တာရှည်ခံအခြေအနေရှိ ယုတ္တိဗေဒအစုအဝေးတစ်ခုသည် [#8075](https://github.com/cheaper-inference/NexusAI/issues/8075) ဖြစ်သည်။
+လုပ်ငန်းစဉ်အတွင်း သိပ်သည်းဆ ( HTTP isolate ကို ဖယ်ထုတ်ခြင်း) သည် [#11023](https://github.com/kumarsumit68439-code/nexus-ai/issues/11023) ဖြစ်သည်။ မျှဝေထားသော တာရှည်ခံအခြေအနေရှိ ယုတ္တိဗေဒအစုအဝေးတစ်ခုသည် [#8075](https://github.com/kumarsumit68439-code/nexus-ai/issues/8075) ဖြစ်သည်။
 
 ## Docker အတွင်းရှိGemini အမှားများ
 
@@ -739,7 +739,7 @@ docker compose exec nexusai node -e 'require("node:dns").lookup("generativelangu
 
 ### လက်ခံသူအဆင့် အခြားရွေးချယ်စရာ- IPv6 နှင့် ဖြေရှင်းသူမူဝါဒကို လုပ်ဆောင်သည်။
 
-[#12762](https://github.com/cheaper-inference/NexusAI/issues/12762) ၏သတင်းထောက်သည် ကွန်တိန်နာ IPv6 ကိုဖွင့်ကာ glibc လိပ်စာရွေးချယ်မှုကို ပြောင်းလဲခြင်းဖြင့် ၎င်းတို့၏ပတ်ဝန်းကျင်တွင် ဝင်ရောက်ကြည့်ရှုခွင့်ကို ပြန်လည်ရယူခဲ့သည်။ ဒါကို ပတ်ဝန်းကျင်ဆိုင်ရာ သီးခြားရွေးချယ်စရာအဖြစ် သဘောထားပါ။ ဖြေရှင်းသူဦးစားပေးများကို မချိန်ညှိမီ အလုပ်လက်ခံသူ IPv6၊ container egress/routing နှင့် firewall စည်းမျဉ်းများကို အတည်ပြုပါ။ သီးသန့် ULA လိပ်စာသည် အများသူငှာ IPv6 ချိတ်ဆက်မှုကို မသတ်မှတ်ပါ။
+[#12762](https://github.com/kumarsumit68439-code/nexus-ai/issues/12762) ၏သတင်းထောက်သည် ကွန်တိန်နာ IPv6 ကိုဖွင့်ကာ glibc လိပ်စာရွေးချယ်မှုကို ပြောင်းလဲခြင်းဖြင့် ၎င်းတို့၏ပတ်ဝန်းကျင်တွင် ဝင်ရောက်ကြည့်ရှုခွင့်ကို ပြန်လည်ရယူခဲ့သည်။ ဒါကို ပတ်ဝန်းကျင်ဆိုင်ရာ သီးခြားရွေးချယ်စရာအဖြစ် သဘောထားပါ။ ဖြေရှင်းသူဦးစားပေးများကို မချိန်ညှိမီ အလုပ်လက်ခံသူ IPv6၊ container egress/routing နှင့် firewall စည်းမျဉ်းများကို အတည်ပြုပါ။ သီးသန့် ULA လိပ်စာသည် အများသူငှာ IPv6 ချိတ်ဆက်မှုကို မသတ်မှတ်ပါ။
 
 Compose ၏မူလကွန်ရက်တွင် ချိတ်ဆက်ထားပြီးသော ဝန်ဆောင်မှုများအတွက်၊ ဤအပိုင်းသည် IPv6 ထိုကွန်ရက်ပေါ်တွင် ဖွင့်ပေးသည်။ ကျန်ရှိသော သင်၏ဝန်ဆောင်မှု၊ ဆိပ်ကမ်းများ၊ ထုထည်များနှင့် ဖွဲ့စည်းမှုပုံစံများကို ထိန်းသိမ်းထားပါ-
 

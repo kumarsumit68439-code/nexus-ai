@@ -8,13 +8,13 @@
 
 |                                         |                                                                                                                       |
 | --------------------------------------- | --------------------------------------------------------------------------------------------------------------------- |
-| **स्थापना (VS कोड)**                    | [बजार → `diegosouzapw.omnicopilot`](https://marketplace.visualstudio.com/items?itemName=diegosouzapw.omnicopilot)     |
-| **स्थापना गर्नुहोस् ( VSX खोल्नुहोस्)** | [खुला VSX](https://open-vsx.org/extension/diegosouzapw/omnicopilot) — उपयुक्त भाषा मोडेल प्रदायक र च्याट APIs चाहिन्छ |
+| **स्थापना (VS कोड)**                    | [बजार → `kumarsumit68439-code.omnicopilot`](https://marketplace.visualstudio.com/items?itemName=kumarsumit68439-code.omnicopilot)     |
+| **स्थापना गर्नुहोस् ( VSX खोल्नुहोस्)** | [खुला VSX](https://open-vsx.org/extension/kumarsumit68439-code/omnicopilot) — उपयुक्त भाषा मोडेल प्रदायक र च्याट APIs चाहिन्छ |
 | **स्रोत / मुद्दाहरू**                   | [github.com/cheaper-inference/OmniCopilot](https://github.com/cheaper-inference/OmniCopilot) (MIT)                    |
 | **आवश्यक छ**                            | VS कोड 1.104 + (1.122 + यसलाई GitHub साइन इन वा Copilot योजना बिना प्रयोग गर्न)                                       |
 | **हालको रिलीज**                         | दुबै स्टोरहरूमाOmniCopilot v1.5.5 (2026-12-13 जारी)                                                                   |
 
-स्न्यापसट अन गर्नुहोस्** 2026-12-02 (13:25 UTC)** , हालको विमोचन:** 54,469 मार्केटप्लेस स्थापनाहरू** र** 23,856 VSX डाउनलोडहरू खोल्नुहोस्** । यी फरक स्टोर मेट्रिक्स हुन्, संयुक्त प्रयोगकर्ता गणना होइन। स्रोतहरू: [बजार](https://marketplace.visualstudio.com/items?itemName=diegosouzapw.omnicopilot) र [खुला VSX API](https://open-vsx.org/api/diegosouzapw/omnicopilot/latest) ।
+स्न्यापसट अन गर्नुहोस्** 2026-12-02 (13:25 UTC)** , हालको विमोचन:** 54,469 मार्केटप्लेस स्थापनाहरू** र** 23,856 VSX डाउनलोडहरू खोल्नुहोस्** । यी फरक स्टोर मेट्रिक्स हुन्, संयुक्त प्रयोगकर्ता गणना होइन। स्रोतहरू: [बजार](https://marketplace.visualstudio.com/items?itemName=kumarsumit68439-code.omnicopilot) र [खुला VSX API](https://open-vsx.org/api/kumarsumit68439-code/omnicopilot/latest) ।
 
 खुला VSX उपलब्धताले त्यो रजिस्ट्री प्रयोग गर्ने प्रत्येक सम्पादकसँग अनुकूलता स्थापित गर्दैन। सम्पादकको च्याट र भाषा मोडेल API समर्थन जाँच गर्नुहोस्।
 
@@ -90,7 +90,7 @@ npm start
 | `npm install -g nexusai`    | प्रकाशित प्याकेजले यसको सट्टा स्रोतबाट पूर्वनिर्मित बन्डल — बिल्ड पठाउँछ                                                            |
 | Docker छवि                    | `docker build --build-arg DASHBOARD_ALLOW_EMBED=vscode -t nexusai:embed .` — Docker हबमा पूर्वनिर्मित छवि इम्बेड-सक्षम गरिएको छैन |
 
-इम्बेड-सक्षम बिना पृष्ठले फ्रेम गर्न अस्वीकार गर्छ, विस्तारले पत्ता लगाउँदछ कि प्रतिक्रिया हेडरहरूबाट र बाहिरी ब्राउजरमा फर्किन्छ — केहि पनि तोड्दैन, र यो एक पटक भन्छ। [`ENVIRONMENT.md`](../reference/ENVIRONMENT.md) र मुद्दा [#10273](https://github.com/cheaper-inference/NexusAI/issues/10273) हेर्नुहोस्।
+इम्बेड-सक्षम बिना पृष्ठले फ्रेम गर्न अस्वीकार गर्छ, विस्तारले पत्ता लगाउँदछ कि प्रतिक्रिया हेडरहरूबाट र बाहिरी ब्राउजरमा फर्किन्छ — केहि पनि तोड्दैन, र यो एक पटक भन्छ। [`ENVIRONMENT.md`](../reference/ENVIRONMENT.md) र मुद्दा [#10273](https://github.com/kumarsumit68439-code/nexus-ai/issues/10273) हेर्नुहोस्।
 
 ---
 

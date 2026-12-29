@@ -244,7 +244,7 @@ Ambas formas escriben una 5dive.** perfil de autenticación** , y cada asiento `
 
 La llave API se entrega a 5dive el** entrada estándar** (`--api-key=-`), por lo que nunca aparece en la salida `ps`.
 
-Apuntando el perfil a un NexusAI** combinación** en lugar de un solo modelo, es lo que logra la conmutación por error del proveedor de la flota: cuando el punto final principal falló a mitad de la ejecución registrada en [#11578](https://github.com/cheaper-inference/NexusAI/issues/11578), el agente finalizó los pasos restantes en el respaldo y nunca reveló la interrupción.
+Apuntando el perfil a un NexusAI** combinación** en lugar de un solo modelo, es lo que logra la conmutación por error del proveedor de la flota: cuando el punto final principal falló a mitad de la ejecución registrada en [#11578](https://github.com/kumarsumit68439-code/nexus-ai/issues/11578), el agente finalizó los pasos restantes en el respaldo y nunca reveló la interrupción.
 
 ---
 

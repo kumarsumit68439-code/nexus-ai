@@ -1,1 +1,1 @@
-- **fix(usage):** the Antigravity card of the quota page follows the language of the dashboard. Its window names, percentages, reset times and buttons were written in English in the code. ([#24023](https://github.com/cheaper-inference/NexusAI/pull/24023))
+- **fix(usage):** the Antigravity card of the quota page follows the language of the dashboard. Its window names, percentages, reset times and buttons were written in English in the code. ([#24023](https://github.com/kumarsumit68439-code/nexus-ai/pull/24023))

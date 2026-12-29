@@ -27,8 +27,8 @@
 // A non-strict required_status_checks rule that only requires checks of config.requiredChecks from
 // GitHub Actions is already satisfied by the candidate pushed: printed as info, never counted.
 //
-// Production lock: a real apply (no --dry-run, either kind) against cheaper-inference/NexusAI
-// (or its old name diegosouzapw/NexusAI, which redirects) is refused unless
+// Production lock: a real apply (no --dry-run, either kind) against kumarsumit68439-code/nexus-ai
+// (or its old name kumarsumit68439-code/NexusAI, which redirects) is refused unless
 // OMNI_QUEUE_ALLOW_PRODUCTION_RULESET=1. Checked twice: on the --repo string before any API
 // call, then on the full_name GitHub resolves (redirects included) before any write. The
 // cut-over is the owner's decision (docs/ops/OMNI_QUEUE.md → "Cut-over").
@@ -65,7 +65,7 @@ export const STATUS_CONTEXT_PLACEHOLDER = "{{statusContext}}";
 /** Repositories (lowercase owner/repo) where a real apply needs the explicit override. */
 export const PRODUCTION_REPOSITORIES = Object.freeze([
   "cheaper-inference/nexusai",
-  "diegosouzapw/nexusai",
+  "kumarsumit68439-code/nexusai",
 ]);
 
 /**
@@ -647,14 +647,14 @@ const USAGE = [
   "                                                  [--repo <owner/repo>] [--app-id <id>]",
   "  --kind     release (default): the status door of one release branch;",
   "             queue-refs: the ruleset of the queue's own refs (takes no --base)",
-  "  --base     release branch to protect (e.g. release/v3.8.55); required for --kind release",
+  "  --base     release branch to protect (e.g. release/v1.0.0); required for --kind release",
   "  --dry-run  print the diff and the REST body; write nothing",
   "  --repo     owner/repo (default: GITHUB_REPOSITORY)",
   "  --app-id   numeric id of the omni-queue GitHub App (default: OMNI_QUEUE_APP_ID); required",
   "             for a real apply (release: integration_id of the land status; queue-refs: the",
   "             only bypass actor)",
   "The land status context and the landing actor come from config/merge-queue/config.json.",
-  "A real apply on cheaper-inference/NexusAI also needs OMNI_QUEUE_ALLOW_PRODUCTION_RULESET=1.",
+  "A real apply on kumarsumit68439-code/nexus-ai also needs OMNI_QUEUE_ALLOW_PRODUCTION_RULESET=1.",
   "Exit codes: 0 ok, 1 failure (API error, or another ruleset would reject the landing push),",
   "2 usage error or refused.",
 ].join("\n");

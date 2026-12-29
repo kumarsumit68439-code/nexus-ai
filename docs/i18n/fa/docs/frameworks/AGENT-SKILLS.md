@@ -17,7 +17,7 @@ Agent Skills فایلهای SKILL.md ساختاری هستند که به عوا�
 - الف** ID متعارف** (`omni-auth`، `cli-serve`، و غیره)
 - الف**SKILL.md** فایل در `skills/{id}/SKILL.md` با جلوه YAML (`name`, `description`) + rich markdown body
 - **نقاط پایانی REST** ( مهارت های API ) یا** دستورات فرعی CLI** ( مهارت های CLI ) برگرفته از رجیستری OpenAPI spec و CLI
-- الف**GitHub خام URL** برای واکشی زنده: `https://raw.githubusercontent.com/cheaper-inference/NexusAI/refs/heads/main/skills/{id}/SKILL.md`
+- الف**GitHub خام URL** برای واکشی زنده: `https://raw.githubusercontent.com/kumarsumit68439-code/nexus-ai/refs/heads/main/skills/{id}/SKILL.md`
 
 ---
 
@@ -243,7 +243,7 @@ table = resp.json()["result"]["artifacts"][0]["content"]
 ### 4. واکشی مستقیم GitHub خام (بدون نیاز به سرور)
 
 ```bash
-BASE="https://raw.githubusercontent.com/cheaper-inference/NexusAI/refs/heads/main/skills"
+BASE="https://raw.githubusercontent.com/kumarsumit68439-code/nexus-ai/refs/heads/main/skills"
 curl "${BASE}/omni-providers/SKILL.md"
 ```
 

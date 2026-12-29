@@ -168,8 +168,8 @@ Upewnij się, że `copilot-m365-web` jest włączona w** Panel kontrolny → Dos
 
 ## Referencje
 
-- Problem: [#12779](https://github.com/cheaper-inference/NexusAI/issues/12779)
-- Dyskusja: [#12756](https://github.com/cheaper-inference/NexusAI/discussions/12756)
+- Problem: [#12779](https://github.com/kumarsumit68439-code/nexus-ai/issues/12779)
+- Dyskusja: [#12756](https://github.com/kumarsumit68439-code/nexus-ai/discussions/12756)
 - Źródło: `src/shared/constants/providers/web-cookie.ts` (definicja dostawcy)
 - HAR import: `src/shared/utils/m365HarImport.ts`
 - Pola danych uwierzytelniających: `src/shared/providers/webSessionCredentials.ts`

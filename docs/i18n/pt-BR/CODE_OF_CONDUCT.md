@@ -63,8 +63,8 @@ designado em um evento online ou presencial.
 ## Aplicação
 
 Instâncias de comportamento abusivo, de assédio ou de outra forma inaceitável podem ser denunciadas aos líderes comunitários responsáveis pela aplicação da lei, abrindo um aviso de segurança privada em
-<https://github.com/cheaper-inference/NexusAI/security/advisories/new>
-ou enviando um e-mail para o mantenedor em diegosouza.pw@outlook.com. Para incidentes sensíveis à segurança, consulte [`SECURITY.md`](SECURITY.md). Todas as reclamações serão analisadas e investigadas de forma rápida e justa.
+<https://github.com/kumarsumit68439-code/nexus-ai/security/advisories/new>
+ou enviando um e-mail para o mantenedor em sumitjilowa34@gmail.com. Para incidentes sensíveis à segurança, consulte [`SECURITY.md`](SECURITY.md). Todas as reclamações serão analisadas e investigadas de forma rápida e justa.
 
 Todos os líderes comunitários são obrigados a respeitar a privacidade e a segurança do relator de qualquer incidente.
 

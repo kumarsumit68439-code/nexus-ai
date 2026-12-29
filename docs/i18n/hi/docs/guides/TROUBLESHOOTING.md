@@ -226,7 +226,7 @@ NexusAI को Docker इमेज से चलाते हैं, तो `-we
      [System.IO.File]::ReadAllBytes("$PWD\NexusAI.Setup.<version>.exe"))
    [Convert]::ToBase64String($b)
    ```
-   आउटपुट `latest.yml` → `sha512` मेल खाना चाहिए। यदि ऐसा नहीं होता है, तो फ़ाइल को हटा दें और केवल [GitHub रिलीज़ पृष्ठ](https://github.com/cheaper-inference/NexusAI/releases) से पुनः डाउनलोड करें।
+   आउटपुट `latest.yml` → `sha512` मेल खाना चाहिए। यदि ऐसा नहीं होता है, तो फ़ाइल को हटा दें और केवल [GitHub रिलीज़ पृष्ठ](https://github.com/kumarsumit68439-code/nexus-ai/releases) से पुनः डाउनलोड करें।
 2. **+ को पुनर्स्थापित करें बहिष्कृत करें** — रोल-बैक आइटम को संगरोध से पुनर्स्थापित करें और `%LOCALAPPDATA%\Programs\NexusAI` (Kaspersky → सेटिंग्स → खतरे और बहिष्करण) के लिए एक बहिष्करण जोड़ें, फिर पुनः इंस्टॉल करें।
 3. **झूठी सकारात्मक रिपोर्ट करें** — <https://opentip.kaspersky.com/>. उपयोगकर्ता द्वारा सबमिट की गई FP रिपोर्ट वास्तव में अनुमति सूची में तेजी लाती है।
 
@@ -410,7 +410,7 @@ Kiro के दो अकाउंट साथ-साथ जोड़ने क
 2. **स्थायी समाधान:** अपने `docker run` कमांड में `-p 127.0.0.1:20128:20128` का उपयोग करके स्पष्ट रूप से IPv4 से बाइंड करें:
    ```bash
    docker run -d --name nexusai --restart unless-stopped --stop-timeout 40 \
-     -p 127.0.0.1:20128:20128 -v nexusai-data:/app/data cheaperinference/nexusai:latest
+     -p 127.0.0.1:20128:20128 -v nexusai-data:/app/data kumarsumit68439-code/nexusai:latest
    ```
    यह IPv4 बाइंड को बाध्य करता है और प्रॉक्सी को सभी होस्ट इंटरफ़ेस पर उजागर होने से भी रोकता है।
 
@@ -810,7 +810,7 @@ nexusai serve --ready-timeout 180000
 
 ## अभी भी अटका हुआ है?
 
-- **GitHub मुद्दे** : [github.com/cheaper-inference/NexusAI/issues](https://github.com/cheaper-inference/NexusAI/issues)
+- **GitHub मुद्दे** : [github.com/kumarsumit68439-code/nexus-ai/issues](https://github.com/kumarsumit68439-code/nexus-ai/issues)
 - **वास्तुकला** : आंतरिक विवरण के लिए [`docs/architecture/ARCHITECTURE.md`](../architecture/ARCHITECTURE.md) देखें
 - **API संदर्भ** : सभी समापन बिंदुओं के लिए [`docs/reference/API_REFERENCE.md`](../reference/API_REFERENCE.md) देखें
 - **स्वास्थ्य डैशबोर्ड** : जाँच करना** डैशबोर्ड → स्वास्थ्य** वास्तविक समय प्रणाली स्थिति के लिए

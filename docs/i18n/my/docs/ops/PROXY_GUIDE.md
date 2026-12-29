@@ -275,7 +275,7 @@ Legacy key_value store → proxy_registry + proxy_assignments
 
 ## 1proxy အခမဲ့ Proxy Marketplace
 
-> 🆕** [@oyi77](https://github.com/oyi77) မှ ပံ့ပိုးပေးပါသည်။** — PR [#1847](https://github.com/cheaper-inference/NexusAI/pull/1847) (ထုတ်ဝေမှု [#1788](https://github.com/cheaper-inference/NexusAI/issues/1788) )
+> 🆕** [@oyi77](https://github.com/oyi77) မှ ပံ့ပိုးပေးပါသည်။** — PR [#1847](https://github.com/kumarsumit68439-code/nexus-ai/pull/1847) (ထုတ်ဝေမှု [#1788](https://github.com/kumarsumit68439-code/nexus-ai/issues/1788) )
 
 NexusAI သည် the နှင့်ပေါင်းစပ်သည်။** [1 ပရောက်စီ](https://1proxy-api.aitradepulse.com)** အသိုင်းအဝိုင်းမှဝင်ရောက်ခွင့်ကိုပေးဆောင်ရန်** ရာနှင့်ချီသော အခမဲ့၊ တရားဝင်သော proxy များ** ကမ္ဘာတစ်ဝှမ်းမှ။ ၎င်းသည် ၎င်းတို့၏ကိုယ်ပိုင် proxy အခြေခံအဆောက်အအုံမရှိသော အသုံးပြုသူများအတွက် ပြီးပြည့်စုံသည်။
 

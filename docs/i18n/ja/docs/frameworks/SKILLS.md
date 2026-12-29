@@ -133,7 +133,7 @@ enum SkillStatus {
 - **フラグをオフにします (デフォルト)。** [「ツール呼び出しインターセプト」](#tool-call-interception)で説明されているように、 NexusAIスキルを実行し、結果を応答に追加しますが、モデルを再度呼び出すことはないため、モデルが結果を確認することはありません。チャット完了でも、応答はモデルのツール呼び出し (`finish_reason: "tool_calls"`) で終了し、出力は`tool_results`に送信されます。続行するには、クライアント自体が結果を送り返す必要があります。
 - **フラグを立てます。**チャット完了 (`/v1/chat/completions`) およびAnthropicメッセージ (`/v1/messages`) の場合、 NexusAIスキルの結果をモデルに送り返し、モデルの次の回答 (`src/lib/skills/serverOwnedToolLoop.ts`) を返します。 120 秒のバジェット (`LOOP_BUDGET_MS`) 内で最大 3 回のフォローアップ コール (`MAX_FOLLOW_UPS`) を実行します。モデルがクライアントが宣言したツールも呼び出すとき、ツールの出力がサイズ制限に達するとき、またはフォローアップ数または時間予算が使い果たされるとき、ループは早期に停止し、応答にはそれまでに収集されたスキル結果が含まれます。
 
-ループはこれら 2 つのAPIsに対してのみ実行されます。フラグ (`open-sse/handlers/chatCore/serverOwnedToolLoopGate.ts`) が何であれ、ストリーミング リクエストやレスポンスAPI (`/v1/responses`) に対しては実行されません。ストリーミングリクエストでの実行は[#22478](https://github.com/cheaper-inference/NexusAI/issues/22478)で追跡されます。
+ループはこれら 2 つのAPIsに対してのみ実行されます。フラグ (`open-sse/handlers/chatCore/serverOwnedToolLoopGate.ts`) が何であれ、ストリーミング リクエストやレスポンスAPI (`/v1/responses`) に対しては実行されません。ストリーミングリクエストでの実行は[#22478](https://github.com/kumarsumit68439-code/nexus-ai/issues/22478)で追跡されます。
 
 ---
 

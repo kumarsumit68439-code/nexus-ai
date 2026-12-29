@@ -21,7 +21,7 @@ const CONTROL_PROVIDER_IDS = [
   "tasw-other",
 ] as const;
 const MIGRATION_FILE = "20261219162617_retire_tencent_aistudio_web.sql";
-const RETIRED_LAST_ERROR = "Provider integration retired from NexusAI v3.8.56";
+const RETIRED_LAST_ERROR = "Provider integration retired from NexusAI v1.0.0";
 const RETIRED_SOURCE = "migration:retire-tencent-aistudio-web";
 
 type ConnectionState = {

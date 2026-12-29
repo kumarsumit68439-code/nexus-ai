@@ -4,7 +4,7 @@
 
 ---
 
-Taifeadann an doiciméad seo an cinneadh forfheidhmithe don [Issue #7854](https://github.com/cheaper-inference/NexusAI/issues/7854). Déantar ionadaíocht ar na táirgí poiblí mar cheithre theaghlach soláthraithe. Is sonraí naisc é réigiún, ní táirge ar leith é.
+Taifeadann an doiciméad seo an cinneadh forfheidhmithe don [Issue #7854](https://github.com/kumarsumit68439-code/nexus-ai/issues/7854). Déantar ionadaíocht ar na táirgí poiblí mar cheithre theaghlach soláthraithe. Is sonraí naisc é réigiún, ní táirge ar leith é.
 
 ## Cinneadh
 

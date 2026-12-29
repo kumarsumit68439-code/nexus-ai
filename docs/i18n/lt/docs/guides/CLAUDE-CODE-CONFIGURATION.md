@@ -71,7 +71,7 @@ Darbinis katalogas įvairiose mašinose skiriasi, todėl ta pati saugykla gali b
 | Antraštė                   | Vertė                                                                                   |
 | -------------------------- | --------------------------------------------------------------------------------------- |
 | `x-nexusai-project`      | Projekto pavadinimas, pvz., `nexusai`                                                 |
-| `x-nexusai-project-repo` | Normalizuotas nuotolinio valdymo pultas, pvz., `github.com/cheaper-inference/NexusAI` |
+| `x-nexusai-project-repo` | Normalizuotas nuotolinio valdymo pultas, pvz., `github.com/kumarsumit68439-code/nexus-ai` |
 
 Abu skaitomi tik priskyrimui; jie niekada nepersiunčiami ankstesniam tiekėjui.
 

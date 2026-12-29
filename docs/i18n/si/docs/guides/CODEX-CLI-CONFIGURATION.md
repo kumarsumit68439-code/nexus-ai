@@ -477,7 +477,7 @@ NexusAI පෙරනිමි දෙකකට නිහඬව බහු-පැ�
 | සැසිය ගිණුම් මාරු කරමින් තබා ගනී / ක්ෂණික-හැඹිලි අඛණ්ඩතාව හැරීම් අතර නැති වී යයි | සැසි සම්බන්ධතා TTL යනු `0` (ආබාධිත)                                                   | `sessionAffinityTtlMs`   |
 | සේවාදායකයාට මුහුණ දෙන ප්‍රමාදයකින් තොරව සම්බන්ධතාවය මධ්‍යයේ තර්කානුකූලව මිය යයි  | ප්‍රවාහ නිෂ්ක්‍රීය මුරකරු මිනිත්තු 10කට පසු උඩු ගංවතුර කුට්ටියක් නොමැතිව වෙඩි තබන ලදී | `STREAM_IDLE_TIMEOUT_MS` |
 
-ආශ්‍රිත සාකච්ඡා: [#7126](https://github.com/cheaper-inference/NexusAI/discussions/7126) (දිගු කාර්ය පහත වැටීම්), [#5718](https://github.com/cheaper-inference/NexusAI/discussions/5718) (ඇයි බැඳීම් පෙරනිමිය අක්‍රිය වන්නේ). ලුහුබැඳීම: [#7287](https://github.com/cheaper-inference/NexusAI/issues/7287).
+ආශ්‍රිත සාකච්ඡා: [#7126](https://github.com/kumarsumit68439-code/nexus-ai/discussions/7126) (දිගු කාර්ය පහත වැටීම්), [#5718](https://github.com/kumarsumit68439-code/nexus-ai/discussions/5718) (ඇයි බැඳීම් පෙරනිමිය අක්‍රිය වන්නේ). ලුහුබැඳීම: [#7287](https://github.com/kumarsumit68439-code/nexus-ai/issues/7287).
 
 ### 1. සැසි සම්බන්ධතා — එක් සංවාදයක් එක් ගිණුමකට සම්බන්ධ කරන්න
 

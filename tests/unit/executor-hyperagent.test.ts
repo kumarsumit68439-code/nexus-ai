@@ -315,7 +315,7 @@ describe("HyperAgentExecutor — auth / validation", () => {
 });
 
 // #22417 — Claude wire values must not change when non-Claude models are added.
-// Values measured on release/v3.8.56 @ 1d83274d8d5f, before the OpenAI entries existed.
+// Values measured on release/v1.0.0 @ 1d83274d8d5f, before the OpenAI entries existed.
 const CLAUDE_GOLDEN: Array<[input: string, model: string, subagent: string, runtime: string]> = [
   ["fable-latest", "fable-latest", "fable", "claude-agents-sdk"],
   ["claude-fable-5", "claude-fable-5", "fable", "claude-agents-sdk"],

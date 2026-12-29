@@ -22,7 +22,7 @@ Noteikumu kopai “Pieprasīt zaļus vārtus aktīvajā izlaišanā” ir nepiec
 2. Atveriet vienu vilkšanas pieprasījumu vilciena atzaram. Apstipriniet šo PR ar savu pilno CI pašreizējā bāzes galā. Pirms nolaišanās vēlreiz pārbaudiet pamatnes galu un apstiprinātās detaļu galviņas. Atsvaidziniet vilcienu un tā CI, kad mainās apstiprinātais kandidāts.
 3. Novietojiet vilcienu PR ar sapludināšanas apņemšanos saskaņā ar piemērojamo rindas režīmu. Tiešraides režīmā rindas `merge-ff` nolaišanās metode saglabā sapludināšanas saistības. Sākotnējās locekļu galvas kļūst sasniedzamas no atbrīvošanas filiāles. GitHub atzīmē dalībnieku PRs kā apvienotu, un saistības saglabā savus autorus.
 
-Publisks piemērs ir [PR #21071](https://github.com/cheaper-inference/NexusAI/pull/21071). Tajā tika apvienoti 18 biedri PRs, un tas tika noslēgts ar apvienošanas apņemšanos 2026. 11.24.
+Publisks piemērs ir [PR #21071](https://github.com/kumarsumit68439-code/nexus-ai/pull/21071). Tajā tika apvienoti 18 biedri PRs, un tas tika noslēgts ar apvienošanas apņemšanos 2026. 11.24.
 
 Sinhronizācija no `main` uz nākamo laidiena filiāli arī tiek veikta, izmantojot sapludināšanas apņemšanos. Vēlākām sinhronizācijām ir jāsaglabā `main` senči. Skatiet [Darbkoka izolāciju](WORKTREE_ISOLATION.md#sync-back-landings-are-merge-commits-never-squash).
 

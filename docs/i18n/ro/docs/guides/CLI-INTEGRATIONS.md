@@ -244,7 +244,7 @@ Ambele forme scriu o 5 dive** profil de autentificare** , iar fiecare loc `claud
 
 Cheia API este predată pentru 5dive on** stdin** (`--api-key=-`), deci nu apare niciodată în ieșirea `ps`.
 
-Îndreptând profilul către un NexusAI** combo** mai degrabă decât un singur model este ceea ce determină failover-ul furnizorului de flotă: atunci când punctul final primar s-a blocat greu la mijlocul cursei înregistrate pe [#11578](https://github.com/cheaper-inference/NexusAI/issues/11578), agentul și-a terminat pașii rămași de rezervă și nu a scos la suprafață întreruperea.
+Îndreptând profilul către un NexusAI** combo** mai degrabă decât un singur model este ceea ce determină failover-ul furnizorului de flotă: atunci când punctul final primar s-a blocat greu la mijlocul cursei înregistrate pe [#11578](https://github.com/kumarsumit68439-code/nexus-ai/issues/11578), agentul și-a terminat pașii rămași de rezervă și nu a scos la suprafață întreruperea.
 
 ---
 

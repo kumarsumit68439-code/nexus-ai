@@ -4,7 +4,7 @@
 
 ---
 
-**სტატუსი:** წინადადება (ველოდები @diegosouzapw განხილვას)** თარიღი:** 2026-06-20** შენიშვნები:** [#3932](https://github.com/cheaper-inference/NexusAI/issues/3932), PR #4381
+**სტატუსი:** წინადადება (ველოდები @kumarsumit68439-code განხილვას)** თარიღი:** 2026-06-20** შენიშვნები:** [#3932](https://github.com/kumarsumit68439-code/nexus-ai/issues/3932), PR #4381
 
 ## მოკლედ
 

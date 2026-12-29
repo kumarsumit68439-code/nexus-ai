@@ -140,7 +140,7 @@ Auto-scoring selects best provider/model per request
 
 ## कॉम्बो नाम जो वास्तविक मॉडल आईडी से मेल खाते हैं
 
-एक कॉम्बो जिसका `name` एक नंगे मॉडल आईडी के समान है (उदाहरण के लिए `gpt-5.5` नामक कॉम्बो) एक है** जानबूझकर, समर्थित पैटर्न** , कोई बग नहीं: यह [#6940](https://github.com/cheaper-inference/NexusAI/issues/6940) में प्रलेखित प्रति-मॉडल-आईडी प्रदाता फ़ॉलबैक के लिए तंत्र है। क्योंकि कॉम्बो रिज़ॉल्यूशन को बेअर-मॉडल-आईडी रिज़ॉल्यूशन (`getComboForModel()` in `src/sse/services/model.ts`) से पहले जांचा जाता है, बेअर आईडी `gpt-5.5` के लिए एक अनुरोध सीधे एकल प्रदाता — के बजाय कॉम्बो के लक्ष्यों (उदाहरण के लिए `acme-responses/gpt-5.5`, `backup-responses/gpt-5.5`) के माध्यम से भेजा जाता है, यह [#3227/#3233](https://github.com/cheaper-inference/NexusAI/issues/3227) के लिए निर्मित कॉम्बो-बिफोर-रीराइट प्राथमिकता का पुन: उपयोग करता है और `tests/unit/responses-combo-resolution-3227.test.ts` और `tests/unit/combo-name-codex-responses-rewrite.test.ts` द्वारा प्रतिगमन-परीक्षण किया जाता है। .
+एक कॉम्बो जिसका `name` एक नंगे मॉडल आईडी के समान है (उदाहरण के लिए `gpt-5.5` नामक कॉम्बो) एक है** जानबूझकर, समर्थित पैटर्न** , कोई बग नहीं: यह [#6940](https://github.com/kumarsumit68439-code/nexus-ai/issues/6940) में प्रलेखित प्रति-मॉडल-आईडी प्रदाता फ़ॉलबैक के लिए तंत्र है। क्योंकि कॉम्बो रिज़ॉल्यूशन को बेअर-मॉडल-आईडी रिज़ॉल्यूशन (`getComboForModel()` in `src/sse/services/model.ts`) से पहले जांचा जाता है, बेअर आईडी `gpt-5.5` के लिए एक अनुरोध सीधे एकल प्रदाता — के बजाय कॉम्बो के लक्ष्यों (उदाहरण के लिए `acme-responses/gpt-5.5`, `backup-responses/gpt-5.5`) के माध्यम से भेजा जाता है, यह [#3227/#3233](https://github.com/kumarsumit68439-code/nexus-ai/issues/3227) के लिए निर्मित कॉम्बो-बिफोर-रीराइट प्राथमिकता का पुन: उपयोग करता है और `tests/unit/responses-combo-resolution-3227.test.ts` और `tests/unit/combo-name-codex-responses-rewrite.test.ts` द्वारा प्रतिगमन-परीक्षण किया जाता है। .
 
 किसी ऐसे नाम के लिए कॉम्बो बनाना या उसका नाम बदलना जो वास्तविक मॉडल आईडी को छाया देता है** कभी अस्वीकार नहीं किया** — ऐसा करने से यह दस्तावेज़ीकृत वर्कफ़्लो टूट जाएगा। इसके बजाय (#8530), `POST /api/combos` और `PUT /api/combos/[id]` प्रतिक्रिया के लिए एक गैर-अवरुद्ध `warning` फ़ील्ड संलग्न करते हैं जब (नया) नाम वास्तविक मॉडल आईडी से टकराता है:
 
@@ -170,7 +170,7 @@ curl -X POST http://localhost:20128/v1/chat/completions \
 - **`auto` आपके कॉम्बो का उपयोग नहीं करता है.** `auto`/`auto/*` अपना स्वयं का शून्य-कॉन्फिग उम्मीदवार पूल बनाता है और केवल तभी कायम कॉम्बो से परामर्श करता है यदि कॉम्बो का शाब्दिक नाम `auto` है (अनुशंसित नहीं)। किसी कॉम्बो के माध्यम से रूट करने के लिए, उसका सटीक नाम — भेजें न कि `auto`।
 - **`openrouter/auto` एक वास्तविक भुगतान वाला OpenRouter उत्पाद है** ("ऑटो बेस्ट अवेलेबल"), कोई NexusAI उपनाम नहीं। यह OpenRouter रजिस्ट्री (`open-sse/config/providers/registry/openrouter/index.ts`) की एकल स्थिर मॉडल प्रविष्टि है और इसे अलग से बिल किया जाता है। इसे `auto` पूल से बाहर करने के लिए सेटिंग्स → रूटिंग → छिपाएँ भुगतान मॉडल का उपयोग करें।
 
-इस दस्तावेज़ में मूल भ्रम के लिए [#7992](https://github.com/cheaper-inference/NexusAI/issues/7992) और [#7111](https://github.com/cheaper-inference/NexusAI/issues/7111) देखें।
+इस दस्तावेज़ में मूल भ्रम के लिए [#7992](https://github.com/kumarsumit68439-code/nexus-ai/issues/7992) और [#7111](https://github.com/kumarsumit68439-code/nexus-ai/issues/7111) देखें।
 
 <a id="how-it-works-persisted-auto-combos"></a>
 

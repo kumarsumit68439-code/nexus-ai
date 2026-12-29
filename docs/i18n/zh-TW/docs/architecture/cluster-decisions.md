@@ -4,7 +4,7 @@
 
 ---
 
-**地位：**提案（等待@diegosouzapw 審核）**日期：** 2026-06-20**參考文獻：** [#3932](https://github.com/cheaper-inference/NexusAI/issues/3932), PR #4381
+**地位：**提案（等待@kumarsumit68439-code 審核）**日期：** 2026-06-20**參考文獻：** [#3932](https://github.com/kumarsumit68439-code/nexus-ai/issues/3932), PR #4381
 
 ## TL;DR
 

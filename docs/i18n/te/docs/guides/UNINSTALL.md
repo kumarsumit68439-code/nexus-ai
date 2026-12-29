@@ -71,7 +71,7 @@ Claude కోడ్ పునరుద్ధరించబడిన కాన�
 
 > NexusAI ఇప్పటికీ నడుస్తున్నప్పుడు, ముందుగా [క్లయింట్ కాన్ఫిగరేషన్ను తిరిగి మార్చండి](#revert-client-configuration).
 
-గ్లోబల్ npm ఇన్స్టాల్లో `nexusai uninstall` కమాండ్ (v3.8.56 +) ఉంటుంది. ఇది `nexusai` PM2 ప్రక్రియ ఉంటే దానిని తొలగిస్తుంది మరియు గ్లోబల్ npm ప్యాకేజీని తొలగిస్తుంది. సోర్స్ చెక్అవుట్ నుండి, అదే అన్ఇన్స్టాలర్ `npm run uninstall` మరియు `npm run uninstall:full` వలె నడుస్తుంది. `npm run uninstall` గ్లోబల్ ప్యాకేజీని దాటవేస్తుంది, కాబట్టి `npm uninstall -g nexusai` తో ఒకదాన్ని తీసివేయండి.
+గ్లోబల్ npm ఇన్స్టాల్లో `nexusai uninstall` కమాండ్ (v1.0.0 +) ఉంటుంది. ఇది `nexusai` PM2 ప్రక్రియ ఉంటే దానిని తొలగిస్తుంది మరియు గ్లోబల్ npm ప్యాకేజీని తొలగిస్తుంది. సోర్స్ చెక్అవుట్ నుండి, అదే అన్ఇన్స్టాలర్ `npm run uninstall` మరియు `npm run uninstall:full` వలె నడుస్తుంది. `npm run uninstall` గ్లోబల్ ప్యాకేజీని దాటవేస్తుంది, కాబట్టి `npm uninstall -g nexusai` తో ఒకదాన్ని తీసివేయండి.
 
 ### మీ డేటాను ఉంచండి
 
@@ -139,9 +139,9 @@ docker rm nexusai
 docker volume rm nexusai-data
 
 # (Optional) Remove the image
-docker rmi cheaperinference/nexusai:latest
+docker rmi kumarsumit68439-code/nexusai:latest
 # Older installs pulled the legacy name:
-docker rmi diegosouzapw/nexusai:latest
+docker rmi kumarsumit68439-code/nexusai:latest
 ```
 
 ### Docker కంపోజ్ చేయండి

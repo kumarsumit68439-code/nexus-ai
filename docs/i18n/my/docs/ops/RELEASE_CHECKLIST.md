@@ -38,7 +38,7 @@ npm run test:e2e           # မဖြစ်မနေမဟုတ်သော်
 
 `npm-publish.yml` publishes through **npm Trusted Publishing (OIDC)** by default: the `stage-npm` job (github-hosted) exchanges GitHub's id-token for a short-lived npm credential for that run — no long-lived npm token in the repository secrets, no 2FA prompt, provenance attached. That is the bypass npm sanctions now that tokens which skip 2FA are being retired; it restores the fully automatic flow the project had up to v3.8.48 while keeping the WS1.3 guarantee (a leaked token cannot publish alone — there is no token).
 
-**တစ်ကြိမ်ထည့်သွင်းခြင်း (ပိုင်ရှင်)-** npmjs.com → package `nexusai` → ဆက်တင်များ → _Trusted Publisher_ → GitHub: ပိုင်ရှင် `diegosouzapw`, repo `NexusAI`, workflow `npm-publish.yml` (ပတ်ဝန်းကျင်- မရှိ)။ ထိုသို့မဖြစ်မချင်း၊ အလိုအလျောက်အဆင့်သည် `ENEEDAUTH` ဖြင့် မအောင်မြင်ပါ- `publish_mode=staged` (အောက်တွင်) သို့မဟုတ် `direct` ဖြင့် ပြန်လည်ပေးပို့ပါ။
+**တစ်ကြိမ်ထည့်သွင်းခြင်း (ပိုင်ရှင်)-** npmjs.com → package `nexusai` → ဆက်တင်များ → _Trusted Publisher_ → GitHub: ပိုင်ရှင် `kumarsumit68439-code`, repo `NexusAI`, workflow `npm-publish.yml` (ပတ်ဝန်းကျင်- မရှိ)။ ထိုသို့မဖြစ်မချင်း၊ အလိုအလျောက်အဆင့်သည် `ENEEDAUTH` ဖြင့် မအောင်မြင်ပါ- `publish_mode=staged` (အောက်တွင်) သို့မဟုတ် `direct` ဖြင့် ပြန်လည်ပေးပို့ပါ။
 
 ၎င်း၏ tarball ကိုအတည်ပြုပြီး မထုတ်ဝေဘဲ matrix ကိုထည့်သွင်းရန် ကိုယ်စားလှယ် ref ကို `dry_run=true` တွင် `npm-publish.yml` ပေးပို့ပါ။ run အနှစ်ချုပ်သည် SHA-256 ကို မှတ်တမ်းတင်သည်။
 
@@ -61,9 +61,9 @@ npm-publish workflow သည် တိုက်ရိုက်ထုတ်ဝေ�
 
 **Docker Hub `latest` (တည်ငြိမ်သော SemVer ထုတ်ဝေမှုတိုင်းတွင် လိုအပ်သည်-** `docker-publish` အလုပ်အသွားအလာကို tag ရပါမည်။** နှစ်ခုလုံး** `X.Y.Z` နှင့် `should-promote-latest.sh` သဘောတူသောအခါ ၎င်းသည် အမြင့်ဆုံးတည်ငြိမ်သော SemVer ဖြစ်သည်၊ `:latest` နှင့်** တူညီသောအညွှန်း** . အလုပ်ပြီးနောက်- Hub `latest` digest သည် SemVer digest အသစ်နှင့် `last_updated` ရွှေ့သည်။ ထုတ်လွှတ်မှုမှတ်စုများသည် git တွင်သာရှိသော ပြုပြင်မှုများအကြောင်း ပြောဆိုနေချိန်တွင် `:latest` အဟောင်းတည်ဆောက်မှုတွင် မထားခဲ့ပါနှင့်။ `:latest` အသုံးပြု၍ အမြန်စတင်ရေးပါ GitOps `X.Y.Z` ဆက်ထိုးနေသင့်သည်။ [Docker ထုတ်လွှင့်မှုချန်နယ်များ](../guides/DOCKER_GUIDE.md#release-channels) နှင့် #10317 ကိုကြည့်ပါ။
 
-**Docker Hub အဖွဲ့အစည်း သိုလှောင်ရာ (`cheaperinference/nexusai`):** Docker Hub သည် namespaces များကြားတွင် သိုလှောင်ရာနေရာကို ရွှေ့၍မရပါ၊ ထို့ကြောင့် `diegosouzapw/nexusai` ၎င်း၏ ဆွဲယူမှတ်တမ်းနှင့် ထုတ်ဝေမှုတိုင်းကို သိမ်းဆည်းထားပြီး `mirror-org-dockerhub` အလုပ်၏ `docker-publish` မိတ္တူများသည် ထုတ်ဝေသည့်ဗားရှင်းတိုင်း (နှင့် `:latest` ကို မြှင့်တင်သည့်အခါ) `ghcr.io/cheaper-inference/nexusai` မှ အဖွဲ့အစည်းသိုလှောင်ခန်းသို့ သိမ်းဆည်းထားသည်။ ၎င်းသည် `DOCKERHUB_ORG_USERNAME` / `DOCKERHUB_ORG_TOKEN` လျှို့ဝှက်ချက်များ လိုအပ်သည်။ ၎င်းတို့မပါဘဲ အလုပ်မှာ "Docker Hub org mirror skiped" သတိပေးချက်ဖြင့် စိမ်းလန်းနေပြီး အခြားသော registries များသည် ပုံမှန်အတိုင်း ထုတ်ဝေပါသည်။ နောက်ပိုင်းတွင် ထိုနေရာတွင် ထုတ်ဝေသည့်ဗားရှင်းကို ထုတ်ဝေရန်၊ လုပ်ဆောင်ပါ။** လုပ်ဆောင်ချက်များ → Mirror Docker ပုံကို Docker Hub org → တွင် လုပ်ဆောင်ရန် လုပ်ဆောင်မှု** အမြင့်ဆုံးတည်ငြိမ်သောဗားရှင်းအတွက် `version=X.Y.Z` (နှင့် `promote_latest` ) ဖြင့်- ၎င်းသည် ရှိပြီးသားပုံများကို မိတ္တူကူးသည်၊ ပြန်လည်တည်ဆောက်ခြင်းမပြုပါ။ ထိုသိုလှောင်မှု၏ Docker Hub ခြုံငုံသုံးသပ်ချက်ကို လက်ဖြင့်သတ်မှတ်ထားသည်- ၎င်းကိုတည်းဖြတ်သည့် API Organization Access Tokens ကို ငြင်းပယ်သည်။ `deploy/dockerhub/README.md`၏ အကြောင်းအရာများကို ထုတ်ဝေခြင်းလုပ်ငန်းအသွားအလာမှ `diegosouzapw/nexusai` သို့ပေးပို့သည့် တူညီသောဖိုင်ကို ကူးထည့်ပါ။
+**Docker Hub အဖွဲ့အစည်း သိုလှောင်ရာ (`kumarsumit68439-code/nexusai`):** Docker Hub သည် namespaces များကြားတွင် သိုလှောင်ရာနေရာကို ရွှေ့၍မရပါ၊ ထို့ကြောင့် `kumarsumit68439-code/nexusai` ၎င်း၏ ဆွဲယူမှတ်တမ်းနှင့် ထုတ်ဝေမှုတိုင်းကို သိမ်းဆည်းထားပြီး `mirror-org-dockerhub` အလုပ်၏ `docker-publish` မိတ္တူများသည် ထုတ်ဝေသည့်ဗားရှင်းတိုင်း (နှင့် `:latest` ကို မြှင့်တင်သည့်အခါ) `ghcr.io/cheaper-inference/nexusai` မှ အဖွဲ့အစည်းသိုလှောင်ခန်းသို့ သိမ်းဆည်းထားသည်။ ၎င်းသည် `DOCKERHUB_ORG_USERNAME` / `DOCKERHUB_ORG_TOKEN` လျှို့ဝှက်ချက်များ လိုအပ်သည်။ ၎င်းတို့မပါဘဲ အလုပ်မှာ "Docker Hub org mirror skiped" သတိပေးချက်ဖြင့် စိမ်းလန်းနေပြီး အခြားသော registries များသည် ပုံမှန်အတိုင်း ထုတ်ဝေပါသည်။ နောက်ပိုင်းတွင် ထိုနေရာတွင် ထုတ်ဝေသည့်ဗားရှင်းကို ထုတ်ဝေရန်၊ လုပ်ဆောင်ပါ။** လုပ်ဆောင်ချက်များ → Mirror Docker ပုံကို Docker Hub org → တွင် လုပ်ဆောင်ရန် လုပ်ဆောင်မှု** အမြင့်ဆုံးတည်ငြိမ်သောဗားရှင်းအတွက် `version=X.Y.Z` (နှင့် `promote_latest` ) ဖြင့်- ၎င်းသည် ရှိပြီးသားပုံများကို မိတ္တူကူးသည်၊ ပြန်လည်တည်ဆောက်ခြင်းမပြုပါ။ ထိုသိုလှောင်မှု၏ Docker Hub ခြုံငုံသုံးသပ်ချက်ကို လက်ဖြင့်သတ်မှတ်ထားသည်- ၎င်းကိုတည်းဖြတ်သည့် API Organization Access Tokens ကို ငြင်းပယ်သည်။ `deploy/dockerhub/README.md`၏ အကြောင်းအရာများကို ထုတ်ဝေခြင်းလုပ်ငန်းအသွားအလာမှ `kumarsumit68439-code/nexusai` သို့ပေးပို့သည့် တူညီသောဖိုင်ကို ကူးထည့်ပါ။
 
-တူညီသောအလုပ်အသွားအလာသည် 2027-06-30 အထိ ထုတ်ဝေမှုတိုင်းကို အမွေအနှစ် GHCR ပက်ကေ့ချ် `ghcr.io/diegosouzapw/nexusai` သို့ မိတ္တူကူးပေးသည်၊ ထို့ကြောင့် ၎င်းတွင် ချိတ်တွဲထားသည့် ထည့်သွင်းမှုများသည် ဆက်လက်မွမ်းမံနေဆဲဖြစ်သည်။ ၎င်း၏အညွှန်းမှာ "moved to `ghcr.io/cheaper-inference/nexusai`" ဖော်ပြချက်ပါရှိသည်။ ၎င်းသည် `GHCR_LEGACY_TOKEN` လျှို့ဝှက်ချက် ( `diegosouzapw` နှင့် `write:packages`၏ classic ကိုယ်ရေးကိုယ်တာဝင်ရောက်ခွင့် တိုကင်တစ်ခု လိုအပ်ပါသည်။ မရှိပါက "Legacy GHCR mirror skipped" သတိပေးချက်ဖြင့် အလုပ်က ကျော်သွားပါသည်။
+တူညီသောအလုပ်အသွားအလာသည် 2027-06-30 အထိ ထုတ်ဝေမှုတိုင်းကို အမွေအနှစ် GHCR ပက်ကေ့ချ် `ghcr.io/kumarsumit68439-code/nexusai` သို့ မိတ္တူကူးပေးသည်၊ ထို့ကြောင့် ၎င်းတွင် ချိတ်တွဲထားသည့် ထည့်သွင်းမှုများသည် ဆက်လက်မွမ်းမံနေဆဲဖြစ်သည်။ ၎င်း၏အညွှန်းမှာ "moved to `ghcr.io/cheaper-inference/nexusai`" ဖော်ပြချက်ပါရှိသည်။ ၎င်းသည် `GHCR_LEGACY_TOKEN` လျှို့ဝှက်ချက် ( `kumarsumit68439-code` နှင့် `write:packages`၏ classic ကိုယ်ရေးကိုယ်တာဝင်ရောက်ခွင့် တိုကင်တစ်ခု လိုအပ်ပါသည်။ မရှိပါက "Legacy GHCR mirror skipped" သတိပေးချက်ဖြင့် အလုပ်က ကျော်သွားပါသည်။
 
 ### အေးခဲထားသော ထုတ်ဝေမှုအတွက် ကိုယ်စားလှယ်လောင်းပုံ
 
@@ -73,7 +73,7 @@ npm-publish workflow သည် တိုက်ရိုက်ထုတ်ဝေ�
 
 အလုပ်အသွားအလာသည် ပုံသေဌာနခွဲသို့ရောက်ရှိသည်နှင့်၊ [DigitalOcean Marketplace ရုပ်ပုံလုပ်ငန်းအသွားအလာသည်](../../.github/workflows/digitalocean-marketplace.yml) အောင်မြင်စွာလုပ်ဆောင်နိုင်သည်။** Docker Hub သို့ လွှင့်တင်ပါ။** တည်ငြိမ်သော tag တစ်ခုအတွက် လုပ်ဆောင်ပါ။ repository variable `DO_MARKETPLACE_AUTO` သတ်မှတ်မထားသည့် သို့မဟုတ် `off` မှသာလျှင် manual dispatch သို့ ပုံသေသတ်မှတ်သည်။ စမ်းသပ်ထားသောလျှပ်တစ်ပြက်ရိုက်ချက်ကိုလည်း ပြန်လည်သုံးသပ်ရန်အတွက် ပေးပို့ရန် လျှပ်တစ်ပြက်နှင့် HTTPS မီးခိုးစမ်းသပ်မှု သို့မဟုတ် `submit` အတွက် `build` အသုံးပြုပါ။ ရှိပြီးသား လျှပ်တစ်ပြက်ရိုက်ချက်ဖြင့် အလိုအလျောက် လုပ်ဆောင်သည့် ဗားရှင်းများကို ကျော်သွားပါသည်။
 
-ပြန်လည်တည်ဆောက်ရန်အတွက် ထွက်ရှိသည့်ဗားရှင်းဖြင့် ကိုယ်တိုင်ပေးပို့ပါ။ မူရင်း `submit=false` သည် တည်ဆောက်ပြီး မီးခိုးစမ်းသပ်မှုများ၊ `submit=true` ကိုလည်းတင်ပြသည်။ အစပျိုးမှုနှစ်ခုလုံးသည် ထွက်ရှိသည့် tag နှင့် `cheaperinference/nexusai:latest` အတွက် ကိုက်ညီသော digests လိုအပ်ပါသည်။ အထောက်အထားများနှင့် စာရင်းအတည်ပြုခြင်းအတွက် [ပုံအစုံကို](../../deploy/digitalocean/README.md) ကြည့်ပါ။
+ပြန်လည်တည်ဆောက်ရန်အတွက် ထွက်ရှိသည့်ဗားရှင်းဖြင့် ကိုယ်တိုင်ပေးပို့ပါ။ မူရင်း `submit=false` သည် တည်ဆောက်ပြီး မီးခိုးစမ်းသပ်မှုများ၊ `submit=true` ကိုလည်းတင်ပြသည်။ အစပျိုးမှုနှစ်ခုလုံးသည် ထွက်ရှိသည့် tag နှင့် `kumarsumit68439-code/nexusai:latest` အတွက် ကိုက်ညီသော digests လိုအပ်ပါသည်။ အထောက်အထားများနှင့် စာရင်းအတည်ပြုခြင်းအတွက် [ပုံအစုံကို](../../deploy/digitalocean/README.md) ကြည့်ပါ။
 
 ## အရေးပေါ်ပြင်ဆင်မှု အမြန်လမ်းကြောင်း (label `hotfix`)
 
@@ -403,19 +403,19 @@ triggers များနှင့် `if:` conditions များထဲမှ �
 
 ```bash
 # 1. အစမ်းလေ့ကျင့်မှုဆိုင်ရာ parameter များဖြင့် လက်ရှိ tip တွင် Dry-run လုပ်ဆောင်ပါ
-npm run release:dry-run-lts-cut -- --target-version 3.8.58 --previous-tag v3.8.57 \
+npm run release:dry-run-lts-cut -- --target-version 3.8.58 --previous-tag v1.0.0 \
   --advisory freeze,base-green
 
 # 2. FORK remote တစ်ခုအပေါ် လုပ်ဆောင်ပါ (origin သို့မဟုတ် URL သည် canonical
 #    repository ဖြစ်သော မည်သည့် remote မဆို ငြင်းပယ်မည်၊ အဆင့်တိုင်းတွင် terminal မှ အတည်ပြုချက် တောင်းမည်)
 git remote add rehearsal https://github.com/<you>/NexusAI.git
 node scripts/release/dry-run-lts-cut.mjs --execute --remote rehearsal \
-  --target-version 3.8.58 --previous-tag v3.8.57 --advisory freeze,base-green
+  --target-version 3.8.58 --previous-tag v1.0.0 --advisory freeze,base-green
 
 # 3. Fork ထဲရှိ dormant workflows များကို စမ်းသပ်ပါ (dry-run က canonical-repository pin
 #    ဟု ဖော်ပြသည့်နေရာတွင် workflow_dispatch ကို အသုံးပြုပါ)၊ ထို့နောက် rollback လုပ်ပါ
 node scripts/release/dry-run-lts-cut.mjs --execute --rollback --remote rehearsal \
-  --target-version 3.8.58 --previous-tag v3.8.57 --advisory freeze,base-green
+  --target-version 3.8.58 --previous-tag v1.0.0 --advisory freeze,base-green
 ```
 
 develop bump commit ကို git plumbing ဖြင့် တည်ဆောက်မည်ဖြစ်ပြီး working tree ကို မထိတွေ့ပါ။ cycle-open commit တစ်ခုကဲ့သို့ တူညီသော file ငါးခုကို bump လုပ်မည် —
@@ -431,7 +431,7 @@ CHANGELOG section နှင့် ၎င်း၏ i18n mirror များကိ
 gh workflow run preview-artifact.yml -f pr_number=<N>   # သို့မဟုတ် `preview-artifact` label ကို ထည့်ပါ
 gh run download <run-id> --name preview-artifact-pr<N>-<sha7> --dir preview
 cd preview && sha256sum -c SHA256SUMS
-gh attestation verify nexusai-*.tgz --repo cheaper-inference/NexusAI
+gh attestation verify nexusai-*.tgz --repo kumarsumit68439-code/nexus-ai
 npm install -g ./nexusai-*.tgz                          # preview install
 ```
 

@@ -215,7 +215,7 @@ livenessProbe:
 
 **אל תעשה** קובלת נקודה** חיים** ב- `/api/monitoring/health`. הנתיב הזה עושה עבודה אמיתית DB/monitoring ויהיה חיובי-שווא תחת עומס.
 
-קשורים: [#10052](https://github.com/cheaper-inference/NexusAI/issues/10052) (בדיקות בזמן שלולאת האירועים תפוסה), [#9685](https://github.com/cheaper-inference/NexusAI/issues/9685) / [#10055](https://github.com/cheaper-inference/NexusAI/pull/10055) (התמחור הקטלוגי), [#10117](https://github.com/cheaper-inference/NexusAI/issues/10117) (ספירת אסימון הדחיסה).
+קשורים: [#10052](https://github.com/kumarsumit68439-code/nexus-ai/issues/10052) (בדיקות בזמן שלולאת האירועים תפוסה), [#9685](https://github.com/kumarsumit68439-code/nexus-ai/issues/9685) / [#10055](https://github.com/kumarsumit68439-code/nexus-ai/pull/10055) (התמחור הקטלוגי), [#10117](https://github.com/kumarsumit68439-code/nexus-ai/issues/10117) (ספירת אסימון הדחיסה).
 
 ### systemd watchdog (לולאת אירועים קפואה)
 

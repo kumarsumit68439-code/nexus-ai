@@ -133,7 +133,7 @@ På en icke-strömmande begäran, vad som händer efter att modellen anropar en 
 - **Flagga av (standard).** NexusAI kör färdigheten och lägger till resultatet till svaret, som beskrivs i [Tool Call Interception](#tool-call-interception), men den anropar inte modellen igen, så modellen ser aldrig resultatet. På Chat Completions slutar svaret fortfarande med modellens verktygsanrop (`finish_reason: "tool_calls"`) och bär utdata i `tool_results`. För att fortsätta måste klienten skicka tillbaka resultatet själv.
 - **Flagga på.** För chattavslut (`/v1/chat/completions`) och Anthropic -meddelanden (`/v1/messages`), skickar NexusAI färdighetsresultaten tillbaka till modellen och returnerar modellens nästa svar (`src/lib/skills/serverOwnedToolLoop.ts`). Den gör högst 3 uppföljningssamtal (`MAX_FOLLOW_UPS`) inom en 120-sekunders budget (`LOOP_BUDGET_MS`). Slingan stannar tidigt och svaret bär de färdighetsresultat som hittills samlats in, när modellen också anropar ett verktyg som klienten deklarerat, när verktygsutgången når sin storleksgräns eller när uppföljningsräkningen eller tidsbudgeten tar slut.
 
-Slingan körs endast för dessa två APIs. Den körs aldrig för strömningsförfrågningar eller för svaren API (`/v1/responses`), vad än flaggan säger (`open-sse/handlers/chatCore/serverOwnedToolLoopGate.ts`). Att köra det på streamingförfrågningar spåras i [#22478](https://github.com/cheaper-inference/NexusAI/issues/22478).
+Slingan körs endast för dessa två APIs. Den körs aldrig för strömningsförfrågningar eller för svaren API (`/v1/responses`), vad än flaggan säger (`open-sse/handlers/chatCore/serverOwnedToolLoopGate.ts`). Att köra det på streamingförfrågningar spåras i [#22478](https://github.com/kumarsumit68439-code/nexus-ai/issues/22478).
 
 ---
 

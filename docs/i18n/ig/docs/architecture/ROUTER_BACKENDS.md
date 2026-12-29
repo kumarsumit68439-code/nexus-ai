@@ -4,7 +4,7 @@
 
 ---
 
-> **Ọnọdụ:** nabatara ·** Okwu:** [#5670](https://github.com/cheaper-inference/NexusAI/issues/5670), [#5603](https://github.com/cheaper-inference/NexusAI/issues/5603) ·** Nkwekọrịta:** `domain/routing/routerBackends.ts` (nke edere koodu — nwere [#5868](https://github.com/cheaper-inference/NexusAI/pull/5868) )
+> **Ọnọdụ:** nabatara ·** Okwu:** [#5670](https://github.com/kumarsumit68439-code/nexus-ai/issues/5670), [#5603](https://github.com/kumarsumit68439-code/nexus-ai/issues/5603) ·** Nkwekọrịta:** `domain/routing/routerBackends.ts` (nke edere koodu — nwere [#5868](https://github.com/kumarsumit68439-code/nexus-ai/pull/5868) )
 
 Nke a ADR na-atụnye ka `ts` (nwa afọ), `bifrost`, `cliproxy`, `9router`, na VibeProxy na-arụkọ ọrụ ọnụ si metụta ibe ha, ya mere ndị na-enye aka na-akwụsị ịgbakọta ihe abụọ dị iche iche. Ọ na-edekọ ndekọ aha nke ndị ọrụ rawụta-backend-registry webatara dị ka otu isi iyi nke eziokwu maka ihe nlereanya ahụ.
 
@@ -25,7 +25,7 @@ Mmejọ a ga-ezere: ile “ọrụ agbakwunyere n'ime sistemụ” na “backend
 
 ## The ndekọ — otu isi iyi nke eziokwu
 
-Nkwekọrịta `domain/routing/routerBackends.ts` (ala koodu nwere [#5868](https://github.com/cheaper-inference/NexusAI/pull/5868) ) na-ekwupụta engine ọ bụla otu ugboro, yana usoro ndụ ya, ike ya, njirimara ọrụ, ọdụ ụgbọ mmiri ndabara, nhazi ahụike, na nkwado telemetry. Ndị na-eri ahịa na-eleba anya igwe site na `getRouterBackend(id)`, `listRouterBackends()`, na `listRouterBackendsByCapability(cap)` kama ịkwanye ụgbọ ala pụrụ iche.
+Nkwekọrịta `domain/routing/routerBackends.ts` (ala koodu nwere [#5868](https://github.com/kumarsumit68439-code/nexus-ai/pull/5868) ) na-ekwupụta engine ọ bụla otu ugboro, yana usoro ndụ ya, ike ya, njirimara ọrụ, ọdụ ụgbọ mmiri ndabara, nhazi ahụike, na nkwado telemetry. Ndị na-eri ahịa na-eleba anya igwe site na `getRouterBackend(id)`, `listRouterBackends()`, na `listRouterBackendsByCapability(cap)` kama ịkwanye ụgbọ ala pụrụ iche.
 
 | Azụ azụ     | Okirikiri ndụ | Ọrụ (axis A) | Ntugharị azụ azụ (axis B) | Ahụike        | ọdụ ụgbọ mmiri mbụ |
 | ----------- | ------------- | ------------ | ------------------------- | ------------- | ------------------ |
@@ -35,7 +35,7 @@ Nkwekọrịta `domain/routing/routerBackends.ts` (ala koodu nwere [#5868](https
 | `9router`   | `supervised`  | `9router`    | — (onye na-eweta)         | `/api/health` | 20130              |
 | `vibeproxy` | `external`    | —            | — (ihe nkwụnye ọkụ)       | `/v1/models`  | —                  |
 
-¹ A na-enyocha nkwalite Bifrost na ọrụ agbakwunyere `supervised` (installable/startable sitere na `/api/services/bifrost/`) na [#5817](https://github.com/cheaper-inference/NexusAI/pull/5817) ; ruo mgbe ọ jikọtara, Bifrost bụ `external` -only (nke a na-enweta naanị site na `BIFROST_BASE_URL`).
+¹ A na-enyocha nkwalite Bifrost na ọrụ agbakwunyere `supervised` (installable/startable sitere na `/api/services/bifrost/`) na [#5817](https://github.com/kumarsumit68439-code/nexus-ai/pull/5817) ; ruo mgbe ọ jikọtara, Bifrost bụ `external` -only (nke a na-enweta naanị site na `BIFROST_BASE_URL`).
 
 `capabilities` (`chat`, `responses`, `streaming`, `tools`, `vision`, `oauth-backed`, `dashboard-embed`, `model-sync`, `native-hot-path`) ka ndị na-akpọ oku jiri ihe injin nwere ike ime kama ịdekọ ngalaba onye ọ bụla na-edoghị anya.
 
@@ -93,7 +93,7 @@ Naanị ụzọ relay proxy `/api/v1/relay/chat/completions` na-ahọrọ azụ 
   - `ts` / post-adaghachi azụ: pipeline `open-sse` translator/executor nke ala.
 - **Wetuo obi:**`baseUrl` ọdịda jụrụ oyi na `bifrostCooldown.ts`.
 
-Nhọrọ bụ** ihe niile-ma ọ bụ-ọ dịghị ihe na ọsọ agba anọ larịị taa** — enweghị onye na-eweta ma ọ bụ onye na-arịọ arịrịọ na `release/v3.8.43`. A na-agbakwunye ọnụ ụzọ nke arịrịọ ọ bụla site na ọrụ sidecar-egosipụta ( [#5869](https://github.com/cheaper-inference/NexusAI/pull/5869) manifest + [#5870](https://github.com/cheaper-inference/NexusAI/pull/5870) `shouldTryBifrostForRequest`), nke na-eme ka ụzọ `auto` na-aga naanị ndị na-enye ihe ruru eru site na Bifrost.
+Nhọrọ bụ** ihe niile-ma ọ bụ-ọ dịghị ihe na ọsọ agba anọ larịị taa** — enweghị onye na-eweta ma ọ bụ onye na-arịọ arịrịọ na `release/v3.8.43`. A na-agbakwunye ọnụ ụzọ nke arịrịọ ọ bụla site na ọrụ sidecar-egosipụta ( [#5869](https://github.com/kumarsumit68439-code/nexus-ai/pull/5869) manifest + [#5870](https://github.com/kumarsumit68439-code/nexus-ai/pull/5870) `shouldTryBifrostForRequest`), nke na-eme ka ụzọ `auto` na-aga naanị ndị na-enye ihe ruru eru site na Bifrost.
 
 ## Njikọ dashboard
 

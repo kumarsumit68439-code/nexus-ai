@@ -39,7 +39,7 @@ docker run -d \
   --stop-timeout 40 \
   -p 20128:20128 \
   -v nexusai-data:/app/data \
-  cheaperinference/nexusai:latest
+  kumarsumit68439-code/nexusai:latest
 ```
 
 ## ជាមួយឯកសារបរិស្ថាន
@@ -55,7 +55,7 @@ docker run -d \
   --env-file .env \
   -p 20128:20128 \
   -v nexusai-data:/app/data \
-  cheaperinference/nexusai:latest
+  kumarsumit68439-code/nexusai:latest
 ```
 
 ## Docker Compose
@@ -322,7 +322,7 @@ docker build --target runner-base \
 
 ### Runtime RAM សម្រាប់ភ្នាក់ងារសរសេរកូដ
 
-លំនាំដើម 1 GiB Docker គឺជាជាន់ dashboard/light-chat មិនមែនជាទំហំផលិតកម្មទេ។ សាកសព `POST /v1/responses` វែង (រាប់រយសារ ឧបករណ៍រាប់សិប) រក្សាក្រាហ្វក្នុងអង្គចងចាំច្រើនក្នុងអំឡុងពេលបង្ហាប់។ ~ 3 MiB / ~ 750k-token ត្រួតគ្នាពីរបានបោះបង់ V8 នៅ** 12 GiB** old-space (`FATAL ERROR: Reached heap limit`) ហើយក៏ប៉ះនឹង 16 GiB cgroup OOM។ សូមមើល [#7849](https://github.com/cheaper-inference/NexusAI/issues/7849) ។
+លំនាំដើម 1 GiB Docker គឺជាជាន់ dashboard/light-chat មិនមែនជាទំហំផលិតកម្មទេ។ សាកសព `POST /v1/responses` វែង (រាប់រយសារ ឧបករណ៍រាប់សិប) រក្សាក្រាហ្វក្នុងអង្គចងចាំច្រើនក្នុងអំឡុងពេលបង្ហាប់។ ~ 3 MiB / ~ 750k-token ត្រួតគ្នាពីរបានបោះបង់ V8 នៅ** 12 GiB** old-space (`FATAL ERROR: Reached heap limit`) ហើយក៏ប៉ះនឹង 16 GiB cgroup OOM។ សូមមើល [#7849](https://github.com/kumarsumit68439-code/nexus-ai/issues/7849) ។
 
 ទំហំ** cgroup `--memory` ខាងលើ heap** — native buffers, SQLite, និង compression intermediates អង្គុយនៅខាងក្រៅ V8.
 
@@ -338,7 +338,7 @@ docker build --target runner-base \
 ```bash
 docker run -d --name nexusai --restart unless-stopped --stop-timeout 40 \
   -e NEXUSAI_MEMORY_MB=8192 --memory=10g \
-  -p 127.0.0.1:20128:20128 -v nexusai-data:/app/data cheaperinference/nexusai:latest
+  -p 127.0.0.1:20128:20128 -v nexusai-data:/app/data kumarsumit68439-code/nexusai:latest
 ```
 
 ## អថេរបរិស្ថានសំខាន់ៗ
@@ -384,12 +384,12 @@ docker compose --profile base up -d --build
 
 ### រូបភាពឫសដែលបានសាងសង់ជាមុន + ផ្លូវរងពេលរត់
 
-រូបភាព `cheaperinference/nexusai:*` ដែលត្រូវបានផ្សព្វផ្សាយត្រូវបានបង្កើតឡើងសម្រាប់ជា root ដែន។ អ្នកនៅតែអាចកំណត់ `NEXUSAI_BASE_PATH` នៅពេលដំណើរការ។ កុងតឺន័របំណះកញ្ចប់ម្តងនៅពេលចាប់ផ្តើម។ ផ្គូផ្គងវាជាមួយប្រភពដើមសាធារណៈដែលត្រូវគ្នា៖
+រូបភាព `kumarsumit68439-code/nexusai:*` ដែលត្រូវបានផ្សព្វផ្សាយត្រូវបានបង្កើតឡើងសម្រាប់ជា root ដែន។ អ្នកនៅតែអាចកំណត់ `NEXUSAI_BASE_PATH` នៅពេលដំណើរការ។ កុងតឺន័របំណះកញ្ចប់ម្តងនៅពេលចាប់ផ្តើម។ ផ្គូផ្គងវាជាមួយប្រភពដើមសាធារណៈដែលត្រូវគ្នា៖
 
 ```yaml
 services:
   nexusai:
-    image: cheaperinference/nexusai:latest
+    image: kumarsumit68439-code/nexusai:latest
     environment:
       NEXUSAI_BASE_PATH: /nexusai
       NEXT_PUBLIC_BASE_URL: https://myhostname.example.com/nexusai
@@ -416,7 +416,7 @@ NexusAI អាចត្រូវបានលាតត្រដាងដោយស
 ```yaml
 services:
   nexusai:
-    image: cheaperinference/nexusai:latest
+    image: kumarsumit68439-code/nexusai:latest
     container_name: nexusai
     restart: unless-stopped
     volumes:
@@ -463,10 +463,10 @@ Caddy កំណត់បឋមកថាបញ្ជូនបន្តស្ត�
 
 | រូបភាព                        | ស្លាក     | ទំហំ                | ការពិពណ៌នា                                               |
 | ---------------------------- | -------- | ----------------- | ------------------------------------------------------ |
-| `cheaperinference/nexusai` | `latest` | ~ 530 MB បានបង្ហាប់ | ខ្ពស់បំផុត** បោះពុម្ពផ្សាយ** SemVer ស្ថិរភាព (មិនមែន git `main`) |
-| `cheaperinference/nexusai` | `3.8.54` | ~ 530 MB បានបង្ហាប់ | ខ្ទាស់ថ្នាក់នៃស្លាកនេះសម្រាប់ GitOps                          |
+| `kumarsumit68439-code/nexusai` | `latest` | ~ 530 MB បានបង្ហាប់ | ខ្ពស់បំផុត** បោះពុម្ពផ្សាយ** SemVer ស្ថិរភាព (មិនមែន git `main`) |
+| `kumarsumit68439-code/nexusai` | `3.8.54` | ~ 530 MB បានបង្ហាប់ | ខ្ទាស់ថ្នាក់នៃស្លាកនេះសម្រាប់ GitOps                          |
 
-រូបភាពដូចគ្នានេះត្រូវបានបោះផ្សាយទៅកាន់ឃ្លាំងចំនួនបី ជាមួយនឹងការសង្ខេបស្ថាបត្យកម្មដូចគ្នា៖ `cheaperinference/nexusai` (Docker Hub, the Cheaper Inference organization, from 3.8.53 on), `ghcr.io/cheaper-inference/nexusai` និង legacy `diegosouzapw/nexusai` ដែលរក្សាប្រវត្តិទាញរបស់វា ហើយនៅតែទទួលបានរាល់ការចេញផ្សាយ។ ការដាក់ពង្រាយ `diegosouzapw/nexusai` ដែលមានស្រាប់បន្តធ្វើបច្ចុប្បន្នភាព។ ការប្តូរឈ្មោះរូបភាពគឺស្រេចចិត្ត។ ឆានែល `:next` / `:next-web` មុនចេញផ្សាយខាងក្រោមត្រូវបានបោះពុម្ពទៅ `diegosouzapw/nexusai` និង GHCR ប៉ុណ្ណោះ។
+រូបភាពដូចគ្នានេះត្រូវបានបោះផ្សាយទៅកាន់ឃ្លាំងចំនួនបី ជាមួយនឹងការសង្ខេបស្ថាបត្យកម្មដូចគ្នា៖ `kumarsumit68439-code/nexusai` (Docker Hub, the Cheaper Inference organization, from 3.8.53 on), `ghcr.io/cheaper-inference/nexusai` និង legacy `kumarsumit68439-code/nexusai` ដែលរក្សាប្រវត្តិទាញរបស់វា ហើយនៅតែទទួលបានរាល់ការចេញផ្សាយ។ ការដាក់ពង្រាយ `kumarsumit68439-code/nexusai` ដែលមានស្រាប់បន្តធ្វើបច្ចុប្បន្នភាព។ ការប្តូរឈ្មោះរូបភាពគឺស្រេចចិត្ត។ ឆានែល `:next` / `:next-web` មុនចេញផ្សាយខាងក្រោមត្រូវបានបោះពុម្ពទៅ `kumarsumit68439-code/nexusai` និង GHCR ប៉ុណ្ណោះ។
 
 ពហុវេទិកាបង្ហាញ៖ `linux/amd64` + `linux/arm64` ដើម (Apple Silicon, AWS Graviton, Raspberry Pi) ។ Docker ជ្រើសរើសស្ថាបត្យកម្មដែលត្រូវគ្នាដោយស្វ័យប្រវត្តិ។ ឆ្លងកាត់ `--platform linux/amd64` ប្រសិនបើអ្នកត្រូវការបង្ខំការត្រាប់តាម AMD64 នៅលើម៉ាស៊ីន ARM ។
 
@@ -501,8 +501,8 @@ NexusAI បោះពុម្ពផ្សាយបណ្តាញ Docker ដា�
 ឆានែល `next` ត្រូវបានបង្កើតឡើងវិញនៅលើរាល់ការជំរុញទៅកាន់សាខា `release/v*` លំនាំដើមបច្ចុប្បន្ន ហើយត្រូវបានបោះពុម្ពសម្រាប់ទាំង AMD64 និង ARM64។ សាខាថែទាំចាស់មិនអាចសរសេរជាន់លើវាបានទេ។ ឆានែលផ្តល់នូវរូបភាពដែលអាចទាញបានសម្រាប់ការជួសជុលដែលបានបញ្ចូលទៅក្នុងសាខាចេញផ្សាយសកម្ម មុនពេលស្លាកស្ថេរភាពបន្ទាប់ត្រូវបានកាត់។
 
 ```bash
-docker pull diegosouzapw/nexusai:next
-docker pull diegosouzapw/nexusai:next-web
+docker pull kumarsumit68439-code/nexusai:next
+docker pull kumarsumit68439-code/nexusai:next-web
 ```
 
 សម្រាប់ Docker Compose បដិសេធស្លាករូបភាពដែលបានប្រើដោយទម្រង់ដែលបានជ្រើសរើស បន្ទាប់មកទាញ និងបង្កើតសេវាកម្មឡើងវិញ៖
@@ -510,7 +510,7 @@ docker pull diegosouzapw/nexusai:next-web
 ```yaml
 services:
   nexusai:
-    image: diegosouzapw/nexusai:next
+    image: kumarsumit68439-code/nexusai:next
 ```
 
 ```bash
@@ -523,14 +523,14 @@ docker compose up -d
 `next` គឺជាឆានែលមុនការចេញផ្សាយអណ្តែត។ វាអាចផ្លាស់ប្តូរនៅលើការជំរុញណាមួយទៅកាន់សាខាចេញផ្សាយសកម្ម និងជា** មិនត្រូវបានគាំទ្រសម្រាប់ការប្រើប្រាស់ផលិតកម្ម** . ខ្ទាស់រូបភាពសង្ខេប ខណៈពេលដែលវាយតម្លៃការស្ថាបនាជាក់លាក់មួយ៖
 
 ```bash
-docker pull diegosouzapw/nexusai:next
-docker image inspect diegosouzapw/nexusai:next --format '{{index .RepoDigests 0}}'
+docker pull kumarsumit68439-code/nexusai:next
+docker image inspect kumarsumit68439-code/nexusai:next --format '{{index .RepoDigests 0}}'
 ```
 
 មុនពេលធ្វើតេស្ត សូមបម្រុងទុកបរិមាណទិន្នន័យ NexusAI ឬថតទិន្នន័យដែលបានភ្ជាប់។ ដើម្បីវិលត្រឡប់មកវិញ សូមស្ដារកំណែដែលមានស្ថេរភាពដែលបានប្រើពីមុន ឬរំលាយ ហើយបង្កើតធុងឡើងវិញ៖
 
 ```bash
-docker pull cheaperinference/nexusai:<stable-version>
+docker pull kumarsumit68439-code/nexusai:<stable-version>
 docker compose up -d
 ```
 
@@ -667,7 +667,7 @@ spec:
 
 `preStop` sleep អនុញ្ញាតឱ្យ kube ទម្លាក់ចំណុចបញ្ចប់សេវាកម្ម មុនពេល SIGTERM ដូច្នេះ** ថ្មី។** ចរាចរណ៍ឈប់ប៉ះពាល់ដល់ដំណើរការស្លាប់។ `/v1/responses` SSE ក្នុងជើងហោះហើរត្រូវបានបង្ហូររហូតដល់ `SHUTDOWN_TIMEOUT_MS` (លំនាំដើម 30s) តាមរយៈការជួលចូលរៀនទម្ងន់ធ្ងន់ (#11015) ។ សំណើថ្មីដែលនៅតែឈានដល់ដំណើរការទទួលបាន `503` + `Retry-After: 5`។ គម្លាតចំណុចបញ្ចប់ទទេឡើងវិញ រហូតទាល់តែការជំនួសគឺរួចរាល់ នៅតែជា — ដាច់ខ្លាំង ដែលជា SQLite topology មិនមែនជាការស៊ើបអង្កេតខុសទេ។
 
-Postgres ខាងក្រៅ / ពហុអ្នកនិពន្ធ HA គឺ** ទេ។** ផ្លូវស្តុកឯកសារ។ ប្រសិនបើអ្នកត្រូវការ HA សូមរក្សាការចម្លងតែមួយ ឬដំណើរការ topology ដែលគម្រោងបានសាកល្បង និងចងក្រងជាឯកសារដាច់ដោយឡែក។ ការងារ Postgres/MySQL រស់នៅក្នុង [#8075](https://github.com/cheaper-inference/NexusAI/issues/8075) ។ រហូតដល់កប៉ាល់នោះ មធ្យោបាយតែមួយគត់ដើម្បីគុណ** ធំ** សមត្ថភាព `/v1/responses` គឺ N ដំណើរការឯករាជ្យ (ផ្នែកបន្ទាប់) មិនមែន `replicas > 1` នៅលើភាគមួយ។
+Postgres ខាងក្រៅ / ពហុអ្នកនិពន្ធ HA គឺ** ទេ។** ផ្លូវស្តុកឯកសារ។ ប្រសិនបើអ្នកត្រូវការ HA សូមរក្សាការចម្លងតែមួយ ឬដំណើរការ topology ដែលគម្រោងបានសាកល្បង និងចងក្រងជាឯកសារដាច់ដោយឡែក។ ការងារ Postgres/MySQL រស់នៅក្នុង [#8075](https://github.com/kumarsumit68439-code/nexus-ai/issues/8075) ។ រហូតដល់កប៉ាល់នោះ មធ្យោបាយតែមួយគត់ដើម្បីគុណ** ធំ** សមត្ថភាព `/v1/responses` គឺ N ដំណើរការឯករាជ្យ (ផ្នែកបន្ទាប់) មិនមែន `replicas > 1` នៅលើភាគមួយ។
 
 ## ការធ្វើមាត្រដ្ឋាន៖ ដំណើរការឯករាជ្យ
 
@@ -677,11 +677,11 @@ Postgres ខាងក្រៅ / ពហុអ្នកនិពន្ធ HA គ�
 
 វត្ថុអកម្មអានការតភ្ជាប់ឡើងវិញនៅពេលដែលត្រូវការការធ្វើឱ្យស្រស់ឡើងវិញ ហើយទទួលយកតែសញ្ញាសម្គាល់ការចូលប្រើដែលមិនទាន់ផុតកំណត់ខុសគ្នា។ បើមិនដូច្នេះទេ ការធ្វើឱ្យស្រស់ត្រូវបានបិទដោយមិនផុតកំណត់ ឬបិទដំណើរការការតភ្ជាប់ ឬរាប់ការបរាជ័យនៃកម្មវិធីបំបែកការធ្វើឱ្យស្រស់។ ការបរាជ័យនៃការផ្ទៀងផ្ទាត់ភាពត្រឹមត្រូវតាមចរន្តពិតប្រាកដនៅតែប្រើការបរាជ័យធម្មតានៃគណនេយ្យ ការបន្ថយអិចស្ប៉ូណង់ស្យែល និងកំហុសម៉ាស៊ីនភ្ញៀវធម្មតា។ ការបិទគណនីនៅតែជាអចិន្ត្រៃយ៍។ ធ្វើសមកាលកម្មថូខឹនដែលបានបង្វិលរបស់ម្ចាស់ មុនពេលការចូលប្រើថូខឹនផុតកំណត់ (លំនាំដើមនៃការធ្វើឱ្យស្រស់សកម្មគឺប្រាំនាទី) ឬនាំចូលឯកសារផ្ទៀងផ្ទាត់ Codex ឡើងវិញ។ ការនាំចូលអកម្មរក្សាទុកថូខឹនដែលបានផ្តល់ដោយមិនចាំបាច់បញ្ជាក់សុពលភាពវានៅចំណុចបញ្ចប់សញ្ញាសម្ងាត់។ dashboard/API refresh ដោយដៃ ត្រឡប់ `409 refresh_disabled`; ការចូល OAuth ថ្មីមិនផ្លាស់ប្តូរទេ។ សូមមើល [ឯកសារយោងបរិស្ថាន](../reference/ENVIRONMENT.md#passive-codex-token-refresh) ។
 
-ដំណើរការ Node មួយគឺ** មួយ V8 ហ៊ា** . ~ 3 MiB / ~ 750k-token coding-agent `POST /v1/responses` (RTK + Caveman) បោះបង់ហ៊ានោះនៅ ~ 12 Gi (`FATAL ERROR: Reached heap limit`) ហើយអាច OOM a 16 Gi cgroup ។ សូមមើល [#7849](https://github.com/cheaper-inference/NexusAI/issues/7849) ។ ការវាស់វែងនោះគឺ ក** ថវិកានៃការចងចាំ** ការព្រមាន មិនមែនជាផលិតផល hard-max នៃ `/v1/responses` វែងស្របគ្នាពីរទេ។ ការចូលប្រើការជជែកដែលមានទម្ងន់ធ្ងន់ត្រូវបានបិទដោយថវិកា ingest byte ដែលទាញយកដោយស្វ័យប្រវត្តិ (`NEXUSAI_CHAT_MAX_INFLIGHT_BYTES`, `src/shared/middleware/admissionBudget.ts`) ដែលមានទំហំពីពិដាន V8/cgroup ដូចគ្នា — ត្រួតលើវាឡើងលើ (ឬការកំណត់ចំនួនកំណត់ចំនួនការស្នើសុំ `NEXUSAI_CHAT_MAX_HEAVY_IN_FLIGHT` កេរ្តិ៍ដំណែល) នៅលើដំណើរការដែលមានទំហំរួចហើយ ណែនាំការបោះបង់ឡើងវិញ។ ការជជែកតូច `/healthz` `/v1/models` និង MCP គឺ** ទេ។** នៅក្នុងមួកនោះ។
+ដំណើរការ Node មួយគឺ** មួយ V8 ហ៊ា** . ~ 3 MiB / ~ 750k-token coding-agent `POST /v1/responses` (RTK + Caveman) បោះបង់ហ៊ានោះនៅ ~ 12 Gi (`FATAL ERROR: Reached heap limit`) ហើយអាច OOM a 16 Gi cgroup ។ សូមមើល [#7849](https://github.com/kumarsumit68439-code/nexus-ai/issues/7849) ។ ការវាស់វែងនោះគឺ ក** ថវិកានៃការចងចាំ** ការព្រមាន មិនមែនជាផលិតផល hard-max នៃ `/v1/responses` វែងស្របគ្នាពីរទេ។ ការចូលប្រើការជជែកដែលមានទម្ងន់ធ្ងន់ត្រូវបានបិទដោយថវិកា ingest byte ដែលទាញយកដោយស្វ័យប្រវត្តិ (`NEXUSAI_CHAT_MAX_INFLIGHT_BYTES`, `src/shared/middleware/admissionBudget.ts`) ដែលមានទំហំពីពិដាន V8/cgroup ដូចគ្នា — ត្រួតលើវាឡើងលើ (ឬការកំណត់ចំនួនកំណត់ចំនួនការស្នើសុំ `NEXUSAI_CHAT_MAX_HEAVY_IN_FLIGHT` កេរ្តិ៍ដំណែល) នៅលើដំណើរការដែលមានទំហំរួចហើយ ណែនាំការបោះបង់ឡើងវិញ។ ការជជែកតូច `/healthz` `/v1/models` និង MCP គឺ** ទេ។** នៅក្នុងមួកនោះ។
 
 ### ដំណើរការមួយ: ច្រើនជាងពីរ `/v1/responses` វែង
 
-ក** មានសុខភាពល្អ** ដំណើរការ (ហ៊ាបខាងក្រោម `NEXUSAI_CHAT_ADMISSION_HEAP_SHED_RATIO`, `0.75` លំនាំដើម)** ឧសភា** ដំណើរការ `POST /v1/responses` យូរជាងពីរក្នុងពេលដំណាលគ្នា នៅពេលដែលថវិកាដំណើរការ-បៃបៃ (`NEXUSAI_CHAT_MAX_INFLIGHT_BYTES` / #10110) នៅតែមានកន្លែង។ តួនៅ ឬខាងលើ `NEXUSAI_CHAT_LARGE_BODY_BYTES` (លំនាំដើម 256 KiB) ទទួលយកការជួលទម្ងន់ធ្ងន់ដូចគ្នាទៅនឹងសំណើដែលមានរចនាសម្ព័ន្ធធ្ងន់ ហើយប្រើ [#10437](https://github.com/cheaper-inference/NexusAI/pull/10437) `tryAcquireHealthyHeadroom` ដូចគ្នា (`NEXUSAI_CHAT_ADMISSION_HEALTHY_HEADROOM`) ។ អតិថិជន SSE វែងដំណាលគ្នារាប់សិប (ប្រតិបត្តិករជាញឹកញាប់ត្រូវការ 40-50) គឺ a** ថវិកានៃការចងចាំ** សំណួរ — ទំហំ heap + primary/headroom រន្ធ + `NEXUSAI_CHAT_MAX_INFLIGHT_BYTES` — មិនមែនជាដែនកំណត់ផលិតផល "អតិបរមា 2" រឹង។ គំនរសម្ពាធនៅតែស្រក់ជាមួយ `503` ដែលអាចសាកល្បងបាន ដូច្នេះ #7849 មិនត្រឡប់មកវិញទេ។
+ក** មានសុខភាពល្អ** ដំណើរការ (ហ៊ាបខាងក្រោម `NEXUSAI_CHAT_ADMISSION_HEAP_SHED_RATIO`, `0.75` លំនាំដើម)** ឧសភា** ដំណើរការ `POST /v1/responses` យូរជាងពីរក្នុងពេលដំណាលគ្នា នៅពេលដែលថវិកាដំណើរការ-បៃបៃ (`NEXUSAI_CHAT_MAX_INFLIGHT_BYTES` / #10110) នៅតែមានកន្លែង។ តួនៅ ឬខាងលើ `NEXUSAI_CHAT_LARGE_BODY_BYTES` (លំនាំដើម 256 KiB) ទទួលយកការជួលទម្ងន់ធ្ងន់ដូចគ្នាទៅនឹងសំណើដែលមានរចនាសម្ព័ន្ធធ្ងន់ ហើយប្រើ [#10437](https://github.com/kumarsumit68439-code/nexus-ai/pull/10437) `tryAcquireHealthyHeadroom` ដូចគ្នា (`NEXUSAI_CHAT_ADMISSION_HEALTHY_HEADROOM`) ។ អតិថិជន SSE វែងដំណាលគ្នារាប់សិប (ប្រតិបត្តិករជាញឹកញាប់ត្រូវការ 40-50) គឺ a** ថវិកានៃការចងចាំ** សំណួរ — ទំហំ heap + primary/headroom រន្ធ + `NEXUSAI_CHAT_MAX_INFLIGHT_BYTES` — មិនមែនជាដែនកំណត់ផលិតផល "អតិបរមា 2" រឹង។ គំនរសម្ពាធនៅតែស្រក់ជាមួយ `503` ដែលអាចសាកល្បងបាន ដូច្នេះ #7849 មិនត្រឡប់មកវិញទេ។
 
 ទៅ** គុណនឹងហ៊ា** (ចន្លោះចាស់ V8 ឯករាជ្យ)** ថ្ងៃនេះ** :
 
@@ -702,7 +702,7 @@ Hardware៖ per-instance concurrent long `/v1/responses` is a** ថវិកា�
 ```yaml
 services:
   nexusai-a:
-    image: diegosouzapw/nexusai:3.8.49
+    image: kumarsumit68439-code/nexusai:3.8.49
     environment:
       DATA_DIR: /app/data
       NEXUSAI_MEMORY_MB: "12288"
@@ -711,7 +711,7 @@ services:
     volumes: [nexusai-a-data:/app/data]
     ports: ["20128:20128"]
   nexusai-b:
-    image: diegosouzapw/nexusai:3.8.49
+    image: kumarsumit68439-code/nexusai:3.8.49
     environment:
       DATA_DIR: /app/data
       NEXUSAI_MEMORY_MB: "12288"
@@ -724,7 +724,7 @@ volumes:
   nexusai-b-data:
 ```
 
-ដង់ស៊ីតេនៅក្នុងដំណើរការ (ការបង្ហាប់ចេញពី HTTP ដាច់ដោយឡែក) គឺ [#11023](https://github.com/cheaper-inference/NexusAI/issues/11023) ។ ចង្កោមឡូជីខលមួយនៅលើរដ្ឋប្រើប្រាស់បានយូរដែលបានចែករំលែកគឺ [#8075](https://github.com/cheaper-inference/NexusAI/issues/8075) ។
+ដង់ស៊ីតេនៅក្នុងដំណើរការ (ការបង្ហាប់ចេញពី HTTP ដាច់ដោយឡែក) គឺ [#11023](https://github.com/kumarsumit68439-code/nexus-ai/issues/11023) ។ ចង្កោមឡូជីខលមួយនៅលើរដ្ឋប្រើប្រាស់បានយូរដែលបានចែករំលែកគឺ [#8075](https://github.com/kumarsumit68439-code/nexus-ai/issues/8075) ។
 
 ## Gemini កំហុសក្នុងតំបន់នៅខាងក្នុង Docker
 
@@ -747,7 +747,7 @@ docker compose exec nexusai node -e 'require("node:dns").lookup("generativelangu
 
 ### ជម្រើសកម្រិតម៉ាស៊ីន៖ ធ្វើការ IPv6 និងគោលការណ៍អ្នកដោះស្រាយ
 
-អ្នករាយការណ៍របស់ [#12762](https://github.com/cheaper-inference/NexusAI/issues/12762) បានស្ដារការចូលប្រើក្នុងបរិយាកាសរបស់ពួកគេដោយបើកកុងតឺន័រ IPv6 និងផ្លាស់ប្តូរការជ្រើសរើសអាសយដ្ឋាន glibc ។ ចាត់ទុកវាជាជម្រើសសម្រាប់បរិស្ថានជាក់លាក់។ បញ្ជាក់ការងារ IPv6 កុងតឺន័រ egress/routing និងច្បាប់ជញ្ជាំងភ្លើង មុនពេលកែតម្រូវចំណូលចិត្តអ្នកដោះស្រាយ។ អាសយដ្ឋាន ULA ឯកជនដោយខ្លួនឯងមិនបង្កើតការតភ្ជាប់ IPv6 សាធារណៈទេ។
+អ្នករាយការណ៍របស់ [#12762](https://github.com/kumarsumit68439-code/nexus-ai/issues/12762) បានស្ដារការចូលប្រើក្នុងបរិយាកាសរបស់ពួកគេដោយបើកកុងតឺន័រ IPv6 និងផ្លាស់ប្តូរការជ្រើសរើសអាសយដ្ឋាន glibc ។ ចាត់ទុកវាជាជម្រើសសម្រាប់បរិស្ថានជាក់លាក់។ បញ្ជាក់ការងារ IPv6 កុងតឺន័រ egress/routing និងច្បាប់ជញ្ជាំងភ្លើង មុនពេលកែតម្រូវចំណូលចិត្តអ្នកដោះស្រាយ។ អាសយដ្ឋាន ULA ឯកជនដោយខ្លួនឯងមិនបង្កើតការតភ្ជាប់ IPv6 សាធារណៈទេ។
 
 សម្រាប់សេវាកម្មដែលបានភ្ជាប់រួចហើយទៅបណ្តាញលំនាំដើមរបស់ Compose បំណែកនេះបើក IPv6 នៅលើបណ្តាញនោះ។ រក្សាសេវាកម្ម ច្រក បរិមាណ និងការកំណត់រចនាសម្ព័ន្ធដែលនៅសល់របស់អ្នក៖
 

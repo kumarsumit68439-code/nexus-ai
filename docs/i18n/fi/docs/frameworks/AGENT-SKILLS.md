@@ -17,7 +17,7 @@ Luettelo sisältää** 45 agenttitaidot** (23 REST API + 21 CLI + 1 määritysty
 - A** kanoninen ID** (`omni-auth`, `cli-serve` jne.)
 - A**SKILL.md** tiedosto `skills/{id}/SKILL.md` :llä YAML frontmatter (`name`, `description`) + rich markdown body
 - **REST päätepisteitä** (API -taidot) tai**CLI alikomennot** (CLI -taidot) johdettu OpenAPI spec- ja CLI -rekisteristä
-- A**GitHub raaka URL** live-haulle: `https://raw.githubusercontent.com/cheaper-inference/NexusAI/refs/heads/main/skills/{id}/SKILL.md`
+- A**GitHub raaka URL** live-haulle: `https://raw.githubusercontent.com/kumarsumit68439-code/nexus-ai/refs/heads/main/skills/{id}/SKILL.md`
 
 ---
 
@@ -243,7 +243,7 @@ table = resp.json()["result"]["artifacts"][0]["content"]
 ### 4. Suora GitHub -raakahaku (palvelinta ei tarvita)
 
 ```bash
-BASE="https://raw.githubusercontent.com/cheaper-inference/NexusAI/refs/heads/main/skills"
+BASE="https://raw.githubusercontent.com/kumarsumit68439-code/nexus-ai/refs/heads/main/skills"
 curl "${BASE}/omni-providers/SKILL.md"
 ```
 

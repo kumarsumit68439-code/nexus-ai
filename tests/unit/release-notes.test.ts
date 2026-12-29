@@ -9,7 +9,7 @@ test("parseActiveNewsPayload keeps the legacy singular contract", () => {
       active: true,
       title: "Launch",
       message: "A short announcement",
-      link: "https://github.com/diegosouzapw/tOmni",
+      link: "https://github.com/kumarsumit68439-code/tOmni",
       linkLabel: "Learn more",
       icon: "campaign",
     }),
@@ -19,7 +19,7 @@ test("parseActiveNewsPayload keeps the legacy singular contract", () => {
       publishedAt: "1970-01-01T00:00:00.000Z",
       title: "Launch",
       message: "A short announcement",
-      link: "https://github.com/diegosouzapw/tOmni",
+      link: "https://github.com/kumarsumit68439-code/tOmni",
       linkLabel: "Learn more",
       icon: "campaign",
     }

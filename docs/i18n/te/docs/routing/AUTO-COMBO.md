@@ -159,12 +159,12 @@ Auto-scoring selects best provider/model per request
 ## నిజమైన మోడల్ Idతో సరిపోలే కాంబో పేర్లు
 
 `name` ఒక bare model idతో (ఉదా: `gpt-5.5`) పూర్తిగా ఒకేలా ఉన్న కాంబో **ఉద్దేశపూర్వకంగా, మద్దతు ఉన్న నమూనా**; ఇది లో
-[#6940](https://github.com/cheaper-inference/NexusAI/issues/6940)లో డాక్యుమెంట్ చేసిన ప్రతి-మోడల్-id provider fallback కోసం ఉపయోగించే విధానం. కాంబో
+[#6940](https://github.com/kumarsumit68439-code/nexus-ai/issues/6940)లో డాక్యుమెంట్ చేసిన ప్రతి-మోడల్-id provider fallback కోసం ఉపయోగించే విధానం. కాంబో
 రిజల్యూషన్ bare-model-id రిజల్యూషన్ కంటే ముందుగా తనిఖీ చేయబడుతుంది
 (`src/sse/services/model.ts`లోని `getComboForModel()`), కాబట్టి bare id
 `gpt-5.5` కోసం చేసిన అభ్యర్థన నేరుగా ఒకే providerకు కాకుండా కాంబో targetల ద్వారా
 (ఉదా: `acme-responses/gpt-5.5`, `backup-responses/gpt-5.5`) రూట్ చేయబడుతుంది — ఇది
-[#3227/#3233](https://github.com/cheaper-inference/NexusAI/issues/3227) కోసం రూపొందించిన
+[#3227/#3233](https://github.com/kumarsumit68439-code/nexus-ai/issues/3227) కోసం రూపొందించిన
 combo-before-rewrite ప్రాధాన్యతను మళ్లీ ఉపయోగిస్తుంది మరియు
 `tests/unit/responses-combo-resolution-3227.test.ts`, అలాగే
 `tests/unit/combo-name-codex-responses-rewrite.test.ts` ద్వారా regression-test చేయబడుతుంది.
@@ -205,7 +205,7 @@ curl -X POST http://localhost:20128/v1/chat/completions \
 - **`auto` మీ కాంబోలను ఉపయోగించదు.** `auto`/`auto/*` తన స్వంత జీరో-కాన్ఫిగ్ అభ్యర్థి పూల్ను రూపొందిస్తుంది; కాంబోకు అక్షరాలా `auto` అని పేరు పెట్టి ఉంటే మాత్రమే నిల్వ చేసిన కాంబోలను పరిశీలిస్తుంది (ఇది సిఫార్సు చేయబడదు). కాంబో ద్వారా రూట్ చేయడానికి `auto` కాకుండా దాని ఖచ్చితమైన పేరును పంపండి.
 - **`openrouter/auto` ఒక నిజమైన చెల్లింపు OpenRouter ఉత్పత్తి** ("Auto Best Available"), NexusAI అలియాస్ కాదు. ఇది OpenRouter రిజిస్ట్రీలోని (`open-sse/config/providers/registry/openrouter/index.ts`) ఏకైక స్టాటిక్ మోడల్ ఎంట్రీ, దీనికి విడిగా బిల్లింగ్ జరుగుతుంది. `auto` పూల్ల నుంచి దీన్ని మినహాయించడానికి సెట్టింగ్లు → రూటింగ్ → చెల్లింపు మోడళ్లను దాచు ఉపయోగించండి.
 
-ఈ డాక్యుమెంటేషన్కు కారణమైన అసలు గందరగోళం కోసం [#7992](https://github.com/cheaper-inference/NexusAI/issues/7992) మరియు [#7111](https://github.com/cheaper-inference/NexusAI/issues/7111) చూడండి.
+ఈ డాక్యుమెంటేషన్కు కారణమైన అసలు గందరగోళం కోసం [#7992](https://github.com/kumarsumit68439-code/nexus-ai/issues/7992) మరియు [#7111](https://github.com/kumarsumit68439-code/nexus-ai/issues/7111) చూడండి.
 
 <a id="how-it-works-persisted-auto-combos"></a>
 

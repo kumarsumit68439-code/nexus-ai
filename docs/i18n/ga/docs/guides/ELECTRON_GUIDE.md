@@ -39,7 +39,7 @@ Deimhnithe ó `electron/package.json`:
 | `electron-builder`  | `^26.18.0`                                                  |
 | `electron-updater`  | `^6.8.11`                                                   |
 | `better-sqlite3`    | root `^13.0.3` (réamhthógann Nód-API — no Electron rebuild) |
-| Leagan app          | `3.8.56`                                                    |
+| Leagan app          | `1.0.0`                                                    |
 | Aitheantas na haipe | `online.nexusai.desktop`                                  |
 | Ainm an táirge      | `NexusAI`                                                 |
 
@@ -208,7 +208,7 @@ Socraigh trí `session.defaultSession.webRequest.onHeadersReceived`. Treoracha s
 
 ## Nuashonrú uathoibríoch
 
-Úsáideann sé `electron-updater` leis an soláthraí GitHub (`cheaper-inference/NexusAI`).
+Úsáideann sé `electron-updater` leis an soláthraí GitHub (`kumarsumit68439-code/nexus-ai`).
 
 - `autoDownload = false`, `autoInstallOnAppQuit = true`
 - Imeachtaí curtha ar aghaidh chuig rindreálaí trí `update-status` IPC: `checking`, `available`, `not-available`, `downloading` ( le `percent`), `downloaded`, `error`
@@ -327,7 +327,7 @@ Artifacts i dtír i `electron/dist-electron/`:
 - `NexusAI-X.Y.Z-mac.dmg`, `NexusAI-X.Y.Z-arm64-mac.dmg` (macOS)
 - `NexusAI-X.Y.Z.AppImage`, `nexusai-desktop_X.Y.Z_amd64.deb` (Linux)
 
-Foilsítear eisiúintí chuig GitHub Releases (`cheaper-inference/NexusAI`), agus is é sin freisin an áit a seiceálann `electron-updater` le haghaidh leaganacha nua.
+Foilsítear eisiúintí chuig GitHub Releases (`kumarsumit68439-code/nexus-ai`), agus is é sin freisin an áit a seiceálann `electron-updater` le haghaidh leaganacha nua.
 
 ## Fabhtcheartú
 

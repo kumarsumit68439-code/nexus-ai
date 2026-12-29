@@ -452,7 +452,7 @@ test("hosted unit jobs prepare the lockfile-pinned Bun in both observer matrices
   // exits 1 with "Bun's postinstall script was not run." (docs/ops/BUILD_WARNINGS.md). The
   // unit suite spawns that binary (tests/unit/repo-checks-isolate-datadir.test.ts runs the
   // Bun-hosted check scripts), so a unit shard without the `ci-bun-gates` profile fails two
-  // tests on a clean runner — exactly how release/v3.8.55 went red (#21833).
+  // tests on a clean runner — exactly how release/v1.0.0 went red (#21833).
   for (const job of ["suites", "main-suites"]) {
     const install = observer.jobs[job].steps.find((step) =>
       String(step.uses ?? "").includes("/.github/actions/npm-ci-retry")

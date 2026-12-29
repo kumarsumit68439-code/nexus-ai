@@ -769,7 +769,7 @@ function ProvidersPageContent() {
                     {providerText(t, "onboardingWizard", "Provider Onboarding Wizard")}
                   </Button>
                   <a
-                    href="https://github.com/cheaper-inference/NexusAI#-documentation"
+                    href="https://github.com/kumarsumit68439-code/nexus-ai#-documentation"
                     target="_blank"
                     rel="noopener noreferrer"
                     className={buttonVariants({ variant: "outline" })}

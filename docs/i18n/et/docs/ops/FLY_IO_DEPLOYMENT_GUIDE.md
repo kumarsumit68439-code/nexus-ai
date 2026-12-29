@@ -89,7 +89,7 @@ flyctl version
 ### 4.1 Kloonige kood ja sisestage kataloog
 
 ```powershell
-git clone https://github.com/cheaper-inference/NexusAI.git
+git clone https://github.com/kumarsumit68439-code/nexus-ai.git
 cd NexusAI
 ```
 
@@ -293,7 +293,7 @@ Fly teostab automaatselt masinate jooksva uuenduse.
 
 ### 9.1 Ülesvoolu hoidla värskenduste jälgimine, säilitades samal ajal kahvli `fly.toml`
 
-Kui praegune hoidla on kahvel ja soovite sünkroonida ülesvoolu `https://github.com/cheaper-inference/NexusAI` värskendusi, järgige allolevat töövoogu.
+Kui praegune hoidla on kahvel ja soovite sünkroonida ülesvoolu `https://github.com/kumarsumit68439-code/nexus-ai` värskendusi, järgige allolevat töövoogu.
 
 Esmalt kontrollige oma kaugjuhtimispulte:
 
@@ -309,7 +309,7 @@ Peaksite nägema vähemalt:
 Kui `upstream` pole konfigureeritud, lisage see:
 
 ```powershell
-git remote add upstream https://github.com/cheaper-inference/NexusAI.git
+git remote add upstream https://github.com/kumarsumit68439-code/nexus-ai.git
 ```
 
 Enne ülesvooluga sünkroonimist hankige uusimad kohustused ja sildid:

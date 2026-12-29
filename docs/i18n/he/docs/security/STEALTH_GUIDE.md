@@ -195,7 +195,7 @@ Please submit an appeal to continue using this product.
 
 - `open-sse/executors/antigravity.ts` — קורא `process.env.ANTIGRAVITY_CREDITS`
 - `src/lib/oauth/providers/antigravity.ts` — אישורי אינסטלציה
-- דו"ח אירוע מקורי: דיון [#1183](https://github.com/cheaper-inference/NexusAI/discussions/1183)
+- דו"ח אירוע מקורי: דיון [#1183](https://github.com/kumarsumit68439-code/nexus-ai/discussions/1183)
 
 ### אופציונלי Go TLS sidecar עבור פרופיל `cli`
 

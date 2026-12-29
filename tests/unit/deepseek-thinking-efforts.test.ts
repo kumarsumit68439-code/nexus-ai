@@ -235,14 +235,14 @@ test("native DeepSeek preserves the documented low effort for Flash and Pro", ()
 });
 
 test("non-DeepSeek static reasoning models do not advertise unresolvable effort aliases", async () => {
-  // cheaperinference declares deepseek-v4-flash/pro with supportsReasoning: true
+  // kumarsumit68439-code declares deepseek-v4-flash/pro with supportsReasoning: true
   // but no supportedThinkingEfforts — the catalog must NOT synthesize
-  // cheaperinference/deepseek-v4-flash-{low,high,...} ids for them (#9485 review #1).
+  // kumarsumit68439-code/deepseek-v4-flash-{low,high,...} ids for them (#9485 review #1).
   await providersDb.createProviderConnection({
-    provider: "cheaperinference",
+    provider: "kumarsumit68439-code",
     authType: "apikey",
-    name: "cheaperinference-blast-radius",
-    apiKey: "cheaperinference-test-key",
+    name: "kumarsumit68439-code-blast-radius",
+    apiKey: "kumarsumit68439-code-test-key",
     isActive: true,
     testStatus: "active",
   });
@@ -253,25 +253,25 @@ test("non-DeepSeek static reasoning models do not advertise unresolvable effort 
   const body = (await response.json()) as { data: Array<{ id: string }> };
   const ids = body.data.map((model) => model.id);
 
-  // Static base models for cheaperinference should still be present
+  // Static base models for kumarsumit68439-code should still be present
   assert.ok(
-    ids.some((id) => id.endsWith("cheaperinference/deepseek-v4-flash")),
-    "cheaperinference/deepseek-v4-flash base entry should still be present"
+    ids.some((id) => id.endsWith("kumarsumit68439-code/deepseek-v4-flash")),
+    "kumarsumit68439-code/deepseek-v4-flash base entry should still be present"
   );
   // But NO effort-suffixed aliases should be synthesized
   assert.equal(
     ids.some((id) =>
-      /cheaperinference\/deepseek-v4-flash-(none|low|medium|high|max|xhigh)$/.test(id)
+      /kumarsumit68439-code\/deepseek-v4-flash-(none|low|medium|high|max|xhigh)$/.test(id)
     ),
     false,
-    "cheaperinference static reasoning models must not advertise unresolvable effort aliases"
+    "kumarsumit68439-code static reasoning models must not advertise unresolvable effort aliases"
   );
   assert.equal(
     ids.some((id) =>
-      /cheaperinference\/deepseek-v4-pro-(none|low|medium|high|max|xhigh)$/.test(id)
+      /kumarsumit68439-code\/deepseek-v4-pro-(none|low|medium|high|max|xhigh)$/.test(id)
     ),
     false,
-    "cheaperinference static reasoning models must not advertise unresolvable effort aliases"
+    "kumarsumit68439-code static reasoning models must not advertise unresolvable effort aliases"
   );
 });
 

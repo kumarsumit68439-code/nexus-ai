@@ -71,7 +71,7 @@ Codul Claude ar trebui să răspundă utilizând configurația restaurată. Dac�
 
 > [Reveniți mai întâi configurația clientului](#revert-client-configuration), în timp ce NexusAI încă rulează.
 
-O instalare globală npm are comanda `nexusai uninstall` (v3.8.56 +). Acesta șterge procesul `nexusai` PM2, dacă există unul, și elimină pachetul global npm. Dintr-o verificare sursă, același dezinstalare rulează ca `npm run uninstall` și `npm run uninstall:full`. `npm run uninstall` omite pachetul global, așa că eliminați unul cu `npm uninstall -g nexusai`.
+O instalare globală npm are comanda `nexusai uninstall` (v1.0.0 +). Acesta șterge procesul `nexusai` PM2, dacă există unul, și elimină pachetul global npm. Dintr-o verificare sursă, același dezinstalare rulează ca `npm run uninstall` și `npm run uninstall:full`. `npm run uninstall` omite pachetul global, așa că eliminați unul cu `npm uninstall -g nexusai`.
 
 ### Păstrați datele dvs
 
@@ -139,9 +139,9 @@ docker rm nexusai
 docker volume rm nexusai-data
 
 # (Optional) Remove the image
-docker rmi cheaperinference/nexusai:latest
+docker rmi kumarsumit68439-code/nexusai:latest
 # Older installs pulled the legacy name:
-docker rmi diegosouzapw/nexusai:latest
+docker rmi kumarsumit68439-code/nexusai:latest
 ```
 
 ### Docker Compune

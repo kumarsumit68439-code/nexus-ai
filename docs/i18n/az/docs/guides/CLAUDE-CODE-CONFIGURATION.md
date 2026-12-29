@@ -70,7 +70,7 @@ Codex (`<environment_context><cwd>`) və OpenCode (`x-opencode-session`) eyni ş
 | Başlıq                     | Dəyər                                                                     |
 | -------------------------- | ------------------------------------------------------------------------- |
 | `x-nexusai-project`      | Layihə adı, məsələn `nexusai`                                           |
-| `x-nexusai-project-repo` | Normallaşdırılmış pult, məsələn, `github.com/cheaper-inference/NexusAI` |
+| `x-nexusai-project-repo` | Normallaşdırılmış pult, məsələn, `github.com/kumarsumit68439-code/nexus-ai` |
 
 Hər ikisi yalnız istinad üçün oxunur; onlar heç vaxt yuxarı provayderə ötürülmür.
 

@@ -168,8 +168,8 @@ NexusAI סורק את HAR עבור Chathub WebSocket URL, מחלץ את `access_
 
 ## הפניות
 
-- סוגיה: [#12779](https://github.com/cheaper-inference/NexusAI/issues/12779)
-- דיון: [#12756](https://github.com/cheaper-inference/NexusAI/discussions/12756)
+- סוגיה: [#12779](https://github.com/kumarsumit68439-code/nexus-ai/issues/12779)
+- דיון: [#12756](https://github.com/kumarsumit68439-code/nexus-ai/discussions/12756)
 - מקור: `src/shared/constants/providers/web-cookie.ts` (הגדרת ספק)
 - ייבוא HAR : `src/shared/utils/m365HarImport.ts`
 - שדות תעודה: `src/shared/providers/webSessionCredentials.ts`

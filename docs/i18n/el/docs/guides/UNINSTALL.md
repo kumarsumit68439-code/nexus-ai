@@ -71,7 +71,7 @@ claude -p "say hello"
 
 > [Επαναφέρετε πρώτα τη διαμόρφωση του πελάτη](#revert-client-configuration), ενώ NexusAI εξακολουθεί να εκτελείται.
 
-Μια παγκόσμια εγκατάσταση npm έχει την εντολή `nexusai uninstall` (v3.8.56 +). Διαγράφει τη διαδικασία `nexusai` PM2, αν υπάρχει, και αφαιρεί το παγκόσμιο πακέτο npm. Από μια ολοκλήρωση αγοράς, το ίδιο πρόγραμμα απεγκατάστασης εκτελείται με `npm run uninstall` και `npm run uninstall:full`. `npm run uninstall` παραλείπει το καθολικό πακέτο, επομένως αφαιρέστε ένα με `npm uninstall -g nexusai`.
+Μια παγκόσμια εγκατάσταση npm έχει την εντολή `nexusai uninstall` (v1.0.0 +). Διαγράφει τη διαδικασία `nexusai` PM2, αν υπάρχει, και αφαιρεί το παγκόσμιο πακέτο npm. Από μια ολοκλήρωση αγοράς, το ίδιο πρόγραμμα απεγκατάστασης εκτελείται με `npm run uninstall` και `npm run uninstall:full`. `npm run uninstall` παραλείπει το καθολικό πακέτο, επομένως αφαιρέστε ένα με `npm uninstall -g nexusai`.
 
 ### Διατηρήστε τα δεδομένα σας
 
@@ -139,9 +139,9 @@ docker rm nexusai
 docker volume rm nexusai-data
 
 # (Optional) Remove the image
-docker rmi cheaperinference/nexusai:latest
+docker rmi kumarsumit68439-code/nexusai:latest
 # Older installs pulled the legacy name:
-docker rmi diegosouzapw/nexusai:latest
+docker rmi kumarsumit68439-code/nexusai:latest
 ```
 
 ### Docker Σύνθεση

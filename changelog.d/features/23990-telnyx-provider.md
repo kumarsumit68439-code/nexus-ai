@@ -1,1 +1,1 @@
-- **feat(providers):** add Telnyx Inference as an OpenAI-compatible API-key provider, with live discovery of its hosted text models ([#23990](https://github.com/cheaper-inference/NexusAI/pull/23990))
+- **feat(providers):** add Telnyx Inference as an OpenAI-compatible API-key provider, with live discovery of its hosted text models ([#23990](https://github.com/kumarsumit68439-code/nexus-ai/pull/23990))

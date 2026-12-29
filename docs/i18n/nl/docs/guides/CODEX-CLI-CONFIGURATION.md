@@ -480,7 +480,7 @@ Twee NexusAI standaardinstellingen kunnen Codex CLI sessies van meerdere uren st
 | Sessie blijft wisselen van account / continuïteit van prompt-cache gaat verloren tussen beurten | Sessieaffiniteit TTL is `0` (uitgeschakeld)                                        | `sessionAffinityTtlMs`   |
 | De verbinding wordt halverwege verbroken zonder dat er een clientgerichte prompt wordt gegeven  | Stream-inactieve waakhond werd na 10 minuten ontslagen zonder stroomopwaartse brok | `STREAM_IDLE_TIMEOUT_MS` |
 
-Gerelateerde discussies: [#7126](https://github.com/cheaper-inference/NexusAI/discussions/7126) (lange taakdroppings), [#5718](https://github.com/cheaper-inference/NexusAI/discussions/5718) (waarom affiniteit standaard wordt uitgeschakeld). Volgen: [#7287](https://github.com/cheaper-inference/NexusAI/issues/7287).
+Gerelateerde discussies: [#7126](https://github.com/kumarsumit68439-code/nexus-ai/discussions/7126) (lange taakdroppings), [#5718](https://github.com/kumarsumit68439-code/nexus-ai/discussions/5718) (waarom affiniteit standaard wordt uitgeschakeld). Volgen: [#7287](https://github.com/kumarsumit68439-code/nexus-ai/issues/7287).
 
 ### 1. Sessieaffiniteit — zet één gesprek vast op één account
 

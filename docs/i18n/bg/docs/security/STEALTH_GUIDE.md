@@ -193,7 +193,7 @@ Please submit an appeal to continue using this product.
 
 - `open-sse/executors/antigravity.ts` — се чете `process.env.ANTIGRAVITY_CREDITS`
 - `src/lib/oauth/providers/antigravity.ts` — акредитивен водопровод
-- Оригинален доклад за инцидент: Дискусия [#1183](https://github.com/cheaper-inference/NexusAI/discussions/1183)
+- Оригинален доклад за инцидент: Дискусия [#1183](https://github.com/kumarsumit68439-code/nexus-ai/discussions/1183)
 
 ### Опция Go TLS sidecar за `cli` профила
 

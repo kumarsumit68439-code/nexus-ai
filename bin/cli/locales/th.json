@@ -970,7 +970,7 @@
       "notRequired": "ขณะนี้เรดาร์ไม่ต้องการดาว GitHub",
       "forgotten": "ผ่านการอนุมัติดาวเรดาร์แล้ว",
       "not_starred": "เรายังไม่พบดาวของคุณ ติดดาวพื้นที่เก็บข้อมูล จากนั้นตรวจสอบอีกครั้ง",
-      "recheckHint": "ไปที่ https://github.com/cheaper-inference/NexusAI, จากนั้นเรียกใช้ nexusai Radar Star --recheck",
+      "recheckHint": "ไปที่ https://github.com/kumarsumit68439-code/nexus-ai, จากนั้นเรียกใช้ nexusai Radar Star --recheck",
       "expired": "การอนุญาต GitHub หมดอายุแล้ว รันคำสั่งอีกครั้ง",
       "denied": "การอนุญาต GitHub ถูกปฏิเสธ",
       "tryLater": "การตรวจสอบดาวเรดาร์ไม่สามารถใช้งานได้ชั่วคราว ลองอีกครั้งในภายหลัง",

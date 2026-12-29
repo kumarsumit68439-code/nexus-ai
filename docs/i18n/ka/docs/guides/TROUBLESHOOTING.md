@@ -226,7 +226,7 @@ Avast და AVG აწარმოებენ ევრისტიკას, 
      [System.IO.File]::ReadAllBytes("$PWD\NexusAI.Setup.<version>.exe"))
    [Convert]::ToBase64String($b)
    ```
-   გამომავალი უნდა ემთხვეოდეს `latest.yml` → `sha512`. თუ არა, წაშალეთ ფაილი და ხელახლა ჩამოტვირთეთ მხოლოდ [GitHub გამოშვების გვერდიდან](https://github.com/cheaper-inference/NexusAI/releases).
+   გამომავალი უნდა ემთხვეოდეს `latest.yml` → `sha512`. თუ არა, წაშალეთ ფაილი და ხელახლა ჩამოტვირთეთ მხოლოდ [GitHub გამოშვების გვერდიდან](https://github.com/kumarsumit68439-code/nexus-ai/releases).
 2. **აღდგენა + გამორიცხავს** — აღადგინა დაბრუნებული ელემენტები კარანტინიდან და დაამატეთ გამონაკლისი `%LOCALAPPDATA%\Programs\NexusAI` სთვის (Kaspersky → Settings → Threats and Exclusions), შემდეგ ხელახლა დააინსტალირეთ.
 3. **შეატყობინეთ ცრუ დადებითი** — <https://opentip.kaspersky.com/>. მომხმარებლის მიერ წარდგენილი FP ანგარიშები ნამდვილად აჩქარებს დაშვების სიას.
 
@@ -410,7 +410,7 @@ v3.8.0-მდე იმპორტირებულ კავშირებ�
 2. **მუდმივი გამოსწორება:** თქვენს `docker run` ბრძანებაში `-p 127.0.0.1:20128:20128`-ის გამოყენებით აშკარად მიაბით IPv4-ს:
    ```bash
    docker run -d --name nexusai --restart unless-stopped --stop-timeout 40 \
-     -p 127.0.0.1:20128:20128 -v nexusai-data:/app/data cheaperinference/nexusai:latest
+     -p 127.0.0.1:20128:20128 -v nexusai-data:/app/data kumarsumit68439-code/nexusai:latest
    ```
    ეს აიძულებს IPv4 მიბმას და ასევე თავიდან აგაცილებთ პროქსის ჰოსტის ყველა ინტერფეისზე გამოქვეყნებას.
 
@@ -815,7 +815,7 @@ nexusai serve --ready-timeout 180000
 
 ## ჯერ კიდევ ჩარჩენილი?
 
-- **GitHub საკითხები** : [github.com/cheaper-inference/NexusAI/issues](https://github.com/cheaper-inference/NexusAI/issues)
+- **GitHub საკითხები** : [github.com/kumarsumit68439-code/nexus-ai/issues](https://github.com/kumarsumit68439-code/nexus-ai/issues)
 - **არქიტექტურა** : შიდა დეტალებისთვის იხილეთ [`docs/architecture/ARCHITECTURE.md`](../architecture/ARCHITECTURE.md)
 - **API მითითება** : იხილეთ [`docs/reference/API_REFERENCE.md`](../reference/API_REFERENCE.md) ყველა ბოლო წერტილისთვის
 - **ჯანმრთელობის დაფა** : შეამოწმეთ** დაფა → Health** რეალურ დროში სისტემის სტატუსისთვის

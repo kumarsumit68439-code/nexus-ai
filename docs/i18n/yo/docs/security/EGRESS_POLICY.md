@@ -55,7 +55,7 @@ export function parseProxyFamily(value: unknown): ProxyFamily {
 
 ## Idi Ti O Wa
 
-Agbekale ni PR [#3777](https://github.com/cheaper-inference/NexusAI/pull/3777). Awọn iṣoro iwuri:
+Agbekale ni PR [#3777](https://github.com/kumarsumit68439-code/nexus-ai/pull/3777). Awọn iṣoro iwuri:
 
 | Isoro                                    | Kini itọsọna naa ṣe atunṣe                                                                                                                                                                                                                                                                                                                        |
 | ---------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |

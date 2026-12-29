@@ -10,7 +10,7 @@
 
 ```bash
 mkdir nexusai && cd nexusai
-BASE=https://raw.githubusercontent.com/cheaper-inference/NexusAI/v3.8.56
+BASE=https://raw.githubusercontent.com/kumarsumit68439-code/nexus-ai/v1.0.0
 curl -fsSLO "$BASE/docker-compose.selfhost.yml"
 curl -fsSLO "$BASE/.env.selfhost.example"
 cp .env.selfhost.example .env      # then edit the 2 lines marked "EDIT ME"
@@ -51,7 +51,7 @@ Töltse le a két önkiszolgáló fájlt egy üres könyvtárba, a kiadási cím
 
 ```bash
 mkdir nexusai && cd nexusai
-BASE=https://raw.githubusercontent.com/cheaper-inference/NexusAI/v3.8.56
+BASE=https://raw.githubusercontent.com/kumarsumit68439-code/nexus-ai/v1.0.0
 curl -fsSLO "$BASE/docker-compose.selfhost.yml"
 curl -fsSLO "$BASE/.env.selfhost.example"
 cp .env.selfhost.example .env
@@ -84,7 +84,7 @@ A többi változónak (`DASHBOARD_PORT`, `API_PORT`, `LIVE_WS_PORT`, `NEXUSAI_ME
 docker compose -f docker-compose.selfhost.yml up -d
 ```
 
-Kihúzza `cheaperinference/nexusai:latest` (többíves AMD64 + ARM64, ~ 530 MB tömörített) és `redis:8.8.5-alpine`, elindítja mindkettőt, és megvárja, hogy Redis egészséges legyen, mielőtt az alkalmazás elindulna.
+Kihúzza `kumarsumit68439-code/nexusai:latest` (többíves AMD64 + ARM64, ~ 530 MB tömörített) és `redis:8.8.5-alpine`, elindítja mindkettőt, és megvárja, hogy Redis egészséges legyen, mielőtt az alkalmazás elindulna.
 
 ### 3. lépés: — ellenőrzés (30 mp)
 
@@ -134,7 +134,7 @@ A szolgáltató kiválasztásához tekintse meg a [Free Tiers Guide című útmu
 
 ## A tartály méretezése
 
-A kép rögzíti `NEXUSAI_MEMORY_MB=1024`. Ez elég a műszerfalhoz és a könnyű chathez.** Kódoló szerek** (`POST /v1/responses` Claude Code-ból, Codex, Grok, …) több nagy kontextusgráfot megtartanak a tömörítés során, és megszakíthatják a V8-at ~ 12 GiB régi térben két egymást átfedő hosszú kontextusban ( [#7849](https://github.com/cheaper-inference/NexusAI/issues/7849) ).
+A kép rögzíti `NEXUSAI_MEMORY_MB=1024`. Ez elég a műszerfalhoz és a könnyű chathez.** Kódoló szerek** (`POST /v1/responses` Claude Code-ból, Codex, Grok, …) több nagy kontextusgráfot megtartanak a tömörítés során, és megszakíthatják a V8-at ~ 12 GiB régi térben két egymást átfedő hosszú kontextusban ( [#7849](https://github.com/kumarsumit68439-code/nexus-ai/issues/7849) ).
 
 `.env.selfhost.example` alapértelmezés szerint — `NEXUSAI_MEMORY_MB=2048`. Emelje fel, ha sok modellt legyezget párhuzamosan (fúziós kombók), vagy nyomja meg `FATAL ERROR: Reached heap limit`:
 
@@ -160,7 +160,7 @@ Ez a Next.js önálló kiszolgálót közvetlenül a gazdagépen futtatja, ugyan
 Forrásból (csak fejlesztési — nem telepítési útvonal):
 
 ```bash
-git clone https://github.com/cheaper-inference/NexusAI.git
+git clone https://github.com/kumarsumit68439-code/nexus-ai.git
 cd NexusAI
 npm install
 npm run build && npm start

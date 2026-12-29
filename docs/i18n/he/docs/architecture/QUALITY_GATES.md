@@ -483,7 +483,7 @@ PR של תכונה לעולם אינו כותב ערך שתלוי במצב הב�
   לעולם אינו נוגע להצהרת גרסה. עם `-- --check` הוא אינו כותב דבר ומחזיר קוד יציאה 1 כאשר קובץ כלשהו
   עומד להשתנות או כאשר ערך מנוהל דורש עריכה ידנית (ומציג את שניהם); קוד יציאה 2 מציין
   כשל תשתיתי. `--json` מדפיס את התוצאה כ־JSON. שלב `docker-pulls` מסכם את
-  מספרי המשיכות של `diegosouzapw/nexusai` ושל `cheaperinference/nexusai` ב־Docker Hub וכותב
+  מספרי המשיכות של `kumarsumit68439-code/nexusai` ושל `kumarsumit68439-code/nexusai` ב־Docker Hub וכותב
   את התג המעוצב אל `docs/badges/docker-pulls.json`. השלב מדולג ב־`--check`, וה־refresh
   ממשיך עם קובץ התג הקיים ללא שינוי אם בקשת Docker Hub נכשלת.
 - `docs/reference/derived-facts.json` היא תמונת המצב של העובדות שבהן השתמש ה־refresh האחרון. רק
@@ -769,7 +769,7 @@ git add quality-baseline.json
 measured".
 
 היקף המהדורה קורא **מצב של המאגר, שמרוענן לפי לוח זמנים — לא עבור כל PR.**
-`gh api repos/cheaper-inference/NexusAI/code-scanning/default-setup` מדווח
+`gh api repos/kumarsumit68439-code/nexus-ai/code-scanning/default-setup` מדווח
 `state: configured`, `schedule: weekly`: סריקת ברירת המחדל של default-setup, לא ניתוח עבור כל דחיפה.
 התוצאה: לאחר שמיזוג PR שמתקן התראות מתבצע, היקף המהדורה ממשיך לקרוא את הספירה הישנה והגבוהה
 יותר עד שהסריקה המתוזמנת הבאה פועלת. PRs פתוחים נבחנים בהיקף ה־PR, ולכן הספירה המיושנת

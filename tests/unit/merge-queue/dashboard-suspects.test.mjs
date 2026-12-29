@@ -8,7 +8,7 @@ import { initialState } from "../../../scripts/merge-queue/contracts.mjs";
 import { renderDashboard } from "../../../scripts/merge-queue/dashboard.mjs";
 
 const sha = (seed) => createHash("sha1").update(seed).digest("hex");
-const BASE = "release/v3.8.55";
+const BASE = "release/v1.0.0";
 const NOW = "2026-11-29T10:42:00Z";
 const live = { ...loadConfig(), mode: "live" };
 const pr = (n) => ({ n, head: sha(`h${n}`), title: `PR ${n}`, author: `dev${n}`, labeledAt: NOW });
@@ -31,7 +31,7 @@ function render({ history, bisect = true, landed = [] }) {
       inFlight: {
         batchId: "b9",
         kind: "batch",
-        candidateRef: `omni-queue/release-v3.8.55/b9-${cand.slice(0, 12)}`,
+        candidateRef: `omni-queue/release-v1.0.0/b9-${cand.slice(0, 12)}`,
         candidateSha: cand,
         baseSha: sha("base"),
         treeSha: null,

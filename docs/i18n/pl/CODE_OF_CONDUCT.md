@@ -63,8 +63,8 @@ przedstawiciel na wydarzeniu online lub offline.
 ## Egzekwowanie
 
 Przypadki obelżywego, nękania lub innego niedopuszczalnego zachowania można zgłaszać liderom społeczności odpowiedzialnym za egzekwowanie prawa, otwierając prywatną poradnię bezpieczeństwa pod adresem
-<https://github.com/cheaper-inference/NexusAI/security/advisories/new>
-lub wysyłając e-mail do opiekuna na adres diegosouza.pw@outlook.com. W przypadku incydentów wrażliwych na bezpieczeństwo zobacz [`SECURITY.md`](SECURITY.md). Wszystkie skargi zostaną rozpatrzone i rozpatrzone niezwłocznie i uczciwie.
+<https://github.com/kumarsumit68439-code/nexus-ai/security/advisories/new>
+lub wysyłając e-mail do opiekuna na adres sumitjilowa34@gmail.com. W przypadku incydentów wrażliwych na bezpieczeństwo zobacz [`SECURITY.md`](SECURITY.md). Wszystkie skargi zostaną rozpatrzone i rozpatrzone niezwłocznie i uczciwie.
 
 Wszyscy liderzy społeczności mają obowiązek szanować prywatność i bezpieczeństwo osoby zgłaszającej każde zdarzenie.
 

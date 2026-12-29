@@ -168,8 +168,8 @@ Hakikisha `copilot-m365-web` imewashwa** Dashibodi watoa →** . Mtoa huduma ana
 
 ## Marejeleo
 
-- Suala: [#12779](https://github.com/cheaper-inference/NexusAI/issues/12779)
-- Majadiliano: [#12756](https://github.com/cheaper-inference/NexusAI/discussions/12756)
+- Suala: [#12779](https://github.com/kumarsumit68439-code/nexus-ai/issues/12779)
+- Majadiliano: [#12756](https://github.com/kumarsumit68439-code/nexus-ai/discussions/12756)
 - Chanzo: `src/shared/constants/providers/web-cookie.ts` (ufafanuzi wa mtoa huduma)
 - HAR kuagiza: `src/shared/utils/m365HarImport.ts`
 - Sehemu za kitambulisho: `src/shared/providers/webSessionCredentials.ts`

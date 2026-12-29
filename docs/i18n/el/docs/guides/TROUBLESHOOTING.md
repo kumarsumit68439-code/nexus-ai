@@ -226,7 +226,7 @@ Avast and AVG run a heuristic that flags plain-text/Markdown files containing ma
      [System.IO.File]::ReadAllBytes("$PWD\NexusAI.Setup.<version>.exe"))
    [Convert]::ToBase64String($b)
    ```
-   Η έξοδος πρέπει να ταιριάζει με `latest.yml` → `sha512`. Εάν δεν το κάνει, διαγράψτε το αρχείο και κάντε ξανά λήψη μόνο από τη [σελίδα εκδόσεων GitHub](https://github.com/cheaper-inference/NexusAI/releases).
+   Η έξοδος πρέπει να ταιριάζει με `latest.yml` → `sha512`. Εάν δεν το κάνει, διαγράψτε το αρχείο και κάντε ξανά λήψη μόνο από τη [σελίδα εκδόσεων GitHub](https://github.com/kumarsumit68439-code/nexus-ai/releases).
 2. **Επαναφορά + εξαίρεση** — επαναφέρει τα επαναφερόμενα στοιχεία από την καραντίνα και προσθέστε μια εξαίρεση για `%LOCALAPPDATA%\Programs\NexusAI` (Ρυθμίσεις Kaspersky → → Απειλές και Εξαιρέσεις) και, στη συνέχεια, εγκαταστήστε ξανά.
 3. **Αναφέρετε το ψευδώς θετικό** — <https://opentip.kaspersky.com/>. Οι αναφορές FP που υποβάλλονται από τον χρήστη επιταχύνουν πραγματικά τη λίστα επιτρεπόμενων.
 
@@ -410,7 +410,7 @@ nexusai runtime check
 2. **Μόνιμη διόρθωση:** Κάντε ρητή δέσμευση στο IPv4 χρησιμοποιώντας `-p 127.0.0.1:20128:20128` στην εντολή `docker run`:
    ```bash
    docker run -d --name nexusai --restart unless-stopped --stop-timeout 40 \
-     -p 127.0.0.1:20128:20128 -v nexusai-data:/app/data cheaperinference/nexusai:latest
+     -p 127.0.0.1:20128:20128 -v nexusai-data:/app/data kumarsumit68439-code/nexusai:latest
    ```
    Αυτό επιβάλλει τη δέσμευση IPv4 και αποτρέπει επίσης την έκθεση του proxy σε όλες τις διεπαφές του host.
 
@@ -815,7 +815,7 @@ nexusai serve --ready-timeout 180000
 
 ## Ακόμα κολλημένοι;
 
-- **Ζητήματα GitHub** : [github.com/cheaper-inference/NexusAI/issues](https://github.com/cheaper-inference/NexusAI/issues)
+- **Ζητήματα GitHub** : [github.com/kumarsumit68439-code/nexus-ai/issues](https://github.com/kumarsumit68439-code/nexus-ai/issues)
 - **Αρχιτεκτονική** : Δείτε [`docs/architecture/ARCHITECTURE.md`](../architecture/ARCHITECTURE.md) για εσωτερικές λεπτομέρειες
 - **API Αναφορά** : Δείτε [`docs/reference/API_REFERENCE.md`](../reference/API_REFERENCE.md) για όλα τα τελικά σημεία
 - **Πίνακας ελέγχου υγείας** : Έλεγχος** Ταμπλό → Health** για την κατάσταση του συστήματος σε πραγματικό χρόνο

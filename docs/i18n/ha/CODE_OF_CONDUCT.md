@@ -46,8 +46,8 @@ Wannan Ƙa'idar Ɗabi'a tana aiki a duk wuraren al'umma, kuma tana aiki yayin da
 ## tilastawa
 
 Ana iya ba da rahoton abubuwan cin zarafi, cin zarafi, ko kuma halayen da ba za a yarda da su ba ga shugabannin al'umma da ke da alhakin aiwatarwa ta hanyar buɗe shawarwarin tsaro na sirri a
-<https://github.com/cheaper-inference/NexusAI/security/advisories/new>
-ko ta hanyar aika imel ɗin mai kula a diegosouza.pw@outlook.com. Don abubuwan da ke da nasaba da tsaro, duba [`SECURITY.md`](SECURITY.md). Za a sake duba duk korafe-korafen kuma a bincika cikin gaggawa da adalci.
+<https://github.com/kumarsumit68439-code/nexus-ai/security/advisories/new>
+ko ta hanyar aika imel ɗin mai kula a sumitjilowa34@gmail.com. Don abubuwan da ke da nasaba da tsaro, duba [`SECURITY.md`](SECURITY.md). Za a sake duba duk korafe-korafen kuma a bincika cikin gaggawa da adalci.
 
 Wajibi ne duk shugabannin al'umma su mutunta keɓantawa da tsaro na mai ba da rahoton duk wani abin da ya faru.
 

@@ -39,7 +39,7 @@ NexusAI առաքում է միջպլատֆորմային աշխատասեղան�
 | `electron-builder`  | `^26.18.0`                                                                  |
 | `electron-updater`  | `^6.8.11`                                                                   |
 | `better-sqlite3`    | root `^13.0.3` (Node-API-ն նախապես կառուցում է — ոչ Electron վերակառուցում) |
-| Հավելվածի տարբերակը | `3.8.56`                                                                    |
+| Հավելվածի տարբերակը | `1.0.0`                                                                    |
 | Հավելվածի ID        | `online.nexusai.desktop`                                                  |
 | Ապրանքի անվանումը   | `NexusAI`                                                                 |
 
@@ -208,7 +208,7 @@ spawn(process.execPath, [serverScript], {
 
 ## Ավտոմատ թարմացում
 
-Օգտագործում է `electron-updater` GitHub մատակարարի հետ (`cheaper-inference/NexusAI`):
+Օգտագործում է `electron-updater` GitHub մատակարարի հետ (`kumarsumit68439-code/nexus-ai`):
 
 - `autoDownload = false`, `autoInstallOnAppQuit = true`
 - Իրադարձությունները վերահասցեավորվել են մատուցողին `update-status` IPC միջոցով՝ `checking`, `available`, `not-available`, `downloading` ( `percent` ով), `downloaded`, `error`
@@ -327,7 +327,7 @@ AppImage ստորագրումը կամընտիր է — սահմանված `LINU
 - `NexusAI-X.Y.Z-mac.dmg`, `NexusAI-X.Y.Z-arm64-mac.dmg` (macOS)
 - `NexusAI-X.Y.Z.AppImage`, `nexusai-desktop_X.Y.Z_amd64.deb` (Linux)
 
-Թողարկումները հրապարակվում են GitHub Releases (`cheaper-inference/NexusAI`), որտեղ նաև `electron-updater` ստուգում է նոր տարբերակները:
+Թողարկումները հրապարակվում են GitHub Releases (`kumarsumit68439-code/nexus-ai`), որտեղ նաև `electron-updater` ստուգում է նոր տարբերակները:
 
 ## Անսարքությունների վերացում
 

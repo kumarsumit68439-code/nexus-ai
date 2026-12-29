@@ -554,7 +554,7 @@ A mögötte álló parancsok:
   soha nem módosít verzióra vonatkozó állítást. A `-- --check` beállítással nem ír semmit, és 1-es kilépési kódot ad,
   ha bármely fájl módosulna, vagy ha egy kezelt érték manuális szerkesztést igényel (mindkettőt felsorolja); 2-es
   kilépési kódot ad infrastruktúrahiba esetén. A `--json` az eredményt JSON-ként írja ki. A `docker-pulls` lépés
-  összegzi a `diegosouzapw/nexusai` és a `cheaperinference/nexusai` Docker Hubon elért letöltésszámait, és a
+  összegzi a `kumarsumit68439-code/nexusai` és a `kumarsumit68439-code/nexusai` Docker Hubon elért letöltésszámait, és a
   formázott jelvényt a `docs/badges/docker-pulls.json` fájlba írja. A lépés `--check` esetén kimarad, és a
   frissítés változatlanul folytatódik a meglévő jelvényfájllal, ha egy Docker Hub-kérés sikertelen.
 - A `docs/reference/derived-facts.json` a legutóbbi frissítés által használt tények pillanatképe. Csak
@@ -905,7 +905,7 @@ marad. A bekapcsolásához a `nightly-release-green.yml` fájlban a validálási
 és az elem „not measured” állapotot jelez.
 
 A kiadási hatókör a **tároló állapotát olvassa, ütemezés szerint frissítve — nem PR-enként.**
-A `gh api repos/cheaper-inference/NexusAI/code-scanning/default-setup` ezt jelenti:
+A `gh api repos/kumarsumit68439-code/nexus-ai/code-scanning/default-setup` ezt jelenti:
 `state: configured`, `schedule: weekly`: ez a GitHub alapértelmezett beállítású vizsgálata,
 nem pedig pushonként végzett elemzés. Következmény: miután egy riasztásokat JAVÍTÓ PR
 egyesül, a kiadási hatókör továbbra is a régi, magasabb számot olvassa a következő ütemezett

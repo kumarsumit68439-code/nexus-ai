@@ -4,7 +4,7 @@
 
 ---
 
-Acest document înregistrează decizia de implementare pentru [problema #7854](https://github.com/cheaper-inference/NexusAI/issues/7854). Produsele publice sunt reprezentate ca patru familii de furnizori. Regiunea sunt date de conectare, nu un produs separat.
+Acest document înregistrează decizia de implementare pentru [problema #7854](https://github.com/kumarsumit68439-code/nexus-ai/issues/7854). Produsele publice sunt reprezentate ca patru familii de furnizori. Regiunea sunt date de conectare, nu un produs separat.
 
 ## Decizie
 

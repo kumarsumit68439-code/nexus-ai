@@ -89,7 +89,7 @@ flyctl version
 ### 4.1 Mechie koodu ma tinye ndekọ
 
 ```powershell
-git clone https://github.com/cheaper-inference/NexusAI.git
+git clone https://github.com/kumarsumit68439-code/nexus-ai.git
 cd NexusAI
 ```
 
@@ -293,7 +293,7 @@ Fly ga-eme mmelite igwe na-akpaghị aka.
 
 ### 9.1 Nsochi mmelite nchekwa nchekwa dị elu ka ị na-echekwa `fly.toml` nke ndụdụ gị
 
-Ọ bụrụ na ebe nchekwa dị ugbu a bụ ndụdụ ma ịchọrọ ịmekọrịta mmelite sitere na `https://github.com/cheaper-inference/NexusAI` elu, soro usoro ọrụ dị n'okpuru.
+Ọ bụrụ na ebe nchekwa dị ugbu a bụ ndụdụ ma ịchọrọ ịmekọrịta mmelite sitere na `https://github.com/kumarsumit68439-code/nexus-ai` elu, soro usoro ọrụ dị n'okpuru.
 
 Nke mbụ, nyochaa n'ime anya gị:
 
@@ -309,7 +309,7 @@ git remote -v
 Ọ bụrụ na ahazighị `upstream`, tinye ya:
 
 ```powershell
-git remote add upstream https://github.com/cheaper-inference/NexusAI.git
+git remote add upstream https://github.com/kumarsumit68439-code/nexus-ai.git
 ```
 
 Tupu ịmekọrịta na elu iyi, weta mmemme na mkpado kachasị ọhụrụ:

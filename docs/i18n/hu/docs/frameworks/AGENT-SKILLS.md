@@ -17,7 +17,7 @@ A katalógus tartalmazza** 45 Ügynöki készségek** (23 REST API + 21 CLI + 1 
 - A** kanonikus ID** (`omni-auth`, `cli-serve` stb.)
 - A**SKILL.md** fájl `skills/{id}/SKILL.md` ben YAML frontmatter (`name`, `description`) + rich markdown szöveggel
 - **REST végpontok** (API készségek) ill**CLI alparancsok** (CLI skill ) a OpenAPI spec és CLI nyilvántartásból származik
-- A**GitHub nyers URL** élő letöltéshez: `https://raw.githubusercontent.com/cheaper-inference/NexusAI/refs/heads/main/skills/{id}/SKILL.md`
+- A**GitHub nyers URL** élő letöltéshez: `https://raw.githubusercontent.com/kumarsumit68439-code/nexus-ai/refs/heads/main/skills/{id}/SKILL.md`
 
 ---
 
@@ -243,7 +243,7 @@ table = resp.json()["result"]["artifacts"][0]["content"]
 ### 4. Közvetlen GitHub nyers lekérés (nincs szükség szerverre)
 
 ```bash
-BASE="https://raw.githubusercontent.com/cheaper-inference/NexusAI/refs/heads/main/skills"
+BASE="https://raw.githubusercontent.com/kumarsumit68439-code/nexus-ai/refs/heads/main/skills"
 curl "${BASE}/omni-providers/SKILL.md"
 ```
 

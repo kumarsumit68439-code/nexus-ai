@@ -4,7 +4,7 @@
 
 ---
 
-> **Katayuan:** Tinanggap ·** Konteksto:** [#5670](https://github.com/cheaper-inference/NexusAI/issues/5670), [#5603](https://github.com/cheaper-inference/NexusAI/issues/5603) ·** Kontrata:** `domain/routing/routerBackends.ts` (naka-type na registry — code ay lumapag na may [#5868](https://github.com/cheaper-inference/NexusAI/pull/5868) )
+> **Katayuan:** Tinanggap ·** Konteksto:** [#5670](https://github.com/kumarsumit68439-code/nexus-ai/issues/5670), [#5603](https://github.com/kumarsumit68439-code/nexus-ai/issues/5603) ·** Kontrata:** `domain/routing/routerBackends.ts` (naka-type na registry — code ay lumapag na may [#5868](https://github.com/kumarsumit68439-code/nexus-ai/pull/5868) )
 
 ADR na ito ay nagpapakita kung paano nauugnay `ts` (native), `bifrost`, `cliproxy`, `9router`, at VibeProxy-compatible engine sa isa't isa, kaya huminto ang mga contributor sa pagsasama-sama ng dalawang bagay na naiiba sa arkitektura. Itinatala nito ang nai-type na registry na ipinakilala ng router-backend-registry work bilang nag-iisang pinagmulan ng katotohanan para sa modelong iyon.
 
@@ -26,7 +26,7 @@ Ang pagkakamaling dapat iwasan: ang pagturing sa "embedded service" at "routing 
 
 ## Ang registry — iisang pinagmulan ng katotohanan
 
-Ang `domain/routing/routerBackends.ts` contract (code lands with [#5868](https://github.com/cheaper-inference/NexusAI/pull/5868) ) ay nagdedeklara ng bawat engine nang isang beses, kasama ang lifecycle nito, mga kakayahan, pagkakakilanlan ng serbisyo, default na port, health config, at suporta sa telemetry. Tinitingnan ng mga mamimili ang mga makina sa pamamagitan ng `getRouterBackend(id)`, `listRouterBackends()`, at `listRouterBackendsByCapability(cap)` sa halip na i-special-casing ang bawat sidecar.
+Ang `domain/routing/routerBackends.ts` contract (code lands with [#5868](https://github.com/kumarsumit68439-code/nexus-ai/pull/5868) ) ay nagdedeklara ng bawat engine nang isang beses, kasama ang lifecycle nito, mga kakayahan, pagkakakilanlan ng serbisyo, default na port, health config, at suporta sa telemetry. Tinitingnan ng mga mamimili ang mga makina sa pamamagitan ng `getRouterBackend(id)`, `listRouterBackends()`, at `listRouterBackendsByCapability(cap)` sa halip na i-special-casing ang bawat sidecar.
 
 | Backend     | Ikot ng buhay | Serbisyo (axis A) | Relay backend (axis B) | Kalusugan     | Default na port |
 | ----------- | ------------- | ----------------- | ---------------------- | ------------- | --------------- |
@@ -36,7 +36,7 @@ Ang `domain/routing/routerBackends.ts` contract (code lands with [#5868](https:/
 | `9router`   | `supervised`  | `9router`         | — (tagapagbigay)       | `/api/health` | 20130           |
 | `vibeproxy` | `external`    | —                 | — (provider adapter)   | `/v1/models`  | —               |
 
-¹ Ang pag-promote ng Bifrost sa isang `supervised` na naka-embed na serbisyo (installable/startable mula sa `/api/services/bifrost/`) ay sinusubaybayan sa [#5817](https://github.com/cheaper-inference/NexusAI/pull/5817) ; hanggang sa ito ay magsanib, ang Bifrost ay `external` -only (maaabot lamang sa pamamagitan `BIFROST_BASE_URL`).
+¹ Ang pag-promote ng Bifrost sa isang `supervised` na naka-embed na serbisyo (installable/startable mula sa `/api/services/bifrost/`) ay sinusubaybayan sa [#5817](https://github.com/kumarsumit68439-code/nexus-ai/pull/5817) ; hanggang sa ito ay magsanib, ang Bifrost ay `external` -only (maaabot lamang sa pamamagitan `BIFROST_BASE_URL`).
 
 `capabilities` (`chat`, `responses`, `streaming`, `tools`, `vision`, `oauth-backed`, `dashboard-embed`, `model-sync`, `native-hot-path`) hayaan ang mga tumatawag na mag-filter ayon sa kung ano talaga ang magagawa ng engine kaysa sa hard-coding per-id na mga branch.
 
@@ -94,7 +94,7 @@ Tanging ang relay proxy path `/api/v1/relay/chat/completions` ang pumipili ng di
   - `ts` / post-fallback: ang katutubong `open-sse` translator/executor pipeline.
 - **Cooldown:** per-`baseUrl` failure cooldown sa `bifrostCooldown.ts`.
 
-Ang pagpili ay** all-or-nothing sa relay level ngayon** — walang per-provider o per-request na engine swap sa `release/v3.8.43`. The per-request gate is being added by the sidecar-manifest work ( [#5869](https://github.com/cheaper-inference/NexusAI/pull/5869) manifest + [#5870](https://github.com/cheaper-inference/NexusAI/pull/5870) `shouldTryBifrostForRequest`), which lets `auto` route only manifest-eligible providers through Bifrost.
+Ang pagpili ay** all-or-nothing sa relay level ngayon** — walang per-provider o per-request na engine swap sa `release/v3.8.43`. The per-request gate is being added by the sidecar-manifest work ( [#5869](https://github.com/kumarsumit68439-code/nexus-ai/pull/5869) manifest + [#5870](https://github.com/kumarsumit68439-code/nexus-ai/pull/5870) `shouldTryBifrostForRequest`), which lets `auto` route only manifest-eligible providers through Bifrost.
 
 ## Integrasyon ng dashboard
 

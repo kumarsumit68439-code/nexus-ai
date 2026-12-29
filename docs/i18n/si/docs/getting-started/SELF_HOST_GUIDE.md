@@ -10,7 +10,7 @@
 
 ```bash
 mkdir nexusai && cd nexusai
-BASE=https://raw.githubusercontent.com/cheaper-inference/NexusAI/v3.8.56
+BASE=https://raw.githubusercontent.com/kumarsumit68439-code/nexus-ai/v1.0.0
 curl -fsSLO "$BASE/docker-compose.selfhost.yml"
 curl -fsSLO "$BASE/.env.selfhost.example"
 cp .env.selfhost.example .env      # then edit the 2 lines marked "EDIT ME"
@@ -51,7 +51,7 @@ NexusAI විසින් පැතිකඩ සහිත නවීන `docker-
 
 ```bash
 mkdir nexusai && cd nexusai
-BASE=https://raw.githubusercontent.com/cheaper-inference/NexusAI/v3.8.56
+BASE=https://raw.githubusercontent.com/kumarsumit68439-code/nexus-ai/v1.0.0
 curl -fsSLO "$BASE/docker-compose.selfhost.yml"
 curl -fsSLO "$BASE/.env.selfhost.example"
 cp .env.selfhost.example .env
@@ -84,7 +84,7 @@ docker logs nexusai | grep BOOTSTRAP
 docker compose -f docker-compose.selfhost.yml up -d
 ```
 
-`cheaperinference/nexusai:latest` (multi-arch AMD64 + ARM64, ~ 530 MB සම්පීඩිත) සහ `redis:8.8.5-alpine` අදින්න, දෙකම ආරම්භ කර, යෙදුම බූට් වීමට පෙර Redis නිරෝගී වන තෙක් බලා සිටී.
+`kumarsumit68439-code/nexusai:latest` (multi-arch AMD64 + ARM64, ~ 530 MB සම්පීඩිත) සහ `redis:8.8.5-alpine` අදින්න, දෙකම ආරම්භ කර, යෙදුම බූට් වීමට පෙර Redis නිරෝගී වන තෙක් බලා සිටී.
 
 ### පියවර 3 — සත්‍යාපනය (තත් 30)
 
@@ -134,7 +134,7 @@ http://127.0.0.1:20128/v1
 
 ## කන්ටේනරය ප්‍රමාණය කිරීම
 
-රූපය `NEXUSAI_MEMORY_MB=1024` pins. ඩෑෂ්බෝඩ් එකටයි ලයිට් චැට් එකටයි ඒ ඇති.** කේතීකරණ නියෝජිතයන්** (`POST /v1/responses` Claude කේතයෙන්, Codex, Grok, …) සම්පීඩනය අතරතුර විශාල සන්දර්භ ප්‍රස්ථාර කිහිපයක් රඳවා තබා ගන්නා අතර අතිච්ඡාදනය වන දිගු සන්දර්භ දෙකක් යටතේ V8 ~ 12 GiB පැරණි-අවකාශයේදී අත්හිටුවිය හැක ( [#7849](https://github.com/cheaper-inference/NexusAI/issues/7849) ).
+රූපය `NEXUSAI_MEMORY_MB=1024` pins. ඩෑෂ්බෝඩ් එකටයි ලයිට් චැට් එකටයි ඒ ඇති.** කේතීකරණ නියෝජිතයන්** (`POST /v1/responses` Claude කේතයෙන්, Codex, Grok, …) සම්පීඩනය අතරතුර විශාල සන්දර්භ ප්‍රස්ථාර කිහිපයක් රඳවා තබා ගන්නා අතර අතිච්ඡාදනය වන දිගු සන්දර්භ දෙකක් යටතේ V8 ~ 12 GiB පැරණි-අවකාශයේදී අත්හිටුවිය හැක ( [#7849](https://github.com/kumarsumit68439-code/nexus-ai/issues/7849) ).
 
 `.env.selfhost.example` පෙරනිමියෙන් `NEXUSAI_MEMORY_MB=2048` — සඳහා කේතීකරණ නියෝජිතයන් ධාවනය වන තනි පරිශීලකයෙකු සඳහා ආරක්ෂිත තට්ටුවකි. ඔබ බොහෝ මාදිලි සමාන්තරව (ෆියුෂන් කොම්බෝස්) හෝ `FATAL ERROR: Reached heap limit` පහර දෙන්නේ නම් එය ඔසවන්න:
 
@@ -160,7 +160,7 @@ nexusai
 මූලාශ්‍රයෙන් (සංවර්ධනය පමණක් — යෙදවීමේ මාර්ගයක් නොවේ):
 
 ```bash
-git clone https://github.com/cheaper-inference/NexusAI.git
+git clone https://github.com/kumarsumit68439-code/nexus-ai.git
 cd NexusAI
 npm install
 npm run build && npm start

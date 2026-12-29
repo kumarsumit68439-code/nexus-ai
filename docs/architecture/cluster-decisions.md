@@ -6,9 +6,9 @@ lastUpdated: 2026-06-28
 
 # Cluster Decisions — Optional Sidecar Profiles
 
-**Status:** proposal (awaiting @diegosouzapw review)
+**Status:** proposal (awaiting @kumarsumit68439-code review)
 **Date:** 2026-06-20
-**Refs:** [#3932](https://github.com/cheaper-inference/NexusAI/issues/3932), PR #4381
+**Refs:** [#3932](https://github.com/kumarsumit68439-code/nexus-ai/issues/3932), PR #4381
 
 ## TL;DR
 

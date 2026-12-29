@@ -83,8 +83,8 @@ export async function setup(): Promise<Env> {
   fs.writeFileSync(path.join(dataDir, "storage.sqlite"), "ORIGINAL-DB");
   writeVersion(path.join(registry, "3.8.54"), "3.8.54");
   writeVersion(path.join(registry, "3.8.55"), "3.8.55", { migrates: true });
-  writeVersion(path.join(registry, "3.8.56"), "3.8.56", { migrates: true, failStart: true });
-  writeVersion(path.join(registry, "3.8.57"), "3.8.57", { installFails: true });
+  writeVersion(path.join(registry, "1.0.0"), "1.0.0", { migrates: true, failStart: true });
+  writeVersion(path.join(registry, "1.0.0"), "1.0.0", { installFails: true });
   fs.cpSync(path.join(registry, "3.8.54"), packageRoot, { recursive: true });
 
   const npmPath = path.join(root, "fake-npm");

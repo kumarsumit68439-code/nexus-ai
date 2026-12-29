@@ -22,7 +22,7 @@ Kanuni ya "Inahitaji milango ya kijani kwenye toleo linalotumika" inahitaji `Gat
 2. Fungua ombi moja la kuvuta kwa tawi la treni. Thibitisha PR hiyo kwa CI yake kamili kwenye ncha ya msingi ya sasa. Angalia tena kidokezo cha msingi na vichwa vya wanachama walioidhinishwa kabla ya kutua. Onyesha upya treni na CI yake wakati mgombeaji aliyeidhinishwa anabadilika.
 3. Shika treni PR na ahadi ya kuunganisha chini ya hali ya foleni inayotumika. Katika hali ya moja kwa moja, njia ya kutua `merge-ff` ya foleni huhifadhi ahadi za kuunganisha. Vichwa vya wanachama asili vinaweza kufikiwa kutoka kwa tawi la toleo. GitHub inaweka alama kwa mwanachama PRs kama kuunganishwa na ahadi huhifadhi waandishi wao.
 
-Mfano wa umma ni [PR #21071](https://github.com/cheaper-inference/NexusAI/pull/21071). Ilijumuisha PRs wanachama 18 na ikatua na ahadi ya kuunganisha mnamo 2026-11-24.
+Mfano wa umma ni [PR #21071](https://github.com/kumarsumit68439-code/nexus-ai/pull/21071). Ilijumuisha PRs wanachama 18 na ikatua na ahadi ya kuunganisha mnamo 2026-11-24.
 
 Usawazishaji kutoka `main` hadi tawi linalofuata la kutolewa pia hutua kupitia ahadi ya kuunganisha. Kuhifadhi asili `main` inahitajika kwa usawazishaji wa baadaye. Tazama [Kutengwa kwa Mti wa Kazi](WORKTREE_ISOLATION.md#sync-back-landings-are-merge-commits-never-squash).
 

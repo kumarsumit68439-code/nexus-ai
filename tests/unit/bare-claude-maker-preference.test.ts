@@ -52,7 +52,7 @@ test("with only Anthropic connected, a bare claude-sonnet-5 goes to Anthropic", 
 });
 
 test("connecting Cheaper Inference too keeps a bare claude-sonnet-5 on Anthropic", async () => {
-  await connect("cheaperinference");
+  await connect("kumarsumit68439-code");
   const info = await getModelInfoCore("claude-sonnet-5", null);
   assert.equal(errorType(info), undefined, String((info as Record<string, unknown>).errorMessage));
   assert.equal(info.provider, "anthropic");
@@ -60,8 +60,8 @@ test("connecting Cheaper Inference too keeps a bare claude-sonnet-5 on Anthropic
 });
 
 test("the same holds when Cheaper Inference has synced the same id", async () => {
-  await deletion.deleteProviderConnectionsByProvider("cheaperinference");
-  await connect("cheaperinference", ["claude-sonnet-5"]);
+  await deletion.deleteProviderConnectionsByProvider("kumarsumit68439-code");
+  await connect("kumarsumit68439-code", ["claude-sonnet-5"]);
   const info = await getModelInfoCore("claude-sonnet-5", null);
   assert.equal(info.provider, "anthropic");
   assert.equal(info.model, "claude-sonnet-5");
@@ -69,6 +69,6 @@ test("the same holds when Cheaper Inference has synced the same id", async () =>
 
 test("an explicit provider prefix still picks the provider", async () => {
   const info = await getModelInfoCore("cinf/claude-sonnet-5", null);
-  assert.equal(info.provider, "cheaperinference");
+  assert.equal(info.provider, "kumarsumit68439-code");
   assert.equal(info.model, "claude-sonnet-5");
 });

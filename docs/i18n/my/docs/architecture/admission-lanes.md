@@ -131,7 +131,7 @@ tenant တစ်ခုစီ၏ dispatch ကုန်ကျစရိတ်ကိ
 
 ## 4. one-process long `/v1/responses` (healthy-headroom)
 
-[#10437](https://github.com/cheaper-inference/NexusAI/pull/10437) `tryAcquireHealthyHeadroom` ထည့်သွင်းထားသောကြောင့် အမှိုက်ပုံသည် `NEXUSAI_CHAT_ADMISSION_HEAP_SHED_RATIO` အောက်တွင်ရှိနေသောအခါ ဒုတိယဖွဲ့စည်းပုံအရ လေးလံသောတောင်းဆိုမှုကို လက်ခံပါသည်။ BYTE လမ်းကြောင်းသည် `admitChatRequest` (bodies ≥ `NEXUSAI_CHAT_LARGE_BODY_BYTES`၊ default 256 KiB, `POST /v1/responses` အပါအဝင်) ကိုအသုံးပြုသည်** အတူတူပါပဲ။** လွတ်မြောက်
+[#10437](https://github.com/kumarsumit68439-code/nexus-ai/pull/10437) `tryAcquireHealthyHeadroom` ထည့်သွင်းထားသောကြောင့် အမှိုက်ပုံသည် `NEXUSAI_CHAT_ADMISSION_HEAP_SHED_RATIO` အောက်တွင်ရှိနေသောအခါ ဒုတိယဖွဲ့စည်းပုံအရ လေးလံသောတောင်းဆိုမှုကို လက်ခံပါသည်။ BYTE လမ်းကြောင်းသည် `admitChatRequest` (bodies ≥ `NEXUSAI_CHAT_LARGE_BODY_BYTES`၊ default 256 KiB, `POST /v1/responses` အပါအဝင်) ကိုအသုံးပြုသည်** အတူတူပါပဲ။** လွတ်မြောက်
 
 ဒါက ပံ့ပိုးပေးတယ်။** လုပ်ငန်းစဉ်တစ်ခု** တစ်ပြိုင်တည်း SSE `/v1/responses` နှစ်ခုထက်ပိုသော စာရွက် − မူလ + ကျန်းမာသော- headroom ကို အမှိုက်ပုံနှင့် လုပ်ငန်းစဉ်တစ်ခုလုံး ပျံသန်းမှု-ဘိုက်ဘတ်ဂျက် (`NEXUSAI_CHAT_MAX_INFLIGHT_BYTES` / #10110) ခွင့်ပြုသလောက်သာ မြှင့်တင်ပါ။ ရှည်လျားသော SSE ဖောက်သည်များ (၄၀-၅၀) သည် ခက်ခဲသော “အမြင့်ဆုံး 2” ထုတ်ကုန်ကန့်သတ်ချက်မဟုတ်ဘဲ မန်မိုရီဘတ်ဂျက်မေးခွန်းဖြစ်သည်။ ဖိအားပေးထားသော အမှိုက်ပုံသည် ပြန်စမ်းနိုင်သော `503` ပါနေသေးသောကြောင့် #7849 ပြန်မလာပါ။
 

@@ -71,7 +71,7 @@ Claude Code უნდა უპასუხოს აღდგენილი �
 
 > ჯერ [დააბრუნეთ კლიენტის კონფიგურაცია](#revert-client-configuration), სანამ NexusAI ჯერ კიდევ მუშაობს.
 
-გლობალურ npm ინსტალაციას აქვს `nexusai uninstall` ბრძანება (v3.8.56 +). ის წაშლის `nexusai` PM2 პროცესს, თუ არსებობს, და შლის გლობალურ npm პაკეტს. წყაროს შეკვეთიდან იგივე დეინსტალერი მუშაობს როგორც `npm run uninstall` და `npm run uninstall:full`. `npm run uninstall` გამოტოვებს გლობალურ პაკეტს, ამიტომ ამოიღეთ ერთი `npm uninstall -g nexusai`.
+გლობალურ npm ინსტალაციას აქვს `nexusai uninstall` ბრძანება (v1.0.0 +). ის წაშლის `nexusai` PM2 პროცესს, თუ არსებობს, და შლის გლობალურ npm პაკეტს. წყაროს შეკვეთიდან იგივე დეინსტალერი მუშაობს როგორც `npm run uninstall` და `npm run uninstall:full`. `npm run uninstall` გამოტოვებს გლობალურ პაკეტს, ამიტომ ამოიღეთ ერთი `npm uninstall -g nexusai`.
 
 ### შეინახეთ თქვენი მონაცემები
 
@@ -139,9 +139,9 @@ docker rm nexusai
 docker volume rm nexusai-data
 
 # (Optional) Remove the image
-docker rmi cheaperinference/nexusai:latest
+docker rmi kumarsumit68439-code/nexusai:latest
 # Older installs pulled the legacy name:
-docker rmi diegosouzapw/nexusai:latest
+docker rmi kumarsumit68439-code/nexusai:latest
 ```
 
 ### Docker შედგენა

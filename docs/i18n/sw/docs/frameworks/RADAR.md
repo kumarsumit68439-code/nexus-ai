@@ -289,7 +289,7 @@ Matangazo yanahitaji `live` katika kichwa na kurejesha `wrong_tier` kwa thamani 
 
 `GET /health` ya mipasho inaripoti `starGate` na `mode` (`off` au `enforce`) na `enforceAfter` (muhuri wa muda au `null`). Mabadiliko ya ufikiaji tu wakati seva ya mlisho inapoweka `mode` hadi `enforce` na muhuri wa muda wa `enforceAfter` umefikiwa. Kwa `enforceAfter` kuweka `null`, utekelezaji huanza mara moja.
 
-Mara tu utekelezaji unapoanza, masasisho ya katalogi ya moja kwa moja, ofa, ofa na Intel zinahitaji nyota kwenye [hazina ya NexusAI GitHub](https://github.com/cheaper-inference/NexusAI). Kurasa za umma, jumla ya katalogi na mbinu, marejeleo, na afya ya lishe zimefunguliwa bila nyota. Katalogi ya toleo pia inabaki inapatikana. Uelekezaji, `/v1/models`, na `auto` hutumia katalogi ya toleo.
+Mara tu utekelezaji unapoanza, masasisho ya katalogi ya moja kwa moja, ofa, ofa na Intel zinahitaji nyota kwenye [hazina ya NexusAI GitHub](https://github.com/kumarsumit68439-code/nexus-ai). Kurasa za umma, jumla ya katalogi na mbinu, marejeleo, na afya ya lishe zimefunguliwa bila nyota. Katalogi ya toleo pia inabaki inapatikana. Uelekezaji, `/v1/models`, na `auto` hutumia katalogi ya toleo.
 
 ### Idhinisha na uthibitishe
 
@@ -437,7 +437,7 @@ Viingilio vyote vya Rada vinahitaji uthibitishaji kupitia `isAuthenticated()` (`
 
 ### Jinsi ya kutuma kiongozi wa kukuza
 
-Tumia [fomu ya uongozi ya ofa ya Rada kwenye GitHub](https://github.com/cheaper-inference/NexusAI/issues/new?template=promotion_lead.yml) ili kutuambia kuhusu ofa ya mtoa huduma. Weka jina la mtoa huduma, kiungo cha ofa kwenye tovuti yake mwenyewe, na kile ambacho ofa inajumuisha. Ikiwa mtoa huduma hana ukurasa wa ofa, unganisha kwa ukurasa wake wa nyumbani na ueleze ni wapi uliona ofa katika maelezo.
+Tumia [fomu ya uongozi ya ofa ya Rada kwenye GitHub](https://github.com/kumarsumit68439-code/nexus-ai/issues/new?template=promotion_lead.yml) ili kutuambia kuhusu ofa ya mtoa huduma. Weka jina la mtoa huduma, kiungo cha ofa kwenye tovuti yake mwenyewe, na kile ambacho ofa inajumuisha. Ikiwa mtoa huduma hana ukurasa wa ofa, unganisha kwa ukurasa wake wa nyumbani na ueleze ni wapi uliona ofa katika maelezo.
 
 Ongeza tarehe ya mwisho kama unaijua, mahali ulipoona ofa, na kiungo cha chanzo tofauti kama unacho. Kamilisha uthibitisho wote wawili. Kisanduku cha kuteua cha zawadi ni cha hiari. Sehemu za kiungo cha rufaa na masharti ya mpango wa rufaa ni za hiari na za umma.
 

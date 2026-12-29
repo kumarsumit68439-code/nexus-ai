@@ -17,7 +17,7 @@
 - ΕΝΑ** κανονική ID** (`omni-auth`, `cli-serve`, κ.λπ.)
 - ΕΝΑ**SKILL.md** αρχείο σε `skills/{id}/SKILL.md` με YAML frontmatter (`name`, `description`) + rich markdown body
 - **τελικά σημεία REST** ( δεξιότητες API ) ή** υποεντολές CLI** (CLI skills) που προέρχονται από το μητρώο OpenAPI spec και CLI
-- ΕΝΑ**GitHub raw URL** για ζωντανή ανάκτηση: `https://raw.githubusercontent.com/cheaper-inference/NexusAI/refs/heads/main/skills/{id}/SKILL.md`
+- ΕΝΑ**GitHub raw URL** για ζωντανή ανάκτηση: `https://raw.githubusercontent.com/kumarsumit68439-code/nexus-ai/refs/heads/main/skills/{id}/SKILL.md`
 
 ---
 
@@ -243,7 +243,7 @@ table = resp.json()["result"]["artifacts"][0]["content"]
 ### 4. Άμεση λήψη GitHub raw (δεν απαιτείται διακομιστής)
 
 ```bash
-BASE="https://raw.githubusercontent.com/cheaper-inference/NexusAI/refs/heads/main/skills"
+BASE="https://raw.githubusercontent.com/kumarsumit68439-code/nexus-ai/refs/heads/main/skills"
 curl "${BASE}/omni-providers/SKILL.md"
 ```
 

@@ -478,7 +478,7 @@ codex debug models --bundled       # બંડલ કરેલી મોડે�
 | સત્ર એકાઉન્ટ્સ સ્વિચ કરવાનું ચાલુ રાખે છે / વળાંક વચ્ચે પ્રોમ્પ્ટ-કેશ સાતત્ય ખોવાઈ જાય છે | સત્ર એફિનિટી TTL એ `0` છે (અક્ષમ)                                              | `sessionAffinityTtlMs`   |
 | ક્લાયંટ-ફેસિંગ પ્રોમ્પ્ટ વિના કનેક્શન મધ્ય-તર્ક સાથે મૃત્યુ પામે છે                       | સ્ટ્રીમ નિષ્ક્રિય વોચડોગને 10 મિનિટ પછી અપસ્ટ્રીમ ભાગ વિના કાઢી નાખવામાં આવ્યો | `STREAM_IDLE_TIMEOUT_MS` |
 
-સંબંધિત ચર્ચાઓ: [#7126](https://github.com/cheaper-inference/NexusAI/discussions/7126) (લાંબા કાર્ય ડ્રોપ્સ), [#5718](https://github.com/cheaper-inference/NexusAI/discussions/5718) (શા માટે એફિનિટી ડિફોલ્ટ બંધ છે). ટ્રેકિંગ: [#7287](https://github.com/cheaper-inference/NexusAI/issues/7287).
+સંબંધિત ચર્ચાઓ: [#7126](https://github.com/kumarsumit68439-code/nexus-ai/discussions/7126) (લાંબા કાર્ય ડ્રોપ્સ), [#5718](https://github.com/kumarsumit68439-code/nexus-ai/discussions/5718) (શા માટે એફિનિટી ડિફોલ્ટ બંધ છે). ટ્રેકિંગ: [#7287](https://github.com/kumarsumit68439-code/nexus-ai/issues/7287).
 
 ### 1. સત્ર એફિનિટી — એક વાતચીતને એક એકાઉન્ટ પર પિન કરો
 

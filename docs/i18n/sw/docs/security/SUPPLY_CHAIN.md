@@ -33,7 +33,7 @@ docker buildx imagetools inspect ghcr.io/cheaper-inference/nexusai:<version> --f
 docker buildx imagetools inspect ghcr.io/cheaper-inference/nexusai:<version> --format '{{ json .Provenance }}'
 ```
 
-Amri sawa hufanya kazi na viambishi tagi `-web`, `-bun`, na `-web-bun` na picha `diegosouzapw/nexusai` kwenye Docker Hub.
+Amri sawa hufanya kazi na viambishi tagi `-web`, `-bun`, na `-web-bun` na picha `kumarsumit68439-code/nexusai` kwenye Docker Hub.
 
 ## ⚠️ Tofauti ya CVE (ikizuia milango ya osv/Trivy)
 

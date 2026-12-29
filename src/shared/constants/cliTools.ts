@@ -1185,7 +1185,7 @@ wire_api = "chat"`,
     ],
   },
 
-  /** ★ 5dive agent fleets (cheaper-inference/NexusAI#11578) — 2026-08-28 */
+  /** ★ 5dive agent fleets (kumarsumit68439-code/nexus-ai#11578) — 2026-08-28 */
   "5dive": {
     id: "5dive",
     name: "5dive",
@@ -1224,7 +1224,7 @@ wire_api = "chat"`,
     ],
   },
 
-  /** ★ WhyCodes CLI agent (diegosouzapw/NexusAI#14096) — 2026-09-18 */
+  /** ★ WhyCodes CLI agent (kumarsumit68439-code/NexusAI#14096) — 2026-09-18 */
   whycodes: {
     id: "whycodes",
     name: "WhyCodes",

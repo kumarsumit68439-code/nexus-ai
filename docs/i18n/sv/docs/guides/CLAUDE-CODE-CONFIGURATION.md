@@ -71,7 +71,7 @@ Arbetskatalogen skiljer sig mellan maskiner, så samma arkiv kan dyka upp under 
 | Rubrik                     | Värde                                                                      |
 | -------------------------- | -------------------------------------------------------------------------- |
 | `x-nexusai-project`      | Projektnamn, t.ex. `nexusai`                                             |
-| `x-nexusai-project-repo` | Normaliserad fjärrkontroll, t.ex. `github.com/cheaper-inference/NexusAI` |
+| `x-nexusai-project-repo` | Normaliserad fjärrkontroll, t.ex. `github.com/kumarsumit68439-code/nexus-ai` |
 
 Båda läses endast för tillskrivning; de vidarebefordras aldrig till uppströmsleverantören.
 

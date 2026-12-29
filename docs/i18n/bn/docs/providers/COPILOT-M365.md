@@ -168,8 +168,8 @@ Microsoft 365 প্রদানকারীর মধ্যে** সংযো�
 
 ## তথ্যসূত্র
 
-- ইস্যু: [#12779](https://github.com/cheaper-inference/NexusAI/issues/12779)
-- আলোচনা: [#12756](https://github.com/cheaper-inference/NexusAI/discussions/12756)
+- ইস্যু: [#12779](https://github.com/kumarsumit68439-code/nexus-ai/issues/12779)
+- আলোচনা: [#12756](https://github.com/kumarsumit68439-code/nexus-ai/discussions/12756)
 - উত্স: `src/shared/constants/providers/web-cookie.ts` (প্রদানকারীর সংজ্ঞা)
 - HAR আমদানি: `src/shared/utils/m365HarImport.ts`
 - শংসাপত্র ক্ষেত্র: `src/shared/providers/webSessionCredentials.ts`

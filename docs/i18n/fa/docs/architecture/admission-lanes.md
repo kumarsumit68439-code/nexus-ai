@@ -126,7 +126,7 @@ fan-out میکنند. از #9654 Wave 2، **هر هدف fan-out پیش از ار
 
 ## 4. `/v1/responses` طولانی یک فرآیند (سر سالم)
 
-[#10437](https://github.com/cheaper-inference/NexusAI/pull/10437) `tryAcquireHealthyHeadroom` را اضافه کرد بنابراین درخواست دوم از نظر ساختاری زمانی پذیرفته می شود که پشته زیر `NEXUSAI_CHAT_ADMISSION_HEAP_SHED_RATIO` باشد. مسیر BYTE که توسط `admitChatRequest` استفاده میشود (بدههای ≥ `NEXUSAI_CHAT_LARGE_BODY_BYTES`، پیشفرض 256 KiB، از جمله `POST /v1/responses`) از** همان** فرار
+[#10437](https://github.com/kumarsumit68439-code/nexus-ai/pull/10437) `tryAcquireHealthyHeadroom` را اضافه کرد بنابراین درخواست دوم از نظر ساختاری زمانی پذیرفته می شود که پشته زیر `NEXUSAI_CHAT_ADMISSION_HEAP_SHED_RATIO` باشد. مسیر BYTE که توسط `admitChatRequest` استفاده میشود (بدههای ≥ `NEXUSAI_CHAT_LARGE_BODY_BYTES`، پیشفرض 256 KiB، از جمله `POST /v1/responses`) از** همان** فرار
 
 این مورد پشتیبانی است** تک فرآیندی** دستور العمل برای بیش از دو SSE `/v1/responses` طولانی همزمان: فضای سر سالم + اولیه را فقط تا جایی که پشته و بودجه بایتی در طول پرواز (`NEXUSAI_CHAT_MAX_INFLIGHT_BYTES` / #10110) اجازه می دهد، افزایش دهید. دهها مشتری طولانی SSE (40 تا 50) این سؤال مربوط به بودجه حافظه است، نه محدودیت محصول "حداکثر 2" سخت. یک پشته تحت فشار همچنان با `503` قابل آزمایش مجدد می ریزد بنابراین #7849 برنمی گردد.
 

@@ -71,7 +71,7 @@ Kod Claude harus bertindak balas menggunakan konfigurasi yang dipulihkan. Jika i
 
 > [Balikkan konfigurasi klien](#revert-client-configuration) dahulu, sementara NexusAI masih berjalan.
 
-Pemasangan npm global mempunyai perintah `nexusai uninstall` (v3.8.56 +). Ia memadamkan proses `nexusai` PM2, jika ada, dan mengalih keluar pakej npm global. Daripada pembayaran sumber, penyahpasang yang sama dijalankan seperti `npm run uninstall` dan `npm run uninstall:full`. `npm run uninstall` melangkau pakej global, jadi alih keluar satu dengan `npm uninstall -g nexusai`.
+Pemasangan npm global mempunyai perintah `nexusai uninstall` (v1.0.0 +). Ia memadamkan proses `nexusai` PM2, jika ada, dan mengalih keluar pakej npm global. Daripada pembayaran sumber, penyahpasang yang sama dijalankan seperti `npm run uninstall` dan `npm run uninstall:full`. `npm run uninstall` melangkau pakej global, jadi alih keluar satu dengan `npm uninstall -g nexusai`.
 
 ### Simpan Data Anda
 
@@ -139,9 +139,9 @@ docker rm nexusai
 docker volume rm nexusai-data
 
 # (Optional) Remove the image
-docker rmi cheaperinference/nexusai:latest
+docker rmi kumarsumit68439-code/nexusai:latest
 # Older installs pulled the legacy name:
-docker rmi diegosouzapw/nexusai:latest
+docker rmi kumarsumit68439-code/nexusai:latest
 ```
 
 ### Docker Karang

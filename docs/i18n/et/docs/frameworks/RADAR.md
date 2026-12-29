@@ -283,7 +283,7 @@ Pakkumiste puhul on päises nõutav `live` ja mis tahes muu väärtuse puhul tag
 
 Voo `GET /health` teatab `starGate` koos `mode` (`off` või `enforce`) ja `enforceAfter` (ajatempel või `null`). Juurdepääs muutub ainult siis, kui kanaliserver määrab `mode` väärtuseks `enforce` ja mis tahes `enforceAfter` ajatempel on saavutatud. Kui `enforceAfter` on seatud väärtusele `null`, algab jõustamine kohe.
 
-Kui jõustamine algab, nõuavad reaalajas kataloogi värskendused, tutvustused, pakkumised ja Intel [NexusAI GitHub hoidlas](https://github.com/cheaper-inference/NexusAI) tärni. Avalikud lehed, kataloogi kokkuvõtted ja metoodika, viited ja sööda tervis on avatud ilma tärnita. Väljaannete kataloog jääb samuti kättesaadavaks. Marsruutimine, `/v1/models` ja `auto` kasutavad väljalaskekataloogi.
+Kui jõustamine algab, nõuavad reaalajas kataloogi värskendused, tutvustused, pakkumised ja Intel [NexusAI GitHub hoidlas](https://github.com/kumarsumit68439-code/nexus-ai) tärni. Avalikud lehed, kataloogi kokkuvõtted ja metoodika, viited ja sööda tervis on avatud ilma tärnita. Väljaannete kataloog jääb samuti kättesaadavaks. Marsruutimine, `/v1/models` ja `auto` kasutavad väljalaskekataloogi.
 
 ### Volitage ja kinnitage
 
@@ -428,7 +428,7 @@ Kõik Radari lõpp-punktid nõuavad autentimist `isAuthenticated()` (`src/shared
 
 ### Kuidas saata müügivihjet
 
-Kasutage [GitHub Radari müügivihje vormi,](https://github.com/cheaper-inference/NexusAI/issues/new?template=promotion_lead.yml) et teavitada meid teenusepakkuja pakkumisest. Sisestage teenusepakkuja nimi, pakkumise link selle saidil ja pakkumise sisu. Kui teenusepakkujal pakkumise lehte pole, linkige tema kodulehele ja selgitage üksikasjades, kus pakkumist nägite.
+Kasutage [GitHub Radari müügivihje vormi,](https://github.com/kumarsumit68439-code/nexus-ai/issues/new?template=promotion_lead.yml) et teavitada meid teenusepakkuja pakkumisest. Sisestage teenusepakkuja nimi, pakkumise link selle saidil ja pakkumise sisu. Kui teenusepakkujal pakkumise lehte pole, linkige tema kodulehele ja selgitage üksikasjades, kus pakkumist nägite.
 
 Lisage lõppkuupäev, kui see on teile teada, kus te pakkumist nägite, ja eraldi allika link, kui see on olemas. Täitke mõlemad kinnitused. Preemia märkeruut on valikuline. Viitamislingi ja soovitusprogrammi tingimuste väljad on nii valikulised kui ka avalikud.
 

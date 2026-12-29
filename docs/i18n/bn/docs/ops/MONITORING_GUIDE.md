@@ -215,7 +215,7 @@ livenessProbe:
 
 **করবেন না** পয়েন্ট কুবেলেট** সজীবতা** `/api/monitoring/health` এ সেই পথটি বাস্তব DB/monitoring কাজ করে এবং লোডের অধীনে মিথ্যা-ইতিবাচক হবে।
 
-সম্পর্কিত: [#10052](https://github.com/cheaper-inference/NexusAI/issues/10052) (প্রোব যখন ইভেন্ট লুপ ব্যস্ত থাকে), [#9685](https://github.com/cheaper-inference/NexusAI/issues/9685) / [#10055](https://github.com/cheaper-inference/NexusAI/pull/10055) (ক্যাটালগ প্রাইসিং হগ), [#10117](https://github.com/cheaper-inference/NexusAI/issues/10117) (কম্প্রেশন টোকেন-কাউন্ট হগ)।
+সম্পর্কিত: [#10052](https://github.com/kumarsumit68439-code/nexus-ai/issues/10052) (প্রোব যখন ইভেন্ট লুপ ব্যস্ত থাকে), [#9685](https://github.com/kumarsumit68439-code/nexus-ai/issues/9685) / [#10055](https://github.com/kumarsumit68439-code/nexus-ai/pull/10055) (ক্যাটালগ প্রাইসিং হগ), [#10117](https://github.com/kumarsumit68439-code/nexus-ai/issues/10117) (কম্প্রেশন টোকেন-কাউন্ট হগ)।
 
 ### সিস্টেমড ওয়াচডগ (হিমায়িত ইভেন্ট লুপ)
 

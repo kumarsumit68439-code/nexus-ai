@@ -1,12 +1,12 @@
 {
   "name": "nexusai-desktop",
-  "version": "3.8.57",
+  "version": "1.0.0",
   "description": "NexusAI Desktop Application",
   "main": "main.js",
   "author": {
-    "name": "Diego Souza",
+    "name": "Sumit Jilowa",
     "email": "support@nexusai.online",
-    "url": "https://github.com/diegosouzapw"
+    "url": "https://github.com/kumarsumit68439-code"
   },
   "license": "MIT",
   "homepage": "https://nexusai.online",
@@ -48,7 +48,7 @@
   "build": {
     "appId": "online.nexusai.desktop",
     "productName": "NexusAI",
-    "copyright": "Copyright © 2026 OmniRoute",
+    "copyright": "Copyright © 2026 NexusAI",
     "buildDependenciesFromSource": false,
     "npmRebuild": false,
     "afterPack": "../scripts/build/afterpack-copy-node-modules.mjs",

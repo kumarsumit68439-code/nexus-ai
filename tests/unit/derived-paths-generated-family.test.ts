@@ -136,7 +136,7 @@ test("a provider PR that regenerates the reference fails; the generator-only PR 
 
   const refresh = evaluateDerivedPaths({
     files: ["src/app/page.tsx", "docs/reference/PROVIDER_REFERENCE.md"],
-    branch: "release/v3.8.55",
+    branch: "release/v1.0.0",
     families,
   });
   assert.deepEqual(refresh.violations, []);
@@ -154,7 +154,7 @@ test("a feature PR that adds an e2e spec does not have to touch e2e-timings.json
   );
   const banking = evaluateDerivedPaths({
     files: ["config/quality/e2e-timings.json"],
-    branch: "chore/bank-ratchet-v3.8.55",
+    branch: "chore/bank-ratchet-v1.0.0",
     families,
   });
   assert.deepEqual(banking.violations, []);

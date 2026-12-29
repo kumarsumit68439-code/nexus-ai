@@ -94,7 +94,7 @@ oleh sistem 1 tanpa syarat dan oleh sistem 2 setelah pilihan penyertaan didayaka
 
 ## 4. `/v1/responses` panjang satu proses (ruang kepala sihat)
 
-[#10437](https://github.com/cheaper-inference/NexusAI/pull/10437) menambah `tryAcquireHealthyHeadroom` supaya permintaan berat berstruktur kedua diterima apabila timbunan berada di bawah `NEXUSAI_CHAT_ADMISSION_HEAP_SHED_RATIO`. Laluan BYTE yang digunakan oleh `admitChatRequest` (badan ≥ `NEXUSAI_CHAT_LARGE_BODY_BYTES`, lalai 256 KiB, termasuk `POST /v1/responses`) menggunakan** sama** melarikan diri.
+[#10437](https://github.com/kumarsumit68439-code/nexus-ai/pull/10437) menambah `tryAcquireHealthyHeadroom` supaya permintaan berat berstruktur kedua diterima apabila timbunan berada di bawah `NEXUSAI_CHAT_ADMISSION_HEAP_SHED_RATIO`. Laluan BYTE yang digunakan oleh `admitChatRequest` (badan ≥ `NEXUSAI_CHAT_LARGE_BODY_BYTES`, lalai 256 KiB, termasuk `POST /v1/responses`) menggunakan** sama** melarikan diri.
 
 Ini adalah yang disokong** satu proses** resipi untuk lebih daripada dua SSE `/v1/responses` panjang serentak : tingkatkan ruang kepala sihat + utama hanya setakat timbunan dan belanjawan bait dalam penerbangan (`NEXUSAI_CHAT_MAX_INFLIGHT_BYTES` / #10110) keseluruhan proses membenarkan. Berpuluh-puluh pelanggan SSE yang panjang (40–50) ialah soalan belanjawan memori, bukan had produk "maks 2" yang keras. Timbunan bertekanan masih mengalir dengan `503` yang boleh dicuba semula supaya #7849 tidak kembali.
 

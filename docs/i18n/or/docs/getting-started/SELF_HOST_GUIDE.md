@@ -10,7 +10,7 @@
 
 ```bash
 mkdir nexusai && cd nexusai
-BASE=https://raw.githubusercontent.com/cheaper-inference/NexusAI/v3.8.56
+BASE=https://raw.githubusercontent.com/kumarsumit68439-code/nexus-ai/v1.0.0
 curl -fsSLO "$BASE/docker-compose.selfhost.yml"
 curl -fsSLO "$BASE/.env.selfhost.example"
 cp .env.selfhost.example .env      # then edit the 2 lines marked "EDIT ME"
@@ -51,7 +51,7 @@ NexusAI ପ୍ରୋଫାଇଲ୍ ସହିତ ଏକ ଅତ୍ୟାଧୁନ
 
 ```bash
 mkdir nexusai && cd nexusai
-BASE=https://raw.githubusercontent.com/cheaper-inference/NexusAI/v3.8.56
+BASE=https://raw.githubusercontent.com/kumarsumit68439-code/nexus-ai/v1.0.0
 curl -fsSLO "$BASE/docker-compose.selfhost.yml"
 curl -fsSLO "$BASE/.env.selfhost.example"
 cp .env.selfhost.example .env
@@ -84,7 +84,7 @@ docker logs nexusai | grep BOOTSTRAP
 docker compose -f docker-compose.selfhost.yml up -d
 ```
 
-`cheaperinference/nexusai:latest` (ମଲ୍ଟି-ଆର୍କ୍ AMD64 + ARM64, ~ 530 MB ସଙ୍କୋଚିତ) ଏବଂ `redis:8.8.5-alpine` ଟାଣିଥାଏ, ଉଭୟ ଆରମ୍ଭ କରେ, ଏବଂ ଆପ୍ ବୁଟ୍ ହେବା ପୂର୍ବରୁ Redis ସୁସ୍ଥ ରହିବାକୁ ଅପେକ୍ଷା କରେ।
+`kumarsumit68439-code/nexusai:latest` (ମଲ୍ଟି-ଆର୍କ୍ AMD64 + ARM64, ~ 530 MB ସଙ୍କୋଚିତ) ଏବଂ `redis:8.8.5-alpine` ଟାଣିଥାଏ, ଉଭୟ ଆରମ୍ଭ କରେ, ଏବଂ ଆପ୍ ବୁଟ୍ ହେବା ପୂର୍ବରୁ Redis ସୁସ୍ଥ ରହିବାକୁ ଅପେକ୍ଷା କରେ।
 
 ### ପଦାଙ୍କ 3 — ଯାଞ୍ଚ କରନ୍ତୁ (30 s)
 
@@ -134,7 +134,7 @@ http://127.0.0.1:20128/v1
 
 ## ପାତ୍ରକୁ ଆକାର କରିବା।
 
-ପ୍ରତିଛବି pq `NEXUSAI_MEMORY_MB=1024`। ଡ୍ୟାସବୋର୍ଡ ଏବଂ ହାଲୁକା ଚାଟ୍ ପାଇଁ ତାହା ଯଥେଷ୍ଟ।** କୋଡିଂ ଏଜେଣ୍ଟ।**`POST /v1/responses` Claude CodexGrok~GiB [#7849](https://github.com/cheaper-inference/NexusAI/issues/7849)
+ପ୍ରତିଛବି pq `NEXUSAI_MEMORY_MB=1024`। ଡ୍ୟାସବୋର୍ଡ ଏବଂ ହାଲୁକା ଚାଟ୍ ପାଇଁ ତାହା ଯଥେଷ୍ଟ।** କୋଡିଂ ଏଜେଣ୍ଟ।**`POST /v1/responses` Claude CodexGrok~GiB [#7849](https://github.com/kumarsumit68439-code/nexus-ai/issues/7849)
 
 `.env.selfhost.example` ଡିଫଲ୍ଟ `NEXUSAI_MEMORY_MB=2048` — କୁ ଏକ ଚାଳକ କୋଡିଂ ଏଜେଣ୍ଟ ଚଳାଉଥିବା ଏକ ସୁରକ୍ଷିତ ଚଟାଣ। ଯଦି ଆପଣ ସମାନ୍ତରାଳ (ଫ୍ୟୁଜନ୍ କମ୍ବୋ) ରେ ଅନେକ ମଡେଲ୍ ଫ୍ୟାନ୍ କରନ୍ତି କିମ୍ବା `FATAL ERROR: Reached heap limit` ହିଟ୍ କରନ୍ତି ତେବେ ଏହାକୁ ବ ise ାନ୍ତୁ:
 
@@ -160,7 +160,7 @@ nexusai
 ଉତ୍ସରୁ (ବିକାଶ କେବଳ — ଏକ ନିୟୋଜନ ପଥ ନୁହେଁ):
 
 ```bash
-git clone https://github.com/cheaper-inference/NexusAI.git
+git clone https://github.com/kumarsumit68439-code/nexus-ai.git
 cd NexusAI
 npm install
 npm run build && npm start

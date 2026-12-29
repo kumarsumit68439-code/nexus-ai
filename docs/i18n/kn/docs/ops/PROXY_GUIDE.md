@@ -275,7 +275,7 @@ Legacy key_value store → proxy_registry + proxy_assignments
 
 ## 1ಪ್ರಾಕ್ಸಿ ಉಚಿತ ಪ್ರಾಕ್ಸಿ ಮಾರುಕಟ್ಟೆ
 
-> 🆕** [@oyi77](https://github.com/oyi77) ಅವರಿಂದ ಕೊಡುಗೆ ನೀಡಲಾಗಿದೆ** — PR [#1847](https://github.com/cheaper-inference/NexusAI/pull/1847) (ಸಂಚಿಕೆ [#1788](https://github.com/cheaper-inference/NexusAI/issues/1788) )
+> 🆕** [@oyi77](https://github.com/oyi77) ಅವರಿಂದ ಕೊಡುಗೆ ನೀಡಲಾಗಿದೆ** — PR [#1847](https://github.com/kumarsumit68439-code/nexus-ai/pull/1847) (ಸಂಚಿಕೆ [#1788](https://github.com/kumarsumit68439-code/nexus-ai/issues/1788) )
 
 NexusAI ಜೊತೆ ಸಂಯೋಜನೆಗೊಳ್ಳುತ್ತದೆ** [1ಪ್ರಾಕ್ಸಿ](https://1proxy-api.aitradepulse.com)** ಪ್ರವೇಶವನ್ನು ಒದಗಿಸಲು ಸಮುದಾಯ ವೇದಿಕೆ** ನೂರಾರು ಉಚಿತ, ಮೌಲ್ಯೀಕರಿಸಿದ ಪ್ರಾಕ್ಸಿಗಳು** ಪ್ರಪಂಚದಾದ್ಯಂತ. ತಮ್ಮದೇ ಆದ ಪ್ರಾಕ್ಸಿ ಮೂಲಸೌಕರ್ಯವನ್ನು ಹೊಂದಿರದ ಬಳಕೆದಾರರಿಗೆ ಇದು ಪರಿಪೂರ್ಣವಾಗಿದೆ.
 

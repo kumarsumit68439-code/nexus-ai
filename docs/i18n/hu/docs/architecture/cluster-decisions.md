@@ -4,7 +4,7 @@
 
 ---
 
-**Állapot:** javaslat (a @diegosouzapw értékelésére vár)** Dátum:** 2026-06-20** Hivatkozások:** [#3932](https://github.com/cheaper-inference/NexusAI/issues/3932), PR #4381
+**Állapot:** javaslat (a @kumarsumit68439-code értékelésére vár)** Dátum:** 2026-06-20** Hivatkozások:** [#3932](https://github.com/kumarsumit68439-code/nexus-ai/issues/3932), PR #4381
 
 ## Röviden
 

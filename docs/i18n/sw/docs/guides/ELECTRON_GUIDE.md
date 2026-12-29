@@ -39,7 +39,7 @@ Imethibitishwa kutoka kwa `electron/package.json`:
 | `electron-builder`        | `^26.18.0`                                                  |
 | `electron-updater`        | `^6.8.11`                                                   |
 | `better-sqlite3`          | mzizi `^13.0.3` (Node-API inajenga upya — hakuna Electron ) |
-| Toleo la programu         | `3.8.56`                                                    |
+| Toleo la programu         | `1.0.0`                                                    |
 | Kitambulisho cha programu | `online.nexusai.desktop`                                  |
 | Jina la bidhaa            | `NexusAI`                                                 |
 
@@ -208,7 +208,7 @@ Weka kupitia `session.defaultSession.webRequest.onHeadersReceived`. Maagizo mash
 
 ## Sasisha kiotomatiki
 
-Hutumia `electron-updater` na mtoaji GitHub (`cheaper-inference/NexusAI`).
+Hutumia `electron-updater` na mtoaji GitHub (`kumarsumit68439-code/nexus-ai`).
 
 - `autoDownload = false`, `autoInstallOnAppQuit = true`
 - Matukio yanayotumwa kwa mtoaji kupitia `update-status` IPC: `checking`, `available`, `not-available`, `downloading` (na `percent`), `downloaded`, `error`
@@ -327,7 +327,7 @@ Vitu vya sanaa hutua `electron/dist-electron/`:
 - `NexusAI-X.Y.Z-mac.dmg`, `NexusAI-X.Y.Z-arm64-mac.dmg` (macOS)
 - `NexusAI-X.Y.Z.AppImage`, `nexusai-desktop_X.Y.Z_amd64.deb` (Linux)
 
-Matoleo huchapishwa kwa Matoleo ya GitHub (`cheaper-inference/NexusAI`), ambapo pia `electron-updater` hukagua matoleo mapya.
+Matoleo huchapishwa kwa Matoleo ya GitHub (`kumarsumit68439-code/nexus-ai`), ambapo pia `electron-updater` hukagua matoleo mapya.
 
 ## Kutatua matatizo
 

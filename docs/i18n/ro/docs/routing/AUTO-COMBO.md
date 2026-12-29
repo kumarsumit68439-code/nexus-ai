@@ -140,7 +140,7 @@ Preferințele configurate folosesc calea automată conștientă de cont: comenzi
 
 ## Nume combinate care se potrivesc cu un ID de model real
 
-Un combo al cărui `name` este identic cu un id de model simplu (de exemplu, un combo numit `gpt-5.5`) este un** model intenționat, susținut** , nu o eroare: este mecanismul de rezervă pentru furnizorul de id-uri de model documentat în [#6940](https://github.com/cheaper-inference/NexusAI/issues/6940). Deoarece rezoluția combo este verificată înainte de rezoluția bare-model-id (`getComboForModel()` în `src/sse/services/model.ts`), o solicitare pentru bare id `gpt-5.5` este direcționată prin țintele combo-ului (de ex. `acme-responses/gpt-5.5`, `backup-responses/gpt-5.5`) în loc să fie direct către un singur furnizor — acest lucru reutilizează combo-before-rewrite precedența este construită pentru regresia `tests/unit/responses-combo-resolution-3227.test.ts` [-#3227 și #3233](https://github.com/cheaper-inference/NexusAI/issues/3227) `tests/unit/combo-name-codex-responses-rewrite.test.ts`.
+Un combo al cărui `name` este identic cu un id de model simplu (de exemplu, un combo numit `gpt-5.5`) este un** model intenționat, susținut** , nu o eroare: este mecanismul de rezervă pentru furnizorul de id-uri de model documentat în [#6940](https://github.com/kumarsumit68439-code/nexus-ai/issues/6940). Deoarece rezoluția combo este verificată înainte de rezoluția bare-model-id (`getComboForModel()` în `src/sse/services/model.ts`), o solicitare pentru bare id `gpt-5.5` este direcționată prin țintele combo-ului (de ex. `acme-responses/gpt-5.5`, `backup-responses/gpt-5.5`) în loc să fie direct către un singur furnizor — acest lucru reutilizează combo-before-rewrite precedența este construită pentru regresia `tests/unit/responses-combo-resolution-3227.test.ts` [-#3227 și #3233](https://github.com/kumarsumit68439-code/nexus-ai/issues/3227) `tests/unit/combo-name-codex-responses-rewrite.test.ts`.
 
 Crearea sau redenumirea unui combo cu un nume care umbrește un ID de model real este** niciodată respinsă** — făcând acest lucru ar întrerupe acest flux de lucru documentat. În schimb (#8530), `POST /api/combos` și `PUT /api/combos/[id]` atașează un câmp `warning` neblocant răspunsului atunci când numele (nou) se ciocnește cu un id de model real:
 
@@ -170,7 +170,7 @@ Două capcane comune:
 - **`auto` nu vă folosește combo-urile.** `auto`/`auto/*` își construiește propriul pool de candidați zero-config și consultă numai combo-urile persistente dacă un combo este numit literal `auto` (nu este recomandat). Pentru a trece printr-un combo, trimiteți numele exact — nu `auto`.
 - **`openrouter/auto` este un produs OpenRouter cu adevărat plătit** ("Auto Best Available"), nu un alias NexusAI. Este intrarea unică de model static a registrului OpenRouter (`open-sse/config/providers/registry/openrouter/index.ts`) și este facturată separat. Utilizați Setări → Routing → Ascunde modele plătite pentru a le exclude din pool-urile `auto`.
 
-Consultați [#7992](https://github.com/cheaper-inference/NexusAI/issues/7992) și [#7111](https://github.com/cheaper-inference/NexusAI/issues/7111) pentru confuzia originală din acest document.
+Consultați [#7992](https://github.com/kumarsumit68439-code/nexus-ai/issues/7992) și [#7111](https://github.com/kumarsumit68439-code/nexus-ai/issues/7111) pentru confuzia originală din acest document.
 
 <a id="how-it-works-persisted-auto-combos"></a>
 

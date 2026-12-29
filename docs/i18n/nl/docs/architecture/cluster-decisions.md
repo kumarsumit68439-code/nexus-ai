@@ -4,7 +4,7 @@
 
 ---
 
-**Status:** voorstel (in afwachting van beoordeling door @diegosouzapw)** Datum:** 20-06-2026** Referenties:** [#3932](https://github.com/cheaper-inference/NexusAI/issues/3932), PR #4381
+**Status:** voorstel (in afwachting van beoordeling door @kumarsumit68439-code)** Datum:** 20-06-2026** Referenties:** [#3932](https://github.com/kumarsumit68439-code/nexus-ai/issues/3932), PR #4381
 
 ## Kort samengevat
 

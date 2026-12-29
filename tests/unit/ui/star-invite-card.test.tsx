@@ -23,7 +23,7 @@ it("links directly to the repository and remembers dismissal", async () => {
   const view = renderInvite();
   const name = "Unlock with GitHub";
   const link = screen.getByRole("link", { name });
-  expect(link.getAttribute("href")).toBe("https://github.com/cheaper-inference/NexusAI");
+  expect(link.getAttribute("href")).toBe("https://github.com/kumarsumit68439-code/nexus-ai");
   expect(link.getAttribute("target")).toBe("_blank");
   expect(link.getAttribute("rel")?.split(/\s+/)).toEqual(
     expect.arrayContaining(["noopener", "noreferrer"])
@@ -49,7 +49,7 @@ it("offers a separate link to report changes to a free tier", () => {
   renderInvite();
   const link = screen.getByRole("link", { name: "Found a free tier that changed? Tell us" });
   expect(link.getAttribute("href")).toBe(
-    "https://github.com/cheaper-inference/NexusAI/issues/new?template=free_tier_change.yml"
+    "https://github.com/kumarsumit68439-code/nexus-ai/issues/new?template=free_tier_change.yml"
   );
   expect(link.getAttribute("target")).toBe("_blank");
   expect(link.getAttribute("rel")?.split(/\s+/)).toEqual(

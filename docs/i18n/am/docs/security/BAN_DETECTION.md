@@ -36,7 +36,7 @@ this service has been disabled in this account                  (Antigravity)
 
 Google Cloud Code / Antigravity እንደ `403 VALIDATION_REQUIRED` ይመልሱት። ነው።** አላፊ እና በጤናማ፣ ሙሉ በሙሉ በኮታ የተያዙ ሂሳቦች ላይ ይቃጠላል።** — የሚለካው በቀጥታ ስርጭት ላይ ነው (2026-09-25፣ `proxy_logs`)፡ አንድ Antigravity ግንኙነት ከእነዚህ 403ዎች ውስጥ 33ቱን በ10 ደቂቃ ውስጥ መልሷል እና `active` ቆየ።** ነጠላ** አንድ። ልዩነቱ የትኛው ሙከራ እንደተከናወነ ብቻ ነበር።
 
-ልዩነቱ አስፈላጊ የሆነው የተርሚናል ግጥሚያ `permanent: true` ስለሆነ (የ1 ዓመት ቀዝቀዝ፣ በራስ ሰር አያገግም)፣ ኦፕሬተሩ በአሳሽ ውስጥ የማረጋገጫ ጥያቄን ያጸዳል። ሐረጉን በእገዳው ዝርዝር ውስጥ ማቆየት እንዲሁ በ `classifyProviderError` ውስጥ የሚገኘውን የCloud-code 403 ቅርንጫፍ ለዚህ የቃላት አገባብ ተደራሽ እንዳይሆን አድርጎታል፣ ምክንያቱም `accountDeactivated` በመጀመሪያ — ስለሚገመገም የፕሮጀክት-መንገድ መልሶ ማግኛ ለ Gemini Code Assist በ [#868](https://github.com/cheaper-inference/NexusAI/pull/868) እና [#6452](https://github.com/cheaper-inference/NexusAI/pull/6452) በጭራሽ ሊሠራ አይችልም።
+ልዩነቱ አስፈላጊ የሆነው የተርሚናል ግጥሚያ `permanent: true` ስለሆነ (የ1 ዓመት ቀዝቀዝ፣ በራስ ሰር አያገግም)፣ ኦፕሬተሩ በአሳሽ ውስጥ የማረጋገጫ ጥያቄን ያጸዳል። ሐረጉን በእገዳው ዝርዝር ውስጥ ማቆየት እንዲሁ በ `classifyProviderError` ውስጥ የሚገኘውን የCloud-code 403 ቅርንጫፍ ለዚህ የቃላት አገባብ ተደራሽ እንዳይሆን አድርጎታል፣ ምክንያቱም `accountDeactivated` በመጀመሪያ — ስለሚገመገም የፕሮጀክት-መንገድ መልሶ ማግኛ ለ Gemini Code Assist በ [#868](https://github.com/kumarsumit68439-code/nexus-ai/pull/868) እና [#6452](https://github.com/kumarsumit68439-code/nexus-ai/pull/6452) በጭራሽ ሊሠራ አይችልም።
 
 ሶስት ጎን ለጎን,** መለያየት** የሲግናል ሠንጠረዦች የታገዱ ቁልፍ ቃል ማወቂያ አካል አይደሉም፡-
 

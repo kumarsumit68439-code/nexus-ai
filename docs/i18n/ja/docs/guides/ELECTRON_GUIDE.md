@@ -39,7 +39,7 @@ NexusAI 、上に構築されたクロスプラットフォーム デスクト�
 | `electron-builder` | `^26.18.0`                                                                   |
 | `electron-updater` | `^6.8.11`                                                                    |
 | `better-sqlite3`   | root `^13.0.3` (ノード API は—事前ビルドしますが、 Electron再構築されません) |
-| アプリのバージョン | `3.8.56`                                                                     |
+| アプリのバージョン | `1.0.0`                                                                     |
 | アプリID           | `online.nexusai.desktop`                                                   |
 | 製品名             | `NexusAI`                                                                  |
 
@@ -208,7 +208,7 @@ spawn(process.execPath, [serverScript], {
 
 ## 自動更新
 
-`electron-updater` GitHubプロバイダー (`cheaper-inference/NexusAI`) とともに使用します。
+`electron-updater` GitHubプロバイダー (`kumarsumit68439-code/nexus-ai`) とともに使用します。
 
 - `autoDownload = false`, `autoInstallOnAppQuit = true`
 - `update-status` IPC経由でレンダラーに転送されるイベント: `checking`、 `available`、 `not-available`、 `downloading` ( `percent`を使用)、 `downloaded`、 `error`
@@ -327,7 +327,7 @@ AppImage署名はオプションです。署名する場合は—設定し、 `L
 - `NexusAI-X.Y.Z-mac.dmg`, `NexusAI-X.Y.Z-arm64-mac.dmg` (macOS)
 - `NexusAI-X.Y.Z.AppImage`, `nexusai-desktop_X.Y.Z_amd64.deb` (Linux)
 
-リリースはGitHubリリース (`cheaper-inference/NexusAI`) に公開され、 `electron-updater`新しいバージョンをチェックする場所でもあります。
+リリースはGitHubリリース (`kumarsumit68439-code/nexus-ai`) に公開され、 `electron-updater`新しいバージョンをチェックする場所でもあります。
 
 ## トラブルシューティング
 

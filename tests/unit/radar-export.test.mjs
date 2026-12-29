@@ -248,14 +248,14 @@ test("radar export provenance reflects the GitHub Actions environment when prese
     GITHUB_SHA: sha,
     GITHUB_REF_NAME: "release/v9.9.9",
     GITHUB_SERVER_URL: "https://github.com",
-    GITHUB_REPOSITORY: "cheaper-inference/NexusAI",
+    GITHUB_REPOSITORY: "kumarsumit68439-code/nexus-ai",
     GITHUB_RUN_ID: "42",
   });
   const p = data.provenance;
   assert.equal(p.generatedBy, "github-actions");
   assert.equal(p.sourceCommit, sha);
   assert.equal(p.sourceRef, "release/v9.9.9");
-  assert.equal(p.runUrl, "https://github.com/cheaper-inference/NexusAI/actions/runs/42");
+  assert.equal(p.runUrl, "https://github.com/kumarsumit68439-code/nexus-ai/actions/runs/42");
 });
 
 test("radar export provenance prefers the checked-out release over the workflow trigger", () => {

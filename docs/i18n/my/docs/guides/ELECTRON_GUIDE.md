@@ -39,7 +39,7 @@ NexusAI တည်ဆောက်ထားသော cross-platform desktop app (W
 | `electron-builder` | `^26.18.0`                                                |
 | `electron-updater` | `^6.8.11`                                                 |
 | `better-sqlite3`   | root `^13.0.3` (Node-API prebuilds — no Electron rebuild) |
-| အက်ပ်ဗားရှင်း      | `3.8.56`                                                  |
+| အက်ပ်ဗားရှင်း      | `1.0.0`                                                  |
 | အက်ပ်အိုင်ဒီ       | `online.nexusai.desktop`                                |
 | ထုတ်ကုန်အမည်       | `NexusAI`                                               |
 
@@ -208,7 +208,7 @@ spawn(process.execPath, [serverScript], {
 
 ## အလိုအလျောက်မွမ်းမံခြင်း။
 
-`electron-updater` GitHub ပံ့ပိုးပေးသူ (`cheaper-inference/NexusAI`) ဖြင့် အသုံးပြုသည်။
+`electron-updater` GitHub ပံ့ပိုးပေးသူ (`kumarsumit68439-code/nexus-ai`) ဖြင့် အသုံးပြုသည်။
 
 - `autoDownload = false`, `autoInstallOnAppQuit = true`
 - `update-status` IPC မှတဆင့် သရုပ်ဖော်ရန် ထပ်ဆင့်ပို့သော အစီအစဉ်များ : `checking`, `available`, `not-available`, `downloading` (with `percent`), `downloaded`, `error`
@@ -327,7 +327,7 @@ AppImage လက်မှတ်ထိုးခြင်းသည် လက်မ�
 - `NexusAI-X.Y.Z-mac.dmg`, `NexusAI-X.Y.Z-arm64-mac.dmg` (macOS)
 - `NexusAI-X.Y.Z.AppImage`, `nexusai-desktop_X.Y.Z_amd64.deb` (Linux)
 
-ဖြန့်ချိမှုများကို GitHub Releases (`cheaper-inference/NexusAI`) တွင် ထုတ်ဝေထားပြီး `electron-updater` သည် ဗားရှင်းအသစ်များအတွက်လည်း စစ်ဆေးပါသည်။
+ဖြန့်ချိမှုများကို GitHub Releases (`kumarsumit68439-code/nexus-ai`) တွင် ထုတ်ဝေထားပြီး `electron-updater` သည် ဗားရှင်းအသစ်များအတွက်လည်း စစ်ဆေးပါသည်။
 
 ## ပြသာနာရှာဖွေရှင်းပေးခြင်း
 

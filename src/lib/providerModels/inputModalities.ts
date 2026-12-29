@@ -14,7 +14,7 @@ export function declaredInputModalities(
   );
   if (parsed.success)
     return [...new Set(parsed.data.map((v) => v.toLowerCase()).filter((v) => supported.has(v)))];
-  if (providerId !== "cheaperinference" && providerId !== "cinf") return undefined;
+  if (providerId !== "kumarsumit68439-code" && providerId !== "cinf") return undefined;
   const features = list.safeParse(record.features);
   if (!features.success) return undefined;
   const values = new Set(features.data);

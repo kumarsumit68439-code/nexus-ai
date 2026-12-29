@@ -161,7 +161,7 @@ describe("useApiKeySave.handleSaveApiKey — full-sync opt-out (#11324)", () => 
     );
   });
 
-  it("uses mode=import only for cheaperinference", async () => {
+  it("uses mode=import only for kumarsumit68439-code", async () => {
     const fetchMock = vi.fn(async (input: RequestInfo | URL, _init?: RequestInit) => {
       const url = String(input);
       if (url === "/api/providers") return response(true, { connection: { id: "conn-1" } });
@@ -172,7 +172,7 @@ describe("useApiKeySave.handleSaveApiKey — full-sync opt-out (#11324)", () => 
     });
     vi.stubGlobal("fetch", fetchMock);
 
-    const { hookResult, root, container } = renderApiKeySaveHook("cheaperinference");
+    const { hookResult, root, container } = renderApiKeySaveHook("kumarsumit68439-code");
     roots.push(root);
     containers.push(container);
 
@@ -190,7 +190,7 @@ describe("useApiKeySave.handleSaveApiKey — full-sync opt-out (#11324)", () => 
     expect(String(syncCalls[0][0])).toContain("/sync-models?mode=import");
   });
 
-  it("keeps default chat-only sync for non-cheaperinference providers", async () => {
+  it("keeps default chat-only sync for non-kumarsumit68439-code providers", async () => {
     const fetchMock = vi.fn(async (input: RequestInfo | URL, _init?: RequestInit) => {
       const url = String(input);
       if (url === "/api/providers") return response(true, { connection: { id: "conn-1" } });

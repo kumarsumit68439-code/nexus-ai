@@ -39,7 +39,7 @@ docker run -d \
   --stop-timeout 40 \
   -p 20128:20128 \
   -v nexusai-data:/app/data \
-  cheaperinference/nexusai:latest
+  kumarsumit68439-code/nexusai:latest
 ```
 
 ## ከአካባቢ ፋይል ጋር
@@ -55,7 +55,7 @@ docker run -d \
   --env-file .env \
   -p 20128:20128 \
   -v nexusai-data:/app/data \
-  cheaperinference/nexusai:latest
+  kumarsumit68439-code/nexusai:latest
 ```
 
 ## Docker Compose
@@ -322,7 +322,7 @@ docker build --target runner-base \
 
 ### የሩጫ ጊዜ RAM ለኮድ ወኪሎች
 
-የ1 GiB Docker ነባሪ የ dashboard/light-chat ወለል እንጂ የምርት መጠን አይደለም። ረጅም `POST /v1/responses` አካላት (በመቶዎች የሚቆጠሩ መልእክቶች፣ አስር መሳሪያዎች) በሚጨመቁበት ጊዜ ብዙ የማስታወሻ ግራፎችን ይይዛሉ። ሁለት ተደራራቢ ~ 3 MiB / ~ 750k-ቶከን ጥያቄዎች V8ን በኤ አቋርጠዋል።** 12 GiB** የድሮ ቦታ (`FATAL ERROR: Reached heap limit`) እና እንዲሁም 16 GiB cgroup OOM ን መታ። [#7849](https://github.com/cheaper-inference/NexusAI/issues/7849) ተመልከት.
+የ1 GiB Docker ነባሪ የ dashboard/light-chat ወለል እንጂ የምርት መጠን አይደለም። ረጅም `POST /v1/responses` አካላት (በመቶዎች የሚቆጠሩ መልእክቶች፣ አስር መሳሪያዎች) በሚጨመቁበት ጊዜ ብዙ የማስታወሻ ግራፎችን ይይዛሉ። ሁለት ተደራራቢ ~ 3 MiB / ~ 750k-ቶከን ጥያቄዎች V8ን በኤ አቋርጠዋል።** 12 GiB** የድሮ ቦታ (`FATAL ERROR: Reached heap limit`) እና እንዲሁም 16 GiB cgroup OOM ን መታ። [#7849](https://github.com/kumarsumit68439-code/nexus-ai/issues/7849) ተመልከት.
 
 መጠን** cgroup `--memory` ከቁልል በላይ** — ቤተኛ ቋጠሮዎች፣ SQLite እና መጭመቂያ መካከለኛ ከV8 ውጪ ተቀምጠዋል።
 
@@ -338,7 +338,7 @@ docker build --target runner-base \
 ```bash
 docker run -d --name nexusai --restart unless-stopped --stop-timeout 40 \
   -e NEXUSAI_MEMORY_MB=8192 --memory=10g \
-  -p 127.0.0.1:20128:20128 -v nexusai-data:/app/data cheaperinference/nexusai:latest
+  -p 127.0.0.1:20128:20128 -v nexusai-data:/app/data kumarsumit68439-code/nexusai:latest
 ```
 
 ## ወሳኝ የአካባቢ ተለዋዋጮች
@@ -384,12 +384,12 @@ docker compose --profile base up -d --build
 
 ### ቅድመ-የተሰራ ስር ምስል + የአሂድ ጊዜ ንዑስ መንገድ
 
-የታተሙ `cheaperinference/nexusai:*` ምስሎች ለጎራ ስር የተሰሩ ናቸው። አሁንም በ runtime ላይ `NEXUSAI_BASE_PATH` ማዘጋጀት ይችላሉ; መያዣው በሚነሳበት ጊዜ ጥቅሉን አንድ ጊዜ ያስተካክላል። ከተዛማጅ ህዝባዊ መነሻ ጋር አጣምሩት፡-
+የታተሙ `kumarsumit68439-code/nexusai:*` ምስሎች ለጎራ ስር የተሰሩ ናቸው። አሁንም በ runtime ላይ `NEXUSAI_BASE_PATH` ማዘጋጀት ይችላሉ; መያዣው በሚነሳበት ጊዜ ጥቅሉን አንድ ጊዜ ያስተካክላል። ከተዛማጅ ህዝባዊ መነሻ ጋር አጣምሩት፡-
 
 ```yaml
 services:
   nexusai:
-    image: cheaperinference/nexusai:latest
+    image: kumarsumit68439-code/nexusai:latest
     environment:
       NEXUSAI_BASE_PATH: /nexusai
       NEXT_PUBLIC_BASE_URL: https://myhostname.example.com/nexusai
@@ -416,7 +416,7 @@ services:
 ```yaml
 services:
   nexusai:
-    image: cheaperinference/nexusai:latest
+    image: kumarsumit68439-code/nexusai:latest
     container_name: nexusai
     restart: unless-stopped
     volumes:
@@ -463,10 +463,10 @@ volumes:
 
 | ምስል                          | መለያ      | መጠን           | መግለጫ                                          |
 | ---------------------------- | -------- | ------------- | --------------------------------------------- |
-| `cheaperinference/nexusai` | `latest` | ~ 530 MB የታመቀ | ከፍተኛ** የታተመ** የተረጋጋ SemVer (git `main` አይደለም) |
-| `cheaperinference/nexusai` | `3.8.54` | ~ 530 MB የታመቀ | ይህን የመለያ ክፍል ለ GitOps ይሰኩት                    |
+| `kumarsumit68439-code/nexusai` | `latest` | ~ 530 MB የታመቀ | ከፍተኛ** የታተመ** የተረጋጋ SemVer (git `main` አይደለም) |
+| `kumarsumit68439-code/nexusai` | `3.8.54` | ~ 530 MB የታመቀ | ይህን የመለያ ክፍል ለ GitOps ይሰኩት                    |
 
-ተመሳሳይ ምስሎች ለሶስት ማከማቻዎች ታትመዋል፣ በየአርኪቴክቸር መፍቻዎች ተመሳሳይ ናቸው `cheaperinference/nexusai` (Docker Hub፣ the Cheaper Inference organization, from 3.8.53 on), `ghcr.io/cheaper-inference/nexusai` እና the legacy `diegosouzapw/nexusai`, እሱም የመሳብ ታሪኩን የሚይዝ እና አሁንም እያንዳንዱን ልቀት የሚቀበል። ነባር `diegosouzapw/nexusai` ማሰማራቶች ማዘመን ይቀጥላሉ; የምስሉን ስም መቀየር አማራጭ ነው። ከታች ያለው `:next` / `:next-web` የቅድመ-መለቀቅ ቻናል ለ `diegosouzapw/nexusai` እና GHCR ብቻ ታትሟል።
+ተመሳሳይ ምስሎች ለሶስት ማከማቻዎች ታትመዋል፣ በየአርኪቴክቸር መፍቻዎች ተመሳሳይ ናቸው `kumarsumit68439-code/nexusai` (Docker Hub፣ the Cheaper Inference organization, from 3.8.53 on), `ghcr.io/cheaper-inference/nexusai` እና the legacy `kumarsumit68439-code/nexusai`, እሱም የመሳብ ታሪኩን የሚይዝ እና አሁንም እያንዳንዱን ልቀት የሚቀበል። ነባር `kumarsumit68439-code/nexusai` ማሰማራቶች ማዘመን ይቀጥላሉ; የምስሉን ስም መቀየር አማራጭ ነው። ከታች ያለው `:next` / `:next-web` የቅድመ-መለቀቅ ቻናል ለ `kumarsumit68439-code/nexusai` እና GHCR ብቻ ታትሟል።
 
 ባለብዙ ፕላትፎርም አንጸባራቂ `linux/amd64` + `linux/arm64` ቤተኛ (Apple Silicon፣ AWS Graviton፣ Raspberry Pi)። Docker የሚዛመደውን አርክቴክቸር በራስ ሰር ይመርጣል; በ ARM አስተናጋጆች ላይ AMD64 emulation ማስገደድ ከፈለጉ `--platform linux/amd64` ን ማለፍ።
 
@@ -501,8 +501,8 @@ NexusAI ለተረጋጋ ልቀቶች፣ ገባሪ ልቀት-ቅርንጫፍ ሙ�
 `next` ቻናል በእያንዳንዱ ግፊት ወደ የአሁኑ `release/v*` ቅርንጫፍ እንደገና ይገነባል እና ለ AMD64 እና ARM64 ታትሟል። የቆዩ የጥገና ቅርንጫፎች እንደገና ሊጽፉት አይችሉም. ቻናሉ ቀጣዩ የተረጋጋ መለያ ከመቁረጡ በፊት ወደ ንቁ የመልቀቂያ ቅርንጫፍ ለተቀላቀሉ ጥገናዎች ሊጎተት የሚችል ምስል ያቀርባል።
 
 ```bash
-docker pull diegosouzapw/nexusai:next
-docker pull diegosouzapw/nexusai:next-web
+docker pull kumarsumit68439-code/nexusai:next
+docker pull kumarsumit68439-code/nexusai:next-web
 ```
 
 ለ Docker Compose፣ የተመረጠው መገለጫ የተጠቀመበትን የምስል መለያ ይሽረው፣ ከዚያ ይጎትቱ እና አገልግሎቱን እንደገና ይፍጠሩ
@@ -510,7 +510,7 @@ docker pull diegosouzapw/nexusai:next-web
 ```yaml
 services:
   nexusai:
-    image: diegosouzapw/nexusai:next
+    image: kumarsumit68439-code/nexusai:next
 ```
 
 ```bash
@@ -523,14 +523,14 @@ docker compose up -d
 `next` ተንሳፋፊ የቅድመ-መለቀቅ ቻናል ነው። በማንኛውም ግፊት ወደ ንቁ የመልቀቂያ ቅርንጫፍ ሊለወጥ ይችላል እና ነው።** ለምርት አገልግሎት አይደገፍም** . አንድን የተወሰነ ግንባታ በሚገመግሙበት ጊዜ የምስሉን መፍጨት ይሰኩት፡-
 
 ```bash
-docker pull diegosouzapw/nexusai:next
-docker image inspect diegosouzapw/nexusai:next --format '{{index .RepoDigests 0}}'
+docker pull kumarsumit68439-code/nexusai:next
+docker image inspect kumarsumit68439-code/nexusai:next --format '{{index .RepoDigests 0}}'
 ```
 
 ከመሞከርዎ በፊት፣ የ NexusAI ውሂብ መጠንን ወይም የታሰረውን የውሂብ ማውጫን ምትኬ ያስቀምጡ። ለመመለስ፣ ከዚህ ቀደም ጥቅም ላይ የዋለውን የተረጋጋ ስሪት ወደነበረበት መመለስ ወይም መፍጨት እና መያዣውን እንደገና ይፍጠሩ፡
 
 ```bash
-docker pull cheaperinference/nexusai:<stable-version>
+docker pull kumarsumit68439-code/nexusai:<stable-version>
 docker compose up -d
 ```
 
@@ -655,7 +655,7 @@ spec:
 
 `preStop` እንቅልፍ kube እንዲጥል ያስችለዋል የአገልግሎት የመጨረሻ ነጥቦች ከ SIGTERM በፊት** አዲስ** ትራፊክ ወደ ሞት ሂደት መምታት ያቆማል። በበረራ ላይ `/v1/responses` SSE እስከ `SHUTDOWN_TIMEOUT_MS` (ነባሪ 30ዎች) በከባድ ክብደት ቅበላ ሊዝ (#11015) በኩል ይፈስሳል። አሁንም ወደ ሂደቱ የሚደርሱ አዳዲስ ጥያቄዎች `503` + `Retry-After: 5` ያገኛሉ። ተተኪው ዝግጁ እስኪሆን ድረስ ባዶ-መጨረሻ ነጥብ ክፍተቱን እንደገና ይፍጠሩ የ SQLite ቶፖሎጂ እንጂ የመመርመሪያ ስህተት ውቅረት አይደለም —
 
-ውጫዊ Postgres / ባለብዙ ጸሃፊ HA ነው።** አይደለም** የተመዘገበ የአክሲዮን መንገድ. HA ከፈለጉ፣ ነጠላ ቅጂ ያስቀምጡ ወይም ፕሮጀክቱ የፈተነውን እና በተናጠል የመዘገበውን ቶፖሎጂ ያካሂዱ። የ Postgres/MySQL ስራ በ [#8075](https://github.com/cheaper-inference/NexusAI/issues/8075) ውስጥ ይኖራል. እስከዚያ መርከቦች ድረስ፣ ብቸኛው የሚደገፍ መንገድ ማባዛት።** ትልቅ** `/v1/responses` አቅም N ገለልተኛ ሂደቶች ነው (ቀጣዩ ክፍል)፣ በአንድ ጥራዝ ላይ `replicas > 1` አይደለም።
+ውጫዊ Postgres / ባለብዙ ጸሃፊ HA ነው።** አይደለም** የተመዘገበ የአክሲዮን መንገድ. HA ከፈለጉ፣ ነጠላ ቅጂ ያስቀምጡ ወይም ፕሮጀክቱ የፈተነውን እና በተናጠል የመዘገበውን ቶፖሎጂ ያካሂዱ። የ Postgres/MySQL ስራ በ [#8075](https://github.com/kumarsumit68439-code/nexus-ai/issues/8075) ውስጥ ይኖራል. እስከዚያ መርከቦች ድረስ፣ ብቸኛው የሚደገፍ መንገድ ማባዛት።** ትልቅ** `/v1/responses` አቅም N ገለልተኛ ሂደቶች ነው (ቀጣዩ ክፍል)፣ በአንድ ጥራዝ ላይ `replicas > 1` አይደለም።
 
 ## ልኬት-ውጭ: N ገለልተኛ ሂደቶች
 
@@ -665,11 +665,11 @@ spec:
 
 ተገብሮ ምሳሌው ማደስ ሲያስፈልግ ግንኙነቱን እንደገና ያነብባል እና የተለየ፣ ጊዜው ያላለፈበት የመዳረሻ ማስመሰያ ብቻ ይቀበላል። ያለበለዚያ ማደስ ግንኙነቱን ሳያልቅ ወይም ሳያቦዝን ወይም የማደስ ሰባሪ አለመሳካቱን ሳይቆጥር ተሰናክሏል። እውነተኛ ወደላይ የማረጋገጫ አለመሳካቶች አሁንም መደበኛ ውድቀት የሂሳብ, ገላጭ ማቀዝቀዣ እና መደበኛ ደንበኛ ስህተት; የመለያ መጥፋት በቋሚነት ይቆያል። የመዳረሻ ቶከኖች ከማብቃታቸው በፊት የባለቤቱን የተሽከረከሩ ቶከኖች ያመሳስሉ (ነባሪው ንቁ የማደስ መሪ አምስት ደቂቃ ነው) ወይም የ Codex auth ፋይልን እንደገና ያስመጡ። ተገብሮ ከውጭ የሚገቡ ቶከኖች በቶከን መጨረሻ ነጥብ ላይ ሳያረጋግጡ ያከማቻሉ። በእጅ dashboard/API አድስ `409 refresh_disabled` ይመልሳል; አዲስ OAuth መግቢያዎች አልተለወጡም። [የአካባቢ ማጣቀሻ](../reference/ENVIRONMENT.md#passive-codex-token-refresh) ይመልከቱ.
 
-አንድ የመስቀለኛ መንገድ ሂደት ነው።** አንድ V8 ክምር** . ሁለት ተደራራቢ ~ 3 MiB / ~ 750k-ቶከን ኮድ-ወኪል `POST /v1/responses` (RTK + Caveman) ያንን ክምር በ ~ 12 Gi (`FATAL ERROR: Reached heap limit`) አስወገደ እና OOM a 16 Gi ግሩፕ። [#7849](https://github.com/cheaper-inference/NexusAI/issues/7849) ይመልከቱ። ያ መለኪያ ሀ** ትውስታ-በጀት** ማስጠንቀቂያ፣ ከፍተኛ የሁለት ጊዜ ረጅም `/v1/responses` ምርት አይደለም። የከባድ ክብደት ቻት መግቢያ በራስ የመነጨ የኢንጀስት ባይት ባጀት (`NEXUSAI_CHAT_MAX_INFLIGHT_BYTES`፣ `src/shared/middleware/admissionBudget.ts`) መጠን ከዛው V8/cgroup ጣሪያ — ወደ ላይ የሚሽረው (ወይም የቅርስ `NEXUSAI_CHAT_MAX_HEAVY_IN_FLIGHT` የጥያቄ ቆጠራ ካፕ በማዘጋጀት) ቀድሞውኑ መጠን ባለው ሂደት ውርጃውን እንደገና ያስተዋውቃል። ትናንሽ ቻቶች፣ `/healthz`፣ `/v1/models` እና MCP ናቸው።** አይደለም** በዚያ ቆብ ውስጥ.
+አንድ የመስቀለኛ መንገድ ሂደት ነው።** አንድ V8 ክምር** . ሁለት ተደራራቢ ~ 3 MiB / ~ 750k-ቶከን ኮድ-ወኪል `POST /v1/responses` (RTK + Caveman) ያንን ክምር በ ~ 12 Gi (`FATAL ERROR: Reached heap limit`) አስወገደ እና OOM a 16 Gi ግሩፕ። [#7849](https://github.com/kumarsumit68439-code/nexus-ai/issues/7849) ይመልከቱ። ያ መለኪያ ሀ** ትውስታ-በጀት** ማስጠንቀቂያ፣ ከፍተኛ የሁለት ጊዜ ረጅም `/v1/responses` ምርት አይደለም። የከባድ ክብደት ቻት መግቢያ በራስ የመነጨ የኢንጀስት ባይት ባጀት (`NEXUSAI_CHAT_MAX_INFLIGHT_BYTES`፣ `src/shared/middleware/admissionBudget.ts`) መጠን ከዛው V8/cgroup ጣሪያ — ወደ ላይ የሚሽረው (ወይም የቅርስ `NEXUSAI_CHAT_MAX_HEAVY_IN_FLIGHT` የጥያቄ ቆጠራ ካፕ በማዘጋጀት) ቀድሞውኑ መጠን ባለው ሂደት ውርጃውን እንደገና ያስተዋውቃል። ትናንሽ ቻቶች፣ `/healthz`፣ `/v1/models` እና MCP ናቸው።** አይደለም** በዚያ ቆብ ውስጥ.
 
 ### አንድ-ሂደት: ከሁለት በላይ ረጅም `/v1/responses`
 
-ሀ** ጤናማ** ሂደት (ከዝቃ በታች `NEXUSAI_CHAT_ADMISSION_HEAP_SHED_RATIO`፣ ነባሪ `0.75`)** ግንቦት** ሂደቱ-ሰፊ የበረራ-ባይት ባጀት (`NEXUSAI_CHAT_MAX_INFLIGHT_BYTES` / #10110) አሁንም ቦታ ሲኖረው ከሁለት በላይ በአንድ ጊዜ ረጅም `POST /v1/responses` ያሂዱ። በ `NEXUSAI_CHAT_LARGE_BODY_BYTES` ላይ ወይም ከዚያ በላይ የሆኑ አካላት (ነባሪ 256 KiB) ልክ እንደ መዋቅር-ከባድ ጥያቄዎች ተመሳሳይ የከባድ ሚዛን ኪራይ ውል ወስደዋል እና ተመሳሳይ [#10437](https://github.com/cheaper-inference/NexusAI/pull/10437) `tryAcquireHealthyHeadroom` ማምለጫ (`NEXUSAI_CHAT_ADMISSION_HEALTHY_HEADROOM`) ይጠቀማሉ። በአስርዎች የሚቆጠሩ በተመሳሳይ ረጅም SSE ደንበኞች (ኦፕሬተሮች ብዙውን ጊዜ ከ40-50 ያስፈልጋቸዋል) ሀ** ትውስታ-በጀት** ጥያቄ — መጠን ክምር + primary/headroom ቦታዎች + `NEXUSAI_CHAT_MAX_INFLIGHT_BYTES` — ከባድ "ከፍተኛ 2" የምርት ገደብ አይደለም. የግፊት ክምር አሁንም እንደገና ሊሞከር በሚችል `503` ስለሚፈስ #7849 አይመለስም።
+ሀ** ጤናማ** ሂደት (ከዝቃ በታች `NEXUSAI_CHAT_ADMISSION_HEAP_SHED_RATIO`፣ ነባሪ `0.75`)** ግንቦት** ሂደቱ-ሰፊ የበረራ-ባይት ባጀት (`NEXUSAI_CHAT_MAX_INFLIGHT_BYTES` / #10110) አሁንም ቦታ ሲኖረው ከሁለት በላይ በአንድ ጊዜ ረጅም `POST /v1/responses` ያሂዱ። በ `NEXUSAI_CHAT_LARGE_BODY_BYTES` ላይ ወይም ከዚያ በላይ የሆኑ አካላት (ነባሪ 256 KiB) ልክ እንደ መዋቅር-ከባድ ጥያቄዎች ተመሳሳይ የከባድ ሚዛን ኪራይ ውል ወስደዋል እና ተመሳሳይ [#10437](https://github.com/kumarsumit68439-code/nexus-ai/pull/10437) `tryAcquireHealthyHeadroom` ማምለጫ (`NEXUSAI_CHAT_ADMISSION_HEALTHY_HEADROOM`) ይጠቀማሉ። በአስርዎች የሚቆጠሩ በተመሳሳይ ረጅም SSE ደንበኞች (ኦፕሬተሮች ብዙውን ጊዜ ከ40-50 ያስፈልጋቸዋል) ሀ** ትውስታ-በጀት** ጥያቄ — መጠን ክምር + primary/headroom ቦታዎች + `NEXUSAI_CHAT_MAX_INFLIGHT_BYTES` — ከባድ "ከፍተኛ 2" የምርት ገደብ አይደለም. የግፊት ክምር አሁንም እንደገና ሊሞከር በሚችል `503` ስለሚፈስ #7849 አይመለስም።
 
 ለ** ክምርን ማባዛት** (ገለልተኛ V8 አሮጌ-ክፍተት)** ዛሬ** :
 
@@ -690,7 +690,7 @@ spec:
 ```yaml
 services:
   nexusai-a:
-    image: diegosouzapw/nexusai:3.8.49
+    image: kumarsumit68439-code/nexusai:3.8.49
     environment:
       DATA_DIR: /app/data
       NEXUSAI_MEMORY_MB: "12288"
@@ -699,7 +699,7 @@ services:
     volumes: [nexusai-a-data:/app/data]
     ports: ["20128:20128"]
   nexusai-b:
-    image: diegosouzapw/nexusai:3.8.49
+    image: kumarsumit68439-code/nexusai:3.8.49
     environment:
       DATA_DIR: /app/data
       NEXUSAI_MEMORY_MB: "12288"
@@ -712,7 +712,7 @@ volumes:
   nexusai-b-data:
 ```
 
-በሂደት ላይ ያለ ጥግግት ( HTTP ማግለል መጨናነቅ) [#11023](https://github.com/cheaper-inference/NexusAI/issues/11023) ነው። በጋራ የሚበረክት ሁኔታ ላይ አንድ ምክንያታዊ ዘለላ [#8075](https://github.com/cheaper-inference/NexusAI/issues/8075) ነው።
+በሂደት ላይ ያለ ጥግግት ( HTTP ማግለል መጨናነቅ) [#11023](https://github.com/kumarsumit68439-code/nexus-ai/issues/11023) ነው። በጋራ የሚበረክት ሁኔታ ላይ አንድ ምክንያታዊ ዘለላ [#8075](https://github.com/kumarsumit68439-code/nexus-ai/issues/8075) ነው።
 
 ## Gemini ክልላዊ ስህተቶች Docker ውስጥ
 
@@ -735,7 +735,7 @@ docker compose exec nexusai node -e 'require("node:dns").lookup("generativelangu
 
 ### የአስተናጋጅ ደረጃ አማራጭ፡ የሚሰራ IPv6 እና ፈቺ ፖሊሲ
 
-[#12762](https://github.com/cheaper-inference/NexusAI/issues/12762) ዘጋቢ ኮንቴነር IPv6 ን በማንቃት እና የglibc አድራሻ ምርጫን በመቀየር በአካባቢያቸው ያለውን ተደራሽነት መልሷል። ይህንን እንደ አካባቢ-ተኮር አማራጭ አድርገው ይያዙት። የመፍትሄ አማራጮችን ከማስተካከልዎ በፊት የሚሰራ አስተናጋጅ IPv6፣የኮንቴይነር egress/routing እና የፋየርዎል ህጎችን ያረጋግጡ። የግል ULA አድራሻ በራሱ የወል IPv6 ግንኙነትን አይመሰርትም።
+[#12762](https://github.com/kumarsumit68439-code/nexus-ai/issues/12762) ዘጋቢ ኮንቴነር IPv6 ን በማንቃት እና የglibc አድራሻ ምርጫን በመቀየር በአካባቢያቸው ያለውን ተደራሽነት መልሷል። ይህንን እንደ አካባቢ-ተኮር አማራጭ አድርገው ይያዙት። የመፍትሄ አማራጮችን ከማስተካከልዎ በፊት የሚሰራ አስተናጋጅ IPv6፣የኮንቴይነር egress/routing እና የፋየርዎል ህጎችን ያረጋግጡ። የግል ULA አድራሻ በራሱ የወል IPv6 ግንኙነትን አይመሰርትም።
 
 ቀድሞውኑ ከ Compose's ነባሪ አውታረ መረብ ጋር ለተያያዙ አገልግሎቶች፣ ይህ ቁራጭ በዚያ አውታረ መረብ ላይ IPv6 ያስችለዋል። የቀረውን አገልግሎትህን፣ ወደቦችህን፣ ጥራዞችህን እና ውቅረትህን አቆይ፡
 

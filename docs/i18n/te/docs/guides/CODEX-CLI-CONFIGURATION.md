@@ -479,7 +479,7 @@ codex debug models --bundled       # బండిల్ చేసిన మో�
 | సెషన్ ఖాతాలను మార్చడాన్ని ఉంచుతుంది / ప్రాంప్ట్-కాష్ కొనసాగింపు మలుపుల మధ్య పోతుంది | సెషన్ అనుబంధం TTL `0` (డిజేబుల్ చేయబడింది)                                       | `sessionAffinityTtlMs`   |
 | క్లయింట్-ఫేసింగ్ ప్రాంప్ట్ లేకుండా కనెక్షన్ మధ్య-తార్కికంగా చనిపోతుంది              | స్ట్రీమ్ ఐడిల్ వాచ్డాగ్ అప్స్ట్రీమ్ భాగం లేకుండా 10 నిమిషాల తర్వాత తొలగించబడింది | `STREAM_IDLE_TIMEOUT_MS` |
 
-సంబంధిత చర్చలు: [#7126](https://github.com/cheaper-inference/NexusAI/discussions/7126) (దీర్ఘ టాస్క్ డ్రాప్స్), [#5718](https://github.com/cheaper-inference/NexusAI/discussions/5718) (అనుబంధం ఎందుకు డిఫాల్ట్ అవుతుంది). ట్రాకింగ్: [#7287](https://github.com/cheaper-inference/NexusAI/issues/7287).
+సంబంధిత చర్చలు: [#7126](https://github.com/kumarsumit68439-code/nexus-ai/discussions/7126) (దీర్ఘ టాస్క్ డ్రాప్స్), [#5718](https://github.com/kumarsumit68439-code/nexus-ai/discussions/5718) (అనుబంధం ఎందుకు డిఫాల్ట్ అవుతుంది). ట్రాకింగ్: [#7287](https://github.com/kumarsumit68439-code/nexus-ai/issues/7287).
 
 ### 1. సెషన్ అనుబంధం — ఒక సంభాషణను ఒక ఖాతాకు పిన్ చేయండి
 

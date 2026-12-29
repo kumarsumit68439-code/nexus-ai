@@ -970,7 +970,7 @@
       "notRequired": "Radar şu anda GitHub yıldızına ihtiyaç duymuyor.",
       "forgotten": "Radar yıldızı yetkilendirmesi temizlendi.",
       "not_starred": "Henüz yıldızınızı bulamadık. Depoya yıldız ekleyin ve tekrar kontrol edin.",
-      "recheckHint": "https://github.com/cheaper-inference/NexusAI, ziyaret edin ve ardından nexusai radar star --recheck çalıştırın.",
+      "recheckHint": "https://github.com/kumarsumit68439-code/nexus-ai, ziyaret edin ve ardından nexusai radar star --recheck çalıştırın.",
       "expired": "GitHub yetkilendirmesinin süresi doldu. Komutu tekrar çalıştırın.",
       "denied": "GitHub yetkilendirmesi reddedildi.",
       "tryLater": "Radar yıldızı doğrulaması geçici olarak kullanılamıyor. Daha sonra tekrar deneyin.",

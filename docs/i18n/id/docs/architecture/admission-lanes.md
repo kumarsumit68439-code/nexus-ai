@@ -97,7 +97,7 @@ opt-in diaktifkan.
 
 ## 4. `/v1/responses` panjang satu proses (ruang kepala sehat)
 
-[#10437](https://github.com/cheaper-inference/NexusAI/pull/10437) menambahkan `tryAcquireHealthyHeadroom` sehingga permintaan kedua yang berat secara struktural diterima ketika heap berada di bawah `NEXUSAI_CHAT_ADMISSION_HEAP_SHED_RATIO`. Jalur BYTE yang digunakan oleh `admitChatRequest` (badan ≥ `NEXUSAI_CHAT_LARGE_BODY_BYTES`, default 256 KiB, termasuk `POST /v1/responses`) menggunakan** sama** melarikan diri.
+[#10437](https://github.com/kumarsumit68439-code/nexus-ai/pull/10437) menambahkan `tryAcquireHealthyHeadroom` sehingga permintaan kedua yang berat secara struktural diterima ketika heap berada di bawah `NEXUSAI_CHAT_ADMISSION_HEAP_SHED_RATIO`. Jalur BYTE yang digunakan oleh `admitChatRequest` (badan ≥ `NEXUSAI_CHAT_LARGE_BODY_BYTES`, default 256 KiB, termasuk `POST /v1/responses`) menggunakan** sama** melarikan diri.
 
 Inilah yang didukung** satu proses** resep untuk lebih dari dua SSE `/v1/responses` panjang secara bersamaan : naikkan + utama health-headroom hanya sejauh heap dan anggaran inflight-byte seluruh proses (`NEXUSAI_CHAT_MAX_INFLIGHT_BYTES` / #10110) memungkinkan. Puluhan klien SSE yang panjang (40–50) adalah pertanyaan anggaran memori, bukan batas produk “maks 2” yang sulit. Tumpukan yang ditekan masih berisi `503` yang dapat dicoba ulang sehingga #7849 tidak kembali.
 

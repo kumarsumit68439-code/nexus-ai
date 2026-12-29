@@ -21,15 +21,15 @@ npm install -g nexusai
 ### விருப்பம் B: Docker
 
 ```bash
-docker run -d --name nexusai -p 20128:20128 cheaperinference/nexusai:latest
+docker run -d --name nexusai -p 20128:20128 kumarsumit68439-code/nexusai:latest
 ```
 
-`:latest` மிக உயர்ந்தது** வெளியிடப்பட்டது** நிலையான SemVer. அது செய்கிறது** இல்லை** டிராக் ஜிட் `main`. GitOps க்கு `cheaperinference/nexusai:X.Y.Z` பின் செய்யவும். [பட குறிச்சொற்கள் / வெளியீட்டு சேனல்களைப்](../guides/DOCKER_GUIDE.md#release-channels) பார்க்கவும்.
+`:latest` மிக உயர்ந்தது** வெளியிடப்பட்டது** நிலையான SemVer. அது செய்கிறது** இல்லை** டிராக் ஜிட் `main`. GitOps க்கு `kumarsumit68439-code/nexusai:X.Y.Z` பின் செய்யவும். [பட குறிச்சொற்கள் / வெளியீட்டு சேனல்களைப்](../guides/DOCKER_GUIDE.md#release-channels) பார்க்கவும்.
 
 ### விருப்பம் சி: மூலத்திலிருந்து
 
 ```bash
-git clone https://github.com/cheaper-inference/NexusAI.git
+git clone https://github.com/kumarsumit68439-code/nexus-ai.git
 cd NexusAI
 npm install
 npm run dev
@@ -164,4 +164,4 @@ NexusAI தானாகவே **இலவசமானதும் திறந�
 
 - **[சரிசெய்தல்](../guides/TROUBLESHOOTING.md)** — பொதுவான சிக்கல்கள் மற்றும் திருத்தங்கள்
 - **[Discord](https://discord.gg/U47eFqAXCn)** — சமூக ஆதரவு
-- **[GitHub சிக்கல்கள்](https://github.com/cheaper-inference/NexusAI/issues)** — பிழைகளைப் புகாரளிக்கவும்
+- **[GitHub சிக்கல்கள்](https://github.com/kumarsumit68439-code/nexus-ai/issues)** — பிழைகளைப் புகாரளிக்கவும்

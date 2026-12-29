@@ -478,7 +478,7 @@ NexusAI မူရင်းနှစ်ခုသည် နာရီပေါင�
 | Session သည် အကောင့်များကို ကူးပြောင်းနေမြဲဖြစ်သည် / အလှည့်ကျကြားတွင် ကက်ရှ်အဆက်ပြတ်မှု ပျောက်ဆုံးသွားပါသည်။ | စက်ရှင် ဆက်စပ်မှု TTL သည် `0` (ပိတ်ထားသည်)                                                         | `sessionAffinityTtlMs`   |
 | client-facing prompt မရှိဘဲ ချိတ်ဆက်မှုသည် အကြောင်းပြချက် အလယ်အလတ်ပြတ်သွားပါသည်။                            | ရေစီးကြောင်းအတုံးအခဲမရှိဘဲ 10 မိနစ်အကြာတွင် လွှင့်မပစ်နိုင်သော စောင့်ကြည့်စက်ကို ထုတ်လွှင့်ခဲ့သည်။ | `STREAM_IDLE_TIMEOUT_MS` |
 
-ဆက်စပ်ဆွေးနွေးချက်များ- [#7126](https://github.com/cheaper-inference/NexusAI/discussions/7126) (ကြာရှည်စွာလုပ်ဆောင်ရမည့်အရာများ)၊ [#5718](https://github.com/cheaper-inference/NexusAI/discussions/5718) (အဘယ်ကြောင့်ဆိုသော် ရင်းနှီးမှု ပုံသေမဟုတ်ပါ)။ ခြေရာခံခြင်း- [#7287](https://github.com/cheaper-inference/NexusAI/issues/7287) ။
+ဆက်စပ်ဆွေးနွေးချက်များ- [#7126](https://github.com/kumarsumit68439-code/nexus-ai/discussions/7126) (ကြာရှည်စွာလုပ်ဆောင်ရမည့်အရာများ)၊ [#5718](https://github.com/kumarsumit68439-code/nexus-ai/discussions/5718) (အဘယ်ကြောင့်ဆိုသော် ရင်းနှီးမှု ပုံသေမဟုတ်ပါ)။ ခြေရာခံခြင်း- [#7287](https://github.com/kumarsumit68439-code/nexus-ai/issues/7287) ။
 
 ### 1. ဆက်ရှင်ရင်းနှီးမှု — စကားဝိုင်းတစ်ခုအား အကောင့်တစ်ခုသို့ ချိတ်ပါ။
 

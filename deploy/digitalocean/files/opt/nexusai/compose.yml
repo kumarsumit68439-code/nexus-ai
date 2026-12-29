@@ -28,7 +28,7 @@ services:
       retries: 3
 
   nexusai:
-    image: ${NEXUSAI_IMAGE:-cheaperinference/nexusai:latest}
+    image: ${NEXUSAI_IMAGE:-kumarsumit68439-code/nexusai:latest}
     container_name: nexusai
     restart: unless-stopped
     stop_grace_period: 40s

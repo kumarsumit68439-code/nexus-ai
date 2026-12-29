@@ -439,13 +439,13 @@ interface GuardrailContext {
 4. 헤더 `x-nexusai-disabled-guardrails`
 5. 레거시 헤더 `x-disabled-guardrails`
 
-5개 채널이 모두 병합되고 두 개의 헤더가 포함됩니다. `x-nexusai-disabled-guardrails` 와 `x-disabled-guardrails` 모두 보내면 목록 통합을 건너뛰고 빈 최신 헤더는 더 이상 레거시 헤더( [#16412](https://github.com/cheaper-inference/NexusAI/issues/16412), [#16805](https://github.com/cheaper-inference/NexusAI/pull/16805) 에서 수정됨)를 숨기지 않습니다.
+5개 채널이 모두 병합되고 두 개의 헤더가 포함됩니다. `x-nexusai-disabled-guardrails` 와 `x-disabled-guardrails` 모두 보내면 목록 통합을 건너뛰고 빈 최신 헤더는 더 이상 레거시 헤더( [#16412](https://github.com/kumarsumit68439-code/nexus-ai/issues/16412), [#16805](https://github.com/kumarsumit68439-code/nexus-ai/pull/16805) 에서 수정됨)를 숨기지 않습니다.
 
 값은 문자열 배열이거나 쉼표로 구분된 문자열일 수 있습니다. 이름은 잘리고 소문자 케밥 케이스(`pii_masker` → `pii-masker`)로 정규화되며 빈 항목은 삭제됩니다. 결과는 `context.disabledGuardrails` 통해 레지스트리로 전달되며 일치하는 가드레일( `results` 의 `skipped: true` )을 건너뜁니다.
 
 `block` 모드에서는 운영자의 선택이 승리합니다. `prompt-injection` 요청이 채울 수 있는 채널 2에서 5까지 삭제됩니다. 현재 채널 1을 저장하는 것은 없기 때문에 API 키당 예외는 없습니다. 키가 필요한 서버는 `warn` 또는 `log` 모드를 사용합니다. 해당 모드와 다른 모든 가드레일의 경우 채널은 위에서 설명한 대로 작동합니다.
 
-비활성화 목록은 다음에만 영향을 미칩니다.** 기재** . 프롬프트 주입 `block` 모드는 필수 경계입니다. 주입 가드 미들웨어(`src/middleware/promptInjectionGuard.ts`)는 호출자가 제어하는 비활성화 목록 없이 `evaluatePromptInjection()` 호출하므로(사용된 데드 `resolveDisabledGuardrails({ body })` 호출은 [#16934](https://github.com/cheaper-inference/NexusAI/pull/16934) 에서 제거됨) `prompt-injection` 비활성화하는 요청은 `block` 모드에서 여전히 거부됩니다. 이것은 의도적으로 설계된 것입니다. 비활성화 채널은 호출자가 제어하며(요청 본문, 메타데이터, 헤더) 호출자는 운영자가 설정한 보안 제어( [#16413](https://github.com/cheaper-inference/NexusAI/issues/16413) )를 끌 수 없어야 합니다. [#16412](https://github.com/cheaper-inference/NexusAI/issues/16412) 의 헤더 통합은 건너뛰는 레지스트리 가드레일만 변경합니다. 클라이언트가 미들웨어를 우회하는 것을 허용하지 않습니다. 필수 키별 및 그룹별 가드레일 정책은 v4 RFC [#16417](https://github.com/cheaper-inference/NexusAI/issues/16417) 에서 추적됩니다. [적용 범위 및 한도를](#coverage-and-limits) 참조하세요.
+비활성화 목록은 다음에만 영향을 미칩니다.** 기재** . 프롬프트 주입 `block` 모드는 필수 경계입니다. 주입 가드 미들웨어(`src/middleware/promptInjectionGuard.ts`)는 호출자가 제어하는 비활성화 목록 없이 `evaluatePromptInjection()` 호출하므로(사용된 데드 `resolveDisabledGuardrails({ body })` 호출은 [#16934](https://github.com/kumarsumit68439-code/nexus-ai/pull/16934) 에서 제거됨) `prompt-injection` 비활성화하는 요청은 `block` 모드에서 여전히 거부됩니다. 이것은 의도적으로 설계된 것입니다. 비활성화 채널은 호출자가 제어하며(요청 본문, 메타데이터, 헤더) 호출자는 운영자가 설정한 보안 제어( [#16413](https://github.com/kumarsumit68439-code/nexus-ai/issues/16413) )를 끌 수 없어야 합니다. [#16412](https://github.com/kumarsumit68439-code/nexus-ai/issues/16412) 의 헤더 통합은 건너뛰는 레지스트리 가드레일만 변경합니다. 클라이언트가 미들웨어를 우회하는 것을 허용하지 않습니다. 필수 키별 및 그룹별 가드레일 정책은 v4 RFC [#16417](https://github.com/kumarsumit68439-code/nexus-ai/issues/16417) 에서 추적됩니다. [적용 범위 및 한도를](#coverage-and-limits) 참조하세요.
 
 ## 실행 순서
 
@@ -480,13 +480,13 @@ interface GuardrailContext {
 
 - **미디어, 임베딩 및 데이터 경로** (`/v1/images/*`, `/v1/embeddings`, `/v1/audio/*`, `/v1/videos/generations`, `/v1/music/generations`, `/v1/rerank`, `/v1/search`, `/v1/moderations`)는 레지스트리에 도달하지 않습니다. PII 마스킹, 자격 증명 마스킹 또는 양식 브리지가 실행되지 않습니다. 유일한 확인 사항은 레거시 주입 방지 미들웨어입니다.
 - **스트리밍된 응답** 통화 후 가드레일이 없습니다. `pii-masker` 또는 `credential-masker` 통화 후 및 통화 후 블록이 없습니다. 스트리밍 PII 변환만 적용됩니다( `PII_RESPONSE_SANITIZATION` 켜져 있는 경우). 스트리밍된 응답으로 다시 에코된 자격 증명은 수정되지 않습니다.
-- **채널과 미들웨어를 비활성화합니다(설계상):** 미들웨어는 호출자 제어 비활성화 목록을 전달하지 않고 `evaluatePromptInjection()` 에 대한 자체 호출을 통해 신속한 주입을 평가합니다. `block` 모드는 채팅 패밀리 경로( [#16413](https://github.com/cheaper-inference/NexusAI/issues/16413) )를 포함하여 발신자 제어 비활성화가 우회할 수 없는 필수 경계입니다. `prompt-injection` 비활성화하면 레지스트리 가드레일만 건너뜁니다.
+- **채널과 미들웨어를 비활성화합니다(설계상):** 미들웨어는 호출자 제어 비활성화 목록을 전달하지 않고 `evaluatePromptInjection()` 에 대한 자체 호출을 통해 신속한 주입을 평가합니다. `block` 모드는 채팅 패밀리 경로( [#16413](https://github.com/kumarsumit68439-code/nexus-ai/issues/16413) )를 포함하여 발신자 제어 비활성화가 우회할 수 없는 필수 경계입니다. `prompt-injection` 비활성화하면 레지스트리 가드레일만 건너뜁니다.
 
 ### 통화 후 응답을 보는 방법
 
 비스트리밍 경로에서 순서는 다음과 같습니다: 메모리 추출 → 내장 도구 실행 → 호출 후 가드레일 → 호출 후 블록 종료 → semantic-cache 저장소.
 
-- **메모리 추출** 그리고** 도구 실행** 통화 후 가드레일이 응답을 다시 쓰거나 차단하기 전에 응답을 확인하세요. [#16401](https://github.com/cheaper-inference/NexusAI/pull/16401) 이후 메모리 추출은 `PII_RESPONSE_SANITIZATION` 켜져 있을 때(스트리밍 및 비스트리밍 모두) `sanitizePII` 통해 추출된 텍스트를 실행하지만 호출 후 이후 블록에 대한 응답은 여전히 메모리와 도구에 제공됩니다.
+- **메모리 추출** 그리고** 도구 실행** 통화 후 가드레일이 응답을 다시 쓰거나 차단하기 전에 응답을 확인하세요. [#16401](https://github.com/kumarsumit68439-code/nexus-ai/pull/16401) 이후 메모리 추출은 `PII_RESPONSE_SANITIZATION` 켜져 있을 때(스트리밍 및 비스트리밍 모두) `sanitizePII` 통해 추출된 텍스트를 실행하지만 호출 후 이후 블록에 대한 응답은 여전히 메모리와 도구에 제공됩니다.
 - **의미론적 캐시** 호출 후 응답을 저장하므로 다시 작성된 응답을 저장하고 차단된 응답은 캐시되지 않습니다. 캐시 항목은 API 키별로 입력됩니다.
 
 ## 구성
@@ -577,7 +577,7 @@ DB나 네트워크 접근 없이 두 흐름을 모두 검증할 수 있습니다
 
 텍스트 추출(`extractMessageContents`)은 `messages`/`input`/`prompt`/`query` + `documents`/`instructions`/`system` 포함합니다. 도구 결과는 채팅 `role: "tool"` 메시지, Claude `tool_result` 블록 및 응답 항목( `*_output` 항목의 `output` 필드, `mcp_call`, `file_search_call`, `code_interpreter_call`, `src/shared/utils/responsesToolOutput.ts` 참조)의 세 가지 요청 형식으로 읽혀집니다.
 
-**레드팀(밤마다, `nightly-llm-security.yml`):** 프롬프트foo는 각 경로가 `INJECTION_GUARD_MODE=block` 의 OWASP-LLM 코퍼스를 차단하는지 확인합니다. 가락은 프로브를 실행합니다(비밀 없이 건너뜁니다). 일관성을 위해 `moderations` 포함되었습니다. 차단 모드는 필수 경계입니다. `evaluatePromptInjection()` 미들웨어가 전달하는 요청별 비활성화 목록을 무시하므로 `disabledGuardrails` 이를 수행합니다.** ~ 아니다** 경로를 면제합니다( [#16413](https://github.com/cheaper-inference/NexusAI/issues/16413) ).
+**레드팀(밤마다, `nightly-llm-security.yml`):** 프롬프트foo는 각 경로가 `INJECTION_GUARD_MODE=block` 의 OWASP-LLM 코퍼스를 차단하는지 확인합니다. 가락은 프로브를 실행합니다(비밀 없이 건너뜁니다). 일관성을 위해 `moderations` 포함되었습니다. 차단 모드는 필수 경계입니다. `evaluatePromptInjection()` 미들웨어가 전달하는 요청별 비활성화 목록을 무시하므로 `disabledGuardrails` 이를 수행합니다.** ~ 아니다** 경로를 면제합니다( [#16413](https://github.com/kumarsumit68439-code/nexus-ai/issues/16413) ).
 
 야간 작업 흐름(`.github/workflows/nightly-llm-security.yml`, cron + 수동 디스패치)에는 두 가지 작업이 있습니다.
 

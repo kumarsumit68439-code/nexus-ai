@@ -478,7 +478,7 @@ codex debug models --bundled       # بنڈل شدہ ماڈل کیٹلاگ کو 
 | سیشن اکاؤنٹس کو تبدیل کرتا رہتا ہے / موڑ کے درمیان پرامپٹ کیشے کا تسلسل ختم ہوجاتا ہے | سیشن وابستگی TTL `0` ہے (غیر فعال)                                                      | `sessionAffinityTtlMs`   |
 | کسی کلائنٹ کا سامنا کرنے والے پرامپٹ کے بغیر کنکشن درمیانی وجہ سے ختم ہو جاتا ہے۔     | سٹریم آئیڈل واچ ڈاگ کو 10 منٹ کے بعد برطرف کر دیا گیا جس میں کوئی اپسٹریم حصہ نہیں تھا۔ | `STREAM_IDLE_TIMEOUT_MS` |
 
-متعلقہ بات چیت: [#7126](https://github.com/cheaper-inference/NexusAI/discussions/7126) (طویل ٹاسک ڈراپ)، [#5718](https://github.com/cheaper-inference/NexusAI/discussions/5718) (وابستگی ڈیفالٹ کیوں بند ہوتی ہے)۔ ٹریکنگ: [#7287](https://github.com/cheaper-inference/NexusAI/issues/7287) ۔
+متعلقہ بات چیت: [#7126](https://github.com/kumarsumit68439-code/nexus-ai/discussions/7126) (طویل ٹاسک ڈراپ)، [#5718](https://github.com/kumarsumit68439-code/nexus-ai/discussions/5718) (وابستگی ڈیفالٹ کیوں بند ہوتی ہے)۔ ٹریکنگ: [#7287](https://github.com/kumarsumit68439-code/nexus-ai/issues/7287) ۔
 
 ### 1. سیشن وابستگی — ایک گفتگو کو ایک اکاؤنٹ میں پن کریں۔
 

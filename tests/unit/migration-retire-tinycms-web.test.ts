@@ -15,7 +15,7 @@ const RETIRED_ALIAS = "tcw";
 const CONTROL_PROVIDER = "helixmind";
 const CONTROL_PROVIDER_IDS = [CONTROL_PROVIDER, "tinycms-web-other", "tcw-other"] as const;
 const MIGRATION_FILE = "20261221123643_retire_tinycms_web.sql";
-const RETIRED_LAST_ERROR = "Provider integration retired from NexusAI v3.8.56";
+const RETIRED_LAST_ERROR = "Provider integration retired from NexusAI v1.0.0";
 const RETIRED_SOURCE = "migration:retire-tinycms-web";
 
 type ConnectionState = {

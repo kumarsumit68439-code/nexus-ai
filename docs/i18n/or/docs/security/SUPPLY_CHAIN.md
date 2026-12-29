@@ -33,7 +33,7 @@ docker buildx imagetools inspect ghcr.io/cheaper-inference/nexusai:<version> --f
 docker buildx imagetools inspect ghcr.io/cheaper-inference/nexusai:<version> --format '{{ json .Provenance }}'
 ```
 
-ସମାନ ନିର୍ଦ୍ଦେଶଗୁଡ଼ିକ `-web`, `-bun`, ଏବଂ `-web-bun` ଟ୍ୟାଗ୍ ସଫିକ୍ସ ଏବଂ Docker ହବରେ `diegosouzapw/nexusai` ପ୍ରତିଛବି ସହିତ କାମ କରେ।
+ସମାନ ନିର୍ଦ୍ଦେଶଗୁଡ଼ିକ `-web`, `-bun`, ଏବଂ `-web-bun` ଟ୍ୟାଗ୍ ସଫିକ୍ସ ଏବଂ Docker ହବରେ `kumarsumit68439-code/nexusai` ପ୍ରତିଛବି ସହିତ କାମ କରେ।
 
 ## ⚠️ CVE ଭେରିଆନ୍ସ (osv/Trivy ଗେଟ୍ ବ୍ଲକ୍ କରୁଛି)
 

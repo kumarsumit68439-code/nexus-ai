@@ -71,7 +71,7 @@ Claude ਕੋਡ ਨੂੰ ਰੀਸਟੋਰ ਕੀਤੀ ਸੰਰਚਨਾ �
 
 > ਪਹਿਲਾਂ [ਕਲਾਇੰਟ ਸੰਰਚਨਾ ਨੂੰ ਵਾਪਸ ਕਰੋ](#revert-client-configuration), ਜਦੋਂ ਕਿ NexusAI ਅਜੇ ਵੀ ਚੱਲ ਰਿਹਾ ਹੈ।
 
-ਇੱਕ ਗਲੋਬਲ npm ਇੰਸਟਾਲ ਵਿੱਚ `nexusai uninstall` ਕਮਾਂਡ (v3.8.56 +) ਹੁੰਦੀ ਹੈ। ਇਹ `nexusai` PM2 ਪ੍ਰਕਿਰਿਆ ਨੂੰ ਮਿਟਾ ਦਿੰਦਾ ਹੈ, ਜੇਕਰ ਕੋਈ ਹੈ, ਅਤੇ ਗਲੋਬਲ npm ਪੈਕੇਜ ਨੂੰ ਹਟਾ ਦਿੰਦਾ ਹੈ। ਇੱਕ ਸਰੋਤ ਚੈਕਆਉਟ ਤੋਂ, ਉਹੀ ਅਨਇੰਸਟਾਲਰ `npm run uninstall` ਅਤੇ `npm run uninstall:full` ਦੇ ਤੌਰ ਤੇ ਚੱਲਦਾ ਹੈ। `npm run uninstall` ਗਲੋਬਲ ਪੈਕੇਜ ਨੂੰ ਛੱਡ ਦਿੰਦਾ ਹੈ, ਇਸ ਲਈ `npm uninstall -g nexusai` ਨਾਲ ਇੱਕ ਨੂੰ ਹਟਾਓ।
+ਇੱਕ ਗਲੋਬਲ npm ਇੰਸਟਾਲ ਵਿੱਚ `nexusai uninstall` ਕਮਾਂਡ (v1.0.0 +) ਹੁੰਦੀ ਹੈ। ਇਹ `nexusai` PM2 ਪ੍ਰਕਿਰਿਆ ਨੂੰ ਮਿਟਾ ਦਿੰਦਾ ਹੈ, ਜੇਕਰ ਕੋਈ ਹੈ, ਅਤੇ ਗਲੋਬਲ npm ਪੈਕੇਜ ਨੂੰ ਹਟਾ ਦਿੰਦਾ ਹੈ। ਇੱਕ ਸਰੋਤ ਚੈਕਆਉਟ ਤੋਂ, ਉਹੀ ਅਨਇੰਸਟਾਲਰ `npm run uninstall` ਅਤੇ `npm run uninstall:full` ਦੇ ਤੌਰ ਤੇ ਚੱਲਦਾ ਹੈ। `npm run uninstall` ਗਲੋਬਲ ਪੈਕੇਜ ਨੂੰ ਛੱਡ ਦਿੰਦਾ ਹੈ, ਇਸ ਲਈ `npm uninstall -g nexusai` ਨਾਲ ਇੱਕ ਨੂੰ ਹਟਾਓ।
 
 ### ਆਪਣਾ ਡੇਟਾ ਰੱਖੋ
 
@@ -139,9 +139,9 @@ docker rm nexusai
 docker volume rm nexusai-data
 
 # (Optional) Remove the image
-docker rmi cheaperinference/nexusai:latest
+docker rmi kumarsumit68439-code/nexusai:latest
 # Older installs pulled the legacy name:
-docker rmi diegosouzapw/nexusai:latest
+docker rmi kumarsumit68439-code/nexusai:latest
 ```
 
 ### Docker ਕੰਪੋਜ਼

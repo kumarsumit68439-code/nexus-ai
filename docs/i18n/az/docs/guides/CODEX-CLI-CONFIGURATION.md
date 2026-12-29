@@ -478,7 +478,7 @@ codex debug models --bundled       # daxili model kataloqunu JSON kimi göstər
 | Sessiya hesabları dəyişməyə davam edir / növbələr arasında operativ keş davamlılığı itirilir | Sessiya yaxınlığı TTL `0` dir (deaktivdir)                                   | `sessionAffinityTtlMs`   |
 | Müştəri ilə bağlı sorğu olmadan əlaqə orta hesabla kəsilir                                   | Stream boş gözətçi 10 dəqiqədən sonra yuxarı axın yığını olmadan işə salındı | `STREAM_IDLE_TIMEOUT_MS` |
 
-Əlaqədar müzakirələr: [#7126](https://github.com/cheaper-inference/NexusAI/discussions/7126) (uzun tapşırıq düşür), [#5718](https://github.com/cheaper-inference/NexusAI/discussions/5718) (niyə yaxınlıq defoltları söndürülür). İzləmə: [#7287](https://github.com/cheaper-inference/NexusAI/issues/7287).
+Əlaqədar müzakirələr: [#7126](https://github.com/kumarsumit68439-code/nexus-ai/discussions/7126) (uzun tapşırıq düşür), [#5718](https://github.com/kumarsumit68439-code/nexus-ai/discussions/5718) (niyə yaxınlıq defoltları söndürülür). İzləmə: [#7287](https://github.com/kumarsumit68439-code/nexus-ai/issues/7287).
 
 ### 1. Sessiya yaxınlığı — bir söhbəti bir hesaba bağlayın
 

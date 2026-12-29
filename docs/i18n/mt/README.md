@@ -10,7 +10,7 @@
 
 # NexusAI — Il-Gateway tal-AI Ħieles
 
-**Maħluq minn [Diego Souza](https://github.com/diegosouzapw)**
+**Maħluq minn [Sumit Jilowa](https://github.com/kumarsumit68439-code)**
 
 <img src="../../diagrams/readme-hero.svg" width="100%" alt="NexusAI — Qatt tieqaf tikkodifika. Kull għodda tal-AI → 541 fornitur — 140+ b'offerta b'xejn — permezz ta' endpoint wieħed. Claude Code, Codex, Cursor, Cline, Copilot & Antigravity f'Claude / GPT / Gemini B'XEJN b'fallback awtomatiku. Il-kompressjoni f'munzelli RTK + Caveman tiffranka 15–95% tat-tokens (~89% bħala medja) — qatt ma tilħaq il-limiti. 541 fornitur tal-AI · 140+ b'offerta b'xejn · 22 strateġija ta' routing · $0 biex tibda. ~11.8B tokens b'xejn fix-xahar, ikkalkulati minn kull ringiela tal-katalgu, inklużi l-offerti li ntemmu"/>
 
@@ -31,19 +31,19 @@ NexusAI ipoġġi l-livelli b'xejn ta' għexieren ta' fornituri tal-AI wara API w
 
 [![verżjoni npm](https://img.shields.io/npm/v/nexusai?logo=npm&color=e5ac82&labelColor=20211c)](https://www.npmjs.com/package/nexusai)
 [![downloads ta’ npm fix-xahar](https://img.shields.io/npm/dm/nexusai?label=npm%2Fmonth&logo=npm&color=e5ac82&labelColor=20211c)](https://www.npmjs.com/package/nexusai)
-[![Docker Hub](https://img.shields.io/docker/v/cheaperinference/nexusai?label=Docker%20Hub&logo=docker&color=e5ac82&labelColor=20211c)](https://hub.docker.com/r/cheaperinference/nexusai)
-[![downloads ta’ Docker](https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2Fcheaper-inference%2FNexusAI%2FHEAD%2Fdocs%2Fbadges%2Fdocker-pulls.json&color=e5ac82&labelColor=20211c)](https://hub.docker.com/r/cheaperinference/nexusai)
-[![L-aħħar rilaxx](https://img.shields.io/github/v/release/cheaper-inference/NexusAI?label=latest%20release&logo=github&color=e5ac82&labelColor=20211c)](https://github.com/cheaper-inference/NexusAI/releases/latest)
-[![downloads tal-assi tal-rilaxx](https://img.shields.io/github/downloads/cheaper-inference/NexusAI/total?style=flat&label=release%20asset%20downloads&logo=github&color=e5ac82&labelColor=20211c)](https://github.com/cheaper-inference/NexusAI/releases)
-[![Stilel](https://img.shields.io/github/stars/cheaper-inference/NexusAI?style=flat&logo=github&logoColor=white&label=Stars&color=e5ac82&labelColor=20211c)](https://github.com/cheaper-inference/NexusAI)
+[![Docker Hub](https://img.shields.io/docker/v/kumarsumit68439-code/nexusai?label=Docker%20Hub&logo=docker&color=e5ac82&labelColor=20211c)](https://hub.docker.com/r/kumarsumit68439-code/nexusai)
+[![downloads ta’ Docker](https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2Fcheaper-inference%2FNexusAI%2FHEAD%2Fdocs%2Fbadges%2Fdocker-pulls.json&color=e5ac82&labelColor=20211c)](https://hub.docker.com/r/kumarsumit68439-code/nexusai)
+[![L-aħħar rilaxx](https://img.shields.io/github/v/release/kumarsumit68439-code/nexus-ai?label=latest%20release&logo=github&color=e5ac82&labelColor=20211c)](https://github.com/kumarsumit68439-code/nexus-ai/releases/latest)
+[![downloads tal-assi tal-rilaxx](https://img.shields.io/github/downloads/kumarsumit68439-code/nexus-ai/total?style=flat&label=release%20asset%20downloads&logo=github&color=e5ac82&labelColor=20211c)](https://github.com/kumarsumit68439-code/nexus-ai/releases)
+[![Stilel](https://img.shields.io/github/stars/kumarsumit68439-code/nexus-ai?style=flat&logo=github&logoColor=white&label=Stars&color=e5ac82&labelColor=20211c)](https://github.com/kumarsumit68439-code/nexus-ai)
 [![Liċenzja: MIT](https://img.shields.io/badge/License-MIT-yellow.svg?style=flat-square&color=e5ac82&labelColor=20211c)](../../../LICENSE)
 
 <p align="center">
   <a href="https://www.npmjs.com/package/nexusai"><img src="../../assets/badges/npm.svg" height="48" alt="Installa NexusAI b'npm"/></a>
-  <a href="https://hub.docker.com/r/cheaperinference/nexusai"><img src="../../assets/badges/docker.svg" height="48" alt="Ħaddem NexusAI b'Docker"/></a>
-  <a href="https://github.com/cheaper-inference/NexusAI/releases/latest"><img src="../../assets/badges/macos.svg" height="48" alt="Niżżel NexusAI għal macOS"/></a>
-  <a href="https://github.com/cheaper-inference/NexusAI/releases/latest"><img src="../../assets/badges/windows.svg" height="48" alt="Niżżel NexusAI għal Windows"/></a>
-  <a href="https://github.com/cheaper-inference/NexusAI/releases/latest"><img src="../../assets/badges/linux.svg" height="48" alt="Niżżel NexusAI għal Linux"/></a>
+  <a href="https://hub.docker.com/r/kumarsumit68439-code/nexusai"><img src="../../assets/badges/docker.svg" height="48" alt="Ħaddem NexusAI b'Docker"/></a>
+  <a href="https://github.com/kumarsumit68439-code/nexus-ai/releases/latest"><img src="../../assets/badges/macos.svg" height="48" alt="Niżżel NexusAI għal macOS"/></a>
+  <a href="https://github.com/kumarsumit68439-code/nexus-ai/releases/latest"><img src="../../assets/badges/windows.svg" height="48" alt="Niżżel NexusAI għal Windows"/></a>
+  <a href="https://github.com/kumarsumit68439-code/nexus-ai/releases/latest"><img src="../../assets/badges/linux.svg" height="48" alt="Niżżel NexusAI għal Linux"/></a>
 </p>
 
 <br/>
@@ -151,8 +151,8 @@ NexusAI ipoġġi l-livelli b'xejn ta' għexieren ta' fornituri tal-AI wara API w
 
 **👋 Segwi lill-mantenitur — ikseb l-ewwel aħbarijiet dwar fornituri ġodda, ħruġiet u pariri:**
 
-[![Segwi lil Diego fuq LinkedIn](https://img.shields.io/badge/Follow_Diego_on-LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white&color=e5ac82&labelColor=20211c)](https://www.linkedin.com/in/diegosouzapw/)
-[![Segwi lil @diegosouzapw fuq GitHub](https://img.shields.io/github/followers/diegosouzapw?style=for-the-badge&logo=github&logoColor=white&label=Follow%20on%20GitHub&color=e5ac82&labelColor=20211c)](https://github.com/diegosouzapw)
+[![Segwi lil Diego fuq LinkedIn](https://img.shields.io/badge/Follow_Diego_on-LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white&color=e5ac82&labelColor=20211c)](https://www.linkedin.com/in/kumarsumit68439-code/)
+[![Segwi lil @kumarsumit68439-code fuq GitHub](https://img.shields.io/github/followers/kumarsumit68439-code?style=for-the-badge&logo=github&logoColor=white&label=Follow%20on%20GitHub&color=e5ac82&labelColor=20211c)](https://github.com/kumarsumit68439-code)
 
 [![Discord](https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white&color=e5ac82&labelColor=20211c)](https://discord.gg/U47eFqAXCn)
 [![Telegram](https://img.shields.io/badge/Telegram-26A5E4?style=for-the-badge&logo=telegram&logoColor=white&color=e5ac82&labelColor=20211c)](https://t.me/nexusaiOficial)
@@ -162,10 +162,10 @@ NexusAI ipoġġi l-livelli b'xejn ta' għexieren ta' fornituri tal-AI wara API w
 
 **Mistoqsijiet, pariri dwar il-fornituri, roadmap u appoġġ → [Discord](https://discord.gg/U47eFqAXCn) · [Telegram](https://t.me/nexusaiOficial) · WhatsApp [🌍 Global](https://chat.whatsapp.com/FvuCbrpZmQ6I85n2vW5QIC?s=cl&p=a&mlu=4) / [🇧🇷 Brasil](https://chat.whatsapp.com/KWgatljAjmbELQory59Oti?s=cl&p=a&mlu=4) / [📢 Kanal Uffiċjali](https://whatsapp.com/channel/0029VbDwC7A3wtb5PN6a5t2R) / [Portal](https://portal.sthub.com.br/communities/groups/st-hub/channels/Nexusai-World-8kRjmK)**
 
-[![Stilel](https://img.shields.io/github/stars/cheaper-inference/NexusAI?style=flat&logo=github&logoColor=white&label=Stars&color=e5ac82&labelColor=20211c)](https://github.com/cheaper-inference/NexusAI)
+[![Stilel](https://img.shields.io/github/stars/kumarsumit68439-code/nexus-ai?style=flat&logo=github&logoColor=white&label=Stars&color=e5ac82&labelColor=20211c)](https://github.com/kumarsumit68439-code/nexus-ai)
 <a href="https://trendshift.io/repositories/23589" target="_blank"><img src="https://trendshift.io/api/badge/repositories/23589" alt="cheaper-inference%2FNexusAI | Trendshift" style="width: 250px; height: 55px;" width="250" height="55"/></a>
-[![Klassifika tal-istorja tal-istilel](https://api.star-history.com/badge?repo=cheaper-inference/NexusAI&theme=dark)](https://www.star-history.com/cheaper-inference/nexusai)
-[![olud.ai](https://olud.ai/badge.php?tool=diegosouzapw-nexusai)](https://olud.ai/project/diegosouzapw-nexusai.html)
+[![Klassifika tal-istorja tal-istilel](https://api.star-history.com/badge?repo=kumarsumit68439-code/nexus-ai&theme=dark)](https://www.star-history.com/cheaper-inference/nexusai)
+[![olud.ai](https://olud.ai/badge.php?tool=kumarsumit68439-code-nexusai)](https://olud.ai/project/kumarsumit68439-code-nexusai.html)
 [![Klassifika ta' GitHub](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fwww.nexusai.online%2Fdata%2Franking-badges.json&query=%24.values.globalRank&label=GitHub%20rank&logo=github&logoColor=white&color=e5ac82&labelColor=20211c)](https://www.nexusai.online/community/#ranking)
 [![Gateways tal-LLM b'sors miftuħ](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fwww.nexusai.online%2Fdata%2Franking-badges.json&query=%24.values.nichePosition&label=Open-source%20LLM%20gateways&color=e5ac82&labelColor=20211c)](https://www.nexusai.online/community/#ranking)
 
@@ -179,7 +179,7 @@ NexusAI ipoġġi l-livelli b'xejn ta' għexieren ta' fornituri tal-AI wara API w
 
 ## Il-Gateway Ikompli Jikber
 
-<img src="../../diagrams/readme-lts-rail.svg" width="100%" alt="Il-linja tar-rilaxxi ta' NexusAI. Tieqa ta' tħejjija: v3.8.50 sa v3.8.53 (registry, dekompożizzjoni, modalità headless) u v3.8.54 (infrastruttura tar-rilaxx, l-aħħar rilaxx ta' tħejjija). Tieqa ta' validazzjoni, l-ewwel jiġu l-fixes b'titjib li għadu jidħol: v3.8.55 testijiet ta' karatterizzazzjoni u konfini, v3.8.56 canary u bażi ta' prestazzjoni, v3.8.57 eżami tas-sigurtà u tal-konformità, v3.8.58 dry run tal-ħruġ ta' 3.9.0, v3.8.59 freeze finali u GO/NO-GO. Imbagħad v3.9.0 LTS: il-linja stable/v3, b'v4 tiftaħ fuq develop. M'hemmx v3.8.60."/>
+<img src="../../diagrams/readme-lts-rail.svg" width="100%" alt="Il-linja tar-rilaxxi ta' NexusAI. Tieqa ta' tħejjija: v3.8.50 sa v3.8.53 (registry, dekompożizzjoni, modalità headless) u v3.8.54 (infrastruttura tar-rilaxx, l-aħħar rilaxx ta' tħejjija). Tieqa ta' validazzjoni, l-ewwel jiġu l-fixes b'titjib li għadu jidħol: v1.0.0 testijiet ta' karatterizzazzjoni u konfini, v1.0.0 canary u bażi ta' prestazzjoni, v1.0.0 eżami tas-sigurtà u tal-konformità, v3.8.58 dry run tal-ħruġ ta' 3.9.0, v3.8.59 freeze finali u GO/NO-GO. Imbagħad v3.9.0 LTS: il-linja stable/v3, b'v4 tiftaħ fuq develop. M'hemmx v3.8.60."/>
 
 <p align="center"><b><a href="../../../ROADMAP.md">Pjan direzzjonali</a></b> · <a href="../../ops/RELEASE_STRATEGY.md">Strateġija tar-rilaxx</a> · <a href="../../ops/LTS_GO_NO_GO.md">Lista ta’ kontroll GO/NO-GO għal LTS</a> · <a href="SECURITY.md#lts-support-window-v39x">Tieqa ta’ appoġġ għal LTS</a></p>
 
@@ -386,7 +386,7 @@ Konnessjonijiet ipprojbiti, skaduti u mingħajr kreditu huma stati terminali, mh
   </a>
 </p>
 
-> **Trid tingħaqad bħala Ħabib tal-Open Source?** Dawn huma l-kumpaniji li jappoġġjaw l-open source u jgħinu biex NexusAI jibqa' miexi — u ngħidu pubblikament fejn imur kull token li jagħtuna. Ikkuntattjana: [diegosouza.pw@outlook.com](mailto:diegosouza.pw@outlook.com)
+> **Trid tingħaqad bħala Ħabib tal-Open Source?** Dawn huma l-kumpaniji li jappoġġjaw l-open source u jgħinu biex NexusAI jibqa' miexi — u ngħidu pubblikament fejn imur kull token li jagħtuna. Ikkuntattjana: [sumitjilowa34@gmail.com](mailto:sumitjilowa34@gmail.com)
 
 <table>
   <tr>
@@ -408,16 +408,16 @@ Konnessjonijiet ipprojbiti, skaduti u mingħajr kreditu huma stati terminali, mh
   </tr>
   <tr>
     <td align="center" width="150">
-      <a href="https://cheaperinference.com/?utm_source=nexusai">
+      <a href="https://kumarsumit68439-code.com/?utm_source=nexusai">
         <img src="../../../public/providers/cli-generic.svg" width="64" alt="Cheaper Inference"/>
       </a>
-      <br/><b>Cheaper Inference</b><br/><sub>cheaperinference.com</sub><br/><br/>
+      <br/><b>Cheaper Inference</b><br/><sub>kumarsumit68439-code.com</sub><br/><br/>
       <img src="https://img.shields.io/badge/Open_Source_Friend-31f889?style=flat-square&labelColor=04170d" alt="Ħabib tal-Open Source"/>
     </td>
     <td>
       Grazzi lil <b>Cheaper Inference</b>, Ħabib tal-Open Source ta' NexusAI, talli appoġġja dan il-proġett! Cheaper Inference huwa gateway ikklassifikat skont l-ispiża li jerġa' jbigħ 42 mudell frontier — Claude, GPT-5.x, Gemini, Kimi K3, GLM, DeepSeek, Grok u MiniMax — wara endpoint wieħed kompatibbli ma' OpenAI, u jidderieġi kull talba lejn il-fornitur eliġibbli l-orħos mingħajr qatt ma jitlob aktar mill-prezz tal-lista tal-produttur tal-mudell.
       <br/><br/>
-      <b>Appoġġ ewlieni f'NexusAI:</b> Chat Completions, l-endpoint nattiv <code>/v1/responses</code>, viżjoni, sejħiet ta' għodod u 3 mudelli tal-immaġni (<code>grok-imagine</code>, <code>nano-banana-pro</code>, <code>nano-banana-2</code>, aċċessibbli bħala <code>cheaperinference/&lt;model&gt;</code>). <a href="https://cheaperinference.com/?utm_source=nexusai"><b>Ikseb API key →</b></a>
+      <b>Appoġġ ewlieni f'NexusAI:</b> Chat Completions, l-endpoint nattiv <code>/v1/responses</code>, viżjoni, sejħiet ta' għodod u 3 mudelli tal-immaġni (<code>grok-imagine</code>, <code>nano-banana-pro</code>, <code>nano-banana-2</code>, aċċessibbli bħala <code>kumarsumit68439-code/&lt;model&gt;</code>). <a href="https://kumarsumit68439-code.com/?utm_source=nexusai"><b>Ikseb API key →</b></a>
     </td>
   </tr>
 </table>
@@ -464,11 +464,11 @@ NexusAI huwa liċenzjat taħt MIT u jinżamm b'mod miftuħ. Jekk jiffrankalek il
 
 <table>
   <tr><th align="left">Metodu</th><th align="left">L-aħjar għal</th><th align="left">Ħolqa</th></tr>
-  <tr><td nowrap><b>Agħti stilla lir-repo</b></td><td>B'xejn, u tgħin fil-viżibbiltà</td><td><a href="https://github.com/cheaper-inference/NexusAI">Agħti stilla lil NexusAI</a></td></tr>
-  <tr><td nowrap><b>GitHub Sponsors</b></td><td>Darba jew kull xahar. L-ebda tariffa tal-pjattaforma fuq sponsorizzazzjonijiet minn kontijiet personali</td><td><a href="https://github.com/sponsors/diegosouzapw">github.com/sponsors/diegosouzapw</a></td></tr>
-  <tr><td nowrap><b>Ko-fi</b></td><td>Tip ta' darba malajr, mingħajr reġistrazzjoni għad-donatur</td><td><a href="https://ko-fi.com/diegosouzapw">ko-fi.com/diegosouzapw</a></td></tr>
-  <tr><td nowrap><b>Buy Me a Coffee</b></td><td>Ġest żgħir u informali</td><td><a href="https://www.buymeacoffee.com/diegosouzapw">buymeacoffee.com/diegosouzapw</a></td></tr>
-  <tr><td nowrap><b>Liberapay</b></td><td>Rikorrenti, immexxija minn organizzazzjoni mingħajr skop ta' qligħ</td><td><a href="https://liberapay.com/diegosouzapw">liberapay.com/diegosouzapw</a></td></tr>
+  <tr><td nowrap><b>Agħti stilla lir-repo</b></td><td>B'xejn, u tgħin fil-viżibbiltà</td><td><a href="https://github.com/kumarsumit68439-code/nexus-ai">Agħti stilla lil NexusAI</a></td></tr>
+  <tr><td nowrap><b>GitHub Sponsors</b></td><td>Darba jew kull xahar. L-ebda tariffa tal-pjattaforma fuq sponsorizzazzjonijiet minn kontijiet personali</td><td><a href="https://github.com/sponsors/kumarsumit68439-code">github.com/sponsors/kumarsumit68439-code</a></td></tr>
+  <tr><td nowrap><b>Ko-fi</b></td><td>Tip ta' darba malajr, mingħajr reġistrazzjoni għad-donatur</td><td><a href="https://ko-fi.com/kumarsumit68439-code">ko-fi.com/kumarsumit68439-code</a></td></tr>
+  <tr><td nowrap><b>Buy Me a Coffee</b></td><td>Ġest żgħir u informali</td><td><a href="https://www.buymeacoffee.com/kumarsumit68439-code">buymeacoffee.com/kumarsumit68439-code</a></td></tr>
+  <tr><td nowrap><b>Liberapay</b></td><td>Rikorrenti, immexxija minn organizzazzjoni mingħajr skop ta' qligħ</td><td><a href="https://liberapay.com/kumarsumit68439-code">liberapay.com/kumarsumit68439-code</a></td></tr>
   <tr><td nowrap><b>Open Collective</b><br/><sub>kumpaniji, fatturi</sub></td><td>Jiftaħ dalwaqt: il-kollettiv qed jistenna l-approvazzjoni tal-host fiskali u għadu ma jaċċettax kontribuzzjonijiet</td><td><a href="https://opencollective.com/nexusai">opencollective.com/nexusai</a></td></tr>
   <tr><td nowrap><b>PIX</b> (Brażil)</td><td>Immedjat, mingħajr tariffi</td><td>Ċavetta u QR hawn taħt</td></tr>
   <tr><td nowrap><b>Kripto</b></td><td>BTC, ETH, USDT-TRC20, USDC-Solana (Monero ġej dalwaqt)</td><td>Indirizzi hawn taħt</td></tr>
@@ -506,7 +506,7 @@ Pix copia-e-cola:
 > [!IMPORTANT]
 > Ibgħat kull munita biss fuq in-netwerk muri. Trasferiment fuq in-netwerk ħażin jista' jwassal għat-telf tal-fondi.
 
-Sibt bug jew għandek feedback? Iftaħ [Diskussjoni](https://github.com/cheaper-inference/NexusAI/discussions).
+Sibt bug jew għandek feedback? Iftaħ [Diskussjoni](https://github.com/kumarsumit68439-code/nexus-ai/discussions).
 
 <br/>
 
@@ -528,53 +528,53 @@ In-numri ta’ hawn fuq ġejjin mill-katalgu inkluż ma’ din ir-rilaxx. Radar 
 
 <a id="v3856"></a>
 
-### v3.8.56 (2026-12-24)
+### v1.0.0 (2026-12-24)
 
-L-aħħar rilaxx. [Noti tar-rilaxx](https://github.com/cheaper-inference/NexusAI/releases/tag/v3.8.56).
+L-aħħar rilaxx. [Noti tar-rilaxx](https://github.com/kumarsumit68439-code/nexus-ai/releases/tag/v1.0.0).
 
-- **Regoli tal-baġit.** Issettja limiti ta' nfiq għal kull persuna fuq gruppi ta' ċwievet tal-API, b'fondi kondiviżi u overrides personali. Xejn ma jinbidel sakemm ma toħloqx regola. [Regoli tal-Baġit](../../guides/BUDGET_RULES.md) · [PR #22334](https://github.com/cheaper-inference/NexusAI/pull/22334)
-- **Mudelli Claude 5.6.** Claude Opus 5.6 u Claude Sonnet 5.6 huma disponibbli fuq Anthropic, Claude Code, Amazon Bedrock u Vertex AI. Il-mudelli default jibqgħu l-istess. [PR #23794](https://github.com/cheaper-inference/NexusAI/pull/23794)
-- **Raġunament persistenti.** Agħżel il-modalità Persistent fuq `/v1/responses` għall-konnessjonijiet tal-app-server ta’ Codex u taċ-ċavetta API ta’ OpenAI, sabiex talba waħda tkun tista’ żżomm ir-raġunament sa 24 siegħa. Uża l-istreaming f’din il-verżjoni. [PR #23118](https://github.com/cheaper-inference/NexusAI/pull/23118)
-- **Oh My Pi.** Ikkonfigura u niedi `omp` mill-CLI, u agħżel mudell għal kull wieħed mir-rwoli tiegħu fid-dashboard. [Integrazzjonijiet CLI](docs/guides/CLI-INTEGRATIONS.md) · [PR #12816](https://github.com/cheaper-inference/NexusAI/pull/12816)
-- **Tiftix u OCR.** Uża d-DeepSeek Search u Fetch APIs, jew ibgħat dokumenti lil OCR.space, LlamaParse, Datalab, Unstructured u Nutrient. [Search Tools Studio](docs/frameworks/SEARCH_TOOLS_STUDIO.md#deepseek-search-and-fetch) · [PR #22790](https://github.com/cheaper-inference/NexusAI/pull/22790)
-- **Diskors u mudelli lokali.** It-test-għad-diskors iżid Azure AI Speech, Vercel AI Gateway u Ollama lokali. Jan, KoboldCpp, GPT4All, SGLang u TabbyAPI jingħaqdu bħala runtimes lokali taċ-chat. [PR #18786](https://github.com/cheaper-inference/NexusAI/pull/18786) · [PR #22465](https://github.com/cheaper-inference/NexusAI/pull/22465)
-- **Operazzjonijiet.** Webhook isemmi l-kont li falla fl-awtentikazzjoni. Meta s-server ma jkollux biżżejjed riżorsi, it-talbiet fl-isfond jiġu rrifjutati qabel dawk interattivi. [Webhooks](docs/frameworks/WEBHOOKS.md#connectionauth_failed) · [PR #22647](https://github.com/cheaper-inference/NexusAI/pull/22647)
+- **Regoli tal-baġit.** Issettja limiti ta' nfiq għal kull persuna fuq gruppi ta' ċwievet tal-API, b'fondi kondiviżi u overrides personali. Xejn ma jinbidel sakemm ma toħloqx regola. [Regoli tal-Baġit](../../guides/BUDGET_RULES.md) · [PR #22334](https://github.com/kumarsumit68439-code/nexus-ai/pull/22334)
+- **Mudelli Claude 5.6.** Claude Opus 5.6 u Claude Sonnet 5.6 huma disponibbli fuq Anthropic, Claude Code, Amazon Bedrock u Vertex AI. Il-mudelli default jibqgħu l-istess. [PR #23794](https://github.com/kumarsumit68439-code/nexus-ai/pull/23794)
+- **Raġunament persistenti.** Agħżel il-modalità Persistent fuq `/v1/responses` għall-konnessjonijiet tal-app-server ta’ Codex u taċ-ċavetta API ta’ OpenAI, sabiex talba waħda tkun tista’ żżomm ir-raġunament sa 24 siegħa. Uża l-istreaming f’din il-verżjoni. [PR #23118](https://github.com/kumarsumit68439-code/nexus-ai/pull/23118)
+- **Oh My Pi.** Ikkonfigura u niedi `omp` mill-CLI, u agħżel mudell għal kull wieħed mir-rwoli tiegħu fid-dashboard. [Integrazzjonijiet CLI](docs/guides/CLI-INTEGRATIONS.md) · [PR #12816](https://github.com/kumarsumit68439-code/nexus-ai/pull/12816)
+- **Tiftix u OCR.** Uża d-DeepSeek Search u Fetch APIs, jew ibgħat dokumenti lil OCR.space, LlamaParse, Datalab, Unstructured u Nutrient. [Search Tools Studio](docs/frameworks/SEARCH_TOOLS_STUDIO.md#deepseek-search-and-fetch) · [PR #22790](https://github.com/kumarsumit68439-code/nexus-ai/pull/22790)
+- **Diskors u mudelli lokali.** It-test-għad-diskors iżid Azure AI Speech, Vercel AI Gateway u Ollama lokali. Jan, KoboldCpp, GPT4All, SGLang u TabbyAPI jingħaqdu bħala runtimes lokali taċ-chat. [PR #18786](https://github.com/kumarsumit68439-code/nexus-ai/pull/18786) · [PR #22465](https://github.com/kumarsumit68439-code/nexus-ai/pull/22465)
+- **Operazzjonijiet.** Webhook isemmi l-kont li falla fl-awtentikazzjoni. Meta s-server ma jkollux biżżejjed riżorsi, it-talbiet fl-isfond jiġu rrifjutati qabel dawk interattivi. [Webhooks](docs/frameworks/WEBHOOKS.md#connectionauth_failed) · [PR #22647](https://github.com/kumarsumit68439-code/nexus-ai/pull/22647)
 
 <a id="v3855"></a>
 
-### v3.8.55 (2026-12-06)
+### v1.0.0 (2026-12-06)
 
-`nexusai launch` għall-għodod tal-kodifikazzjoni, limiti tal-ispiża u tat-tokens għal kull ċavetta tal-API, dħul fakultattiv b'passkey, paġna fakultattiva tal-kwota għad-detenturi taċ-ċwievet, skedi ta' combos ibbażati fuq il-ħin u Radar li m'għadux jeħtieġ ċavetta ta' supporter. [Noti tar-rilaxx](https://github.com/cheaper-inference/NexusAI/releases/tag/v3.8.55).
+`nexusai launch` għall-għodod tal-kodifikazzjoni, limiti tal-ispiża u tat-tokens għal kull ċavetta tal-API, dħul fakultattiv b'passkey, paġna fakultattiva tal-kwota għad-detenturi taċ-ċwievet, skedi ta' combos ibbażati fuq il-ħin u Radar li m'għadux jeħtieġ ċavetta ta' supporter. [Noti tar-rilaxx](https://github.com/kumarsumit68439-code/nexus-ai/releases/tag/v1.0.0).
 
 <a id="v3854"></a>
 
 ### v3.8.54 (2026-11-17)
 
-Preferenzi tal-kont għall-combos Auto, l-istrateġiji `expiry-first` u `jev`, combos skont l-endpoint, politiki tal-ċwievet tal-API li jistgħu jerġgħu jintużaw u dħul b'ChatGPT jew Microsoft 365 Copilot. [Noti tar-rilaxx](https://github.com/cheaper-inference/NexusAI/releases/tag/v3.8.54).
+Preferenzi tal-kont għall-combos Auto, l-istrateġiji `expiry-first` u `jev`, combos skont l-endpoint, politiki tal-ċwievet tal-API li jistgħu jerġgħu jintużaw u dħul b'ChatGPT jew Microsoft 365 Copilot. [Noti tar-rilaxx](https://github.com/kumarsumit68439-code/nexus-ai/releases/tag/v3.8.54).
 
 <a id="v3853"></a>
 
 ### v3.8.53 (2026-11-06)
 
-Dashboard imfassal mill-ġdid, ċentri tal-ispejjeż tat-timijiet, Entra ID għall-aċċess tal-API, aċċess b’awtentikazzjoni b’żewġ fatturi għad-dashboard u manifesti ta’ Kubernetes. [Noti tar-rilaxx](https://github.com/cheaper-inference/NexusAI/releases/tag/v3.8.53).
+Dashboard imfassal mill-ġdid, ċentri tal-ispejjeż tat-timijiet, Entra ID għall-aċċess tal-API, aċċess b’awtentikazzjoni b’żewġ fatturi għad-dashboard u manifesti ta’ Kubernetes. [Noti tar-rilaxx](https://github.com/kumarsumit68439-code/nexus-ai/releases/tag/v3.8.53).
 
 <a id="v3852"></a>
 
 ### v3.8.52 (2026-10-19)
 
-Modalità headless, filtri għall-iskoperta tal-mudelli, iffissar ta’ mudell għal kull ċavetta, ir-router Nadir u s-sidecar tal-kompressjoni LLMLingua. [Noti tar-rilaxx](https://github.com/cheaper-inference/NexusAI/releases/tag/v3.8.52).
+Modalità headless, filtri għall-iskoperta tal-mudelli, iffissar ta’ mudell għal kull ċavetta, ir-router Nadir u s-sidecar tal-kompressjoni LLMLingua. [Noti tar-rilaxx](https://github.com/kumarsumit68439-code/nexus-ai/releases/tag/v3.8.52).
 
 <a id="v3851"></a>
 
 ### v3.8.51 (2026-09-30)
 
-Routing li jagħti prijorità lill-abbonamenti, l-istrateġija `quota-weighted`, id-dashboard tal-orkestrazzjoni, appoġġ lingwistiku estiż u l-plugin OpenCode v2. [Noti tar-rilaxx](https://github.com/cheaper-inference/NexusAI/releases/tag/v3.8.51).
+Routing li jagħti prijorità lill-abbonamenti, l-istrateġija `quota-weighted`, id-dashboard tal-orkestrazzjoni, appoġġ lingwistiku estiż u l-plugin OpenCode v2. [Noti tar-rilaxx](https://github.com/kumarsumit68439-code/nexus-ai/releases/tag/v3.8.51).
 
 <a id="v3850"></a>
 
 ### v3.8.50 (2026-08-26)
 
-Modality Bridge, il-katalgu Radar opt-in, id-delegazzjoni tal-flotta OmniConductor u appoġġ għall-konnessjoni tal-app tad-desktop ma’ server li jkun qed jaħdem. [Noti tar-rilaxx](https://github.com/cheaper-inference/NexusAI/releases/tag/v3.8.50).
+Modality Bridge, il-katalgu Radar opt-in, id-delegazzjoni tal-flotta OmniConductor u appoġġ għall-konnessjoni tal-app tad-desktop ma’ server li jkun qed jaħdem. [Noti tar-rilaxx](https://github.com/kumarsumit68439-code/nexus-ai/releases/tag/v3.8.50).
 
 Ara [CHANGELOG.md](CHANGELOG.md) għall-bidliet kollha u [ROADMAP.md](../../../ROADMAP.md) għax-xogħol ippjanat.
 
@@ -825,9 +825,9 @@ Il-limiti u l-eliġibbiltà tal-fornituri jinbidlu; iċċekkja l-fornitur qabel 
 
 <p align="center">
   <a href="https://www.npmjs.com/package/nexusai"><img src="https://img.shields.io/npm/dm/nexusai?logo=npm&label=npm%20downloads&color=e5ac82&labelColor=20211c" alt="downloads ta’ npm kull xahar"/></a>
-  <a href="https://hub.docker.com/r/cheaperinference/nexusai"><img src="https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2Fcheaper-inference%2FNexusAI%2FHEAD%2Fdocs%2Fbadges%2Fdocker-pulls.json&color=e5ac82&labelColor=20211c" alt="Docker pulls ta’ diegosouzapw/nexusai u cheaperinference/nexusai flimkien"/></a>
-  <a href="https://github.com/cheaper-inference/NexusAI/releases"><img src="https://img.shields.io/github/downloads/cheaper-inference/NexusAI/total?logo=github&label=release%20asset%20downloads&color=e5ac82&labelColor=20211c" alt="downloads tal-assi tar-rilaxxi ta’ GitHub"/></a>
-  <a href="https://open-vsx.org/extension/diegosouzapw/omnicopilot"><img src="https://img.shields.io/open-vsx/v/diegosouzapw/omnicopilot?label=OmniCopilot%20on%20Open%20VSX&color=e5ac82&labelColor=20211c" alt="verżjoni ta’ OmniCopilot fuq Open VSX"/></a>
+  <a href="https://hub.docker.com/r/kumarsumit68439-code/nexusai"><img src="https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2Fcheaper-inference%2FNexusAI%2FHEAD%2Fdocs%2Fbadges%2Fdocker-pulls.json&color=e5ac82&labelColor=20211c" alt="Docker pulls ta’ kumarsumit68439-code/nexusai u kumarsumit68439-code/nexusai flimkien"/></a>
+  <a href="https://github.com/kumarsumit68439-code/nexus-ai/releases"><img src="https://img.shields.io/github/downloads/kumarsumit68439-code/nexus-ai/total?logo=github&label=release%20asset%20downloads&color=e5ac82&labelColor=20211c" alt="downloads tal-assi tar-rilaxxi ta’ GitHub"/></a>
+  <a href="https://open-vsx.org/extension/kumarsumit68439-code/omnicopilot"><img src="https://img.shields.io/open-vsx/v/kumarsumit68439-code/omnicopilot?label=OmniCopilot%20on%20Open%20VSX&color=e5ac82&labelColor=20211c" alt="verżjoni ta’ OmniCopilot fuq Open VSX"/></a>
   <a href="https://github.com/zoispag/nexusai-tray/releases"><img src="https://img.shields.io/github/downloads/zoispag/nexusai-tray/total?logo=apple&label=NexusAITray%20downloads&color=e5ac82&labelColor=20211c" alt="downloads tad-DMG ta’ NexusAITray"/></a>
 </p>
 
@@ -836,10 +836,10 @@ Il-limiti u l-eliġibbiltà tal-fornituri jinbidlu; iċċekkja l-fornitur qabel 
 <table>
   <tr><th align="left">Pjattaforma</th><th align="left">Installazzjoni</th><th align="left">Noti</th></tr>
   <tr><td align="left" nowrap><b>npm (Node.js)</b></td><td align="left" nowrap><code>npm install -g --ignore-scripts --include=optional nexusai</code> → <code>nexusai</code></td><td align="left">Windows, macOS u Linux. Node.js <code>&gt;=22.22.2 &lt;23</code> jew <code>&gt;=24 &lt;27</code></td></tr>
-  <tr><td align="left" nowrap><b>Docker</b></td><td align="left"><code>docker run -d -p 20128:20128 -v nexusai-data:/app/data cheaperinference/nexusai:latest</code></td><td align="left"><code>linux/amd64</code> u <code>linux/arm64</code>. L-immaġnijiet preċedenti u l-kanal <code>next</code> jibqgħu fuq <code>diegosouzapw/nexusai</code></td></tr>
+  <tr><td align="left" nowrap><b>Docker</b></td><td align="left"><code>docker run -d -p 20128:20128 -v nexusai-data:/app/data kumarsumit68439-code/nexusai:latest</code></td><td align="left"><code>linux/amd64</code> u <code>linux/arm64</code>. L-immaġnijiet preċedenti u l-kanal <code>next</code> jibqgħu fuq <code>kumarsumit68439-code/nexusai</code></td></tr>
   <tr><td align="left" nowrap><b>Podman</b></td><td align="left" nowrap><code>podman compose</code> jew Quadlet</td><td align="left">Unitajiet lesti għall-użu f’<a href="../../../contrib/podman/README.md"><code>contrib/podman</code></a></td></tr>
   <tr><td align="left" nowrap><b>Server bla interfaċċa / VPS</b></td><td align="left" nowrap><code>nexusai serve --headless</code></td><td align="left">API biss, id-dashboard mitfi. Pakkett Compose imsaħħaħ f’<a href="../../../contrib/vps/README.md"><code>contrib/vps</code></a></td></tr>
-  <tr><td align="left" nowrap><b>App tad-desktop (Electron)</b></td><td align="left" nowrap><a href="https://github.com/cheaper-inference/NexusAI/releases/latest">Niżżel mir-Rilaxxi</a></td><td align="left">Windows <code>.exe</code>, macOS <code>.dmg</code> (Intel u Apple Silicon), Linux <code>.AppImage</code> u <code>.deb</code> (x64 u arm64)</td></tr>
+  <tr><td align="left" nowrap><b>App tad-desktop (Electron)</b></td><td align="left" nowrap><a href="https://github.com/kumarsumit68439-code/nexus-ai/releases/latest">Niżżel mir-Rilaxxi</a></td><td align="left">Windows <code>.exe</code>, macOS <code>.dmg</code> (Intel u Apple Silicon), Linux <code>.AppImage</code> u <code>.deb</code> (x64 u arm64)</td></tr>
   <tr><td align="left" nowrap><b>Trej tas-sistema mill-CLI</b></td><td align="left" nowrap><code>nexusai serve --tray</code></td><td align="left">macOS, Windows u Linux grafiku. Il-menu tat-trej jiftaħ id-dashboard u r-reġistri, jixgħel jew jitfi l-bidu awtomatiku, u jwaqqaf is-server</td></tr>
   <tr><td align="left" nowrap><b>Bar tal-menu ta’ macOS (NexusAITray)</b></td><td align="left" nowrap><code>brew install --cask zoispag/tap/nexusai-tray</code></td><td align="left">App tal-komunità. Jissorvelja u jaġġorna s-server awtomatikament. Apple Silicon, macOS 13+. <a href="#nexusaitray">Dettalji hawn taħt</a></td></tr>
   <tr><td align="left" nowrap><b>Trej tal-Linux (nexusai-tray-linux)</b></td><td align="left" nowrap><a href="https://github.com/Susanthakuri92/nexusai-tray-linux">Installa mir-repożitorju tiegħu</a></td><td align="left">App tal-komunità. Widget għal KDE Plasma 6, flimkien ma’ trej Qt għal GNOME, XFCE u maniġers tat-twieqi li jħaddmu t-tqassim. Jissorvelja s-server u juri l-kwoti u r-reġistri. Ittestjat mill-awtur tiegħu fuq KDE Plasma 6</td></tr>
@@ -866,14 +866,14 @@ Miġburin fl-2026-12-23.
 | Miżura                                           |      Għadd | Skop                                                                                                         |
 | ------------------------------------------------ | ---------: | ------------------------------------------------------------------------------------------------------------ |
 | Tniżżil minn npm, l-aħħar 30 jum                 |   249,000+ | `nexusai`, it-30 jum ta’ qabel id-data tal-ġbir                                                            |
-| Docker pulls, iż-żewġ immaġnijiet                | 2,688,000+ | `diegosouzapw/nexusai` u `cheaperinference/nexusai`, minn Frar 2026                                      |
+| Docker pulls, iż-żewġ immaġnijiet                | 2,688,000+ | `kumarsumit68439-code/nexusai` u `kumarsumit68439-code/nexusai`, minn Frar 2026                                      |
 | It-tniżżil kollu tal-assi tar-rilaxxi ta’ GitHub |   775,000+ | Installaturi flimkien ma’ manifesti tal-aġġornamenti, arkivji tas-sors, SBOMs u pakketti fakultattivi        |
 | Membri ta’ Discord                               |      2,578 | Membri tas-server Discord tal-proġett                                                                        |
 | Membri ta’ Telegram                              |      2,414 | Membri tal-grupp Telegram tal-proġett                                                                        |
 | Segwaċi ta’ WhatsApp                             |        379 | Segwaċi tal-kanal WhatsApp tal-proġett                                                                       |
 | Tniżżil minn npm mill-ewwel pubblikazzjoni       | 1,450,000+ | `nexusai`, 14 ta’ Frar – 15 ta’ Novembru 2026                                                              |
-| Docker pulls, immaġni storika                    |  2,167,893 | `diegosouzapw/nexusai`, Frar – 29 ta’ Novembru 2026                                                        |
-| Docker pulls, immaġni tal-organizzazzjoni        |      7,906 | `cheaperinference/nexusai`, l-immaġni uffiċjali, 16 – 29 ta’ Novembru 2026                                 |
+| Docker pulls, immaġni storika                    |  2,167,893 | `kumarsumit68439-code/nexusai`, Frar – 29 ta’ Novembru 2026                                                        |
+| Docker pulls, immaġni tal-organizzazzjoni        |      7,906 | `kumarsumit68439-code/nexusai`, l-immaġni uffiċjali, 16 – 29 ta’ Novembru 2026                                 |
 | Tniżżil tal-installaturi tad-desktop             |   201,000+ | Assi tar-rilaxxi li jispiċċaw f’`.exe`, `.dmg`, `.AppImage` jew `.deb`, 283 rilaxx, sal-16 ta’ Novembru 2026 |
 | OmniCopilot, VS Code Marketplace                 |    54,400+ | Statistika ta’ `install` tal-Marketplace, sal-2 ta’ Diċembru 2026                                            |
 | OmniCopilot, Open VSX                            |    23,800+ | `downloadCount` ta’ Open VSX, sal-2 ta’ Diċembru 2026                                                        |
@@ -897,8 +897,8 @@ Installa **OmniCopilot**, ibda s-server ta’ NexusAI (l-estensjoni tuża `http:
 
 <table>
   <tr><th align="left">Maħżen</th><th align="left">Installazzjoni</th><th align="left">Edituri</th><th align="right">Stampa, 2 ta’ Diċembru 2026</th></tr>
-  <tr><td align="left" nowrap><b>VS Code Marketplace</b></td><td align="left"><a href="https://marketplace.visualstudio.com/items?itemName=diegosouzapw.omnicopilot">diegosouzapw.omnicopilot</a></td><td align="left">VS Code stable u Insiders</td><td align="right">54,400+ installazzjoni</td></tr>
-  <tr><td align="left" nowrap><b>Open VSX Registry</b></td><td align="left"><a href="https://open-vsx.org/extension/diegosouzapw/omnicopilot">diegosouzapw/omnicopilot</a></td><td align="left">Cursor, Windsurf, VSCodium, Theia, code-server, Gitpod, Antigravity, Kiro</td><td align="right">23,800+ tniżżil</td></tr>
+  <tr><td align="left" nowrap><b>VS Code Marketplace</b></td><td align="left"><a href="https://marketplace.visualstudio.com/items?itemName=kumarsumit68439-code.omnicopilot">kumarsumit68439-code.omnicopilot</a></td><td align="left">VS Code stable u Insiders</td><td align="right">54,400+ installazzjoni</td></tr>
+  <tr><td align="left" nowrap><b>Open VSX Registry</b></td><td align="left"><a href="https://open-vsx.org/extension/kumarsumit68439-code/omnicopilot">kumarsumit68439-code/omnicopilot</a></td><td align="left">Cursor, Windsurf, VSCodium, Theia, code-server, Gitpod, Antigravity, Kiro</td><td align="right">23,800+ tniżżil</td></tr>
 </table>
 
 <sub>Ir-rilaxx kurrenti fiż-żewġ ħwienet: <b>1.5.5</b> (ippubblikat fit-13 ta’ Diċembru 2026). L-installazzjonijiet mill-Marketplace u t-tniżżil minn Open VSX huma metriċi differenti u ma jingħaddux flimkien. Fork irid jimplimenta l-API tal-chat-provider ta’ VS Code biex il-mudelli jidhru.</sub>
@@ -1259,7 +1259,7 @@ Uża dawn biss għal klijenti li ma jistgħux iżidu `Authorization: Bearer ...`
 
 ```bash
 docker run -d --name nexusai --restart unless-stopped --stop-timeout 40 \
-  -p 127.0.0.1:20128:20128 -v nexusai-data:/app/data cheaperinference/nexusai:latest
+  -p 127.0.0.1:20128:20128 -v nexusai-data:/app/data kumarsumit68439-code/nexusai:latest
 ```
 
 `:latest` isegwi l-ogħla SemVer stabbli **ppubblikat**. Ma jsegwix git `main`. Uża `:X.Y.Z` biex tiffissa l-verżjoni għall-GitOps. Ara [Kanali tar-Rilaxx ta' Docker](docs/guides/DOCKER_GUIDE.md#release-channels).L-immaġni tiffissa **`NEXUSAI_MEMORY_MB=1024`**. Dan huwa biżżejjed għad-dashboard u chat ħafif. **L-aġenti tal-kodifikazzjoni** (`POST /v1/responses` minn Claude Code, Codex, Grok, …) jeħtieġu heap V8 ħafna akbar, inkella l-proċess jagħti `FATAL ERROR` f'madwar 12 GiB taħt żewġ kuntesti twal li jikkoinċidu. Agħti lid-container daqs akbar mill-heap (il-buffers nattivi jinsabu barra minn V8):
@@ -1273,13 +1273,13 @@ docker run -d --name nexusai --restart unless-stopped --stop-timeout 40 \
 ```bash
 docker run -d --name nexusai --restart unless-stopped --stop-timeout 40 \
   -e NEXUSAI_MEMORY_MB=8192 --memory=10g \
-  -p 127.0.0.1:20128:20128 -v nexusai-data:/app/data cheaperinference/nexusai:latest
+  -p 127.0.0.1:20128:20128 -v nexusai-data:/app/data kumarsumit68439-code/nexusai:latest
 ```
 
 Tabella sħiħa: [Gwida ta' Docker — RAM waqt it-tħaddim](docs/guides/DOCKER_GUIDE.md#runtime-ram-for-coding-agents).
 
-> **Kanal Docker ta' qabel ir-rilaxx:** `diegosouzapw/nexusai:next` u
-> `diegosouzapw/nexusai:next-web` isegwu l-fergħa default kurrenti `release/v*`.
+> **Kanal Docker ta' qabel ir-rilaxx:** `kumarsumit68439-code/nexusai:next` u
+> `kumarsumit68439-code/nexusai:next-web` isegwu l-fergħa default kurrenti `release/v*`.
 > Dawn it-tags li jistgħu jinbidlu huma maħsuba biss għall-ittestjar ta' soluzzjonijiet li għadhom ma ġewx rilaxxati u
 > **mhumiex appoġġjati għall-produzzjoni**. Ara
 > [Kanali tar-Rilaxx ta' Docker](docs/guides/DOCKER_GUIDE.md#release-channels).
@@ -1437,7 +1437,7 @@ Stampa tal-2026-12-23: **4,065 vidjow uniku** (YouTube 2,547 · TikTok 838 · In
 
 ### Jekk għamilt vidjow
 
-**Għamilt vidjow dwar NexusAI?** Iftaħ [kwistjoni](https://github.com/cheaper-inference/NexusAI/issues/new) jew [diskussjoni](https://github.com/cheaper-inference/NexusAI/discussions) bil-link u nżiduh hawn.
+**Għamilt vidjow dwar NexusAI?** Iftaħ [kwistjoni](https://github.com/kumarsumit68439-code/nexus-ai/issues/new) jew [diskussjoni](https://github.com/kumarsumit68439-code/nexus-ai/discussions) bil-link u nżiduh hawn.
 
 <br/>
 
@@ -1453,18 +1453,18 @@ Stampa tal-2026-12-23: **4,065 vidjow uniku** (YouTube 2,547 · TikTok 838 · In
 
 | Kanal                                       | Fejn / kif                                                                                                                       |
 | ------------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------- |
-| 💼 **LinkedIn** — segwi lill-mantenitur     | [linkedin.com/in/diegosouzapw](https://www.linkedin.com/in/diegosouzapw/)                                                        |
-| 🐙 **GitHub** — segwi għal ħruġiet u pariri | [@diegosouzapw](https://github.com/diegosouzapw)                                                                                 |
+| 💼 **LinkedIn** — segwi lill-mantenitur     | [linkedin.com/in/kumarsumit68439-code](https://www.linkedin.com/in/kumarsumit68439-code/)                                                        |
+| 🐙 **GitHub** — segwi għal ħruġiet u pariri | [@kumarsumit68439-code](https://github.com/kumarsumit68439-code)                                                                                 |
 | 💬 **Discord**                              | [discord.gg/U47eFqAXCn](https://discord.gg/U47eFqAXCn)                                                                           |
 | ✈️ **Telegram**                             | [t.me/nexusaiOficial](https://t.me/nexusaiOficial)                                                                           |
 | 🟢 **WhatsApp — 🌍 Globali**                | [ingħaqad mal-grupp](https://chat.whatsapp.com/FvuCbrpZmQ6I85n2vW5QIC?s=cl&p=a&mlu=4)                                            |
 | 🟢 **WhatsApp — 🇧🇷 Brażil**                 | [idħol fil-grupp](https://chat.whatsapp.com/KWgatljAjmbELQory59Oti?s=cl&p=a&mlu=4)                                               |
 | 🌍 **Websajt**                              | [nexusai.online](https://nexusai.online)                                                                                     |
 | 🌍 **🌍StHub NexusAI Community (b’xejn)** | [portal sthub](https://portal.sthub.com.br/communities/groups/st-hub/channels/Nexusai-World-8kRjmK)                            |
-| 📦 **Kodiċi tas-sors**                      | [github.com/cheaper-inference/NexusAI](https://github.com/cheaper-inference/NexusAI)                                         |
-| 🐛 **Irrapporta bug**                       | [iftaħ kwistjoni](https://github.com/cheaper-inference/NexusAI/issues) — ehmeż l-output ta’ `npm run system-info`              |
+| 📦 **Kodiċi tas-sors**                      | [github.com/kumarsumit68439-code/nexus-ai](https://github.com/kumarsumit68439-code/nexus-ai)                                         |
+| 🐛 **Irrapporta bug**                       | [iftaħ kwistjoni](https://github.com/kumarsumit68439-code/nexus-ai/issues) — ehmeż l-output ta’ `npm run system-info`              |
 | 🤝 **Ikkontribwixxi**                       | [CONTRIBUTING.md](CONTRIBUTING.md) · [Mudell tal-Fergħat u tal-Ħruġiet](docs/ops/BRANCHING_MODEL.md) · agħżel `good first issue` |
-| 💚 **Appoġġja l-proġett**                   | [Modi kif tappoġġja ↑](#-support-nexusai) · [GitHub Sponsors](https://github.com/sponsors/diegosouzapw)                        |
+| 💚 **Appoġġja l-proġett**                   | [Modi kif tappoġġja ↑](#-support-nexusai) · [GitHub Sponsors](https://github.com/sponsors/kumarsumit68439-code)                        |
 
 </div>
 
@@ -1477,7 +1477,7 @@ Stampa tal-2026-12-23: **4,065 vidjow uniku** (YouTube 2,547 · TikTok 838 · In
 
 ## Munzell teknoloġiku
 
-Dak li nbena bih NexusAI, kif iddikjarat f’[`package.json`](../../../package.json) fuq `release/v3.8.56`.
+Dak li nbena bih NexusAI, kif iddikjarat f’[`package.json`](../../../package.json) fuq `release/v1.0.0`.
 
 <table>
   <tr><th align="left">Saff</th><th align="left">Teknoloġija</th></tr>
@@ -1497,7 +1497,7 @@ Dak li nbena bih NexusAI, kif iddikjarat f’[`package.json`](../../../package.j
   <tr><td nowrap><b>Ittestjar</b></td><td>Node.js test runner + Vitest + Playwright — aktar minn 9,500 fajl tat-test taħt <code>tests/</code> (unit, integrazzjoni, E2E, sigurtà, ekosistema)</td></tr>
   <tr><td nowrap><b>Pjattaformi</b></td><td>npm (Windows / macOS / Linux) · Docker (linux/amd64, linux/arm64) · Kubernetes (Kustomize + Helm) · Desktop (Electron) · Android (Termux) · PWA</td></tr>
   <tr><td nowrap><b>CI/CD</b></td><td>GitHub Actions — pubblikazzjoni fuq npm permezz ta’ Trusted Publishing (OIDC) u immaġnijiet fuq Docker Hub mar-rilaxx</td></tr>
-  <tr><td nowrap><b>Links</b></td><td><a href="https://nexusai.online">Websajt</a> · <a href="https://www.npmjs.com/package/nexusai">npm</a> · <a href="https://hub.docker.com/r/cheaperinference/nexusai">Docker Hub</a></td></tr>
+  <tr><td nowrap><b>Links</b></td><td><a href="https://nexusai.online">Websajt</a> · <a href="https://www.npmjs.com/package/nexusai">npm</a> · <a href="https://hub.docker.com/r/kumarsumit68439-code/nexusai">Docker Hub</a></td></tr>
 </table>
 
 <br/>
@@ -2203,7 +2203,7 @@ Grazzi mill-qalb lin-nies li jiffinanzjaw lil NexusAI minn buthom — kull kontr
 
 <sub>Sponsors pubbliċi ta’ GitHub Sponsors ivvalidati mill-ġdid fis-17 ta’ Novembru 2026 permezz tal-API GraphQL ta’ GitHub Sponsors: 13-il sponsorizzazzjoni pubblika (4 attivi, 9 tal-passat) minn total ta’ 17. L-istatus <code>isActive</code> ta’ GitHub jiddetermina t-tikketti tal-attività ta’ hawn fuq; is-sostenituri pubbliċi tal-passat ta’ darba waħda jibqgħu msemmija bħala ringrazzjament, filwaqt li l-isponsors privati jibqgħu anonimi. Donazzjonijiet permezz ta’ Ko-fi, Buy Me a Coffee, Liberapay, PIX u l-kripto-muniti mhumiex elenkati għaliex m’għandhomx rekord pubbliku ta’ sponsor.</sub>
 
-<b><a href="https://github.com/sponsors/diegosouzapw">💖 Sir sponsor →</a></b> — kull dollaru jżomm lil NexusAI b’xejn u indipendenti.
+<b><a href="https://github.com/sponsors/kumarsumit68439-code">💖 Sir sponsor →</a></b> — kull dollaru jżomm lil NexusAI b’xejn u indipendenti.
 
 </div>
 
@@ -2217,7 +2217,7 @@ Grazzi mill-qalb lin-nies li jiffinanzjaw lil NexusAI minn buthom — kull kontr
 
 </div>
 
-[![Kontributuri](https://contrib.rocks/image?repo=cheaper-inference/NexusAI&max=1317&columns=20&anon=1)](https://github.com/cheaper-inference/NexusAI/graphs/contributors)
+[![Kontributuri](https://contrib.rocks/image?repo=kumarsumit68439-code/nexus-ai&max=1317&columns=20&anon=1)](https://github.com/kumarsumit68439-code/nexus-ai/graphs/contributors)
 
 <sub>Verifikat fis-17 ta’ Novembru 2026 fil-commit <code>release/v3.8.54</code> <code>a9539085bd</code> (13,520 commit, storja sħiħa): <b>1,317 identità umana normalizzata ta’ Git</b> — 943 jidhru bħala awturi tal-commit (inkluż il-mantenitur) u 374 jidhru biss fit-trailers espliċiti <code>Co-authored-by</code>. Iċ-ċensiment japplika <code>.mailmap</code>, iqabbel l-indirizzi tal-posta elettronika mingħajr ma jqis il-kapitaliżżazzjoni, jgħaqqad l-indirizzi numeriċi u sempliċi ta’ GitHub noreply biss meta jikkodifikaw l-istess handle, jeskludi 138 identità ta’ bot/agent/servizz/placeholder u valuri tat-trailer li mhumiex indirizzi tal-posta elettronika, u ma jgħaqqadx indirizzi ordinarji tal-posta elettronika sempliċement għax l-ismijiet murija tagħhom jaqblu. Iċ-ċifra preċedenti (1,074 f’<code>1c7135e0fb</code>) tkejlet fuq storja li kien fiha biss 7,972 mit-12,041-il commit ta’ dak il-commit; dan il-metodu, meta reġa’ tħaddem fuq l-istorja sħiħa ta’ <code>1c7135e0fb</code>, jagħti 1,235, għalhekk iż-żieda minn dak iż-żmien ġejja minn kontributuri ġodda, mhux minn metodu aktar laxk. L-immaġni ta’ hawn fuq hija ġġenerata mill-API tal-Kontributuri ta’ GitHub (944 identità) u turi inqas uċuħ miċ-ċensiment ta’ Git.</sub>
 
@@ -2254,9 +2254,9 @@ gh release create "v${VERSION}" --title "v${VERSION}" --generate-notes
 
 <a href="https://www.star-history.com/?repos=cheaper-inference%2FNexusAI&type=date&legend=top-left">
  <picture>
-   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=cheaper-inference/NexusAI&type=date&theme=dark&legend=top-left" />
-   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=cheaper-inference/NexusAI&type=date&legend=top-left" />
-   <img alt="Grafiku tal-Istorja tal-Istilel" src="https://api.star-history.com/chart?repos=cheaper-inference/NexusAI&type=date&legend=top-left" />
+   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=kumarsumit68439-code/nexus-ai&type=date&theme=dark&legend=top-left" />
+   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=kumarsumit68439-code/nexus-ai&type=date&legend=top-left" />
+   <img alt="Grafiku tal-Istorja tal-Istilel" src="https://api.star-history.com/chart?repos=kumarsumit68439-code/nexus-ai&type=date&legend=top-left" />
  </picture>
 </a>
 
@@ -2268,11 +2268,11 @@ gh release create "v${VERSION}" --title "v${VERSION}" --generate-notes
 
 ## StarMapper
 
-<a href="https://starmapper.bruniaux.com/diegosouzapw/nexusai">
+<a href="https://starmapper.bruniaux.com/kumarsumit68439-code/nexusai">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://starmapper.bruniaux.com/api/map-image/diegosouzapw/nexusai?theme=dark" />
-    <source media="(prefers-color-scheme: light)" srcset="https://starmapper.bruniaux.com/api/map-image/diegosouzapw/nexusai?theme=light" />
-    <img alt="StarMapper" src="https://starmapper.bruniaux.com/api/map-image/diegosouzapw/nexusai" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://starmapper.bruniaux.com/api/map-image/kumarsumit68439-code/nexusai?theme=dark" />
+    <source media="(prefers-color-scheme: light)" srcset="https://starmapper.bruniaux.com/api/map-image/kumarsumit68439-code/nexusai?theme=light" />
+    <img alt="StarMapper" src="https://starmapper.bruniaux.com/api/map-image/kumarsumit68439-code/nexusai" />
   </picture>
 </a>
 </div>
@@ -2416,7 +2416,7 @@ Liċenzja MIT - ara [LICENSE](../../../LICENSE) għal aktar dettalji.
 
 **[⬆ Lura għall-bidu](#nexusai--the-free-ai-gateway)** · Mibni b’❤️ għall-komunità AI open-source.
 
-<sub>Maħluq minn <a href="https://github.com/diegosouzapw">Diego Souza</a> · NexusAI v3.8.57 · Node ≥22.22.2 · Liċenzja MIT · <a href="https://nexusai.online">nexusai.online</a></sub>
+<sub>Maħluq minn <a href="https://github.com/kumarsumit68439-code">Sumit Jilowa</a> · NexusAI v1.0.0 · Node ≥22.22.2 · Liċenzja MIT · <a href="https://nexusai.online">nexusai.online</a></sub>
 
 </div>
 <!-- GitHub Discussions attivat għall-mistoqsijiet u t-tweġibiet tal-komunità -->

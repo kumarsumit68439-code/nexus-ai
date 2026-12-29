@@ -43,7 +43,7 @@ ssh root@192.168.0.113 'chmod +x /opt/nexusai-ops/runner-janitor.sh; apt-get ins
 
 ## Runner unit-ներ. KillMode
 
-Runner-ի լռելյայն `KillMode=process`-ը unit-ի կանգնեցման կամ վերագործարկման ժամանակ աշխատող է թողնում `Runner.Worker → npm → next-build`-ը. որբացած build-ը շարունակում է սպառել RAM և CPU՝ առանց կցված առաջադրանքի։ NexusAI-ի յուրաքանչյուր unit ունի drop-in կազմաձևում (`/etc/systemd/system/actions.runner.diegosouzapw-NexusAI.<name>.service.d/10-killmode.conf`)՝ `KillMode=mixed`-ով. նախ SIGTERM է ուղարկվում listener-ին, ապա `TimeoutStop`-ի պահին SIGKILL է ուղարկվում ամբողջ cgroup-ին։ Այն ուժի մեջ է մտնում unit-ի հաջորդ վերագործարկման ժամանակ. վերագործարկեք **միաժամանակ միայն մեկ runner՝ միայն երբ այն պարապ է**, ընդ որում պարապ լինելու ստուգումն ու վերագործարկումը պետք է լինեն նույն հրամանում։
+Runner-ի լռելյայն `KillMode=process`-ը unit-ի կանգնեցման կամ վերագործարկման ժամանակ աշխատող է թողնում `Runner.Worker → npm → next-build`-ը. որբացած build-ը շարունակում է սպառել RAM և CPU՝ առանց կցված առաջադրանքի։ NexusAI-ի յուրաքանչյուր unit ունի drop-in կազմաձևում (`/etc/systemd/system/actions.runner.kumarsumit68439-code-NexusAI.<name>.service.d/10-killmode.conf`)՝ `KillMode=mixed`-ով. նախ SIGTERM է ուղարկվում listener-ին, ապա `TimeoutStop`-ի պահին SIGKILL է ուղարկվում ամբողջ cgroup-ին։ Այն ուժի մեջ է մտնում unit-ի հաջորդ վերագործարկման ժամանակ. վերագործարկեք **միաժամանակ միայն մեկ runner՝ միայն երբ այն պարապ է**, ընդ որում պարապ լինելու ստուգումն ու վերագործարկումը պետք է լինեն նույն հրամանում։
 
 ## Գործառնական կանոններ
 

@@ -276,7 +276,7 @@ Legacy key_value store → proxy_registry + proxy_assignments
 
 ## Thị trường proxy miễn phí 1proxy
 
-> 🆕** Được đóng góp bởi [@oyi77](https://github.com/oyi77)** — PR [#1847](https://github.com/cheaper-inference/NexusAI/pull/1847) (Vấn đề [#1788](https://github.com/cheaper-inference/NexusAI/issues/1788) )
+> 🆕** Được đóng góp bởi [@oyi77](https://github.com/oyi77)** — PR [#1847](https://github.com/kumarsumit68439-code/nexus-ai/pull/1847) (Vấn đề [#1788](https://github.com/kumarsumit68439-code/nexus-ai/issues/1788) )
 
 NexusAI tích hợp với** [1 người đại diện](https://1proxy-api.aitradepulse.com)** nền tảng cộng đồng để cung cấp quyền truy cập vào** hàng trăm proxy miễn phí, được xác thực** từ khắp nơi trên thế giới. Điều này hoàn hảo cho những người dùng không có cơ sở hạ tầng proxy của riêng họ.
 

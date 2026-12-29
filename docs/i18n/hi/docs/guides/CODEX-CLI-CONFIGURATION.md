@@ -478,7 +478,7 @@ codex debug models --bundled       # बंडल किए गए मॉडल 
 | सत्र खातों को बदलता रहता है / बदलावों के बीच प्रॉम्प्ट-कैश निरंतरता खो जाती है | सत्र एफ़िनिटी TTL `0` है (अक्षम)                                                     | `sessionAffinityTtlMs`   |
 | क्लाइंट-फेसिंग प्रॉम्प्ट के अभाव में कनेक्शन बीच में ही बंद हो जाता है         | स्ट्रीम निष्क्रिय वॉचडॉग को बिना किसी अपस्ट्रीम खंड के 10 मिनट के बाद निकाल दिया गया | `STREAM_IDLE_TIMEOUT_MS` |
 
-संबंधित चर्चाएँ: [#7126](https://github.com/cheaper-inference/NexusAI/discussions/7126) (लंबा कार्य ड्रॉप), [#5718](https://github.com/cheaper-inference/NexusAI/discussions/5718) (एफ़िनिटी डिफ़ॉल्ट बंद क्यों होता है)। ट्रैकिंग: [#7287](https://github.com/cheaper-inference/NexusAI/issues/7287) ।
+संबंधित चर्चाएँ: [#7126](https://github.com/kumarsumit68439-code/nexus-ai/discussions/7126) (लंबा कार्य ड्रॉप), [#5718](https://github.com/kumarsumit68439-code/nexus-ai/discussions/5718) (एफ़िनिटी डिफ़ॉल्ट बंद क्यों होता है)। ट्रैकिंग: [#7287](https://github.com/kumarsumit68439-code/nexus-ai/issues/7287) ।
 
 ### 1. सत्र एफ़िनिटी — एक वार्तालाप को एक खाते में पिन करें
 

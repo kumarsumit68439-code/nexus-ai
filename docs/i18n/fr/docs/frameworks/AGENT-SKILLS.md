@@ -17,7 +17,7 @@ Le catalogue contient** 45 compétences d'agent** (23 flux de travail de configu
 - UN** ID canonique** (`omni-auth`, `cli-serve`, etc.)
 - UN**SKILL.md** fichier en `skills/{id}/SKILL.md` avec le frontmatter YAML (`name`, `description`) corps de démarque riche +
 - **points de terminaison REST** (compétences API ) ou** sous-commandes CLI** (compétences CLI ) dérivées de la spécification OpenAPI et du registre CLI
-- UN**GitHub brut URL** pour la récupération en direct : `https://raw.githubusercontent.com/cheaper-inference/NexusAI/refs/heads/main/skills/{id}/SKILL.md`
+- UN**GitHub brut URL** pour la récupération en direct : `https://raw.githubusercontent.com/kumarsumit68439-code/nexus-ai/refs/heads/main/skills/{id}/SKILL.md`
 
 ---
 
@@ -243,7 +243,7 @@ table = resp.json()["result"]["artifacts"][0]["content"]
 ### 4. Récupération directe GitHub Raw (aucun serveur requis)
 
 ```bash
-BASE="https://raw.githubusercontent.com/cheaper-inference/NexusAI/refs/heads/main/skills"
+BASE="https://raw.githubusercontent.com/kumarsumit68439-code/nexus-ai/refs/heads/main/skills"
 curl "${BASE}/omni-providers/SKILL.md"
 ```
 

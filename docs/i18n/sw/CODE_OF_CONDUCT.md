@@ -62,8 +62,8 @@ aliyeteuliwa katika tukio la mtandaoni au lisilo la mtandaoni.
 ## Utekelezaji
 
 Matukio ya unyanyasaji, unyanyasaji, au tabia isiyokubalika inaweza kuripotiwa kwa viongozi wa jumuiya wanaohusika na utekelezaji kwa kufungua ushauri wa usalama wa kibinafsi kwenye
-<https://github.com/cheaper-inference/NexusAI/security/advisories/new>
-au kwa kutuma barua pepe kwa mtunza huduma kwa diegosouza.pw@outlook.com. Kwa matukio nyeti kwa usalama, tazama [`SECURITY.md`](SECURITY.md). Malalamiko yote yatapitiwa na kuchunguzwa mara moja na kwa haki.
+<https://github.com/kumarsumit68439-code/nexus-ai/security/advisories/new>
+au kwa kutuma barua pepe kwa mtunza huduma kwa sumitjilowa34@gmail.com. Kwa matukio nyeti kwa usalama, tazama [`SECURITY.md`](SECURITY.md). Malalamiko yote yatapitiwa na kuchunguzwa mara moja na kwa haki.
 
 Viongozi wote wa jumuiya wana wajibu wa kuheshimu faragha na usalama wa ripota wa tukio lolote.
 

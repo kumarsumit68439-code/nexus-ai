@@ -178,7 +178,7 @@ test("older Claude and incompatible transports do not gain a PDF advertisement",
     ["claude", "claude-instant-1.2"],
     ["openai", "gpt-4o"],
     ["codex", "gpt-5.6-sol"],
-    ["cheaperinference", "gpt-4o-mini"],
+    ["kumarsumit68439-code", "gpt-4o-mini"],
     ["openrouter", "anthropic/claude-sonnet-4-5"],
   ] as const;
 
@@ -190,7 +190,7 @@ test("older Claude and incompatible transports do not gain a PDF advertisement",
     );
     assert.notEqual(capabilities.file_input, true, `${provider}/${model} file_input`);
     assert.equal(inputModalities.includes("pdf"), false, `${provider}/${model} pdf modality`);
-    if (provider === "cheaperinference") {
+    if (provider === "kumarsumit68439-code") {
       assert.equal(resolved.supportsPdf, false, `${provider}/${model} supportsPdf`);
     }
   }

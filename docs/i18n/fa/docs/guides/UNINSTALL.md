@@ -71,7 +71,7 @@ claude -p "say hello"
 
 > در حالی که NexusAI هنوز در حال اجراست، ابتدا [پیکربندی کلاینت را برگردانید](#revert-client-configuration).
 
-نصب جهانی npm دارای دستور `nexusai uninstall` (v3.8.56 +) است. در صورت وجود، فرآیند `nexusai` PM2 را حذف می کند و بسته جهانی npm را حذف می کند. از یک پرداخت منبع، همان uninstaller به عنوان `npm run uninstall` و `npm run uninstall:full` اجرا می شود. `npm run uninstall` بسته جهانی را رد میکند، بنابراین یکی را با `npm uninstall -g nexusai` حذف کنید.
+نصب جهانی npm دارای دستور `nexusai uninstall` (v1.0.0 +) است. در صورت وجود، فرآیند `nexusai` PM2 را حذف می کند و بسته جهانی npm را حذف می کند. از یک پرداخت منبع، همان uninstaller به عنوان `npm run uninstall` و `npm run uninstall:full` اجرا می شود. `npm run uninstall` بسته جهانی را رد میکند، بنابراین یکی را با `npm uninstall -g nexusai` حذف کنید.
 
 ### داده های خود را حفظ کنید
 
@@ -139,9 +139,9 @@ docker rm nexusai
 docker volume rm nexusai-data
 
 # (Optional) Remove the image
-docker rmi cheaperinference/nexusai:latest
+docker rmi kumarsumit68439-code/nexusai:latest
 # Older installs pulled the legacy name:
-docker rmi diegosouzapw/nexusai:latest
+docker rmi kumarsumit68439-code/nexusai:latest
 ```
 
 ### Docker آهنگسازی

@@ -8,13 +8,13 @@
 
 |                            |                                                                                                                               |
 | -------------------------- | ----------------------------------------------------------------------------------------------------------------------------- |
-| **ដំឡើង (កូដ VS )**        | [ទីផ្សារ → `diegosouzapw.omnicopilot`](https://marketplace.visualstudio.com/items?itemName=diegosouzapw.omnicopilot)          |
-| **ដំឡើង (បើក VSX)**        | [បើក VSX](https://open-vsx.org/extension/diegosouzapw/omnicopilot) — តម្រូវឱ្យមានអ្នកផ្ដល់គំរូភាសាដែលត្រូវគ្នានិងការជជែក APIs |
+| **ដំឡើង (កូដ VS )**        | [ទីផ្សារ → `kumarsumit68439-code.omnicopilot`](https://marketplace.visualstudio.com/items?itemName=kumarsumit68439-code.omnicopilot)          |
+| **ដំឡើង (បើក VSX)**        | [បើក VSX](https://open-vsx.org/extension/kumarsumit68439-code/omnicopilot) — តម្រូវឱ្យមានអ្នកផ្ដល់គំរូភាសាដែលត្រូវគ្នានិងការជជែក APIs |
 | **ប្រភព / បញ្ហា**          | [github.com/cheaper-inference/OmniCopilot](https://github.com/cheaper-inference/OmniCopilot) (MIT)                            |
 | **ទាមទារ**                 | VS លេខកូដ 1.104 + (1.122 + ដើម្បីប្រើវាដោយគ្មានការចូល GitHub ឬគម្រោង Copilot )                                                |
 | **ការចេញផ្សាយបច្ចុប្បន្ន** | OmniCopilot v1.5.5 នៅលើហាងទាំងពីរ (ចេញផ្សាយ 2026-12-13)                                                                       |
 
-រក្សាទុករូបថតនៅលើ** 2026-12-02 (13:25 UTC)** ការចេញផ្សាយបច្ចុប្បន្ន៖** ការដំឡើង 54,469 Marketplace** និង** 23,856 បើកការទាញយក VSX** . ទាំងនេះគឺជារង្វាស់ហាងផ្សេងៗគ្នា មិនមែនជាចំនួនអ្នកប្រើប្រាស់រួមបញ្ចូលគ្នាទេ។ ប្រភព៖ [Marketplace](https://marketplace.visualstudio.com/items?itemName=diegosouzapw.omnicopilot) និង [Open VSX API](https://open-vsx.org/api/diegosouzapw/omnicopilot/latest) ។
+រក្សាទុករូបថតនៅលើ** 2026-12-02 (13:25 UTC)** ការចេញផ្សាយបច្ចុប្បន្ន៖** ការដំឡើង 54,469 Marketplace** និង** 23,856 បើកការទាញយក VSX** . ទាំងនេះគឺជារង្វាស់ហាងផ្សេងៗគ្នា មិនមែនជាចំនួនអ្នកប្រើប្រាស់រួមបញ្ចូលគ្នាទេ។ ប្រភព៖ [Marketplace](https://marketplace.visualstudio.com/items?itemName=kumarsumit68439-code.omnicopilot) និង [Open VSX API](https://open-vsx.org/api/kumarsumit68439-code/omnicopilot/latest) ។
 
 ភាពអាចរកបាននៃការបើក VSX មិនបង្កើតភាពឆបគ្នាជាមួយកម្មវិធីនិពន្ធនីមួយៗដោយប្រើបញ្ជីឈ្មោះនោះទេ។ ពិនិត្យការគាំទ្រការជជែក និងភាសាគំរូរបស់កម្មវិធីនិពន្ធ API ។
 
@@ -90,7 +90,7 @@ npm start
 | `npm install -g nexusai` | កញ្ចប់ដែលបានបោះពុម្ពផ្សាយបញ្ជូនបណ្តុំ — ដែលបង្កើតជាមុនពីប្រភពជំនួសវិញ។                                                                          |
 | រូបភាព Docker              | `docker build --build-arg DASHBOARD_ALLOW_EMBED=vscode -t nexusai:embed .` — រូបភាពដែលបានបង្កើតជាមុននៅលើ Docker Hub មិនត្រូវបានបើកដំណើរការទេ។ |
 
-បើគ្មានការបង្កប់-បើកដំណើរការ បង្កើតទំព័របដិសេធមិនធ្វើស៊ុម កម្មវិធីបន្ថែមរកឃើញថាពីបឋមកថាឆ្លើយតប ហើយត្រលប់ទៅកម្មវិធីរុករកខាងក្រៅ — គ្មានអ្វីខូចទេ ហើយវានិយាយម្តង។ សូមមើល [`ENVIRONMENT.md`](../reference/ENVIRONMENT.md) និងចេញ [#10273](https://github.com/cheaper-inference/NexusAI/issues/10273) ។
+បើគ្មានការបង្កប់-បើកដំណើរការ បង្កើតទំព័របដិសេធមិនធ្វើស៊ុម កម្មវិធីបន្ថែមរកឃើញថាពីបឋមកថាឆ្លើយតប ហើយត្រលប់ទៅកម្មវិធីរុករកខាងក្រៅ — គ្មានអ្វីខូចទេ ហើយវានិយាយម្តង។ សូមមើល [`ENVIRONMENT.md`](../reference/ENVIRONMENT.md) និងចេញ [#10273](https://github.com/kumarsumit68439-code/nexus-ai/issues/10273) ។
 
 ---
 

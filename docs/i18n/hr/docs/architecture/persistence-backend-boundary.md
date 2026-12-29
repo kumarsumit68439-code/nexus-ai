@@ -5,7 +5,7 @@
 ---
 
 - **Status:** Predloženi — zahtijeva odobrenje održavatelja prije početka rada u vremenu izvođenja
-- **Problem praćenja:** [#8075](https://github.com/cheaper-inference/NexusAI/issues/8075)
+- **Problem praćenja:** [#8075](https://github.com/kumarsumit68439-code/nexus-ai/issues/8075)
 - **Opseg:** Samo arhitektura postojanosti; ova odluka ne dodaje niti odabire vanjsku bazu podataka
 
 ## Kontekst

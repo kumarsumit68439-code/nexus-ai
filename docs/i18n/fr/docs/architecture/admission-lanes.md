@@ -93,7 +93,7 @@ systématiquement par le système 1, et par le système 2 une fois celui-ci acti
 
 ## 4. `/v1/responses` long en un seul processus (marge saine)
 
-[#10437](https://github.com/cheaper-inference/NexusAI/pull/10437) a ajouté `tryAcquireHealthyHeadroom` afin qu'une deuxième requête structurellement lourde soit admise lorsque le tas est inférieur à `NEXUSAI_CHAT_ADMISSION_HEAP_SHED_RATIO`. Le chemin BYTE utilisé par `admitChatRequest` (corps ≥ `NEXUSAI_CHAT_LARGE_BODY_BYTES`, par défaut 256 KiB, y compris `POST /v1/responses`) utilise le** même** s'échapper.
+[#10437](https://github.com/kumarsumit68439-code/nexus-ai/pull/10437) a ajouté `tryAcquireHealthyHeadroom` afin qu'une deuxième requête structurellement lourde soit admise lorsque le tas est inférieur à `NEXUSAI_CHAT_ADMISSION_HEAP_SHED_RATIO`. Le chemin BYTE utilisé par `admitChatRequest` (corps ≥ `NEXUSAI_CHAT_LARGE_BODY_BYTES`, par défaut 256 KiB, y compris `POST /v1/responses`) utilise le** même** s'échapper.
 
 C'est le supporté** un seul processus** recette pour plus de deux SSE `/v1/responses` longs simultanés : augmentez la marge saine + primaire uniquement dans la mesure où le tas et le budget d'octets en vol à l'échelle du processus (`NEXUSAI_CHAT_MAX_INFLIGHT_BYTES` / #10110) le permettent. Des dizaines de clients SSE longs (40 à 50) sont une question de budget mémoire, et non une limite stricte de produits « max 2 ». Un tas sous pression perd toujours du `503` réessayable, donc #7849 ne revient pas.
 

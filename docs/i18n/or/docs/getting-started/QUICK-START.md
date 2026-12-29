@@ -21,15 +21,15 @@ npm install -g nexusai
 ### ବିକଳ୍ପ B: Docker
 
 ```bash
-docker run -d --name nexusai -p 20128:20128 cheaperinference/nexusai:latest
+docker run -d --name nexusai -p 20128:20128 kumarsumit68439-code/nexusai:latest
 ```
 
-`:latest` ସର୍ବୋଚ୍ଚ ଅଟେ।** ପ୍ରକାଶିତ।** ସ୍ଥିର SemVer ଏହା କରେ।** ନୁହେଁ** git `main` ଟ୍ରାକ୍ କରନ୍ତୁ। GitOps ପାଇଁ `cheaperinference/nexusai:X.Y.Z` ପିନ୍ କରନ୍ତୁ। [ପ୍ରତିଛବି ଟ୍ୟାଗ୍ / ରିଲିଜ୍ ଚ୍ୟାନେଲଗୁଡିକ](../guides/DOCKER_GUIDE.md#release-channels) ଦେଖନ୍ତୁ।
+`:latest` ସର୍ବୋଚ୍ଚ ଅଟେ।** ପ୍ରକାଶିତ।** ସ୍ଥିର SemVer ଏହା କରେ।** ନୁହେଁ** git `main` ଟ୍ରାକ୍ କରନ୍ତୁ। GitOps ପାଇଁ `kumarsumit68439-code/nexusai:X.Y.Z` ପିନ୍ କରନ୍ତୁ। [ପ୍ରତିଛବି ଟ୍ୟାଗ୍ / ରିଲିଜ୍ ଚ୍ୟାନେଲଗୁଡିକ](../guides/DOCKER_GUIDE.md#release-channels) ଦେଖନ୍ତୁ।
 
 ### ବିକଳ୍ପ C: ଉତ୍ସରୁ।
 
 ```bash
-git clone https://github.com/cheaper-inference/NexusAI.git
+git clone https://github.com/kumarsumit68439-code/nexus-ai.git
 cd NexusAI
 npm install
 npm run dev
@@ -164,4 +164,4 @@ NexusAI ସ୍ୱୟଂଚାଳିତ ଭାବରେ ବିଫଳ ପ୍ରଦ
 
 - **[ତ୍ରୁଟି ନିବାରଣ](../guides/TROUBLESHOOTING.md)** — ସାଧାରଣ ସମସ୍ୟା ଏବଂ ସମାଧାନ।
 - **[Discord](https://discord.gg/U47eFqAXCn)** — ସମ୍ପ୍ରଦାୟ ସମର୍ଥନ।
-- **[GitHub ଇସ୍ୟୁ।](https://github.com/cheaper-inference/NexusAI/issues)** — ତ୍ରୁଟି ରିପୋର୍ଟ କରନ୍ତୁ।
+- **[GitHub ଇସ୍ୟୁ।](https://github.com/kumarsumit68439-code/nexus-ai/issues)** — ତ୍ରୁଟି ରିପୋର୍ଟ କରନ୍ତୁ।

@@ -133,7 +133,7 @@ Na zahtjevu bez strujanja, ono što se događa nakon što model pozove ubačenu 
 - **Označi isključeno (zadano).** NexusAI pokreće vještinu i dodaje rezultat odgovoru, kao što je opisano u [Presretanje poziva alata](#tool-call-interception), ali ne poziva ponovno model, tako da model nikada ne vidi rezultat. Na dovršecima razgovora odgovor i dalje završava pozivom alata modela (`finish_reason: "tool_calls"`) i nosi izlaz u `tool_results`. Za nastavak, klijent sam mora poslati rezultat natrag.
 - **Zastava uključena.** Za dovršene chatove (`/v1/chat/completions`) i Anthropic poruke (`/v1/messages`), NexusAI šalje rezultate vještina natrag modelu i vraća sljedeći odgovor modela (`src/lib/skills/serverOwnedToolLoop.ts`). Obavlja najviše 3 naknadna poziva (`MAX_FOLLOW_UPS`) unutar proračuna od 120 sekundi (`LOOP_BUDGET_MS`). Petlja se rano zaustavlja, a odgovor nosi do sada prikupljene rezultate vještina, kada model pozove i alat koji je klijent naveo, kada izlaz alata dosegne ograničenje veličine ili kada istekne brojanje naknadnih aktivnosti ili vremenski proračun.
 
-Petlja se izvodi samo za ta dva APIs. Nikada se ne pokreće za zahtjeve za strujanje ili za odgovore API (`/v1/responses`), što god oznaka rekla (`open-sse/handlers/chatCore/serverOwnedToolLoopGate.ts`). Njegovo pokretanje na zahtjevima za strujanje prati se u [#22478](https://github.com/cheaper-inference/NexusAI/issues/22478).
+Petlja se izvodi samo za ta dva APIs. Nikada se ne pokreće za zahtjeve za strujanje ili za odgovore API (`/v1/responses`), što god oznaka rekla (`open-sse/handlers/chatCore/serverOwnedToolLoopGate.ts`). Njegovo pokretanje na zahtjevima za strujanje prati se u [#22478](https://github.com/kumarsumit68439-code/nexus-ai/issues/22478).
 
 ---
 

@@ -4,7 +4,7 @@
 
 ---
 
-> **ស្ថានភាព៖** បានទទួលយក ·** បរិបទ៖** [#5670](https://github.com/cheaper-inference/NexusAI/issues/5670), [#5603](https://github.com/cheaper-inference/NexusAI/issues/5603) ·** កិច្ចសន្យា៖** `domain/routing/routerBackends.ts` (វាយបញ្ចូលលេខកូដ — ដីជាមួយ [#5868](https://github.com/cheaper-inference/NexusAI/pull/5868) )
+> **ស្ថានភាព៖** បានទទួលយក ·** បរិបទ៖** [#5670](https://github.com/kumarsumit68439-code/nexus-ai/issues/5670), [#5603](https://github.com/kumarsumit68439-code/nexus-ai/issues/5603) ·** កិច្ចសន្យា៖** `domain/routing/routerBackends.ts` (វាយបញ្ចូលលេខកូដ — ដីជាមួយ [#5868](https://github.com/kumarsumit68439-code/nexus-ai/pull/5868) )
 
 ADR នេះកំណត់ពីរបៀបដែល `ts` (ដើម), `bifrost`, `cliproxy`, `9router`, និង VibeProxy-compatible engines ទាក់ទងគ្នាទៅវិញទៅមក ដូច្នេះអ្នករួមចំណែកបញ្ឈប់ការបញ្ចូលគ្នានូវវត្ថុពីរដែលមានលក្ខណៈស្ថាបត្យកម្ម។ វាចងក្រងឯកសារបញ្ជីឈ្មោះដែលបានវាយបញ្ចូលដោយ router-backend-registry ធ្វើការជាប្រភពតែមួយនៃការពិតសម្រាប់ម៉ូដែលនោះ។
 
@@ -32,7 +32,7 @@ ADR នេះកំណត់ពីរបៀបដែល `ts` (ដើម), `bifro
 
 ## បញ្ជីឈ្មោះ — ប្រភពនៃការពិតតែមួយ
 
-កិច្ចសន្យា `domain/routing/routerBackends.ts` (កូដដីជាមួយ [#5868](https://github.com/cheaper-inference/NexusAI/pull/5868) ) ប្រកាសរាល់ម៉ាស៊ីនម្តង ដោយមានវដ្តជីវិត សមត្ថភាព អត្តសញ្ញាណសេវាកម្ម ច្រកលំនាំដើម ការកំណត់រចនាសម្ព័ន្ធសុខភាព និងការគាំទ្រតេឡេម៉ែត្រ។ អ្នកប្រើប្រាស់សម្លឹងមើលម៉ាស៊ីនតាមរយៈ `getRouterBackend(id)`, `listRouterBackends()`, និង `listRouterBackendsByCapability(cap)` ជំនួសឱ្យការបិទបាំងពិសេសរថយន្តនីមួយៗ។
+កិច្ចសន្យា `domain/routing/routerBackends.ts` (កូដដីជាមួយ [#5868](https://github.com/kumarsumit68439-code/nexus-ai/pull/5868) ) ប្រកាសរាល់ម៉ាស៊ីនម្តង ដោយមានវដ្តជីវិត សមត្ថភាព អត្តសញ្ញាណសេវាកម្ម ច្រកលំនាំដើម ការកំណត់រចនាសម្ព័ន្ធសុខភាព និងការគាំទ្រតេឡេម៉ែត្រ។ អ្នកប្រើប្រាស់សម្លឹងមើលម៉ាស៊ីនតាមរយៈ `getRouterBackend(id)`, `listRouterBackends()`, និង `listRouterBackendsByCapability(cap)` ជំនួសឱ្យការបិទបាំងពិសេសរថយន្តនីមួយៗ។
 
 | ផ្នែកខាងក្រោយ | វដ្តជីវិត    | សេវាកម្ម (អ័ក្ស A) | ផ្នែកខាងក្រោយបញ្ជូនត (អ័ក្ស B) | សុខភាព        | ច្រកលំនាំដើម |
 | ------------- | ------------ | ------------------ | ------------------------------ | ------------- | ------------ |
@@ -42,7 +42,7 @@ ADR នេះកំណត់ពីរបៀបដែល `ts` (ដើម), `bifro
 | `9router`     | `supervised` | `9router`          | — (អ្នកផ្តល់សេវា)              | `/api/health` | 20130        |
 | `vibeproxy`   | `external`   | —                  | — (អាដាប់ទ័រអ្នកផ្តល់សេវា)     | `/v1/models`  | —            |
 
-¹ ការផ្សព្វផ្សាយរបស់ Bifrost ទៅសេវាកម្មបង្កប់ `supervised` (installable/startable ពី `/api/services/bifrost/`) ត្រូវបានតាមដានក្នុង [#5817](https://github.com/cheaper-inference/NexusAI/pull/5817) ; រហូតដល់វាបញ្ចូលគ្នា Bifrost គឺ `external` -only (អាចទៅដល់បានតាមរយៈ `BIFROST_BASE_URL`)។
+¹ ការផ្សព្វផ្សាយរបស់ Bifrost ទៅសេវាកម្មបង្កប់ `supervised` (installable/startable ពី `/api/services/bifrost/`) ត្រូវបានតាមដានក្នុង [#5817](https://github.com/kumarsumit68439-code/nexus-ai/pull/5817) ; រហូតដល់វាបញ្ចូលគ្នា Bifrost គឺ `external` -only (អាចទៅដល់បានតាមរយៈ `BIFROST_BASE_URL`)។
 
 `capabilities` (`chat`, `responses`, `streaming`, `tools`, `vision`, `oauth-backed`, `dashboard-embed`, `model-sync`, `native-hot-path`) អនុញ្ញាតឱ្យអ្នកហៅត្រងតាមអ្វីដែលម៉ាស៊ីនអាចធ្វើបានជាជាងការសរសេរកូដរឹងតាមសាខានីមួយៗ។
 
@@ -100,7 +100,7 @@ error body ទាំងអស់ត្រូវបានរៀបចំទម្
   - `ts` / post-fallback: បំពង់បង្ហូរ `open-sse` translator/executor ។
 - **ត្រជាក់៖** per-`baseUrl` បរាជ័យ cooldown ក្នុង `bifrostCooldown.ts`។
 
-ការជ្រើសរើសគឺ** ទាំងអស់ឬគ្មានអ្វីនៅកម្រិតបញ្ជូនតថ្ងៃនេះ** — មិនមានអ្នកផ្តល់សេវាម្នាក់ឬការប្ដូរម៉ាស៊ីនតាមការស្នើសុំនៅលើ `release/v3.8.43`។ ច្រកតាមសំណើកំពុងត្រូវបានបន្ថែមដោយការងារ sidecar-manifest ( [#5869](https://github.com/cheaper-inference/NexusAI/pull/5869) manifest + [#5870](https://github.com/cheaper-inference/NexusAI/pull/5870) `shouldTryBifrostForRequest`) ដែលអនុញ្ញាតឱ្យ `auto` បញ្ជូនតែអ្នកផ្តល់សេវាដែលមានសិទ្ធិបង្ហាញតាមរយៈ Bifrost ប៉ុណ្ណោះ។
+ការជ្រើសរើសគឺ** ទាំងអស់ឬគ្មានអ្វីនៅកម្រិតបញ្ជូនតថ្ងៃនេះ** — មិនមានអ្នកផ្តល់សេវាម្នាក់ឬការប្ដូរម៉ាស៊ីនតាមការស្នើសុំនៅលើ `release/v3.8.43`។ ច្រកតាមសំណើកំពុងត្រូវបានបន្ថែមដោយការងារ sidecar-manifest ( [#5869](https://github.com/kumarsumit68439-code/nexus-ai/pull/5869) manifest + [#5870](https://github.com/kumarsumit68439-code/nexus-ai/pull/5870) `shouldTryBifrostForRequest`) ដែលអនុញ្ញាតឱ្យ `auto` បញ្ជូនតែអ្នកផ្តល់សេវាដែលមានសិទ្ធិបង្ហាញតាមរយៈ Bifrost ប៉ុណ្ណោះ។
 
 ## ការរួមបញ្ចូលជាមួយផ្ទាំងគ្រប់គ្រង
 

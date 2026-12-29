@@ -21,15 +21,15 @@ npm install -g nexusai
 ### Chaguo B: Docker
 
 ```bash
-docker run -d --name nexusai -p 20128:20128 cheaperinference/nexusai:latest
+docker run -d --name nexusai -p 20128:20128 kumarsumit68439-code/nexusai:latest
 ```
 
-`:latest` ni ya juu zaidi** iliyochapishwa** SemVer imara. Inafanya** sivyo** fuatilia git `main`. Bandika `cheaperinference/nexusai:X.Y.Z` kwa GitOps. Tazama [Lebo za Picha / Idhaa za Kutolewa](../guides/DOCKER_GUIDE.md#release-channels).
+`:latest` ni ya juu zaidi** iliyochapishwa** SemVer imara. Inafanya** sivyo** fuatilia git `main`. Bandika `kumarsumit68439-code/nexusai:X.Y.Z` kwa GitOps. Tazama [Lebo za Picha / Idhaa za Kutolewa](../guides/DOCKER_GUIDE.md#release-channels).
 
 ### Chaguo C: Kutoka Chanzo
 
 ```bash
-git clone https://github.com/cheaper-inference/NexusAI.git
+git clone https://github.com/kumarsumit68439-code/nexus-ai.git
 cd NexusAI
 npm install
 npm run dev
@@ -164,4 +164,4 @@ NexusAI huwaruka kiotomatiki watoa huduma walioshindwa na kujaribu anayefuata. H
 
 - **[Kutatua matatizo](../guides/TROUBLESHOOTING.md)** — Masuala ya kawaida na marekebisho
 - **[Discord](https://discord.gg/U47eFqAXCn)** Msaada wa Jumuiya ya —
-- **[GitHub Masuala](https://github.com/cheaper-inference/NexusAI/issues)** — Ripoti hitilafu
+- **[GitHub Masuala](https://github.com/kumarsumit68439-code/nexus-ai/issues)** — Ripoti hitilafu

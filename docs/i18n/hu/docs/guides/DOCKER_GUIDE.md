@@ -39,7 +39,7 @@ docker run -d \
   --stop-timeout 40 \
   -p 20128:20128 \
   -v nexusai-data:/app/data \
-  cheaperinference/nexusai:latest
+  kumarsumit68439-code/nexusai:latest
 ```
 
 ## Környezeti fájllal
@@ -55,7 +55,7 @@ docker run -d \
   --env-file .env \
   -p 20128:20128 \
   -v nexusai-data:/app/data \
-  cheaperinference/nexusai:latest
+  kumarsumit68439-code/nexusai:latest
 ```
 
 ## Docker Compose
@@ -323,7 +323,7 @@ Memória viselkedése Docker ban:
 
 ### Futásidejű RAM kódoló ágensekhez
 
-Az 1 GiB Docker alapértelmezett dashboard/light-chat padló, nem pedig gyártási méret. A hosszú `POST /v1/responses` testek (üzenetek százai, eszközök tízei) több memóriában lévő gráfot is megőriznek a tömörítés során. Két egymást átfedő ~ 3 MiB / ~ 750k-token kérés megszakította a V8-at** 12 GiB** old-space (`FATAL ERROR: Reached heap limit`) és egy 16 GiB cgroup OOM is eltalált. Lásd: [#7849](https://github.com/cheaper-inference/NexusAI/issues/7849).
+Az 1 GiB Docker alapértelmezett dashboard/light-chat padló, nem pedig gyártási méret. A hosszú `POST /v1/responses` testek (üzenetek százai, eszközök tízei) több memóriában lévő gráfot is megőriznek a tömörítés során. Két egymást átfedő ~ 3 MiB / ~ 750k-token kérés megszakította a V8-at** 12 GiB** old-space (`FATAL ERROR: Reached heap limit`) és egy 16 GiB cgroup OOM is eltalált. Lásd: [#7849](https://github.com/kumarsumit68439-code/nexus-ai/issues/7849).
 
 Méret** cgroup `--memory` a kupac felett** — natív pufferek, SQLite és a tömörítés közbenső termékek a V8-on kívül helyezkednek el.
 
@@ -339,7 +339,7 @@ Méret** cgroup `--memory` a kupac felett** — natív pufferek, SQLite és a t�
 ```bash
 docker run -d --name nexusai --restart unless-stopped --stop-timeout 40 \
   -e NEXUSAI_MEMORY_MB=8192 --memory=10g \
-  -p 127.0.0.1:20128:20128 -v nexusai-data:/app/data cheaperinference/nexusai:latest
+  -p 127.0.0.1:20128:20128 -v nexusai-data:/app/data kumarsumit68439-code/nexusai:latest
 ```
 
 ## Kritikus környezeti változók
@@ -385,12 +385,12 @@ docker compose --profile base up -d --build
 
 ### Előre beépített gyökérkép + futásidejű alútvonal
 
-A közzétett `cheaperinference/nexusai:*` -képek a tartománygyökér számára készültek. Futás közben továbbra is beállíthatja `NEXUSAI_BASE_PATH` ; a tároló indításkor egyszer javítja a köteget. Párosítsa a megfelelő nyilvános eredettel:
+A közzétett `kumarsumit68439-code/nexusai:*` -képek a tartománygyökér számára készültek. Futás közben továbbra is beállíthatja `NEXUSAI_BASE_PATH` ; a tároló indításkor egyszer javítja a köteget. Párosítsa a megfelelő nyilvános eredettel:
 
 ```yaml
 services:
   nexusai:
-    image: cheaperinference/nexusai:latest
+    image: kumarsumit68439-code/nexusai:latest
     environment:
       NEXUSAI_BASE_PATH: /nexusai
       NEXT_PUBLIC_BASE_URL: https://myhostname.example.com/nexusai
@@ -417,7 +417,7 @@ NexusAI biztonságosan elérhető a Caddy automatikus SSL kiépítésével. Győ
 ```yaml
 services:
   nexusai:
-    image: cheaperinference/nexusai:latest
+    image: kumarsumit68439-code/nexusai:latest
     container_name: nexusai
     restart: unless-stopped
     volumes:
@@ -464,10 +464,10 @@ A végpontok alagútpaneljei (Cloudflare, Tailscale, ngrok) megjeleníthetők va
 
 | Kép                          | Címke    | Méret              | Leírás                                                   |
 | ---------------------------- | -------- | ------------------ | -------------------------------------------------------- |
-| `cheaperinference/nexusai` | `latest` | ~ 530 MB tömörítve | Legmagasabb** közzétett** stabil SemVer (nem git `main`) |
-| `cheaperinference/nexusai` | `3.8.54` | ~ 530 MB tömörítve | Rögzítse ezt a címkét GitOps hoz                         |
+| `kumarsumit68439-code/nexusai` | `latest` | ~ 530 MB tömörítve | Legmagasabb** közzétett** stabil SemVer (nem git `main`) |
+| `kumarsumit68439-code/nexusai` | `3.8.54` | ~ 530 MB tömörítve | Rögzítse ezt a címkét GitOps hoz                         |
 
-Ugyanazokat a képeket három tárhelyen teszik közzé, ugyanazokkal az architektúránkénti kivonatokkal: `cheaperinference/nexusai` (Docker Hub, a Cheaper Inference szervezet, 3.8.53-tól), `ghcr.io/cheaper-inference/nexusai` és a legacy `diegosouzapw/nexusai`, amely megőrzi lehívási előzményeit, és továbbra is megkap minden kiadást. A meglévő `diegosouzapw/nexusai` telepítések folyamatosan frissülnek; a kép nevének váltása nem kötelező. Az alábbi `:next` / `:next-web` kiadás előtti csatorna csak `diegosouzapw/nexusai` és GHCR számára érhető el.
+Ugyanazokat a képeket három tárhelyen teszik közzé, ugyanazokkal az architektúránkénti kivonatokkal: `kumarsumit68439-code/nexusai` (Docker Hub, a Cheaper Inference szervezet, 3.8.53-tól), `ghcr.io/cheaper-inference/nexusai` és a legacy `kumarsumit68439-code/nexusai`, amely megőrzi lehívási előzményeit, és továbbra is megkap minden kiadást. A meglévő `kumarsumit68439-code/nexusai` telepítések folyamatosan frissülnek; a kép nevének váltása nem kötelező. Az alábbi `:next` / `:next-web` kiadás előtti csatorna csak `kumarsumit68439-code/nexusai` és GHCR számára érhető el.
 
 Többplatformos jegyzék: `linux/amd64` + `linux/arm64` natív (Apple Silicon, AWS Graviton, Raspberry Pi). Docker automatikusan kiválasztja a megfelelő architektúrát; adja át `--platform linux/amd64` ha AMD64 emulációt kell kényszerítenie a ARM állomásokon.
 
@@ -502,8 +502,8 @@ Ha ezeket a szolgáltatókat használja, húzza ki annak a csatornának a `-web`
 A `next` csatorna minden lenyomáskor újraépül az aktuális alapértelmezett `release/v*` ágra, és közzéteszik AMD64 és ARM64 számára is. A régebbi karbantartási ágak nem írhatják felül. A csatorna lehúzható képet biztosít azokhoz a javításokhoz, amelyek a következő stabil címke levágása előtt egyesültek az aktív kiadási ágba.
 
 ```bash
-docker pull diegosouzapw/nexusai:next
-docker pull diegosouzapw/nexusai:next-web
+docker pull kumarsumit68439-code/nexusai:next
+docker pull kumarsumit68439-code/nexusai:next-web
 ```
 
 Docker Compose esetén írja felül a kiválasztott profil által használt képcímkét, majd húzza ki és hozza létre újra a szolgáltatást:
@@ -511,7 +511,7 @@ Docker Compose esetén írja felül a kiválasztott profil által használt kép
 ```yaml
 services:
   nexusai:
-    image: diegosouzapw/nexusai:next
+    image: kumarsumit68439-code/nexusai:next
 ```
 
 ```bash
@@ -524,14 +524,14 @@ docker compose up -d
 `next` egy lebegő megjelenés előtti csatorna. Bármilyen lenyomáskor megváltozhat az aktív kioldó ágra, és az is** éles használatra nem támogatott** . A kép kivonat rögzítése egy adott build kiértékelése közben:
 
 ```bash
-docker pull diegosouzapw/nexusai:next
-docker image inspect diegosouzapw/nexusai:next --format '{{index .RepoDigests 0}}'
+docker pull kumarsumit68439-code/nexusai:next
+docker image inspect kumarsumit68439-code/nexusai:next --format '{{index .RepoDigests 0}}'
 ```
 
 A tesztelés előtt készítsen biztonsági másolatot a NexusAI adatkötetről vagy a kötésen csatolt adatkönyvtárról. A visszaállításhoz állítsa vissza a korábban használt stabil verziót, vagy bontsa ki és hozza létre újra a tárolót:
 
 ```bash
-docker pull cheaperinference/nexusai:<stable-version>
+docker pull kumarsumit68439-code/nexusai:<stable-version>
 docker compose up -d
 ```
 
@@ -668,7 +668,7 @@ spec:
 
 `preStop` sleep lehetővé teszi, hogy a kube eldobja a szolgáltatás végpontjait SIGTERM előtt, így** új** a forgalom leáll, sújtja a haldokló folyamatot. Repülés közbeni `/v1/responses` SSE `SHUTDOWN_TIMEOUT_MS` (alapértelmezett 30 mp) lemerül nehézsúlyú belépési bérleti szerződések (#11015) révén. Azok az új kérések, amelyek még mindig elérik a folyamatot `503` + `Retry-After: 5` fájlt kapják. Az Üres végpont rés újra létrehozása addig, amíg a csere készen nem áll, kemény kimaradási — marad, amely a SQLite topológia, nem pedig próba hiba.
 
-Külső Postgres / több író HA is** nem** dokumentált készletút. Ha HA van szüksége, tartson meg egyetlen replikát, vagy futtasson egy topológiát, amelyet a projekt külön tesztelt és dokumentált. A Postgres/MySQL munka [#8075](https://github.com/cheaper-inference/NexusAI/issues/8075) ben él. Amíg ez kiszáll, az egyetlen támogatott módja a szaporításnak** nagy** `/v1/responses` kapacitás N független folyamat (következő rész), nem `replicas > 1` egy köteten.
+Külső Postgres / több író HA is** nem** dokumentált készletút. Ha HA van szüksége, tartson meg egyetlen replikát, vagy futtasson egy topológiát, amelyet a projekt külön tesztelt és dokumentált. A Postgres/MySQL munka [#8075](https://github.com/kumarsumit68439-code/nexus-ai/issues/8075) ben él. Amíg ez kiszáll, az egyetlen támogatott módja a szaporításnak** nagy** `/v1/responses` kapacitás N független folyamat (következő rész), nem `replicas > 1` egy köteten.
 
 ## Kiméretezés: N független folyamat
 
@@ -678,11 +678,11 @@ Egy Codex fiók másolatai nem használhatják fel önállóan az egyszer haszn�
 
 A passzív példány újraolvassa a kapcsolatot, amikor frissítésre van szükség, és csak egy másik, le nem járt hozzáférési jogkivonatot vesz át. Ellenkező esetben a frissítés le van tiltva a kapcsolat lejárta vagy inaktiválása nélkül, illetve a frissítési megszakító hibáinak számítása nélkül. A valódi upstream hitelesítési hibák továbbra is normál hibaelszámolást, exponenciális lehűlést és normál ügyfélhibát használnak; a fiók deaktiválása végleges marad. Szinkronizálja a tulajdonos elforgatott tokenjeit, mielőtt a hozzáférési jogkivonatok lejárnának (az alapértelmezett proaktív frissítési idő öt perc), vagy importálja újra a Codex auth fájlt. A passzív importálások a szolgáltatott tokeneket anélkül tárolják, hogy a jogkivonat végpontján érvényesítenék őket. A kézi dashboard/API frissítés `409 refresh_disabled` értéket adja vissza; az új OAuth bejelentkezési adatok változatlanok. Lásd [a környezeti referenciát](../reference/ENVIRONMENT.md#passive-codex-token-refresh).
 
-A One Node folyamat az** egy V8-as kupac** . Két egymást átfedő ~ 3 MiB / ~ 750k-token kódoló ágens, `POST /v1/responses` (RTK + Caveman) megszakítja ezt a kupacot ~ 12 Gi (`FATAL ERROR: Reached heap limit`) mellett, és OOM tud egy 16 Gi-s ccsoportot. Lásd: [#7849](https://github.com/cheaper-inference/NexusAI/issues/7849). Ez a mérés a** memória-költségvetés** figyelmeztetés, nem egy termék hard-max két egyidejű hosszú `/v1/responses`. A nehézsúlyú csevegés engedélyezését egy automatikusan származtatott feldolgozási bájt-költségkeret (`NEXUSAI_CHAT_MAX_INFLIGHT_BYTES`, `src/shared/middleware/admissionBudget.ts`) korlátozza, amely ugyanabból V8/cgroup plafonból áll. — felülbírálása (vagy az örökölt `NEXUSAI_CHAT_MAX_HEAVY_IN_FLIGHT` kérésszám-korlát beállítása) egy már méretű folyamaton újra bevezeti a megszakítást. Kis csevegés, `/healthz`, `/v1/models` és MCP** nem** abban a sapkában.
+A One Node folyamat az** egy V8-as kupac** . Két egymást átfedő ~ 3 MiB / ~ 750k-token kódoló ágens, `POST /v1/responses` (RTK + Caveman) megszakítja ezt a kupacot ~ 12 Gi (`FATAL ERROR: Reached heap limit`) mellett, és OOM tud egy 16 Gi-s ccsoportot. Lásd: [#7849](https://github.com/kumarsumit68439-code/nexus-ai/issues/7849). Ez a mérés a** memória-költségvetés** figyelmeztetés, nem egy termék hard-max két egyidejű hosszú `/v1/responses`. A nehézsúlyú csevegés engedélyezését egy automatikusan származtatott feldolgozási bájt-költségkeret (`NEXUSAI_CHAT_MAX_INFLIGHT_BYTES`, `src/shared/middleware/admissionBudget.ts`) korlátozza, amely ugyanabból V8/cgroup plafonból áll. — felülbírálása (vagy az örökölt `NEXUSAI_CHAT_MAX_HEAVY_IN_FLIGHT` kérésszám-korlát beállítása) egy már méretű folyamaton újra bevezeti a megszakítást. Kis csevegés, `/healthz`, `/v1/models` és MCP** nem** abban a sapkában.
 
 ### Egy folyamat: több mint két hosszú `/v1/responses`
 
-A** egészséges** folyamat (halom `NEXUSAI_CHAT_ADMISSION_HEAP_SHED_RATIO` alatt, alapértelmezett `0.75`)** május** futtasson kettőnél több egyidejű hosszú `POST /v1/responses` ha az egész folyamatra kiterjedő inflight-byte költségvetésben (`NEXUSAI_CHAT_MAX_INFLIGHT_BYTES` / #10110) még van hely. `NEXUSAI_CHAT_LARGE_BODY_BYTES` (alapértelmezett 256 KiB) értéknél nagyobb testek ugyanazt a nehézsúlyú bérletet veszik fel, mint a szerkezetigényes kérések, és ugyanazt a [#10437](https://github.com/cheaper-inference/NexusAI/pull/10437) `tryAcquireHealthyHeadroom` escape-t (`NEXUSAI_CHAT_ADMISSION_HEALTHY_HEADROOM`) használják. Több tíz egyidejű hosszú SSE kliens (az operátoroknak gyakran 40-50-re van szükségük) a** memória-költségvetés** kérdés — méret kupac + primary/headroom slot + `NEXUSAI_CHAT_MAX_INFLIGHT_BYTES` — nem kemény „max 2” termékkorlát. A nyomás alatt álló kupac továbbra is lemerül az újrapróbálható `503`, így #7849 nem tér vissza.
+A** egészséges** folyamat (halom `NEXUSAI_CHAT_ADMISSION_HEAP_SHED_RATIO` alatt, alapértelmezett `0.75`)** május** futtasson kettőnél több egyidejű hosszú `POST /v1/responses` ha az egész folyamatra kiterjedő inflight-byte költségvetésben (`NEXUSAI_CHAT_MAX_INFLIGHT_BYTES` / #10110) még van hely. `NEXUSAI_CHAT_LARGE_BODY_BYTES` (alapértelmezett 256 KiB) értéknél nagyobb testek ugyanazt a nehézsúlyú bérletet veszik fel, mint a szerkezetigényes kérések, és ugyanazt a [#10437](https://github.com/kumarsumit68439-code/nexus-ai/pull/10437) `tryAcquireHealthyHeadroom` escape-t (`NEXUSAI_CHAT_ADMISSION_HEALTHY_HEADROOM`) használják. Több tíz egyidejű hosszú SSE kliens (az operátoroknak gyakran 40-50-re van szükségük) a** memória-költségvetés** kérdés — méret kupac + primary/headroom slot + `NEXUSAI_CHAT_MAX_INFLIGHT_BYTES` — nem kemény „max 2” termékkorlát. A nyomás alatt álló kupac továbbra is lemerül az újrapróbálható `503`, így #7849 nem tér vissza.
 
 To** halmokat szaporítani** (független V8-as régi terek)** ma** :
 
@@ -703,7 +703,7 @@ Vázlat összeállítása (két kupac, két kötet — nem `deploy.replicas: 2`)
 ```yaml
 services:
   nexusai-a:
-    image: diegosouzapw/nexusai:3.8.49
+    image: kumarsumit68439-code/nexusai:3.8.49
     environment:
       DATA_DIR: /app/data
       NEXUSAI_MEMORY_MB: "12288"
@@ -712,7 +712,7 @@ services:
     volumes: [nexusai-a-data:/app/data]
     ports: ["20128:20128"]
   nexusai-b:
-    image: diegosouzapw/nexusai:3.8.49
+    image: kumarsumit68439-code/nexusai:3.8.49
     environment:
       DATA_DIR: /app/data
       NEXUSAI_MEMORY_MB: "12288"
@@ -725,7 +725,7 @@ volumes:
   nexusai-b-data:
 ```
 
-A folyamat közbeni sűrűség (a HTTP izolátum tömörítése) [#11023](https://github.com/cheaper-inference/NexusAI/issues/11023). A megosztott tartós állapot egyik logikai fürtje a [#8075](https://github.com/cheaper-inference/NexusAI/issues/8075).
+A folyamat közbeni sűrűség (a HTTP izolátum tömörítése) [#11023](https://github.com/kumarsumit68439-code/nexus-ai/issues/11023). A megosztott tartós állapot egyik logikai fürtje a [#8075](https://github.com/kumarsumit68439-code/nexus-ai/issues/8075).
 
 ## Gemini regionális hibák Docker n belül
 
@@ -748,7 +748,7 @@ Cserélje le `nexusai` az Ön által futtatott szolgáltatással (például `nex
 
 ### Gazdaszintű alternatíva: működő IPv6 és feloldó házirend
 
-A [#12762](https://github.com/cheaper-inference/NexusAI/issues/12762) riportere visszaállította a hozzáférést a környezetükbe IPv6 tároló engedélyezésével és a glibc cím kiválasztásának megváltoztatásával. Kezelje ezt környezet-specifikus alternatívaként. A feloldó beállításainak módosítása előtt ellenőrizze a működő gazdagép IPv6, tároló egress/routing és tűzfal szabályait. A privát ULA -cím önmagában nem hoz létre nyilvános IPv6 kapcsolatot.
+A [#12762](https://github.com/kumarsumit68439-code/nexus-ai/issues/12762) riportere visszaállította a hozzáférést a környezetükbe IPv6 tároló engedélyezésével és a glibc cím kiválasztásának megváltoztatásával. Kezelje ezt környezet-specifikus alternatívaként. A feloldó beállításainak módosítása előtt ellenőrizze a működő gazdagép IPv6, tároló egress/routing és tűzfal szabályait. A privát ULA -cím önmagában nem hoz létre nyilvános IPv6 kapcsolatot.
 
 A Compose alapértelmezett hálózatához már csatolt szolgáltatások esetében ez a töredék engedélyezi IPv6 azon a hálózaton; megőrzi a többi szolgáltatást, portokat, köteteket és konfigurációt:
 

@@ -18,7 +18,7 @@ const {
   reconcile,
 } = mod;
 
-const REPO = "cheaper-inference/NexusAI";
+const REPO = "kumarsumit68439-code/nexus-ai";
 const link = (n: number) => `[#${n}](https://github.com/${REPO}/pull/${n})`;
 
 test("primaryRefs: /pull links and the LAST #N count, incidental mentions do not", () => {
@@ -64,7 +64,7 @@ test("addCredit: appends, extends a trailing thanks group, skips maintainer and 
   assert.equal(addCredit("- x (#1) — thanks @alice", ["bob"]), "- x (#1) — thanks @alice / @bob");
   assert.equal(addCredit("- x (#1 — thanks @alice)", ["bob"]), "- x (#1 — thanks @alice / @bob)");
   assert.equal(
-    addCredit("- x (#1) — thanks @alice", ["alice", "diegosouzapw"]),
+    addCredit("- x (#1) — thanks @alice", ["alice", "kumarsumit68439-code"]),
     "- x (#1) — thanks @alice"
   );
   assert.equal(
@@ -181,7 +181,7 @@ test("reconcile: a bullet citing the ISSUE a PR closes does not cover that PR (v
     coauthors: [],
   });
   const rows = [
-    row("aaaaaaaaa1aaaa", 16000, "fix(auth): maintainer thing (#16000)", "diegosouzapw"),
+    row("aaaaaaaaa1aaaa", 16000, "fix(auth): maintainer thing (#16000)", "kumarsumit68439-code"),
     row(
       "bbbbbbbbb2bbbb",
       15703,
@@ -198,7 +198,7 @@ test("reconcile: a bullet citing the ISSUE a PR closes does not cover that PR (v
     closingIssuesReferences: closes.map((n) => ({ number: n })),
   });
   const prs = [
-    pr(16000, "diegosouzapw"),
+    pr(16000, "kumarsumit68439-code"),
     pr(15703, "lacijowo", [15700]), // closes #15700, which the maintainer bullet cites
     pr(15754, "timootten", [15750]),
   ];
@@ -279,17 +279,17 @@ test("rankAuthors: consolidates display-name drift by PR login, excludes bots", 
 test("rankAuthors: credits the maintainer and GitHub commit authors under their own login", () => {
   const rows = [
     { authorName: "Diego Rodrigues de Sa e Souza", prAuthor: "alice" },
-    { authorName: "diegosouzapw", prAuthor: "alice" },
-    { authorName: "local alias", authorEmail: "diegosouzapw@example.com", prAuthor: "alice" },
+    { authorName: "kumarsumit68439-code", prAuthor: "alice" },
+    { authorName: "local alias", authorEmail: "kumarsumit68439-code@example.com", prAuthor: "alice" },
     { authorName: "Alice C", authorEmail: "123+alice@users.noreply.github.com", prAuthor: null },
     { authorName: "Alice", authorEmail: "alice@users.noreply.github.com", prAuthor: "bob" },
     { authorName: "Alice C", authorEmail: "alice@example.com", prAuthor: "alice" },
   ];
   const { top, counts } = rankAuthors(rows);
-  assert.deepEqual(counts, { diegosouzapw: 3, alice: 3 });
+  assert.deepEqual(counts, { kumarsumit68439-code: 3, alice: 3 });
   assert.deepEqual(top, [
     ["Alice C (@alice)", 3],
-    ["diegosouzapw", 3],
+    ["kumarsumit68439-code", 3],
   ]);
 });
 
@@ -322,7 +322,7 @@ test("rankAuthors: a maintainer commit in a contributor's queue PR retains its o
     queueRow(34, "Diego Rodrigues de Sa e Souza", "alice"),
     queueRow(34, "Alice", "alice"),
   ];
-  assert.deepEqual(rankAuthors(rows).counts, { alice: 1, diegosouzapw: 1 });
+  assert.deepEqual(rankAuthors(rows).counts, { alice: 1, kumarsumit68439-code: 1 });
 });
 
 test("rankAuthors: a PR landed by merge commit counts once for each author", () => {
@@ -453,7 +453,7 @@ test("reconcile: folds fragments under the version section, credits by fragment 
     {
       hash: "c2c2c2c2c2cccc",
       date: "2026-08-26",
-      authorName: "diegosouzapw",
+      authorName: "kumarsumit68439-code",
       authorEmail: "d@x",
       subject: "feat(models): recreated (#11887)",
       refs: [11887],
@@ -483,7 +483,7 @@ test("reconcile: folds fragments under the version section, credits by fragment 
     {
       hash: "f5f5f5f5f5ffff",
       date: "2026-08-28",
-      authorName: "diegosouzapw",
+      authorName: "kumarsumit68439-code",
       authorEmail: "d@x",
       subject: "chore(release): open v3.8.51 development cycle",
       refs: [],
@@ -493,7 +493,7 @@ test("reconcile: folds fragments under the version section, credits by fragment 
     {
       hash: "0606060606aaaa",
       date: "2026-08-29",
-      authorName: "diegosouzapw",
+      authorName: "kumarsumit68439-code",
       authorEmail: "d@x",
       subject: "fix(streaming): sanitize (#12457)",
       refs: [12457],
@@ -512,7 +512,7 @@ test("reconcile: folds fragments under the version section, credits by fragment 
     {
       number: 11887,
       title: "recreated",
-      author: { login: "diegosouzapw" },
+      author: { login: "kumarsumit68439-code" },
       body: "",
       closingIssuesReferences: [],
     },
@@ -533,7 +533,7 @@ test("reconcile: folds fragments under the version section, credits by fragment 
     {
       number: 12457,
       title: "sanitize",
-      author: { login: "diegosouzapw" },
+      author: { login: "kumarsumit68439-code" },
       body: "",
       closingIssuesReferences: [],
     },

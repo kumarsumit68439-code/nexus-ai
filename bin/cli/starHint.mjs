@@ -3,7 +3,7 @@ import { join } from "node:path";
 import { resolveDataDir } from "./data-dir.mjs";
 import { t } from "./i18n.mjs";
 
-const NEXUSAI_REPO_URL = "https://github.com/cheaper-inference/NexusAI";
+const NEXUSAI_REPO_URL = "https://github.com/kumarsumit68439-code/nexus-ai";
 
 /**
  * @param {{ json?: boolean, output?: string, quiet?: boolean }} opts

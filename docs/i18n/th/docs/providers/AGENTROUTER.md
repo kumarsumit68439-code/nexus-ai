@@ -51,7 +51,7 @@ docker run -d --name nexusai \
   -p 20128:20128 \
   -v nexusai-data:/app/data \
   -e ENABLE_CC_COMPATIBLE_PROVIDER=true \
-  cheaperinference/nexusai:latest
+  kumarsumit68439-code/nexusai:latest
 ```
 
 หลังจากรีสตาร์ต แดชบอร์ดจะแสดงตัวเลือก **Add Claude Code Compatible** เพิ่มเติมจากขั้นตอนการตั้งค่าที่เข้ากันได้กับ OpenAI และ Anthropic ซึ่งมีอยู่แล้ว

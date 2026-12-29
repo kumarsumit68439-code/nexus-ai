@@ -4,7 +4,7 @@
 
 ---
 
-> **Статус:** Принял ·** Контекст:** [#5670](https://github.com/cheaper-inference/NexusAI/issues/5670), [#5603](https://github.com/cheaper-inference/NexusAI/issues/5603) ·** Договор:** `domain/routing/routerBackends.ts` (введенный код — реестра попадает в [#5868](https://github.com/cheaper-inference/NexusAI/pull/5868) )
+> **Статус:** Принял ·** Контекст:** [#5670](https://github.com/kumarsumit68439-code/nexus-ai/issues/5670), [#5603](https://github.com/kumarsumit68439-code/nexus-ai/issues/5603) ·** Договор:** `domain/routing/routerBackends.ts` (введенный код — реестра попадает в [#5868](https://github.com/kumarsumit68439-code/nexus-ai/pull/5868) )
 
 Этот ADR определяет, как движки, совместимые с `ts` (native), `bifrost`, `cliproxy`, `9router` и VibeProxy, связаны друг с другом, поэтому участники перестают путать две вещи, которые архитектурно различны. В нем документируется типизированный реестр, созданный в ходе работы с реестром маршрутизатора, как единственный источник достоверных данных для этой модели.
 
@@ -32,7 +32,7 @@
 
 ## Реестр — единственный источник достоверной информации
 
-Контракт `domain/routing/routerBackends.ts` (код находится в [#5868](https://github.com/cheaper-inference/NexusAI/pull/5868) ) один раз объявляет каждый механизм с его жизненным циклом, возможностями, идентификатором службы, портом по умолчанию, конфигурацией работоспособности и поддержкой телеметрии. Потребители ищут двигатели через `getRouterBackend(id)`, `listRouterBackends()` и `listRouterBackendsByCapability(cap)` вместо того, чтобы создавать для каждой коляски специальный корпус.
+Контракт `domain/routing/routerBackends.ts` (код находится в [#5868](https://github.com/kumarsumit68439-code/nexus-ai/pull/5868) ) один раз объявляет каждый механизм с его жизненным циклом, возможностями, идентификатором службы, портом по умолчанию, конфигурацией работоспособности и поддержкой телеметрии. Потребители ищут двигатели через `getRouterBackend(id)`, `listRouterBackends()` и `listRouterBackendsByCapability(cap)` вместо того, чтобы создавать для каждой коляски специальный корпус.
 
 | Бэкэнд      | Жизненный цикл | Сервис (ось А) | Серверная часть реле (ось B) | Здоровье      | Порт по умолчанию |
 | ----------- | -------------- | -------------- | ---------------------------- | ------------- | ----------------- |
@@ -42,7 +42,7 @@
 | `9router`   | `supervised`   | `9router`      | — (провайдер)                | `/api/health` | 20130             |
 | `vibeproxy` | `external`     | —              | — (адаптер провайдера)       | `/v1/models`  | —                 |
 
-¹ Продвижение Bifrost на встроенную службу `supervised` (installable/startable из `/api/services/bifrost/`) отслеживается в [#5817](https://github.com/cheaper-inference/NexusAI/pull/5817) ; до тех пор, пока он не объединится, Bifrost будет `external` -only (доступен только через `BIFROST_BASE_URL`).
+¹ Продвижение Bifrost на встроенную службу `supervised` (installable/startable из `/api/services/bifrost/`) отслеживается в [#5817](https://github.com/kumarsumit68439-code/nexus-ai/pull/5817) ; до тех пор, пока он не объединится, Bifrost будет `external` -only (доступен только через `BIFROST_BASE_URL`).
 
 `capabilities` (`chat`, `responses`, `streaming`, `tools`, `vision`, `oauth-backed`, `dashboard-embed`, `model-sync`, `native-hot-path`) позволяет вызывающим объектам фильтровать по тому, что на самом деле может делать движок, вместо жесткого кодирования ветвей для каждого идентификатора.
 
@@ -83,7 +83,7 @@
   - `ts` /post-fallback: собственный конвейер `open-sse` translator/executor.
 - **Остывать:** Время восстановления отказа per-`baseUrl` в `bifrostCooldown.ts`.
 
-Выбор** сегодня «все или ничего» на эстафетном уровне** — в `release/v3.8.43` нет замены механизма для каждого поставщика или для каждого запроса. Шлюз для каждого запроса добавляется посредством работы с дополнительным манифестом ( [#5869](https://github.com/cheaper-inference/NexusAI/pull/5869) Manifest + [#5870](https://github.com/cheaper-inference/NexusAI/pull/5870) `shouldTryBifrostForRequest`), который позволяет `auto` маршрутизировать через Bifrost только поставщиков, отвечающих критериям манифеста.
+Выбор** сегодня «все или ничего» на эстафетном уровне** — в `release/v3.8.43` нет замены механизма для каждого поставщика или для каждого запроса. Шлюз для каждого запроса добавляется посредством работы с дополнительным манифестом ( [#5869](https://github.com/kumarsumit68439-code/nexus-ai/pull/5869) Manifest + [#5870](https://github.com/kumarsumit68439-code/nexus-ai/pull/5870) `shouldTryBifrostForRequest`), который позволяет `auto` маршрутизировать через Bifrost только поставщиков, отвечающих критериям манифеста.
 
 ## Интеграция с панелью управления
 

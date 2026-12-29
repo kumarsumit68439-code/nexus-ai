@@ -970,7 +970,7 @@
       "notRequired": "現在、レーダーにはGitHubスターは必要ありません。",
       "forgotten": "レーダースターの認証をクリアしました。",
       "not_starred": "あなたのスターはまだ見つかりませんでした。リポジトリにスターを付けて、再度確認します。",
-      "recheckHint": "https://github.com/cheaper-inference/NexusAI,にアクセスしてから、オムニルート レーダー スター--recheckを実行します。",
+      "recheckHint": "https://github.com/kumarsumit68439-code/nexus-ai,にアクセスしてから、オムニルート レーダー スター--recheckを実行します。",
       "expired": "GitHub認証の有効期限が切れました。コマンドを再度実行します。",
       "denied": "GitHub承認が拒否されました。",
       "tryLater": "レーダースターの検証は一時的に利用できなくなります。後でもう一度試してください。",

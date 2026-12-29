@@ -71,7 +71,7 @@ Claudeコードは、復元された構成を使用して応答する必要が�
 
 > NexusAIまだ実行されている間に、最初に[クライアント構成を元に戻します](#revert-client-configuration)。
 
-グローバル npm インストールには`nexusai uninstall`コマンド (v3.8.56 +) があります。 `nexusai` PM2プロセスが存在する場合はそれを削除し、グローバル npm パッケージを削除します。ソース チェックアウトからは、同じアンインストーラーが`npm run uninstall`および`npm run uninstall:full`として実行されます。 `npm run uninstall`グローバル パッケージをスキップするため、 `npm uninstall -g nexusai`を使用してグローバル パッケージを削除します。
+グローバル npm インストールには`nexusai uninstall`コマンド (v1.0.0 +) があります。 `nexusai` PM2プロセスが存在する場合はそれを削除し、グローバル npm パッケージを削除します。ソース チェックアウトからは、同じアンインストーラーが`npm run uninstall`および`npm run uninstall:full`として実行されます。 `npm run uninstall`グローバル パッケージをスキップするため、 `npm uninstall -g nexusai`を使用してグローバル パッケージを削除します。
 
 ### データを保管する
 
@@ -139,9 +139,9 @@ docker rm nexusai
 docker volume rm nexusai-data
 
 # (Optional) Remove the image
-docker rmi cheaperinference/nexusai:latest
+docker rmi kumarsumit68439-code/nexusai:latest
 # Older installs pulled the legacy name:
-docker rmi diegosouzapw/nexusai:latest
+docker rmi kumarsumit68439-code/nexusai:latest
 ```
 
 ### Docker作成

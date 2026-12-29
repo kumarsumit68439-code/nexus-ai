@@ -48,7 +48,7 @@ export function deriveConfigFromRegistryModelsUrl(
       };
     }
     let parseResponse = parseRegistryModelsResponse;
-    if (entry.id === "cheaperinference") parseResponse = parseCheaperInferenceModels;
+    if (entry.id === "kumarsumit68439-code") parseResponse = parseCheaperInferenceModels;
     // Inferbase lists paid and pinned models upstream, while the executor exposes Auto.
     if (entry.id === "inferbase") parseResponse = parseInferbaseModels;
     return {

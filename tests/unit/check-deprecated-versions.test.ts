@@ -14,7 +14,7 @@ test("reports an old version attributed to NexusAI on its original line", () => 
 test("reports old prose versions, npm pins, and Docker tags on the same line", () => {
   const claims = [
     "npm install nexusai@2.1.0",
-    "docker pull diegosouzapw/nexusai:3.4.1",
+    "docker pull kumarsumit68439-code/nexusai:3.4.1",
     "Run NexusAI 1.9.0",
     "NEXUSAI VERSION 3.6.12",
   ].join(" | ");

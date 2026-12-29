@@ -22,7 +22,7 @@ O conjunto de regras "Exigir portões verdes na libertação ativa" exige `Gate 
 2. Abra um pull request para o ramal do comboio. Valide esse PR com o seu próprio CI completo na ponta base atual. Verifique novamente a ponta da base e as cabeças dos membros aprovadas antes de aterrar. Atualize o comboio e o seu CI quando o candidato validado mudar.
 3. Ligue o comboio PR à terra com um commit de fusão no modo de fila aplicável. No modo ao vivo, o método de destino `merge-ff` da fila preserva os commits de fusão. Os bosses dos membros originais tornam-se acessíveis a partir do branch de lançamento. GitHub marca o membro PRs como fundido e os commits mantêm os seus autores.
 
-Um exemplo público é [PR #21071](https://github.com/cheaper-inference/NexusAI/pull/21071). Combinou 18 membros PRs e chegou com um commit de fusão a 24/11/2026.
+Um exemplo público é [PR #21071](https://github.com/kumarsumit68439-code/nexus-ai/pull/21071). Combinou 18 membros PRs e chegou com um commit de fusão a 24/11/2026.
 
 Uma sincronização de `main` para o próximo branch de lançamento também chega através de um commit de fusão. Preservar a ancestralidade `main` é necessário para sincronizações posteriores. Consulte [Isolamento da árvore de trabalho](WORKTREE_ISOLATION.md#sync-back-landings-are-merge-commits-never-squash).
 

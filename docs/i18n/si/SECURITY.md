@@ -9,7 +9,7 @@
 ඔබ NexusAI හි ආරක්ෂක දුර්වලතාවයක් සොයා ගන්නේ නම්, කරුණාකර එය වගකීමෙන් වාර්තා කරන්න:
 
 1. **DO NOT** පොදු GitHub නිකුතුවක් විවෘත කරන්න
-2. [GitHub ආරක්ෂක උපදේශන](https://github.com/cheaper-inference/NexusAI/security/advisories/new) භාවිතා කරන්න
+2. [GitHub ආරක්ෂක උපදේශන](https://github.com/kumarsumit68439-code/nexus-ai/security/advisories/new) භාවිතා කරන්න
 3. ඇතුළත් කරන්න: විස්තරය, ප්‍රතිනිෂ්පාදන පියවර සහ විභව බලපෑම
 
 ## ප්රතිචාර කාලරාමුව
@@ -37,7 +37,7 @@
 
 - **`stable/v3` ට ලැබෙන දේ:** දෝෂ නිවැරදි කිරීම්, ආරක්ෂක පැච් සහ සැපයුම්කරු යාවත්කාලීන. නව විශේෂාංග v4 නාලිකාවට යයි; LTS රේඛාව ස්ථාවරත්වය-පළමු වේ. `npm install nexusai` ( `latest` dist-tag) මුළු v4 චක්‍රය තුළම v3 මත පවතී.
 - **කවුළු කාලය:** `stable/v3` ලබා ගනී** 3.9.0 කපා හැරීමෙන් පසු මාස 12ක් සඳහා ආරක්ෂක නිවැරදි කිරීම් සහ විවේචනාත්මක ප්‍රතිගමනයන්, හෝ v4.0.0 `latest` — ලෙස ප්‍රකාශයට පත් කිරීමෙන් පසු දින 90ක් දක්වා ඉන් පසුව කුමක් වේද** . ප්‍රතිඵලයක් ලෙස ලැබෙන අවසන් දිනය 3.9.0 නිකුතු සටහන් වල සහ කැපීම සිදු වූ විට [`ROADMAP.md`](../../../ROADMAP.md) හි සටහන් වේ.
-- **LTS රේඛාවේ අවදානමක් වාර්තා කිරීම:** — වෙනත් ඕනෑම අනුවාදයක් මෙන් එකම නාලිකාව පුද්ගලික [GitHub ආරක්ෂක උපදේශනයකි](https://github.com/cheaper-inference/NexusAI/security/advisories/new), කිසි විටෙකත් පොදු ගැටළුවක් නොවේ. ඔබ පරීක්‍ෂා කළ අනුවාදය කියන්න (උදාහරණයක් ලෙස `3.9.2`); `stable/v3` හි ඉඩම සවි කර v4 වෙත ඉදිරියට ගෙන යනු ලැබේ.
+- **LTS රේඛාවේ අවදානමක් වාර්තා කිරීම:** — වෙනත් ඕනෑම අනුවාදයක් මෙන් එකම නාලිකාව පුද්ගලික [GitHub ආරක්ෂක උපදේශනයකි](https://github.com/kumarsumit68439-code/nexus-ai/security/advisories/new), කිසි විටෙකත් පොදු ගැටළුවක් නොවේ. ඔබ පරීක්‍ෂා කළ අනුවාදය කියන්න (උදාහරණයක් ලෙස `3.9.2`); `stable/v3` හි ඉඩම සවි කර v4 වෙත ඉදිරියට ගෙන යනු ලැබේ.
 - **LTS කප්පාදුවේ ආරක්ෂක පදනම:** මනින ලද ස්කෑනර් තත්වය, මාර්ග ආරක්ෂකයා සහ පොදු අක්තපත්‍ර සාක්ෂි [`docs/security/LTS_SECURITY_BASELINE.md`](../../security/LTS_SECURITY_BASELINE.md) හි සටහන් කර ඇත.
 
 ---
@@ -202,7 +202,7 @@ docker run -d \
   -e JWT_SECRET="$(openssl rand -base64 48)" \
   -e API_KEY_SECRET="$(openssl rand -hex 32)" \
   -e STORAGE_ENCRYPTION_KEY="$(openssl rand -hex 32)" \
-  cheaperinference/nexusai:latest
+  kumarsumit68439-code/nexusai:latest
 ```
 
 ---

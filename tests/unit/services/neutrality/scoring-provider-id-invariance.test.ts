@@ -48,7 +48,7 @@ for (const [pack, weights] of Object.entries(weightPacks)) {
   test(`${pack} preserves score and rank when matching candidates swap sponsor IDs`, (t) => {
     // Manifest factors call classifyTier(provider, model). Give every fixture the same price
     // via the real in-memory pricing snapshot, and confirm the tiers before comparing scores.
-    const [{ model }] = makeMatchedCandidates("cheaperinference");
+    const [{ model }] = makeMatchedCandidates("kumarsumit68439-code");
     const fixturePrice = { [model]: { input: 0.5, output: 1 } };
     setTierPricingSnapshot(
       Object.fromEntries(

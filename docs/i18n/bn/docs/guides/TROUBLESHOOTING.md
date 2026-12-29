@@ -225,7 +225,7 @@ Avast এবং AVG একটি হিউরিস্টিক চালায�
      [System.IO.File]::ReadAllBytes("$PWD\NexusAI.Setup.<version>.exe"))
    [Convert]::ToBase64String($b)
    ```
-   আউটপুট অবশ্যই `latest.yml` → `sha512` সাথে মিলবে। যদি এটি না হয়, ফাইলটি মুছুন এবং শুধুমাত্র [GitHub রিলিজ পৃষ্ঠা](https://github.com/cheaper-inference/NexusAI/releases) থেকে পুনরায় ডাউনলোড করুন।
+   আউটপুট অবশ্যই `latest.yml` → `sha512` সাথে মিলবে। যদি এটি না হয়, ফাইলটি মুছুন এবং শুধুমাত্র [GitHub রিলিজ পৃষ্ঠা](https://github.com/kumarsumit68439-code/nexus-ai/releases) থেকে পুনরায় ডাউনলোড করুন।
 2. **পুনরুদ্ধার + বাদ** — কোয়ারেন্টাইন থেকে রোলড-ব্যাক আইটেমগুলি পুনরুদ্ধার করুন এবং `%LOCALAPPDATA%\Programs\NexusAI` (Kaspersky → সেটিংস → হুমকি এবং বর্জন) এর জন্য একটি বর্জন যোগ করুন, তারপর পুনরায় ইনস্টল করুন।
 3. **মিথ্যা পজিটিভ রিপোর্ট করুন** — <https://opentip.kaspersky.com/>. ব্যবহারকারীর জমা দেওয়া FP রিপোর্ট সত্যিকারের অনুমোদন তালিকার গতি বাড়ায়।
 
@@ -409,7 +409,7 @@ v3.8.0-এর _আগে_ ইমপোর্ট করা সংযোগগু�
 2. **স্থায়ী সমাধান:** আপনার `docker run` কমান্ডে `-p 127.0.0.1:20128:20128` ব্যবহার করে স্পষ্টভাবে IPv4-এ বাইন্ড করুন:
    ```bash
    docker run -d --name nexusai --restart unless-stopped --stop-timeout 40 \
-     -p 127.0.0.1:20128:20128 -v nexusai-data:/app/data cheaperinference/nexusai:latest
+     -p 127.0.0.1:20128:20128 -v nexusai-data:/app/data kumarsumit68439-code/nexusai:latest
    ```
    এটি IPv4 বাইন্ড বাধ্যতামূলক করে এবং হোস্টের সব ইন্টারফেসে প্রক্সি প্রকাশ করাও এড়ায়।
 
@@ -809,7 +809,7 @@ nexusai serve --ready-timeout 180000
 
 ## এখনও আটকে আছে?
 
-- **GitHub সমস্যা** : [github.com/cheaper-inference/NexusAI/issues](https://github.com/cheaper-inference/NexusAI/issues)
+- **GitHub সমস্যা** : [github.com/kumarsumit68439-code/nexus-ai/issues](https://github.com/kumarsumit68439-code/nexus-ai/issues)
 - **স্থাপত্য** : অভ্যন্তরীণ বিবরণের জন্য [`docs/architecture/ARCHITECTURE.md`](../architecture/ARCHITECTURE.md) দেখুন
 - **API রেফারেন্স** : সব শেষ পয়েন্টের জন্য [`docs/reference/API_REFERENCE.md`](../reference/API_REFERENCE.md) দেখুন
 - **স্বাস্থ্য ড্যাশবোর্ড** : চেক করুন** ড্যাশবোর্ড → স্বাস্থ্য** রিয়েল-টাইম সিস্টেম স্ট্যাটাসের জন্য

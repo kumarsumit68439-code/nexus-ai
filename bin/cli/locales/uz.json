@@ -970,7 +970,7 @@
       "notRequired": "Radar hozirda GitHub yulduzini talab qilmaydi.",
       "forgotten": "Radar yulduzi ruxsati tozalandi.",
       "not_starred": "Yulduzingizni hali topa olmadik. Repozitoriyni yulduzcha bilan belgilang, keyin yana tekshiring.",
-      "recheckHint": "https://github.com/cheaper-inference/NexusAI, tashrif buyuring, keyin nexusai radar star --recheck ishga tushiring.",
+      "recheckHint": "https://github.com/kumarsumit68439-code/nexus-ai, tashrif buyuring, keyin nexusai radar star --recheck ishga tushiring.",
       "expired": "GitHub avtorizatsiya muddati tugadi. Buyruqni qayta ishga tushiring.",
       "denied": "GitHub ruxsati rad etildi.",
       "tryLater": "Radar yulduzini tekshirish vaqtincha ishlamayapti. Keyinroq qayta urinib ko‘ring.",

@@ -57,8 +57,8 @@ test("bare-model inference names only the approved providers in its preference r
 
 test("explicit catalog prefixes bypass bare-model preferences for shared model IDs", async () => {
   const fixtures = [
-    ["cheaperinference", "cheaperinference", "gpt-5.5"],
-    ["cinf", "cheaperinference", "gpt-5.5"],
+    ["kumarsumit68439-code", "kumarsumit68439-code", "gpt-5.5"],
+    ["cinf", "kumarsumit68439-code", "gpt-5.5"],
     ["openai", "openai", "gpt-5.5"],
     ["codex", "codex", "gpt-5.5"],
     ["kmc", "kimi-coding", "k3"],
@@ -85,8 +85,8 @@ test("explicit catalog prefixes bypass bare-model preferences for shared model I
 
 test("tied active static candidates preserve provider registry declaration order", () => {
   const registryOrder = Object.keys(REGISTRY);
-  assert.ok(registryOrder.includes("openrouter") && registryOrder.includes("cheaperinference"));
-  assert.ok(registryOrder.indexOf("openrouter") < registryOrder.indexOf("cheaperinference"));
+  assert.ok(registryOrder.includes("openrouter") && registryOrder.includes("kumarsumit68439-code"));
+  assert.ok(registryOrder.indexOf("openrouter") < registryOrder.indexOf("kumarsumit68439-code"));
   const catalogOrder = Object.keys(generateModels());
   for (const alias of ["openrouter", "cinf"]) assert.ok(catalogOrder.includes(alias), alias);
   assert.ok(catalogOrder.indexOf("openrouter") < catalogOrder.indexOf("cinf"));

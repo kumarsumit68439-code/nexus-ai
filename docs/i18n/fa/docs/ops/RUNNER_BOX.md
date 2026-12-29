@@ -67,7 +67,7 @@ ssh root@192.168.0.113 'chmod +x /opt/nexusai-ops/runner-janitor.sh; apt-get ins
 unit، زنجیرهٔ `Runner.Worker → npm → next-build` زنده بماند — یک build یتیم، بدون
 هیچ job متصلی، همچنان RAM و CPU مصرف میکند. هر unit مربوط به NexusAI یک drop-in
 در مسیر
-(`/etc/systemd/system/actions.runner.diegosouzapw-NexusAI.<name>.service.d/10-killmode.conf`)
+(`/etc/systemd/system/actions.runner.kumarsumit68439-code-NexusAI.<name>.service.d/10-killmode.conf`)
 با `KillMode=mixed` دارد: ابتدا SIGTERM برای listener و سپس در زمان `TimeoutStop`،
 SIGKILL برای کل cgroup ارسال میشود. این تنظیم در راهاندازی مجدد بعدی unit اعمال میشود —
 هر بار **فقط یک runner و تنها زمانی که بیکار است** راهاندازی مجدد شود؛ بررسی بیکار بودن

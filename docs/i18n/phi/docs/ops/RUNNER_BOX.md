@@ -63,7 +63,7 @@ worker ang job bilang cancelled at kusang bumabalik online ang listener.
 Iniiwang buhay ng default na `KillMode=process` ng runner ang `Runner.Worker → npm → next-build`
 kapag itinigil o ni-restart ang isang unit — patuloy na kumakain ng RAM at
 CPU ang isang naulilang build kahit walang nakakabit na job. May drop-in ang bawat NexusAI unit
-(`/etc/systemd/system/actions.runner.diegosouzapw-NexusAI.<name>.service.d/10-killmode.conf`)
+(`/etc/systemd/system/actions.runner.kumarsumit68439-code-NexusAI.<name>.service.d/10-killmode.conf`)
 na may `KillMode=mixed`: SIGTERM muna sa listener, pagkatapos ay SIGKILL sa buong cgroup sa
 `TimeoutStop`. Magkakabisa ito sa susunod na restart ng unit — mag-restart ng **isang runner lamang sa
 bawat pagkakataon, at kapag idle lamang**, na nasa iisang command ang pag-check kung idle at ang restart.

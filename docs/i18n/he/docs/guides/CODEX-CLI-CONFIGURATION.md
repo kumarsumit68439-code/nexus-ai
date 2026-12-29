@@ -478,7 +478,7 @@ codex debug models --bundled       # הצגת קטלוג המודלים המוב
 | הסשן ממשיך להחליף חשבונות / המשכיות ה-prompt-cache אובדת בין התור | זיקה להפעלה TTL היא `0` (מושבת)                           | `sessionAffinityTtlMs`   |
 | החיבור מת באמצע הגיון ללא הנחיה הפונה ללקוח                       | כלב שמירה בטלה של זרם ירה לאחר 10 דקות ללא נתח במעלה הזרם | `STREAM_IDLE_TIMEOUT_MS` |
 
-דיונים קשורים: [#7126](https://github.com/cheaper-inference/NexusAI/discussions/7126) (משימות ארוכות נפילות), [#5718](https://github.com/cheaper-inference/NexusAI/discussions/5718) (מדוע הזיקה מושבתת כברירת מחדל). מעקב: [#7287](https://github.com/cheaper-inference/NexusAI/issues/7287).
+דיונים קשורים: [#7126](https://github.com/kumarsumit68439-code/nexus-ai/discussions/7126) (משימות ארוכות נפילות), [#5718](https://github.com/kumarsumit68439-code/nexus-ai/discussions/5718) (מדוע הזיקה מושבתת כברירת מחדל). מעקב: [#7287](https://github.com/kumarsumit68439-code/nexus-ai/issues/7287).
 
 ### 1. זיקה להפעלה — הצמד שיחה אחת לחשבון אחד
 

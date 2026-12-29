@@ -215,7 +215,7 @@ livenessProbe:
 
 **نکن** نقطه کوبلت** سرزندگی** در `/api/monitoring/health`. آن مسیر کار DB/monitoring واقعی را انجام می دهد و تحت بارگذاری مثبت کاذب خواهد بود.
 
-موارد مرتبط: [#10052](https://github.com/cheaper-inference/NexusAI/issues/10052) (کاوشگر در حالی که حلقه رویداد مشغول است)، [#9685](https://github.com/cheaper-inference/NexusAI/issues/9685) / [#10055](https://github.com/cheaper-inference/NexusAI/pull/10055) (قیمت کاتالوگ hog)، [#10117](https://github.com/cheaper-inference/NexusAI/issues/10117) (هوگ شمارش توکن فشرده سازی).
+موارد مرتبط: [#10052](https://github.com/kumarsumit68439-code/nexus-ai/issues/10052) (کاوشگر در حالی که حلقه رویداد مشغول است)، [#9685](https://github.com/kumarsumit68439-code/nexus-ai/issues/9685) / [#10055](https://github.com/kumarsumit68439-code/nexus-ai/pull/10055) (قیمت کاتالوگ hog)، [#10117](https://github.com/kumarsumit68439-code/nexus-ai/issues/10117) (هوگ شمارش توکن فشرده سازی).
 
 ### systemd watchdog (حلقه رویداد منجمد)
 

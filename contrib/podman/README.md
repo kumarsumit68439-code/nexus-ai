@@ -191,7 +191,7 @@ podman run -d --name nexusai \
   -e DATA_DIR=/app/data \
   -p 20128:20128 \
   -v nexusai-data:/app/data \
-  docker.io/cheaperinference/nexusai:latest
+  docker.io/kumarsumit68439-code/nexusai:latest
 ```
 
 For a bind mount that still fails, inspect or repair the shared path from the

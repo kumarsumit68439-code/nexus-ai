@@ -22,7 +22,7 @@ Skup pravila "Zahtijevajte zelene kapije na aktivnom izdanju" zahtijeva zelene `
 2. Otvorite jedan zahtjev za povlačenje za granu vlaka. Potvrdite taj PR s vlastitim punim CI na trenutnoj bazi. Ponovo provjerite vrh baze i odobrene glave članova prije slijetanja. Osvježite voz i njegov CI kada se potvrđeni kandidat promijeni.
 3. Slijedite vlak PR sa spajanjem urezivanja pod primjenjivim načinom čekanja. U načinu rada uživo, `merge-ff` metoda slijetanja reda čuva urezivanja spajanja. Originalne glave članova postaju dostupne iz grane izdanja. GitHub označava člana PRs kao spojenog i urezivanja zadržavaju svoje autore.
 
-Javni primjer je [PR #21071](https://github.com/cheaper-inference/NexusAI/pull/21071). Kombinirao je PRs od 18 članova i sletio sa spajanjem 24.11.2026.
+Javni primjer je [PR #21071](https://github.com/kumarsumit68439-code/nexus-ai/pull/21071). Kombinirao je PRs od 18 članova i sletio sa spajanjem 24.11.2026.
 
 Sinhronizacija nazad sa `main` na sljedeću granu izdanja također dolazi kroz urezivanje spajanja. Očuvanje `main` porijekla je potrebno za kasnije sinkroniziranje. Pogledajte [Izolacija radnog stabla](WORKTREE_ISOLATION.md#sync-back-landings-are-merge-commits-never-squash).
 

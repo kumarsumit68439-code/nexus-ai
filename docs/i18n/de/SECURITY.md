@@ -9,7 +9,7 @@
 Wenn Sie eine Sicherheitslücke in NexusAI entdecken, melden Sie diese bitte verantwortungsvoll:
 
 1. **DO NOT** Öffnen Sie eine öffentliche GitHub Ausgabe
-2. Verwenden Sie [GitHub Sicherheitshinweise](https://github.com/cheaper-inference/NexusAI/security/advisories/new)
+2. Verwenden Sie [GitHub Sicherheitshinweise](https://github.com/kumarsumit68439-code/nexus-ai/security/advisories/new)
 3. Dazu gehören: Beschreibung, Reproduktionsschritte und mögliche Auswirkungen
 
 ## Reaktionszeitplan
@@ -37,7 +37,7 @@ Nach 3.8.59 ist die nächste Version** 3.9.0** , wodurch die langfristige Suppor
 
 - **Was `stable/v3` erhält:** Fehlerbehebungen, Sicherheitspatches und Anbieter-Updates. Neue Funktionen gehen an den v4-Kanal; Bei der LTS Linie geht es um Stabilität. `npm install nexusai` (das `latest` dist-tag) bleibt während des gesamten v4-Zyklus auf v3.
 - **Fensterdauer:** `stable/v3` erhält** Sicherheitskorrekturen und kritische Regressionen für 12 Monate nach der Kürzung von 3.9.0 oder bis 90 Tage nach der Veröffentlichung von v4.0.0 als `latest` — je nachdem, welcher Zeitpunkt später liegt** . Das resultierende Enddatum wird in den Versionshinweisen zu 3.9.0 und in [`ROADMAP.md`](../../../ROADMAP.md) aufgezeichnet, wenn die Kürzung erfolgt.
-- **Meldung einer Schwachstelle in der LTS Zeile:** Gleicher Kanal wie jede andere Version — ein privater [GitHub Sicherheitshinweis](https://github.com/cheaper-inference/NexusAI/security/advisories/new), niemals ein öffentliches Problem. Sagen Sie, welche Version Sie getestet haben (zum Beispiel `3.9.2`); Korrekturen landen auf `stable/v3` und werden auf v4 weitergeleitet.
+- **Meldung einer Schwachstelle in der LTS Zeile:** Gleicher Kanal wie jede andere Version — ein privater [GitHub Sicherheitshinweis](https://github.com/kumarsumit68439-code/nexus-ai/security/advisories/new), niemals ein öffentliches Problem. Sagen Sie, welche Version Sie getestet haben (zum Beispiel `3.9.2`); Korrekturen landen auf `stable/v3` und werden auf v4 weitergeleitet.
 - **Sicherheitsgrundlinie beim LTS -Schnitt:** Der gemessene Scannerstatus, Routenschutz und öffentliche Berechtigungsnachweise werden in [`docs/security/LTS_SECURITY_BASELINE.md`](../../security/LTS_SECURITY_BASELINE.md) aufgezeichnet.
 
 ---
@@ -202,7 +202,7 @@ docker run -d \
   -e JWT_SECRET="$(openssl rand -base64 48)" \
   -e API_KEY_SECRET="$(openssl rand -hex 32)" \
   -e STORAGE_ENCRYPTION_KEY="$(openssl rand -hex 32)" \
-  cheaperinference/nexusai:latest
+  kumarsumit68439-code/nexusai:latest
 ```
 
 ---

@@ -215,7 +215,7 @@ livenessProbe:
 
 **Maṣe ṣe** ojuami kubelet** igbesi aye** ati `/api/monitoring/health`. Ọna yẹn n ṣiṣẹ DB/monitoring gidi ati pe yoo jẹ eke-rere labẹ ẹru.
 
-Ti o ni ibatan: [#10052](https://github.com/cheaper-inference/NexusAI/issues/10052) (awọn iwadii lakoko ti iṣẹlẹ iṣẹlẹ n ṣiṣẹ), [#9685](https://github.com/cheaper-inference/NexusAI/issues/9685) / [#10055](https://github.com/cheaper-inference/NexusAI/pull/10055) (hog ifowoleri katalogi), [#10117](https://github.com/cheaper-inference/NexusAI/issues/10117) (funmorawon token-count hog).
+Ti o ni ibatan: [#10052](https://github.com/kumarsumit68439-code/nexus-ai/issues/10052) (awọn iwadii lakoko ti iṣẹlẹ iṣẹlẹ n ṣiṣẹ), [#9685](https://github.com/kumarsumit68439-code/nexus-ai/issues/9685) / [#10055](https://github.com/kumarsumit68439-code/nexus-ai/pull/10055) (hog ifowoleri katalogi), [#10117](https://github.com/kumarsumit68439-code/nexus-ai/issues/10117) (funmorawon token-count hog).
 
 ### eto eto (apakan iṣẹlẹ didi)
 

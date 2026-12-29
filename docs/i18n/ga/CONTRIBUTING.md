@@ -27,7 +27,7 @@ agus céimeanna réitigh.
 ### Clón & Suiteáil
 
 ```bash
-git clone https://github.com/cheaper-inference/NexusAI.git
+git clone https://github.com/kumarsumit68439-code/nexus-ai.git
 cd NexusAI
 npm ci --ignore-scripts
 npm run setup:dev
@@ -413,7 +413,7 @@ Scríobh tástálacha aonaid in `tests/unit/` a chlúdaíonn, ar a laghad:
 
 6. Oscail an PR agus cuir `Closes #<issue>` lena chur síos.
 
-[Tuairiscigh athrú ar phlean saor in aisce](https://github.com/cheaper-inference/NexusAI/issues/new?template=free_tier_change.yml). Nuair a chumasaítear scríobh eisiúintí, osclaíonn an brathadóir laethúil saincheisteanna `catalog-drift` ar féidir le duine ar bith a phiocadh suas.
+[Tuairiscigh athrú ar phlean saor in aisce](https://github.com/kumarsumit68439-code/nexus-ai/issues/new?template=free_tier_change.yml). Nuair a chumasaítear scríobh eisiúintí, osclaíonn an brathadóir laethúil saincheisteanna `catalog-drift` ar féidir le duine ar bith a phiocadh suas.
 
 ---
 
@@ -452,4 +452,4 @@ Ansin úsáid na scileanna `/deploy-vps-*-cc`, a dhéanann `dist/` a rsyncáil c
 - **Tagairt API** : Féach [`docs/reference/API_REFERENCE.md`](docs/reference/API_REFERENCE.md)
 - **Doiciméid slándála** : [`docs/security/CLI_TOKEN.md`](docs/security/CLI_TOKEN.md), [`docs/security/ROUTE_GUARD_TIERS.md`](docs/security/ROUTE_GUARD_TIERS.md), [`docs/security/ERROR_SANITIZATION.md`](docs/security/ERROR_SANITIZATION.md), [`docs/security/PUBLIC_CREDS.md`](docs/security/PUBLIC_CREDS.md)
 - **Ops doiciméid** : [`docs/ops/SQLITE_RUNTIME.md`](docs/ops/SQLITE_RUNTIME.md)
-- **Saincheisteanna** : [github.com/cheaper-inference/NexusAI/issues](https://github.com/cheaper-inference/NexusAI/issues)
+- **Saincheisteanna** : [github.com/kumarsumit68439-code/nexus-ai/issues](https://github.com/kumarsumit68439-code/nexus-ai/issues)

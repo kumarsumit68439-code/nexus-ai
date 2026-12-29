@@ -38,7 +38,7 @@ npm run test:e2e           # ঐচ্ছিক, তবে সুপারিশ
 
 `npm-publish.yml` এর মাধ্যমে প্রকাশ করে** npm ট্রাস্টেড পাবলিশিং (OIDC)** ডিফল্টরূপে: `stage-npm` জব (গিথুব-হোস্টেড) GitHub এর আইডি-টোকেন বিনিময় করে একটি স্বল্পস্থায়ী এনপিএম শংসাপত্রের জন্য — এটি হল বাইপাস এনপিএম নিষেধাজ্ঞা যা এখন টোকেন যা 2FA এড়িয়ে যায় অবসর দেওয়া হচ্ছে; এটি WS1.3 গ্যারান্টি রাখার সময় প্রকল্পের v3.8.48 পর্যন্ত সম্পূর্ণ স্বয়ংক্রিয় প্রবাহ পুনরুদ্ধার করে (কোনও টোকেন নেই একটি ফাঁস টোকেন একা — প্রকাশ করতে পারে না)।
 
-**এককালীন সেটআপ (মালিক):** npmjs.com → প্যাকেজ `nexusai` → সেটিংস → _Trusted Publisher_ → GitHub: মালিক `diegosouzapw`, repo `NexusAI`, ওয়ার্কফ্লো `npm-publish.yml` (পরিবেশ: কোনোটিই নয়)। এটি বিদ্যমান না হওয়া পর্যন্ত, স্বয়ংক্রিয় পদক্ষেপটি `ENEEDAUTH` এর সাথে ব্যর্থ হয় : `publish_mode=staged` (নীচে) বা `direct` দিয়ে পুনরায় প্রেরণ করুন।
+**এককালীন সেটআপ (মালিক):** npmjs.com → প্যাকেজ `nexusai` → সেটিংস → _Trusted Publisher_ → GitHub: মালিক `kumarsumit68439-code`, repo `NexusAI`, ওয়ার্কফ্লো `npm-publish.yml` (পরিবেশ: কোনোটিই নয়)। এটি বিদ্যমান না হওয়া পর্যন্ত, স্বয়ংক্রিয় পদক্ষেপটি `ENEEDAUTH` এর সাথে ব্যর্থ হয় : `publish_mode=staged` (নীচে) বা `direct` দিয়ে পুনরায় প্রেরণ করুন।
 
 তার টারবল যাচাই করতে এবং প্রকাশ না করেই ম্যাট্রিক্স ইনস্টল করতে `dry_run=true` সহ প্রার্থী রেফের উপর `npm-publish.yml` প্রেরণ করুন। রানের সারাংশ SHA-256 রেকর্ড করে।
 
@@ -61,9 +61,9 @@ npm-publish workflow আর সরাসরি প্রকাশ করে ন�
 
 **Docker হাব `latest` (প্রতিটি স্থিতিশীল SemVer প্রকাশের জন্য প্রয়োজনীয়):** `docker-publish` ওয়ার্কফ্লো ট্যাগ করতে হবে** উভয়** `X.Y.Z` এবং, যখন `should-promote-latest.sh` সম্মত হয় এটি সর্বোচ্চ স্থিতিশীল SemVer, `:latest` এর সাথে** একই ডাইজেস্ট** . কাজের পরে: হাব `latest` ডাইজেস্ট নতুন SemVer ডাইজেস্টের সমান এবং `last_updated` সরানো হয়েছে। রিলিজ নোটগুলি কেবল গিট-এ বিদ্যমান ফিক্সগুলির বিষয়ে কথা বলার সময় একটি পুরানো বিল্ডে `:latest` ছেড়ে দেবেন না। কম্পোজ কুইকস্টার্ট `:latest` ব্যবহার করে; GitOps `X.Y.Z` পিন করা উচিত। [Docker রিলিজ চ্যানেল](../guides/DOCKER_GUIDE.md#release-channels) এবং #10317 দেখুন।
 
-**Docker হাব অর্গানাইজেশন রিপোজিটরি (`cheaperinference/nexusai`):** Docker হাব নেমস্পেসের মধ্যে একটি সংগ্রহস্থল সরাতে পারে না, তাই `diegosouzapw/nexusai` তার পুল ইতিহাস এবং প্রতিটি রিলিজ রাখে, এবং `docker-publish` এর `mirror-org-dockerhub` জব প্রতিটি প্রকাশিত সংস্করণ (এবং `:latest` যখন প্রচারিত হয়) `ghcr.io/cheaper-inference/nexusai` থেকে প্রতিষ্ঠানের সংগ্রহস্থলে কপি করে। এটার প্রয়োজন `DOCKERHUB_ORG_USERNAME` / `DOCKERHUB_ORG_TOKEN` গোপনীয়তা; তাদের ছাড়া কাজটি "Docker Hub org mirror skipped" সতর্কতা সহ সবুজ থাকে এবং অন্যান্য রেজিস্ট্রিগুলি সাধারণত প্রকাশ করে৷ পরে সেখানে একটি প্রকাশিত সংস্করণ প্রকাশ করতে, চালান৷** অ্যাকশন → মিরর Docker ইমেজ Docker হাব org → রান ওয়ার্কফ্লোতে** `version=X.Y.Z` সহ (এবং সর্বোচ্চ স্থিতিশীল সংস্করণের জন্য `promote_latest` ): এটি বিদ্যমান চিত্রগুলি অনুলিপি করে, কোনও পুনর্নির্মাণ নয়। সেই রিপোজিটরির Docker হাব ওভারভিউ হাতে সেট করা হয়েছে: API যেগুলি এটি সম্পাদনা করে তারা অর্গানাইজেশন অ্যাক্সেস টোকেন প্রত্যাখ্যান করে। `deploy/dockerhub/README.md` এর বিষয়বস্তু পেস্ট করুন, একই ফাইল প্রকাশের কার্যপ্রবাহ `diegosouzapw/nexusai` এ পাঠায়।
+**Docker হাব অর্গানাইজেশন রিপোজিটরি (`kumarsumit68439-code/nexusai`):** Docker হাব নেমস্পেসের মধ্যে একটি সংগ্রহস্থল সরাতে পারে না, তাই `kumarsumit68439-code/nexusai` তার পুল ইতিহাস এবং প্রতিটি রিলিজ রাখে, এবং `docker-publish` এর `mirror-org-dockerhub` জব প্রতিটি প্রকাশিত সংস্করণ (এবং `:latest` যখন প্রচারিত হয়) `ghcr.io/cheaper-inference/nexusai` থেকে প্রতিষ্ঠানের সংগ্রহস্থলে কপি করে। এটার প্রয়োজন `DOCKERHUB_ORG_USERNAME` / `DOCKERHUB_ORG_TOKEN` গোপনীয়তা; তাদের ছাড়া কাজটি "Docker Hub org mirror skipped" সতর্কতা সহ সবুজ থাকে এবং অন্যান্য রেজিস্ট্রিগুলি সাধারণত প্রকাশ করে৷ পরে সেখানে একটি প্রকাশিত সংস্করণ প্রকাশ করতে, চালান৷** অ্যাকশন → মিরর Docker ইমেজ Docker হাব org → রান ওয়ার্কফ্লোতে** `version=X.Y.Z` সহ (এবং সর্বোচ্চ স্থিতিশীল সংস্করণের জন্য `promote_latest` ): এটি বিদ্যমান চিত্রগুলি অনুলিপি করে, কোনও পুনর্নির্মাণ নয়। সেই রিপোজিটরির Docker হাব ওভারভিউ হাতে সেট করা হয়েছে: API যেগুলি এটি সম্পাদনা করে তারা অর্গানাইজেশন অ্যাক্সেস টোকেন প্রত্যাখ্যান করে। `deploy/dockerhub/README.md` এর বিষয়বস্তু পেস্ট করুন, একই ফাইল প্রকাশের কার্যপ্রবাহ `kumarsumit68439-code/nexusai` এ পাঠায়।
 
-একই ওয়ার্কফ্লো 2027-06-30 পর্যন্ত লিগ্যাসি GHCR প্যাকেজ `ghcr.io/diegosouzapw/nexusai` তে প্রতিটি রিলিজ কপি করে, তাই এটিতে পিন করা ইনস্টলগুলি আপডেট হতে থাকে; এর সূচক একটি " `ghcr.io/cheaper-inference/nexusai` এ সরানো" বর্ণনা বহন করে। এটির প্রয়োজন `GHCR_LEGACY_TOKEN` গোপন ( `write:packages` এর সাথে `diegosouzapw` এর একটি ক্লাসিক ব্যক্তিগত অ্যাক্সেস টোকেন); এটি ছাড়া যে কাজ একটি "লেগেসি GHCR মিরর এড়িয়ে গেছে" সতর্কতা সহ এড়িয়ে যায়৷
+একই ওয়ার্কফ্লো 2027-06-30 পর্যন্ত লিগ্যাসি GHCR প্যাকেজ `ghcr.io/kumarsumit68439-code/nexusai` তে প্রতিটি রিলিজ কপি করে, তাই এটিতে পিন করা ইনস্টলগুলি আপডেট হতে থাকে; এর সূচক একটি " `ghcr.io/cheaper-inference/nexusai` এ সরানো" বর্ণনা বহন করে। এটির প্রয়োজন `GHCR_LEGACY_TOKEN` গোপন ( `write:packages` এর সাথে `kumarsumit68439-code` এর একটি ক্লাসিক ব্যক্তিগত অ্যাক্সেস টোকেন); এটি ছাড়া যে কাজ একটি "লেগেসি GHCR মিরর এড়িয়ে গেছে" সতর্কতা সহ এড়িয়ে যায়৷
 
 ### হিমায়িত মুক্তির জন্য প্রার্থীর ছবি
 
@@ -73,7 +73,7 @@ npm-publish workflow আর সরাসরি প্রকাশ করে ন�
 
 ওয়ার্কফ্লো ডিফল্ট শাখায় পৌঁছে গেলে, [DigitalOcean মার্কেটপ্লেস ইমেজ ওয়ার্কফ্লো](../../.github/workflows/digitalocean-marketplace.yml) সফলভাবে অনুসরণ করতে পারে** Docker হাবে প্রকাশ করুন** একটি স্থিতিশীল ট্যাগের জন্য চালান। রিপোজিটরি ভেরিয়েবল `DO_MARKETPLACE_AUTO` শুধুমাত্র আনসেট বা `off` হলেই ম্যানুয়াল প্রেরণে ডিফল্ট হয়। স্ন্যাপশটের জন্য `build` এবং HTTPS স্মোক টেস্ট বা `submit` ব্যবহার করুন এবং পর্যালোচনার জন্য পরীক্ষিত স্ন্যাপশট পাঠান। একটি বিদ্যমান স্ন্যাপশট সহ স্বয়ংক্রিয়ভাবে স্কিপ সংস্করণগুলি চালায়৷
 
-পুনর্নির্মাণের জন্য রিলিজ সংস্করণ সহ ম্যানুয়ালি প্রেরণ করুন। ডিফল্ট `submit=false` তৈরি এবং ধোঁয়া-পরীক্ষা; `submit=true` জমা দেয়। উভয় ট্রিগারের রিলিজ ট্যাগ এবং `cheaperinference/nexusai:latest` জন্য মিলিত ডাইজেস্ট প্রয়োজন। শংসাপত্র এবং তালিকা যাচাইকরণের জন্য [চিত্র কিট](../../deploy/digitalocean/README.md) দেখুন।
+পুনর্নির্মাণের জন্য রিলিজ সংস্করণ সহ ম্যানুয়ালি প্রেরণ করুন। ডিফল্ট `submit=false` তৈরি এবং ধোঁয়া-পরীক্ষা; `submit=true` জমা দেয়। উভয় ট্রিগারের রিলিজ ট্যাগ এবং `kumarsumit68439-code/nexusai:latest` জন্য মিলিত ডাইজেস্ট প্রয়োজন। শংসাপত্র এবং তালিকা যাচাইকরণের জন্য [চিত্র কিট](../../deploy/digitalocean/README.md) দেখুন।
 
 ## হটফিক্স ফাস্ট-লেন (লেবেল `hotfix`)
 
@@ -412,19 +412,19 @@ downgrade করে, তবে সেটিকে আড়াল করে ন�
 
 ```bash
 # 1. মহড়ার পরামিতি ব্যবহার করে বর্তমান টিপে dry-run চালান
-npm run release:dry-run-lts-cut -- --target-version 3.8.58 --previous-tag v3.8.57 \
+npm run release:dry-run-lts-cut -- --target-version 3.8.58 --previous-tag v1.0.0 \
   --advisory freeze,base-green
 
 # 2. একটি FORK remote-এর বিরুদ্ধে চালান (origin, অথবা যার URL canonical
 #    repository, তা প্রত্যাখ্যাত হয়; প্রতিটি ধাপ টার্মিনালে নিশ্চিতকরণ চায়)
 git remote add rehearsal https://github.com/<you>/NexusAI.git
 node scripts/release/dry-run-lts-cut.mjs --execute --remote rehearsal \
-  --target-version 3.8.58 --previous-tag v3.8.57 --advisory freeze,base-green
+  --target-version 3.8.58 --previous-tag v1.0.0 --advisory freeze,base-green
 
 # 3. ফর্কে dormant workflows চালান (যেখানে dry-run canonical-repository pin
 #    রিপোর্ট করে সেখানে workflow_dispatch ব্যবহার করুন), তারপর rollback করুন
 node scripts/release/dry-run-lts-cut.mjs --execute --rollback --remote rehearsal \
-  --target-version 3.8.58 --previous-tag v3.8.57 --advisory freeze,base-green
+  --target-version 3.8.58 --previous-tag v1.0.0 --advisory freeze,base-green
 ```
 
 develop bump commit-টি git plumbing ব্যবহার করে তৈরি হয় (কোনো working tree স্পর্শ না করে) এবং
@@ -443,7 +443,7 @@ PR-এর আগে। Script কখনো npm dist-tags পরিবর্ত�
 gh workflow run preview-artifact.yml -f pr_number=<N>   # অথবা `preview-artifact` label যোগ করুন
 gh run download <run-id> --name preview-artifact-pr<N>-<sha7> --dir preview
 cd preview && sha256sum -c SHA256SUMS
-gh attestation verify nexusai-*.tgz --repo cheaper-inference/NexusAI
+gh attestation verify nexusai-*.tgz --repo kumarsumit68439-code/nexus-ai
 npm install -g ./nexusai-*.tgz                          # preview install
 ```
 

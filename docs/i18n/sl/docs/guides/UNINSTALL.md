@@ -71,7 +71,7 @@ Koda Claude bi se morala odzvati z obnovljeno konfiguracijo. Če še vedno kaže
 
 > Najprej [razveljavite konfiguracijo odjemalca](#revert-client-configuration), medtem ko NexusAI še deluje.
 
-Globalna namestitev npm ima ukaz `nexusai uninstall` (v3.8.56 +). Izbriše proces `nexusai` PM2, če obstaja, in odstrani globalni paket npm. Iz preverjanja vira se zažene isti program za odstranjevanje kot `npm run uninstall` in `npm run uninstall:full`. `npm run uninstall` preskoči globalni paket, zato enega odstranite z `npm uninstall -g nexusai`.
+Globalna namestitev npm ima ukaz `nexusai uninstall` (v1.0.0 +). Izbriše proces `nexusai` PM2, če obstaja, in odstrani globalni paket npm. Iz preverjanja vira se zažene isti program za odstranjevanje kot `npm run uninstall` in `npm run uninstall:full`. `npm run uninstall` preskoči globalni paket, zato enega odstranite z `npm uninstall -g nexusai`.
 
 ### Hranite svoje podatke
 
@@ -139,9 +139,9 @@ docker rm nexusai
 docker volume rm nexusai-data
 
 # (Optional) Remove the image
-docker rmi cheaperinference/nexusai:latest
+docker rmi kumarsumit68439-code/nexusai:latest
 # Older installs pulled the legacy name:
-docker rmi diegosouzapw/nexusai:latest
+docker rmi kumarsumit68439-code/nexusai:latest
 ```
 
 ### Docker Sestavi

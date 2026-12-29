@@ -10,7 +10,7 @@
 
 ```bash
 mkdir nexusai && cd nexusai
-BASE=https://raw.githubusercontent.com/cheaper-inference/NexusAI/v3.8.56
+BASE=https://raw.githubusercontent.com/kumarsumit68439-code/nexus-ai/v1.0.0
 curl -fsSLO "$BASE/docker-compose.selfhost.yml"
 curl -fsSLO "$BASE/.env.selfhost.example"
 cp .env.selfhost.example .env      # then edit the 2 lines marked "EDIT ME"
@@ -51,7 +51,7 @@ NexusAI აგზავნის დახვეწილ `docker-compose.yml` �
 
 ```bash
 mkdir nexusai && cd nexusai
-BASE=https://raw.githubusercontent.com/cheaper-inference/NexusAI/v3.8.56
+BASE=https://raw.githubusercontent.com/kumarsumit68439-code/nexus-ai/v1.0.0
 curl -fsSLO "$BASE/docker-compose.selfhost.yml"
 curl -fsSLO "$BASE/.env.selfhost.example"
 cp .env.selfhost.example .env
@@ -84,7 +84,7 @@ docker logs nexusai | grep BOOTSTRAP
 docker compose -f docker-compose.selfhost.yml up -d
 ```
 
-გაიყვანს `cheaperinference/nexusai:latest` (მრავალთაღოვანი AMD64 + ARM64, ~ 530 MB შეკუმშული) და `redis:8.8.5-alpine`, იწყებს ორივეს და ელოდება Redis იყოს ჯანმრთელი აპის ჩატვირთვამდე.
+გაიყვანს `kumarsumit68439-code/nexusai:latest` (მრავალთაღოვანი AMD64 + ARM64, ~ 530 MB შეკუმშული) და `redis:8.8.5-alpine`, იწყებს ორივეს და ელოდება Redis იყოს ჯანმრთელი აპის ჩატვირთვამდე.
 
 ### ნაბიჯი 3 — დადასტურება (30 წმ)
 
@@ -134,7 +134,7 @@ http://127.0.0.1:20128/v1
 
 ## კონტეინერის ზომა
 
-გამოსახულების ქინძისთავები `NEXUSAI_MEMORY_MB=1024`. ეს საკმარისია დაფის და მსუბუქი ჩეთისთვის.** კოდირების აგენტები** (`POST /v1/responses` Claude კოდიდან, Codex, Grok,…) შეინარჩუნოს მრავალი დიდი კონტექსტური გრაფიკი შეკუმშვის დროს და შეუძლია გააუქმოს V8 ~ 12 GiB ძველ სივრცეში ორი გადაფარვის გრძელი კონტექსტის ქვეშ ( [#7849](https://github.com/cheaper-inference/NexusAI/issues/7849) ).
+გამოსახულების ქინძისთავები `NEXUSAI_MEMORY_MB=1024`. ეს საკმარისია დაფის და მსუბუქი ჩეთისთვის.** კოდირების აგენტები** (`POST /v1/responses` Claude კოდიდან, Codex, Grok,…) შეინარჩუნოს მრავალი დიდი კონტექსტური გრაფიკი შეკუმშვის დროს და შეუძლია გააუქმოს V8 ~ 12 GiB ძველ სივრცეში ორი გადაფარვის გრძელი კონტექსტის ქვეშ ( [#7849](https://github.com/kumarsumit68439-code/nexus-ai/issues/7849) ).
 
 `.env.selfhost.example` ნაგულისხმევად არის `NEXUSAI_MEMORY_MB=2048` — უსაფრთხო იატაკი ერთი მომხმარებლისთვის, რომელიც მუშაობს კოდირების აგენტებზე. აწიეთ ის, თუ პარალელურად ბევრ მოდელს გამოარჩევთ (fusion combos) ან დააჭირეთ `FATAL ERROR: Reached heap limit`:
 
@@ -160,7 +160,7 @@ nexusai
 წყაროდან (განვითარება მხოლოდ — არ არის განლაგების გზა):
 
 ```bash
-git clone https://github.com/cheaper-inference/NexusAI.git
+git clone https://github.com/kumarsumit68439-code/nexus-ai.git
 cd NexusAI
 npm install
 npm run build && npm start

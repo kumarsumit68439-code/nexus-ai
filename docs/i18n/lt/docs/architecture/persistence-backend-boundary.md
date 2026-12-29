@@ -5,7 +5,7 @@
 ---
 
 - **Būsena:** Siūlomai — prieš pradedant vykdymo laiką reikalingas prižiūrėtojo patvirtinimas
-- **Stebėjimo problema:** [#8075](https://github.com/cheaper-inference/NexusAI/issues/8075)
+- **Stebėjimo problema:** [#8075](https://github.com/kumarsumit68439-code/nexus-ai/issues/8075)
 - **Taikymo sritis:** Tik patvarumo architektūra; šiuo sprendimu nepridedama ir nepasirenkama išorinė duomenų bazė
 
 ## Kontekstas

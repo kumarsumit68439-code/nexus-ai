@@ -6,7 +6,7 @@ const { convertOpenAIResponseToGemini, transformOpenAISSEToGeminiSSE } =
   await import("../../open-sse/translator/response/openai-to-gemini-sse.ts");
 
 const META = {
-  "X-NexusAI-Version": "3.8.56",
+  "X-NexusAI-Version": "1.0.0",
   "X-NexusAI-Decision": "strategy=single; provider=cinf; latency_ms=12",
   "X-NexusAI-Request-Id": "req-1",
   "X-NexusAI-Response-Cost": "0.0000100000",

@@ -44,7 +44,7 @@ this service has been disabled in this account                  (Antigravity)
 
 Google Cloud Code/ Antigravity החזר אותו כ- `403 VALIDATION_REQUIRED`. זה כן** חולף ויורה על חשבונות בריאים עם מכסה מלאה** — נמדד בפריסה חיה (2026-09-25, `proxy_logs`): חיבור Antigravity אחד החזיר 33 מתוך 403s אלה בתוך 10 דקות ונשאר `active`, בעוד שחיבור אחים המחזיק 100% מהמכסה שלו בכל 17 החלונות נאסר לצמיתות על ידי** אֶחָד** אֶחָד. ההבדל היחיד היה איזה ניסיון הוגש במקרה.
 
-ההבחנה חשובה מכיוון שהתאמה מסוף היא `permanent: true` (התקררות לשנה, לעולם אינה מתאוששת אוטומטית), בעוד שהמפעיל מנקה בקשת אימות בדפדפן. שמירת הביטוי ברשימת החסימה גם הפכה את ענף קוד ענן 403 הניתן לשחזור ב- `classifyProviderError` לבלתי ניתן להשגה עבור הניסוח הזה, מכיוון ש- `accountDeactivated` מוערך ראשון — כך ששחזור מסלול הפרויקט שהתווסף עבור Gemini Code Assist ב- [#868](https://github.com/cheaper-inference/NexusAI/pull/868) ו- [#6452](https://github.com/cheaper-inference/NexusAI/pull/6452) לעולם לא יוכל לפעול.
+ההבחנה חשובה מכיוון שהתאמה מסוף היא `permanent: true` (התקררות לשנה, לעולם אינה מתאוששת אוטומטית), בעוד שהמפעיל מנקה בקשת אימות בדפדפן. שמירת הביטוי ברשימת החסימה גם הפכה את ענף קוד ענן 403 הניתן לשחזור ב- `classifyProviderError` לבלתי ניתן להשגה עבור הניסוח הזה, מכיוון ש- `accountDeactivated` מוערך ראשון — כך ששחזור מסלול הפרויקט שהתווסף עבור Gemini Code Assist ב- [#868](https://github.com/kumarsumit68439-code/nexus-ai/pull/868) ו- [#6452](https://github.com/kumarsumit68439-code/nexus-ai/pull/6452) לעולם לא יוכל לפעול.
 
 שלושה סמוכים,** נִפרָד** טבלאות האותות הן _לא_ חלק מזיהוי מילות מפתח אסורות:
 

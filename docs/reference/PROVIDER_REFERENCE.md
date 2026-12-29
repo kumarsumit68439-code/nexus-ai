@@ -1,6 +1,6 @@
 ---
 title: "Provider Reference"
-version: 3.8.57
+version: 1.0.0
 lastUpdated: 2026-12-25
 ---
 
@@ -196,7 +196,7 @@ Use the dashboard at `/dashboard/providers` to enable, configure, and test each 
 | `chat-oripe` | `chat-oripe` | Chat Oripe | API key, aggregator | [link](https://api.oriper.com) | The API host returns HTTP 530; no free quota can be confirmed (checked 2026-11-23). | — |
 | `chatanywhere` | `chatanywhere` | ChatAnywhere | API key, aggregator | [link](https://chatanywhere.tech) | Personal, educational or research use only, never commercial traffic: the free key gets 50,000 points per week and 100 requests per day (https://github.com/chatanywhere/GPT_API_free, checked 2026-12-07). | — |
 | `cheapaimodel` | `cheapaimodel` | cheapaimodel | API key, aggregator | [link](https://cheapaimodel.ai) | — | — |
-| `cheaperinference` | `cinf` | Cheaper Inference | API key | [link](https://cheaperinference.com/?utm_source=nexusai) | Wallet funding starts at $25. Selected models are listed at zero cost. | — |
+| `kumarsumit68439-code` | `cinf` | Cheaper Inference | API key | [link](https://kumarsumit68439-code.com/?utm_source=nexusai) | Wallet funding starts at $25. Selected models are listed at zero cost. | — |
 | `cheapllm-shop` | `cheapllm-shop` | CheapLLM.shop | API key | [link](https://cheapllm.shop) | After beta, personal accounts keep at least 5,000 input and 1,000 output tokens per rolling hour without a card. CheapLLM.shop bars sharing free access through a proxy, router, or key pool with people who lack their own account. | — |
 | `chenzk` | `chenzk` | Chenzk API | API key | [link](https://chenzk.top) | ⚠️ **DEPRECATED.** The chenzk.top domain expired (it now points to the registrar's expired-domain page) after the operator announced its retirement for 2026-10-31 (checked 2026-12-07). | — |
 | `cherryin` | `cherryin` | CherryIN | API key, aggregator | [link](https://cherryin.net) | Models marked free are available to paying users after their first payment. | — |

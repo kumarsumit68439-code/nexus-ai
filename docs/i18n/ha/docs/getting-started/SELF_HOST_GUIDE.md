@@ -10,7 +10,7 @@
 
 ```bash
 mkdir nexusai && cd nexusai
-BASE=https://raw.githubusercontent.com/cheaper-inference/NexusAI/v3.8.56
+BASE=https://raw.githubusercontent.com/kumarsumit68439-code/nexus-ai/v1.0.0
 curl -fsSLO "$BASE/docker-compose.selfhost.yml"
 curl -fsSLO "$BASE/.env.selfhost.example"
 cp .env.selfhost.example .env      # then edit the 2 lines marked "EDIT ME"
@@ -51,7 +51,7 @@ Zazzage fayilolin mai ɗaukar nauyin kai guda biyu zuwa cikin kundin adireshi ma
 
 ```bash
 mkdir nexusai && cd nexusai
-BASE=https://raw.githubusercontent.com/cheaper-inference/NexusAI/v3.8.56
+BASE=https://raw.githubusercontent.com/kumarsumit68439-code/nexus-ai/v1.0.0
 curl -fsSLO "$BASE/docker-compose.selfhost.yml"
 curl -fsSLO "$BASE/.env.selfhost.example"
 cp .env.selfhost.example .env
@@ -84,7 +84,7 @@ Sauran masu canji (`DASHBOARD_PORT`, `API_PORT`, `LIVE_WS_PORT`, `NEXUSAI_MEMORY
 docker compose -f docker-compose.selfhost.yml up -d
 ```
 
-Yana jan `cheaperinference/nexusai:latest` (multi-arch AMD64 + ARM64, ~ 530 MB matsa) da `redis:8.8.5-alpine`, yana farawa duka biyun, kuma yana jiran Redis ya kasance cikin koshin lafiya kafin app ɗin ya fara.
+Yana jan `kumarsumit68439-code/nexusai:latest` (multi-arch AMD64 + ARM64, ~ 530 MB matsa) da `redis:8.8.5-alpine`, yana farawa duka biyun, kuma yana jiran Redis ya kasance cikin koshin lafiya kafin app ɗin ya fara.
 
 ### Mataki na 3 Tabbatar — (30s)
 
@@ -134,7 +134,7 @@ Don zaɓin mai bayarwa, duba [Jagoran Tiers na Kyauta](./FREE-TIERS-GUIDE.md) �
 
 ## Girman akwati
 
-Hoton fil `NEXUSAI_MEMORY_MB=1024`. Wannan ya isa ga dashboard da hira mai haske.** Wakilan coding** (`POST /v1/responses` daga lambar Claude, Codex, Grok, …) riƙe manyan faifan mahallin mahalli da yawa yayin matsawa kuma yana iya zubar da V8 a ~ 12 GiB tsohon sararin samaniya a ƙarƙashin manyan mahalli guda biyu masu karo da juna ( [#7849](https://github.com/cheaper-inference/NexusAI/issues/7849) ).
+Hoton fil `NEXUSAI_MEMORY_MB=1024`. Wannan ya isa ga dashboard da hira mai haske.** Wakilan coding** (`POST /v1/responses` daga lambar Claude, Codex, Grok, …) riƙe manyan faifan mahallin mahalli da yawa yayin matsawa kuma yana iya zubar da V8 a ~ 12 GiB tsohon sararin samaniya a ƙarƙashin manyan mahalli guda biyu masu karo da juna ( [#7849](https://github.com/kumarsumit68439-code/nexus-ai/issues/7849) ).
 
 `.env.selfhost.example` ya gaza zuwa `NEXUSAI_MEMORY_MB=2048` — amintaccen bene don mai amfani guda ɗaya da ke gudanar da wakilai coding. Tada shi idan kun fitar da samfura da yawa a layi daya (fusion combos) ko buga `FATAL ERROR: Reached heap limit`:
 
@@ -160,7 +160,7 @@ Wannan yana tafiyar da uwar garken Next.js kai tsaye akan mai masaukin ku, akan 
 Daga tushe (ci gaba kawai — ba hanya ba):
 
 ```bash
-git clone https://github.com/cheaper-inference/NexusAI.git
+git clone https://github.com/kumarsumit68439-code/nexus-ai.git
 cd NexusAI
 npm install
 npm run build && npm start

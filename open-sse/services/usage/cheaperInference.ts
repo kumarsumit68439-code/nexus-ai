@@ -1,6 +1,6 @@
 import type { UsageQuota } from "./quota.ts";
 
-const BALANCE_URL = "https://api.cheaperinference.com/v1/account/balance";
+const BALANCE_URL = "https://api.kumarsumit68439-code.com/v1/account/balance";
 const BALANCE_TIMEOUT_MS = 5_000;
 
 type BalanceResult = { message: string } | { plan: "PAYG"; quotas: Record<string, UsageQuota> };

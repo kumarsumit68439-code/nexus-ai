@@ -22,7 +22,7 @@ Kowane saukowa yana buƙatar izinin mai shi da abin da ake buƙata na cak. Aiwat
 2. Buɗe buƙatun ja ɗaya don reshen jirgin ƙasa. Tabbatar da wannan PR tare da nasa cikakken CI akan tip ɗin tushe na yanzu. Sake bincika tushen tushe da shugabannin membobin da aka amince kafin sauka. Sake sabunta jirgin kasa da CI lokacin da ingantaccen ɗan takara ya canza.
 3. Kasa PR jirgin kasa tare da haɗa haɗin gwiwa a ƙarƙashin yanayin layin da ya dace. A cikin yanayin raye-raye, hanyar saukowa ta `merge-ff` na jerin gwano tana adana ayyukan haɗin gwiwa. Shugabannin memba na asali sun zama abin da za a iya samu daga reshen sakin. GitHub yana yiwa memba PRs alama a matsayin hade kuma ayyukan suna riƙe marubutan su.
 
-Misalin jama'a shine [PR #21071](https://github.com/cheaper-inference/NexusAI/pull/21071). Ya haɗu da memba 18 PRs kuma ya sauka tare da ƙaddamarwa akan 2026-11-24.
+Misalin jama'a shine [PR #21071](https://github.com/kumarsumit68439-code/nexus-ai/pull/21071). Ya haɗu da memba 18 PRs kuma ya sauka tare da ƙaddamarwa akan 2026-11-24.
 
 Mai daidaitawa daga `main` zuwa reshen sakewa na gaba shima ya sauka ta hanyar haɗin kai. Ana buƙatar adana zuriyar `main` don daidaitawa na baya. Dubi [Warewa Worktree](WORKTREE_ISOLATION.md#sync-back-landings-are-merge-commits-never-squash).
 

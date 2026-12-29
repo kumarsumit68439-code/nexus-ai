@@ -22,7 +22,7 @@ Thank you for your interest in contributing! This guide covers everything you ne
 ### Klónozás és telepítés
 
 ```bash
-git clone https://github.com/cheaper-inference/NexusAI.git
+git clone https://github.com/kumarsumit68439-code/nexus-ai.git
 cd NexusAI
 npm ci --ignore-scripts
 npm run setup:dev
@@ -409,7 +409,7 @@ Adja hozzá a modelldefiníciókat az `open-sse/config/providerRegistry.ts` fáj
 
 6. Nyissa meg a PR, és adja hozzá `Closes #<issue>` a leírásához.
 
-[Ingyenes csomag változásának bejelentése](https://github.com/cheaper-inference/NexusAI/issues/new?template=free_tier_change.yml). Ha a problémaírás engedélyezve van, a napi detektor `catalog-drift` problémákat nyit meg, amelyeket bárki észlelhet.
+[Ingyenes csomag változásának bejelentése](https://github.com/kumarsumit68439-code/nexus-ai/issues/new?template=free_tier_change.yml). Ha a problémaírás engedélyezve van, a napi detektor `catalog-drift` problémákat nyit meg, amelyeket bárki észlelhet.
 
 ---
 
@@ -448,4 +448,4 @@ Ezután használja a `/deploy-vps-*-cc` készségeket, amelyek az rsync segíts�
 - **API Referencia** : Lásd [`docs/reference/API_REFERENCE.md`](docs/reference/API_REFERENCE.md)
 - **Biztonsági dokumentumok** : [`docs/security/CLI_TOKEN.md`](docs/security/CLI_TOKEN.md), [`docs/security/ROUTE_GUARD_TIERS.md`](docs/security/ROUTE_GUARD_TIERS.md), [`docs/security/ERROR_SANITIZATION.md`](docs/security/ERROR_SANITIZATION.md), [`docs/security/PUBLIC_CREDS.md`](docs/security/PUBLIC_CREDS.md)
 - **Ops dokumentumok** : [`docs/ops/SQLITE_RUNTIME.md`](docs/ops/SQLITE_RUNTIME.md)
-- **Kérdések** : [github.com/cheaper-inference/NexusAI/issues](https://github.com/cheaper-inference/NexusAI/issues)
+- **Kérdések** : [github.com/kumarsumit68439-code/nexus-ai/issues](https://github.com/kumarsumit68439-code/nexus-ai/issues)

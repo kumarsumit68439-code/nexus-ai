@@ -168,8 +168,8 @@ Các bí danh như `auto`, `quick`, `think-deeper` và bí danh phiên bản cũ
 
 ## Tài liệu tham khảo
 
-- Vấn đề: [#12779](https://github.com/cheaper-inference/NexusAI/issues/12779)
-- Thảo luận: [#12756](https://github.com/cheaper-inference/NexusAI/discussions/12756)
+- Vấn đề: [#12779](https://github.com/kumarsumit68439-code/nexus-ai/issues/12779)
+- Thảo luận: [#12756](https://github.com/kumarsumit68439-code/nexus-ai/discussions/12756)
 - Nguồn: `src/shared/constants/providers/web-cookie.ts` (định nghĩa của nhà cung cấp)
 - nhập HAR : `src/shared/utils/m365HarImport.ts`
 - Trường thông tin xác thực: `src/shared/providers/webSessionCredentials.ts`

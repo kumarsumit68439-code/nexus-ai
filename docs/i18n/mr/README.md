@@ -10,7 +10,7 @@
 
 # NexusAI — मोफत AI गेटवे
 
-**[Diego Souza](https://github.com/diegosouzapw) यांनी तयार केले**
+**[Sumit Jilowa](https://github.com/kumarsumit68439-code) यांनी तयार केले**
 
 <img src="../../diagrams/readme-hero.svg" width="100%" alt="NexusAI — कोडिंग कधीही थांबवू नका. प्रत्येक AI टूल → 541 प्रदाते — 140+ मोफत ऑफरसह — एका endpoint द्वारे. Claude Code, Codex, Cursor, Cline, Copilot आणि Antigravity ला ऑटो-फॉलबॅकसह FREE Claude / GPT / Gemini मध्ये जोडा. RTK + Caveman स्टॅक्ड कॉम्प्रेशनमुळे 15–95% टोकन (~89% सरासरी) वाचतात — मर्यादा कधीही गाठू नका. 541 AI प्रदाते · 140+ मोफत ऑफरसह · 22 राउटिंग रणनीती · सुरू करण्यासाठी $0. प्रत्येक कॅटलॉग पंक्तीची बेरीज करून महिन्याला ~11.8B मोफत टोकन, संपलेल्या ऑफर्ससह"/>
 
@@ -31,19 +31,19 @@ NexusAI डझनावधी AI प्रदात्यांचे मोफ�
 
 [![npm आवृत्ती](https://img.shields.io/npm/v/nexusai?logo=npm&color=e5ac82&labelColor=20211c)](https://www.npmjs.com/package/nexusai)
 [![दर महिन्याला npm डाउनलोड](https://img.shields.io/npm/dm/nexusai?label=npm%2Fmonth&logo=npm&color=e5ac82&labelColor=20211c)](https://www.npmjs.com/package/nexusai)
-[![Docker Hub](https://img.shields.io/docker/v/cheaperinference/nexusai?label=Docker%20Hub&logo=docker&color=e5ac82&labelColor=20211c)](https://hub.docker.com/r/cheaperinference/nexusai)
-[![Docker डाउनलोड](https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2Fcheaper-inference%2FNexusAI%2FHEAD%2Fdocs%2Fbadges%2Fdocker-pulls.json&color=e5ac82&labelColor=20211c)](https://hub.docker.com/r/cheaperinference/nexusai)
-[![नवीनतम प्रकाशन](https://img.shields.io/github/v/release/cheaper-inference/NexusAI?label=latest%20release&logo=github&color=e5ac82&labelColor=20211c)](https://github.com/cheaper-inference/NexusAI/releases/latest)
-[![प्रकाशन मालमत्ता डाउनलोड](https://img.shields.io/github/downloads/cheaper-inference/NexusAI/total?style=flat&label=release%20asset%20downloads&logo=github&color=e5ac82&labelColor=20211c)](https://github.com/cheaper-inference/NexusAI/releases)
-[![तारे](https://img.shields.io/github/stars/cheaper-inference/NexusAI?style=flat&logo=github&logoColor=white&label=Stars&color=e5ac82&labelColor=20211c)](https://github.com/cheaper-inference/NexusAI)
+[![Docker Hub](https://img.shields.io/docker/v/kumarsumit68439-code/nexusai?label=Docker%20Hub&logo=docker&color=e5ac82&labelColor=20211c)](https://hub.docker.com/r/kumarsumit68439-code/nexusai)
+[![Docker डाउनलोड](https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2Fcheaper-inference%2FNexusAI%2FHEAD%2Fdocs%2Fbadges%2Fdocker-pulls.json&color=e5ac82&labelColor=20211c)](https://hub.docker.com/r/kumarsumit68439-code/nexusai)
+[![नवीनतम प्रकाशन](https://img.shields.io/github/v/release/kumarsumit68439-code/nexus-ai?label=latest%20release&logo=github&color=e5ac82&labelColor=20211c)](https://github.com/kumarsumit68439-code/nexus-ai/releases/latest)
+[![प्रकाशन मालमत्ता डाउनलोड](https://img.shields.io/github/downloads/kumarsumit68439-code/nexus-ai/total?style=flat&label=release%20asset%20downloads&logo=github&color=e5ac82&labelColor=20211c)](https://github.com/kumarsumit68439-code/nexus-ai/releases)
+[![तारे](https://img.shields.io/github/stars/kumarsumit68439-code/nexus-ai?style=flat&logo=github&logoColor=white&label=Stars&color=e5ac82&labelColor=20211c)](https://github.com/kumarsumit68439-code/nexus-ai)
 [![परवाना: MIT](https://img.shields.io/badge/License-MIT-yellow.svg?style=flat-square&color=e5ac82&labelColor=20211c)](../../../LICENSE)
 
 <p align="center">
   <a href="https://www.npmjs.com/package/nexusai"><img src="../../assets/badges/npm.svg" height="48" alt="npm सह NexusAI स्थापित करा"/></a>
-  <a href="https://hub.docker.com/r/cheaperinference/nexusai"><img src="../../assets/badges/docker.svg" height="48" alt="Docker सह NexusAI चालवा"/></a>
-  <a href="https://github.com/cheaper-inference/NexusAI/releases/latest"><img src="../../assets/badges/macos.svg" height="48" alt="macOS साठी NexusAI डाउनलोड करा"/></a>
-  <a href="https://github.com/cheaper-inference/NexusAI/releases/latest"><img src="../../assets/badges/windows.svg" height="48" alt="Windows साठी NexusAI डाउनलोड करा"/></a>
-  <a href="https://github.com/cheaper-inference/NexusAI/releases/latest"><img src="../../assets/badges/linux.svg" height="48" alt="Linux साठी NexusAI डाउनलोड करा"/></a>
+  <a href="https://hub.docker.com/r/kumarsumit68439-code/nexusai"><img src="../../assets/badges/docker.svg" height="48" alt="Docker सह NexusAI चालवा"/></a>
+  <a href="https://github.com/kumarsumit68439-code/nexus-ai/releases/latest"><img src="../../assets/badges/macos.svg" height="48" alt="macOS साठी NexusAI डाउनलोड करा"/></a>
+  <a href="https://github.com/kumarsumit68439-code/nexus-ai/releases/latest"><img src="../../assets/badges/windows.svg" height="48" alt="Windows साठी NexusAI डाउनलोड करा"/></a>
+  <a href="https://github.com/kumarsumit68439-code/nexus-ai/releases/latest"><img src="../../assets/badges/linux.svg" height="48" alt="Linux साठी NexusAI डाउनलोड करा"/></a>
 </p>
 
 <br/>
@@ -151,8 +151,8 @@ NexusAI डझनावधी AI प्रदात्यांचे मोफ�
 
 **👋 देखभालकर्त्याला फॉलो करा — नवीन प्रदाते, रिलीज आणि टिप्स सर्वप्रथम मिळवा:**
 
-[![Diego ला LinkedIn वर फॉलो करा](https://img.shields.io/badge/Follow_Diego_on-LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white&color=e5ac82&labelColor=20211c)](https://www.linkedin.com/in/diegosouzapw/)
-[![@diegosouzapw ला GitHub वर फॉलो करा](https://img.shields.io/github/followers/diegosouzapw?style=for-the-badge&logo=github&logoColor=white&label=Follow%20on%20GitHub&color=e5ac82&labelColor=20211c)](https://github.com/diegosouzapw)
+[![Diego ला LinkedIn वर फॉलो करा](https://img.shields.io/badge/Follow_Diego_on-LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white&color=e5ac82&labelColor=20211c)](https://www.linkedin.com/in/kumarsumit68439-code/)
+[![@kumarsumit68439-code ला GitHub वर फॉलो करा](https://img.shields.io/github/followers/kumarsumit68439-code?style=for-the-badge&logo=github&logoColor=white&label=Follow%20on%20GitHub&color=e5ac82&labelColor=20211c)](https://github.com/kumarsumit68439-code)
 
 [![Discord](https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white&color=e5ac82&labelColor=20211c)](https://discord.gg/U47eFqAXCn)
 [![Telegram](https://img.shields.io/badge/Telegram-26A5E4?style=for-the-badge&logo=telegram&logoColor=white&color=e5ac82&labelColor=20211c)](https://t.me/nexusaiOficial)
@@ -162,10 +162,10 @@ NexusAI डझनावधी AI प्रदात्यांचे मोफ�
 
 **प्रश्न, प्रदात्यांबद्दल टिप्स, रोडमॅप आणि सपोर्ट → [Discord](https://discord.gg/U47eFqAXCn) · [Telegram](https://t.me/nexusaiOficial) · WhatsApp [🌍 ग्लोबल](https://chat.whatsapp.com/FvuCbrpZmQ6I85n2vW5QIC?s=cl&p=a&mlu=4) / [🇧🇷 Brasil](https://chat.whatsapp.com/KWgatljAjmbELQory59Oti?s=cl&p=a&mlu=4) / [📢 अधिकृत चॅनेल](https://whatsapp.com/channel/0029VbDwC7A3wtb5PN6a5t2R) / [पोर्टल](https://portal.sthub.com.br/communities/groups/st-hub/channels/Nexusai-World-8kRjmK)**
 
-[![तारे](https://img.shields.io/github/stars/cheaper-inference/NexusAI?style=flat&logo=github&logoColor=white&label=Stars&color=e5ac82&labelColor=20211c)](https://github.com/cheaper-inference/NexusAI)
+[![तारे](https://img.shields.io/github/stars/kumarsumit68439-code/nexus-ai?style=flat&logo=github&logoColor=white&label=Stars&color=e5ac82&labelColor=20211c)](https://github.com/kumarsumit68439-code/nexus-ai)
 <a href="https://trendshift.io/repositories/23589" target="_blank"><img src="https://trendshift.io/api/badge/repositories/23589" alt="cheaper-inference%2FNexusAI | Trendshift" style="width: 250px; height: 55px;" width="250" height="55"/></a>
-[![स्टार इतिहास क्रमांक](https://api.star-history.com/badge?repo=cheaper-inference/NexusAI&theme=dark)](https://www.star-history.com/cheaper-inference/nexusai)
-[![olud.ai](https://olud.ai/badge.php?tool=diegosouzapw-nexusai)](https://olud.ai/project/diegosouzapw-nexusai.html)
+[![स्टार इतिहास क्रमांक](https://api.star-history.com/badge?repo=kumarsumit68439-code/nexus-ai&theme=dark)](https://www.star-history.com/cheaper-inference/nexusai)
+[![olud.ai](https://olud.ai/badge.php?tool=kumarsumit68439-code-nexusai)](https://olud.ai/project/kumarsumit68439-code-nexusai.html)
 [![GitHub क्रमांक](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fwww.nexusai.online%2Fdata%2Franking-badges.json&query=%24.values.globalRank&label=GitHub%20rank&logo=github&logoColor=white&color=e5ac82&labelColor=20211c)](https://www.nexusai.online/community/#ranking)
 [![मुक्त-स्रोत LLM गेटवे](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fwww.nexusai.online%2Fdata%2Franking-badges.json&query=%24.values.nichePosition&label=Open-source%20LLM%20gateways&color=e5ac82&labelColor=20211c)](https://www.nexusai.online/community/#ranking)
 
@@ -179,7 +179,7 @@ NexusAI डझनावधी AI प्रदात्यांचे मोफ�
 
 ## गेटवे सतत विस्तारत आहे
 
-<img src="../../diagrams/readme-lts-rail.svg" width="100%" alt="NexusAI रिलीज रेल. Prepare window: v3.8.50 ते v3.8.53 (registry, decomposition, headless mode) आणि v3.8.54 (release infrastructure, शेवटचा prepare release). Validate window, सुधारणा अद्याप येत असताना प्रथम fixes: v3.8.55 characterization tests आणि boundaries, v3.8.56 canary आणि performance baseline, v3.8.57 security आणि compliance sweep, v3.8.58 3.9.0 cut ची dry run, v3.8.59 final freeze आणि GO/NO-GO. त्यानंतर v3.9.0 LTS: stable/v3 line, आणि v4 develop वर उघडेल. v3.8.60 नाही."/>
+<img src="../../diagrams/readme-lts-rail.svg" width="100%" alt="NexusAI रिलीज रेल. Prepare window: v3.8.50 ते v3.8.53 (registry, decomposition, headless mode) आणि v3.8.54 (release infrastructure, शेवटचा prepare release). Validate window, सुधारणा अद्याप येत असताना प्रथम fixes: v1.0.0 characterization tests आणि boundaries, v1.0.0 canary आणि performance baseline, v1.0.0 security आणि compliance sweep, v3.8.58 3.9.0 cut ची dry run, v3.8.59 final freeze आणि GO/NO-GO. त्यानंतर v3.9.0 LTS: stable/v3 line, आणि v4 develop वर उघडेल. v3.8.60 नाही."/>
 
 <p align="center"><b><a href="../../../ROADMAP.md">रोडमॅप</a></b> · <a href="../../ops/RELEASE_STRATEGY.md">प्रकाशन धोरण</a> · <a href="../../ops/LTS_GO_NO_GO.md">LTS GO/NO-GO तपासणी यादी</a> · <a href="SECURITY.md#lts-support-window-v39x">LTS समर्थन विंडो</a></p>
 
@@ -386,7 +386,7 @@ Banned, expired आणि out-of-credit connections या terminal states आ�
   </a>
 </p>
 
-> **ओपन सोर्स मित्र म्हणून सहभागी व्हायचे आहे?** या कंपन्या ओपन सोर्सला पाठिंबा देतात आणि NexusAI पुढे नेण्यात मदत करतात — तसेच त्यांनी दिलेला प्रत्येक टोकन कुठे वापरला जातो हे आम्ही सार्वजनिकपणे सांगतो. संपर्क साधा: [diegosouza.pw@outlook.com](mailto:diegosouza.pw@outlook.com)
+> **ओपन सोर्स मित्र म्हणून सहभागी व्हायचे आहे?** या कंपन्या ओपन सोर्सला पाठिंबा देतात आणि NexusAI पुढे नेण्यात मदत करतात — तसेच त्यांनी दिलेला प्रत्येक टोकन कुठे वापरला जातो हे आम्ही सार्वजनिकपणे सांगतो. संपर्क साधा: [sumitjilowa34@gmail.com](mailto:sumitjilowa34@gmail.com)
 
 <table>
   <tr>
@@ -408,16 +408,16 @@ Banned, expired आणि out-of-credit connections या terminal states आ�
   </tr>
   <tr>
     <td align="center" width="150">
-      <a href="https://cheaperinference.com/?utm_source=nexusai">
+      <a href="https://kumarsumit68439-code.com/?utm_source=nexusai">
         <img src="../../../public/providers/cli-generic.svg" width="64" alt="Cheaper Inference"/>
       </a>
-      <br/><b>Cheaper Inference</b><br/><sub>cheaperinference.com</sub><br/><br/>
+      <br/><b>Cheaper Inference</b><br/><sub>kumarsumit68439-code.com</sub><br/><br/>
       <img src="https://img.shields.io/badge/Open_Source_Friend-31f889?style=flat-square&labelColor=04170d" alt="ओपन सोर्स मित्र"/>
     </td>
     <td>
       या प्रकल्पाला पाठिंबा दिल्याबद्दल NexusAI च्या ओपन सोर्स मित्र <b>Cheaper Inference</b> यांचे आभार! Cheaper Inference हे किंमत-आधारित गेटवे आहे, जे 42 सीमावर्ती मॉडेल्स — Claude, GPT-5.x, Gemini, Kimi K3, GLM, DeepSeek, Grok आणि MiniMax — पुन्हा विकते. हे सर्व मॉडेल्स एका OpenAI-सुसंगत एंडपॉइंटमागे उपलब्ध असतात आणि मॉडेल निर्मात्याच्या सूचीबद्ध किमतीपेक्षा कधीही अधिक शुल्क न आकारता प्रत्येक रिक्वेस्टला पात्र असलेल्या सर्वात स्वस्त प्रदात्याकडे रूट करते.
       <br/><br/>
-      <b>NexusAI मधील प्रथम-श्रेणी समर्थन:</b> Chat Completions, मूळ <code>/v1/responses</code> एंडपॉइंट, व्हिजन, टूल कॉलिंग आणि 3 इमेज मॉडेल्स (<code>grok-imagine</code>, <code>nano-banana-pro</code>, <code>nano-banana-2</code>, <code>cheaperinference/&lt;model&gt;</code> म्हणून उपलब्ध). <a href="https://cheaperinference.com/?utm_source=nexusai"><b>API key मिळवा →</b></a>
+      <b>NexusAI मधील प्रथम-श्रेणी समर्थन:</b> Chat Completions, मूळ <code>/v1/responses</code> एंडपॉइंट, व्हिजन, टूल कॉलिंग आणि 3 इमेज मॉडेल्स (<code>grok-imagine</code>, <code>nano-banana-pro</code>, <code>nano-banana-2</code>, <code>kumarsumit68439-code/&lt;model&gt;</code> म्हणून उपलब्ध). <a href="https://kumarsumit68439-code.com/?utm_source=nexusai"><b>API key मिळवा →</b></a>
     </td>
   </tr>
 </table>
@@ -464,11 +464,11 @@ NexusAI MIT-परवानाकृत असून खुलेपणाने
 
 <table>
   <tr><th align="left">पद्धत</th><th align="left">यासाठी सर्वोत्तम</th><th align="left">लिंक</th></tr>
-  <tr><td nowrap><b>रेपॉजिटरीला स्टार द्या</b></td><td>मोफत, आणि यामुळे दृश्यमानता वाढण्यास मदत होते</td><td><a href="https://github.com/cheaper-inference/NexusAI">NexusAI ला स्टार द्या</a></td></tr>
-  <tr><td nowrap><b>GitHub Sponsors</b></td><td>एकदाच किंवा मासिक. वैयक्तिक खात्यांमधून केलेल्या प्रायोजकत्वावर प्लॅटफॉर्म शुल्क नाही</td><td><a href="https://github.com/sponsors/diegosouzapw">github.com/sponsors/diegosouzapw</a></td></tr>
-  <tr><td nowrap><b>Ko-fi</b></td><td>जलद एकदाची देणगी, देणगीदारासाठी साइनअप आवश्यक नाही</td><td><a href="https://ko-fi.com/diegosouzapw">ko-fi.com/diegosouzapw</a></td></tr>
-  <tr><td nowrap><b>Buy Me a Coffee</b></td><td>छोटी, अनौपचारिक मदत</td><td><a href="https://www.buymeacoffee.com/diegosouzapw">buymeacoffee.com/diegosouzapw</a></td></tr>
-  <tr><td nowrap><b>Liberapay</b></td><td>नियमित देणगी, ना-नफा संस्थेद्वारे चालवलेले</td><td><a href="https://liberapay.com/diegosouzapw">liberapay.com/diegosouzapw</a></td></tr>
+  <tr><td nowrap><b>रेपॉजिटरीला स्टार द्या</b></td><td>मोफत, आणि यामुळे दृश्यमानता वाढण्यास मदत होते</td><td><a href="https://github.com/kumarsumit68439-code/nexus-ai">NexusAI ला स्टार द्या</a></td></tr>
+  <tr><td nowrap><b>GitHub Sponsors</b></td><td>एकदाच किंवा मासिक. वैयक्तिक खात्यांमधून केलेल्या प्रायोजकत्वावर प्लॅटफॉर्म शुल्क नाही</td><td><a href="https://github.com/sponsors/kumarsumit68439-code">github.com/sponsors/kumarsumit68439-code</a></td></tr>
+  <tr><td nowrap><b>Ko-fi</b></td><td>जलद एकदाची देणगी, देणगीदारासाठी साइनअप आवश्यक नाही</td><td><a href="https://ko-fi.com/kumarsumit68439-code">ko-fi.com/kumarsumit68439-code</a></td></tr>
+  <tr><td nowrap><b>Buy Me a Coffee</b></td><td>छोटी, अनौपचारिक मदत</td><td><a href="https://www.buymeacoffee.com/kumarsumit68439-code">buymeacoffee.com/kumarsumit68439-code</a></td></tr>
+  <tr><td nowrap><b>Liberapay</b></td><td>नियमित देणगी, ना-नफा संस्थेद्वारे चालवलेले</td><td><a href="https://liberapay.com/kumarsumit68439-code">liberapay.com/kumarsumit68439-code</a></td></tr>
   <tr><td nowrap><b>Open Collective</b><br/><sub>कंपन्या, पावत्या</sub></td><td>लवकरच सुरू होणार: कलेक्टिव्ह fiscal-host च्या मंजुरीची वाट पाहत आहे आणि अद्याप योगदान स्वीकारत नाही</td><td><a href="https://opencollective.com/nexusai">opencollective.com/nexusai</a></td></tr>
   <tr><td nowrap><b>PIX</b> (ब्राझील)</td><td>तात्काळ, कोणतेही शुल्क नाही</td><td>की आणि QR खाली</td></tr>
   <tr><td nowrap><b>Crypto</b></td><td>BTC, ETH, USDT-TRC20, USDC-Solana (Monero लवकरच येत आहे)</td><td>पत्ते खाली</td></tr>
@@ -506,7 +506,7 @@ Pix कॉपी-ए-कोला:
 > [!IMPORTANT]
 > प्रत्येक कॉइनसाठी केवळ दर्शविलेल्या नेटवर्कचाच वापर करा. चुकीच्या नेटवर्कवर केलेल्या हस्तांतरणामुळे निधी गमावला जाऊ शकतो.
 
-बग आढळला किंवा अभिप्राय आहे? [Discussion](https://github.com/cheaper-inference/NexusAI/discussions) उघडा.
+बग आढळला किंवा अभिप्राय आहे? [Discussion](https://github.com/kumarsumit68439-code/nexus-ai/discussions) उघडा.
 
 <br/>
 
@@ -528,53 +528,53 @@ Radar रिलीजदरम्यान स्वाक्षरी केल
 
 <a id="v3856"></a>
 
-### v3.8.56 (2026-12-24)
+### v1.0.0 (2026-12-24)
 
-नवीनतम रिलीज. [रिलीज नोट्स](https://github.com/cheaper-inference/NexusAI/releases/tag/v3.8.56).
+नवीनतम रिलीज. [रिलीज नोट्स](https://github.com/kumarsumit68439-code/nexus-ai/releases/tag/v1.0.0).
 
-- **बजेट नियम.** API-key गटांमधील प्रत्येक व्यक्तीसाठी खर्चाची कमाल मर्यादा सेट करा, सामायिक पूल आणि वैयक्तिक ओव्हरराइड्ससह. तुम्ही नियम तयार करेपर्यंत काहीही बदलत नाही. [बजेट नियम](../../guides/BUDGET_RULES.md) · [PR #22334](https://github.com/cheaper-inference/NexusAI/pull/22334)
-- **Claude 5.6 मॉडेल्स.** Claude Opus 5.6 आणि Claude Sonnet 5.6 Anthropic, Claude Code, Amazon Bedrock आणि Vertex AI वर उपलब्ध आहेत. डीफॉल्ट मॉडेल्स तसेच राहतात. [PR #23794](https://github.com/cheaper-inference/NexusAI/pull/23794)
-- **कायमस्वरूपी रिझनिंग.** Codex app-server आणि OpenAI API-key कनेक्शनसाठी `/v1/responses` वर Persistent मोडचा पर्याय निवडा, जेणेकरून एका विनंतीमध्ये २४ तासांपर्यंत तर्कशक्ती कायम ठेवता येईल. या आवृत्तीमध्ये स्ट्रीमिंग वापरा. [PR #23118](https://github.com/cheaper-inference/NexusAI/pull/23118)
-- **Oh My Pi.** CLI मधून `omp` सेट अप करून सुरू करा आणि डॅशबोर्डमध्ये त्याच्या प्रत्येक भूमिकेसाठी मॉडेल निवडा. [CLI इंटिग्रेशन्स](docs/guides/CLI-INTEGRATIONS.md) · [PR #12816](https://github.com/cheaper-inference/NexusAI/pull/12816)
-- **शोध आणि OCR.** DeepSeek Search आणि Fetch APIs वापरा, किंवा कागदपत्रे OCR.space, LlamaParse, Datalab, Unstructured आणि Nutrient कडे पाठवा. [Search Tools Studio](docs/frameworks/SEARCH_TOOLS_STUDIO.md#deepseek-search-and-fetch) · [PR #22790](https://github.com/cheaper-inference/NexusAI/pull/22790)
-- **स्पीच आणि स्थानिक मॉडेल्स.** Text-to-speech मध्ये Azure AI Speech, Vercel AI Gateway आणि स्थानिक Ollama जोडले गेले आहेत. Jan, KoboldCpp, GPT4All, SGLang आणि TabbyAPI हे स्थानिक chat runtimes म्हणून जोडले गेले आहेत. [PR #18786](https://github.com/cheaper-inference/NexusAI/pull/18786) · [PR #22465](https://github.com/cheaper-inference/NexusAI/pull/22465)
-- **ऑपरेशन्स.** प्रमाणीकरण अयशस्वी झालेल्या खात्याचे नाव webhook दाखवतो. सर्व्हरकडे संसाधने कमी असताना, पार्श्वभूमीतील requests परस्परसंवादी requests च्या आधीच नाकारल्या जातात. [Webhooks](docs/frameworks/WEBHOOKS.md#connectionauth_failed) · [PR #22647](https://github.com/cheaper-inference/NexusAI/pull/22647)
+- **बजेट नियम.** API-key गटांमधील प्रत्येक व्यक्तीसाठी खर्चाची कमाल मर्यादा सेट करा, सामायिक पूल आणि वैयक्तिक ओव्हरराइड्ससह. तुम्ही नियम तयार करेपर्यंत काहीही बदलत नाही. [बजेट नियम](../../guides/BUDGET_RULES.md) · [PR #22334](https://github.com/kumarsumit68439-code/nexus-ai/pull/22334)
+- **Claude 5.6 मॉडेल्स.** Claude Opus 5.6 आणि Claude Sonnet 5.6 Anthropic, Claude Code, Amazon Bedrock आणि Vertex AI वर उपलब्ध आहेत. डीफॉल्ट मॉडेल्स तसेच राहतात. [PR #23794](https://github.com/kumarsumit68439-code/nexus-ai/pull/23794)
+- **कायमस्वरूपी रिझनिंग.** Codex app-server आणि OpenAI API-key कनेक्शनसाठी `/v1/responses` वर Persistent मोडचा पर्याय निवडा, जेणेकरून एका विनंतीमध्ये २४ तासांपर्यंत तर्कशक्ती कायम ठेवता येईल. या आवृत्तीमध्ये स्ट्रीमिंग वापरा. [PR #23118](https://github.com/kumarsumit68439-code/nexus-ai/pull/23118)
+- **Oh My Pi.** CLI मधून `omp` सेट अप करून सुरू करा आणि डॅशबोर्डमध्ये त्याच्या प्रत्येक भूमिकेसाठी मॉडेल निवडा. [CLI इंटिग्रेशन्स](docs/guides/CLI-INTEGRATIONS.md) · [PR #12816](https://github.com/kumarsumit68439-code/nexus-ai/pull/12816)
+- **शोध आणि OCR.** DeepSeek Search आणि Fetch APIs वापरा, किंवा कागदपत्रे OCR.space, LlamaParse, Datalab, Unstructured आणि Nutrient कडे पाठवा. [Search Tools Studio](docs/frameworks/SEARCH_TOOLS_STUDIO.md#deepseek-search-and-fetch) · [PR #22790](https://github.com/kumarsumit68439-code/nexus-ai/pull/22790)
+- **स्पीच आणि स्थानिक मॉडेल्स.** Text-to-speech मध्ये Azure AI Speech, Vercel AI Gateway आणि स्थानिक Ollama जोडले गेले आहेत. Jan, KoboldCpp, GPT4All, SGLang आणि TabbyAPI हे स्थानिक chat runtimes म्हणून जोडले गेले आहेत. [PR #18786](https://github.com/kumarsumit68439-code/nexus-ai/pull/18786) · [PR #22465](https://github.com/kumarsumit68439-code/nexus-ai/pull/22465)
+- **ऑपरेशन्स.** प्रमाणीकरण अयशस्वी झालेल्या खात्याचे नाव webhook दाखवतो. सर्व्हरकडे संसाधने कमी असताना, पार्श्वभूमीतील requests परस्परसंवादी requests च्या आधीच नाकारल्या जातात. [Webhooks](docs/frameworks/WEBHOOKS.md#connectionauth_failed) · [PR #22647](https://github.com/kumarsumit68439-code/nexus-ai/pull/22647)
 
 <a id="v3855"></a>
 
-### v3.8.55 (2026-12-06)
+### v1.0.0 (2026-12-06)
 
-कोडिंग टूल्ससाठी `nexusai launch`, प्रत्येक API key साठी खर्च आणि टोकन मर्यादा, ऐच्छिक passkey साइन-इन, key holders साठी opt-in quota पृष्ठ, वेळेनुसार combo schedules आणि supporter key ची आता गरज नसलेला Radar. [रिलीज नोट्स](https://github.com/cheaper-inference/NexusAI/releases/tag/v3.8.55).
+कोडिंग टूल्ससाठी `nexusai launch`, प्रत्येक API key साठी खर्च आणि टोकन मर्यादा, ऐच्छिक passkey साइन-इन, key holders साठी opt-in quota पृष्ठ, वेळेनुसार combo schedules आणि supporter key ची आता गरज नसलेला Radar. [रिलीज नोट्स](https://github.com/kumarsumit68439-code/nexus-ai/releases/tag/v1.0.0).
 
 <a id="v3854"></a>
 
 ### v3.8.54 (2026-11-17)
 
-Auto combos साठी खाते प्राधान्ये, `expiry-first` आणि `jev` धोरणे, endpoint नुसार combos, पुन्हा वापरता येणारी API key policies आणि ChatGPT किंवा Microsoft 365 Copilot सह साइन-इन. [रिलीज नोट्स](https://github.com/cheaper-inference/NexusAI/releases/tag/v3.8.54).
+Auto combos साठी खाते प्राधान्ये, `expiry-first` आणि `jev` धोरणे, endpoint नुसार combos, पुन्हा वापरता येणारी API key policies आणि ChatGPT किंवा Microsoft 365 Copilot सह साइन-इन. [रिलीज नोट्स](https://github.com/kumarsumit68439-code/nexus-ai/releases/tag/v3.8.54).
 
 <a id="v3853"></a>
 
 ### v3.8.53 (2026-11-06)
 
-पुनर्रचित डॅशबोर्ड, टीम कॉस्ट सेंटर्स, API प्रवेशासाठी Entra ID, द्वि-घटक डॅशबोर्ड साइन-इन आणि Kubernetes मॅनिफेस्ट्स. [रिलीज नोट्स](https://github.com/cheaper-inference/NexusAI/releases/tag/v3.8.53).
+पुनर्रचित डॅशबोर्ड, टीम कॉस्ट सेंटर्स, API प्रवेशासाठी Entra ID, द्वि-घटक डॅशबोर्ड साइन-इन आणि Kubernetes मॅनिफेस्ट्स. [रिलीज नोट्स](https://github.com/kumarsumit68439-code/nexus-ai/releases/tag/v3.8.53).
 
 <a id="v3852"></a>
 
 ### v3.8.52 (2026-10-19)
 
-हेडलेस मोड, मॉडेल डिस्कव्हरी फिल्टर्स, प्रत्येक कीसाठी मॉडेल पिनिंग, Nadir राऊटर आणि LLMLingua कॉम्प्रेशन साइडकार. [रिलीज नोट्स](https://github.com/cheaper-inference/NexusAI/releases/tag/v3.8.52).
+हेडलेस मोड, मॉडेल डिस्कव्हरी फिल्टर्स, प्रत्येक कीसाठी मॉडेल पिनिंग, Nadir राऊटर आणि LLMLingua कॉम्प्रेशन साइडकार. [रिलीज नोट्स](https://github.com/kumarsumit68439-code/nexus-ai/releases/tag/v3.8.52).
 
 <a id="v3851"></a>
 
 ### v3.8.51 (2026-09-30)
 
-सब्स्क्रिप्शन-प्रथम रूटिंग, `quota-weighted` स्ट्रॅटेजी, ऑर्केस्ट्रेशन डॅशबोर्ड, विस्तारित भाषा समर्थन आणि OpenCode v2 प्लगइन. [रिलीज नोट्स](https://github.com/cheaper-inference/NexusAI/releases/tag/v3.8.51).
+सब्स्क्रिप्शन-प्रथम रूटिंग, `quota-weighted` स्ट्रॅटेजी, ऑर्केस्ट्रेशन डॅशबोर्ड, विस्तारित भाषा समर्थन आणि OpenCode v2 प्लगइन. [रिलीज नोट्स](https://github.com/kumarsumit68439-code/nexus-ai/releases/tag/v3.8.51).
 
 <a id="v3850"></a>
 
 ### v3.8.50 (2026-08-26)
 
-Modality Bridge, ऐच्छिक Radar कॅटलॉग, OmniConductor फ्लीट डेलिगेशन आणि डेस्कटॉप अॅपला सुरू असलेल्या सर्व्हरशी कनेक्ट करण्यासाठी समर्थन. [रिलीज नोट्स](https://github.com/cheaper-inference/NexusAI/releases/tag/v3.8.50).
+Modality Bridge, ऐच्छिक Radar कॅटलॉग, OmniConductor फ्लीट डेलिगेशन आणि डेस्कटॉप अॅपला सुरू असलेल्या सर्व्हरशी कनेक्ट करण्यासाठी समर्थन. [रिलीज नोट्स](https://github.com/kumarsumit68439-code/nexus-ai/releases/tag/v3.8.50).
 
 सर्व बदलांसाठी [CHANGELOG.md](CHANGELOG.md) आणि नियोजित कामासाठी [ROADMAP.md](../../../ROADMAP.md) पाहा.
 
@@ -825,9 +825,9 @@ deyin.ai आणि Zoo Code कॅटलॉग किंवा CLI मॅनि�
 
 <p align="center">
   <a href="https://www.npmjs.com/package/nexusai"><img src="https://img.shields.io/npm/dm/nexusai?logo=npm&label=npm%20downloads&color=e5ac82&labelColor=20211c" alt="दर महिन्याचे npm डाउनलोड"/></a>
-  <a href="https://hub.docker.com/r/cheaperinference/nexusai"><img src="https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2Fcheaper-inference%2FNexusAI%2FHEAD%2Fdocs%2Fbadges%2Fdocker-pulls.json&color=e5ac82&labelColor=20211c" alt="diegosouzapw/nexusai आणि cheaperinference/nexusai चे एकत्रित Docker pulls"/></a>
-  <a href="https://github.com/cheaper-inference/NexusAI/releases"><img src="https://img.shields.io/github/downloads/cheaper-inference/NexusAI/total?logo=github&label=release%20asset%20downloads&color=e5ac82&labelColor=20211c" alt="GitHub रिलीज अॅसेट डाउनलोड"/></a>
-  <a href="https://open-vsx.org/extension/diegosouzapw/omnicopilot"><img src="https://img.shields.io/open-vsx/v/diegosouzapw/omnicopilot?label=OmniCopilot%20on%20Open%20VSX&color=e5ac82&labelColor=20211c" alt="Open VSX वरील OmniCopilot आवृत्ती"/></a>
+  <a href="https://hub.docker.com/r/kumarsumit68439-code/nexusai"><img src="https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2Fcheaper-inference%2FNexusAI%2FHEAD%2Fdocs%2Fbadges%2Fdocker-pulls.json&color=e5ac82&labelColor=20211c" alt="kumarsumit68439-code/nexusai आणि kumarsumit68439-code/nexusai चे एकत्रित Docker pulls"/></a>
+  <a href="https://github.com/kumarsumit68439-code/nexus-ai/releases"><img src="https://img.shields.io/github/downloads/kumarsumit68439-code/nexus-ai/total?logo=github&label=release%20asset%20downloads&color=e5ac82&labelColor=20211c" alt="GitHub रिलीज अॅसेट डाउनलोड"/></a>
+  <a href="https://open-vsx.org/extension/kumarsumit68439-code/omnicopilot"><img src="https://img.shields.io/open-vsx/v/kumarsumit68439-code/omnicopilot?label=OmniCopilot%20on%20Open%20VSX&color=e5ac82&labelColor=20211c" alt="Open VSX वरील OmniCopilot आवृत्ती"/></a>
   <a href="https://github.com/zoispag/nexusai-tray/releases"><img src="https://img.shields.io/github/downloads/zoispag/nexusai-tray/total?logo=apple&label=NexusAITray%20downloads&color=e5ac82&labelColor=20211c" alt="NexusAITray DMG डाउनलोड"/></a>
 </p>
 
@@ -836,10 +836,10 @@ deyin.ai आणि Zoo Code कॅटलॉग किंवा CLI मॅनि�
 <table>
   <tr><th align="left">प्लॅटफॉर्म</th><th align="left">इंस्टॉल</th><th align="left">नोंदी</th></tr>
   <tr><td align="left" nowrap><b>npm (Node.js)</b></td><td align="left" nowrap><code>npm install -g --ignore-scripts --include=optional nexusai</code> → <code>nexusai</code></td><td align="left">Windows, macOS आणि Linux. Node.js <code>&gt;=22.22.2 &lt;23</code> किंवा <code>&gt;=24 &lt;27</code></td></tr>
-  <tr><td align="left" nowrap><b>Docker</b></td><td align="left"><code>docker run -d -p 20128:20128 -v nexusai-data:/app/data cheaperinference/nexusai:latest</code></td><td align="left"><code>linux/amd64</code> आणि <code>linux/arm64</code>. जुन्या इमेजेस आणि <code>next</code> चॅनेल <code>diegosouzapw/nexusai</code> वरच राहतात</td></tr>
+  <tr><td align="left" nowrap><b>Docker</b></td><td align="left"><code>docker run -d -p 20128:20128 -v nexusai-data:/app/data kumarsumit68439-code/nexusai:latest</code></td><td align="left"><code>linux/amd64</code> आणि <code>linux/arm64</code>. जुन्या इमेजेस आणि <code>next</code> चॅनेल <code>kumarsumit68439-code/nexusai</code> वरच राहतात</td></tr>
   <tr><td align="left" nowrap><b>Podman</b></td><td align="left" nowrap><code>podman compose</code> किंवा Quadlet</td><td align="left"><a href="../../../contrib/podman/README.md"><code>contrib/podman</code></a> मध्ये तयार युनिट्स</td></tr>
   <tr><td align="left" nowrap><b>हेडलेस सर्व्हर / VPS</b></td><td align="left" nowrap><code>nexusai serve --headless</code></td><td align="left">फक्त API, डॅशबोर्ड बंद. <a href="../../../contrib/vps/README.md"><code>contrib/vps</code></a> मध्ये सुरक्षित केलेला Compose बंडल</td></tr>
-  <tr><td align="left" nowrap><b>डेस्कटॉप अॅप (Electron)</b></td><td align="left" nowrap><a href="https://github.com/cheaper-inference/NexusAI/releases/latest">Releases मधून डाउनलोड करा</a></td><td align="left">Windows <code>.exe</code>, macOS <code>.dmg</code> (Intel आणि Apple Silicon), Linux <code>.AppImage</code> आणि <code>.deb</code> (x64 आणि arm64)</td></tr>
+  <tr><td align="left" nowrap><b>डेस्कटॉप अॅप (Electron)</b></td><td align="left" nowrap><a href="https://github.com/kumarsumit68439-code/nexus-ai/releases/latest">Releases मधून डाउनलोड करा</a></td><td align="left">Windows <code>.exe</code>, macOS <code>.dmg</code> (Intel आणि Apple Silicon), Linux <code>.AppImage</code> आणि <code>.deb</code> (x64 आणि arm64)</td></tr>
   <tr><td align="left" nowrap><b>CLI मधून सिस्टम ट्रे</b></td><td align="left" nowrap><code>nexusai serve --tray</code></td><td align="left">macOS, Windows आणि ग्राफिकल Linux. ट्रे मेनूमधून डॅशबोर्ड आणि लॉग उघडता येतात, ऑटो-स्टार्ट टॉगल करता येते आणि सर्व्हर थांबवता येतो</td></tr>
   <tr><td align="left" nowrap><b>macOS मेनू बार (NexusAITray)</b></td><td align="left" nowrap><code>brew install --cask zoispag/tap/nexusai-tray</code></td><td align="left">समुदाय-अॅप. सर्व्हरचे निरीक्षण करते आणि तो आपोआप अपडेट करते. Apple Silicon, macOS 13+. <a href="#nexusaitray">तपशील खाली</a></td></tr>
   <tr><td align="left" nowrap><b>Linux tray (nexusai-tray-linux)</b></td><td align="left" nowrap><a href="https://github.com/Susanthakuri92/nexusai-tray-linux">त्याच्या रिपॉझिटरीमधून स्थापित करा</a></td><td align="left">समुदाय-अॅप. KDE Plasma 6 विजेट, तसेच GNOME, XFCE आणि टाइलिंग विंडो मॅनेजरसाठी Qt ट्रे. सर्व्हरचे निरीक्षण करते आणि कोटा व लॉग दाखवते. त्याच्या लेखकाने KDE Plasma 6 वर चाचणी केलेली आहे</td></tr>
@@ -866,14 +866,14 @@ deyin.ai आणि Zoo Code कॅटलॉग किंवा CLI मॅनि�
 | मोजमाप                           |       संख्या | व्याप्ती                                                                                          |
 | -------------------------------- | ---------: | ----------------------------------------------------------------------------------------------- |
 | npm डाउनलोड, मागील 30 दिवस       |   249,000+ | `nexusai`, संकलनाच्या तारखेपूर्वीचे 30 दिवस                                                         |
-| Docker पुल्स, दोन्ही प्रतिमा         | 2,688,000+ | `diegosouzapw/nexusai` आणि `cheaperinference/nexusai`, फेब्रुवारी 2026 पासून                    |
+| Docker पुल्स, दोन्ही प्रतिमा         | 2,688,000+ | `kumarsumit68439-code/nexusai` आणि `kumarsumit68439-code/nexusai`, फेब्रुवारी 2026 पासून                    |
 | सर्व GitHub रिलीज अॅसेट डाउनलोड्स    |   775,000+ | इंस्टॉलर तसेच अपडेट मॅनिफेस्ट, सोर्स आर्काइव्ह, SBOM आणि पर्यायी पॅक                                        |
 | Discord सदस्य                     |      2,578 | प्रकल्पाच्या Discord सर्व्हरचे सदस्य                                                                   |
 | Telegram सदस्य                    |      2,414 | प्रकल्पाच्या Telegram गटाचे सदस्य                                                                    |
 | WhatsApp फॉलोअर्स                 |        379 | प्रकल्पाच्या WhatsApp चॅनेलचे फॉलोअर्स                                                                 |
 | पहिल्या प्रकाशनापासूनचे npm डाउनलोड्स | 1,450,000+ | `nexusai`, 14 फेब्रुवारी – 15 नोव्हेंबर 2026                                                        |
-| Docker पुल्स, ऐतिहासिक प्रतिमा      |  2,167,893 | `diegosouzapw/nexusai`, फेब्रुवारी – 29 नोव्हेंबर 2026                                              |
-| Docker पुल्स, संस्थेची प्रतिमा         |      7,906 | `cheaperinference/nexusai`, अधिकृत प्रतिमा, 16 – 29 नोव्हेंबर 2026                                 |
+| Docker पुल्स, ऐतिहासिक प्रतिमा      |  2,167,893 | `kumarsumit68439-code/nexusai`, फेब्रुवारी – 29 नोव्हेंबर 2026                                              |
+| Docker पुल्स, संस्थेची प्रतिमा         |      7,906 | `kumarsumit68439-code/nexusai`, अधिकृत प्रतिमा, 16 – 29 नोव्हेंबर 2026                                 |
 | डेस्कटॉप इंस्टॉलर डाउनलोड्स           |   201,000+ | `.exe`, `.dmg`, `.AppImage` किंवा `.deb` ने समाप्त होणारे रिलीज अॅसेट, 283 रिलीज, 16 नोव्हेंबर 2026 पर्यंत |
 | OmniCopilot, VS Code Marketplace |    54,400+ | Marketplace `install` आकडेवारी, 2 डिसेंबर 2026 पर्यंत                                                |
 | OmniCopilot, Open VSX            |    23,800+ | Open VSX `downloadCount`, 2 डिसेंबर 2026 पर्यंत                                                     |
@@ -897,8 +897,8 @@ deyin.ai आणि Zoo Code कॅटलॉग किंवा CLI मॅनि�
 
 <table>
   <tr><th align="left">स्टोअर</th><th align="left">इंस्टॉल</th><th align="left">एडिटर</th><th align="right">स्नॅपशॉट, 2 डिसेंबर 2026</th></tr>
-  <tr><td align="left" nowrap><b>VS Code Marketplace</b></td><td align="left"><a href="https://marketplace.visualstudio.com/items?itemName=diegosouzapw.omnicopilot">diegosouzapw.omnicopilot</a></td><td align="left">VS Code stable आणि Insiders</td><td align="right">54,400+ इंस्टॉल्स</td></tr>
-  <tr><td align="left" nowrap><b>Open VSX Registry</b></td><td align="left"><a href="https://open-vsx.org/extension/diegosouzapw/omnicopilot">diegosouzapw/omnicopilot</a></td><td align="left">Cursor, Windsurf, VSCodium, Theia, code-server, Gitpod, Antigravity, Kiro</td><td align="right">23,800+ डाउनलोड्स</td></tr>
+  <tr><td align="left" nowrap><b>VS Code Marketplace</b></td><td align="left"><a href="https://marketplace.visualstudio.com/items?itemName=kumarsumit68439-code.omnicopilot">kumarsumit68439-code.omnicopilot</a></td><td align="left">VS Code stable आणि Insiders</td><td align="right">54,400+ इंस्टॉल्स</td></tr>
+  <tr><td align="left" nowrap><b>Open VSX Registry</b></td><td align="left"><a href="https://open-vsx.org/extension/kumarsumit68439-code/omnicopilot">kumarsumit68439-code/omnicopilot</a></td><td align="left">Cursor, Windsurf, VSCodium, Theia, code-server, Gitpod, Antigravity, Kiro</td><td align="right">23,800+ डाउनलोड्स</td></tr>
 </table>
 
 <sub>दोन्ही स्टोअरमधील सध्याचे प्रकाशन: <b>1.5.5</b> (13 December 2026 रोजी प्रकाशित). Marketplace installs आणि Open VSX downloads ही वेगवेगळी मेट्रिक्स आहेत आणि त्यांची बेरीज केली जात नाही. मॉडेल्स दिसण्यासाठी फोर्कने VS Code चे chat-provider API लागू करणे आवश्यक आहे.</sub>
@@ -1259,7 +1259,7 @@ Ollama tags:      http://localhost:20128/vscode/YOUR_KEY/api/tags
 
 ```bash
 docker run -d --name nexusai --restart unless-stopped --stop-timeout 40 \
-  -p 127.0.0.1:20128:20128 -v nexusai-data:/app/data cheaperinference/nexusai:latest
+  -p 127.0.0.1:20128:20128 -v nexusai-data:/app/data kumarsumit68439-code/nexusai:latest
 ```
 
 `:latest` सर्वाधिक **प्रकाशित** स्थिर SemVer आवृत्तीचे अनुसरण करते. ते git `main` ट्रॅक करत नाही. GitOps साठी `:X.Y.Z` पिन करा. [Docker रिलीझ चॅनेल्स](docs/guides/DOCKER_GUIDE.md#release-channels) पहा. इमेजमध्ये **`NEXUSAI_MEMORY_MB=1024`** पिन केलेले आहे. डॅशबोर्ड आणि हलक्या चॅटसाठी ते पुरेसे आहे. **कोडिंग एजंट्स** (`POST /v1/responses` from Claude Code, Codex, Grok, …) यांना खूप मोठ्या V8 हीपची आवश्यकता असते; अन्यथा दोन एकमेकांवर आच्छादित दीर्घ संदर्भांखाली सुमारे 12 GiB वर प्रक्रिया `FATAL ERROR`s देते. कंटेनरचा आकार हीपपेक्षा मोठा ठेवा (नेटिव्ह बफर्स V8 च्या बाहेर असतात):
@@ -1273,13 +1273,13 @@ docker run -d --name nexusai --restart unless-stopped --stop-timeout 40 \
 ```bash
 docker run -d --name nexusai --restart unless-stopped --stop-timeout 40 \
   -e NEXUSAI_MEMORY_MB=8192 --memory=10g \
-  -p 127.0.0.1:20128:20128 -v nexusai-data:/app/data cheaperinference/nexusai:latest
+  -p 127.0.0.1:20128:20128 -v nexusai-data:/app/data kumarsumit68439-code/nexusai:latest
 ```
 
 पूर्ण तक्ता: [Docker मार्गदर्शक — रनटाइम RAM](docs/guides/DOCKER_GUIDE.md#runtime-ram-for-coding-agents).
 
-> **प्री-रिलीझ Docker चॅनेल:** `diegosouzapw/nexusai:next` आणि
-> `diegosouzapw/nexusai:next-web` सध्याच्या डीफॉल्ट `release/v*`
+> **प्री-रिलीझ Docker चॅनेल:** `kumarsumit68439-code/nexusai:next` आणि
+> `kumarsumit68439-code/nexusai:next-web` सध्याच्या डीफॉल्ट `release/v*`
 > शाखेचे अनुसरण करतात. हे बदलणारे टॅग केवळ अप्रकाशित दुरुस्त्यांच्या चाचणीसाठी
 > आहेत आणि **प्रॉडक्शनसाठी समर्थित नाहीत**. [Docker रिलीझ चॅनेल्स](docs/guides/DOCKER_GUIDE.md#release-channels) पहा.
 
@@ -1436,7 +1436,7 @@ Linux/systemd Quadlet सेटअप.
 
 ### तुम्ही व्हिडिओ बनवला असल्यास
 
-**NexusAI बद्दल व्हिडिओ बनवला आहे?** लिंकसह [इश्यू उघडा](https://github.com/cheaper-inference/NexusAI/issues/new) किंवा [चर्चा सुरू करा](https://github.com/cheaper-inference/NexusAI/discussions), आणि आम्ही तो येथे जोडू.
+**NexusAI बद्दल व्हिडिओ बनवला आहे?** लिंकसह [इश्यू उघडा](https://github.com/kumarsumit68439-code/nexus-ai/issues/new) किंवा [चर्चा सुरू करा](https://github.com/kumarsumit68439-code/nexus-ai/discussions), आणि आम्ही तो येथे जोडू.
 
 <br/>
 
@@ -1452,18 +1452,18 @@ Linux/systemd Quadlet सेटअप.
 
 | चॅनेल                                         | कुठे / कसे                                                                                                              |
 | ------------------------------------------- | -------------------------------------------------------------------------------------------------------------------- |
-| 💼 **LinkedIn** — देखभालकर्त्याला फॉलो करा     | [linkedin.com/in/diegosouzapw](https://www.linkedin.com/in/diegosouzapw/)                                            |
-| 🐙 **GitHub** — रिलीज आणि टिप्ससाठी फॉलो करा | [@diegosouzapw](https://github.com/diegosouzapw)                                                                     |
+| 💼 **LinkedIn** — देखभालकर्त्याला फॉलो करा     | [linkedin.com/in/kumarsumit68439-code](https://www.linkedin.com/in/kumarsumit68439-code/)                                            |
+| 🐙 **GitHub** — रिलीज आणि टिप्ससाठी फॉलो करा | [@kumarsumit68439-code](https://github.com/kumarsumit68439-code)                                                                     |
 | 💬 **Discord**                              | [discord.gg/U47eFqAXCn](https://discord.gg/U47eFqAXCn)                                                               |
 | ✈️ **Telegram**                             | [t.me/nexusaiOficial](https://t.me/nexusaiOficial)                                                               |
 | 🟢 **WhatsApp — 🌍 जागतिक**                 | [गटात सामील व्हा](https://chat.whatsapp.com/FvuCbrpZmQ6I85n2vW5QIC?s=cl&p=a&mlu=4)                                    |
 | 🟢 **WhatsApp — 🇧🇷 ब्राझील**                 | [गटात प्रवेश करा](https://chat.whatsapp.com/KWgatljAjmbELQory59Oti?s=cl&p=a&mlu=4)                                     |
 | 🌍 **वेबसाइट**                               | [nexusai.online](https://nexusai.online)                                                                         |
 | 🌍 **🌍StHub NexusAI समुदाय (मोफत)**       | [sthub पोर्टल](https://portal.sthub.com.br/communities/groups/st-hub/channels/Nexusai-World-8kRjmK)                 |
-| 📦 **सोर्स कोड**                             | [github.com/cheaper-inference/NexusAI](https://github.com/cheaper-inference/NexusAI)                             |
-| 🐛 **बगचा अहवाल द्या**                       | [इश्यू उघडा](https://github.com/cheaper-inference/NexusAI/issues) — `npm run system-info` आउटपुट जोडा                 |
+| 📦 **सोर्स कोड**                             | [github.com/kumarsumit68439-code/nexus-ai](https://github.com/kumarsumit68439-code/nexus-ai)                             |
+| 🐛 **बगचा अहवाल द्या**                       | [इश्यू उघडा](https://github.com/kumarsumit68439-code/nexus-ai/issues) — `npm run system-info` आउटपुट जोडा                 |
 | 🤝 **योगदान द्या**                           | [CONTRIBUTING.md](CONTRIBUTING.md) · [ब्रांचिंग आणि रिलीज मॉडेल](docs/ops/BRANCHING_MODEL.md) · `good first issue` निवडा |
-| 💚 **प्रकल्पाला पाठिंबा द्या**                  | [पाठिंबा देण्याचे मार्ग ↑](#-support-nexusai) · [GitHub Sponsors](https://github.com/sponsors/diegosouzapw)             |
+| 💚 **प्रकल्पाला पाठिंबा द्या**                  | [पाठिंबा देण्याचे मार्ग ↑](#-support-nexusai) · [GitHub Sponsors](https://github.com/sponsors/kumarsumit68439-code)             |
 
 </div>
 
@@ -1476,7 +1476,7 @@ Linux/systemd Quadlet सेटअप.
 
 ## तंत्रज्ञान स्टॅक
 
-`release/v3.8.56` वरील [`package.json`](../../../package.json) मध्ये घोषित केल्यानुसार NexusAI कशावर तयार केले आहे.
+`release/v1.0.0` वरील [`package.json`](../../../package.json) मध्ये घोषित केल्यानुसार NexusAI कशावर तयार केले आहे.
 
 <table>
   <tr><th align="left">स्तर</th><th align="left">तंत्रज्ञान</th></tr>
@@ -1496,7 +1496,7 @@ Linux/systemd Quadlet सेटअप.
   <tr><td nowrap><b>चाचणी</b></td><td>Node.js टेस्ट रनर + Vitest + Playwright — <code>tests/</code> अंतर्गत 9,500+ टेस्ट फाइल्स (युनिट, इंटिग्रेशन, E2E, सुरक्षा, इकोसिस्टम)</td></tr>
   <tr><td nowrap><b>प्लॅटफॉर्म्स</b></td><td>npm (Windows / macOS / Linux) · Docker (linux/amd64, linux/arm64) · Kubernetes (Kustomize + Helm) · डेस्कटॉप (Electron) · Android (Termux) · PWA</td></tr>
   <tr><td nowrap><b>CI/CD</b></td><td>GitHub Actions — Trusted Publishing (OIDC) द्वारे npm प्रकाशन आणि रिलीजच्या वेळी Docker Hub इमेजेस</td></tr>
-  <tr><td nowrap><b>दुवे</b></td><td><a href="https://nexusai.online">वेबसाइट</a> · <a href="https://www.npmjs.com/package/nexusai">npm</a> · <a href="https://hub.docker.com/r/cheaperinference/nexusai">Docker Hub</a></td></tr>
+  <tr><td nowrap><b>दुवे</b></td><td><a href="https://nexusai.online">वेबसाइट</a> · <a href="https://www.npmjs.com/package/nexusai">npm</a> · <a href="https://hub.docker.com/r/kumarsumit68439-code/nexusai">Docker Hub</a></td></tr>
 </table>
 
 <br/>
@@ -2204,7 +2204,7 @@ NexusAI ला स्वतःच्या खिशातून निधी �
 
 <sub>GitHub Sponsors GraphQL API द्वारे 2026-11-17 रोजी सार्वजनिक GitHub Sponsors प्रायोजकत्वांची पुन्हा पडताळणी करण्यात आली: एकूण 17 पैकी 13 सार्वजनिक प्रायोजकत्वे (4 सक्रिय, 9 पूर्वीची). वरील सक्रिय लेबल्स <code>isActive</code> स्थितीनुसार GitHub द्वारे निश्चित केली जातात; पूर्वीचे सार्वजनिक एकवेळचे समर्थक कृतज्ञतापूर्वक यादीत ठेवले आहेत, तर खासगी प्रायोजक अनामिक राहतात. Ko-fi, Buy Me a Coffee, Liberapay, PIX आणि क्रिप्टो देणग्या सूचीबद्ध केलेल्या नाहीत, कारण त्यांच्याकडे सार्वजनिक प्रायोजक नोंद नाही.</sub>
 
-<b><a href="https://github.com/sponsors/diegosouzapw">💖 प्रायोजक बना →</a></b> — प्रत्येक डॉलरमुळे NexusAI विनामूल्य आणि स्वतंत्र राहते.
+<b><a href="https://github.com/sponsors/kumarsumit68439-code">💖 प्रायोजक बना →</a></b> — प्रत्येक डॉलरमुळे NexusAI विनामूल्य आणि स्वतंत्र राहते.
 
 </div>
 
@@ -2218,7 +2218,7 @@ NexusAI ला स्वतःच्या खिशातून निधी �
 
 </div>
 
-[![Contributors](https://contrib.rocks/image?repo=cheaper-inference/NexusAI&max=1317&columns=20&anon=1)](https://github.com/cheaper-inference/NexusAI/graphs/contributors)
+[![Contributors](https://contrib.rocks/image?repo=kumarsumit68439-code/nexus-ai&max=1317&columns=20&anon=1)](https://github.com/kumarsumit68439-code/nexus-ai/graphs/contributors)
 
 <sub>2026-11-17 रोजी <code>release/v3.8.54</code> कमिट <code>a9539085bd</code> वर ऑडिट केले (13,520 कमिट्स, संपूर्ण इतिहास): <b>1,317 सामान्यीकृत मानवी Git ओळखी</b> — 943 कमिट लेखक म्हणून दिसतात (मेंटेनरसह) आणि 374 केवळ स्पष्ट <code>Co-authored-by</code> ट्रेलर्समध्ये आहेत. या गणनेत <code>.mailmap</code> लागू केले जाते, ई-मेल पत्त्यांची केस-असंवेदनशील पद्धतीने तुलना केली जाते, संख्यात्मक आणि साधे GitHub noreply पत्ते त्याच हँडलचे प्रतिनिधित्व करत असतील तरच एकत्र केले जातात, 138 बॉट/एजंट/सेवा/प्लेसहोल्डर ओळखी आणि ई-मेल पत्ते नसलेल्या ट्रेलर मूल्यांना वगळले जाते, तसेच केवळ डिस्प्ले नावे जुळतात म्हणून सामान्य ई-मेल पत्ते एकत्र केले जात नाहीत. मागील आकडा (1,074 at <code>1c7135e0fb</code>) त्या कमिटच्या 12,041 कमिट्सपैकी केवळ 7,972 कमिट्स असलेल्या इतिहासावर मोजला गेला होता; <code>1c7135e0fb</code> च्या संपूर्ण इतिहासावर ही पद्धत पुन्हा चालवल्यास आकडा 1,235 येतो, त्यामुळे त्यानंतरची वाढ सैल पद्धतीमुळे नव्हे तर नवीन योगदानकर्त्यांमुळे झाली आहे. वरील प्रतिमा GitHub Contributors API मधून (944 ओळखी) तयार केली आहे आणि Git गणनेपेक्षा कमी चेहरे दाखवते.</sub>
 
@@ -2255,9 +2255,9 @@ gh release create "v${VERSION}" --title "v${VERSION}" --generate-notes
 
 <a href="https://www.star-history.com/?repos=cheaper-inference%2FNexusAI&type=date&legend=top-left">
  <picture>
-   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=cheaper-inference/NexusAI&type=date&theme=dark&legend=top-left" />
-   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=cheaper-inference/NexusAI&type=date&legend=top-left" />
-   <img alt="स्टार इतिहास आलेख" src="https://api.star-history.com/chart?repos=cheaper-inference/NexusAI&type=date&legend=top-left" />
+   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=kumarsumit68439-code/nexus-ai&type=date&theme=dark&legend=top-left" />
+   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=kumarsumit68439-code/nexus-ai&type=date&legend=top-left" />
+   <img alt="स्टार इतिहास आलेख" src="https://api.star-history.com/chart?repos=kumarsumit68439-code/nexus-ai&type=date&legend=top-left" />
  </picture>
 </a>
 
@@ -2269,11 +2269,11 @@ gh release create "v${VERSION}" --title "v${VERSION}" --generate-notes
 
 ## StarMapper
 
-<a href="https://starmapper.bruniaux.com/diegosouzapw/nexusai">
+<a href="https://starmapper.bruniaux.com/kumarsumit68439-code/nexusai">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://starmapper.bruniaux.com/api/map-image/diegosouzapw/nexusai?theme=dark" />
-    <source media="(prefers-color-scheme: light)" srcset="https://starmapper.bruniaux.com/api/map-image/diegosouzapw/nexusai?theme=light" />
-    <img alt="StarMapper" src="https://starmapper.bruniaux.com/api/map-image/diegosouzapw/nexusai" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://starmapper.bruniaux.com/api/map-image/kumarsumit68439-code/nexusai?theme=dark" />
+    <source media="(prefers-color-scheme: light)" srcset="https://starmapper.bruniaux.com/api/map-image/kumarsumit68439-code/nexusai?theme=light" />
+    <img alt="StarMapper" src="https://starmapper.bruniaux.com/api/map-image/kumarsumit68439-code/nexusai" />
   </picture>
 </a>
 </div>
@@ -2417,7 +2417,7 @@ MIT परवाना - तपशीलांसाठी [LICENSE](../../../LI
 
 **[⬆ शीर्षस्थानी परत जा](#nexusai--the-free-ai-gateway)** · मुक्त-स्रोत AI समुदायासाठी ❤️ सह तयार केलेले.
 
-<sub><a href="https://github.com/diegosouzapw">Diego Souza</a> यांनी तयार केले · NexusAI v3.8.57 · Node ≥22.22.2 · MIT परवाना · <a href="https://nexusai.online">nexusai.online</a></sub>
+<sub><a href="https://github.com/kumarsumit68439-code">Sumit Jilowa</a> यांनी तयार केले · NexusAI v1.0.0 · Node ≥22.22.2 · MIT परवाना · <a href="https://nexusai.online">nexusai.online</a></sub>
 
 </div>
 <!-- समुदायासाठी GitHub Discussions सक्षम केले आहे -->

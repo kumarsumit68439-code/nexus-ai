@@ -22,7 +22,7 @@ Aturan "Memerlukan gerbang hijau pada rilis aktif" memerlukan `Gate / CI` dan `G
 2. Buka satu permintaan tarik untuk cabang kereta. Validasi PR tersebut dengan CI penuhnya sendiri di ujung dasar saat ini. Periksa kembali ujung dasar dan kepala anggota yang disetujui sebelum mendarat. Refresh kereta dan CI -nya ketika kandidat yang divalidasi berubah.
 3. Mendaratkan kereta PR dengan komit gabungan dalam mode antrian yang berlaku. Dalam mode langsung, metode pendaratan `merge-ff` antrian mempertahankan komitmen penggabungan. Kepala anggota asli dapat dijangkau dari cabang rilis. GitHub menandai anggota PRs sebagai gabungan dan komit tetap mempertahankan penulisnya.
 
-Contoh publiknya adalah [PR #21071](https://github.com/cheaper-inference/NexusAI/pull/21071). Itu menggabungkan 18 anggota PRs dan mendarat dengan komitmen penggabungan pada 24-11-2026.
+Contoh publiknya adalah [PR #21071](https://github.com/kumarsumit68439-code/nexus-ai/pull/21071). Itu menggabungkan 18 anggota PRs dan mendarat dengan komitmen penggabungan pada 24-11-2026.
 
 Sinkronisasi kembali dari `main` ke cabang rilis berikutnya juga dilakukan melalui komit penggabungan. Mempertahankan leluhur `main` diperlukan untuk sinkronisasi kembali nanti. Lihat [Isolasi Worktree](WORKTREE_ISOLATION.md#sync-back-landings-are-merge-commits-never-squash).
 

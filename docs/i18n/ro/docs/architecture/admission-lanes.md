@@ -90,7 +90,7 @@ pentru alta”) este impus necondiționat de sistemul 1 și de sistemul 2 după 
 
 ## 4. `/v1/responses` lung cu un singur proces (spațiu pentru cap sănătos)
 
-[#10437](https://github.com/cheaper-inference/NexusAI/pull/10437) a adăugat `tryAcquireHealthyHeadroom` astfel încât este admisă oa doua solicitare structurală grea când heap-ul este sub `NEXUSAI_CHAT_ADMISSION_HEAP_SHED_RATIO`. Calea BYTE folosită de `admitChatRequest` (corpuri ≥ `NEXUSAI_CHAT_LARGE_BODY_BYTES`, implicit 256 KiB, inclusiv `POST /v1/responses`) folosește** aceleaşi** evadare.
+[#10437](https://github.com/kumarsumit68439-code/nexus-ai/pull/10437) a adăugat `tryAcquireHealthyHeadroom` astfel încât este admisă oa doua solicitare structurală grea când heap-ul este sub `NEXUSAI_CHAT_ADMISSION_HEAP_SHED_RATIO`. Calea BYTE folosită de `admitChatRequest` (corpuri ≥ `NEXUSAI_CHAT_LARGE_BODY_BYTES`, implicit 256 KiB, inclusiv `POST /v1/responses`) folosește** aceleaşi** evadare.
 
 Acesta este suportat** un singur proces** Rețetă pentru mai mult de două SSE `/v1/responses` lungi concomitente: creșteți + primar healthy-headroom numai în măsura în care o permite heap-ul și bugetul de octeți de zbor la nivel de proces (`NEXUSAI_CHAT_MAX_INFLIGHT_BYTES` / #10110). Zeci de clienți SSE lungi (40–50) este acea întrebare privind bugetul de memorie, nu o limită de produs „maximum 2”. O grămadă sub presiune se pierde în continuare cu `503` reîncercat, astfel încât #7849 nu se întoarce.
 

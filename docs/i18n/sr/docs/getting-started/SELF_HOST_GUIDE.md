@@ -10,7 +10,7 @@
 
 ```bash
 mkdir nexusai && cd nexusai
-BASE=https://raw.githubusercontent.com/cheaper-inference/NexusAI/v3.8.56
+BASE=https://raw.githubusercontent.com/kumarsumit68439-code/nexus-ai/v1.0.0
 curl -fsSLO "$BASE/docker-compose.selfhost.yml"
 curl -fsSLO "$BASE/.env.selfhost.example"
 cp .env.selfhost.example .env      # then edit the 2 lines marked "EDIT ME"
@@ -51,7 +51,7 @@ NexusAI испоручује софистицирани `docker-compose.yml` с�
 
 ```bash
 mkdir nexusai && cd nexusai
-BASE=https://raw.githubusercontent.com/cheaper-inference/NexusAI/v3.8.56
+BASE=https://raw.githubusercontent.com/kumarsumit68439-code/nexus-ai/v1.0.0
 curl -fsSLO "$BASE/docker-compose.selfhost.yml"
 curl -fsSLO "$BASE/.env.selfhost.example"
 cp .env.selfhost.example .env
@@ -84,7 +84,7 @@ docker logs nexusai | grep BOOTSTRAP
 docker compose -f docker-compose.selfhost.yml up -d
 ```
 
-Повлачи `cheaperinference/nexusai:latest` (мулти-арцх AMD64 + ARM64, ~ 530 MB компримован) и `redis:8.8.5-alpine`, покреће оба и чека да Redis буде здрав пре него што се апликација покрене.
+Повлачи `kumarsumit68439-code/nexusai:latest` (мулти-арцх AMD64 + ARM64, ~ 530 MB компримован) и `redis:8.8.5-alpine`, покреће оба и чека да Redis буде здрав пре него што се апликација покрене.
 
 ### Корак 3 — Верифи (30 с)
 
@@ -134,7 +134,7 @@ http://127.0.0.1:20128/v1
 
 ## Одређивање величине контејнера
 
-Слика закачи `NEXUSAI_MEMORY_MB=1024`. То је довољно за контролну таблу и светло ћаскање.** Агенти за кодирање** (`POST /v1/responses` из кода Claude, Codex, Grok, …) задржава више великих графова контекста током компресије и може прекинути В8 на ~ 12 GiB старог простора под два дуга контекста која се преклапају ( [#7849](https://github.com/cheaper-inference/NexusAI/issues/7849) ).
+Слика закачи `NEXUSAI_MEMORY_MB=1024`. То је довољно за контролну таблу и светло ћаскање.** Агенти за кодирање** (`POST /v1/responses` из кода Claude, Codex, Grok, …) задржава више великих графова контекста током компресије и може прекинути В8 на ~ 12 GiB старог простора под два дуга контекста која се преклапају ( [#7849](https://github.com/kumarsumit68439-code/nexus-ai/issues/7849) ).
 
 `.env.selfhost.example` подразумевано подразумева `NEXUSAI_MEMORY_MB=2048` — сигуран под за једног корисника који покреће агенте за кодирање. Подигните га ако паралелно развијате многе моделе (фузионе комбинације) или притисните `FATAL ERROR: Reached heap limit`:
 
@@ -160,7 +160,7 @@ nexusai
 Из извора (само развојни — а не путања за имплементацију):
 
 ```bash
-git clone https://github.com/cheaper-inference/NexusAI.git
+git clone https://github.com/kumarsumit68439-code/nexus-ai.git
 cd NexusAI
 npm install
 npm run build && npm start

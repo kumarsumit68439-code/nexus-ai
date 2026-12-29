@@ -1,1 +1,1 @@
-- **fix(dashboard):** Surface `key_value` model aliases (with orphaned badges) in Model Aliases settings and sweep node-prefix aliases on delete when unused by other nodes or built-in providers ([#24145](https://github.com/cheaper-inference/NexusAI/pull/24145))
+- **fix(dashboard):** Surface `key_value` model aliases (with orphaned badges) in Model Aliases settings and sweep node-prefix aliases on delete when unused by other nodes or built-in providers ([#24145](https://github.com/kumarsumit68439-code/nexus-ai/pull/24145))

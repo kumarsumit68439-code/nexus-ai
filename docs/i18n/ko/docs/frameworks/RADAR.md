@@ -267,7 +267,7 @@ Radar 동기화는 프롬프트, 응답, 대화, 제공자 자격 증명, 모델
 
 피드의 `GET /health` `mode` (`off` 또는 `enforce`) 및 `enforceAfter` (타임스탬프 또는 `null`)를 사용하여 `starGate` 보고합니다. 피드 서버가 `mode` `enforce` 로 설정하고 `enforceAfter` 타임스탬프에 도달한 경우에만 액세스가 변경됩니다. `enforceAfter` `null` 로 설정하면 적용이 즉시 시작됩니다.
 
-시행이 시작되면 실시간 카탈로그 업데이트, 프로모션, 제안 및 Intel을 위해서는 [NexusAI GitHub 저장소](https://github.com/cheaper-inference/NexusAI) 에 별표가 필요합니다. 공개 페이지, 카탈로그 합계 및 방법론, 추천, 피드 상태는 별표 없이 열려 있습니다. 릴리스 카탈로그도 계속 사용 가능합니다. 라우팅, `/v1/models` 및 `auto` 릴리스 카탈로그를 사용합니다.
+시행이 시작되면 실시간 카탈로그 업데이트, 프로모션, 제안 및 Intel을 위해서는 [NexusAI GitHub 저장소](https://github.com/kumarsumit68439-code/nexus-ai) 에 별표가 필요합니다. 공개 페이지, 카탈로그 합계 및 방법론, 추천, 피드 상태는 별표 없이 열려 있습니다. 릴리스 카탈로그도 계속 사용 가능합니다. 라우팅, `/v1/models` 및 `auto` 릴리스 카탈로그를 사용합니다.
 
 ### 승인 및 확인
 
@@ -397,7 +397,7 @@ All Radar endpoints return `404` when `RADAR_ENABLED` is off (see [Flag](#flag-r
 
 ### 프로모션 리드를 보내는 방법
 
-[GitHub 의 Radar 프로모션 리드 양식을](https://github.com/cheaper-inference/NexusAI/issues/new?template=promotion_lead.yml) 사용하여 공급자 제안에 대해 알려주십시오. 공급자 이름, 자체 사이트의 제안 링크, 제안에 포함된 내용을 입력하세요. 제공업체에 제안 페이지가 없는 경우 해당 홈페이지로 링크하고 세부정보에서 제안을 본 위치를 설명하세요.
+[GitHub 의 Radar 프로모션 리드 양식을](https://github.com/kumarsumit68439-code/nexus-ai/issues/new?template=promotion_lead.yml) 사용하여 공급자 제안에 대해 알려주십시오. 공급자 이름, 자체 사이트의 제안 링크, 제안에 포함된 내용을 입력하세요. 제공업체에 제안 페이지가 없는 경우 해당 홈페이지로 링크하고 세부정보에서 제안을 본 위치를 설명하세요.
 
 종료 날짜를 알고 있는 경우, 제안을 본 위치를 추가하고, 있는 경우 별도의 소스 링크를 추가하세요. 두 가지 확인을 모두 완료하세요. 보상 확인란은 선택 사항입니다. 추천 링크 및 추천 프로그램 약관 필드는 모두 선택 사항이며 공개됩니다.
 

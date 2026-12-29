@@ -47,7 +47,7 @@ docker run -d --name nexusai \
   -p 20128:20128 \
   -v nexusai-data:/app/data \
   -e ENABLE_CC_COMPATIBLE_PROVIDER=true \
-  cheaperinference/nexusai:latest
+  kumarsumit68439-code/nexusai:latest
 ```
 
 再起動すると、ダッシュボードには既存の OpenAI 互換および Anthropic 互換のフローに加えて、**Claude Code 互換を追加**オプションが表示されます。

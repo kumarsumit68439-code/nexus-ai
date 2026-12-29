@@ -1,1 +1,1 @@
-- **fix(dashboard):** The dialog that adds or edits a log export destination follows the chosen language, like the page that opens it. ([#24063](https://github.com/cheaper-inference/NexusAI/pull/24063))
+- **fix(dashboard):** The dialog that adds or edits a log export destination follows the chosen language, like the page that opens it. ([#24063](https://github.com/kumarsumit68439-code/nexus-ai/pull/24063))

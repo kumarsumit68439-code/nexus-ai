@@ -4,7 +4,7 @@
 
 ---
 
-**තත්ත්වය:** යෝජනාව (@diegosouzapw සමාලෝචනය බලාපොරොත්තුවෙන්)** දිනය:** 2026-06-20** යොමු:** [#3932](https://github.com/cheaper-inference/NexusAI/issues/3932), PR #4381
+**තත්ත්වය:** යෝජනාව (@kumarsumit68439-code සමාලෝචනය බලාපොරොත්තුවෙන්)** දිනය:** 2026-06-20** යොමු:** [#3932](https://github.com/kumarsumit68439-code/nexus-ai/issues/3932), PR #4381
 
 ## TL;DR
 

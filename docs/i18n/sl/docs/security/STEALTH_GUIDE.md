@@ -196,7 +196,7 @@ Stične točke:
 
 - `open-sse/executors/antigravity.ts` — se bere `process.env.ANTIGRAVITY_CREDITS`
 - `src/lib/oauth/providers/antigravity.ts` — poverilnica vodovod
-- Prvotno poročilo o incidentu: Razprava [#1183](https://github.com/cheaper-inference/NexusAI/discussions/1183)
+- Prvotno poročilo o incidentu: Razprava [#1183](https://github.com/kumarsumit68439-code/nexus-ai/discussions/1183)
 
 ### Izbirna prikolica Go TLS za profil `cli`
 

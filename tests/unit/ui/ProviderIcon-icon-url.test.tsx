@@ -42,7 +42,7 @@ const PROVIDER_IDS_WITHOUT_LOCAL_ASSET_PROVENANCE = [
   "brave",
   "byteplus",
   "cartesia",
-  "cheaperinference",
+  "kumarsumit68439-code",
   "clarifai",
   "command-code",
   "digitalocean",

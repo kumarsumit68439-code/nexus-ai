@@ -219,7 +219,7 @@ Avast และ AVG รันฮิวริสติกที่ทำเคร
      [System.IO.File]::ReadAllBytes("$PWD\NexusAI.Setup.<version>.exe"))
    [Convert]::ToBase64String($b)
    ```
-   เอาต์พุตจะต้องตรงกับ `latest.yml` → `sha512` หากไม่เป็นเช่นนั้น ให้ลบไฟล์และดาวน์โหลดใหม่จาก [หน้าการเผยแพร่GitHub](https://github.com/cheaper-inference/NexusAI/releases) เท่านั้น
+   เอาต์พุตจะต้องตรงกับ `latest.yml` → `sha512` หากไม่เป็นเช่นนั้น ให้ลบไฟล์และดาวน์โหลดใหม่จาก [หน้าการเผยแพร่GitHub](https://github.com/kumarsumit68439-code/nexus-ai/releases) เท่านั้น
 2. **คืนค่า + ที่ไม่รวม** — กู้คืนรายการที่ย้อนกลับจากการกักกันและเพิ่มการยกเว้นสำหรับ `%LOCALAPPDATA%\Programs\NexusAI` (การตั้งค่า Kaspersky → → Threats and Exclusions) จากนั้นติดตั้งใหม่
 3. **รายงานผลบวกลวง** — <https://opentip.kaspersky.com/> รายงาน FP ที่ผู้ใช้ส่งมาช่วยเพิ่มความเร็วในการแสดงรายการที่อนุญาตได้อย่างแท้จริง
 
@@ -403,7 +403,7 @@ NexusAI รีเฟรชโทเค็นโดยอัตโนมัติ
 2. **วิธีแก้ไขถาวร:** ผูกกับ IPv4 อย่างชัดเจนโดยใช้ `-p 127.0.0.1:20128:20128` ในคำสั่ง `docker run`:
    ```bash
    docker run -d --name nexusai --restart unless-stopped --stop-timeout 40 \
-     -p 127.0.0.1:20128:20128 -v nexusai-data:/app/data cheaperinference/nexusai:latest
+     -p 127.0.0.1:20128:20128 -v nexusai-data:/app/data kumarsumit68439-code/nexusai:latest
    ```
    วิธีนี้บังคับให้ผูกกับ IPv4 และยังช่วยป้องกันไม่ให้พร็อกซีถูกเปิดเผยบนอินเทอร์เฟซทั้งหมดของโฮสต์
 
@@ -804,7 +804,7 @@ nexusai serve --ready-timeout 180000
 
 ## ยังคงติดอยู่?
 
-- **ปัญหา GitHub** : [github.com/cheaper-inference/NexusAI/issues](https://github.com/cheaper-inference/NexusAI/issues)
+- **ปัญหา GitHub** : [github.com/kumarsumit68439-code/nexus-ai/issues](https://github.com/kumarsumit68439-code/nexus-ai/issues)
 - **สถาปัตยกรรม** : ดู [`docs/architecture/ARCHITECTURE.md`](../architecture/ARCHITECTURE.md) สำหรับรายละเอียดภายใน
 - **อ้างอิง API** : ดู [`docs/reference/API_REFERENCE.md`](../reference/API_REFERENCE.md) สำหรับจุดสิ้นสุดทั้งหมด
 - **แดชบอร์ดสุขภาพ** : ตรวจสอบ** แดชบอร์ด → สุขภาพ** สำหรับสถานะระบบเรียลไทม์

@@ -10,7 +10,7 @@
 
 # NexusAI — Besplatni AI Gateway
 
-**Kreirao [Diego Souza](https://github.com/diegosouzapw)**
+**Kreirao [Sumit Jilowa](https://github.com/kumarsumit68439-code)**
 
 <img src="../../diagrams/readme-hero.svg" width="100%" alt="NexusAI — Nikad nemoj prestati programirati. Svaki AI alat → 541 pružalac usluga — 140+ s besplatnom ponudom — putem jedne krajnje tačke. Claude Code, Codex, Cursor, Cline, Copilot i Antigravity u BESPLATNE Claude / GPT / Gemini modele s automatskim prebacivanjem. RTK + Caveman složena kompresija štedi 15–95% tokena (~89% u prosjeku) — nikad ne dosegnite ograničenja. 541 AI pružalac usluga · 140+ s besplatnom ponudom · 22 strategije usmjeravanja · $0 za početak. ~11.8B besplatnih tokena mjesečno, sabirajući svaki red kataloga, uključujući i istekle ponude"/>
 
@@ -31,19 +31,19 @@ NexusAI objedinjuje besplatne nivoe desetina AI pružalaca usluga iza jednog `/v
 
 [![npm verzija](https://img.shields.io/npm/v/nexusai?logo=npm&color=e5ac82&labelColor=20211c)](https://www.npmjs.com/package/nexusai)
 [![npm preuzimanja mjesečno](https://img.shields.io/npm/dm/nexusai?label=npm%2Fmonth&logo=npm&color=e5ac82&labelColor=20211c)](https://www.npmjs.com/package/nexusai)
-[![Docker Hub](https://img.shields.io/docker/v/cheaperinference/nexusai?label=Docker%20Hub&logo=docker&color=e5ac82&labelColor=20211c)](https://hub.docker.com/r/cheaperinference/nexusai)
-[![Docker preuzimanja](https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2Fcheaper-inference%2FNexusAI%2FHEAD%2Fdocs%2Fbadges%2Fdocker-pulls.json&color=e5ac82&labelColor=20211c)](https://hub.docker.com/r/cheaperinference/nexusai)
-[![Najnovije izdanje](https://img.shields.io/github/v/release/cheaper-inference/NexusAI?label=latest%20release&logo=github&color=e5ac82&labelColor=20211c)](https://github.com/cheaper-inference/NexusAI/releases/latest)
-[![Preuzimanja resursa izdanja](https://img.shields.io/github/downloads/cheaper-inference/NexusAI/total?style=flat&label=release%20asset%20downloads&logo=github&color=e5ac82&labelColor=20211c)](https://github.com/cheaper-inference/NexusAI/releases)
-[![Zvjezdice](https://img.shields.io/github/stars/cheaper-inference/NexusAI?style=flat&logo=github&logoColor=white&label=Stars&color=e5ac82&labelColor=20211c)](https://github.com/cheaper-inference/NexusAI)
+[![Docker Hub](https://img.shields.io/docker/v/kumarsumit68439-code/nexusai?label=Docker%20Hub&logo=docker&color=e5ac82&labelColor=20211c)](https://hub.docker.com/r/kumarsumit68439-code/nexusai)
+[![Docker preuzimanja](https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2Fcheaper-inference%2FNexusAI%2FHEAD%2Fdocs%2Fbadges%2Fdocker-pulls.json&color=e5ac82&labelColor=20211c)](https://hub.docker.com/r/kumarsumit68439-code/nexusai)
+[![Najnovije izdanje](https://img.shields.io/github/v/release/kumarsumit68439-code/nexus-ai?label=latest%20release&logo=github&color=e5ac82&labelColor=20211c)](https://github.com/kumarsumit68439-code/nexus-ai/releases/latest)
+[![Preuzimanja resursa izdanja](https://img.shields.io/github/downloads/kumarsumit68439-code/nexus-ai/total?style=flat&label=release%20asset%20downloads&logo=github&color=e5ac82&labelColor=20211c)](https://github.com/kumarsumit68439-code/nexus-ai/releases)
+[![Zvjezdice](https://img.shields.io/github/stars/kumarsumit68439-code/nexus-ai?style=flat&logo=github&logoColor=white&label=Stars&color=e5ac82&labelColor=20211c)](https://github.com/kumarsumit68439-code/nexus-ai)
 [![Licenca: MIT](https://img.shields.io/badge/License-MIT-yellow.svg?style=flat-square&color=e5ac82&labelColor=20211c)](../../../LICENSE)
 
 <p align="center">
   <a href="https://www.npmjs.com/package/nexusai"><img src="../../assets/badges/npm.svg" height="48" alt="Instalirajte NexusAI pomoću npm"/></a>
-  <a href="https://hub.docker.com/r/cheaperinference/nexusai"><img src="../../assets/badges/docker.svg" height="48" alt="Pokrenite NexusAI pomoću Dockera"/></a>
-  <a href="https://github.com/cheaper-inference/NexusAI/releases/latest"><img src="../../assets/badges/macos.svg" height="48" alt="Preuzmite NexusAI za macOS"/></a>
-  <a href="https://github.com/cheaper-inference/NexusAI/releases/latest"><img src="../../assets/badges/windows.svg" height="48" alt="Preuzmite NexusAI za Windows"/></a>
-  <a href="https://github.com/cheaper-inference/NexusAI/releases/latest"><img src="../../assets/badges/linux.svg" height="48" alt="Preuzmite NexusAI za Linux"/></a>
+  <a href="https://hub.docker.com/r/kumarsumit68439-code/nexusai"><img src="../../assets/badges/docker.svg" height="48" alt="Pokrenite NexusAI pomoću Dockera"/></a>
+  <a href="https://github.com/kumarsumit68439-code/nexus-ai/releases/latest"><img src="../../assets/badges/macos.svg" height="48" alt="Preuzmite NexusAI za macOS"/></a>
+  <a href="https://github.com/kumarsumit68439-code/nexus-ai/releases/latest"><img src="../../assets/badges/windows.svg" height="48" alt="Preuzmite NexusAI za Windows"/></a>
+  <a href="https://github.com/kumarsumit68439-code/nexus-ai/releases/latest"><img src="../../assets/badges/linux.svg" height="48" alt="Preuzmite NexusAI za Linux"/></a>
 </p>
 
 <br/>
@@ -151,8 +151,8 @@ NexusAI objedinjuje besplatne nivoe desetina AI pružalaca usluga iza jednog `/v
 
 **👋 Pratite održavaoca — prvi saznajte za nove pružaoce, izdanja i savjete:**
 
-[![Pratite Diega na LinkedInu](https://img.shields.io/badge/Follow_Diego_on-LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white&color=e5ac82&labelColor=20211c)](https://www.linkedin.com/in/diegosouzapw/)
-[![Pratite @diegosouzapw na GitHubu](https://img.shields.io/github/followers/diegosouzapw?style=for-the-badge&logo=github&logoColor=white&label=Follow%20on%20GitHub&color=e5ac82&labelColor=20211c)](https://github.com/diegosouzapw)
+[![Pratite Diega na LinkedInu](https://img.shields.io/badge/Follow_Diego_on-LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white&color=e5ac82&labelColor=20211c)](https://www.linkedin.com/in/kumarsumit68439-code/)
+[![Pratite @kumarsumit68439-code na GitHubu](https://img.shields.io/github/followers/kumarsumit68439-code?style=for-the-badge&logo=github&logoColor=white&label=Follow%20on%20GitHub&color=e5ac82&labelColor=20211c)](https://github.com/kumarsumit68439-code)
 
 [![Discord](https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white&color=e5ac82&labelColor=20211c)](https://discord.gg/U47eFqAXCn)
 [![Telegram](https://img.shields.io/badge/Telegram-26A5E4?style=for-the-badge&logo=telegram&logoColor=white&color=e5ac82&labelColor=20211c)](https://t.me/nexusaiOficial)
@@ -162,10 +162,10 @@ NexusAI objedinjuje besplatne nivoe desetina AI pružalaca usluga iza jednog `/v
 
 **Pitanja, savjeti o pružaocima, plan razvoja i podrška → [Discord](https://discord.gg/U47eFqAXCn) · [Telegram](https://t.me/nexusaiOficial) · WhatsApp [🌍 Globalno](https://chat.whatsapp.com/FvuCbrpZmQ6I85n2vW5QIC?s=cl&p=a&mlu=4) / [🇧🇷 Brazil](https://chat.whatsapp.com/KWgatljAjmbELQory59Oti?s=cl&p=a&mlu=4) / [📢 Zvanični kanal](https://whatsapp.com/channel/0029VbDwC7A3wtb5PN6a5t2R) / [Portal](https://portal.sthub.com.br/communities/groups/st-hub/channels/Nexusai-World-8kRjmK)**
 
-[![Zvjezdice](https://img.shields.io/github/stars/cheaper-inference/NexusAI?style=flat&logo=github&logoColor=white&label=Stars&color=e5ac82&labelColor=20211c)](https://github.com/cheaper-inference/NexusAI)
+[![Zvjezdice](https://img.shields.io/github/stars/kumarsumit68439-code/nexus-ai?style=flat&logo=github&logoColor=white&label=Stars&color=e5ac82&labelColor=20211c)](https://github.com/kumarsumit68439-code/nexus-ai)
 <a href="https://trendshift.io/repositories/23589" target="_blank"><img src="https://trendshift.io/api/badge/repositories/23589" alt="cheaper-inference%2FNexusAI | Trendshift" style="width: 250px; height: 55px;" width="250" height="55"/></a>
-[![Rang prema historiji zvjezdica](https://api.star-history.com/badge?repo=cheaper-inference/NexusAI&theme=dark)](https://www.star-history.com/cheaper-inference/nexusai)
-[![olud.ai](https://olud.ai/badge.php?tool=diegosouzapw-nexusai)](https://olud.ai/project/diegosouzapw-nexusai.html)
+[![Rang prema historiji zvjezdica](https://api.star-history.com/badge?repo=kumarsumit68439-code/nexus-ai&theme=dark)](https://www.star-history.com/cheaper-inference/nexusai)
+[![olud.ai](https://olud.ai/badge.php?tool=kumarsumit68439-code-nexusai)](https://olud.ai/project/kumarsumit68439-code-nexusai.html)
 [![GitHub rang](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fwww.nexusai.online%2Fdata%2Franking-badges.json&query=%24.values.globalRank&label=GitHub%20rank&logo=github&logoColor=white&color=e5ac82&labelColor=20211c)](https://www.nexusai.online/community/#ranking)
 [![LLM pristupnici otvorenog koda](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fwww.nexusai.online%2Fdata%2Franking-badges.json&query=%24.values.nichePosition&label=Open-source%20LLM%20gateways&color=e5ac82&labelColor=20211c)](https://www.nexusai.online/community/#ranking)
 
@@ -179,7 +179,7 @@ NexusAI objedinjuje besplatne nivoe desetina AI pružalaca usluga iza jednog `/v
 
 ## Gateway stalno raste
 
-<img src="../../diagrams/readme-lts-rail.svg" width="100%" alt="NexusAIova staza izdanja. Prozor pripreme: v3.8.50 do v3.8.53 (registar, dekompozicija, bezglavi način rada) i v3.8.54 (infrastruktura izdanja, posljednje izdanje pripreme). Prozor validacije, prvo ispravke uz nastavak uvođenja poboljšanja: v3.8.55 testovi karakterizacije i granice, v3.8.56 kanarsko izdanje i osnovna mjerenja performansi, v3.8.57 sigurnosna i usklađivačka provjera, v3.8.58 probno izdanje verzije 3.9.0, v3.8.59 konačno zamrzavanje i GO/NO-GO. Zatim v3.9.0 LTS: stable/v3 linija, dok se v4 otvara na develop. Ne postoji v3.8.60."/>
+<img src="../../diagrams/readme-lts-rail.svg" width="100%" alt="NexusAIova staza izdanja. Prozor pripreme: v3.8.50 do v3.8.53 (registar, dekompozicija, bezglavi način rada) i v3.8.54 (infrastruktura izdanja, posljednje izdanje pripreme). Prozor validacije, prvo ispravke uz nastavak uvođenja poboljšanja: v1.0.0 testovi karakterizacije i granice, v1.0.0 kanarsko izdanje i osnovna mjerenja performansi, v1.0.0 sigurnosna i usklađivačka provjera, v3.8.58 probno izdanje verzije 3.9.0, v3.8.59 konačno zamrzavanje i GO/NO-GO. Zatim v3.9.0 LTS: stable/v3 linija, dok se v4 otvara na develop. Ne postoji v3.8.60."/>
 
 <p align="center"><b><a href="../../../ROADMAP.md">Plan razvoja</a></b> · <a href="../../ops/RELEASE_STRATEGY.md">Strategija izdanja</a> · <a href="../../ops/LTS_GO_NO_GO.md">LTS GO/NO-GO kontrolna lista</a> · <a href="SECURITY.md#lts-support-window-v39x">Period LTS podrške</a></p>
 
@@ -386,7 +386,7 @@ Zabranjene konekcije, konekcije kojima je istekao rok i konekcije bez kredita pr
   </a>
 </p>
 
-> **Želite li se pridružiti kao prijatelj otvorenog koda?** Ovo su kompanije koje podržavaju otvoreni kod i pomažu da NexusAI napreduje — a mi javno objavljujemo na šta odlazi svaki token koji nam daju. Javite se: [diegosouza.pw@outlook.com](mailto:diegosouza.pw@outlook.com)
+> **Želite li se pridružiti kao prijatelj otvorenog koda?** Ovo su kompanije koje podržavaju otvoreni kod i pomažu da NexusAI napreduje — a mi javno objavljujemo na šta odlazi svaki token koji nam daju. Javite se: [sumitjilowa34@gmail.com](mailto:sumitjilowa34@gmail.com)
 
 <table>
   <tr>
@@ -408,16 +408,16 @@ Zabranjene konekcije, konekcije kojima je istekao rok i konekcije bez kredita pr
   </tr>
   <tr>
     <td align="center" width="150">
-      <a href="https://cheaperinference.com/?utm_source=nexusai">
+      <a href="https://kumarsumit68439-code.com/?utm_source=nexusai">
         <img src="../../../public/providers/cli-generic.svg" width="64" alt="Cheaper Inference"/>
       </a>
-      <br/><b>Cheaper Inference</b><br/><sub>cheaperinference.com</sub><br/><br/>
+      <br/><b>Cheaper Inference</b><br/><sub>kumarsumit68439-code.com</sub><br/><br/>
       <img src="https://img.shields.io/badge/Open_Source_Friend-31f889?style=flat-square&labelColor=04170d" alt="Prijatelj otvorenog koda"/>
     </td>
     <td>
       Hvala <b>Cheaper Inferenceu</b>, prijatelju otvorenog koda projekta NexusAI, što podržava ovaj projekat! Cheaper Inference je pristupnik rangiran prema cijeni koji preprodaje 42 vodeća modela — Claude, GPT-5.x, Gemini, Kimi K3, GLM, DeepSeek, Grok i MiniMax — putem jedne krajnje tačke kompatibilne s OpenAI-jem, usmjeravajući svaki zahtjev najjeftinijem odgovarajućem pružaocu usluge, bez naplate iznad cjenika proizvođača modela.
       <br/><br/>
-      <b>Prvoklasna podrška u NexusAIu:</b> Chat Completions, izvorna krajnja tačka <code>/v1/responses</code>, vizija, pozivanje alata i 3 modela za generisanje slika (<code>grok-imagine</code>, <code>nano-banana-pro</code>, <code>nano-banana-2</code>, dostupni kao <code>cheaperinference/&lt;model&gt;</code>). <a href="https://cheaperinference.com/?utm_source=nexusai"><b>Nabavite API ključ →</b></a>
+      <b>Prvoklasna podrška u NexusAIu:</b> Chat Completions, izvorna krajnja tačka <code>/v1/responses</code>, vizija, pozivanje alata i 3 modela za generisanje slika (<code>grok-imagine</code>, <code>nano-banana-pro</code>, <code>nano-banana-2</code>, dostupni kao <code>kumarsumit68439-code/&lt;model&gt;</code>). <a href="https://kumarsumit68439-code.com/?utm_source=nexusai"><b>Nabavite API ključ →</b></a>
     </td>
   </tr>
 </table>
@@ -464,11 +464,11 @@ NexusAI je licenciran pod MIT licencom i razvija se javno. Ako vam štedi vrijem
 
 <table>
   <tr><th align="left">Način</th><th align="left">Najbolje za</th><th align="left">Veza</th></tr>
-  <tr><td nowrap><b>Označite repozitorij zvjezdicom</b></td><td>Besplatno je i povećava vidljivost</td><td><a href="https://github.com/cheaper-inference/NexusAI">Označite NexusAI zvjezdicom</a></td></tr>
-  <tr><td nowrap><b>GitHub Sponsors</b></td><td>Jednokratnu ili mjesečnu podršku. Nema naknade platforme za sponzorstva s ličnih naloga</td><td><a href="https://github.com/sponsors/diegosouzapw">github.com/sponsors/diegosouzapw</a></td></tr>
-  <tr><td nowrap><b>Ko-fi</b></td><td>Brzu jednokratnu donaciju, bez registracije za donatora</td><td><a href="https://ko-fi.com/diegosouzapw">ko-fi.com/diegosouzapw</a></td></tr>
-  <tr><td nowrap><b>Buy Me a Coffee</b></td><td>Maleni, neformalni znak pažnje</td><td><a href="https://www.buymeacoffee.com/diegosouzapw">buymeacoffee.com/diegosouzapw</a></td></tr>
-  <tr><td nowrap><b>Liberapay</b></td><td>Ponavljajuće donacije putem neprofitne organizacije</td><td><a href="https://liberapay.com/diegosouzapw">liberapay.com/diegosouzapw</a></td></tr>
+  <tr><td nowrap><b>Označite repozitorij zvjezdicom</b></td><td>Besplatno je i povećava vidljivost</td><td><a href="https://github.com/kumarsumit68439-code/nexus-ai">Označite NexusAI zvjezdicom</a></td></tr>
+  <tr><td nowrap><b>GitHub Sponsors</b></td><td>Jednokratnu ili mjesečnu podršku. Nema naknade platforme za sponzorstva s ličnih naloga</td><td><a href="https://github.com/sponsors/kumarsumit68439-code">github.com/sponsors/kumarsumit68439-code</a></td></tr>
+  <tr><td nowrap><b>Ko-fi</b></td><td>Brzu jednokratnu donaciju, bez registracije za donatora</td><td><a href="https://ko-fi.com/kumarsumit68439-code">ko-fi.com/kumarsumit68439-code</a></td></tr>
+  <tr><td nowrap><b>Buy Me a Coffee</b></td><td>Maleni, neformalni znak pažnje</td><td><a href="https://www.buymeacoffee.com/kumarsumit68439-code">buymeacoffee.com/kumarsumit68439-code</a></td></tr>
+  <tr><td nowrap><b>Liberapay</b></td><td>Ponavljajuće donacije putem neprofitne organizacije</td><td><a href="https://liberapay.com/kumarsumit68439-code">liberapay.com/kumarsumit68439-code</a></td></tr>
   <tr><td nowrap><b>Open Collective</b><br/><sub>kompanije, fakture</sub></td><td>Uskoro dostupno: kolektiv čeka odobrenje fiskalnog domaćina i još ne prihvata doprinose</td><td><a href="https://opencollective.com/nexusai">opencollective.com/nexusai</a></td></tr>
   <tr><td nowrap><b>PIX</b> (Brazil)</td><td>Trenutno, bez naknada</td><td>Ključ i QR kod ispod</td></tr>
   <tr><td nowrap><b>Kriptovalute</b></td><td>BTC, ETH, USDT-TRC20, USDC-Solana (Monero uskoro)</td><td>Adrese ispod</td></tr>
@@ -506,7 +506,7 @@ Pix copia-e-cola:
 > [!IMPORTANT]
 > Šaljite svaku valutu isključivo putem prikazane mreže. Transfer putem pogrešne mreže može dovesti do gubitka sredstava.
 
-Pronašli ste grešku ili imate povratne informacije? Otvorite [Diskusiju](https://github.com/cheaper-inference/NexusAI/discussions).
+Pronašli ste grešku ili imate povratne informacije? Otvorite [Diskusiju](https://github.com/kumarsumit68439-code/nexus-ai/discussions).
 
 <br/>
 
@@ -528,53 +528,53 @@ Brojevi iznad potiču iz kataloga isporučenog uz ovo izdanje. Radar može prika
 
 <a id="v3856"></a>
 
-### v3.8.56 (2026-12-24)
+### v1.0.0 (2026-12-24)
 
-Najnovije izdanje. [Napomene o izdanju](https://github.com/cheaper-inference/NexusAI/releases/tag/v3.8.56).
+Najnovije izdanje. [Napomene o izdanju](https://github.com/kumarsumit68439-code/nexus-ai/releases/tag/v1.0.0).
 
-- **Pravila budžeta.** Postavite ograničenja potrošnje po osobi na grupama API ključeva, sa dijeljenim fondovima i ličnim nadjačavanjima. Ništa se ne mijenja dok ne kreirate pravilo. [Pravila budžeta](../../guides/BUDGET_RULES.md) · [PR #22334](https://github.com/cheaper-inference/NexusAI/pull/22334)
-- **Claude 5.6 modeli.** Claude Opus 5.6 i Claude Sonnet 5.6 dostupni su na Anthropic, Claude Code, Amazon Bedrock i Vertex AI. Podrazumijevani modeli ostaju isti. [PR #23794](https://github.com/cheaper-inference/NexusAI/pull/23794)
-- **Trajno rezonovanje.** Uključite režim Persistent na `/v1/responses` za Codex app-server i veze s OpenAI API ključem, kako bi jedan zahtjev mogao zadržati zaključivanje do 24 sata. U ovoj verziji koristite streaming. [PR #23118](https://github.com/cheaper-inference/NexusAI/pull/23118)
-- **Oh My Pi.** Podesite i pokrenite `omp` iz CLI-ja, a zatim izaberite model za svaku njegovu ulogu na kontrolnoj tabli. [CLI integracije](docs/guides/CLI-INTEGRATIONS.md) · [PR #12816](https://github.com/cheaper-inference/NexusAI/pull/12816)
-- **Pretraga i OCR.** Koristite DeepSeek Search i Fetch API-je ili pošaljite dokumente servisima OCR.space, LlamaParse, Datalab, Unstructured i Nutrient. [Studio alata za pretragu](docs/frameworks/SEARCH_TOOLS_STUDIO.md#deepseek-search-and-fetch) · [PR #22790](https://github.com/cheaper-inference/NexusAI/pull/22790)
-- **Govor i lokalni modeli.** Pretvaranje teksta u govor dodaje Azure AI Speech, Vercel AI Gateway i lokalni Ollama. Jan, KoboldCpp, GPT4All, SGLang i TabbyAPI pridružuju se kao lokalna okruženja za chat. [PR #18786](https://github.com/cheaper-inference/NexusAI/pull/18786) · [PR #22465](https://github.com/cheaper-inference/NexusAI/pull/22465)
-- **Operacije.** Webhook navodi nalog čija autentifikacija nije uspjela. Kada serveru nedostaje resursa, zahtjevi u pozadini odbijaju se prije interaktivnih zahtjeva. [Webhooks](docs/frameworks/WEBHOOKS.md#connectionauth_failed) · [PR #22647](https://github.com/cheaper-inference/NexusAI/pull/22647)
+- **Pravila budžeta.** Postavite ograničenja potrošnje po osobi na grupama API ključeva, sa dijeljenim fondovima i ličnim nadjačavanjima. Ništa se ne mijenja dok ne kreirate pravilo. [Pravila budžeta](../../guides/BUDGET_RULES.md) · [PR #22334](https://github.com/kumarsumit68439-code/nexus-ai/pull/22334)
+- **Claude 5.6 modeli.** Claude Opus 5.6 i Claude Sonnet 5.6 dostupni su na Anthropic, Claude Code, Amazon Bedrock i Vertex AI. Podrazumijevani modeli ostaju isti. [PR #23794](https://github.com/kumarsumit68439-code/nexus-ai/pull/23794)
+- **Trajno rezonovanje.** Uključite režim Persistent na `/v1/responses` za Codex app-server i veze s OpenAI API ključem, kako bi jedan zahtjev mogao zadržati zaključivanje do 24 sata. U ovoj verziji koristite streaming. [PR #23118](https://github.com/kumarsumit68439-code/nexus-ai/pull/23118)
+- **Oh My Pi.** Podesite i pokrenite `omp` iz CLI-ja, a zatim izaberite model za svaku njegovu ulogu na kontrolnoj tabli. [CLI integracije](docs/guides/CLI-INTEGRATIONS.md) · [PR #12816](https://github.com/kumarsumit68439-code/nexus-ai/pull/12816)
+- **Pretraga i OCR.** Koristite DeepSeek Search i Fetch API-je ili pošaljite dokumente servisima OCR.space, LlamaParse, Datalab, Unstructured i Nutrient. [Studio alata za pretragu](docs/frameworks/SEARCH_TOOLS_STUDIO.md#deepseek-search-and-fetch) · [PR #22790](https://github.com/kumarsumit68439-code/nexus-ai/pull/22790)
+- **Govor i lokalni modeli.** Pretvaranje teksta u govor dodaje Azure AI Speech, Vercel AI Gateway i lokalni Ollama. Jan, KoboldCpp, GPT4All, SGLang i TabbyAPI pridružuju se kao lokalna okruženja za chat. [PR #18786](https://github.com/kumarsumit68439-code/nexus-ai/pull/18786) · [PR #22465](https://github.com/kumarsumit68439-code/nexus-ai/pull/22465)
+- **Operacije.** Webhook navodi nalog čija autentifikacija nije uspjela. Kada serveru nedostaje resursa, zahtjevi u pozadini odbijaju se prije interaktivnih zahtjeva. [Webhooks](docs/frameworks/WEBHOOKS.md#connectionauth_failed) · [PR #22647](https://github.com/kumarsumit68439-code/nexus-ai/pull/22647)
 
 <a id="v3855"></a>
 
-### v3.8.55 (2026-12-06)
+### v1.0.0 (2026-12-06)
 
-`nexusai launch` za alate za programiranje, ograničenja troškova i tokena po API ključu, opcionalna prijava pomoću pristupnog ključa, stranica kvota uz dobrovoljnu prijavu za korisnike ključeva, vremenski zasnovani kombinovani rasporedi i Radar kojem više nije potreban ključ podržavaoca. [Napomene o izdanju](https://github.com/cheaper-inference/NexusAI/releases/tag/v3.8.55).
+`nexusai launch` za alate za programiranje, ograničenja troškova i tokena po API ključu, opcionalna prijava pomoću pristupnog ključa, stranica kvota uz dobrovoljnu prijavu za korisnike ključeva, vremenski zasnovani kombinovani rasporedi i Radar kojem više nije potreban ključ podržavaoca. [Napomene o izdanju](https://github.com/kumarsumit68439-code/nexus-ai/releases/tag/v1.0.0).
 
 <a id="v3854"></a>
 
 ### v3.8.54 (2026-11-17)
 
-Postavke naloga za automatske kombinacije, strategije `expiry-first` i `jev`, kombinacije po krajnjoj tački, ponovo upotrebljive politike API ključeva i prijava pomoću ChatGPT-a ili Microsoft 365 Copilot-a. [Napomene o izdanju](https://github.com/cheaper-inference/NexusAI/releases/tag/v3.8.54).
+Postavke naloga za automatske kombinacije, strategije `expiry-first` i `jev`, kombinacije po krajnjoj tački, ponovo upotrebljive politike API ključeva i prijava pomoću ChatGPT-a ili Microsoft 365 Copilot-a. [Napomene o izdanju](https://github.com/kumarsumit68439-code/nexus-ai/releases/tag/v3.8.54).
 
 <a id="v3853"></a>
 
 ### v3.8.53 (2026-11-06)
 
-Redizajnirana kontrolna tabla, timski centri troškova, Entra ID za API pristup, prijava na kontrolnu tablu uz dvofaktorsku autentifikaciju i Kubernetes manifesti. [Napomene o izdanju](https://github.com/cheaper-inference/NexusAI/releases/tag/v3.8.53).
+Redizajnirana kontrolna tabla, timski centri troškova, Entra ID za API pristup, prijava na kontrolnu tablu uz dvofaktorsku autentifikaciju i Kubernetes manifesti. [Napomene o izdanju](https://github.com/kumarsumit68439-code/nexus-ai/releases/tag/v3.8.53).
 
 <a id="v3852"></a>
 
 ### v3.8.52 (2026-10-19)
 
-Bezglavi način rada, filteri za otkrivanje modela, vezivanje modela po ključu, Nadir usmjerivač i LLMLingua pomoćni servis za kompresiju. [Napomene o izdanju](https://github.com/cheaper-inference/NexusAI/releases/tag/v3.8.52).
+Bezglavi način rada, filteri za otkrivanje modela, vezivanje modela po ključu, Nadir usmjerivač i LLMLingua pomoćni servis za kompresiju. [Napomene o izdanju](https://github.com/kumarsumit68439-code/nexus-ai/releases/tag/v3.8.52).
 
 <a id="v3851"></a>
 
 ### v3.8.51 (2026-09-30)
 
-Usmjeravanje s pretplatom kao prvim izborom, strategija `quota-weighted`, kontrolna tabla za orkestraciju, proširena podrška za jezike i dodatak OpenCode v2. [Napomene o izdanju](https://github.com/cheaper-inference/NexusAI/releases/tag/v3.8.51).
+Usmjeravanje s pretplatom kao prvim izborom, strategija `quota-weighted`, kontrolna tabla za orkestraciju, proširena podrška za jezike i dodatak OpenCode v2. [Napomene o izdanju](https://github.com/kumarsumit68439-code/nexus-ai/releases/tag/v3.8.51).
 
 <a id="v3850"></a>
 
 ### v3.8.50 (2026-08-26)
 
-Modality Bridge, katalog Radar uz dobrovoljno uključivanje, delegiranje flote putem OmniConductor-a i podrška za povezivanje desktop aplikacije s pokrenutim serverom. [Napomene o izdanju](https://github.com/cheaper-inference/NexusAI/releases/tag/v3.8.50).
+Modality Bridge, katalog Radar uz dobrovoljno uključivanje, delegiranje flote putem OmniConductor-a i podrška za povezivanje desktop aplikacije s pokrenutim serverom. [Napomene o izdanju](https://github.com/kumarsumit68439-code/nexus-ai/releases/tag/v3.8.50).
 
 Pogledajte [CHANGELOG.md](CHANGELOG.md) za sve promjene i [ROADMAP.md](../../../ROADMAP.md) za planirani rad.
 
@@ -825,9 +825,9 @@ Ograničenja i podobnost kod dobavljača se mijenjaju; provjerite dobavljača pr
 
 <p align="center">
   <a href="https://www.npmjs.com/package/nexusai"><img src="https://img.shields.io/npm/dm/nexusai?logo=npm&label=npm%20downloads&color=e5ac82&labelColor=20211c" alt="npm preuzimanja mjesečno"/></a>
-  <a href="https://hub.docker.com/r/cheaperinference/nexusai"><img src="https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2Fcheaper-inference%2FNexusAI%2FHEAD%2Fdocs%2Fbadges%2Fdocker-pulls.json&color=e5ac82&labelColor=20211c" alt="Docker preuzimanja za diegosouzapw/nexusai i cheaperinference/nexusai zajedno"/></a>
-  <a href="https://github.com/cheaper-inference/NexusAI/releases"><img src="https://img.shields.io/github/downloads/cheaper-inference/NexusAI/total?logo=github&label=release%20asset%20downloads&color=e5ac82&labelColor=20211c" alt="Preuzimanja GitHub materijala iz izdanja"/></a>
-  <a href="https://open-vsx.org/extension/diegosouzapw/omnicopilot"><img src="https://img.shields.io/open-vsx/v/diegosouzapw/omnicopilot?label=OmniCopilot%20on%20Open%20VSX&color=e5ac82&labelColor=20211c" alt="Verzija OmniCopilot-a na Open VSX-u"/></a>
+  <a href="https://hub.docker.com/r/kumarsumit68439-code/nexusai"><img src="https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2Fcheaper-inference%2FNexusAI%2FHEAD%2Fdocs%2Fbadges%2Fdocker-pulls.json&color=e5ac82&labelColor=20211c" alt="Docker preuzimanja za kumarsumit68439-code/nexusai i kumarsumit68439-code/nexusai zajedno"/></a>
+  <a href="https://github.com/kumarsumit68439-code/nexus-ai/releases"><img src="https://img.shields.io/github/downloads/kumarsumit68439-code/nexus-ai/total?logo=github&label=release%20asset%20downloads&color=e5ac82&labelColor=20211c" alt="Preuzimanja GitHub materijala iz izdanja"/></a>
+  <a href="https://open-vsx.org/extension/kumarsumit68439-code/omnicopilot"><img src="https://img.shields.io/open-vsx/v/kumarsumit68439-code/omnicopilot?label=OmniCopilot%20on%20Open%20VSX&color=e5ac82&labelColor=20211c" alt="Verzija OmniCopilot-a na Open VSX-u"/></a>
   <a href="https://github.com/zoispag/nexusai-tray/releases"><img src="https://img.shields.io/github/downloads/zoispag/nexusai-tray/total?logo=apple&label=NexusAITray%20downloads&color=e5ac82&labelColor=20211c" alt="NexusAITray DMG preuzimanja"/></a>
 </p>
 
@@ -836,10 +836,10 @@ Ograničenja i podobnost kod dobavljača se mijenjaju; provjerite dobavljača pr
 <table>
   <tr><th align="left">Platforma</th><th align="left">Instalacija</th><th align="left">Napomene</th></tr>
   <tr><td align="left" nowrap><b>npm (Node.js)</b></td><td align="left" nowrap><code>npm install -g --ignore-scripts --include=optional nexusai</code> → <code>nexusai</code></td><td align="left">Windows, macOS i Linux. Node.js <code>&gt;=22.22.2 &lt;23</code> ili <code>&gt;=24 &lt;27</code></td></tr>
-  <tr><td align="left" nowrap><b>Docker</b></td><td align="left"><code>docker run -d -p 20128:20128 -v nexusai-data:/app/data cheaperinference/nexusai:latest</code></td><td align="left"><code>linux/amd64</code> i <code>linux/arm64</code>. Ranije slike i kanal <code>next</code> ostaju na <code>diegosouzapw/nexusai</code></td></tr>
+  <tr><td align="left" nowrap><b>Docker</b></td><td align="left"><code>docker run -d -p 20128:20128 -v nexusai-data:/app/data kumarsumit68439-code/nexusai:latest</code></td><td align="left"><code>linux/amd64</code> i <code>linux/arm64</code>. Ranije slike i kanal <code>next</code> ostaju na <code>kumarsumit68439-code/nexusai</code></td></tr>
   <tr><td align="left" nowrap><b>Podman</b></td><td align="left" nowrap><code>podman compose</code> ili Quadlet</td><td align="left">Gotove jedinice u <a href="../../../contrib/podman/README.md"><code>contrib/podman</code></a></td></tr>
   <tr><td align="left" nowrap><b>Headless server / VPS</b></td><td align="left" nowrap><code>nexusai serve --headless</code></td><td align="left">Samo API, kontrolna tabla je isključena. Ojačani Compose paket u <a href="../../../contrib/vps/README.md"><code>contrib/vps</code></a></td></tr>
-  <tr><td align="left" nowrap><b>Desktop aplikacija (Electron)</b></td><td align="left" nowrap><a href="https://github.com/cheaper-inference/NexusAI/releases/latest">Preuzmite iz izdanja</a></td><td align="left">Windows <code>.exe</code>, macOS <code>.dmg</code> (Intel i Apple Silicon), Linux <code>.AppImage</code> i <code>.deb</code> (x64 i arm64)</td></tr>
+  <tr><td align="left" nowrap><b>Desktop aplikacija (Electron)</b></td><td align="left" nowrap><a href="https://github.com/kumarsumit68439-code/nexus-ai/releases/latest">Preuzmite iz izdanja</a></td><td align="left">Windows <code>.exe</code>, macOS <code>.dmg</code> (Intel i Apple Silicon), Linux <code>.AppImage</code> i <code>.deb</code> (x64 i arm64)</td></tr>
   <tr><td align="left" nowrap><b>Traka sistema iz CLI-ja</b></td><td align="left" nowrap><code>nexusai serve --tray</code></td><td align="left">macOS, Windows i grafički Linux. Meni trake otvara kontrolnu tablu i zapisnike, uključuje/isključuje automatsko pokretanje i zaustavlja server</td></tr>
   <tr><td align="left" nowrap><b>macOS traka menija (NexusAITray)</b></td><td align="left" nowrap><code>brew install --cask zoispag/tap/nexusai-tray</code></td><td align="left">Aplikacija zajednice. Nadzire server i automatski ga ažurira. Apple Silicon, macOS 13+. <a href="#nexusaitray">Detalji u nastavku</a></td></tr>
   <tr><td align="left" nowrap><b>Linux sistemska traka (nexusai-tray-linux)</b></td><td align="left" nowrap><a href="https://github.com/Susanthakuri92/nexusai-tray-linux">Instalirajte iz njegovog repozitorija</a></td><td align="left">Aplikacija zajednice. Vidžet za KDE Plasma 6, uz Qt sistemsku traku za GNOME, XFCE i upravljače prozorima sa slaganjem. Nadzire server i prikazuje kvote i dnevnike. Autor ju je testirao na KDE Plasma 6</td></tr>
@@ -866,14 +866,14 @@ Prikupljeno 2026-12-23.
 | Mjera                                      |       Broj | Opseg                                                                                                                |
 | ------------------------------------------ | ---------: | -------------------------------------------------------------------------------------------------------------------- |
 | npm preuzimanja, posljednjih 30 dana       |   249,000+ | `nexusai`, 30 dana prije datuma prikupljanja                                                                       |
-| Docker povlačenja, obje slike              | 2,688,000+ | `diegosouzapw/nexusai` i `cheaperinference/nexusai`, od februara 2026.                                           |
+| Docker povlačenja, obje slike              | 2,688,000+ | `kumarsumit68439-code/nexusai` i `kumarsumit68439-code/nexusai`, od februara 2026.                                           |
 | Sva preuzimanja GitHub izdanja             |   775,000+ | Instalacioni programi i manifesti za ažuriranje, izvorne arhive, SBOM-ovi i opcionalni paketi                        |
 | Članovi Discorda                           |      2,578 | Članovi Discord servera projekta                                                                                     |
 | Članovi Telegrama                          |      2,414 | Članovi Telegram grupe projekta                                                                                      |
 | Pratioci na WhatsAppu                      |        379 | Pratioci WhatsApp kanala projekta                                                                                    |
 | npm preuzimanja od prvog objavljivanja     | 1,450,000+ | `nexusai`, 14. februar – 15. novembar 2026.                                                                        |
-| Docker povlačenja, historijska slika       |  2,167,893 | `diegosouzapw/nexusai`, februar – 29. novembar 2026.                                                               |
-| Docker povlačenja, slika organizacije      |      7,906 | `cheaperinference/nexusai`, zvanična slika, 16–29. novembar 2026.                                                  |
+| Docker povlačenja, historijska slika       |  2,167,893 | `kumarsumit68439-code/nexusai`, februar – 29. novembar 2026.                                                               |
+| Docker povlačenja, slika organizacije      |      7,906 | `kumarsumit68439-code/nexusai`, zvanična slika, 16–29. novembar 2026.                                                  |
 | Preuzimanja desktop instalacionog programa |   201,000+ | Resursi izdanja koji se završavaju sa `.exe`, `.dmg`, `.AppImage` ili `.deb`, 283 izdanja, na dan 16. novembra 2026. |
 | OmniCopilot, VS Code Marketplace           |    54,400+ | Statistika `install` na Marketplaceu, na dan 2. decembra 2026.                                                       |
 | OmniCopilot, Open VSX                      |    23,800+ | `downloadCount` na Open VSX-u, na dan 2. decembra 2026.                                                              |
@@ -897,8 +897,8 @@ Instalirajte **OmniCopilot**, pokrenite svoj NexusAI server (ekstenzija podrazum
 
 <table>
   <tr><th align="left">Prodavnica</th><th align="left">Instalacija</th><th align="left">Uređivači</th><th align="right">Stanje, 2. decembar 2026.</th></tr>
-  <tr><td align="left" nowrap><b>VS Code Marketplace</b></td><td align="left"><a href="https://marketplace.visualstudio.com/items?itemName=diegosouzapw.omnicopilot">diegosouzapw.omnicopilot</a></td><td align="left">VS Code stabilna verzija i Insiders</td><td align="right">54,400+ instalacija</td></tr>
-  <tr><td align="left" nowrap><b>Open VSX Registry</b></td><td align="left"><a href="https://open-vsx.org/extension/diegosouzapw/omnicopilot">diegosouzapw/omnicopilot</a></td><td align="left">Cursor, Windsurf, VSCodium, Theia, code-server, Gitpod, Antigravity, Kiro</td><td align="right">23,800+ preuzimanja</td></tr>
+  <tr><td align="left" nowrap><b>VS Code Marketplace</b></td><td align="left"><a href="https://marketplace.visualstudio.com/items?itemName=kumarsumit68439-code.omnicopilot">kumarsumit68439-code.omnicopilot</a></td><td align="left">VS Code stabilna verzija i Insiders</td><td align="right">54,400+ instalacija</td></tr>
+  <tr><td align="left" nowrap><b>Open VSX Registry</b></td><td align="left"><a href="https://open-vsx.org/extension/kumarsumit68439-code/omnicopilot">kumarsumit68439-code/omnicopilot</a></td><td align="left">Cursor, Windsurf, VSCodium, Theia, code-server, Gitpod, Antigravity, Kiro</td><td align="right">23,800+ preuzimanja</td></tr>
 </table>
 
 <sub>Trenutno izdanje u obje prodavnice: <b>1.5.5</b> (objavljeno 13. decembra 2026.). Instalacije s Marketplacea i preuzimanja s Open VSX-a različite su metrike i ne sabiraju se. Fork mora implementirati VS Code chat-provider API da bi se modeli pojavili.</sub>
@@ -1259,7 +1259,7 @@ Koristite ih samo za klijente koji ne mogu dodati `Authorization: Bearer ...`. A
 
 ```bash
 docker run -d --name nexusai --restart unless-stopped --stop-timeout 40 \
-  -p 127.0.0.1:20128:20128 -v nexusai-data:/app/data cheaperinference/nexusai:latest
+  -p 127.0.0.1:20128:20128 -v nexusai-data:/app/data kumarsumit68439-code/nexusai:latest
 ```
 
 `:latest` prati najviši **objavljeni** stabilni SemVer. Ne prati git `main`. Za GitOps koristite `:X.Y.Z`. Pogledajte [Docker kanali izdanja](docs/guides/DOCKER_GUIDE.md#release-channels). Slika fiksira **`NEXUSAI_MEMORY_MB=1024`**. To je dovoljno za nadzornu ploču i lagani razgovor. **Agenti za programiranje** (`POST /v1/responses` iz Claude Code, Codex, Grok, …) trebaju mnogo veći V8 heap ili proces završava greškom `FATAL ERROR` pri približno 12 GiB uz dva preklapajuća duga konteksta. Veličina kontejnera treba biti veća od heap memorije (izvorni baferi nalaze se izvan V8):
@@ -1273,13 +1273,13 @@ docker run -d --name nexusai --restart unless-stopped --stop-timeout 40 \
 ```bash
 docker run -d --name nexusai --restart unless-stopped --stop-timeout 40 \
   -e NEXUSAI_MEMORY_MB=8192 --memory=10g \
-  -p 127.0.0.1:20128:20128 -v nexusai-data:/app/data cheaperinference/nexusai:latest
+  -p 127.0.0.1:20128:20128 -v nexusai-data:/app/data kumarsumit68439-code/nexusai:latest
 ```
 
 Cijela tabela: [Docker vodič — RAM tokom rada](docs/guides/DOCKER_GUIDE.md#runtime-ram-for-coding-agents).
 
-> **Docker kanal prije izdanja:** `diegosouzapw/nexusai:next` i
-> `diegosouzapw/nexusai:next-web` prate trenutnu zadanu granu `release/v*`.
+> **Docker kanal prije izdanja:** `kumarsumit68439-code/nexusai:next` i
+> `kumarsumit68439-code/nexusai:next-web` prate trenutnu zadanu granu `release/v*`.
 > Ove promjenjive oznake namijenjene su samo testiranju neobjavljenih ispravki i
 > **nisu podržane za produkciju**. Pogledajte
 > [Docker kanali izdanja](docs/guides/DOCKER_GUIDE.md#release-channels).
@@ -1435,7 +1435,7 @@ Presjek stanja na dan 2026-12-23: **4,065 jedinstvenih videozapisa** (YouTube 2,
 
 ### Ako ste napravili videozapis
 
-**Napravili ste videozapis o NexusAIu?** Otvorite [issue](https://github.com/cheaper-inference/NexusAI/issues/new) ili [diskusiju](https://github.com/cheaper-inference/NexusAI/discussions) s vezom i dodaćemo ga ovdje.
+**Napravili ste videozapis o NexusAIu?** Otvorite [issue](https://github.com/kumarsumit68439-code/nexus-ai/issues/new) ili [diskusiju](https://github.com/kumarsumit68439-code/nexus-ai/discussions) s vezom i dodaćemo ga ovdje.
 
 <br/>
 
@@ -1451,18 +1451,18 @@ Presjek stanja na dan 2026-12-23: **4,065 jedinstvenih videozapisa** (YouTube 2,
 
 | Kanal                                          | Gdje / kako                                                                                                                 |
 | ---------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------- |
-| 💼 **LinkedIn** — pratite održavaoca           | [linkedin.com/in/diegosouzapw](https://www.linkedin.com/in/diegosouzapw/)                                                   |
-| 🐙 **GitHub** — pratite novosti i savjete      | [@diegosouzapw](https://github.com/diegosouzapw)                                                                            |
+| 💼 **LinkedIn** — pratite održavaoca           | [linkedin.com/in/kumarsumit68439-code](https://www.linkedin.com/in/kumarsumit68439-code/)                                                   |
+| 🐙 **GitHub** — pratite novosti i savjete      | [@kumarsumit68439-code](https://github.com/kumarsumit68439-code)                                                                            |
 | 💬 **Discord**                                 | [discord.gg/U47eFqAXCn](https://discord.gg/U47eFqAXCn)                                                                      |
 | ✈️ **Telegram**                                | [t.me/nexusaiOficial](https://t.me/nexusaiOficial)                                                                      |
 | 🟢 **WhatsApp — 🌍 Globalno**                  | [pridružite se grupi](https://chat.whatsapp.com/FvuCbrpZmQ6I85n2vW5QIC?s=cl&p=a&mlu=4)                                      |
 | 🟢 **WhatsApp — 🇧🇷 Brazil**                    | [uđite u grupu](https://chat.whatsapp.com/KWgatljAjmbELQory59Oti?s=cl&p=a&mlu=4)                                            |
 | 🌍 **Web-stranica**                            | [nexusai.online](https://nexusai.online)                                                                                |
 | 🌍 **🌍StHub NexusAI zajednica (besplatno)** | [portal sthub](https://portal.sthub.com.br/communities/groups/st-hub/channels/Nexusai-World-8kRjmK)                       |
-| 📦 **Izvorni kod**                             | [github.com/cheaper-inference/NexusAI](https://github.com/cheaper-inference/NexusAI)                                    |
-| 🐛 **Prijavite grešku**                        | [otvorite issue](https://github.com/cheaper-inference/NexusAI/issues) — priložite izlaz naredbe `npm run system-info`     |
+| 📦 **Izvorni kod**                             | [github.com/kumarsumit68439-code/nexus-ai](https://github.com/kumarsumit68439-code/nexus-ai)                                    |
+| 🐛 **Prijavite grešku**                        | [otvorite issue](https://github.com/kumarsumit68439-code/nexus-ai/issues) — priložite izlaz naredbe `npm run system-info`     |
 | 🤝 **Doprinesite**                             | [CONTRIBUTING.md](CONTRIBUTING.md) · [Model grananja i izdanja](docs/ops/BRANCHING_MODEL.md) · odaberite `good first issue` |
-| 💚 **Podržite projekat**                       | [Načini podrške ↑](#-support-nexusai) · [GitHub Sponsors](https://github.com/sponsors/diegosouzapw)                       |
+| 💚 **Podržite projekat**                       | [Načini podrške ↑](#-support-nexusai) · [GitHub Sponsors](https://github.com/sponsors/kumarsumit68439-code)                       |
 
 </div>
 
@@ -1475,7 +1475,7 @@ Presjek stanja na dan 2026-12-23: **4,065 jedinstvenih videozapisa** (YouTube 2,
 
 ## Tehnološki stek
 
-Na čemu je NexusAI izgrađen, kako je deklarisano u [`package.json`](../../../package.json) na `release/v3.8.56`.
+Na čemu je NexusAI izgrađen, kako je deklarisano u [`package.json`](../../../package.json) na `release/v1.0.0`.
 
 <table>
   <tr><th align="left">Sloj</th><th align="left">Tehnologija</th></tr>
@@ -1495,7 +1495,7 @@ Na čemu je NexusAI izgrađen, kako je deklarisano u [`package.json`](../../../p
   <tr><td nowrap><b>Testiranje</b></td><td>Node.js pokretač testova + Vitest + Playwright — više od 9.500 testnih datoteka u <code>tests/</code> (jedinični, integracioni, E2E, sigurnosni testovi i testovi ekosistema)</td></tr>
   <tr><td nowrap><b>Platforme</b></td><td>npm (Windows / macOS / Linux) · Docker (linux/amd64, linux/arm64) · Kubernetes (Kustomize + Helm) · desktop (Electron) · Android (Termux) · PWA</td></tr>
   <tr><td nowrap><b>CI/CD</b></td><td>GitHub Actions — objavljivanje na npm putem Trusted Publishing (OIDC) i Docker Hub slika prilikom izdanja</td></tr>
-  <tr><td nowrap><b>Veze</b></td><td><a href="https://nexusai.online">Web-stranica</a> · <a href="https://www.npmjs.com/package/nexusai">npm</a> · <a href="https://hub.docker.com/r/cheaperinference/nexusai">Docker Hub</a></td></tr>
+  <tr><td nowrap><b>Veze</b></td><td><a href="https://nexusai.online">Web-stranica</a> · <a href="https://www.npmjs.com/package/nexusai">npm</a> · <a href="https://hub.docker.com/r/kumarsumit68439-code/nexusai">Docker Hub</a></td></tr>
 </table>
 
 <br/>
@@ -2203,7 +2203,7 @@ Od srca zahvaljujemo ljudima koji NexusAI finansiraju iz vlastitog džepa — sv
 
 <sub>Javni GitHub Sponsors sponzori ponovo su provjereni 17. 11. 2026. putem GitHub Sponsors GraphQL API-ja: 13 javnih sponzorstava (4 aktivna, 9 prethodnih) od ukupno 17. GitHubov status <code>isActive</code> određuje aktivne oznake iznad; bivšim javnim jednokratnim podržavaocima i dalje se zahvaljujemo, dok privatni sponzori ostaju anonimni. Donacije putem servisa Ko-fi, Buy Me a Coffee, Liberapay, PIX i kriptovaluta nisu navedene jer nemaju javni zapis o sponzoru.</sub>
 
-<b><a href="https://github.com/sponsors/diegosouzapw">💖 Postanite sponzor →</a></b> — svaki dolar pomaže da NexusAI ostane besplatan i nezavisan.
+<b><a href="https://github.com/sponsors/kumarsumit68439-code">💖 Postanite sponzor →</a></b> — svaki dolar pomaže da NexusAI ostane besplatan i nezavisan.
 
 </div>
 
@@ -2217,7 +2217,7 @@ Od srca zahvaljujemo ljudima koji NexusAI finansiraju iz vlastitog džepa — sv
 
 </div>
 
-[![Contributors](https://contrib.rocks/image?repo=cheaper-inference/NexusAI&max=1317&columns=20&anon=1)](https://github.com/cheaper-inference/NexusAI/graphs/contributors)
+[![Contributors](https://contrib.rocks/image?repo=kumarsumit68439-code/nexus-ai&max=1317&columns=20&anon=1)](https://github.com/kumarsumit68439-code/nexus-ai/graphs/contributors)
 
 <sub>Revizija obavljena 17. 11. 2026. na <code>release/v3.8.54</code> commitu <code>a9539085bd</code> (13.520 commitova, kompletna historija): <b>1.317 normalizovanih ljudskih Git identiteta</b> — 943 se pojavljuju kao autori commitova (uključujući održavaoca), a 374 samo u eksplicitnim <code>Co-authored-by</code> nastavcima. Popis primjenjuje <code>.mailmap</code>, poredi adrese e-pošte bez obzira na velika i mala slova, povezuje numeričke i obične GitHub noreply adrese samo kada kodiraju isto korisničko ime, isključuje 138 identiteta botova/agenta/servisa/rezerviranih vrijednosti i vrijednosti nastavaka koje nisu adrese e-pošte te ne objedinjuje obične adrese e-pošte samo zato što se njihova prikazana imena podudaraju. Prethodni broj (1.074 na <code>1c7135e0fb</code>) izmjeren je na historiji koja je sadržavala samo 7.972 od 12.041 commita tog commita; ponovnim pokretanjem ove metode na kompletnoj historiji za <code>1c7135e0fb</code> dobija se 1.235, tako da povećanje od tada potiče od novih saradnika, a ne od blaže metode. Gornja slika je generisana iz GitHub Contributors API-ja (944 identiteta) i prikazuje manje lica nego Git popis.</sub>
 
@@ -2254,9 +2254,9 @@ gh release create "v${VERSION}" --title "v${VERSION}" --generate-notes
 
 <a href="https://www.star-history.com/?repos=cheaper-inference%2FNexusAI&type=date&legend=top-left">
  <picture>
-   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=cheaper-inference/NexusAI&type=date&theme=dark&legend=top-left" />
-   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=cheaper-inference/NexusAI&type=date&legend=top-left" />
-   <img alt="Grafikon historije zvjezdica" src="https://api.star-history.com/chart?repos=cheaper-inference/NexusAI&type=date&legend=top-left" />
+   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=kumarsumit68439-code/nexus-ai&type=date&theme=dark&legend=top-left" />
+   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=kumarsumit68439-code/nexus-ai&type=date&legend=top-left" />
+   <img alt="Grafikon historije zvjezdica" src="https://api.star-history.com/chart?repos=kumarsumit68439-code/nexus-ai&type=date&legend=top-left" />
  </picture>
 </a>
 
@@ -2268,11 +2268,11 @@ gh release create "v${VERSION}" --title "v${VERSION}" --generate-notes
 
 ## StarMapper
 
-<a href="https://starmapper.bruniaux.com/diegosouzapw/nexusai">
+<a href="https://starmapper.bruniaux.com/kumarsumit68439-code/nexusai">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://starmapper.bruniaux.com/api/map-image/diegosouzapw/nexusai?theme=dark" />
-    <source media="(prefers-color-scheme: light)" srcset="https://starmapper.bruniaux.com/api/map-image/diegosouzapw/nexusai?theme=light" />
-    <img alt="StarMapper" src="https://starmapper.bruniaux.com/api/map-image/diegosouzapw/nexusai" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://starmapper.bruniaux.com/api/map-image/kumarsumit68439-code/nexusai?theme=dark" />
+    <source media="(prefers-color-scheme: light)" srcset="https://starmapper.bruniaux.com/api/map-image/kumarsumit68439-code/nexusai?theme=light" />
+    <img alt="StarMapper" src="https://starmapper.bruniaux.com/api/map-image/kumarsumit68439-code/nexusai" />
   </picture>
 </a>
 </div>
@@ -2416,7 +2416,7 @@ MIT licenca - pogledajte [LICENSE](../../../LICENSE) za detalje.
 
 **[⬆ Nazad na vrh](#nexusai--the-free-ai-gateway)** · Napravljeno s ❤️ za open-source AI zajednicu.
 
-<sub>Kreirao <a href="https://github.com/diegosouzapw">Diego Souza</a> · NexusAI v3.8.57 · Node ≥22.22.2 · MIT licenca · <a href="https://nexusai.online">nexusai.online</a></sub>
+<sub>Kreirao <a href="https://github.com/kumarsumit68439-code">Sumit Jilowa</a> · NexusAI v1.0.0 · Node ≥22.22.2 · MIT licenca · <a href="https://nexusai.online">nexusai.online</a></sub>
 
 </div>
 <!-- GitHub Discussions je omogućen za pitanja i odgovore zajednice -->

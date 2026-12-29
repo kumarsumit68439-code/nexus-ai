@@ -36,7 +36,7 @@ npm run test:e2e           # விருப்பத்திற்குரி
 
 `npm-publish.yml` மூலம் வெளியிடுகிறது** npm நம்பகமான வெளியீடு (OIDC)** முன்னிருப்பாக: `stage-npm` வேலை (github-hosted) GitHub இன் ஐடி-டோக்கனை ஒரு குறுகிய கால — நற்சான்றிதழாக மாற்றுகிறது. அதுதான் பைபாஸ் npm தடைகள் இப்போது 2FA ஐத் தவிர்க்கும் டோக்கன்கள் ஓய்வு பெறுகின்றன; இது WS1.3 உத்தரவாதத்தை வைத்திருக்கும் போது திட்டம் v3.8.48 வரை இருந்த முழு தானியங்கி ஓட்டத்தை மீட்டெடுக்கிறது (கசிந்த டோக்கனை தனியாக வெளியிட முடியாது — டோக்கன் இல்லை).
 
-**ஒரு முறை அமைவு (உரிமையாளர்):** npmjs.com → தொகுப்பு `nexusai` → அமைப்புகள் → _Trusted Publisher_ → GitHub: உரிமையாளர் `diegosouzapw`, repo `NexusAI`, பணிப்பாய்வு `npm-publish.yml` (சுற்றுச்சூழல்: எதுவுமில்லை). அது இருக்கும் வரை, `ENEEDAUTH` உடன் தானியங்கி படி தோல்வியடையும்: `publish_mode=staged` (கீழே) அல்லது `direct` உடன் மீண்டும் அனுப்பவும்.
+**ஒரு முறை அமைவு (உரிமையாளர்):** npmjs.com → தொகுப்பு `nexusai` → அமைப்புகள் → _Trusted Publisher_ → GitHub: உரிமையாளர் `kumarsumit68439-code`, repo `NexusAI`, பணிப்பாய்வு `npm-publish.yml` (சுற்றுச்சூழல்: எதுவுமில்லை). அது இருக்கும் வரை, `ENEEDAUTH` உடன் தானியங்கி படி தோல்வியடையும்: `publish_mode=staged` (கீழே) அல்லது `direct` உடன் மீண்டும் அனுப்பவும்.
 
 அதன் டார்பாலைச் சரிபார்த்து, வெளியிடாமல் மேட்ரிக்ஸை நிறுவ `dry_run=true` உடன் `npm-publish.yml` அனுப்பவும். ரன் சுருக்கம் SHA-256 ஐ பதிவு செய்கிறது.
 
@@ -59,9 +59,9 @@ npm-publish பணிப்பாய்வு நேரடியாக வெள
 
 **Docker Hub `latest` (ஒவ்வொரு நிலையான SemVer வெளியீட்டிலும் தேவை):** `docker-publish` பணிப்பாய்வு குறியிட வேண்டும்** இரண்டும்** `X.Y.Z` மற்றும், `should-promote-latest.sh` ஒப்புக்கொள்ளும் போது இது மிக உயர்ந்த நிலையான SemVer, `:latest` உடன்** அதே செரிமானம்** . வேலைக்குப் பிறகு: Hub `latest` digest ஆனது புதிய SemVer டைஜஸ்ட் மற்றும் `last_updated` நகர்த்தப்பட்டது. `:latest` பழைய கட்டமைப்பில் விடாதீர்கள், வெளியீட்டு குறிப்புகள் ஜிட்டில் மட்டுமே இருக்கும் திருத்தங்களைப் பற்றி பேசுகின்றன. `:latest` பயன்படுத்த விரைவு தொடக்கங்களை எழுதுங்கள்; GitOps `X.Y.Z` ஐப் பின்னிங் செய்ய வேண்டும். [Docker வெளியீட்டு சேனல்கள்](../guides/DOCKER_GUIDE.md#release-channels) மற்றும் #10317 ஐப் பார்க்கவும்.
 
-**Docker Hub அமைப்பு களஞ்சியம் (`cheaperinference/nexusai`):** Docker Hub ஆனது பெயர்வெளிகளுக்கு இடையில் ஒரு களஞ்சியத்தை நகர்த்த முடியாது, எனவே `diegosouzapw/nexusai` அதன் இழுக்கும் வரலாற்றையும் ஒவ்வொரு வெளியீட்டையும் வைத்திருக்கிறது, மேலும் `docker-publish` இன் `mirror-org-dockerhub` வேலை ஒவ்வொரு வெளியிடப்பட்ட பதிப்பையும் (மேலும் `:latest` ஐ மேம்படுத்தும்போது) `ghcr.io/cheaper-inference/nexusai` இலிருந்து நிறுவன களஞ்சியத்திற்கு நகலெடுக்கிறது. இதற்கு `DOCKERHUB_ORG_USERNAME` / `DOCKERHUB_ORG_TOKEN` ரகசியங்கள் தேவை; அவை இல்லாமல் "Docker Hub org மிரர் ஸ்கிப்ட்" எச்சரிக்கையுடன் வேலை பச்சையாக இருக்கும், மற்ற பதிவுகள் சாதாரணமாக வெளியிடப்படும். வெளியிடப்பட்ட பதிப்பை பின்னர் வெளியிட, இயக்கவும்** செயல்கள் → மிரர் Docker படத்தை Docker Hub org → க்கு இயக்கு பணிப்பாய்வு** `version=X.Y.Z` உடன் (மற்றும் மிக உயர்ந்த நிலையான பதிப்பிற்கு `promote_latest` ): இது ஏற்கனவே உள்ள படங்களை நகலெடுக்கிறது, மறுகட்டமைப்பு இல்லை. அந்த களஞ்சியத்தின் Docker Hub மேலோட்டம் கைமுறையாக அமைக்கப்பட்டுள்ளது: அதைத் திருத்தும் API நிறுவன அணுகல் டோக்கன்களை நிராகரிக்கிறது. `deploy/dockerhub/README.md` இன் உள்ளடக்கங்களை ஒட்டவும், அதே கோப்பு வெளியீட்டு பணிப்பாய்வு `diegosouzapw/nexusai` க்கு அனுப்புகிறது.
+**Docker Hub அமைப்பு களஞ்சியம் (`kumarsumit68439-code/nexusai`):** Docker Hub ஆனது பெயர்வெளிகளுக்கு இடையில் ஒரு களஞ்சியத்தை நகர்த்த முடியாது, எனவே `kumarsumit68439-code/nexusai` அதன் இழுக்கும் வரலாற்றையும் ஒவ்வொரு வெளியீட்டையும் வைத்திருக்கிறது, மேலும் `docker-publish` இன் `mirror-org-dockerhub` வேலை ஒவ்வொரு வெளியிடப்பட்ட பதிப்பையும் (மேலும் `:latest` ஐ மேம்படுத்தும்போது) `ghcr.io/cheaper-inference/nexusai` இலிருந்து நிறுவன களஞ்சியத்திற்கு நகலெடுக்கிறது. இதற்கு `DOCKERHUB_ORG_USERNAME` / `DOCKERHUB_ORG_TOKEN` ரகசியங்கள் தேவை; அவை இல்லாமல் "Docker Hub org மிரர் ஸ்கிப்ட்" எச்சரிக்கையுடன் வேலை பச்சையாக இருக்கும், மற்ற பதிவுகள் சாதாரணமாக வெளியிடப்படும். வெளியிடப்பட்ட பதிப்பை பின்னர் வெளியிட, இயக்கவும்** செயல்கள் → மிரர் Docker படத்தை Docker Hub org → க்கு இயக்கு பணிப்பாய்வு** `version=X.Y.Z` உடன் (மற்றும் மிக உயர்ந்த நிலையான பதிப்பிற்கு `promote_latest` ): இது ஏற்கனவே உள்ள படங்களை நகலெடுக்கிறது, மறுகட்டமைப்பு இல்லை. அந்த களஞ்சியத்தின் Docker Hub மேலோட்டம் கைமுறையாக அமைக்கப்பட்டுள்ளது: அதைத் திருத்தும் API நிறுவன அணுகல் டோக்கன்களை நிராகரிக்கிறது. `deploy/dockerhub/README.md` இன் உள்ளடக்கங்களை ஒட்டவும், அதே கோப்பு வெளியீட்டு பணிப்பாய்வு `kumarsumit68439-code/nexusai` க்கு அனுப்புகிறது.
 
-அதே பணிப்பாய்வு 2027-06-30 வரை லெகசி GHCR தொகுப்பு `ghcr.io/diegosouzapw/nexusai` க்கு ஒவ்வொரு வெளியீட்டையும் நகலெடுக்கிறது, எனவே அதில் பொருத்தப்பட்ட நிறுவல்கள் தொடர்ந்து புதுப்பிக்கப்படுகின்றன; அதன் குறியீடு " `ghcr.io/cheaper-inference/nexusai` க்கு நகர்த்தப்பட்டது" என்ற விளக்கத்தைக் கொண்டுள்ளது. இதற்கு `GHCR_LEGACY_TOKEN` ரகசியம் தேவை ( `diegosouzapw` இன் உன்னதமான தனிப்பட்ட அணுகல் டோக்கன் `write:packages` உடன் ); அது இல்லாமல் "Legacy GHCR கண்ணாடி தவிர்க்கப்பட்டது" என்ற எச்சரிக்கையுடன் வேலை தவிர்க்கப்படுகிறது.
+அதே பணிப்பாய்வு 2027-06-30 வரை லெகசி GHCR தொகுப்பு `ghcr.io/kumarsumit68439-code/nexusai` க்கு ஒவ்வொரு வெளியீட்டையும் நகலெடுக்கிறது, எனவே அதில் பொருத்தப்பட்ட நிறுவல்கள் தொடர்ந்து புதுப்பிக்கப்படுகின்றன; அதன் குறியீடு " `ghcr.io/cheaper-inference/nexusai` க்கு நகர்த்தப்பட்டது" என்ற விளக்கத்தைக் கொண்டுள்ளது. இதற்கு `GHCR_LEGACY_TOKEN` ரகசியம் தேவை ( `kumarsumit68439-code` இன் உன்னதமான தனிப்பட்ட அணுகல் டோக்கன் `write:packages` உடன் ); அது இல்லாமல் "Legacy GHCR கண்ணாடி தவிர்க்கப்பட்டது" என்ற எச்சரிக்கையுடன் வேலை தவிர்க்கப்படுகிறது.
 
 ### உறைந்த வெளியீட்டிற்கான வேட்பாளர் படம்
 
@@ -71,7 +71,7 @@ npm-publish பணிப்பாய்வு நேரடியாக வெள
 
 பணிப்பாய்வு இயல்புநிலை கிளையை அடைந்ததும், [DigitalOcean Marketplace பட பணிப்பாய்வு](../../.github/workflows/digitalocean-marketplace.yml) வெற்றிகரமாக தொடரலாம்** Docker Hub இல் வெளியிடவும்** ஒரு நிலையான குறிக்காக இயக்கவும். களஞ்சிய மாறி `DO_MARKETPLACE_AUTO` அமைக்கப்படாத அல்லது `off` க்கு மட்டுமே கைமுறையாக அனுப்பப்படும். ஸ்னாப்ஷாட் மற்றும் HTTPS புகை சோதனைக்கு `build` அல்லது பரிசோதிக்கப்பட்ட ஸ்னாப்ஷாட்டை மதிப்பாய்வுக்கு அனுப்ப `submit` பயன்படுத்தவும். ஏற்கனவே உள்ள ஸ்னாப்ஷாட் மூலம் தானாகவே இயங்கும் பதிப்புகளைத் தவிர்க்கவும்.
 
-மறுகட்டமைக்க வெளியீட்டுப் பதிப்பைக் கைமுறையாக அனுப்பவும். இயல்புநிலை `submit=false` உருவாக்குகிறது மற்றும் புகை-சோதனைகள்; `submit=true` ஐயும் சமர்ப்பிக்கிறது. இரண்டு தூண்டுதல்களுக்கும் வெளியீட்டு குறிச்சொல் மற்றும் `cheaperinference/nexusai:latest` க்கு பொருந்தக்கூடிய டைஜெஸ்ட்கள் தேவை. நற்சான்றிதழ்கள் மற்றும் பட்டியல் சரிபார்ப்புக்கான [படக் கருவியைப்](../../deploy/digitalocean/README.md) பார்க்கவும்.
+மறுகட்டமைக்க வெளியீட்டுப் பதிப்பைக் கைமுறையாக அனுப்பவும். இயல்புநிலை `submit=false` உருவாக்குகிறது மற்றும் புகை-சோதனைகள்; `submit=true` ஐயும் சமர்ப்பிக்கிறது. இரண்டு தூண்டுதல்களுக்கும் வெளியீட்டு குறிச்சொல் மற்றும் `kumarsumit68439-code/nexusai:latest` க்கு பொருந்தக்கூடிய டைஜெஸ்ட்கள் தேவை. நற்சான்றிதழ்கள் மற்றும் பட்டியல் சரிபார்ப்புக்கான [படக் கருவியைப்](../../deploy/digitalocean/README.md) பார்க்கவும்.
 
 ## ஹாட்ஃபிக்ஸ் விரைவுப் பாதை (`hotfix` லேபிள்)
 
@@ -385,19 +385,19 @@ npm run release:dry-run-lts-cut -- --from <3.9.0-tip> # pin the source commit
 
 ```bash
 # 1. Dry-run on the current tip with rehearsal parameters
-npm run release:dry-run-lts-cut -- --target-version 3.8.58 --previous-tag v3.8.57 \
+npm run release:dry-run-lts-cut -- --target-version 3.8.58 --previous-tag v1.0.0 \
   --advisory freeze,base-green
 
 # 2. Execute against a FORK remote (origin, or any remote whose URL is the canonical
 #    repository, is refused; every step asks for confirmation on the terminal)
 git remote add rehearsal https://github.com/<you>/NexusAI.git
 node scripts/release/dry-run-lts-cut.mjs --execute --remote rehearsal \
-  --target-version 3.8.58 --previous-tag v3.8.57 --advisory freeze,base-green
+  --target-version 3.8.58 --previous-tag v1.0.0 --advisory freeze,base-green
 
 # 3. Exercise the dormant workflows in the fork (workflow_dispatch where the dry-run
 #    reports a canonical-repository pin), then roll back
 node scripts/release/dry-run-lts-cut.mjs --execute --rollback --remote rehearsal \
-  --target-version 3.8.58 --previous-tag v3.8.57 --advisory freeze,base-green
+  --target-version 3.8.58 --previous-tag v1.0.0 --advisory freeze,base-green
 ```
 
 டெவலப் பம்ப் கமிட் ஆனது ஜிட் பிளம்பிங் மூலம் கட்டமைக்கப்பட்டுள்ளது (எந்த வேலை செய்யும் மரமும் தொடப்படாது) மற்றும் சுழற்சி-திறந்த கமிட் போன்ற அதே ஐந்து கோப்புகளை பம்ப் செய்கிறது: `package.json`, `open-sse/package.json`, `electron/package.json`, `package-lock.json` மற்றும் `docs/openapi.yaml`. `[4.0.0]` CHANGELOG பிரிவு மற்றும் அதன் i18n கண்ணாடிகள் அதன் முதல் PR க்கு முன் `develop` இல் திறக்கப்படும். ஸ்கிரிப்ட் ஒருபோதும் npm dist-tags மாற்றாது — ஒரு கீறல் தொகுப்பில் உள்ளவற்றை ஒத்திகை பார்க்கவும்.
@@ -410,7 +410,7 @@ node scripts/release/dry-run-lts-cut.mjs --execute --rollback --remote rehearsal
 gh workflow run preview-artifact.yml -f pr_number=<N>   # or add the `preview-artifact` label
 gh run download <run-id> --name preview-artifact-pr<N>-<sha7> --dir preview
 cd preview && sha256sum -c SHA256SUMS
-gh attestation verify nexusai-*.tgz --repo cheaper-inference/NexusAI
+gh attestation verify nexusai-*.tgz --repo kumarsumit68439-code/nexus-ai
 npm install -g ./nexusai-*.tgz                          # preview install
 ```
 

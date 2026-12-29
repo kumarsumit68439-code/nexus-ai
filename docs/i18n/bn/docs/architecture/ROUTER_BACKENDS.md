@@ -4,7 +4,7 @@
 
 ---
 
-> **অবস্থা:** গৃহীত ·** প্রসঙ্গ:** [#5670](https://github.com/cheaper-inference/NexusAI/issues/5670), [#5603](https://github.com/cheaper-inference/NexusAI/issues/5603) ·** চুক্তি:** `domain/routing/routerBackends.ts` (টাইপ করা রেজিস্ট্রি — কোড [#5868](https://github.com/cheaper-inference/NexusAI/pull/5868) সাথে ল্যান্ড করে)
+> **অবস্থা:** গৃহীত ·** প্রসঙ্গ:** [#5670](https://github.com/kumarsumit68439-code/nexus-ai/issues/5670), [#5603](https://github.com/kumarsumit68439-code/nexus-ai/issues/5603) ·** চুক্তি:** `domain/routing/routerBackends.ts` (টাইপ করা রেজিস্ট্রি — কোড [#5868](https://github.com/kumarsumit68439-code/nexus-ai/pull/5868) সাথে ল্যান্ড করে)
 
 এই ADR পিন করে কিভাবে `ts` (নেটিভ), `bifrost`, `cliproxy`, `9router` এবং VibeProxy-সামঞ্জস্যপূর্ণ ইঞ্জিন একে অপরের সাথে সম্পর্কিত, তাই অবদানকারীরা স্থাপত্যগতভাবে স্বতন্ত্র দুটি জিনিসকে একত্রিত করা বন্ধ করে। এটি সেই মডেলের জন্য সত্যের একক উত্স হিসাবে রাউটার-ব্যাকেন্ড-রেজিস্ট্রি কাজের দ্বারা প্রবর্তিত টাইপ করা রেজিস্ট্রি নথিভুক্ত করে।
 
@@ -32,7 +32,7 @@
 
 ## সত্যের একক উৎস রেজিস্ট্রি —
 
-`domain/routing/routerBackends.ts` চুক্তি (কোড [#5868](https://github.com/cheaper-inference/NexusAI/pull/5868) সাথে ল্যান্ড করে) প্রতিটি ইঞ্জিনকে একবার ঘোষণা করে, এর জীবনচক্র, ক্ষমতা, পরিষেবা পরিচয়, ডিফল্ট পোর্ট, হেলথ কনফিগারেশন এবং টেলিমেট্রি সমর্থন সহ। ভোক্তারা প্রতিটি সাইডকারকে বিশেষ-কেসিংয়ের পরিবর্তে `getRouterBackend(id)`, `listRouterBackends()` এবং `listRouterBackendsByCapability(cap)` এর মাধ্যমে ইঞ্জিনগুলি দেখেন।
+`domain/routing/routerBackends.ts` চুক্তি (কোড [#5868](https://github.com/kumarsumit68439-code/nexus-ai/pull/5868) সাথে ল্যান্ড করে) প্রতিটি ইঞ্জিনকে একবার ঘোষণা করে, এর জীবনচক্র, ক্ষমতা, পরিষেবা পরিচয়, ডিফল্ট পোর্ট, হেলথ কনফিগারেশন এবং টেলিমেট্রি সমর্থন সহ। ভোক্তারা প্রতিটি সাইডকারকে বিশেষ-কেসিংয়ের পরিবর্তে `getRouterBackend(id)`, `listRouterBackends()` এবং `listRouterBackendsByCapability(cap)` এর মাধ্যমে ইঞ্জিনগুলি দেখেন।
 
 | ব্যাকএন্ড   | জীবনচক্র     | পরিষেবা (অক্ষ A) | রিলে ব্যাকএন্ড (অক্ষ B)    | স্বাস্থ্য     | ডিফল্ট পোর্ট |
 | ----------- | ------------ | ---------------- | -------------------------- | ------------- | ------------ |
@@ -42,7 +42,7 @@
 | `9router`   | `supervised` | `9router`        | — (প্রদানকারী)             | `/api/health` | 20130        |
 | `vibeproxy` | `external`   | —                | — (প্রদানকারী অ্যাডাপ্টার) | `/v1/models`  | —            |
 
-¹ একটি `supervised` এমবেডেড পরিষেবাতে বিফ্রস্টের প্রচার ( `/api/services/bifrost/` থেকেinstallable/startable ) [#5817](https://github.com/cheaper-inference/NexusAI/pull/5817) এ ট্র্যাক করা হয়েছে; এটি একত্রিত না হওয়া পর্যন্ত, বিফ্রস্ট `external` -only (শুধুমাত্র `BIFROST_BASE_URL` মাধ্যমে পৌঁছানো যায়)।
+¹ একটি `supervised` এমবেডেড পরিষেবাতে বিফ্রস্টের প্রচার ( `/api/services/bifrost/` থেকেinstallable/startable ) [#5817](https://github.com/kumarsumit68439-code/nexus-ai/pull/5817) এ ট্র্যাক করা হয়েছে; এটি একত্রিত না হওয়া পর্যন্ত, বিফ্রস্ট `external` -only (শুধুমাত্র `BIFROST_BASE_URL` মাধ্যমে পৌঁছানো যায়)।
 
 `capabilities` (`chat`, `responses`, `streaming`, `tools`, `vision`, `oauth-backed`, `dashboard-embed`, `model-sync`, `native-hot-path`) প্রতি-আইডি শাখার হার্ড-কোডিং না করে একটি ইঞ্জিন আসলে কী করতে পারে তা দ্বারা কলকারীদের ফিল্টার করতে দেয়৷
 
@@ -100,7 +100,7 @@
   - `ts` / পোস্ট-ফলব্যাক: নেটিভ `open-sse` translator/executor পাইপলাইন।
 - **কুলডাউন:** per-`baseUrl` ব্যর্থতা `bifrostCooldown.ts` এ কুলডাউন।
 
-নির্বাচন হল** আজ রিলে স্তরে সব-বা-কিছুই নয়** — `release/v3.8.43` এ কোনো প্রতি-প্রদানকারী বা প্রতি-অনুরোধের ইঞ্জিন সোয়াপ নেই। প্রতি-অনুরোধের গেটটি সাইডকার-মেনিফেস্ট কাজের ( [#5869](https://github.com/cheaper-inference/NexusAI/pull/5869) ম্যানিফেস্ট + [#5870](https://github.com/cheaper-inference/NexusAI/pull/5870) `shouldTryBifrostForRequest`) দ্বারা যুক্ত করা হচ্ছে, যা Bifrost-এর মাধ্যমে `auto` রুট শুধুমাত্র ম্যানিফেস্ট-যোগ্য প্রদানকারীকে করতে দেয়।
+নির্বাচন হল** আজ রিলে স্তরে সব-বা-কিছুই নয়** — `release/v3.8.43` এ কোনো প্রতি-প্রদানকারী বা প্রতি-অনুরোধের ইঞ্জিন সোয়াপ নেই। প্রতি-অনুরোধের গেটটি সাইডকার-মেনিফেস্ট কাজের ( [#5869](https://github.com/kumarsumit68439-code/nexus-ai/pull/5869) ম্যানিফেস্ট + [#5870](https://github.com/kumarsumit68439-code/nexus-ai/pull/5870) `shouldTryBifrostForRequest`) দ্বারা যুক্ত করা হচ্ছে, যা Bifrost-এর মাধ্যমে `auto` রুট শুধুমাত্র ম্যানিফেস্ট-যোগ্য প্রদানকারীকে করতে দেয়।
 
 ## ড্যাশবোর্ড ইন্টিগ্রেশন
 

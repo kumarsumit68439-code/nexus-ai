@@ -225,7 +225,7 @@ Dosya, sıfır yürütülebilir içeriğe sahip atıl bir belgedir. Karantinadan
      [System.IO.File]::ReadAllBytes("$PWD\NexusAI.Setup.<version>.exe"))
    [Convert]::ToBase64String($b)
    ```
-   Çıktı `latest.yml` → `sha512` ile eşleşmelidir. Aksi takdirde dosyayı silin ve yalnızca [GitHub sürümleri sayfasından](https://github.com/cheaper-inference/NexusAI/releases) yeniden indirin.
+   Çıktı `latest.yml` → `sha512` ile eşleşmelidir. Aksi takdirde dosyayı silin ve yalnızca [GitHub sürümleri sayfasından](https://github.com/kumarsumit68439-code/nexus-ai/releases) yeniden indirin.
 2. **+ hariç tutmayı geri yükle** — geri alınan öğeleri karantinadan geri yükleyin ve `%LOCALAPPDATA%\Programs\NexusAI` için bir hariç tutma ekleyin (Kaspersky → Ayarları → Tehditler ve Dışlamalar), ardından yeniden yükleyin.
 3. **Yanlış pozitifi bildirin** — <https://opentip.kaspersky.com/>. Kullanıcı tarafından gönderilen FP raporları, izin verilenler listesine eklemeyi gerçekten hızlandırır.
 
@@ -409,7 +409,7 @@ içe aktarma akışından herhangi biriyle yeniden ekleyin.
 2. **Kalıcı düzeltme:** `docker run` komutunuzda `-p 127.0.0.1:20128:20128` kullanarak açıkça IPv4'e bağlayın:
    ```bash
    docker run -d --name nexusai --restart unless-stopped --stop-timeout 40 \
-     -p 127.0.0.1:20128:20128 -v nexusai-data:/app/data cheaperinference/nexusai:latest
+     -p 127.0.0.1:20128:20128 -v nexusai-data:/app/data kumarsumit68439-code/nexusai:latest
    ```
    Bu, IPv4 bağlamasını zorunlu kılar ve ayrıca proxy'nin ana makinenin tüm ağ arayüzlerinde açığa çıkmasını önler.
 
@@ -814,7 +814,7 @@ Daha fazla semptom:
 
 ## Hala Sıkışmış Mısınız?
 
-- **GitHub Sorunları** : [github.com/cheaper-inference/NexusAI/issues](https://github.com/cheaper-inference/NexusAI/issues)
+- **GitHub Sorunları** : [github.com/kumarsumit68439-code/nexus-ai/issues](https://github.com/kumarsumit68439-code/nexus-ai/issues)
 - **Mimarlık** : Dahili ayrıntılar için [`docs/architecture/ARCHITECTURE.md`](../architecture/ARCHITECTURE.md) bakın
 - **API Referansı** : Tüm uç noktalar için [`docs/reference/API_REFERENCE.md`](../reference/API_REFERENCE.md) bakın
 - **Sağlık Kontrol Paneli** : Kontrol etmek** Kontrol Paneli → Sağlık** gerçek zamanlı sistem durumu için

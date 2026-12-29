@@ -8,13 +8,13 @@
 
 |                        |                                                                                                                                |
 | ---------------------- | ------------------------------------------------------------------------------------------------------------------------------ |
-| **Տեղադրեք (VS Code)** | [Շուկա → `diegosouzapw.omnicopilot`](https://marketplace.visualstudio.com/items?itemName=diegosouzapw.omnicopilot)             |
-| **Տեղադրեք (Բաց VSX)** | [Բաց VSX](https://open-vsx.org/extension/diegosouzapw/omnicopilot) — անհրաժեշտ է համատեղելի լեզվի մոդելի մատակարար և chat APIs |
+| **Տեղադրեք (VS Code)** | [Շուկա → `kumarsumit68439-code.omnicopilot`](https://marketplace.visualstudio.com/items?itemName=kumarsumit68439-code.omnicopilot)             |
+| **Տեղադրեք (Բաց VSX)** | [Բաց VSX](https://open-vsx.org/extension/kumarsumit68439-code/omnicopilot) — անհրաժեշտ է համատեղելի լեզվի մոդելի մատակարար և chat APIs |
 | **Աղբյուր / խնդիրներ** | [github.com/cheaper-inference/OmniCopilot](https://github.com/cheaper-inference/OmniCopilot) (MIT)                             |
 | **Պահանջում է**        | VS Code 1.104 + (1.122 + օգտագործել այն առանց GitHub մուտքի կամ Copilot պլանի)                                                 |
 | **Ընթացիկ թողարկում**  | OmniCopilot v1.5.5 երկու խանութներում (թողարկված 2026-12-13)                                                                   |
 
-Պահպանման պատկերը միացված է** 2026-12-02 (13:25 UTC)** , ընթացիկ թողարկում:** 54,469 Marketplace-ի տեղադրում** և** 23,856 Բաց VSX ներլցումներ** . Սրանք խանութի տարբեր չափումներ են, այլ ոչ թե օգտագործողների համակցված քանակ: Աղբյուրներ՝ [Marketplace](https://marketplace.visualstudio.com/items?itemName=diegosouzapw.omnicopilot) և [Open VSX API](https://open-vsx.org/api/diegosouzapw/omnicopilot/latest) :
+Պահպանման պատկերը միացված է** 2026-12-02 (13:25 UTC)** , ընթացիկ թողարկում:** 54,469 Marketplace-ի տեղադրում** և** 23,856 Բաց VSX ներլցումներ** . Սրանք խանութի տարբեր չափումներ են, այլ ոչ թե օգտագործողների համակցված քանակ: Աղբյուրներ՝ [Marketplace](https://marketplace.visualstudio.com/items?itemName=kumarsumit68439-code.omnicopilot) և [Open VSX API](https://open-vsx.org/api/kumarsumit68439-code/omnicopilot/latest) :
 
 Բաց VSX հասանելիությունը ինքնին չի հաստատում համատեղելիությունը այդ ռեեստրն օգտագործող յուրաքանչյուր խմբագրի հետ: Ստուգեք խմբագրի զրույցը և API լեզվի մոդելի աջակցությունը:
 
@@ -90,7 +90,7 @@ npm start
 | `npm install -g nexusai` | Հրապարակված փաթեթի փոխարեն ուղարկվում է սկզբնաղբյուրից նախապես կառուցված — կառուցված փաթեթ                                              |
 | Docker պատկեր              | `docker build --build-arg DASHBOARD_ALLOW_EMBED=vscode -t nexusai:embed .` — Docker Hub-ում նախապես կառուցված պատկերը ներկառուցված չէ |
 
-Առանց ներկառուցված կառուցման, էջը հրաժարվում է շրջանակից, ընդլայնումը հայտնաբերում է, որ պատասխանի վերնագրերից և հետ է ընկնում դեպի արտաքին զննարկիչ — ոչինչ չի կոտրվում, և դա ասում է մեկ անգամ: Տես [`ENVIRONMENT.md`](../reference/ENVIRONMENT.md) և թողարկիր [#10273](https://github.com/cheaper-inference/NexusAI/issues/10273) :
+Առանց ներկառուցված կառուցման, էջը հրաժարվում է շրջանակից, ընդլայնումը հայտնաբերում է, որ պատասխանի վերնագրերից և հետ է ընկնում դեպի արտաքին զննարկիչ — ոչինչ չի կոտրվում, և դա ասում է մեկ անգամ: Տես [`ENVIRONMENT.md`](../reference/ENVIRONMENT.md) և թողարկիր [#10273](https://github.com/kumarsumit68439-code/nexus-ai/issues/10273) :
 
 ---
 

@@ -861,8 +861,8 @@ interface GuardrailContext {
 
 هر پنج کانال، از جمله دو هدر، با هم ادغام میشوند: ارسال همزمان
 `x-nexusai-disabled-guardrails` و `x-disabled-guardrails` اجتماع فهرستهای آنها را نادیده میگیرد، و یک هدر مدرن خالی دیگر هدر قدیمی را پنهان نمیکند
-([#16412](https://github.com/cheaper-inference/NexusAI/issues/16412)، اصلاحشده در
-[#16805](https://github.com/cheaper-inference/NexusAI/pull/16805)).
+([#16412](https://github.com/kumarsumit68439-code/nexus-ai/issues/16412)، اصلاحشده در
+[#16805](https://github.com/kumarsumit68439-code/nexus-ai/pull/16805)).
 
 مقادیر میتوانند آرایهای از رشتهها یا یک رشتهی جداشده با کاما باشند؛ نامها با حذف فاصلههای ابتدا و انتها و نرمالسازی به حروف کوچک و قالب kebab-case (`pii_masker` → `pii-masker`) پردازش میشوند و موارد خالی حذف میشوند. نتیجه از طریق `context.disabledGuardrails` به رجیستری منتقل میشود؛ رجیستری نیز گاردریلهای مطابق را نادیده میگیرد (`skipped: true` در `results`).
 
@@ -871,10 +871,10 @@ interface GuardrailContext {
 فهرست غیرفعالسازی فقط بر **رجیستری** تأثیر میگذارد. حالت `block` مربوط به تزریق پرامپت یک مرز اجباری است: میانافزار محافظ تزریق
 (`src/middleware/promptInjectionGuard.ts`) تابع `evaluatePromptInjection()` را بدون هیچ فهرست غیرفعالسازی تحت کنترل فراخواننده صدا میزند (فراخوانی بیاثر
 `resolveDisabledGuardrails({ body })` که قبلاً انجام میداد، در
-[#16934](https://github.com/cheaper-inference/NexusAI/pull/16934) حذف شده است)؛ بنابراین در حالت `block`، درخواستی که `prompt-injection` را غیرفعال کند همچنان رد میشود. این رفتار عمدی است. کانالهای غیرفعالسازی تحت کنترل فراخواننده هستند (بدنهی درخواست،
+[#16934](https://github.com/kumarsumit68439-code/nexus-ai/pull/16934) حذف شده است)؛ بنابراین در حالت `block`، درخواستی که `prompt-injection` را غیرفعال کند همچنان رد میشود. این رفتار عمدی است. کانالهای غیرفعالسازی تحت کنترل فراخواننده هستند (بدنهی درخواست،
 metadata و هدرها)، و فراخواننده نباید بتواند یک کنترل امنیتی را که اپراتور فعال کرده است خاموش کند
-([#16413](https://github.com/cheaper-inference/NexusAI/issues/16413)). اجتماع هدرها از [#16412](https://github.com/cheaper-inference/NexusAI/issues/16412)
-فقط مشخص میکند کدام گاردریلهای رجیستری نادیده گرفته شوند؛ این قابلیت به کلاینت اجازه نمیدهد میانافزار را دور بزند. سیاستهای اجباری گاردریل برای هر کلید و هر گروه در RFC نسخهی v4، یعنی [#16417](https://github.com/cheaper-inference/NexusAI/issues/16417)، پیگیری میشوند. به [پوشش و محدودیتها](#coverage-and-limits) مراجعه کنید.
+([#16413](https://github.com/kumarsumit68439-code/nexus-ai/issues/16413)). اجتماع هدرها از [#16412](https://github.com/kumarsumit68439-code/nexus-ai/issues/16412)
+فقط مشخص میکند کدام گاردریلهای رجیستری نادیده گرفته شوند؛ این قابلیت به کلاینت اجازه نمیدهد میانافزار را دور بزند. سیاستهای اجباری گاردریل برای هر کلید و هر گروه در RFC نسخهی v4، یعنی [#16417](https://github.com/kumarsumit68439-code/nexus-ai/issues/16417)، پیگیری میشوند. به [پوشش و محدودیتها](#coverage-and-limits) مراجعه کنید.
 
 ## ترتیب اجرا
 
@@ -930,7 +930,7 @@ fail-open طراحی شده است.
   `pii-masker` یا `credential-masker` پسافراخوانی، و نه مسدودسازی پسافراخوانی. فقط
   تبدیل PII جریانی اعمال میشود (زمانی که `PII_RESPONSE_SANITIZATION` فعال باشد). اعتبارنامهای که در پاسخ جریانی بازتاب داده شود، حذف نمیشود.
 - **کانالهای غیرفعالسازی در برابر میانافزار (طبق طراحی):** میانافزار تزریق پرامپت را با فراخوانی مستقل خود به `evaluatePromptInjection()` ارزیابی میکند و هیچ فهرست غیرفعالسازیِ تحتکنترل فراخوانندهای را ارسال نمیکند. حالت `block` یک مرز اجباری است که غیرفعالسازیهای تحتکنترل فراخواننده نمیتوانند آن را دور بزنند؛ این موضوع در مسیرهای خانوادهٔ چت نیز صدق میکند
-  ([#16413](https://github.com/cheaper-inference/NexusAI/issues/16413)). غیرفعالکردن
+  ([#16413](https://github.com/kumarsumit68439-code/nexus-ai/issues/16413)). غیرفعالکردن
   `prompt-injection` فقط گاردریل رجیستری را رد میکند.
 
 ### چه چیزی پاسخ را پیش از پسافراخوانی میبیند
@@ -938,7 +938,7 @@ fail-open طراحی شده است.
 در مسیر غیرجریانی، ترتیب به این صورت است: استخراج حافظه → اجرای ابزار داخلی → گاردریلهای پسافراخوانی → خروج در اثر مسدودسازی پسافراخوانی → ذخیره در semantic-cache.
 
 - **استخراج حافظه** و **اجرای ابزار** پاسخ را پیش از آن میبینند که گاردریلهای پسافراخوانی بتوانند آن را بازنویسی یا مسدود کنند. از زمان
-  [#16401](https://github.com/cheaper-inference/NexusAI/pull/16401)، استخراج
+  [#16401](https://github.com/kumarsumit68439-code/nexus-ai/pull/16401)، استخراج
   حافظه زمانی که `PII_RESPONSE_SANITIZATION` فعال باشد، متن استخراجشده را از
   `sanitizePII` عبور میدهد (هم در حالت جریانی و هم غیرجریانی)، اما پاسخی که بعداً
   در پسافراخوانی مسدود میشود، همچنان پیشتر در اختیار حافظه و ابزارها قرار گرفته است.
@@ -1052,7 +1052,7 @@ Audio Bridge نیز نقاط اتصال معادل را برای تنظیمات�
 مجموعه OWASP-LLM را در `INJECTION_GUARD_MODE=block` مسدود کند؛ garak نیز probeها را اجرا میکند (در صورت نبود secret رد میشود).
 `moderations` برای سازگاری گنجانده شده است. حالت block یک مرز الزامی است: `evaluatePromptInjection()`
 فهرست غیرفعالسازی هر درخواست را که middleware به آن ارسال میکند نادیده میگیرد؛ بنابراین
-`disabledGuardrails` یک مسیر را از آن مستثنا نمیکند ([#16413](https://github.com/cheaper-inference/NexusAI/issues/16413)).
+`disabledGuardrails` یک مسیر را از آن مستثنا نمیکند ([#16413](https://github.com/kumarsumit68439-code/nexus-ai/issues/16413)).
 
 workflow شبانه (`.github/workflows/nightly-llm-security.yml`، با cron و dispatch دستی)
 شامل دو job است:

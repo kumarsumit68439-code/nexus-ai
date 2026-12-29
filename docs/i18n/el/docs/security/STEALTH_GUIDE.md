@@ -196,7 +196,7 @@ Please submit an appeal to continue using this product.
 
 - `open-sse/executors/antigravity.ts` — διαβάζει `process.env.ANTIGRAVITY_CREDITS`
 - υδραυλικά διαπιστευτήρια `src/lib/oauth/providers/antigravity.ts` —
-- Αρχική αναφορά περιστατικού: Συζήτηση [#1183](https://github.com/cheaper-inference/NexusAI/discussions/1183)
+- Αρχική αναφορά περιστατικού: Συζήτηση [#1183](https://github.com/kumarsumit68439-code/nexus-ai/discussions/1183)
 
 ### Προαιρετικό Go TLS sidecar για το προφίλ `cli`
 

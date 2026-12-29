@@ -19,7 +19,7 @@ test("shows the banner exactly at the inclusive upper bound (v3.8.60)", () => {
   assert.equal(kimiSponsorBanner.shouldShowKimiSponsorBanner("3.8.60"), true);
 });
 
-test("shows the banner for any patch release inside the window (v3.8.55)", () => {
+test("shows the banner for any patch release inside the window (v1.0.0)", () => {
   assert.equal(kimiSponsorBanner.shouldShowKimiSponsorBanner("3.8.55"), true);
 });
 

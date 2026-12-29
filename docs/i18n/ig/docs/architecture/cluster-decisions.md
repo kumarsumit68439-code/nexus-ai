@@ -4,7 +4,7 @@
 
 ---
 
-**Ọnọdụ:** atụmatụ (na-echere @diegosouzapw nyochaa)** Ụbọchị:** 2026-06-20** Refs:** [#3932](https://github.com/cheaper-inference/NexusAI/issues/3932), PR #4381
+**Ọnọdụ:** atụmatụ (na-echere @kumarsumit68439-code nyochaa)** Ụbọchị:** 2026-06-20** Refs:** [#3932](https://github.com/kumarsumit68439-code/nexus-ai/issues/3932), PR #4381
 
 ## TL;DR
 

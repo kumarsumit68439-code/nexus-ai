@@ -22,7 +22,7 @@ Taisyklių rinkinys „Reikalauti žalių vartų aktyviam išleidimui“ reikala
 2. Atidarykite vieną traukinio atšakos traukimo užklausą. Patvirtinkite tą PR naudodami visą CI dabartiniame pagrindiniame antgalyje. Prieš nusileisdami dar kartą patikrinkite pagrindo antgalį ir patvirtintas elementų galvutes. Atnaujinkite traukinį ir jo CI kai pasikeičia patvirtintas kandidatas.
 3. Nustatyti traukinį PR su sujungimo įsipareigojimu pagal taikomą eilės režimą. Tiesioginiame režime eilės `merge-ff` nusileidimo metodas išsaugo sujungimo įsipareigojimus. Pradinės narių galvutės tampa pasiekiamos iš išleidimo šakos. GitHub pažymi narį PRs kaip sujungtą, o įsipareigojimai išlaiko savo autorius.
 
-Viešas pavyzdys yra [PR #21071](https://github.com/cheaper-inference/NexusAI/pull/21071). Jis sujungė 18 narių PRs ir susijungė 2026-11-24.
+Viešas pavyzdys yra [PR #21071](https://github.com/kumarsumit68439-code/nexus-ai/pull/21071). Jis sujungė 18 narių PRs ir susijungė 2026-11-24.
 
 Sinchronizavimas iš `main` į kitą leidimo šaką taip pat vyksta per sujungimo įsipareigojimą. Norint vėliau sinchronizuoti, būtina išsaugoti `main` kilmę. Žr. [Darbo medžio izoliacija](WORKTREE_ISOLATION.md#sync-back-landings-are-merge-commits-never-squash).
 

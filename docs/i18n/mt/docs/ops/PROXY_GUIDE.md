@@ -277,7 +277,7 @@ Dan jiġri darba fl-ewwel bidu wara l-aġġornament. Uża `migrateLegacyProxyCon
 
 ## 1Prokura Prokura Ħieles Suq
 
-> 🆕** Kontribut minn [@oyi77](https://github.com/oyi77)** — PR [#1847](https://github.com/cheaper-inference/NexusAI/pull/1847) (Ħruġ [#1788](https://github.com/cheaper-inference/NexusAI/issues/1788) )
+> 🆕** Kontribut minn [@oyi77](https://github.com/oyi77)** — PR [#1847](https://github.com/kumarsumit68439-code/nexus-ai/pull/1847) (Ħruġ [#1788](https://github.com/kumarsumit68439-code/nexus-ai/issues/1788) )
 
 NexusAI tintegra mal-** [1prokura](https://1proxy-api.aitradepulse.com)** pjattaforma komunitarja biex tipprovdi aċċess għal** mijiet ta’ prokuraturi b’xejn u validati** minn madwar id-dinja. Dan huwa perfett għall-utenti li m'għandhomx l-infrastruttura tal-prokura tagħhom stess.
 

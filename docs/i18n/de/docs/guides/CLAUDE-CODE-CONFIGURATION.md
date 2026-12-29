@@ -71,7 +71,7 @@ Das Arbeitsverzeichnis unterscheidet sich zwischen den Computern, sodass dasselb
 | Kopfzeile                  | Wert                                                                        |
 | -------------------------- | --------------------------------------------------------------------------- |
 | `x-nexusai-project`      | Projektname, z. B. `nexusai`                                              |
-| `x-nexusai-project-repo` | Normalisierte Fernbedienung, z. B. `github.com/cheaper-inference/NexusAI` |
+| `x-nexusai-project-repo` | Normalisierte Fernbedienung, z. B. `github.com/kumarsumit68439-code/nexus-ai` |
 
 Beide werden nur zur Quellenangabe gelesen; Sie werden niemals an den Upstream-Provider weitergeleitet.
 

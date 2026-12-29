@@ -71,7 +71,7 @@ Codex (`<environment_context><cwd>`), OpenCode (`x-opencode-session`) എന്�
 | തലക്കെട്ട്                 | മൂല്യം                                                            |
 | -------------------------- | ----------------------------------------------------------------- |
 | `x-nexusai-project`      | പദ്ധതിയുടെ പേര്, ഉദാ `nexusai`                                  |
-| `x-nexusai-project-repo` | നോർമലൈസ്ഡ് റിമോട്ട്, ഉദാ `github.com/cheaper-inference/NexusAI` |
+| `x-nexusai-project-repo` | നോർമലൈസ്ഡ് റിമോട്ട്, ഉദാ `github.com/kumarsumit68439-code/nexus-ai` |
 
 രണ്ടും കടപ്പാടിന് വേണ്ടി മാത്രം വായിച്ചതാണ്; അവ ഒരിക്കലും അപ്സ്ട്രീം ദാതാവിന് കൈമാറില്ല.
 

@@ -5,7 +5,7 @@
 ---
 
 - **Trạng thái:** — được đề xuất yêu cầu sự chấp thuận của người bảo trì trước khi bắt đầu công việc thời gian chạy
-- **Vấn đề theo dõi:** [#8075](https://github.com/cheaper-inference/NexusAI/issues/8075)
+- **Vấn đề theo dõi:** [#8075](https://github.com/kumarsumit68439-code/nexus-ai/issues/8075)
 - **phạm vi:** Chỉ kiến trúc bền vững; quyết định này không thêm hoặc chọn cơ sở dữ liệu bên ngoài
 
 ## Bối cảnh

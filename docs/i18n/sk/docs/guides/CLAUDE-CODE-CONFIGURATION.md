@@ -71,7 +71,7 @@ Pracovný adresár sa medzi strojmi líši, takže rovnaké úložisko sa môže
 | Hlavička                   | Hodnota                                                                          |
 | -------------------------- | -------------------------------------------------------------------------------- |
 | `x-nexusai-project`      | Názov projektu, napr. `nexusai`                                                |
-| `x-nexusai-project-repo` | Normalizované diaľkové ovládanie, napr. `github.com/cheaper-inference/NexusAI` |
+| `x-nexusai-project-repo` | Normalizované diaľkové ovládanie, napr. `github.com/kumarsumit68439-code/nexus-ai` |
 
 Obidve sa čítajú iba kvôli priradeniu; nikdy sa nepreposielajú poskytovateľovi upstream.
 

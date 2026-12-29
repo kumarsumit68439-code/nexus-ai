@@ -215,7 +215,7 @@ livenessProbe:
 
 **Gör inte det** punkt kubelet** livlighet** på `/api/monitoring/health`. Den vägen fungerar riktigt DB/monitoring och kommer att vara falsk-positiv under belastning.
 
-Relaterat: [#10052](https://github.com/cheaper-inference/NexusAI/issues/10052) (sonder när händelseslingan är upptagen), [#9685](https://github.com/cheaper-inference/NexusAI/issues/9685) / [#10055](https://github.com/cheaper-inference/NexusAI/pull/10055) (katalogprissättning), [#10117](https://github.com/cheaper-inference/NexusAI/issues/10117) (kompressionstoken-count hog).
+Relaterat: [#10052](https://github.com/kumarsumit68439-code/nexus-ai/issues/10052) (sonder när händelseslingan är upptagen), [#9685](https://github.com/kumarsumit68439-code/nexus-ai/issues/9685) / [#10055](https://github.com/kumarsumit68439-code/nexus-ai/pull/10055) (katalogprissättning), [#10117](https://github.com/kumarsumit68439-code/nexus-ai/issues/10117) (kompressionstoken-count hog).
 
 ### systemd watchdog (fryst händelseloop)
 

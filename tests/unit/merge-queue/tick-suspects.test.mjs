@@ -427,7 +427,7 @@ test("a candidate of one PR never gets suspects: nothing is read and no misleadi
 
 const NOW = "2026-11-13T12:00:00.000Z";
 const withEvent = (event) => ({
-  ...initialState("release/v3.8.55", NOW),
+  ...initialState("release/v1.0.0", NOW),
   history: [{ at: NOW, type: "checks-red", batchId: "b1", ...event }],
 });
 const SUSPECT = { job: JOB, rule: "R1", prs: [2], evidence: "cited: AGENTS.md" };

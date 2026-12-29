@@ -45,8 +45,8 @@ edustajana verkko- tai lähitapahtumassa.
 ## Täytäntöönpano
 
 Loukkaavasta, häiritsevästä tai muuten sopimattomasta käytöksestä voidaan ilmoittaa täytäntöönpanosta vastaaville yhteisön johtajille avaamalla yksityinen turvallisuusneuvonta osoitteessa
-<https://github.com/cheaper-inference/NexusAI/security/advisories/new>
-tai lähettämällä sähköpostia ylläpitäjälle osoitteeseen diegosouza.pw@outlook.com. Katso tietoturvaan liittyvät tapahtumat kohdasta [`SECURITY.md`](SECURITY.md). Kaikki valitukset käsitellään ja tutkitaan nopeasti ja oikeudenmukaisesti.
+<https://github.com/kumarsumit68439-code/nexus-ai/security/advisories/new>
+tai lähettämällä sähköpostia ylläpitäjälle osoitteeseen sumitjilowa34@gmail.com. Katso tietoturvaan liittyvät tapahtumat kohdasta [`SECURITY.md`](SECURITY.md). Kaikki valitukset käsitellään ja tutkitaan nopeasti ja oikeudenmukaisesti.
 
 Kaikki yhteisön johtajat ovat velvollisia kunnioittamaan tapahtumien raportoijan yksityisyyttä ja turvallisuutta.
 

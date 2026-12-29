@@ -17,7 +17,7 @@ const { NOAUTH_PROVIDERS } = await import("@/shared/constants/providers");
 const { getModelsByProviderId } = await import("@nexusai/open-sse/config/providerModels");
 const { POST } = await import("@/app/api/v1/chat/completions/route");
 
-const provider = "cheaperinference";
+const provider = "kumarsumit68439-code";
 const candidate = "deepseek-v4-flash";
 
 test.before(async () => {
@@ -65,7 +65,7 @@ function mockUpstream(t: TestContext) {
     globalThis,
     "fetch",
     async (input: RequestInfo | URL, init?: RequestInit) => {
-      assert.equal(String(input), "https://api.cheaperinference.com/v1/chat/completions");
+      assert.equal(String(input), "https://api.kumarsumit68439-code.com/v1/chat/completions");
       assert.equal(JSON.parse(String(init?.body)).model, candidate);
       return Response.json({
         id: "chatcmpl-kea-9622",

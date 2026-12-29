@@ -118,7 +118,7 @@ mingħajr kundizzjonijiet mis-sistema 1 u mis-sistema 2 ladarba l-opt-in jiġi a
 
 ## 4. Proċess wieħed twil `/v1/responses` (healthy-headroom)
 
-[#10437](https://github.com/cheaper-inference/NexusAI/pull/10437) miżjud `tryAcquireHealthyHeadroom` sabiex it-tieni talba strutturalment tqila hija ammessa meta l-borġ ikun taħt `NEXUSAI_CHAT_ADMISSION_HEAP_SHED_RATIO`. Il-mogħdija BYTE użata minn `admitChatRequest` (korpi ≥ `NEXUSAI_CHAT_LARGE_BODY_BYTES`, default 256 KiB, inkluż `POST /v1/responses`) juża l-** l-istess** ħarba.
+[#10437](https://github.com/kumarsumit68439-code/nexus-ai/pull/10437) miżjud `tryAcquireHealthyHeadroom` sabiex it-tieni talba strutturalment tqila hija ammessa meta l-borġ ikun taħt `NEXUSAI_CHAT_ADMISSION_HEAP_SHED_RATIO`. Il-mogħdija BYTE użata minn `admitChatRequest` (korpi ≥ `NEXUSAI_CHAT_LARGE_BODY_BYTES`, default 256 KiB, inkluż `POST /v1/responses`) juża l-** l-istess** ħarba.
 
 Dan huwa l-appoġġ** proċess wieħed** riċetta għal aktar minn żewġ SSE twil konkorrenti `/v1/responses`: jgħollu + primarju healthy-headroom biss safejn jippermettu l-heap u l-budget tal-inflight-byte għall-proċess kollu (`NEXUSAI_CHAT_MAX_INFLIGHT_BYTES` / #10110). Għexieren ta 'klijenti SSE twal (40–50) hija dik il-mistoqsija tal-baġit tal-memorja, mhux limitu iebes ta' prodott "max 2". Borġ taħt pressjoni għadu jitfa' `503` retryable sabiex #7849 ma jerġax lura.
 

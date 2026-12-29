@@ -10,7 +10,7 @@
 
 ```bash
 mkdir nexusai && cd nexusai
-BASE=https://raw.githubusercontent.com/cheaper-inference/NexusAI/v3.8.56
+BASE=https://raw.githubusercontent.com/kumarsumit68439-code/nexus-ai/v1.0.0
 curl -fsSLO "$BASE/docker-compose.selfhost.yml"
 curl -fsSLO "$BASE/.env.selfhost.example"
 cp .env.selfhost.example .env      # then edit the 2 lines marked "EDIT ME"
@@ -51,7 +51,7 @@ NexusAI 프로필(`base`, `web`, `cli`, `host`, `cliproxyapi`, `memory`, `bifros
 
 ```bash
 mkdir nexusai && cd nexusai
-BASE=https://raw.githubusercontent.com/cheaper-inference/NexusAI/v3.8.56
+BASE=https://raw.githubusercontent.com/kumarsumit68439-code/nexus-ai/v1.0.0
 curl -fsSLO "$BASE/docker-compose.selfhost.yml"
 curl -fsSLO "$BASE/.env.selfhost.example"
 cp .env.selfhost.example .env
@@ -84,7 +84,7 @@ docker logs nexusai | grep BOOTSTRAP
 docker compose -f docker-compose.selfhost.yml up -d
 ```
 
-`cheaperinference/nexusai:latest` (멀티 아키텍처 AMD64 + ARM64, ~ 530 MB 압축) 및 `redis:8.8.5-alpine` 가져와서 둘 다 시작하고 앱이 부팅되기 전에 Redis 정상 상태가 될 때까지 기다립니다.
+`kumarsumit68439-code/nexusai:latest` (멀티 아키텍처 AMD64 + ARM64, ~ 530 MB 압축) 및 `redis:8.8.5-alpine` 가져와서 둘 다 시작하고 앱이 부팅되기 전에 Redis 정상 상태가 될 때까지 기다립니다.
 
 ### 3단계 — 확인(30초)
 
@@ -134,7 +134,7 @@ http://127.0.0.1:20128/v1
 
 ## 컨테이너 크기 조정
 
-이미지 핀은 `NEXUSAI_MEMORY_MB=1024`. 대시보드와 가벼운 채팅에는 이 정도면 충분합니다.** 코딩 에이전트** ( Claude 코드의 `POST /v1/responses`, Codex, Grok, …)는 압축 중에 여러 개의 큰 컨텍스트 그래프를 유지하고 두 개의 겹치는 긴 컨텍스트( [#7849](https://github.com/cheaper-inference/NexusAI/issues/7849) )에서 ~ 12 GiB old-space에서 V8을 중단할 수 있습니다.
+이미지 핀은 `NEXUSAI_MEMORY_MB=1024`. 대시보드와 가벼운 채팅에는 이 정도면 충분합니다.** 코딩 에이전트** ( Claude 코드의 `POST /v1/responses`, Codex, Grok, …)는 압축 중에 여러 개의 큰 컨텍스트 그래프를 유지하고 두 개의 겹치는 긴 컨텍스트( [#7849](https://github.com/kumarsumit68439-code/nexus-ai/issues/7849) )에서 ~ 12 GiB old-space에서 V8을 중단할 수 있습니다.
 
 `.env.selfhost.example` 의 기본값은 `NEXUSAI_MEMORY_MB=2048` 입니다. — 코딩 에이전트를 실행하는 단일 사용자를 위한 안전한 층입니다. 많은 모델을 병렬로 팬아웃(퓨전 콤보)하거나 `FATAL ERROR: Reached heap limit` 누르면 이 값을 높이세요.
 
@@ -160,7 +160,7 @@ nexusai
 소스에서(배포 경로가 아닌 개발 전용 — ):
 
 ```bash
-git clone https://github.com/cheaper-inference/NexusAI.git
+git clone https://github.com/kumarsumit68439-code/nexus-ai.git
 cd NexusAI
 npm install
 npm run build && npm start

@@ -139,7 +139,7 @@ test("help sidebar exposes changelog after docs and issues", () => {
       { id: "docs", href: "/docs", i18nKey: "docs" },
       {
         id: "issues",
-        href: "https://github.com/cheaper-inference/NexusAI/issues",
+        href: "https://github.com/kumarsumit68439-code/nexus-ai/issues",
         i18nKey: "issues",
       },
       { id: "changelog", href: "/dashboard/changelog", i18nKey: "changelog" },

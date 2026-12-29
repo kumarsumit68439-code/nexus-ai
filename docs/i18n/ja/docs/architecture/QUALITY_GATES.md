@@ -503,7 +503,7 @@ PR）、`release/v*`、翻訳ウェーブの `docs/i18n-*` および `chore/i18n
   （`--with-changelog`、release プロファイルのみ）。`--profile=nightly` はバージョンの記載を決して変更しない。
   `-- --check` を指定すると何も書き込まず、いずれかのファイルが変更される場合、または管理対象の値に手動編集が必要な場合に終了コード 1
   （両方を一覧表示）となる。インフラストラクチャの失敗時は終了コード 2。`--json` は結果を JSON として出力する。
-  `docker-pulls` ステップは Docker Hub 上の `diegosouzapw/nexusai` と `cheaperinference/nexusai` のプル数を合計し、
+  `docker-pulls` ステップは Docker Hub 上の `kumarsumit68439-code/nexusai` と `kumarsumit68439-code/nexusai` のプル数を合計し、
   フォーマット済みバッジを `docs/badges/docker-pulls.json` に書き込む。このステップは `--check` ではスキップされ、
   Docker Hub へのリクエストが失敗した場合も、既存のバッジファイルをそのまま保持して更新を続行する。
 - `docs/reference/derived-facts.json` は、最後の更新で使用されたファクトのスナップショットである。これを書き込むのは refresh のみ。
@@ -837,7 +837,7 @@ omni-queue の候補ではこのステップに `continue-on-error` が設定さ
 `GH_TOKEN` も必要です。これらがない場合、ラチェットはスキップされ、項目には「測定されていません」と報告されます。
 
 リリーススコープが読み取るのは、**PR ごとではなく、スケジュールで更新されるリポジトリの状態です。**
-`gh api repos/cheaper-inference/NexusAI/code-scanning/default-setup` は
+`gh api repos/kumarsumit68439-code/nexus-ai/code-scanning/default-setup` は
 `state: configured`、`schedule: weekly` を報告します。これはプッシュごとの解析ではなく、GitHub のデフォルトセットアップスキャンです。
 その結果、アラートを修正する PR がマージされた後も、次回のスケジュールスキャンが実行されるまで、
 リリーススコープは古い、より高い件数を読み取り続けます。オープンな PR は PR スコープで判定されるため、

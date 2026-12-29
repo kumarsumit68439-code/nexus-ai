@@ -13,7 +13,7 @@ const PROVIDER_ID = /^[a-z0-9][a-z0-9._-]*$/;
 const FINGERPRINT = /^[a-f0-9]{16}$/;
 const MONTH = /^\d{4}-(?:0[1-9]|1[0-2])$/;
 const FIX_GUIDE =
-  "https://github.com/cheaper-inference/NexusAI/blob/main/CONTRIBUTING.md#fix-a-free-plan-in-10-minutes";
+  "https://github.com/kumarsumit68439-code/nexus-ai/blob/main/CONTRIBUTING.md#fix-a-free-plan-in-10-minutes";
 const STALE_BASELINE_COMMENT =
   "The probe still sees the old baseline: update scripts/quality/catalog-drift/manifest.json in the pull request that fixed the catalog.";
 

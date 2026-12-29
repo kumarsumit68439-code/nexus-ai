@@ -478,7 +478,7 @@ codex debug models --bundled       # ਬੰਡਲ ਕੀਤਾ ਮਾਡਲ ਕ�
 | ਸੈਸ਼ਨ ਖਾਤਿਆਂ ਨੂੰ ਬਦਲਦਾ ਰਹਿੰਦਾ ਹੈ / ਵਾਰੀ ਦੇ ਵਿਚਕਾਰ ਪ੍ਰੋਂਪਟ-ਕੈਸ਼ ਨਿਰੰਤਰਤਾ ਖਤਮ ਹੋ ਜਾਂਦੀ ਹੈ | ਸੈਸ਼ਨ ਐਫੀਨਿਟੀ TTL `0` ਹੈ (ਅਯੋਗ)                                                      | `sessionAffinityTtlMs`   |
 | ਕਨੈਕਸ਼ਨ ਬਿਨਾਂ ਕਿਸੇ ਕਲਾਇੰਟ-ਫੇਸਿੰਗ ਪ੍ਰੋਂਪਟ ਦੇ ਮੱਧ-ਤਰਕ ਨਾਲ ਮਰ ਜਾਂਦਾ ਹੈ                     | ਸਟ੍ਰੀਮ ਨਿਸ਼ਕਿਰਿਆ ਵਾਚਡੌਗ ਨੂੰ 10 ਮਿੰਟ ਬਾਅਦ ਬਿਨਾਂ ਕਿਸੇ ਅੱਪਸਟ੍ਰੀਮ ਹਿੱਸੇ ਦੇ ਫਾਇਰ ਕੀਤਾ ਗਿਆ | `STREAM_IDLE_TIMEOUT_MS` |
 
-ਸੰਬੰਧਿਤ ਚਰਚਾਵਾਂ: [#7126](https://github.com/cheaper-inference/NexusAI/discussions/7126) (ਲੰਬੇ ਟਾਸਕ ਡ੍ਰੌਪ), [#5718](https://github.com/cheaper-inference/NexusAI/discussions/5718) (ਐਫੀਨਿਟੀ ਡਿਫੌਲਟ ਬੰਦ ਕਿਉਂ ਹੈ)। ਟਰੈਕਿੰਗ: [#7287](https://github.com/cheaper-inference/NexusAI/issues/7287).
+ਸੰਬੰਧਿਤ ਚਰਚਾਵਾਂ: [#7126](https://github.com/kumarsumit68439-code/nexus-ai/discussions/7126) (ਲੰਬੇ ਟਾਸਕ ਡ੍ਰੌਪ), [#5718](https://github.com/kumarsumit68439-code/nexus-ai/discussions/5718) (ਐਫੀਨਿਟੀ ਡਿਫੌਲਟ ਬੰਦ ਕਿਉਂ ਹੈ)। ਟਰੈਕਿੰਗ: [#7287](https://github.com/kumarsumit68439-code/nexus-ai/issues/7287).
 
 ### 1. ਸੈਸ਼ਨ ਐਫੀਨਿਟੀ — ਇੱਕ ਗੱਲਬਾਤ ਨੂੰ ਇੱਕ ਖਾਤੇ ਵਿੱਚ ਪਿੰਨ ਕਰੋ
 

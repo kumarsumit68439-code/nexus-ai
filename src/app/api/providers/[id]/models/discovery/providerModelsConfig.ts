@@ -1,7 +1,7 @@
 import type { DiscoveryReconciliationRecorder } from "@/lib/providerModels/discoveryReconciliation";
 import { z } from "zod";
 import { getAntigravityModelsDiscoveryUrls } from "@nexusai/open-sse/config/antigravityUpstream.ts";
-import { isCheaperInferenceBatchVariant } from "@nexusai/open-sse/config/providers/registry/cheaperinference/modelPolicy.ts";
+import { isCheaperInferenceBatchVariant } from "@nexusai/open-sse/config/providers/registry/kumarsumit68439-code/modelPolicy.ts";
 import {
   getGrokBuildModelsHeaders,
   GROK_BUILD_MODELS_URL,
@@ -358,7 +358,7 @@ export function parseCheaperInferenceModels(
     const id =
       toNonEmptyString(row.id) || toNonEmptyString(row.name) || toNonEmptyString(row.model);
     if (!id) return [];
-    const batchVariant = isCheaperInferenceBatchVariant("cheaperinference", id);
+    const batchVariant = isCheaperInferenceBatchVariant("kumarsumit68439-code", id);
     if (
       row.supported_endpoints &&
       !row.supported_endpoints.some(

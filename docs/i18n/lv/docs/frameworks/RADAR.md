@@ -273,7 +273,7 @@ Reklāmas galvenē ir jāievada `live` un jāatgriež `wrong_tier` jebkurai cita
 
 Plūsmas `GET /health` ziņo `starGate` ar `mode` (`off` vai `enforce`) un `enforceAfter` (laikspiedols vai `null`). Piekļuve mainās tikai tad, ja plūsmas serveris iestata `mode` uz `enforce` un ir sasniegts jebkurš `enforceAfter` laikspiedols. Ja `enforceAfter` ir iestatīts uz `null`, izpilde sākas nekavējoties.
 
-Kad tiek sākta ieviešana, tiešraides kataloga atjauninājumiem, akcijām, piedāvājumiem un Intel ir nepieciešama zvaigznīte [NexusAI GitHub krātuvē](https://github.com/cheaper-inference/NexusAI). Publiskās lapas, katalogu kopsummas un metodika, ieteikumi un plūsmas veselība ir atvērtas bez zvaigznītes. Paliek pieejams arī izlaidumu katalogs. Maršrutēšana, `/v1/models` un `auto` izmanto izlaiduma katalogu.
+Kad tiek sākta ieviešana, tiešraides kataloga atjauninājumiem, akcijām, piedāvājumiem un Intel ir nepieciešama zvaigznīte [NexusAI GitHub krātuvē](https://github.com/kumarsumit68439-code/nexus-ai). Publiskās lapas, katalogu kopsummas un metodika, ieteikumi un plūsmas veselība ir atvērtas bez zvaigznītes. Paliek pieejams arī izlaidumu katalogs. Maršrutēšana, `/v1/models` un `auto` izmanto izlaiduma katalogu.
 
 ### Autorizēt un pārbaudīt
 
@@ -416,7 +416,7 @@ Visiem radara galapunktiem ir nepieciešama autentifikācija, izmantojot `isAuth
 
 ### Kā nosūtīt reklāmas potenciālo pirkumu
 
-Izmantojiet [GitHub radara reklāmas potenciālā pirkuma veidlapu](https://github.com/cheaper-inference/NexusAI/issues/new?template=promotion_lead.yml), lai pastāstītu mums par pakalpojumu sniedzēja piedāvājumu. Ievadiet pakalpojumu sniedzēja nosaukumu, piedāvājuma saiti savā vietnē un piedāvājumā ietverto informāciju. Ja pakalpojumu sniedzējam nav piedāvājuma lapas, izveidojiet saiti uz tā sākumlapu un paskaidrojiet, kur jūs redzējāt piedāvājumu.
+Izmantojiet [GitHub radara reklāmas potenciālā pirkuma veidlapu](https://github.com/kumarsumit68439-code/nexus-ai/issues/new?template=promotion_lead.yml), lai pastāstītu mums par pakalpojumu sniedzēja piedāvājumu. Ievadiet pakalpojumu sniedzēja nosaukumu, piedāvājuma saiti savā vietnē un piedāvājumā ietverto informāciju. Ja pakalpojumu sniedzējam nav piedāvājuma lapas, izveidojiet saiti uz tā sākumlapu un paskaidrojiet, kur jūs redzējāt piedāvājumu.
 
 Pievienojiet beigu datumu, ja to zināt, kur redzējāt piedāvājumu un atsevišķu avota saiti, ja tāda ir. Pabeidziet abus apstiprinājumus. Atlīdzības izvēles rūtiņa nav obligāta. Ieteikuma saites un novirzīšanas programmas nosacījumu lauki ir gan neobligāti, gan publiski.
 

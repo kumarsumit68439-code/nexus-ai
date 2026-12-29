@@ -10,7 +10,7 @@
 
 ```bash
 mkdir nexusai && cd nexusai
-BASE=https://raw.githubusercontent.com/cheaper-inference/NexusAI/v3.8.56
+BASE=https://raw.githubusercontent.com/kumarsumit68439-code/nexus-ai/v1.0.0
 curl -fsSLO "$BASE/docker-compose.selfhost.yml"
 curl -fsSLO "$BASE/.env.selfhost.example"
 cp .env.selfhost.example .env      # then edit the 2 lines marked "EDIT ME"
@@ -51,7 +51,7 @@ Níl aon uirlisí tógála, gan Nód, ní gá clón git: íoslódálann tú dhá
 
 ```bash
 mkdir nexusai && cd nexusai
-BASE=https://raw.githubusercontent.com/cheaper-inference/NexusAI/v3.8.56
+BASE=https://raw.githubusercontent.com/kumarsumit68439-code/nexus-ai/v1.0.0
 curl -fsSLO "$BASE/docker-compose.selfhost.yml"
 curl -fsSLO "$BASE/.env.selfhost.example"
 cp .env.selfhost.example .env
@@ -84,7 +84,7 @@ Tá mainneachtainí ciallmhara ag na hathróga eile (`DASHBOARD_PORT`, `API_PORT
 docker compose -f docker-compose.selfhost.yml up -d
 ```
 
-Tarraingíonn `cheaperinference/nexusai:latest` (il-áirse AMD64 + ARM64, ~ 530 MB comhbhrúite) agus `redis:8.8.5-alpine`, tosaíonn an dá cheann, agus fanann sé go mbeidh Redis sláintiúil roimh bhuataisí an aip.
+Tarraingíonn `kumarsumit68439-code/nexusai:latest` (il-áirse AMD64 + ARM64, ~ 530 MB comhbhrúite) agus `redis:8.8.5-alpine`, tosaíonn an dá cheann, agus fanann sé go mbeidh Redis sláintiúil roimh bhuataisí an aip.
 
 ### Céim 3 — Fíoraigh (30 s)
 
@@ -134,7 +134,7 @@ Le haghaidh rogha soláthraithe, féach ar an [Treoir Sraitheanna Saor in Aisce]
 
 ## Méid an choimeádáin
 
-bioráin an íomhá `NEXUSAI_MEMORY_MB=1024`. Is leor sin don deais agus don chomhrá éadrom.** Gníomhairí códaithe** (`POST /v1/responses` ó Chód Claude, Codex, Grok, … ) coinníonn graif mhóra comhthéacs iolracha le linn comhbhrú agus féadann siad deireadh a chur le V8 ag ~ 12 GiB sean-spás faoi dhá chomhthéacs fada forluiteacha ( [#7849](https://github.com/cheaper-inference/NexusAI/issues/7849) ).
+bioráin an íomhá `NEXUSAI_MEMORY_MB=1024`. Is leor sin don deais agus don chomhrá éadrom.** Gníomhairí códaithe** (`POST /v1/responses` ó Chód Claude, Codex, Grok, … ) coinníonn graif mhóra comhthéacs iolracha le linn comhbhrú agus féadann siad deireadh a chur le V8 ag ~ 12 GiB sean-spás faoi dhá chomhthéacs fada forluiteacha ( [#7849](https://github.com/kumarsumit68439-code/nexus-ai/issues/7849) ).
 
 mainneachtainí `.env.selfhost.example` `NEXUSAI_MEMORY_MB=2048` — urlár sábháilte d'úsáideoir aonair a ritheann gníomhairí códaithe. Ardaigh é má tá go leor samhlacha á n-úsáid agat go comhthreomhar (combos comhleá) nó buail isteach `FATAL ERROR: Reached heap limit`:
 
@@ -160,7 +160,7 @@ Ritheann sé seo an freastalaí Next.js standalone go díreach ar do óstach, ar
 Ón bhfoinse (forbairt amháin — ní cosán imlonnaithe):
 
 ```bash
-git clone https://github.com/cheaper-inference/NexusAI.git
+git clone https://github.com/kumarsumit68439-code/nexus-ai.git
 cd NexusAI
 npm install
 npm run build && npm start

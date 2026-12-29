@@ -63,7 +63,7 @@ worker informa que el trabajo se ha cancelado y el listener vuelve a estar en l�
 El valor predeterminado `KillMode=process` del runner deja
 `Runner.Worker → npm → next-build` en ejecución cuando se detiene o reinicia una unidad: una compilación
 huérfana sigue consumiendo RAM y CPU sin ningún trabajo asociado. Cada unidad de NexusAI incluye un drop-in
-(`/etc/systemd/system/actions.runner.diegosouzapw-NexusAI.<name>.service.d/10-killmode.conf`)
+(`/etc/systemd/system/actions.runner.kumarsumit68439-code-NexusAI.<name>.service.d/10-killmode.conf`)
 con `KillMode=mixed`: primero se envía SIGTERM al listener y, al alcanzarse
 `TimeoutStop`, se envía SIGKILL a todo el cgroup. Entra en vigor en el siguiente reinicio de la unidad: reinicie **un runner a
 la vez, solo cuando esté inactivo**, con la comprobación de inactividad y el reinicio en el mismo comando.

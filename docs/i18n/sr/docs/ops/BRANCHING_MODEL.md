@@ -48,7 +48,7 @@ obično moraju da promene ciljnu granu pre spajanja.
 Проверите да ли је отворено замрзавање пре него што претпоставите да је грана коју желите спојива:
 
 ```bash
-gh issue list --repo cheaper-inference/NexusAI --label release-freeze --state open
+gh issue list --repo kumarsumit68439-code/nexus-ai --label release-freeze --state open
 ```
 
 Механика спајања (власник `queue` лабел → Мергифи) је документована у [MERGE_TRAIN.мд](./MERGE_TRAIN.md).

@@ -492,7 +492,7 @@ Két NexusAI alapértelmezett beállítás csendesen szabotálja a többórás C
 | A munkamenet folyamatosan vált a fiókok között / a gyorsítótár folyamatossága elvész a körök között | A TTL munkamenet-affinitás `0` (letiltva)                                      | `sessionAffinityTtlMs`   |
 | A kapcsolat megszakad az okok közepette, az ügyfél felé irányuló felszólítás nélkül                 | A tétlen adatfolyam-figyelő 10 perc után kilőtt, felfelé irányuló darab nélkül | `STREAM_IDLE_TIMEOUT_MS` |
 
-Kapcsolódó megbeszélések: [#7126](https://github.com/cheaper-inference/NexusAI/discussions/7126) (hosszú feladat-eldobások), [#5718](https://github.com/cheaper-inference/NexusAI/discussions/5718) (miért van alapértelmezetten kikapcsolva az affinitás). Követés: [#7287](https://github.com/cheaper-inference/NexusAI/issues/7287).
+Kapcsolódó megbeszélések: [#7126](https://github.com/kumarsumit68439-code/nexus-ai/discussions/7126) (hosszú feladat-eldobások), [#5718](https://github.com/kumarsumit68439-code/nexus-ai/discussions/5718) (miért van alapértelmezetten kikapcsolva az affinitás). Követés: [#7287](https://github.com/kumarsumit68439-code/nexus-ai/issues/7287).
 
 ### 1. Munkamenet-affinitás — egy beszélgetés rögzítése egy fiókhoz
 

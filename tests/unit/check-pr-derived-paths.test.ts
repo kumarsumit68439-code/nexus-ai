@@ -44,7 +44,7 @@ test("glob: * stays in one segment, ** crosses directories", () => {
   assert.ok(globToRegExp("docs/**/*.svg").test("docs/a.svg"));
   assert.ok(globToRegExp("docs/**/*.svg").test("docs/diagrams/x/a.svg"));
   assert.ok(!globToRegExp("release/v*").test("release-notes/v1"));
-  assert.ok(globToRegExp("release/v*").test("release/v3.8.55"));
+  assert.ok(globToRegExp("release/v*").test("release/v1.0.0"));
   assert.ok(!globToRegExp("a.b").test("axb"), "dots are literal");
 });
 
@@ -108,7 +108,7 @@ test("en.json next to locale edits is not a translation-only PR", () => {
 
 test("writer branches may mix derived files with anything", () => {
   for (const branch of [
-    "release/v3.8.55",
+    "release/v1.0.0",
     "docs/i18n-wave-1113",
     "chore/i18n-mirror-refresh",
     "chore/derived-refresh",

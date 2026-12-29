@@ -275,7 +275,7 @@ Legacy key_value store → proxy_registry + proxy_assignments
 
 ## 1proxy 免费代理市场
 
-> 🆕**贡献者： [@oyi77](https://github.com/oyi77)** — PR [#1847](https://github.com/cheaper-inference/NexusAI/pull/1847) （问题[#1788](https://github.com/cheaper-inference/NexusAI/issues/1788) ）
+> 🆕**贡献者： [@oyi77](https://github.com/oyi77)** — PR [#1847](https://github.com/kumarsumit68439-code/nexus-ai/pull/1847) （问题[#1788](https://github.com/kumarsumit68439-code/nexus-ai/issues/1788) ）
 
 NexusAI与**[1个代理](https://1proxy-api.aitradepulse.com)**社区平台提供访问**数百个免费且经过验证的代理**来自世界各地。这对于没有自己的代理基础设施的用户来说是完美的。
 

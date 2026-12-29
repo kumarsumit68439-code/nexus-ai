@@ -67,7 +67,7 @@ Izpildītāja noklusējuma `KillMode=process` pēc vienības apturēšanas vai r
 atstāj `Runner.Worker → npm → next-build` darbībā — bezsaimnieka būvējums turpina patērēt
 RAM un CPU, lai gan tam nav piesaistīts neviens darbs. Katrai NexusAI vienībai ir
 papildkonfigurācijas fails
-(`/etc/systemd/system/actions.runner.diegosouzapw-NexusAI.<name>.service.d/10-killmode.conf`)
+(`/etc/systemd/system/actions.runner.kumarsumit68439-code-NexusAI.<name>.service.d/10-killmode.conf`)
 ar `KillMode=mixed`: vispirms klausītājam tiek nosūtīts SIGTERM, bet `TimeoutStop` brīdī
 visai cgroup — SIGKILL. Tas stājas spēkā pēc nākamās vienības restartēšanas — restartējiet
 **pa vienam izpildītājam, tikai tad, kad tas ir dīkstāvē**, dīkstāves pārbaudi un

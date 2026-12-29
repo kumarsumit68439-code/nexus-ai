@@ -5,7 +5,7 @@
 ---
 
 - **Status:** Foreslået — kræver vedligeholdelsesgodkendelse, før køretidsarbejdet begynder
-- **Sporingsproblem:** [#8075](https://github.com/cheaper-inference/NexusAI/issues/8075)
+- **Sporingsproblem:** [#8075](https://github.com/kumarsumit68439-code/nexus-ai/issues/8075)
 - **Omfang:** Kun vedholdenhedsarkitektur; denne beslutning tilføjer eller vælger ikke en ekstern database
 
 ## Kontekst

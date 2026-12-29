@@ -215,7 +215,7 @@ livenessProbe:
 
 **करू नका** बिंदू कुबेलेट** जिवंतपणा** `/api/monitoring/health` तो मार्ग वास्तविक DB/monitoring कार्य करतो आणि लोड अंतर्गत असत्य-सकारात्मक होईल.
 
-संबंधित: [#10052](https://github.com/cheaper-inference/NexusAI/issues/10052) (इव्हेंट लूप व्यस्त असताना प्रोब), [#9685](https://github.com/cheaper-inference/NexusAI/issues/9685) / [#10055](https://github.com/cheaper-inference/NexusAI/pull/10055) (कॅटलॉग प्राइसिंग हॉग), [#10117](https://github.com/cheaper-inference/NexusAI/issues/10117) (कंप्रेशन टोकन-काउंट हॉग).
+संबंधित: [#10052](https://github.com/kumarsumit68439-code/nexus-ai/issues/10052) (इव्हेंट लूप व्यस्त असताना प्रोब), [#9685](https://github.com/kumarsumit68439-code/nexus-ai/issues/9685) / [#10055](https://github.com/kumarsumit68439-code/nexus-ai/pull/10055) (कॅटलॉग प्राइसिंग हॉग), [#10117](https://github.com/kumarsumit68439-code/nexus-ai/issues/10117) (कंप्रेशन टोकन-काउंट हॉग).
 
 ### सिस्टम्ड वॉचडॉग (फ्रोझन इव्हेंट लूप)
 

@@ -17,7 +17,7 @@ Agent Skills-ը կառուցվածքային SKILL.md ֆայլեր են, որո�
 - Ա** կանոնական ID** (`omni-auth`, `cli-serve` և այլն)
 - Ա**SKILL.md** ֆայլ `skills/{id}/SKILL.md` ում YAML frontmatter-ով (`name`, `description`) + հարուստ նիշերի բովանդակությամբ
 - **REST վերջնակետեր** (API հմտություններ) կամ**CLI ենթահրամաններ** (CLI skills) ստացված OpenAPI spec և CLI ռեեստրից
-- Ա**GitHub հում URL** կենդանի բեռնման համար՝ `https://raw.githubusercontent.com/cheaper-inference/NexusAI/refs/heads/main/skills/{id}/SKILL.md`
+- Ա**GitHub հում URL** կենդանի բեռնման համար՝ `https://raw.githubusercontent.com/kumarsumit68439-code/nexus-ai/refs/heads/main/skills/{id}/SKILL.md`
 
 ---
 
@@ -243,7 +243,7 @@ table = resp.json()["result"]["artifacts"][0]["content"]
 ### 4. Ուղղակի GitHub հումքի բեռնում (սերվեր չի պահանջվում)
 
 ```bash
-BASE="https://raw.githubusercontent.com/cheaper-inference/NexusAI/refs/heads/main/skills"
+BASE="https://raw.githubusercontent.com/kumarsumit68439-code/nexus-ai/refs/heads/main/skills"
 curl "${BASE}/omni-providers/SKILL.md"
 ```
 

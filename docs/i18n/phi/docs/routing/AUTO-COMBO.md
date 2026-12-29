@@ -166,13 +166,13 @@ Ginagamit ng mga na-configure na kagustuhan ang Auto path na alam ng account: hi
 Ang isang combo na ang `name` ay kapareho ng isang bare model id (halimbawa, isang combo na pinangalanang
 `gpt-5.5`) ay isang **sinadya at suportadong pattern**, hindi isang bug: ito ang
 mekanismo para sa per-model-id provider fallback na nakadokumento sa
-[#6940](https://github.com/cheaper-inference/NexusAI/issues/6940). Dahil sinusuri muna ang
+[#6940](https://github.com/kumarsumit68439-code/nexus-ai/issues/6940). Dahil sinusuri muna ang
 resolution ng combo bago ang resolution ng bare model id
 (`getComboForModel()` sa `src/sse/services/model.ts`), ang isang request para sa bare
 id na `gpt-5.5` ay niruruta sa mga target ng combo (halimbawa,
 `acme-responses/gpt-5.5`, `backup-responses/gpt-5.5`) sa halip na direktang ipadala sa
 iisang provider — muling ginagamit nito ang precedence na combo-before-rewrite na ginawa para sa
-[#3227/#3233](https://github.com/cheaper-inference/NexusAI/issues/3227) at
+[#3227/#3233](https://github.com/kumarsumit68439-code/nexus-ai/issues/3227) at
 sinusuri ng regression test sa `tests/unit/responses-combo-resolution-3227.test.ts` at
 `tests/unit/combo-name-codex-responses-rewrite.test.ts`.
 
@@ -212,7 +212,7 @@ Dalawang karaniwang pagkakamali:
 - **Hindi ginagamit ng `auto` ang iyong mga combo.** Ang `auto`/`auto/*` ay bumubuo ng sarili nitong zero-config candidate pool at kumokonsulta lamang sa mga naka-persist na combo kung may combo na literal na pinangalanang `auto` (hindi inirerekomenda). Para dumaan sa isang combo, ipadala ang eksaktong pangalan nito — hindi `auto`.
 - Ang **`openrouter/auto` ay isang totoong bayad na produkto ng OpenRouter** ("Auto Best Available"), hindi isang alias ng NexusAI. Ito ang nag-iisang static model entry ng OpenRouter registry (`open-sse/config/providers/registry/openrouter/index.ts`) at hiwalay itong sinisingil. Gamitin ang Settings → Routing → Hide paid models upang hindi ito maisama sa mga `auto` pool.
 
-Tingnan ang [#7992](https://github.com/cheaper-inference/NexusAI/issues/7992) at [#7111](https://github.com/cheaper-inference/NexusAI/issues/7111) para sa orihinal na kalituhang nililinaw ng dokumentasyong ito.
+Tingnan ang [#7992](https://github.com/kumarsumit68439-code/nexus-ai/issues/7992) at [#7111](https://github.com/kumarsumit68439-code/nexus-ai/issues/7111) para sa orihinal na kalituhang nililinaw ng dokumentasyong ito.
 
 <a id="how-it-works-persisted-auto-combos"></a>
 

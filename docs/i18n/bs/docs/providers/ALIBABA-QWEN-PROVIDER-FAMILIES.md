@@ -4,7 +4,7 @@
 
 ---
 
-Ovaj dokument bilježi odluku o implementaciji za [izdanje #7854](https://github.com/cheaper-inference/NexusAI/issues/7854). Javni proizvodi su predstavljeni kao četiri porodice dobavljača. Region su podaci o vezi, a ne poseban proizvod.
+Ovaj dokument bilježi odluku o implementaciji za [izdanje #7854](https://github.com/kumarsumit68439-code/nexus-ai/issues/7854). Javni proizvodi su predstavljeni kao četiri porodice dobavljača. Region su podaci o vezi, a ne poseban proizvod.
 
 ## Odluka
 

@@ -71,7 +71,7 @@ Claude Code għandu jirrispondi billi juża l-konfigurazzjoni restawrata. Jekk x
 
 > [Ibdel il-konfigurazzjoni tal-klijent](#revert-client-configuration) l-ewwel, waqt li NexusAI għadu qed jaħdem.
 
-Installazzjoni globali npm għandha l-kmand `nexusai uninstall` (v3.8.56 +). Tħassar il-proċess `nexusai` PM2, jekk hemm wieħed, u tneħħi l-pakkett globali npm. Minn sors ta 'checkout, l-istess uninstaller jaħdem bħala `npm run uninstall` u `npm run uninstall:full`. `npm run uninstall` jaqbeż il-pakkett globali, għalhekk neħħi wieħed `npm uninstall -g nexusai`.
+Installazzjoni globali npm għandha l-kmand `nexusai uninstall` (v1.0.0 +). Tħassar il-proċess `nexusai` PM2, jekk hemm wieħed, u tneħħi l-pakkett globali npm. Minn sors ta 'checkout, l-istess uninstaller jaħdem bħala `npm run uninstall` u `npm run uninstall:full`. `npm run uninstall` jaqbeż il-pakkett globali, għalhekk neħħi wieħed `npm uninstall -g nexusai`.
 
 ### Żomm id-Dejta Tiegħek
 
@@ -139,9 +139,9 @@ docker rm nexusai
 docker volume rm nexusai-data
 
 # (Optional) Remove the image
-docker rmi cheaperinference/nexusai:latest
+docker rmi kumarsumit68439-code/nexusai:latest
 # Older installs pulled the legacy name:
-docker rmi diegosouzapw/nexusai:latest
+docker rmi kumarsumit68439-code/nexusai:latest
 ```
 
 ### Docker Jikkomponi

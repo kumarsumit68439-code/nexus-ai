@@ -18,7 +18,7 @@ test.after(() => {
 
 test("CI upload quota preserves the request error without benching a healthy model", async () => {
   const connection = await providers.createProviderConnection({
-    provider: "cheaperinference",
+    provider: "kumarsumit68439-code",
     authType: "apikey",
     name: "upload-quota-fixture",
     apiKey: "fixture",
@@ -29,13 +29,13 @@ test("CI upload quota preserves the request error without benching a healthy mod
     connection.id,
     429,
     "Too many payload uploads. Wait for an upload to finish or expire.",
-    "cheaperinference",
+    "kumarsumit68439-code",
     "claude-opus-5.5",
     null,
     { structuredError: { code: "payload_upload_quota", type: "rate_limit_error" } }
   );
   assert.deepEqual(result, { shouldFallback: false, cooldownMs: 0 });
-  assert.equal(fallback.isModelLocked("cheaperinference", connection.id, "claude-opus-5.5"), false);
+  assert.equal(fallback.isModelLocked("kumarsumit68439-code", connection.id, "claude-opus-5.5"), false);
   const after = await providers.getProviderConnectionById(connection.id);
   assert.equal(after.isActive, true);
   assert.ok(!after.rateLimitedUntil);
@@ -46,7 +46,7 @@ test("only the structured CI transport quota bypasses model health tracking", as
     await import("../../src/sse/services/ciPayloadQuotaFailure.ts");
   assert.equal(isCIPayloadQuotaFailure("cinf", 429, "payload_upload_quota"), true);
   assert.equal(isCIPayloadQuotaFailure("openai", 429, "payload_upload_quota"), false);
-  assert.equal(isCIPayloadQuotaFailure("cheaperinference", 503, "payload_upload_quota"), false);
-  assert.equal(isCIPayloadQuotaFailure("cheaperinference", 429, "rate_limit_exceeded"), false);
-  assert.equal(isCIPayloadQuotaFailure("cheaperinference", 429, undefined), false);
+  assert.equal(isCIPayloadQuotaFailure("kumarsumit68439-code", 503, "payload_upload_quota"), false);
+  assert.equal(isCIPayloadQuotaFailure("kumarsumit68439-code", 429, "rate_limit_exceeded"), false);
+  assert.equal(isCIPayloadQuotaFailure("kumarsumit68439-code", 429, undefined), false);
 });

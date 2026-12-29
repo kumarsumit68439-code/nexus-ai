@@ -259,7 +259,7 @@ API ključ se 5diveu prosljeđuje putem **stdin-a** (`--api-key=-`), tako da se 
 
 Usmjeravanje profila na NexusAI **kombinaciju**, umjesto na jedan model, omogućava prebacivanje između
 pružalaca za flotu: kada je primarna krajnja tačka potpuno prestala raditi usred koraka u pokretanju zabilježenom na
-[#11578](https://github.com/cheaper-inference/NexusAI/issues/11578), agent je završio
+[#11578](https://github.com/kumarsumit68439-code/nexus-ai/issues/11578), agent je završio
 preostale korake koristeći rezervnu opciju, a prekid rada nikada nije bio prikazan korisniku.
 
 ---

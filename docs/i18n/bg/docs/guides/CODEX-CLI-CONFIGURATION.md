@@ -483,7 +483,7 @@ codex debug models --bundled       # показване на вградения 
 | Сесията продължава да превключва акаунти / непрекъснатостта на кеша на подканите се губи между ходовете | Афинитетът на сесията TTL е `0` (деактивиран)                                                                  | `sessionAffinityTtlMs`   |
 | Връзката прекъсва по средата на разсъжденията без подкана към клиента                                   | Бездействащото устройство за наблюдение на потока се задейства след 10 минути без откъсване нагоре по веригата | `STREAM_IDLE_TIMEOUT_MS` |
 
-Свързани дискусии: [#7126](https://github.com/cheaper-inference/NexusAI/discussions/7126) (отпадане на дълга задача), [#5718](https://github.com/cheaper-inference/NexusAI/discussions/5718) (защо афинитетът по подразбиране е изключен). Проследяване: [#7287](https://github.com/cheaper-inference/NexusAI/issues/7287).
+Свързани дискусии: [#7126](https://github.com/kumarsumit68439-code/nexus-ai/discussions/7126) (отпадане на дълга задача), [#5718](https://github.com/kumarsumit68439-code/nexus-ai/discussions/5718) (защо афинитетът по подразбиране е изключен). Проследяване: [#7287](https://github.com/kumarsumit68439-code/nexus-ai/issues/7287).
 
 ### 1. Афинитет на сесията — прикрепете един разговор към един акаунт
 

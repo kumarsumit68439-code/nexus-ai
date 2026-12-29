@@ -63,7 +63,7 @@ worker yana bayar da rahoton cewa an soke job ɗin, kuma listener yana komawa on
 Tsohon saitin runner na `KillMode=process` yana barin `Runner.Worker → npm → next-build`
 suna aiki lokacin da aka tsayar ko aka sake kunna unit — build marar uwa yana ci gaba da cin RAM da
 CPU ba tare da job da ke haɗe da shi ba. Kowane unit na NexusAI yana da drop-in
-(`/etc/systemd/system/actions.runner.diegosouzapw-NexusAI.<name>.service.d/10-killmode.conf`)
+(`/etc/systemd/system/actions.runner.kumarsumit68439-code-NexusAI.<name>.service.d/10-killmode.conf`)
 mai ɗauke da `KillMode=mixed`: SIGTERM ga listener da farko, sannan SIGKILL ga dukkan cgroup a
 `TimeoutStop`. Zai fara aiki a sake kunna unit ɗin na gaba — a sake kunna **runner ɗaya a
 kowane lokaci, sai lokacin da ba ya aiki**, tare da binciken rashin aiki da sake kunnawa a cikin command ɗaya.

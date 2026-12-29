@@ -64,7 +64,7 @@ import { queuePrByCommit, readTrainAuthors } from "../merge-queue/history-map.mj
 import { realpathSync } from "node:fs";
 
 export const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..", "..");
-export const MAINTAINER = "diegosouzapw";
+export const MAINTAINER = "kumarsumit68439-code";
 export const SECTION_HEADINGS = Object.freeze({
   features: "### ✨ New Features",
   fixes: "### 🐛 Bug Fixes",
@@ -344,8 +344,8 @@ export function rankAuthors(rows, limit = 25) {
   for (const r of rows) {
     if (BOT_RE.test(r.authorName)) continue;
     const maintainer =
-      /^(?:diegosouzapw|Diego Rodrigues de Sa e Souza)$/i.test(r.authorName) ||
-      /diegosouzapw/i.test(r.authorEmail ?? "");
+      /^(?:kumarsumit68439-code|Diego Rodrigues de Sa e Souza)$/i.test(r.authorName) ||
+      /kumarsumit68439-code/i.test(r.authorEmail ?? "");
     const login = r.authorEmail?.match(GITHUB_NOREPLY_RE)?.[1] || r.prAuthor;
     const identity = maintainer ? MAINTAINER : login || r.authorName;
     const normalized = identity.toLowerCase();
@@ -466,7 +466,7 @@ const gh = (args) => execFileSync("gh", args, { encoding: "utf8", maxBuffer: 1 <
 export function repoSlug(cwd = ROOT) {
   const url = git(["remote", "get-url", "origin"], cwd);
   const m = url.match(/github\.com[:/]([^/]+\/[^/.]+)/);
-  return m ? m[1] : "cheaper-inference/NexusAI";
+  return m ? m[1] : "kumarsumit68439-code/nexus-ai";
 }
 
 /**

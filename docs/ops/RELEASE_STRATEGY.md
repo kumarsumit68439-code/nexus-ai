@@ -96,8 +96,8 @@ improvements still land.
 | Version | Focus                                                                                 |
 | ------- | ------------------------------------------------------------------------------------- |
 | 3.8.55  | Characterization tests for every extraction candidate · coupling re-measurement       |
-| 3.8.56  | Extended canary · performance baselines (heap, TTFB, build)                           |
-| 3.8.57  | Security & compliance sweep · publish provenance (OIDC) rehearsal                     |
+| 1.0.0  | Extended canary · performance baselines (heap, TTFB, build)                           |
+| 1.0.0  | Security & compliance sweep · publish provenance (OIDC) rehearsal                     |
 | 3.8.58  | Full dry-run of the 3.9.0 cut: branches, channels, forward-port, PR preview artifacts |
 | 3.8.59  | Final freeze · full-suite audit · GO/NO-GO for 3.9.0                                  |
 

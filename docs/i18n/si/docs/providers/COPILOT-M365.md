@@ -168,8 +168,8 @@ Microsoft එකක් ආපසු ලබා දෙන විට දේශී�
 
 ## යොමු කිරීම්
 
-- නිකුතුව: [#12779](https://github.com/cheaper-inference/NexusAI/issues/12779)
-- සාකච්ඡාව: [#12756](https://github.com/cheaper-inference/NexusAI/discussions/12756)
+- නිකුතුව: [#12779](https://github.com/kumarsumit68439-code/nexus-ai/issues/12779)
+- සාකච්ඡාව: [#12756](https://github.com/kumarsumit68439-code/nexus-ai/discussions/12756)
 - මූලාශ්රය: `src/shared/constants/providers/web-cookie.ts` (සැපයුම්කරු අර්ථ දැක්වීම)
 - HAR ආනයනය: `src/shared/utils/m365HarImport.ts`
 - අක්තපත්ර ක්ෂේත්ර: `src/shared/providers/webSessionCredentials.ts`

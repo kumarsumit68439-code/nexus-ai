@@ -55,7 +55,7 @@ export function parseProxyFamily(value: unknown): ProxyFamily {
 
 ## Hvorfor det eksisterer
 
-Introdusert i PR [#3777](https://github.com/cheaper-inference/NexusAI/pull/3777). De motiverende problemene:
+Introdusert i PR [#3777](https://github.com/kumarsumit68439-code/nexus-ai/pull/3777). De motiverende problemene:
 
 | Problem                                          | Hva direktivet fikser                                                                                                                                                                                                                                                                                                                       |
 | ------------------------------------------------ | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |

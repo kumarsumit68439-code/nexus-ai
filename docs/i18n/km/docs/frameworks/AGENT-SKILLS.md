@@ -17,7 +17,7 @@
 - ក** Canonical ID** (`omni-auth`, `cli-serve` ជាដើម)
 - ក**SKILL.md** ឯកសារនៅក្នុង `skills/{id}/SKILL.md` ជាមួយ YAML frontmatter (`name`, `description`) + rich markdown body
 - **ចំណុចបញ្ចប់REST** (ជំនាញ API ) ឬ** ពាក្យបញ្ជារង CLI** (ជំនាញ CLI ) បានមកពី OpenAPI spec និង CLI registry
-- ក**GitHub ឆៅ URL** សម្រាប់ការទាញយកផ្ទាល់៖ `https://raw.githubusercontent.com/cheaper-inference/NexusAI/refs/heads/main/skills/{id}/SKILL.md`
+- ក**GitHub ឆៅ URL** សម្រាប់ការទាញយកផ្ទាល់៖ `https://raw.githubusercontent.com/kumarsumit68439-code/nexus-ai/refs/heads/main/skills/{id}/SKILL.md`
 
 ---
 
@@ -243,7 +243,7 @@ table = resp.json()["result"]["artifacts"][0]["content"]
 ### 4. ការទៅយកឆៅ GitHub ដោយផ្ទាល់ (មិនត្រូវការម៉ាស៊ីនមេ)
 
 ```bash
-BASE="https://raw.githubusercontent.com/cheaper-inference/NexusAI/refs/heads/main/skills"
+BASE="https://raw.githubusercontent.com/kumarsumit68439-code/nexus-ai/refs/heads/main/skills"
 curl "${BASE}/omni-providers/SKILL.md"
 ```
 

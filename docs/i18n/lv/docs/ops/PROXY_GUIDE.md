@@ -277,7 +277,7 @@ Tas notiek vienu reizi, pirmo reizi startējot pēc jaunināšanas. Izmantojiet 
 
 ## 1proxy Bezmaksas starpniekservera tirgus
 
-> 🆕** Ieguldīja [@oyi77](https://github.com/oyi77)** — PR [#1847](https://github.com/cheaper-inference/NexusAI/pull/1847) (izdevums [#1788](https://github.com/cheaper-inference/NexusAI/issues/1788) )
+> 🆕** Ieguldīja [@oyi77](https://github.com/oyi77)** — PR [#1847](https://github.com/kumarsumit68439-code/nexus-ai/pull/1847) (izdevums [#1788](https://github.com/kumarsumit68439-code/nexus-ai/issues/1788) )
 
 NexusAI integrējas ar** [1 starpniekserveris](https://1proxy-api.aitradepulse.com)** kopienas platforma, kurai nodrošināt piekļuvi** simtiem bezmaksas, apstiprinātu starpniekserveru** no visas pasaules. Tas ir lieliski piemērots lietotājiem, kuriem nav savas starpniekservera infrastruktūras.
 

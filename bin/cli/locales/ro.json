@@ -970,7 +970,7 @@
       "notRequired": "Radarul nu necesită în prezent o stea GitHub.",
       "forgotten": "Autorizarea stelei radar a fost aprobată.",
       "not_starred": "Nu am putut găsi încă steaua ta. Marcați cu stea depozitul, apoi verificați din nou.",
-      "recheckHint": "Vizitați https://github.com/cheaper-inference/NexusAI, apoi rulați nexusai radar star --recheck.",
+      "recheckHint": "Vizitați https://github.com/kumarsumit68439-code/nexus-ai, apoi rulați nexusai radar star --recheck.",
       "expired": "autorizația GitHub a expirat. Rulați comanda din nou.",
       "denied": "autorizația GitHub a fost refuzată.",
       "tryLater": "Verificarea stelei radar este temporar indisponibilă. Încercați din nou mai târziu.",

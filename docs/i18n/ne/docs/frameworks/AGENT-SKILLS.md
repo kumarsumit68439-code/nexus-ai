@@ -17,7 +17,7 @@
 - ए** क्यानोनिकल ID** (`omni-auth`, `cli-serve`, आदि)
 - ए**SKILL.md** `skills/{id}/SKILL.md` मा फाइल YAML फ्रन्टमेटर (`name`, `description`) + रिच मार्कडाउन बडी
 - **REST अन्त्य बिन्दुहरू** (API कौशल) वा**CLI उपआदेशहरू** (CLI कौशल) OpenAPI spec र CLI रजिस्ट्रीबाट व्युत्पन्न
-- ए**GitHub कच्चा URL** प्रत्यक्ष प्राप्तिका लागि: `https://raw.githubusercontent.com/cheaper-inference/NexusAI/refs/heads/main/skills/{id}/SKILL.md`
+- ए**GitHub कच्चा URL** प्रत्यक्ष प्राप्तिका लागि: `https://raw.githubusercontent.com/kumarsumit68439-code/nexus-ai/refs/heads/main/skills/{id}/SKILL.md`
 
 ---
 
@@ -243,7 +243,7 @@ table = resp.json()["result"]["artifacts"][0]["content"]
 ### 4. प्रत्यक्ष GitHub कच्चा ल्याउने (सर्भर आवश्यक छैन)
 
 ```bash
-BASE="https://raw.githubusercontent.com/cheaper-inference/NexusAI/refs/heads/main/skills"
+BASE="https://raw.githubusercontent.com/kumarsumit68439-code/nexus-ai/refs/heads/main/skills"
 curl "${BASE}/omni-providers/SKILL.md"
 ```
 

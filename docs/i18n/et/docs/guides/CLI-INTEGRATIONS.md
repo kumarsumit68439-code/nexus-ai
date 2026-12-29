@@ -244,7 +244,7 @@ Mõlemad vormid kirjutavad ühe 5 sukeldumise** autentimisprofiil** ja iga selle
 
 API võti antakse 5sukeldumisele sisse** stdin** (`--api-key=-`), nii et seda ei kuvata kunagi `ps` väljundis.
 
-Profiili suunamine NexusAI poole** kombineeritud** Autopargi pakkuja tõrkesiirde tagab pigem ühe mudeli kui ühe mudeli: kui esmane lõpp-punkt langes [#11578](https://github.com/cheaper-inference/NexusAI/issues/11578) salvestatud käitamise keskpaigas kõvasti alla, lõpetas agent oma ülejäänud sammud varurežiimil ega tuvastanud katkestust.
+Profiili suunamine NexusAI poole** kombineeritud** Autopargi pakkuja tõrkesiirde tagab pigem ühe mudeli kui ühe mudeli: kui esmane lõpp-punkt langes [#11578](https://github.com/kumarsumit68439-code/nexus-ai/issues/11578) salvestatud käitamise keskpaigas kõvasti alla, lõpetas agent oma ülejäänud sammud varurežiimil ega tuvastanud katkestust.
 
 ---
 

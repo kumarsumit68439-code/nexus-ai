@@ -168,8 +168,8 @@ Microsoft ഒന്ന് തിരികെ നൽകുമ്പോൾ നേ�
 
 ## റഫറൻസുകൾ
 
-- പ്രശ്നം: [#12779](https://github.com/cheaper-inference/NexusAI/issues/12779)
-- ചർച്ച: [#12756](https://github.com/cheaper-inference/NexusAI/discussions/12756)
+- പ്രശ്നം: [#12779](https://github.com/kumarsumit68439-code/nexus-ai/issues/12779)
+- ചർച്ച: [#12756](https://github.com/kumarsumit68439-code/nexus-ai/discussions/12756)
 - ഉറവിടം: `src/shared/constants/providers/web-cookie.ts` (ദാതാവിൻ്റെ നിർവചനം)
 - HAR ഇറക്കുമതി: `src/shared/utils/m365HarImport.ts`
 - ക്രെഡൻഷ്യൽ ഫീൽഡുകൾ: `src/shared/providers/webSessionCredentials.ts`

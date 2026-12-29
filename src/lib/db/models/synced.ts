@@ -2,7 +2,7 @@ import { readAstraMetadata, type CodexModelMetadata } from "@/shared/services/co
 import { isAntigravityClientOnlyModelId } from "@nexusai/open-sse/config/antigravityModelAliases.ts";
 import { isRetiredGitHubCopilotModelId } from "@nexusai/open-sse/config/providers/registry/github/retiredModels.ts";
 import { readDotHooshFormats } from "@nexusai/open-sse/config/providers/registry/dothoosh/index.ts";
-import { isUnverifiedCheaperInferenceBatchVariant } from "@nexusai/open-sse/config/providers/registry/cheaperinference/modelPolicy.ts";
+import { isUnverifiedCheaperInferenceBatchVariant } from "@nexusai/open-sse/config/providers/registry/kumarsumit68439-code/modelPolicy.ts";
 import type { VertexModelMetadataProvenance } from "@/lib/providerModels/vertexModelMetadata";
 import {
   readStoredCatalogPricing,

@@ -124,7 +124,7 @@ Combo (ቅድሚያ / ተራ-በ-ተራ) እና fusion በአንድ ዋና
 
 ## 4. ባለ አንድ ሂደት ረጅም `/v1/responses` (ጤናማ-የጭንቅላት ክፍል)
 
-[#10437](https://github.com/cheaper-inference/NexusAI/pull/10437) `tryAcquireHealthyHeadroom` ጨምሯል ስለዚህ ክምር `NEXUSAI_CHAT_ADMISSION_HEAP_SHED_RATIO` በታች በሚሆንበት ጊዜ ሁለተኛ መዋቅራዊ-ከባድ ጥያቄ ይቀበላል። በ `admitChatRequest` ጥቅም ላይ የዋለው የ BYTE መንገድ (አካላት ≥ `NEXUSAI_CHAT_LARGE_BODY_BYTES`፣ ነባሪ 256 KiB፣ `POST /v1/responses` ጨምሮ)** ተመሳሳይ** ማምለጥ.
+[#10437](https://github.com/kumarsumit68439-code/nexus-ai/pull/10437) `tryAcquireHealthyHeadroom` ጨምሯል ስለዚህ ክምር `NEXUSAI_CHAT_ADMISSION_HEAP_SHED_RATIO` በታች በሚሆንበት ጊዜ ሁለተኛ መዋቅራዊ-ከባድ ጥያቄ ይቀበላል። በ `admitChatRequest` ጥቅም ላይ የዋለው የ BYTE መንገድ (አካላት ≥ `NEXUSAI_CHAT_LARGE_BODY_BYTES`፣ ነባሪ 256 KiB፣ `POST /v1/responses` ጨምሮ)** ተመሳሳይ** ማምለጥ.
 
 የሚደገፈው ይህ ነው።** አንድ-ሂደት** ከሁለት በላይ በተመሳሳይ ረጅም SSE `/v1/responses` አዘገጃጀት: ዋና + ጤናማ-ዋና ክፍል ለማሳደግ ክምር እና ሂደት-ሰፊ የበረራ-ባይት በጀት (`NEXUSAI_CHAT_MAX_INFLIGHT_BYTES` / #10110) እስከሚፈቅደው ድረስ ብቻ። በአስር የረጅም SSE ደንበኞች (40-50) ያ የማህደረ ትውስታ-በጀት ጥያቄ እንጂ የጠንካራ “ከፍተኛ 2” የምርት ገደብ አይደለም። የግፊት ክምር አሁንም እንደገና ሊሞከር በሚችል `503` ስለሚፈስ #7849 ተመልሶ አይመጣም።
 

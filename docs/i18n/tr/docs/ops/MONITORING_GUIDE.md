@@ -215,7 +215,7 @@ livenessProbe:
 
 **Yapamaz** nokta kübelet** canlılık** `/api/monitoring/health`. Bu yol gerçek DB/monitoring işini yapar ve yük altında yanlış pozitif olur.
 
-İlgili: [#10052](https://github.com/cheaper-inference/NexusAI/issues/10052) (olay döngüsü meşgulken araştırır), [#9685](https://github.com/cheaper-inference/NexusAI/issues/9685) / [#10055](https://github.com/cheaper-inference/NexusAI/pull/10055) (katalog fiyatlandırma domuzu), [#10117](https://github.com/cheaper-inference/NexusAI/issues/10117) (sıkıştırma belirteci sayımı domuzu).
+İlgili: [#10052](https://github.com/kumarsumit68439-code/nexus-ai/issues/10052) (olay döngüsü meşgulken araştırır), [#9685](https://github.com/kumarsumit68439-code/nexus-ai/issues/9685) / [#10055](https://github.com/kumarsumit68439-code/nexus-ai/pull/10055) (katalog fiyatlandırma domuzu), [#10117](https://github.com/kumarsumit68439-code/nexus-ai/issues/10117) (sıkıştırma belirteci sayımı domuzu).
 
 ### systemd watchdog (dondurulmuş olay döngüsü)
 

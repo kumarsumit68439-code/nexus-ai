@@ -48,7 +48,7 @@ Kad laidiens tiek saskaņots, tiek atvērta marķiera problēma ar apzīmējumu 
 Pirms pieņemat, ka vēlamā filiāle ir apvienojama, pārbaudiet, vai nav iesaldēta:
 
 ```bash
-gh issue list --repo cheaper-inference/NexusAI --label release-freeze --state open
+gh issue list --repo kumarsumit68439-code/nexus-ai --label release-freeze --state open
 ```
 
 Sapludināšanas mehānika (īpašnieks `queue` etiķete → Mergify) ir dokumentēta failā [MERGE_TRAIN.md](./MERGE_TRAIN.md).

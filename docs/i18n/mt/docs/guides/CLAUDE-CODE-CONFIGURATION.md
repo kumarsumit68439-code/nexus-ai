@@ -71,7 +71,7 @@ Id-direttorju tax-xogħol huwa differenti bejn il-magni, u għalhekk l-istess re
 | Header                     | Valur                                                            |
 | -------------------------- | ---------------------------------------------------------------- |
 | `x-nexusai-project`      | Isem tal-proġett, eż `nexusai`                                 |
-| `x-nexusai-project-repo` | Remote normalizzat, eż. `github.com/cheaper-inference/NexusAI` |
+| `x-nexusai-project-repo` | Remote normalizzat, eż. `github.com/kumarsumit68439-code/nexus-ai` |
 
 It-tnejn jinqraw biss għall-attribuzzjoni; huma qatt ma jintbagħtu lill-fornitur upstream.
 

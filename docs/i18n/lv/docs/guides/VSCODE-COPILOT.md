@@ -8,13 +8,13 @@
 
 |                              |                                                                                                                                                      |
 | ---------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------- |
-| **Instalēt (VS kods)**       | [Tirgus → `diegosouzapw.omnicopilot`](https://marketplace.visualstudio.com/items?itemName=diegosouzapw.omnicopilot)                                  |
-| **Instalēšana (Atvērt VSX)** | [Lai atvērtu VSX](https://open-vsx.org/extension/diegosouzapw/omnicopilot) — ir nepieciešams saderīgs valodas modeļa nodrošinātājs un APIs tērzēšana |
+| **Instalēt (VS kods)**       | [Tirgus → `kumarsumit68439-code.omnicopilot`](https://marketplace.visualstudio.com/items?itemName=kumarsumit68439-code.omnicopilot)                                  |
+| **Instalēšana (Atvērt VSX)** | [Lai atvērtu VSX](https://open-vsx.org/extension/kumarsumit68439-code/omnicopilot) — ir nepieciešams saderīgs valodas modeļa nodrošinātājs un APIs tērzēšana |
 | **Avots / problēmas**        | [github.com/cheaper-inference/OmniCopilot](https://github.com/cheaper-inference/OmniCopilot) (MIT)                                                   |
 | **Nepieciešams**             | VS kods 1.104 + (1.122 +, lai to izmantotu bez GitHub pierakstīšanās vai Copilot plāna)                                                              |
 | **Pašreizējais izlaidums**   | OmniCopilot v1.5.5 abos veikalos (izlaists 2026-12-13)                                                                                               |
 
-Saglabāt momentuzņēmumu ieslēgts** 2026-12-02 (13:25 UTC)** , pašreizējais laidiens:** 54 469 Marketplace instalēšanas reizes** un** 23 856 atvērtas VSX lejupielādes** . Tie ir dažādi veikala rādītāji, nevis apvienots lietotāju skaits. Avoti: [Marketplace](https://marketplace.visualstudio.com/items?itemName=diegosouzapw.omnicopilot) un [Open VSX API](https://open-vsx.org/api/diegosouzapw/omnicopilot/latest).
+Saglabāt momentuzņēmumu ieslēgts** 2026-12-02 (13:25 UTC)** , pašreizējais laidiens:** 54 469 Marketplace instalēšanas reizes** un** 23 856 atvērtas VSX lejupielādes** . Tie ir dažādi veikala rādītāji, nevis apvienots lietotāju skaits. Avoti: [Marketplace](https://marketplace.visualstudio.com/items?itemName=kumarsumit68439-code.omnicopilot) un [Open VSX API](https://open-vsx.org/api/kumarsumit68439-code/omnicopilot/latest).
 
 Atvērtā VSX pieejamība pati par sevi nenodrošina saderību ar katru redaktoru, kas izmanto šo reģistru. Pārbaudiet redaktora tērzēšanas un valodas modeļa API atbalstu.
 
@@ -90,7 +90,7 @@ npm start
 | `npm install -g nexusai` | Publicētajā pakotnē tiek piegādāts iepriekš izveidots — komplekts no avota                                                         |
 | Docker attēls              | `docker build --build-arg DASHBOARD_ALLOW_EMBED=vscode -t nexusai:embed .` — Docker Hub iepriekš iebūvētais attēls nav iespējots |
 
-Ja nav iespējotas iegulšanas versijas, lapa atsakās tikt ierāmēta, paplašinājums to konstatē no atbildes galvenēm un atgriežas ārējā pārlūkprogrammā. — nekas nesabojājas, un tā vienreiz saka. Skatiet [`ENVIRONMENT.md`](../reference/ENVIRONMENT.md) un izdodiet [#10273](https://github.com/cheaper-inference/NexusAI/issues/10273).
+Ja nav iespējotas iegulšanas versijas, lapa atsakās tikt ierāmēta, paplašinājums to konstatē no atbildes galvenēm un atgriežas ārējā pārlūkprogrammā. — nekas nesabojājas, un tā vienreiz saka. Skatiet [`ENVIRONMENT.md`](../reference/ENVIRONMENT.md) un izdodiet [#10273](https://github.com/kumarsumit68439-code/nexus-ai/issues/10273).
 
 ---
 

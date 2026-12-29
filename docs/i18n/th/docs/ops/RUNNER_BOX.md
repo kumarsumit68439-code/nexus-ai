@@ -61,7 +61,7 @@ worker จะรายงานว่างานถูกยกเลิก แ
 `KillMode=process` ค่าเริ่มต้นของ runner จะปล่อยให้ `Runner.Worker → npm → next-build`
 ทำงานต่อไปเมื่อ unit ถูกหยุดหรือรีสตาร์ต — บิลด์กำพร้าจะยังคงใช้ RAM และ
 CPU โดยไม่มีงานผูกอยู่ NexusAI unit ทุกตัวมี drop-in
-(`/etc/systemd/system/actions.runner.diegosouzapw-NexusAI.<name>.service.d/10-killmode.conf`)
+(`/etc/systemd/system/actions.runner.kumarsumit68439-code-NexusAI.<name>.service.d/10-killmode.conf`)
 ที่กำหนด `KillMode=mixed`: ส่ง SIGTERM ไปยัง listener ก่อน แล้วจึงส่ง SIGKILL ไปยัง cgroup ทั้งหมดเมื่อถึง
 `TimeoutStop` การตั้งค่านี้จะมีผลเมื่อรีสตาร์ต unit ครั้งถัดไป — รีสตาร์ต **ครั้งละหนึ่ง runner
 และเฉพาะเมื่อไม่มีงานอยู่เท่านั้น** โดยให้การตรวจสอบว่าไม่มีงานและการรีสตาร์ตอยู่ในคำสั่งเดียวกัน

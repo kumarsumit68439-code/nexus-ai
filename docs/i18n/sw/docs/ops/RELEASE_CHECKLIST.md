@@ -36,7 +36,7 @@ npm run test:e2e           # si lazima lakini inapendekezwa
 
 `npm-publish.yml` inachapisha kupitia** npm Uchapishaji Unaoaminika (OIDC)** kwa chaguo-msingi: kazi ya `stage-npm` (iliyopangishwa na github) hubadilisha ishara ya kitambulisho cha GitHub kwa kitambulisho cha npm cha muda mfupi kwa ajili hiyo — no tokeni ya npm ya muda mrefu katika hifadhi ya siri, hakuna haraka ya 2FA, asili iliyoambatishwa. Hiyo ni vikwazo vya bypass npm sasa kwamba tokeni zinazoruka 2FA zinarejeshwa; inarejesha mtiririko wa kiotomatiki kabisa ambao mradi ulikuwa nao hadi v3.8.48 huku ukiweka dhamana ya WS1.3 (ishara iliyovuja haiwezi kuchapisha peke yake — hakuna tokeni).
 
-**Usanidi wa mara moja (mmiliki):** npmjs.com → kifurushi `nexusai` → Mipangilio → _Mchapishaji Anayeaminika_ → GitHub: mmiliki `diegosouzapw`, repo `NexusAI`, mtiririko wa kazi `npm-publish.yml` (mazingira: hakuna). Hadi hiyo ipo, hatua ya kiotomatiki itashindwa na `ENEEDAUTH`: tuma tena na `publish_mode=staged` (chini) au `direct`.
+**Usanidi wa mara moja (mmiliki):** npmjs.com → kifurushi `nexusai` → Mipangilio → _Mchapishaji Anayeaminika_ → GitHub: mmiliki `kumarsumit68439-code`, repo `NexusAI`, mtiririko wa kazi `npm-publish.yml` (mazingira: hakuna). Hadi hiyo ipo, hatua ya kiotomatiki itashindwa na `ENEEDAUTH`: tuma tena na `publish_mode=staged` (chini) au `direct`.
 
 Tuma `npm-publish.yml` kwenye ref ya mgombea na `dry_run=true` ili kuthibitisha tarball yake na kusakinisha matrix bila uchapishaji. Muhtasari wa kukimbia unarekodi SHA-256.
 
@@ -59,9 +59,9 @@ Mtiririko wa kazi wa npm-publish hauchapishi tena moja kwa moja: hupakia tarball
 
 **Docker Hub `latest` (inahitajika kwa kila uchapishaji SemVer thabiti):** mtiririko wa kazi `docker-publish` lazima uweke alama** zote mbili** `X.Y.Z` na, `should-promote-latest.sh` inapokubali hii ndiyo SemVer imara zaidi, `:latest` pamoja na** digest sawa** . Baada ya kazi: Hub `latest` digest ni sawa na SemVer digest na `last_updated` kusogezwa. Usiache `:latest` kwenye muundo wa zamani wakati maelezo ya kutolewa yanazungumza juu ya marekebisho ambayo yanapatikana tu kwenye git. Tunga vianzio vya haraka tumia `:latest`; GitOps inapaswa kuendelea kubana `X.Y.Z`. Tazama [njia za kutolewa za Docker](../guides/DOCKER_GUIDE.md#release-channels) na #10317.
 
-**Docker Hub hazina ya shirika (`cheaperinference/nexusai`):** Docker Hub haiwezi kuhamisha hazina kati ya nafasi za majina, kwa hivyo `diegosouzapw/nexusai` huhifadhi historia yake ya kuvuta na kila toleo, na kazi ya `mirror-org-dockerhub` ya nakala za `docker-publish` kila toleo lililotolewa (na `:latest` linapokuzwa) kutoka `ghcr.io/cheaper-inference/nexusai` hadi hazina ya shirika. Inahitaji siri za `DOCKERHUB_ORG_USERNAME` / `DOCKERHUB_ORG_TOKEN` ; bila wao kazi inabaki kuwa ya kijani na onyo la "Docker Hub org mirror" na sajili zingine huchapisha kawaida. Ili kuchapisha toleo lililotolewa hapo baadaye, endesha** Vitendo → Vioo Docker picha kwa Docker Hub org → Endesha mtiririko wa kazi** na `version=X.Y.Z` (na `promote_latest` kwa toleo thabiti zaidi): inakili picha zilizopo, hakuna ujenzi tena. Muhtasari wa Docker Hub ya hazina hiyo umewekwa kwa mkono: API ambazo huihariri hukataa Ishara za Ufikiaji wa Shirika. Bandika yaliyomo katika `deploy/dockerhub/README.md`, faili sawa na uchapishaji wa kazi hutuma kwa `diegosouzapw/nexusai`.
+**Docker Hub hazina ya shirika (`kumarsumit68439-code/nexusai`):** Docker Hub haiwezi kuhamisha hazina kati ya nafasi za majina, kwa hivyo `kumarsumit68439-code/nexusai` huhifadhi historia yake ya kuvuta na kila toleo, na kazi ya `mirror-org-dockerhub` ya nakala za `docker-publish` kila toleo lililotolewa (na `:latest` linapokuzwa) kutoka `ghcr.io/cheaper-inference/nexusai` hadi hazina ya shirika. Inahitaji siri za `DOCKERHUB_ORG_USERNAME` / `DOCKERHUB_ORG_TOKEN` ; bila wao kazi inabaki kuwa ya kijani na onyo la "Docker Hub org mirror" na sajili zingine huchapisha kawaida. Ili kuchapisha toleo lililotolewa hapo baadaye, endesha** Vitendo → Vioo Docker picha kwa Docker Hub org → Endesha mtiririko wa kazi** na `version=X.Y.Z` (na `promote_latest` kwa toleo thabiti zaidi): inakili picha zilizopo, hakuna ujenzi tena. Muhtasari wa Docker Hub ya hazina hiyo umewekwa kwa mkono: API ambazo huihariri hukataa Ishara za Ufikiaji wa Shirika. Bandika yaliyomo katika `deploy/dockerhub/README.md`, faili sawa na uchapishaji wa kazi hutuma kwa `kumarsumit68439-code/nexusai`.
 
-Mtiririko sawa wa kazi pia hunakili kila toleo kwenye kifurushi cha zamani cha GHCR `ghcr.io/diegosouzapw/nexusai` hadi 2027-06-30, kwa hivyo usakinishaji ambao bado umebandikwa uendelee kusasishwa; faharisi yake hubeba maelezo ya "kuhamishwa hadi `ghcr.io/cheaper-inference/nexusai`". Inahitaji siri `GHCR_LEGACY_TOKEN` (ishara ya kawaida ya ufikiaji wa kibinafsi ya `diegosouzapw` na `write:packages`); bila hiyo kazi hiyo inaruka na onyo la "Legacy GHCR rukaruka" onyo.
+Mtiririko sawa wa kazi pia hunakili kila toleo kwenye kifurushi cha zamani cha GHCR `ghcr.io/kumarsumit68439-code/nexusai` hadi 2027-06-30, kwa hivyo usakinishaji ambao bado umebandikwa uendelee kusasishwa; faharisi yake hubeba maelezo ya "kuhamishwa hadi `ghcr.io/cheaper-inference/nexusai`". Inahitaji siri `GHCR_LEGACY_TOKEN` (ishara ya kawaida ya ufikiaji wa kibinafsi ya `kumarsumit68439-code` na `write:packages`); bila hiyo kazi hiyo inaruka na onyo la "Legacy GHCR rukaruka" onyo.
 
 ### Picha ya mgombea wa toleo lililogandishwa
 
@@ -71,7 +71,7 @@ Mtiririko sawa wa kazi pia hunakili kila toleo kwenye kifurushi cha zamani cha G
 
 Mara tu mtiririko wa kazi unapofikia tawi chaguo-msingi, [utiririshaji wa picha wa DigitalOcean Marketplace](../../.github/workflows/digitalocean-marketplace.yml) unaweza kufuata mafanikio** Chapisha kwa Docker Hub** kimbia kwa lebo thabiti. Tofauti ya hazina `DO_MARKETPLACE_AUTO` hubadilika kuwa utumaji mwenyewe wakati tu haijawekwa au `off`. Tumia `build` kwa muhtasari na jaribio la moshi HTTPS au `submit` pia kutuma picha iliyojaribiwa kwa ukaguzi. Kiotomatiki huendesha matoleo ya kuruka na muhtasari uliopo.
 
-Tuma mwenyewe na toleo la toleo ili kuunda upya. `submit=false` chaguo-msingi hujenga na kupima moshi; `submit=true` pia inawasilisha. Vichochezi vyote viwili vinahitaji muhtasari unaolingana wa lebo ya kutolewa na `cheaperinference/nexusai:latest`. Tazama [kifurushi cha picha](../../deploy/digitalocean/README.md) kwa vitambulisho na uthibitishaji wa uorodheshaji.
+Tuma mwenyewe na toleo la toleo ili kuunda upya. `submit=false` chaguo-msingi hujenga na kupima moshi; `submit=true` pia inawasilisha. Vichochezi vyote viwili vinahitaji muhtasari unaolingana wa lebo ya kutolewa na `kumarsumit68439-code/nexusai:latest`. Tazama [kifurushi cha picha](../../deploy/digitalocean/README.md) kwa vitambulisho na uthibitishaji wa uorodheshaji.
 
 ## Njia ya Haraka ya Hotfix (lebo `hotfix`)
 
@@ -385,19 +385,19 @@ Endesha ukataji halisi wakati kigandishi cha 3.9.0 bado kiko wazi — matawi huu
 
 ```bash
 # 1. Dry-run on the current tip with rehearsal parameters
-npm run release:dry-run-lts-cut -- --target-version 3.8.58 --previous-tag v3.8.57 \
+npm run release:dry-run-lts-cut -- --target-version 3.8.58 --previous-tag v1.0.0 \
   --advisory freeze,base-green
 
 # 2. Execute against a FORK remote (origin, or any remote whose URL is the canonical
 #    repository, is refused; every step asks for confirmation on the terminal)
 git remote add rehearsal https://github.com/<you>/NexusAI.git
 node scripts/release/dry-run-lts-cut.mjs --execute --remote rehearsal \
-  --target-version 3.8.58 --previous-tag v3.8.57 --advisory freeze,base-green
+  --target-version 3.8.58 --previous-tag v1.0.0 --advisory freeze,base-green
 
 # 3. Exercise the dormant workflows in the fork (workflow_dispatch where the dry-run
 #    reports a canonical-repository pin), then roll back
 node scripts/release/dry-run-lts-cut.mjs --execute --rollback --remote rehearsal \
-  --target-version 3.8.58 --previous-tag v3.8.57 --advisory freeze,base-green
+  --target-version 3.8.58 --previous-tag v1.0.0 --advisory freeze,base-green
 ```
 
 Ahadi ya kuendeleza bump imejengwa na git plumbing (hakuna mti unaofanya kazi unaoguswa) na hugonga faili tano sawa na ahadi ya kufunguliwa kwa mzunguko: `package.json`, `open-sse/package.json`, `electron/package.json`, `package-lock.json` na `docs/openapi.yaml`. Sehemu ya `[4.0.0]` CHANGELOG na vioo vyake vya i18n hufunguliwa kwenye `develop` baadaye, kabla ya PR yake ya kwanza. Hati haibadilishi npm dist-tags — jizoeze zile zilizo kwenye kifurushi cha mwanzo.
@@ -410,7 +410,7 @@ Ahadi ya kuendeleza bump imejengwa na git plumbing (hakuna mti unaofanya kazi un
 gh workflow run preview-artifact.yml -f pr_number=<N>   # or add the `preview-artifact` label
 gh run download <run-id> --name preview-artifact-pr<N>-<sha7> --dir preview
 cd preview && sha256sum -c SHA256SUMS
-gh attestation verify nexusai-*.tgz --repo cheaper-inference/NexusAI
+gh attestation verify nexusai-*.tgz --repo kumarsumit68439-code/nexus-ai
 npm install -g ./nexusai-*.tgz                          # preview install
 ```
 

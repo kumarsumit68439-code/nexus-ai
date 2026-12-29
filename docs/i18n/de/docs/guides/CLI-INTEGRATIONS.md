@@ -244,7 +244,7 @@ Beide Formen schreiben einen 5-Tauchgang** Authentifizierungsprofil** , und jede
 
 Der API -Schlüssel wird an 5dive weitergegeben** stdin** (`--api-key=-`), daher erscheint es nie in der `ps` -Ausgabe.
 
-Richten Sie das Profil auf einen NexusAI** Combo** Anstelle eines einzelnen Modells ist es das, was den Failover des Flottenanbieters auslöst: Als der primäre Endpunkt mitten in der auf [#11578](https://github.com/cheaper-inference/NexusAI/issues/11578) aufgezeichneten Ausführung einen Harddown erlitt, schloss der Agent seine verbleibenden Schritte im Fallback ab und zeigte den Ausfall nie an.
+Richten Sie das Profil auf einen NexusAI** Combo** Anstelle eines einzelnen Modells ist es das, was den Failover des Flottenanbieters auslöst: Als der primäre Endpunkt mitten in der auf [#11578](https://github.com/kumarsumit68439-code/nexus-ai/issues/11578) aufgezeichneten Ausführung einen Harddown erlitt, schloss der Agent seine verbleibenden Schritte im Fallback ab und zeigte den Ausfall nie an.
 
 ---
 

@@ -4,7 +4,7 @@
 
 ## Why this and not `@nexusai/opencode-provider`?
 
-`@nexusai/opencode-provider` is the legacy config-generator package — it writes a frozen `provider.nexusai` block into `opencode.json` with a **hardcoded list of 8 models** ([`NEXUSAI_DEFAULT_OPENCODE_MODELS`](https://github.com/cheaper-inference/NexusAI/blob/main/%40nexusai/opencode-provider/src/index.ts#L48-L56)). It works on the CLI but in the **OpenCode Desktop / Web** builds (Tauri / Electron) the runtime re-runs the model picker and the static block surfaces only a few of those — and they drift behind the live NexusAI catalog.
+`@nexusai/opencode-provider` is the legacy config-generator package — it writes a frozen `provider.nexusai` block into `opencode.json` with a **hardcoded list of 8 models** ([`NEXUSAI_DEFAULT_OPENCODE_MODELS`](https://github.com/kumarsumit68439-code/nexus-ai/blob/main/%40nexusai/opencode-provider/src/index.ts#L48-L56)). It works on the CLI but in the **OpenCode Desktop / Web** builds (Tauri / Electron) the runtime re-runs the model picker and the static block surfaces only a few of those — and they drift behind the live NexusAI catalog.
 
 This plugin solves that by:
 
@@ -342,7 +342,7 @@ A typical NexusAI instance serves 600+ models. The OpenCode TUI/CLI picker becom
 - Both compose with `usableOnly` (all filters AND together: a model must pass usableOnly AND visibleModels AND not be in hiddenModels).
 - Unset or empty = no filter (current behavior).
 
-[`@nexusai/opencode-provider`](https://github.com/cheaper-inference/NexusAI/tree/main/%40nexusai/opencode-provider) is the existing config-generator package — it writes a frozen `provider.<id>` block into `opencode.json` at build time. This plugin is the runtime integration.
+[`@nexusai/opencode-provider`](https://github.com/kumarsumit68439-code/nexus-ai/tree/main/%40nexusai/opencode-provider) is the existing config-generator package — it writes a frozen `provider.<id>` block into `opencode.json` at build time. This plugin is the runtime integration.
 
 |                   | `@nexusai/opencode-plugin` (this) | `@nexusai/opencode-provider`    |
 | ----------------- | ----------------------------------- | --------------------------------- |

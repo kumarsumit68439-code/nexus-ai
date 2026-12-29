@@ -970,7 +970,7 @@
       "notRequired": "Radar ei vaja praegu GitHub tähte.",
       "forgotten": "Radari tähe luba kustutati.",
       "not_starred": "Me ei leidnud teie tähte veel. Tähistage hoidla tärniga ja kontrollige seejärel uuesti.",
-      "recheckHint": "Külastage saiti https://github.com/cheaper-inference/NexusAI, ja seejärel käivitage nexusai radar star --recheck.",
+      "recheckHint": "Külastage saiti https://github.com/kumarsumit68439-code/nexus-ai, ja seejärel käivitage nexusai radar star --recheck.",
       "expired": "GitHub luba aegus. Käivitage käsk uuesti.",
       "denied": "GitHub volitus lükati tagasi.",
       "tryLater": "Radari tähega kinnitamine pole ajutiselt saadaval. Proovige hiljem uuesti.",

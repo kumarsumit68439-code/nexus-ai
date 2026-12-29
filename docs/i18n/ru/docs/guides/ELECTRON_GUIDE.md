@@ -39,7 +39,7 @@ NexusAI представляет кроссплатформенное насто
 | `electron-builder`       | `^26.18.0`                                                                   |
 | `electron-updater`       | `^6.8.11`                                                                    |
 | `better-sqlite3`         | root `^13.0.3` (предварительная сборка Node-API — без перестройки Electron ) |
-| Версия приложения        | `3.8.56`                                                                     |
+| Версия приложения        | `1.0.0`                                                                     |
 | Идентификатор приложения | `online.nexusai.desktop`                                                   |
 | Название продукта        | `NexusAI`                                                                  |
 
@@ -208,7 +208,7 @@ spawn(process.execPath, [serverScript], {
 
 ## Автообновление
 
-Использует `electron-updater` с поставщиком GitHub (`cheaper-inference/NexusAI`).
+Использует `electron-updater` с поставщиком GitHub (`kumarsumit68439-code/nexus-ai`).
 
 - `autoDownload = false`, `autoInstallOnAppQuit = true`
 - События, пересылаемые в рендерер через `update-status` IPC: `checking`, `available`, `not-available`, `downloading` (с `percent`), `downloaded`, `error`
@@ -327,7 +327,7 @@ npm run electron:build:win
 - `NexusAI-X.Y.Z-mac.dmg`, `NexusAI-X.Y.Z-arm64-mac.dmg` (macOS)
 - `NexusAI-X.Y.Z.AppImage`, `nexusai-desktop_X.Y.Z_amd64.deb` (Linux)
 
-Релизы публикуются в GitHub Releases (`cheaper-inference/NexusAI`), где `electron-updater` также проверяет наличие новых версий.
+Релизы публикуются в GitHub Releases (`kumarsumit68439-code/nexus-ai`), где `electron-updater` также проверяет наличие новых версий.
 
 ## Поиск неисправностей
 

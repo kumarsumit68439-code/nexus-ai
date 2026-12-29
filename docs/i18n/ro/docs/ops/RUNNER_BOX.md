@@ -43,7 +43,7 @@ Regula de 75 de minute nu detectează o compilare la care GitHub a renunțat dej
 
 ## Unitățile runnerilor: KillMode
 
-Valoarea implicită `KillMode=process` a runnerului lasă procesele `Runner.Worker → npm → next-build` active când o unitate este oprită sau repornită — o compilare orfană continuă să consume RAM și CPU fără nicio sarcină atașată. Fiecare unitate NexusAI are un fișier drop-in (`/etc/systemd/system/actions.runner.diegosouzapw-NexusAI.<name>.service.d/10-killmode.conf`) cu `KillMode=mixed`: mai întâi SIGTERM către procesul listener, apoi SIGKILL către întregul cgroup la `TimeoutStop`. Acesta intră în vigoare la următoarea repornire a unității — reporniți **câte un runner pe rând, numai când este inactiv**, efectuând verificarea stării de inactivitate și repornirea în aceeași comandă.
+Valoarea implicită `KillMode=process` a runnerului lasă procesele `Runner.Worker → npm → next-build` active când o unitate este oprită sau repornită — o compilare orfană continuă să consume RAM și CPU fără nicio sarcină atașată. Fiecare unitate NexusAI are un fișier drop-in (`/etc/systemd/system/actions.runner.kumarsumit68439-code-NexusAI.<name>.service.d/10-killmode.conf`) cu `KillMode=mixed`: mai întâi SIGTERM către procesul listener, apoi SIGKILL către întregul cgroup la `TimeoutStop`. Acesta intră în vigoare la următoarea repornire a unității — reporniți **câte un runner pe rând, numai când este inactiv**, efectuând verificarea stării de inactivitate și repornirea în aceeași comandă.
 
 ## Reguli de funcționare
 

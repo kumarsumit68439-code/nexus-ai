@@ -196,7 +196,7 @@ Pontos de toque:
 
 - `open-sse/executors/antigravity.ts` — lê `process.env.ANTIGRAVITY_CREDITS`
 - canalização de credenciais `src/lib/oauth/providers/antigravity.ts` —
-- Relatório original do incidente: Discussão [#1183](https://github.com/cheaper-inference/NexusAI/discussions/1183)
+- Relatório original do incidente: Discussão [#1183](https://github.com/kumarsumit68439-code/nexus-ai/discussions/1183)
 
 ### Sidecar Go TLS opcional para o perfil `cli`
 

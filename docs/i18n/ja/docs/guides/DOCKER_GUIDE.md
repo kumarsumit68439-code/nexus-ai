@@ -39,7 +39,7 @@ docker run -d \
   --stop-timeout 40 \
   -p 20128:20128 \
   -v nexusai-data:/app/data \
-  cheaperinference/nexusai:latest
+  kumarsumit68439-code/nexusai:latest
 ```
 
 ## 環境ファイルあり
@@ -55,7 +55,7 @@ docker run -d \
   --env-file .env \
   -p 20128:20128 \
   -v nexusai-data:/app/data \
-  cheaperinference/nexusai:latest
+  kumarsumit68439-code/nexusai:latest
 ```
 
 ## Docker Compose
@@ -323,7 +323,7 @@ Dockerでのメモリの動作:
 
 ### コーディングエージェント用のランタイムRAM
 
-1 GiB Dockerデフォルトは、実稼働サイズではなく、 dashboard/light-chatフロアです。長い`POST /v1/responses`本体 (数百のメッセージ、数十のツール) は、圧縮中に複数のメモリ内グラフを保持します。 2 つの重複する~ 3 MiB / ~ 750k トークン要求により、V8 が一度に中止されました。** GiB** old-space (`FATAL ERROR: Reached heap limit`) と 16 GiB cgroup OOMもヒットしました。 [#7849](https://github.com/cheaper-inference/NexusAI/issues/7849)参照してください。
+1 GiB Dockerデフォルトは、実稼働サイズではなく、 dashboard/light-chatフロアです。長い`POST /v1/responses`本体 (数百のメッセージ、数十のツール) は、圧縮中に複数のメモリ内グラフを保持します。 2 つの重複する~ 3 MiB / ~ 750k トークン要求により、V8 が一度に中止されました。** GiB** old-space (`FATAL ERROR: Reached heap limit`) と 16 GiB cgroup OOMもヒットしました。 [#7849](https://github.com/kumarsumit68439-code/nexus-ai/issues/7849)参照してください。
 
 サイズ**ヒープ上の cgroup `--memory`** —ネイティブ バッファー、 SQLite、および圧縮中間バッファーは V8 の外部にあります。
 
@@ -339,7 +339,7 @@ Dockerでのメモリの動作:
 ```bash
 docker run -d --name nexusai --restart unless-stopped --stop-timeout 40 \
   -e NEXUSAI_MEMORY_MB=8192 --memory=10g \
-  -p 127.0.0.1:20128:20128 -v nexusai-data:/app/data cheaperinference/nexusai:latest
+  -p 127.0.0.1:20128:20128 -v nexusai-data:/app/data kumarsumit68439-code/nexusai:latest
 ```
 
 ## 重要な環境変数
@@ -385,12 +385,12 @@ docker compose --profile base up -d --build
 
 ### 事前に構築されたルート イメージ+ランタイム サブパス
 
-公開された`cheaperinference/nexusai:*`イメージは、ドメイン ルート用に構築されます。実行時に`NEXUSAI_BASE_PATH`を設定することもできます。コンテナーは起動時にバンドルにパッチを 1 回適用します。一致するパブリックオリジンとペアリングします。
+公開された`kumarsumit68439-code/nexusai:*`イメージは、ドメイン ルート用に構築されます。実行時に`NEXUSAI_BASE_PATH`を設定することもできます。コンテナーは起動時にバンドルにパッチを 1 回適用します。一致するパブリックオリジンとペアリングします。
 
 ```yaml
 services:
   nexusai:
-    image: cheaperinference/nexusai:latest
+    image: kumarsumit68439-code/nexusai:latest
     environment:
       NEXUSAI_BASE_PATH: /nexusai
       NEXT_PUBLIC_BASE_URL: https://myhostname.example.com/nexusai
@@ -417,7 +417,7 @@ Caddy の自動SSLプロビジョニングを使用して、NexusAI安全に公�
 ```yaml
 services:
   nexusai:
-    image: cheaperinference/nexusai:latest
+    image: kumarsumit68439-code/nexusai:latest
     container_name: nexusai
     restart: unless-stopped
     volumes:
@@ -464,10 +464,10 @@ Docker デプロイメント向けのダッシュボードでは、`Dashboard �
 
 | 画像                         | タグ     | サイズ       | 説明                                                       |
 | ---------------------------- | -------- | ------------ | ---------------------------------------------------------- |
-| `cheaperinference/nexusai` | `latest` | ~ 530 MB圧縮 | 最高**出版された**安定版SemVer ( git `main`ではありません) |
-| `cheaperinference/nexusai` | `3.8.54` | ~ 530 MB圧縮 | このクラスのタグをGitOpsに固定します                       |
+| `kumarsumit68439-code/nexusai` | `latest` | ~ 530 MB圧縮 | 最高**出版された**安定版SemVer ( git `main`ではありません) |
+| `kumarsumit68439-code/nexusai` | `3.8.54` | ~ 530 MB圧縮 | このクラスのタグをGitOpsに固定します                       |
 
-The same images are published to three repositories, with the same per-architecture digests: `cheaperinference/nexusai` (Docker Hub, the Cheaper Inference organization, from 3.8.53 on), `ghcr.io/cheaper-inference/nexusai` and the legacy `diegosouzapw/nexusai`, which keeps its pull history and still receives every release. Existing `diegosouzapw/nexusai` deployments keep updating; switching the image name is optional. The `:next` / `:next-web` pre-release channel below is published to `diegosouzapw/nexusai` and GHCR only.
+The same images are published to three repositories, with the same per-architecture digests: `kumarsumit68439-code/nexusai` (Docker Hub, the Cheaper Inference organization, from 3.8.53 on), `ghcr.io/cheaper-inference/nexusai` and the legacy `kumarsumit68439-code/nexusai`, which keeps its pull history and still receives every release. Existing `kumarsumit68439-code/nexusai` deployments keep updating; switching the image name is optional. The `:next` / `:next-web` pre-release channel below is published to `kumarsumit68439-code/nexusai` and GHCR only.
 
 マルチプラットフォーム マニフェスト: `linux/amd64` + `linux/arm64`ネイティブ (Apple Silicon、 AWS Graviton、Raspberry Pi)。 Docker一致するアーキテクチャを自動的に選択します。 ARMホスト上でAMD64エミュレーションを強制する必要がある場合は、 `--platform linux/amd64`を渡します。
 
@@ -502,8 +502,8 @@ NexusAI 、安定リリース、アクティブなリリース ブランチ テ�
 `next`チャネルは、現在のデフォルトの`release/v*`ブランチにプッシュされるたびに再構築され、 AMD64とARM64両方に対して公開されます。古いメンテナンス ブランチはこれを上書きできません。このチャネルは、次の安定したタグがカットされる前に、アクティブなリリース ブランチにマージされた修正のプル可能なイメージを提供します。
 
 ```bash
-docker pull diegosouzapw/nexusai:next
-docker pull diegosouzapw/nexusai:next-web
+docker pull kumarsumit68439-code/nexusai:next
+docker pull kumarsumit68439-code/nexusai:next-web
 ```
 
 Docker Compose の場合、選択したプロファイルで使用されるイメージ タグをオーバーライドし、サービスをプルして再作成します。
@@ -511,7 +511,7 @@ Docker Compose の場合、選択したプロファイルで使用されるイ�
 ```yaml
 services:
   nexusai:
-    image: diegosouzapw/nexusai:next
+    image: kumarsumit68439-code/nexusai:next
 ```
 
 ```bash
@@ -524,14 +524,14 @@ docker compose up -d
 `next`は、フローティングのプレリリース チャネルです。アクティブなリリース ブランチにプッシュすると変更される可能性があり、**運用環境での使用はサポートされていません**。特定のビルドを評価するときにイメージ ダイジェストをピン留めします。
 
 ```bash
-docker pull diegosouzapw/nexusai:next
-docker image inspect diegosouzapw/nexusai:next --format '{{index .RepoDigests 0}}'
+docker pull kumarsumit68439-code/nexusai:next
+docker image inspect kumarsumit68439-code/nexusai:next --format '{{index .RepoDigests 0}}'
 ```
 
 テストする前に、 NexusAIデータ ボリュームまたはバインド マウントされたデータ ディレクトリをバックアップします。ロールバックするには、以前に使用した安定バージョンまたはダイジェストを復元し、コンテナーを再作成します。
 
 ```bash
-docker pull cheaperinference/nexusai:<stable-version>
+docker pull kumarsumit68439-code/nexusai:<stable-version>
 docker compose up -d
 ```
 
@@ -656,7 +656,7 @@ spec:
 
 `preStop` sleep により、kube はSIGTERMの前にサービス エンドポイントをドロップできるようになります。**新しい**死にかけているプロセスにトラフィックが到達しなくなります。実行中の`/v1/responses` SSEは、ヘビーウェイト アドミッション リース (#11015) を介して`SHUTDOWN_TIMEOUT_MS` (デフォルトは 30 秒) まで排出されます。まだプロセスに到達する新しいリクエストは、 `503` + `Retry-After: 5`を取得します。交換の準備ができるまでの空のエンドポイントのギャップの再作成は、プローブの設定ミスではなく、 SQLiteトポロジであるハード停止—のままです。
 
-外部Postgres /マルチライターHAは**ない**文書化されたストックパス。 HAが必要な場合は、単一のレプリカを保持するか、プロジェクトがテストして個別に文書化したトポロジを実行します。 Postgres/MySQL作業は[#8075](https://github.com/cheaper-inference/NexusAI/issues/8075)に存在します。それが出荷されるまで、サポートされている唯一の乗算方法**大きい**`/v1/responses`容量は、1 つのボリューム上の`replicas > 1`ではなく、N 個の独立したプロセス (次のセクション) です。
+外部Postgres /マルチライターHAは**ない**文書化されたストックパス。 HAが必要な場合は、単一のレプリカを保持するか、プロジェクトがテストして個別に文書化したトポロジを実行します。 Postgres/MySQL作業は[#8075](https://github.com/kumarsumit68439-code/nexus-ai/issues/8075)に存在します。それが出荷されるまで、サポートされている唯一の乗算方法**大きい**`/v1/responses`容量は、1 つのボリューム上の`replicas > 1`ではなく、N 個の独立したプロセス (次のセクション) です。
 
 ## スケールアウト: N 個の独立したプロセス
 
@@ -666,11 +666,11 @@ spec:
 
 パッシブ インスタンスは、更新が必要なときに接続を再読み込みし、期限切れになっていない別のアクセス トークンのみを採用します。それ以外の場合、接続の有効期限が切れたり非アクティブ化されたり、リフレッシュ ブレーカーの失敗がカウントされたりすることなく、リフレッシュは無効になります。実際のアップストリーム認証の失敗では、引き続き通常の失敗アカウンティング、指数関数的クールダウン、および通常のクライアント エラーが使用されます。アカウントの無効化は永久的なままです。アクセス トークンの有効期限が切れる前に、所有者のローテーションされたトークンを同期するか (デフォルトのプロアクティブな更新リードタイムは 5 分です)、 Codex認証ファイルを再インポートします。パッシブ インポートでは、提供されたトークンがトークン エンドポイントで検証されずに保存されます。手動dashboard/APIリフレッシュは`409 refresh_disabled`を返します。新しいOAuthログインは変更されません。[環境リファレンス を](../reference/ENVIRONMENT.md#passive-codex-token-refresh)参照してください。
 
-1 つのノードのプロセスは、** 1 つの V8 ヒープ**。 2 つの重複する~ 3 MiB / ~ 750k トークン コーディング エージェント`POST /v1/responses` (RTK + Caveman) は、 ~ 12 Gi (`FATAL ERROR: Reached heap limit`) でそのヒープを中止し、16 Gi cgroup をOOMできます。 [#7849](https://github.com/cheaper-inference/NexusAI/issues/7849)参照してください。その測定値は、**メモリバジェット**警告。2 つの同時 Long `/v1/responses`の積ハードマックスではありません。ヘビーウェイト チャットの許可は、同じV8/cgroup上限からサイズ設定された自動導出の取り込みバイト バジェット (`NEXUSAI_CHAT_MAX_INFLIGHT_BYTES`、 `src/shared/middleware/admissionBudget.ts`) によってゲートされます。すでにサイズが設定されているプロセスで—それをオーバーライドする (または従来の`NEXUSAI_CHAT_MAX_HEAVY_IN_FLIGHT`リクエスト カウントの上限を設定する) と、中止が再導入されます。小さなチャット、 `/healthz`、 `/v1/models`、およびMCPは、**ない**そのキャップの中に。
+1 つのノードのプロセスは、** 1 つの V8 ヒープ**。 2 つの重複する~ 3 MiB / ~ 750k トークン コーディング エージェント`POST /v1/responses` (RTK + Caveman) は、 ~ 12 Gi (`FATAL ERROR: Reached heap limit`) でそのヒープを中止し、16 Gi cgroup をOOMできます。 [#7849](https://github.com/kumarsumit68439-code/nexus-ai/issues/7849)参照してください。その測定値は、**メモリバジェット**警告。2 つの同時 Long `/v1/responses`の積ハードマックスではありません。ヘビーウェイト チャットの許可は、同じV8/cgroup上限からサイズ設定された自動導出の取り込みバイト バジェット (`NEXUSAI_CHAT_MAX_INFLIGHT_BYTES`、 `src/shared/middleware/admissionBudget.ts`) によってゲートされます。すでにサイズが設定されているプロセスで—それをオーバーライドする (または従来の`NEXUSAI_CHAT_MAX_HEAVY_IN_FLIGHT`リクエスト カウントの上限を設定する) と、中止が再導入されます。小さなチャット、 `/healthz`、 `/v1/models`、およびMCPは、**ない**そのキャップの中に。
 
 ### 1 プロセス: 2 つ以上の長い`/v1/responses`
 
-あ**健康**プロセス ( `NEXUSAI_CHAT_ADMISSION_HEAP_SHED_RATIO`の下のヒープ、デフォルト`0.75`)** 5月**プロセス全体のインフライトバイト バジェット (`NEXUSAI_CHAT_MAX_INFLIGHT_BYTES` / #10110) にまだ余裕があるときに、3 つ以上の long `POST /v1/responses`を同時に実行します。 `NEXUSAI_CHAT_LARGE_BODY_BYTES` (デフォルトは 256 KiB) 以上のボディは、構造が重いリクエストと同じヘビーウェイト リースを取得し、同じ[#10437](https://github.com/cheaper-inference/NexusAI/pull/10437) `tryAcquireHealthyHeadroom`エスケープ (`NEXUSAI_CHAT_ADMISSION_HEALTHY_HEADROOM`) を使用します。数十の長いSSEクライアント (オペレーターは多くの場合 40 ～ 50 を必要とする) を同時に実行するのは、**メモリバジェット**質問—サイズ ヒープ+ primary/headroomスロット+ `NEXUSAI_CHAT_MAX_INFLIGHT_BYTES` —製品の厳密な「最大 2」制限ではありません。圧力をかけられたヒープは依然として再試行可能な`503`を排除するため、 #7849戻りません。
+あ**健康**プロセス ( `NEXUSAI_CHAT_ADMISSION_HEAP_SHED_RATIO`の下のヒープ、デフォルト`0.75`)** 5月**プロセス全体のインフライトバイト バジェット (`NEXUSAI_CHAT_MAX_INFLIGHT_BYTES` / #10110) にまだ余裕があるときに、3 つ以上の long `POST /v1/responses`を同時に実行します。 `NEXUSAI_CHAT_LARGE_BODY_BYTES` (デフォルトは 256 KiB) 以上のボディは、構造が重いリクエストと同じヘビーウェイト リースを取得し、同じ[#10437](https://github.com/kumarsumit68439-code/nexus-ai/pull/10437) `tryAcquireHealthyHeadroom`エスケープ (`NEXUSAI_CHAT_ADMISSION_HEALTHY_HEADROOM`) を使用します。数十の長いSSEクライアント (オペレーターは多くの場合 40 ～ 50 を必要とする) を同時に実行するのは、**メモリバジェット**質問—サイズ ヒープ+ primary/headroomスロット+ `NEXUSAI_CHAT_MAX_INFLIGHT_BYTES` —製品の厳密な「最大 2」制限ではありません。圧力をかけられたヒープは依然として再試行可能な`503`を排除するため、 #7849戻りません。
 
 に**ヒープを乗算する**(独立した V8 オールドスペース)**今日**:
 
@@ -691,7 +691,7 @@ spec:
 ```yaml
 services:
   nexusai-a:
-    image: diegosouzapw/nexusai:3.8.49
+    image: kumarsumit68439-code/nexusai:3.8.49
     environment:
       DATA_DIR: /app/data
       NEXUSAI_MEMORY_MB: "12288"
@@ -700,7 +700,7 @@ services:
     volumes: [nexusai-a-data:/app/data]
     ports: ["20128:20128"]
   nexusai-b:
-    image: diegosouzapw/nexusai:3.8.49
+    image: kumarsumit68439-code/nexusai:3.8.49
     environment:
       DATA_DIR: /app/data
       NEXUSAI_MEMORY_MB: "12288"
@@ -713,7 +713,7 @@ volumes:
   nexusai-b-data:
 ```
 
-インプロセス密度 ( HTTP分離物の圧縮) は[#11023](https://github.com/cheaper-inference/NexusAI/issues/11023)です。共有永続状態の 1 つの論理クラスターは[#8075](https://github.com/cheaper-inference/NexusAI/issues/8075)です。
+インプロセス密度 ( HTTP分離物の圧縮) は[#11023](https://github.com/kumarsumit68439-code/nexus-ai/issues/11023)です。共有永続状態の 1 つの論理クラスターは[#8075](https://github.com/kumarsumit68439-code/nexus-ai/issues/8075)です。
 
 ## Docker内のGemini地域エラー
 
@@ -736,7 +736,7 @@ docker compose exec nexusai node -e 'require("node:dns").lookup("generativelangu
 
 ### ホストレベルの代替: 動作するIPv6およびリゾルバーポリシー
 
-[#12762](https://github.com/cheaper-inference/NexusAI/issues/12762)のレポーターは、コンテナーIPv6を有効にし、glibc アドレスの選択を変更することで、環境内のアクセスを復元しました。これを環境固有の代替手段として扱います。リゾルバー設定を調整する前に、動作しているホストIPv6、コンテナーegress/routing 、およびファイアウォール ルールを確認してください。プライベートULAアドレスだけでは、パブリックIPv6接続は確立されません。
+[#12762](https://github.com/kumarsumit68439-code/nexus-ai/issues/12762)のレポーターは、コンテナーIPv6を有効にし、glibc アドレスの選択を変更することで、環境内のアクセスを復元しました。これを環境固有の代替手段として扱います。リゾルバー設定を調整する前に、動作しているホストIPv6、コンテナーegress/routing 、およびファイアウォール ルールを確認してください。プライベートULAアドレスだけでは、パブリックIPv6接続は確立されません。
 
 Compose のデフォルト ネットワークにすでに接続されているサービスの場合、このフラグメントによりそのネットワーク上でIPv6有効になります。残りのサービス、ポート、ボリューム、構成を保持します。
 

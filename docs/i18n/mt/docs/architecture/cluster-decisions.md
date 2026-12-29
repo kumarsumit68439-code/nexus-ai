@@ -4,7 +4,7 @@
 
 ---
 
-**Status:** proposta (li qed jistennew ir-reviżjoni ta' @diegosouzapw)** Data:** 2026-06-20** Refs:** [#3932](https://github.com/cheaper-inference/NexusAI/issues/3932), PR #4381
+**Status:** proposta (li qed jistennew ir-reviżjoni ta' @kumarsumit68439-code)** Data:** 2026-06-20** Refs:** [#3932](https://github.com/kumarsumit68439-code/nexus-ai/issues/3932), PR #4381
 
 ## Fil-qosor
 

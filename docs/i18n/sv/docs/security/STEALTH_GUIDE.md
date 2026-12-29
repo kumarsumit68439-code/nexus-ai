@@ -196,7 +196,7 @@ Beröringspunkter:
 
 - `open-sse/executors/antigravity.ts` — läser `process.env.ANTIGRAVITY_CREDITS`
 - `src/lib/oauth/providers/antigravity.ts` — legitimation VVS
-- Ursprunglig incidentrapport: Diskussion [#1183](https://github.com/cheaper-inference/NexusAI/discussions/1183)
+- Ursprunglig incidentrapport: Diskussion [#1183](https://github.com/kumarsumit68439-code/nexus-ai/discussions/1183)
 
 ### Valfri Go TLS sidvagn för `cli` -profilen
 

@@ -22,18 +22,18 @@ const {
   CHEAPERINFERENCE_VIDEO_DEFAULT_DURATION_SECONDS,
   buildCheaperInferenceVideoRequestBody,
   normalizeCheaperInferenceVideoResponse,
-} = await import("../../open-sse/handlers/videoGeneration/cheaperinferenceVideo.ts");
+} = await import("../../open-sse/handlers/videoGeneration/kumarsumit68439-codeVideo.ts");
 
-const ENDPOINT = "https://api.cheaperinference.com/v1/videos/generations";
+const ENDPOINT = "https://api.kumarsumit68439-code.com/v1/videos/generations";
 
-test("cheaperinference is registered as a video provider with the advertised video models", () => {
-  const provider = VIDEO_PROVIDERS.cheaperinference;
-  assert.ok(provider, "cheaperinference missing from VIDEO_PROVIDERS");
+test("kumarsumit68439-code is registered as a video provider with the advertised video models", () => {
+  const provider = VIDEO_PROVIDERS.kumarsumit68439-code;
+  assert.ok(provider, "kumarsumit68439-code missing from VIDEO_PROVIDERS");
   assert.equal(provider.alias, "cinf");
   assert.equal(provider.baseUrl, ENDPOINT);
   assert.equal(provider.authType, "apikey");
   assert.equal(provider.authHeader, "bearer");
-  assert.equal(provider.format, "cheaperinference-video");
+  assert.equal(provider.format, "kumarsumit68439-code-video");
   assert.equal(provider.models.length, 87);
   const ids = new Set(provider.models.map((model) => model.id));
   for (const expected of [
@@ -48,12 +48,12 @@ test("cheaperinference is registered as a video provider with the advertised vid
 });
 
 test("prefixed Cheaper Inference ids resolve to it while bare shared ids keep existing owners", () => {
-  assert.deepEqual(parseVideoModel("cheaperinference/seedance-2.5"), {
-    provider: "cheaperinference",
+  assert.deepEqual(parseVideoModel("kumarsumit68439-code/seedance-2.5"), {
+    provider: "kumarsumit68439-code",
     model: "seedance-2.5",
   });
   assert.deepEqual(parseVideoModel("cinf/seedance-2.5"), {
-    provider: "cheaperinference",
+    provider: "kumarsumit68439-code",
     model: "seedance-2.5",
   });
   // Registered last in VIDEO_PROVIDERS so existing bare-id owners do not move.
@@ -62,20 +62,20 @@ test("prefixed Cheaper Inference ids resolve to it while bare shared ids keep ex
   assert.equal(parseVideoModel("veo-3.1-generate-001").provider, "vertex");
   assert.equal(parseVideoModel("cosmos-predict").provider, "uc");
   // No other provider lists this id, so its bare name reaches Cheaper Inference.
-  assert.equal(parseVideoModel("seedance-2.5").provider, "cheaperinference");
+  assert.equal(parseVideoModel("seedance-2.5").provider, "kumarsumit68439-code");
 });
 
 test("every Cheaper Inference video model is advertised under both provider and alias prefixes", () => {
-  const advertised = getAllVideoModels().filter((model) => model.provider === "cheaperinference");
-  const provider = VIDEO_PROVIDERS.cheaperinference;
+  const advertised = getAllVideoModels().filter((model) => model.provider === "kumarsumit68439-code");
+  const provider = VIDEO_PROVIDERS.kumarsumit68439-code;
   assert.equal(advertised.length, provider.models.length * 2);
   const ids = new Set(advertised.map((model) => model.id));
-  assert.ok(ids.has("cheaperinference/seedance-2.5"));
+  assert.ok(ids.has("kumarsumit68439-code/seedance-2.5"));
   assert.ok(ids.has("cinf/seedance-2.5"));
 });
 
 test("Cheaper Inference surfaces as a video provider in derived media serviceKinds", () => {
-  const kinds = resolveProviderServiceKinds("cheaperinference", ["llm"]);
+  const kinds = resolveProviderServiceKinds("kumarsumit68439-code", ["llm"]);
   assert.ok(kinds.includes("video"));
   assert.ok(kinds.includes("llm"));
 });
@@ -183,7 +183,7 @@ test("normalizeCheaperInferenceVideoResponse maps urls and base64 clips to the O
   }
 });
 
-test("handleVideoGeneration dispatches cheaperinference-video and normalizes the finished clip", async () => {
+test("handleVideoGeneration dispatches kumarsumit68439-code-video and normalizes the finished clip", async () => {
   const originalFetch = globalThis.fetch;
   let captured: { url: string; init: RequestInit } | null = null;
   globalThis.fetch = (async (input: RequestInfo | URL, init: RequestInit = {}) => {
@@ -203,7 +203,7 @@ test("handleVideoGeneration dispatches cheaperinference-video and normalizes the
   try {
     const result = await handleVideoGeneration({
       body: {
-        model: "cheaperinference/seedance-2.5",
+        model: "kumarsumit68439-code/seedance-2.5",
         prompt: "a paper boat crossing a puddle",
         duration: 6,
         resolution: "720p",
@@ -297,7 +297,7 @@ test("handleVideoGeneration surfaces Cheaper Inference upstream errors with thei
 
   try {
     const result = await handleVideoGeneration({
-      body: { model: "cheaperinference/seedance-2.5", prompt: "a boat" },
+      body: { model: "kumarsumit68439-code/seedance-2.5", prompt: "a boat" },
       credentials: { apiKey: "test-ci-key" },
       log: null,
     });
@@ -322,7 +322,7 @@ test("handleVideoGeneration rejects missing credentials and a blank prompt befor
 
   try {
     const noKey = await handleVideoGeneration({
-      body: { model: "cheaperinference/seedance-2.5", prompt: "a boat" },
+      body: { model: "kumarsumit68439-code/seedance-2.5", prompt: "a boat" },
       credentials: {},
       log: null,
     });
@@ -333,7 +333,7 @@ test("handleVideoGeneration rejects missing credentials and a blank prompt befor
     }
 
     const blankPrompt = await handleVideoGeneration({
-      body: { model: "cheaperinference/seedance-2.5", prompt: "   " },
+      body: { model: "kumarsumit68439-code/seedance-2.5", prompt: "   " },
       credentials: { apiKey: "test-ci-key" },
       log: null,
     });
@@ -356,7 +356,7 @@ test("handleVideoGeneration maps Cheaper Inference timeouts to 504", async () =>
 
   try {
     const result = await handleVideoGeneration({
-      body: { model: "cheaperinference/seedance-2.5", prompt: "a boat" },
+      body: { model: "kumarsumit68439-code/seedance-2.5", prompt: "a boat" },
       credentials: { apiKey: "test-ci-key" },
       log: null,
     });
@@ -384,7 +384,7 @@ test("handleVideoGeneration maps transport timeout expirations to 504", async ()
     }) as typeof fetch;
     try {
       const result = await handleVideoGeneration({
-        body: { model: "cheaperinference/seedance-2.5", prompt: "a boat" },
+        body: { model: "kumarsumit68439-code/seedance-2.5", prompt: "a boat" },
         credentials: { apiKey: "test-ci-key" },
         log: null,
       });
@@ -407,7 +407,7 @@ test("handleVideoGeneration returns 502 for a network failure without echoing ra
 
   try {
     const result = await handleVideoGeneration({
-      body: { model: "cheaperinference/seedance-2.5", prompt: "a boat" },
+      body: { model: "kumarsumit68439-code/seedance-2.5", prompt: "a boat" },
       credentials: { apiKey: "test-ci-key" },
       log: null,
     });
@@ -435,7 +435,7 @@ test("handleVideoGeneration returns 499 when the client aborts the upstream requ
 
   try {
     const pending = handleVideoGeneration({
-      body: { model: "cheaperinference/seedance-2.5", prompt: "a boat" },
+      body: { model: "kumarsumit68439-code/seedance-2.5", prompt: "a boat" },
       credentials: { apiKey: "test-ci-key" },
       log: null,
       signal: controller.signal,
@@ -452,7 +452,7 @@ test("handleVideoGeneration returns 499 when the client aborts the upstream requ
     await waitForCallLogSaves(5_000);
     const row = getDbInstance()
       .prepare("SELECT status FROM call_logs WHERE model = ? ORDER BY timestamp DESC LIMIT 1")
-      .get("cheaperinference/seedance-2.5") as { status?: number } | undefined;
+      .get("kumarsumit68439-code/seedance-2.5") as { status?: number } | undefined;
     assert.equal(row?.status, 499, "post-dispatch abort must leave a call log row");
   } finally {
     globalThis.fetch = originalFetch;
@@ -469,7 +469,7 @@ test("handleVideoGeneration maps malformed and empty upstream payloads to 502", 
 
   try {
     const malformed = await handleVideoGeneration({
-      body: { model: "cheaperinference/seedance-2.5", prompt: "a boat" },
+      body: { model: "kumarsumit68439-code/seedance-2.5", prompt: "a boat" },
       credentials: { apiKey: "test-ci-key" },
       log: null,
     });
@@ -485,7 +485,7 @@ test("handleVideoGeneration maps malformed and empty upstream payloads to 502", 
         headers: { "content-type": "application/json" },
       })) as typeof fetch;
     const empty = await handleVideoGeneration({
-      body: { model: "cheaperinference/seedance-2.5", prompt: "a boat" },
+      body: { model: "kumarsumit68439-code/seedance-2.5", prompt: "a boat" },
       credentials: { apiKey: "test-ci-key" },
       log: null,
     });
@@ -506,7 +506,7 @@ test("handleVideoGeneration keeps a non-JSON upstream error behind a generic sta
 
   try {
     const result = await handleVideoGeneration({
-      body: { model: "cheaperinference/seedance-2.5", prompt: "a boat" },
+      body: { model: "kumarsumit68439-code/seedance-2.5", prompt: "a boat" },
       credentials: { apiKey: "test-ci-key" },
       log: null,
     });
@@ -534,7 +534,7 @@ test("handleVideoGeneration reports the effective duration used for billing", as
 
   try {
     const promptOnly = await handleVideoGeneration({
-      body: { model: "cheaperinference/seedance-2.5", prompt: "a boat" },
+      body: { model: "kumarsumit68439-code/seedance-2.5", prompt: "a boat" },
       credentials: { apiKey: "test-ci-key" },
       log: null,
     });
@@ -545,7 +545,7 @@ test("handleVideoGeneration reports the effective duration used for billing", as
 
     const aliased = await handleVideoGeneration({
       body: {
-        model: "cheaperinference/seedance-2.5",
+        model: "kumarsumit68439-code/seedance-2.5",
         prompt: "a boat",
         duration_seconds: 8,
       },
@@ -579,7 +579,7 @@ test("handleVideoGeneration bills every delivered video when n > 1", async () =>
   try {
     const four = await handleVideoGeneration({
       body: {
-        model: "cheaperinference/seedance-2.5",
+        model: "kumarsumit68439-code/seedance-2.5",
         prompt: "four paper boats",
         duration: 6,
         n: 4,
@@ -602,7 +602,7 @@ test("handleVideoGeneration bills every delivered video when n > 1", async () =>
     deliveredCount = 2;
     const partial = await handleVideoGeneration({
       body: {
-        model: "cheaperinference/seedance-2.5",
+        model: "kumarsumit68439-code/seedance-2.5",
         prompt: "two of four",
         duration: 6,
         n: 4,
@@ -641,7 +641,7 @@ test("handleVideoGeneration keeps its deadline active while reading the response
     }) as typeof fetch;
 
     const pending = handleVideoGeneration({
-      body: { model: "cheaperinference/seedance-2.5", prompt: "a boat" },
+      body: { model: "kumarsumit68439-code/seedance-2.5", prompt: "a boat" },
       credentials: { apiKey: "test-ci-key" },
       log: null,
     });

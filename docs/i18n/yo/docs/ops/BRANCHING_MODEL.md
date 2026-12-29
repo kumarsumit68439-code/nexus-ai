@@ -53,7 +53,7 @@ Nigbati itusilẹ ba n ṣe atunṣe, ọrọ asami kan ti a samisi `release-fre
 Ṣayẹwo fun didi ṣiṣi ṣaaju ro pe ẹka ti o fẹ jẹ idapọ:
 
 ```bash
-gh issue list --repo cheaper-inference/NexusAI --label release-freeze --state open
+gh issue list --repo kumarsumit68439-code/nexus-ai --label release-freeze --state open
 ```
 
 Mekaniki dapọ (onini `queue` aami → Mergify) jẹ akọsilẹ ni [MERGE_TRAIN.md](./MERGE_TRAIN.md).

@@ -275,7 +275,7 @@ Eyi ṣẹlẹ lẹẹkan ni ibẹrẹ akọkọ lẹhin igbesoke. Lo `migrateLe
 
 ## 1aṣoju Ọfẹ Ọjà
 
-> 🆕** Ifunni nipasẹ [@oyi77](https://github.com/oyi77)** — PR [#1847](https://github.com/cheaper-inference/NexusAI/pull/1847) (oro [#1788](https://github.com/cheaper-inference/NexusAI/issues/1788) )
+> 🆕** Ifunni nipasẹ [@oyi77](https://github.com/oyi77)** — PR [#1847](https://github.com/kumarsumit68439-code/nexus-ai/pull/1847) (oro [#1788](https://github.com/kumarsumit68439-code/nexus-ai/issues/1788) )
 
 NexusAI ṣepọ pẹlu awọn** [1aṣoju](https://1proxy-api.aitradepulse.com)** Syeed agbegbe lati pese iraye si** awọn ọgọọgọrun ọfẹ, awọn aṣoju ti a fọwọsi** lati kakiri aye. Eyi jẹ pipe fun awọn olumulo ti ko ni awọn amayederun aṣoju tiwọn.
 

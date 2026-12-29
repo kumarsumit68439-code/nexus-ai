@@ -8,13 +8,13 @@
 
 |                             |                                                                                                                                        |
 | --------------------------- | -------------------------------------------------------------------------------------------------------------------------------------- |
-| **Instaliraj (VS kod)**     | [Marketplace → `diegosouzapw.omnicopilot`](https://marketplace.visualstudio.com/items?itemName=diegosouzapw.omnicopilot)               |
-| **Instaliraj (otvori VSX)** | [Otvoreni VSX](https://open-vsx.org/extension/diegosouzapw/omnicopilot) — zahtijeva kompatibilan provajder jezičkog modela i chat APIs |
+| **Instaliraj (VS kod)**     | [Marketplace → `kumarsumit68439-code.omnicopilot`](https://marketplace.visualstudio.com/items?itemName=kumarsumit68439-code.omnicopilot)               |
+| **Instaliraj (otvori VSX)** | [Otvoreni VSX](https://open-vsx.org/extension/kumarsumit68439-code/omnicopilot) — zahtijeva kompatibilan provajder jezičkog modela i chat APIs |
 | **Izvor / problemi**        | [github.com/cheaper-inference/OmniCopilot](https://github.com/cheaper-inference/OmniCopilot) (MIT)                                     |
 | **Zahteva**                 | VS kod 1.104 + (1.122 + za korištenje bez GitHub prijave ili Copilot plana)                                                            |
 | **Trenutno izdanje**        | OmniCopilot v1.5.5 na obje trgovine (objavljeno 13.12.2026.)                                                                           |
 
-Pohrani snimak uključen** 2026-12-02 (13:25 UTC)** , trenutno izdanje:** 54,469 Marketplace instalacija** i** 23,856 Otvorenih VSX preuzimanja** . Ovo su različite metrike trgovine, a ne kombinirani broj korisnika. Izvori: [Marketplace](https://marketplace.visualstudio.com/items?itemName=diegosouzapw.omnicopilot) i [Open VSX API](https://open-vsx.org/api/diegosouzapw/omnicopilot/latest).
+Pohrani snimak uključen** 2026-12-02 (13:25 UTC)** , trenutno izdanje:** 54,469 Marketplace instalacija** i** 23,856 Otvorenih VSX preuzimanja** . Ovo su različite metrike trgovine, a ne kombinirani broj korisnika. Izvori: [Marketplace](https://marketplace.visualstudio.com/items?itemName=kumarsumit68439-code.omnicopilot) i [Open VSX API](https://open-vsx.org/api/kumarsumit68439-code/omnicopilot/latest).
 
 Dostupnost Open VSX sama po sebi ne uspostavlja kompatibilnost sa svakim uređivačem koji koristi taj registar. Provjerite editorov chat i podršku za jezički model API.
 
@@ -90,7 +90,7 @@ npm start
 | `npm install -g nexusai` | Objavljeni paket umjesto toga šalje unaprijed izgrađeni bundle — build iz izvora                                                                  |
 | Docker image               | `docker build --build-arg DASHBOARD_ALLOW_EMBED=vscode -t nexusai:embed .` — unapred izgrađena slika na Docker Hub-u nije omogućena za ugradnju |
 
-Bez embed-enabled build-a stranica odbija okvir, ekstenzija detektuje to iz zaglavlja odgovora i vraća se nazad na eksterni pretraživač — ništa se ne prekida, i to kaže jednom. Pogledajte [`ENVIRONMENT.md`](../reference/ENVIRONMENT.md) i izdajte [#10273](https://github.com/cheaper-inference/NexusAI/issues/10273).
+Bez embed-enabled build-a stranica odbija okvir, ekstenzija detektuje to iz zaglavlja odgovora i vraća se nazad na eksterni pretraživač — ništa se ne prekida, i to kaže jednom. Pogledajte [`ENVIRONMENT.md`](../reference/ENVIRONMENT.md) i izdajte [#10273](https://github.com/kumarsumit68439-code/nexus-ai/issues/10273).
 
 ---
 

@@ -71,7 +71,7 @@ Ba cheart do Claude Cód freagairt ag baint úsáide as an chumraíocht athchói
 
 > [Cuir cumraíocht an chliaint ar ais](#revert-client-configuration) ar dtús, agus NexusAI fós ag rith.
 
-Tá an t-ordú `nexusai uninstall` (v3.8.56 +) ag suiteáil npm domhanda. Scriosann sé an próiseas `nexusai` PM2, má tá ceann ann, agus baintear an pacáiste npm domhanda. Ón tseiceáil foinse, ritheann an díshuiteálaí céanna le `npm run uninstall` agus `npm run uninstall:full`. Déanann `npm run uninstall` scipeáil ar an bpacáiste domhanda, mar sin bain ceann le `npm uninstall -g nexusai`.
+Tá an t-ordú `nexusai uninstall` (v1.0.0 +) ag suiteáil npm domhanda. Scriosann sé an próiseas `nexusai` PM2, má tá ceann ann, agus baintear an pacáiste npm domhanda. Ón tseiceáil foinse, ritheann an díshuiteálaí céanna le `npm run uninstall` agus `npm run uninstall:full`. Déanann `npm run uninstall` scipeáil ar an bpacáiste domhanda, mar sin bain ceann le `npm uninstall -g nexusai`.
 
 ### Coinnigh Do Shonraí
 
@@ -139,9 +139,9 @@ docker rm nexusai
 docker volume rm nexusai-data
 
 # (Optional) Remove the image
-docker rmi cheaperinference/nexusai:latest
+docker rmi kumarsumit68439-code/nexusai:latest
 # Older installs pulled the legacy name:
-docker rmi diegosouzapw/nexusai:latest
+docker rmi kumarsumit68439-code/nexusai:latest
 ```
 
 ### Docker Cum

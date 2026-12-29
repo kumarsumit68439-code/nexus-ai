@@ -22,7 +22,7 @@ A "Zöld kapuk megkövetelése az aktív kiadásnál" szabálykészlethez zöld 
 2. Nyisson meg egy lehívási kérelmet a vonatághoz. Érvényesítse ezt a PR a saját teljes CI jével az aktuális alapcsúcson. Leszállás előtt ellenőrizze újra az alapcsúcsot és a jóváhagyott tagfejeket. Frissítse a vonatot és annak CI, amikor az érvényesített jelölt megváltozik.
 3. Tegye le a vonatot PR összevonási kötelezettséggel a vonatkozó várakozási módban. Élő módban a sor `merge-ff` landing metódusa megőrzi az egyesítési véglegesítéseket. Az eredeti tagfejek elérhetővé válnak a kioldó ágból. GitHub a PRs tagot egyesítettként jelöli meg, és a véglegesítések megtartják szerzőiket.
 
-Nyilvános példa a [PR #21071](https://github.com/cheaper-inference/NexusAI/pull/21071). A 18 tagú PRs egyesítette, és 2026-11-24-én egy egyesülési kötelezettségvállalással kötött ki.
+Nyilvános példa a [PR #21071](https://github.com/kumarsumit68439-code/nexus-ai/pull/21071). A 18 tagú PRs egyesítette, és 2026-11-24-én egy egyesülési kötelezettségvállalással kötött ki.
 
 A szinkronizálás `main` ról a következő kiadási ágra szintén egy összevonási véglegesítésen keresztül történik. `main` felmenőinek megőrzése szükséges a későbbi szinkronizáláshoz. Lásd: [Munkafa elkülönítése](WORKTREE_ISOLATION.md#sync-back-landings-are-merge-commits-never-squash).
 

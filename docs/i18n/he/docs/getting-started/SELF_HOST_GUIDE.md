@@ -10,7 +10,7 @@
 
 ```bash
 mkdir nexusai && cd nexusai
-BASE=https://raw.githubusercontent.com/cheaper-inference/NexusAI/v3.8.56
+BASE=https://raw.githubusercontent.com/kumarsumit68439-code/nexus-ai/v1.0.0
 curl -fsSLO "$BASE/docker-compose.selfhost.yml"
 curl -fsSLO "$BASE/.env.selfhost.example"
 cp .env.selfhost.example .env      # then edit the 2 lines marked "EDIT ME"
@@ -51,7 +51,7 @@ NexusAI שולחת `docker-compose.yml` מתוחכם עם פרופילים (`bas
 
 ```bash
 mkdir nexusai && cd nexusai
-BASE=https://raw.githubusercontent.com/cheaper-inference/NexusAI/v3.8.56
+BASE=https://raw.githubusercontent.com/kumarsumit68439-code/nexus-ai/v1.0.0
 curl -fsSLO "$BASE/docker-compose.selfhost.yml"
 curl -fsSLO "$BASE/.env.selfhost.example"
 cp .env.selfhost.example .env
@@ -84,7 +84,7 @@ docker logs nexusai | grep BOOTSTRAP
 docker compose -f docker-compose.selfhost.yml up -d
 ```
 
-מושך `cheaperinference/nexusai:latest` (רב-קשת AMD64 + ARM64, ~ 530 MB דחוס) ו- `redis:8.8.5-alpine`, מפעיל את שניהם ומחכה ש- Redis יהיה בריא לפני שהאפליקציה תחל.
+מושך `kumarsumit68439-code/nexusai:latest` (רב-קשת AMD64 + ARM64, ~ 530 MB דחוס) ו- `redis:8.8.5-alpine`, מפעיל את שניהם ומחכה ש- Redis יהיה בריא לפני שהאפליקציה תחל.
 
 ### שלב 3 — אימות (30 שניות)
 
@@ -134,7 +134,7 @@ http://127.0.0.1:20128/v1
 
 ## גודל המיכל
 
-התמונה מצמידה `NEXUSAI_MEMORY_MB=1024`. זה מספיק ללוח המחוונים ולצ'אט קל.** סוכני קידוד** (`POST /v1/responses` מ- Claude Code, Codex, Grok, ...) שומר על גרפי הקשר גדולים מרובים במהלך הדחיסה ויכול לבטל את V8 ב- ~ 12 GiB ישן-רווח תחת שני הקשרים ארוכים חופפים ( [#7849](https://github.com/cheaper-inference/NexusAI/issues/7849) ).
+התמונה מצמידה `NEXUSAI_MEMORY_MB=1024`. זה מספיק ללוח המחוונים ולצ'אט קל.** סוכני קידוד** (`POST /v1/responses` מ- Claude Code, Codex, Grok, ...) שומר על גרפי הקשר גדולים מרובים במהלך הדחיסה ויכול לבטל את V8 ב- ~ 12 GiB ישן-רווח תחת שני הקשרים ארוכים חופפים ( [#7849](https://github.com/kumarsumit68439-code/nexus-ai/issues/7849) ).
 
 ברירת המחדל `.env.selfhost.example` היא `NEXUSAI_MEMORY_MB=2048` — קומה בטוחה עבור משתמש יחיד המריץ סוכני קידוד. הרם אותו אם אתה מוציא דגמים רבים במקביל (שילובי פיוז'ן) או לחץ על `FATAL ERROR: Reached heap limit`:
 
@@ -160,7 +160,7 @@ nexusai
 ממקור (פיתוח רק — לא נתיב פריסה):
 
 ```bash
-git clone https://github.com/cheaper-inference/NexusAI.git
+git clone https://github.com/kumarsumit68439-code/nexus-ai.git
 cd NexusAI
 npm install
 npm run build && npm start

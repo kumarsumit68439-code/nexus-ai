@@ -478,7 +478,7 @@ codex debug models --bundled       # приказује уграђени кат�
 | Сесија наставља да мења налоге / континуитет промпт-кеша се губи између окрета | Афинитет сесије TTL је `0` (онемогућено)                                          | `sessionAffinityTtlMs`   |
 | Веза умире усред расуђивања без промпта окренутог клијенту                     | Контролер стрима у стању мировања је покренут после 10 минута без претходног дела | `STREAM_IDLE_TIMEOUT_MS` |
 
-Повезане дискусије: [#7126](https://github.com/cheaper-inference/NexusAI/discussions/7126) (дуги пад задатака), [#5718](https://github.com/cheaper-inference/NexusAI/discussions/5718) (зашто је афинитет подразумевано искључен). Праћење: [#7287](https://github.com/cheaper-inference/NexusAI/issues/7287).
+Повезане дискусије: [#7126](https://github.com/kumarsumit68439-code/nexus-ai/discussions/7126) (дуги пад задатака), [#5718](https://github.com/kumarsumit68439-code/nexus-ai/discussions/5718) (зашто је афинитет подразумевано искључен). Праћење: [#7287](https://github.com/kumarsumit68439-code/nexus-ai/issues/7287).
 
 ### 1. Афинитет сесије — закачи једну конверзацију на један налог
 

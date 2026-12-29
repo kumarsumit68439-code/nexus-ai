@@ -22,7 +22,7 @@ Setul de reguli „Necesită porți verzi pentru lansarea activă” necesită `
 2. Deschideți o cerere de tragere pentru ramura de tren. Validați acel PR cu propriul CI complet pe vârful de bază curent. Verificați din nou vârful bazei și capetele membrelor aprobate înainte de aterizare. Actualizează trenul și CI său atunci când candidatul validat se schimbă.
 3. Aterizați trenul PR cu un commit de îmbinare în modul de coadă aplicabil. În modul live, metoda de aterizare `merge-ff` a cozii păstrează comiterile de îmbinare. Capetele de membru original devin accesibile din ramura de lansare. GitHub marchează membrul PRs ca fuzionat și commit-urile își păstrează autorii.
 
-Un exemplu public este [PR #21071](https://github.com/cheaper-inference/NexusAI/pull/21071). A combinat 18 membri PRs și a aterizat cu un commit de fuziune pe 2026-11-24.
+Un exemplu public este [PR #21071](https://github.com/kumarsumit68439-code/nexus-ai/pull/21071). A combinat 18 membri PRs și a aterizat cu un commit de fuziune pe 2026-11-24.
 
 O sincronizare înapoi de la `main` la următoarea ramură de lansare ajunge, de asemenea, printr-o comitere de îmbinare. Păstrarea ascendenței `main` este necesară pentru sincronizările ulterioare. Consultați [Izolarea arborelui de lucru](WORKTREE_ISOLATION.md#sync-back-landings-are-merge-commits-never-squash).
 

@@ -5,7 +5,7 @@
 ---
 
 - **Status:** — yang diusulkan memerlukan persetujuan pengelola sebelum pekerjaan runtime dimulai
-- **Masalah pelacakan:** [#8075](https://github.com/cheaper-inference/NexusAI/issues/8075)
+- **Masalah pelacakan:** [#8075](https://github.com/kumarsumit68439-code/nexus-ai/issues/8075)
 - **Cakupan:** Hanya arsitektur persistensi; keputusan ini tidak menambah atau memilih database eksternal
 
 ## Konteks

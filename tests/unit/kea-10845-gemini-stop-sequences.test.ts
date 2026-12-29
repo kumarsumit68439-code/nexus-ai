@@ -11,7 +11,7 @@ test("KEA-10845: generationConfig.stopSequences becomes the OpenAI stop list", (
       contents: [{ role: "user", parts: [{ text: "Count to 40." }] }],
       generationConfig: { stopSequences: ["7"], maxOutputTokens: 50 },
     },
-    "cheaperinference/gemini-3.1-flash-lite",
+    "kumarsumit68439-code/gemini-3.1-flash-lite",
     false
   );
   assert.deepEqual((out as { stop?: unknown }).stop, ["7"]);
@@ -23,7 +23,7 @@ test("generationConfig maps sampling penalties and seed", () => {
       contents: [{ role: "user", parts: [{ text: "Count to 40." }] }],
       generationConfig: { presencePenalty: -0.5, frequencyPenalty: 0, seed: 0, topK: 20 },
     },
-    "cheaperinference/gemini-3.1-flash-lite",
+    "kumarsumit68439-code/gemini-3.1-flash-lite",
     false
   );
 

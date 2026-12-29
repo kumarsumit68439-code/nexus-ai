@@ -4,7 +4,7 @@
 
 ---
 
-> **Hali:** Imekubaliwa ·** Muktadha:** [#5670](https://github.com/cheaper-inference/NexusAI/issues/5670), [#5603](https://github.com/cheaper-inference/NexusAI/issues/5603) ·** Mkataba:** `domain/routing/routerBackends.ts` (msimbo wa usajili uliochapishwa — unatua na [#5868](https://github.com/cheaper-inference/NexusAI/pull/5868) )
+> **Hali:** Imekubaliwa ·** Muktadha:** [#5670](https://github.com/kumarsumit68439-code/nexus-ai/issues/5670), [#5603](https://github.com/kumarsumit68439-code/nexus-ai/issues/5603) ·** Mkataba:** `domain/routing/routerBackends.ts` (msimbo wa usajili uliochapishwa — unatua na [#5868](https://github.com/kumarsumit68439-code/nexus-ai/pull/5868) )
 
 ADR hii inabainisha jinsi injini za `ts` (asili), `bifrost`, `cliproxy`, `9router`, na VibeProxy-patanifu zinavyohusiana, kwa hivyo wachangiaji huacha kuchanganya vitu viwili ambavyo ni tofauti kiusanifu. Huandika sajili iliyochapwa iliyoletwa na kazi ya usajili wa kipanga njia kama chanzo kimoja cha ukweli cha modeli hiyo.
 
@@ -32,7 +32,7 @@ ilikuwa ya `external` pekee.
 
 ## Usajili — chanzo kimoja cha ukweli
 
-Mkataba `domain/routing/routerBackends.ts` (msimbo unatua na [#5868](https://github.com/cheaper-inference/NexusAI/pull/5868) ) hutangaza kila injini mara moja, pamoja na mzunguko wa maisha, uwezo wake, utambulisho wa huduma, mlango chaguomsingi, usanidi wa afya na usaidizi wa telemetry. Wateja hutazama injini kupitia `getRouterBackend(id)`, `listRouterBackends()`, na `listRouterBackendsByCapability(cap)` badala ya kuweka kando maalum kila kando.
+Mkataba `domain/routing/routerBackends.ts` (msimbo unatua na [#5868](https://github.com/kumarsumit68439-code/nexus-ai/pull/5868) ) hutangaza kila injini mara moja, pamoja na mzunguko wa maisha, uwezo wake, utambulisho wa huduma, mlango chaguomsingi, usanidi wa afya na usaidizi wa telemetry. Wateja hutazama injini kupitia `getRouterBackend(id)`, `listRouterBackends()`, na `listRouterBackendsByCapability(cap)` badala ya kuweka kando maalum kila kando.
 
 | Nyuma       | Mzunguko wa maisha | Huduma (mhimili A) | Nyuma ya relay (mhimili B) | Afya          | Mlango chaguomsingi |
 | ----------- | ------------------ | ------------------ | -------------------------- | ------------- | ------------------- |
@@ -42,7 +42,7 @@ Mkataba `domain/routing/routerBackends.ts` (msimbo unatua na [#5868](https://git
 | `9router`   | `supervised`       | `9router`          | — (mtoa huduma)            | `/api/health` | 20130               |
 | `vibeproxy` | `external`         | —                  | — (adapta ya mtoaji)       | `/v1/models`  | —                   |
 
-¹ Ukuzaji wa Bifrost hadi huduma iliyopachikwa `supervised` (installable/startable kutoka `/api/services/bifrost/`) unafuatiliwa katika [#5817](https://github.com/cheaper-inference/NexusAI/pull/5817) ; hadi iunganishwe, Bifrost ni `external` -only (inayoweza kufikiwa pekee kupitia `BIFROST_BASE_URL`).
+¹ Ukuzaji wa Bifrost hadi huduma iliyopachikwa `supervised` (installable/startable kutoka `/api/services/bifrost/`) unafuatiliwa katika [#5817](https://github.com/kumarsumit68439-code/nexus-ai/pull/5817) ; hadi iunganishwe, Bifrost ni `external` -only (inayoweza kufikiwa pekee kupitia `BIFROST_BASE_URL`).
 
 `capabilities` (`chat`, `responses`, `streaming`, `tools`, `vision`, `oauth-backed`, `dashboard-embed`, `model-sync`, `native-hot-path`) waruhusu wapigaji kuchuja kwa kile ambacho injini inaweza kufanya badala ya kuweka misimbo ngumu kwa matawi ya kila kitambulisho.
 
@@ -100,7 +100,7 @@ Njia ya wakala wa relay pekee `/api/v1/relay/chat/completions` huchagua hali ya 
   - `ts` / post-fallback: bomba la asili la `open-sse` translator/executor.
 - **Kupunguza kasi:** kwa kushindwa kwa `baseUrl` katika `bifrostCooldown.ts`.
 
-Uchaguzi ni** yote-au-hakuna chochote katika kiwango cha relay leo** — hakuna ubadilishanaji wa injini kwa kila mtoa huduma au ombi `release/v3.8.43`. Lango la ombi la kila ombi linaongezwa na kazi ya kuonyesha kando ( [#5869](https://github.com/cheaper-inference/NexusAI/pull/5869) manifest + [#5870](https://github.com/cheaper-inference/NexusAI/pull/5870) `shouldTryBifrostForRequest`), ambayo huruhusu `auto` ipitishe watoa huduma wanaostahiki maelezo kupitia Bifrost pekee.
+Uchaguzi ni** yote-au-hakuna chochote katika kiwango cha relay leo** — hakuna ubadilishanaji wa injini kwa kila mtoa huduma au ombi `release/v3.8.43`. Lango la ombi la kila ombi linaongezwa na kazi ya kuonyesha kando ( [#5869](https://github.com/kumarsumit68439-code/nexus-ai/pull/5869) manifest + [#5870](https://github.com/kumarsumit68439-code/nexus-ai/pull/5870) `shouldTryBifrostForRequest`), ambayo huruhusu `auto` ipitishe watoa huduma wanaostahiki maelezo kupitia Bifrost pekee.
 
 ## Ujumuishaji wa dashibodi
 

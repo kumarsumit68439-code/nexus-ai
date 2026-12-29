@@ -421,7 +421,7 @@ const ProviderCard = forwardRef<ProviderCardHandle, ProviderCardProps>(function 
   // Cheaper Inference Open Source Friend badge.
   const cheaperInferenceSupporterChip = isCheaperInferencePartner ? (
     <Badge
-      key="cheaperinference-supporter"
+      key="kumarsumit68439-code-supporter"
       size="sm"
       icon={<Icon name="verified" size={12} />}
       className={SPONSOR_CHIP_CLASS}

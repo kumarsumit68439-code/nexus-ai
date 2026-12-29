@@ -135,7 +135,7 @@ EOF
 ### 2.3 Start the container
 
 ```bash
-docker pull cheaperinference/nexusai:latest
+docker pull kumarsumit68439-code/nexusai:latest
 
 docker run -d \
   --name nexusai \
@@ -143,7 +143,7 @@ docker run -d \
   --env-file /opt/nexusai/.env \
   -p 20128:20128 \
   -v nexusai-data:/app/data \
-  cheaperinference/nexusai:latest
+  kumarsumit68439-code/nexusai:latest
 ```
 
 ### 2.4 Verify that it is running
@@ -302,13 +302,13 @@ curl -sI https://llms.seudominio.com/health
 ### Upgrade to a new version
 
 ```bash
-docker pull cheaperinference/nexusai:latest
+docker pull kumarsumit68439-code/nexusai:latest
 docker stop nexusai && docker rm nexusai
 docker run -d --name nexusai --restart unless-stopped \
   --env-file /opt/nexusai/.env \
   -p 20128:20128 \
   -v nexusai-data:/app/data \
-  cheaperinference/nexusai:latest
+  kumarsumit68439-code/nexusai:latest
 ```
 
 ### View logs

@@ -10,7 +10,7 @@
 
 ```bash
 mkdir nexusai && cd nexusai
-BASE=https://raw.githubusercontent.com/cheaper-inference/NexusAI/v3.8.56
+BASE=https://raw.githubusercontent.com/kumarsumit68439-code/nexus-ai/v1.0.0
 curl -fsSLO "$BASE/docker-compose.selfhost.yml"
 curl -fsSLO "$BASE/.env.selfhost.example"
 cp .env.selfhost.example .env      # then edit the 2 lines marked "EDIT ME"
@@ -51,7 +51,7 @@ NexusAI αποστέλλει ένα εξελιγμένο `docker-compose.yml` μ
 
 ```bash
 mkdir nexusai && cd nexusai
-BASE=https://raw.githubusercontent.com/cheaper-inference/NexusAI/v3.8.56
+BASE=https://raw.githubusercontent.com/kumarsumit68439-code/nexus-ai/v1.0.0
 curl -fsSLO "$BASE/docker-compose.selfhost.yml"
 curl -fsSLO "$BASE/.env.selfhost.example"
 cp .env.selfhost.example .env
@@ -84,7 +84,7 @@ docker logs nexusai | grep BOOTSTRAP
 docker compose -f docker-compose.selfhost.yml up -d
 ```
 
-Τραβάει `cheaperinference/nexusai:latest` (πολλαπλού τόξου AMD64 + ARM64, ~ 530 MB συμπιεσμένο) και `redis:8.8.5-alpine`, ξεκινά και τα δύο και περιμένει Redis να είναι υγιές πριν εκκινήσει η εφαρμογή.
+Τραβάει `kumarsumit68439-code/nexusai:latest` (πολλαπλού τόξου AMD64 + ARM64, ~ 530 MB συμπιεσμένο) και `redis:8.8.5-alpine`, ξεκινά και τα δύο και περιμένει Redis να είναι υγιές πριν εκκινήσει η εφαρμογή.
 
 ### Βήμα 3 — Verify (30 δευτ.)
 
@@ -134,7 +134,7 @@ http://127.0.0.1:20128/v1
 
 ## Προσαρμογή μεγέθους του δοχείου
 
-Η εικόνα καρφιτσώνει `NEXUSAI_MEMORY_MB=1024`. Αυτό είναι αρκετό για το ταμπλό και την ελαφριά συνομιλία.** Πράκτορες κωδικοποίησης** (`POST /v1/responses` από Claude Code, Codex, Grok, …) διατηρούν πολλαπλά μεγάλα γραφήματα περιβάλλοντος κατά τη συμπίεση και μπορούν να ακυρώσουν το V8 σε ~ 12 GiB παλιό χώρο κάτω από δύο επικαλυπτόμενα μεγάλα περιβάλλοντα ( [#7849](https://github.com/cheaper-inference/NexusAI/issues/7849) ).
+Η εικόνα καρφιτσώνει `NEXUSAI_MEMORY_MB=1024`. Αυτό είναι αρκετό για το ταμπλό και την ελαφριά συνομιλία.** Πράκτορες κωδικοποίησης** (`POST /v1/responses` από Claude Code, Codex, Grok, …) διατηρούν πολλαπλά μεγάλα γραφήματα περιβάλλοντος κατά τη συμπίεση και μπορούν να ακυρώσουν το V8 σε ~ 12 GiB παλιό χώρο κάτω από δύο επικαλυπτόμενα μεγάλα περιβάλλοντα ( [#7849](https://github.com/kumarsumit68439-code/nexus-ai/issues/7849) ).
 
 `.env.selfhost.example` έχει ως προεπιλογή το `NEXUSAI_MEMORY_MB=2048` — ένα ασφαλές πάτωμα για έναν μόνο χρήστη που εκτελεί πράκτορες κωδικοποίησης. Αυξήστε το εάν διαφημίζετε πολλά μοντέλα παράλληλα (συνδυασμοί fusion) ή πατάτε `FATAL ERROR: Reached heap limit`:
 
@@ -160,7 +160,7 @@ nexusai
 Από την πηγή (ανάπτυξη μόνο — όχι διαδρομή ανάπτυξης):
 
 ```bash
-git clone https://github.com/cheaper-inference/NexusAI.git
+git clone https://github.com/kumarsumit68439-code/nexus-ai.git
 cd NexusAI
 npm install
 npm run build && npm start

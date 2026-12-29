@@ -172,13 +172,13 @@ Sukonfigūruotose nuostatose naudojamas automatinis kelias nuo paskyros: nesusie
 
 Kombinacija, kurios `name` yra identiškas plikam modelio ID (pvz., kombinacija pavadinimu
 `gpt-5.5`), yra **sąmoningai palaikomas naudojimo būdas**, o ne klaida: tai yra mechanizmas, skirtas konkretaus modelio ID teikėjo atsarginiam maršrutui, aprašytam
-[#6940](https://github.com/cheaper-inference/NexusAI/issues/6940). Kadangi kombinacijos
+[#6940](https://github.com/kumarsumit68439-code/nexus-ai/issues/6940). Kadangi kombinacijos
 raiška tikrinama prieš pliko modelio ID raišką
 (`getComboForModel()` faile `src/sse/services/model.ts`), užklausa su pliku ID
 `gpt-5.5` nukreipiama per kombinacijos paskirties objektus (pvz.,
 `acme-responses/gpt-5.5`, `backup-responses/gpt-5.5`), o ne tiesiogiai vienam
 teikėjui — taip pakartotinai naudojama prieš perrašymą atliekamo kombinacijos tikrinimo pirmenybė, sukurta pagal
-[#3227/#3233](https://github.com/cheaper-inference/NexusAI/issues/3227), ir ši elgsena tikrinama regresijos testais
+[#3227/#3233](https://github.com/kumarsumit68439-code/nexus-ai/issues/3227), ir ši elgsena tikrinama regresijos testais
 `tests/unit/responses-combo-resolution-3227.test.ts` ir
 `tests/unit/combo-name-codex-responses-rewrite.test.ts`.
 
@@ -214,7 +214,7 @@ Du dažni keblumai:
 - **`auto` nenaudoja jūsų derinių.** `auto`/`auto/*` sukuria savo kandidatų telkinį be jokios konfigūracijos ir tikrina išsaugotus derinius tik tuo atveju, jei derinys tiesiogine prasme pavadintas `auto` (nerekomenduojama). Norėdami nukreipti užklausą per derinį, siųskite tikslų jo pavadinimą — ne `auto`.
 - **`openrouter/auto` yra tikras mokamas OpenRouter produktas** („Auto Best Available“), o ne NexusAI slapyvardis. Tai vienintelis statinis modelio įrašas OpenRouter registre (`open-sse/config/providers/registry/openrouter/index.ts`), už kurį taikomas atskiras mokestis. Naudokite Nustatymai → Maršrutizavimas → Slėpti mokamus modelius, kad pašalintumėte jį iš `auto` telkinių.
 
-Žr. [#7992](https://github.com/cheaper-inference/NexusAI/issues/7992) ir [#7111](https://github.com/cheaper-inference/NexusAI/issues/7111), kuriuose aprašyta pradinė painiava, kurią šis dokumentas paaiškina.
+Žr. [#7992](https://github.com/kumarsumit68439-code/nexus-ai/issues/7992) ir [#7111](https://github.com/kumarsumit68439-code/nexus-ai/issues/7111), kuriuose aprašyta pradinė painiava, kurią šis dokumentas paaiškina.
 
 <a id="how-it-works-persisted-auto-combos"></a>
 

@@ -53,7 +53,7 @@ flowchart LR
 நீங்கள் விரும்பும் கிளை ஒன்றிணைக்கக்கூடியது எனக் கருதும் முன், திறந்த நிலையில் உள்ளதா எனச் சரிபார்க்கவும்:
 
 ```bash
-gh issue list --repo cheaper-inference/NexusAI --label release-freeze --state open
+gh issue list --repo kumarsumit68439-code/nexus-ai --label release-freeze --state open
 ```
 
 மெர்ஜ் மெக்கானிக்ஸ் (உரிமையாளர் `queue` லேபிள் → Mergify) [MERGE_TRAIN.md](./MERGE_TRAIN.md) இல் ஆவணப்படுத்தப்பட்டுள்ளது.

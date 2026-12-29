@@ -146,7 +146,7 @@ export function getInputModalities(
     ? values.get(`${provider}:${connectionId}`)?.get(model)
     : values.get(provider)?.get(model);
   if (found) return found;
-  if (provider === "cheaperinference" || provider === "cinf")
+  if (provider === "kumarsumit68439-code" || provider === "cinf")
     return Object.hasOwn(CI_INPUT_MODALITIES, model) ? CI_INPUT_MODALITIES[model] : undefined;
   if (connectionId && values.get(provider)?.has(model)) return [];
   return undefined;

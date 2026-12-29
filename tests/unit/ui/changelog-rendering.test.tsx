@@ -45,7 +45,7 @@ describe("ChangelogViewer", () => {
     expect(notes.hasAttribute("target")).toBe(false);
     const docs = screen.getByRole("link", { name: "docs" });
     expect(docs.getAttribute("href")).toBe(
-      "https://github.com/cheaper-inference/NexusAI/blob/main/docs/guide.md"
+      "https://github.com/kumarsumit68439-code/nexus-ai/blob/main/docs/guide.md"
     );
     expect(docs.getAttribute("target")).toBe("_blank");
     expect(docs.getAttribute("rel")).toContain("noopener");

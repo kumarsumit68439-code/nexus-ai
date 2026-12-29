@@ -8,13 +8,13 @@
 
 |                               |                                                                                                                                          |
 | ----------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------- |
-| **انسٹال کریں (VS کوڈ)**      | [بازار → `diegosouzapw.omnicopilot`](https://marketplace.visualstudio.com/items?itemName=diegosouzapw.omnicopilot)                       |
-| **انسٹال کریں ( VSX کھولیں)** | [اوپن VSX](https://open-vsx.org/extension/diegosouzapw/omnicopilot) — کے لیے مطابقت پذیر زبان ماڈل فراہم کنندہ اور چیٹ APIs کی ضرورت ہے۔ |
+| **انسٹال کریں (VS کوڈ)**      | [بازار → `kumarsumit68439-code.omnicopilot`](https://marketplace.visualstudio.com/items?itemName=kumarsumit68439-code.omnicopilot)                       |
+| **انسٹال کریں ( VSX کھولیں)** | [اوپن VSX](https://open-vsx.org/extension/kumarsumit68439-code/omnicopilot) — کے لیے مطابقت پذیر زبان ماڈل فراہم کنندہ اور چیٹ APIs کی ضرورت ہے۔ |
 | **ماخذ / مسائل**              | [github.com/cheaper-inference/OmniCopilot](https://github.com/cheaper-inference/OmniCopilot) (MIT)                                       |
 | **کی ضرورت ہے۔**              | VS کوڈ 1.104 + ( GitHub سائن ان یا Copilot پلان کے بغیر اسے استعمال کرنے کے لیے 1.122 + )                                                |
 | **موجودہ ریلیز**              | دونوں اسٹورز پر OmniCopilot v1.5.5 (ریلیز 2026-12-13)                                                                                    |
 
-اسنیپ شاٹ کو آن کریں۔** 2026-12-02 (13:25 UTC)** موجودہ ریلیز:** 54,469 مارکیٹ پلیس انسٹال** اور** 23,856 VSX ڈاؤن لوڈز کھولیں۔** . یہ مختلف اسٹور میٹرکس ہیں، مشترکہ صارف کی تعداد نہیں۔ ذرائع: [مارکیٹ پلیس](https://marketplace.visualstudio.com/items?itemName=diegosouzapw.omnicopilot) اور [اوپن VSX API](https://open-vsx.org/api/diegosouzapw/omnicopilot/latest) ۔
+اسنیپ شاٹ کو آن کریں۔** 2026-12-02 (13:25 UTC)** موجودہ ریلیز:** 54,469 مارکیٹ پلیس انسٹال** اور** 23,856 VSX ڈاؤن لوڈز کھولیں۔** . یہ مختلف اسٹور میٹرکس ہیں، مشترکہ صارف کی تعداد نہیں۔ ذرائع: [مارکیٹ پلیس](https://marketplace.visualstudio.com/items?itemName=kumarsumit68439-code.omnicopilot) اور [اوپن VSX API](https://open-vsx.org/api/kumarsumit68439-code/omnicopilot/latest) ۔
 
 کھلی VSX دستیابی بذات خود اس رجسٹری کا استعمال کرنے والے ہر ایڈیٹر کے ساتھ مطابقت قائم نہیں کرتی ہے۔ ایڈیٹر کی چیٹ اور لینگویج ماڈل API سپورٹ چیک کریں۔
 
@@ -90,7 +90,7 @@ npm start
 | `npm install -g nexusai` | شائع شدہ پیکج اس کی بجائے ماخذ سے پہلے سے بنایا ہوا بنڈل — بناتا ہے۔                                                                      |
 | Docker تصویر               | `docker build --build-arg DASHBOARD_ALLOW_EMBED=vscode -t nexusai:embed .` — Docker حب پر پہلے سے تیار کردہ تصویر سرایت کے قابل نہیں ہے |
 
-بغیر ایمبیڈ-انبلڈ بلڈ پیج فریم کرنے سے انکار کر دیتا ہے، ایکسٹینشن کو پتہ چلتا ہے کہ رسپانس ہیڈرز سے اور واپس بیرونی براؤزر — پر آتا ہے کچھ نہیں ٹوٹتا، اور یہ ایک بار کہتا ہے۔ [`ENVIRONMENT.md`](../reference/ENVIRONMENT.md) اور شمارہ [#10273](https://github.com/cheaper-inference/NexusAI/issues/10273) دیکھیں۔
+بغیر ایمبیڈ-انبلڈ بلڈ پیج فریم کرنے سے انکار کر دیتا ہے، ایکسٹینشن کو پتہ چلتا ہے کہ رسپانس ہیڈرز سے اور واپس بیرونی براؤزر — پر آتا ہے کچھ نہیں ٹوٹتا، اور یہ ایک بار کہتا ہے۔ [`ENVIRONMENT.md`](../reference/ENVIRONMENT.md) اور شمارہ [#10273](https://github.com/kumarsumit68439-code/nexus-ai/issues/10273) دیکھیں۔
 
 ---
 

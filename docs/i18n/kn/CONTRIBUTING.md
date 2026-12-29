@@ -27,7 +27,7 @@ UI/UX, i18n, CLI, ಡೇಟಾಬೇಸ್ ಮತ್ತು ನಿರ್ಮಾಣ
 ### ಕ್ಲೋನ್ ಮತ್ತು ಸ್ಥಾಪಿಸಿ
 
 ```bash
-git clone https://github.com/cheaper-inference/NexusAI.git
+git clone https://github.com/kumarsumit68439-code/nexus-ai.git
 cd NexusAI
 npm ci --ignore-scripts
 npm run setup:dev
@@ -413,7 +413,7 @@ model definitions ಅನ್ನು `open-sse/config/providerRegistry.ts` ನಲ�
 
 6. PR ತೆರೆಯಿರಿ ಮತ್ತು ಅದರ ವಿವರಣೆಗೆ `Closes #<issue>` ಸೇರಿಸಿ.
 
-[ಉಚಿತ ಯೋಜನೆಗೆ ಬದಲಾವಣೆಯನ್ನು ವರದಿ ಮಾಡಿ](https://github.com/cheaper-inference/NexusAI/issues/new?template=free_tier_change.yml). ಸಂಚಿಕೆ ಬರವಣಿಗೆಯನ್ನು ಸಕ್ರಿಯಗೊಳಿಸಿದಾಗ, ದೈನಂದಿನ ಡಿಟೆಕ್ಟರ್ `catalog-drift` ಸಮಸ್ಯೆಗಳನ್ನು ತೆರೆಯುತ್ತದೆ ಮತ್ತು ಅದನ್ನು ಯಾರಾದರೂ ತೆಗೆದುಕೊಳ್ಳಬಹುದು.
+[ಉಚಿತ ಯೋಜನೆಗೆ ಬದಲಾವಣೆಯನ್ನು ವರದಿ ಮಾಡಿ](https://github.com/kumarsumit68439-code/nexus-ai/issues/new?template=free_tier_change.yml). ಸಂಚಿಕೆ ಬರವಣಿಗೆಯನ್ನು ಸಕ್ರಿಯಗೊಳಿಸಿದಾಗ, ದೈನಂದಿನ ಡಿಟೆಕ್ಟರ್ `catalog-drift` ಸಮಸ್ಯೆಗಳನ್ನು ತೆರೆಯುತ್ತದೆ ಮತ್ತು ಅದನ್ನು ಯಾರಾದರೂ ತೆಗೆದುಕೊಳ್ಳಬಹುದು.
 
 ---
 
@@ -452,4 +452,4 @@ VPS ನಿಯೋಜನೆಗಳಿಗಾಗಿ, `npm run build` ಬದಲಿಗ�
 - **API ಉಲ್ಲೇಖ** : [`docs/reference/API_REFERENCE.md`](docs/reference/API_REFERENCE.md) ನೋಡಿ
 - **ಭದ್ರತಾ ದಾಖಲೆಗಳು** : [`docs/security/CLI_TOKEN.md`](docs/security/CLI_TOKEN.md), [`docs/security/ROUTE_GUARD_TIERS.md`](docs/security/ROUTE_GUARD_TIERS.md), [`docs/security/ERROR_SANITIZATION.md`](docs/security/ERROR_SANITIZATION.md), [`docs/security/PUBLIC_CREDS.md`](docs/security/PUBLIC_CREDS.md)
 - **Ops ಡಾಕ್ಸ್** : [`docs/ops/SQLITE_RUNTIME.md`](docs/ops/SQLITE_RUNTIME.md)
-- **ಸಮಸ್ಯೆಗಳು** : [github.com/cheaper-inference/NexusAI/issues](https://github.com/cheaper-inference/NexusAI/issues)
+- **ಸಮಸ್ಯೆಗಳು** : [github.com/kumarsumit68439-code/nexus-ai/issues](https://github.com/kumarsumit68439-code/nexus-ai/issues)

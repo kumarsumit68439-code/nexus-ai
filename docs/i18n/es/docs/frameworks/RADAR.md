@@ -285,7 +285,7 @@ Las promociones requieren `live` en el encabezado y devuelven `wrong_tier` por c
 
 El `GET /health` del feed informa `starGate` con `mode` (`off` o `enforce`) y `enforceAfter` (una marca de tiempo o `null`). El acceso cambia solo cuando el servidor de feeds establece `mode` en `enforce` y se ha alcanzado cualquier marca de tiempo `enforceAfter`. Con `enforceAfter` configurado en `null`, la aplicación de la ley comienza inmediatamente.
 
-Una vez que comienza la aplicación de la ley, las actualizaciones del catálogo en vivo, las promociones, las ofertas e Intel requieren una estrella en el [repositorio NexusAI GitHub](https://github.com/cheaper-inference/NexusAI). Las páginas públicas, los totales y la metodología del catálogo, las referencias y el estado del feed están abiertos sin estrella. El catálogo de lanzamientos también permanece disponible. Routing, `/v1/models` y `auto` utilizan el catálogo de versiones.
+Una vez que comienza la aplicación de la ley, las actualizaciones del catálogo en vivo, las promociones, las ofertas e Intel requieren una estrella en el [repositorio NexusAI GitHub](https://github.com/kumarsumit68439-code/nexus-ai). Las páginas públicas, los totales y la metodología del catálogo, las referencias y el estado del feed están abiertos sin estrella. El catálogo de lanzamientos también permanece disponible. Routing, `/v1/models` y `auto` utilizan el catálogo de versiones.
 
 ### Autorizar y verificar
 
@@ -424,7 +424,7 @@ Todos los puntos finales de Radar requieren autenticación a través de `isAuthe
 
 ### Cómo enviar un cliente potencial de promoción
 
-Utilice el [formulario de promoción de Radar en GitHub](https://github.com/cheaper-inference/NexusAI/issues/new?template=promotion_lead.yml) para informarnos sobre la oferta de un proveedor. Ingrese el nombre del proveedor, el enlace de la oferta en su propio sitio y lo que incluye la oferta. Si el proveedor no tiene una página de oferta, vincúlelo a su página de inicio y explique dónde vio la oferta en los detalles.
+Utilice el [formulario de promoción de Radar en GitHub](https://github.com/kumarsumit68439-code/nexus-ai/issues/new?template=promotion_lead.yml) para informarnos sobre la oferta de un proveedor. Ingrese el nombre del proveedor, el enlace de la oferta en su propio sitio y lo que incluye la oferta. Si el proveedor no tiene una página de oferta, vincúlelo a su página de inicio y explique dónde vio la oferta en los detalles.
 
 Agregue la fecha de finalización si la conoce, dónde vio la oferta y un enlace de fuente separado si tiene uno. Complete ambas confirmaciones. La casilla de verificación de recompensa es opcional. Los campos del enlace de referencia y de los términos del programa de referencia son opcionales y públicos.
 

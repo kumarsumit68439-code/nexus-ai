@@ -4,7 +4,7 @@
 
 ---
 
-> **وضعیت:** پذیرفته شده ·** زمینه:** [#5670](https://github.com/cheaper-inference/NexusAI/issues/5670), [#5603](https://github.com/cheaper-inference/NexusAI/issues/5603) ·** قرارداد:** `domain/routing/routerBackends.ts` (کد — رجیستری با [#5868](https://github.com/cheaper-inference/NexusAI/pull/5868) وارد می شود)
+> **وضعیت:** پذیرفته شده ·** زمینه:** [#5670](https://github.com/kumarsumit68439-code/nexus-ai/issues/5670), [#5603](https://github.com/kumarsumit68439-code/nexus-ai/issues/5603) ·** قرارداد:** `domain/routing/routerBackends.ts` (کد — رجیستری با [#5868](https://github.com/kumarsumit68439-code/nexus-ai/pull/5868) وارد می شود)
 
 این ADR چگونگی ارتباط موتورهای `ts` (بومی)، `bifrost`، `cliproxy`، `9router` و VibeProxy را با یکدیگر نشان میدهد، بنابراین مشارکتکنندگان از ترکیب دو چیز که از نظر معماری متمایز هستند، دست میکشند. این رجیستری تایپ شده معرفی شده توسط روتر-باطن-رجیستری را به عنوان منبع منفرد حقیقت برای آن مدل مستند می کند.
 
@@ -33,7 +33,7 @@
 
 ## رجیستری — منبع منفرد حقیقت
 
-قرارداد `domain/routing/routerBackends.ts` (کد با [#5868](https://github.com/cheaper-inference/NexusAI/pull/5868) وارد میشود) هر موتور را یکبار با چرخه عمر، قابلیتها، هویت سرویس، پورت پیشفرض، پیکربندی سلامت و پشتیبانی از تله متری آن اعلام میکند. مصرفکنندگان موتورها را از طریق `getRouterBackend(id)`، `listRouterBackends()`، و `listRouterBackendsByCapability(cap)` بهجای قاببندی خاص هر یک از خودروهای جانبی نگاه میکنند.
+قرارداد `domain/routing/routerBackends.ts` (کد با [#5868](https://github.com/kumarsumit68439-code/nexus-ai/pull/5868) وارد میشود) هر موتور را یکبار با چرخه عمر، قابلیتها، هویت سرویس، پورت پیشفرض، پیکربندی سلامت و پشتیبانی از تله متری آن اعلام میکند. مصرفکنندگان موتورها را از طریق `getRouterBackend(id)`، `listRouterBackends()`، و `listRouterBackendsByCapability(cap)` بهجای قاببندی خاص هر یک از خودروهای جانبی نگاه میکنند.
 
 | Backend     | چرخه زندگی   | سرویس (محور A) | رله پشتی (محور B)       | سلامتی        | پورت پیش فرض |
 | ----------- | ------------ | -------------- | ----------------------- | ------------- | ------------ |
@@ -43,7 +43,7 @@
 | `9router`   | `supervised` | `9router`      | — (ارائه دهنده)         | `/api/health` | 20130        |
 | `vibeproxy` | `external`   | —              | — (آداپتور ارائه دهنده) | `/v1/models`  | —            |
 
-¹ ارتقای Bifrost به یک سرویس جاسازی شده `supervised` (installable/startable از `/api/services/bifrost/`) در [#5817](https://github.com/cheaper-inference/NexusAI/pull/5817) ردیابی می شود. تا زمانی که ادغام شود، Bifrost `external` -only است (فقط از طریق `BIFROST_BASE_URL` قابل دسترسی است).
+¹ ارتقای Bifrost به یک سرویس جاسازی شده `supervised` (installable/startable از `/api/services/bifrost/`) در [#5817](https://github.com/kumarsumit68439-code/nexus-ai/pull/5817) ردیابی می شود. تا زمانی که ادغام شود، Bifrost `external` -only است (فقط از طریق `BIFROST_BASE_URL` قابل دسترسی است).
 
 `capabilities` (`chat`، `responses`، `streaming`، `tools`، `vision`، `oauth-backed`، `dashboard-embed`، `model-sync`، `native-hot-path`) به تماسگیرندگان این امکان را میدهد تا به جای شاخههای کدگذاری سخت برای هر id، بر اساس آنچه که یک موتور واقعاً میتواند انجام دهد، فیلتر کنند.
 
@@ -84,7 +84,7 @@
   - `ts` / پس از بازگشت: خط لوله `open-sse` translator/executor بومی.
 - **خنک شدن:** خنک شدن خرابی `baseUrl` در `bifrostCooldown.ts`.
 
-انتخاب است** همه یا هیچ در سطح رله امروز** — در `release/v3.8.43` تعویض موتور به ازای هر ارائه دهنده یا هر درخواست وجود ندارد. گیت هر درخواست توسط کار مانیفست sidecar ( [#5869](https://github.com/cheaper-inference/NexusAI/pull/5869) manifest + [#5870](https://github.com/cheaper-inference/NexusAI/pull/5870) `shouldTryBifrostForRequest`) اضافه میشود، که به `auto` اجازه میدهد فقط ارائهدهندگان واجد شرایط مانیفست را از طریق Bifrost مسیریابی کند.
+انتخاب است** همه یا هیچ در سطح رله امروز** — در `release/v3.8.43` تعویض موتور به ازای هر ارائه دهنده یا هر درخواست وجود ندارد. گیت هر درخواست توسط کار مانیفست sidecar ( [#5869](https://github.com/kumarsumit68439-code/nexus-ai/pull/5869) manifest + [#5870](https://github.com/kumarsumit68439-code/nexus-ai/pull/5870) `shouldTryBifrostForRequest`) اضافه میشود، که به `auto` اجازه میدهد فقط ارائهدهندگان واجد شرایط مانیفست را از طریق Bifrost مسیریابی کند.
 
 ## یکپارچهسازی داشبورد
 

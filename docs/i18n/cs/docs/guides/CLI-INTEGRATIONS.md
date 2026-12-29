@@ -244,7 +244,7 @@ Oba tvary píší jeden 5 ponor** autentizační profil** a každé místo `clau
 
 Klíč API je předán 5dive** stdin** (`--api-key=-`), takže se nikdy neobjeví ve výstupu `ps`.
 
-Nasměrování profilu na NexusAI** kombo** spíše než jediný model je to, co zajišťuje převzetí služeb při selhání poskytovatele vozového parku: když se primární koncový bod v polovině kola v běhu zaznamenaném na [#11578](https://github.com/cheaper-inference/NexusAI/issues/11578) zhroutil, agent dokončil zbývající kroky v nouzovém režimu a výpadek se nikdy neozval.
+Nasměrování profilu na NexusAI** kombo** spíše než jediný model je to, co zajišťuje převzetí služeb při selhání poskytovatele vozového parku: když se primární koncový bod v polovině kola v běhu zaznamenaném na [#11578](https://github.com/kumarsumit68439-code/nexus-ai/issues/11578) zhroutil, agent dokončil zbývající kroky v nouzovém režimu a výpadek se nikdy neozval.
 
 ---
 

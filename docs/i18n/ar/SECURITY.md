@@ -9,7 +9,7 @@
 إذا اكتشفت ثغرة أمنية في NexusAI، فيرجى الإبلاغ عنها بمسؤولية:
 
 1. **DO NOT** فتح قضية GitHub العامة
-2. استخدم [النصائح الأمنية GitHub](https://github.com/cheaper-inference/NexusAI/security/advisories/new)
+2. استخدم [النصائح الأمنية GitHub](https://github.com/kumarsumit68439-code/nexus-ai/security/advisories/new)
 3. تشمل: الوصف، وخطوات الاستنساخ، والتأثير المحتمل
 
 ## الجدول الزمني للاستجابة
@@ -37,7 +37,7 @@
 
 - **ما تستقبله `stable/v3` :** إصلاحات الأخطاء وتصحيحات الأمان وتحديثات الموفر. الميزات الجديدة تنتقل إلى قناة v4؛ خط LTS هو الاستقرار أولاً. تظل `npm install nexusai` (علامة التوزيع `latest` ) على الإصدار v3 أثناء دورة الإصدار الرابع بأكملها.
 - **مدة النافذة:** يتلقى `stable/v3`** إصلاحات الأمان والتراجعات الحرجة لمدة 12 شهرًا بعد قطع الإصدار 3.9.0، أو حتى 90 يومًا بعد نشر الإصدار 4.0.0 كـ `latest` — أيهما أحدث** . يتم تسجيل تاريخ الانتهاء الناتج في ملاحظات الإصدار 3.9.0 وفي [`ROADMAP.md`](../../../ROADMAP.md) عند حدوث القطع.
-- **الإبلاغ عن ثغرة أمنية في خط LTS :** نفس القناة مثل أي إصدار آخر — وهو عبارة [عن استشارة أمنية خاصة GitHub](https://github.com/cheaper-inference/NexusAI/security/advisories/new) ، وليست مشكلة عامة على الإطلاق. اذكر الإصدار الذي قمت باختباره (على سبيل المثال `3.9.2`); يتم إصلاح حالة الهبوط على `stable/v3` ويتم نقلها إلى الإصدار v4.
+- **الإبلاغ عن ثغرة أمنية في خط LTS :** نفس القناة مثل أي إصدار آخر — وهو عبارة [عن استشارة أمنية خاصة GitHub](https://github.com/kumarsumit68439-code/nexus-ai/security/advisories/new) ، وليست مشكلة عامة على الإطلاق. اذكر الإصدار الذي قمت باختباره (على سبيل المثال `3.9.2`); يتم إصلاح حالة الهبوط على `stable/v3` ويتم نقلها إلى الإصدار v4.
 - **خط الأساس الأمني في قطع LTS :** يتم تسجيل حالة الماسح الضوئي المقاسة وحارس الطريق وإثباتات الاعتماد العام في [`docs/security/LTS_SECURITY_BASELINE.md`](../../security/LTS_SECURITY_BASELINE.md).
 
 ---
@@ -202,7 +202,7 @@ docker run -d \
   -e JWT_SECRET="$(openssl rand -base64 48)" \
   -e API_KEY_SECRET="$(openssl rand -hex 32)" \
   -e STORAGE_ENCRYPTION_KEY="$(openssl rand -hex 32)" \
-  cheaperinference/nexusai:latest
+  kumarsumit68439-code/nexusai:latest
 ```
 
 ---

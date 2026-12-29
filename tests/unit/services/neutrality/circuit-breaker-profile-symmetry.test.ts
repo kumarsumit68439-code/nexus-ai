@@ -12,7 +12,7 @@ import { getProviderProfile } from "@nexusai/open-sse/services/accountFallback.t
 import { SPONSOR_PROVIDER_IDS, SPONSOR_RESILIENCE_PEERS } from "./_invariance.ts";
 
 test("Cheaper Inference and its alias use the API-key circuit breaker thresholds", () => {
-  for (const id of ["cheaperinference", "cinf"]) {
+  for (const id of ["kumarsumit68439-code", "cinf"]) {
     assert.equal(getRegistryEntry(id)?.authType, "apikey", id);
     assert.equal(getProviderCategory(id), "apikey", id);
     const profile = getProviderProfile(id);

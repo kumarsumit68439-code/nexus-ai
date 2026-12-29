@@ -129,7 +129,7 @@ für eine andere“) wird von System 1 bedingungslos und von System 2 nach Aktiv
 
 ## 4. Langes `/v1/responses` für einen Prozess (gesunder Spielraum)
 
-[#10437](https://github.com/cheaper-inference/NexusAI/pull/10437) hat `tryAcquireHealthyHeadroom` hinzugefügt, sodass eine zweite strukturintensive Anfrage zugelassen wird, wenn der Heap unter `NEXUSAI_CHAT_ADMISSION_HEAP_SHED_RATIO` liegt. Der von `admitChatRequest` verwendete BYTE Pfad (Körper ≥ `NEXUSAI_CHAT_LARGE_BODY_BYTES`, Standard 256 KiB, einschließlich `POST /v1/responses`) verwendet die** Dasselbe** Flucht.
+[#10437](https://github.com/kumarsumit68439-code/nexus-ai/pull/10437) hat `tryAcquireHealthyHeadroom` hinzugefügt, sodass eine zweite strukturintensive Anfrage zugelassen wird, wenn der Heap unter `NEXUSAI_CHAT_ADMISSION_HEAP_SHED_RATIO` liegt. Der von `admitChatRequest` verwendete BYTE Pfad (Körper ≥ `NEXUSAI_CHAT_LARGE_BODY_BYTES`, Standard 256 KiB, einschließlich `POST /v1/responses`) verwendet die** Dasselbe** Flucht.
 
 Dies wird unterstützt** Ein-Prozess** Rezept für mehr als zwei gleichzeitige lange SSE `/v1/responses`: Erhöhen Sie den gesunden Headroom des primären + nur so weit, wie es der Heap und das prozessweite Inflight-Byte-Budget (`NEXUSAI_CHAT_MAX_INFLIGHT_BYTES` / #10110) zulassen. Dutzende langer SSE Clients (40–50) ist die Frage nach dem Speicherbudget, nicht eine strenge Produktbeschränkung „maximal 2“. Ein unter Druck stehender Heap bricht immer noch mit wiederholbarem `503` ab, sodass #7849 nicht zurückkehrt.
 

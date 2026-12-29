@@ -64,7 +64,7 @@ test("a verified provider keeps the reasoning_effort opt-out as thinking disable
 
 test("an unverified provider receives no thinking field for the reasoning_effort opt-out", async () => {
   for (const provider of [
-    "cheaperinference",
+    "kumarsumit68439-code",
     "agentrouter",
     "command-code",
     "anthropic-compatible-test",
@@ -84,7 +84,7 @@ test("a thinking object the client sent itself still reaches an unverified provi
     { thinking: { type: "disabled" } },
     { thinking: { type: "disabled" }, reasoning_effort: "none" },
   ]) {
-    const prepared = await prepare("cheaperinference", source);
+    const prepared = await prepare("kumarsumit68439-code", source);
     assert.deepEqual(prepared.thinking, { type: "disabled" }, JSON.stringify(source));
   }
 });
@@ -130,7 +130,7 @@ async function assertOptOutGate(
   route: (clientBody: Record<string, unknown>) => Record<string, unknown> = (clientBody) =>
     clientBody
 ) {
-  for (const provider of ["cheaperinference", "agentrouter"]) {
+  for (const provider of ["kumarsumit68439-code", "agentrouter"]) {
     const clientBody = build(provider);
     const prepared = await sendThroughTranslator(
       provider,
@@ -213,7 +213,7 @@ test("the gate covers the no-think/ alias on the Chat route", async () => {
 });
 
 test("the no-think/ alias on /v1/messages keeps its thinking disabled", async () => {
-  for (const provider of ["cheaperinference", "agentrouter"]) {
+  for (const provider of ["kumarsumit68439-code", "agentrouter"]) {
     const clientBody = {
       model: "no-think/" + provider + "/" + MODEL,
       messages: CHAT_MESSAGES,
@@ -239,7 +239,7 @@ test("a catalog opt-out variant adds no thinking and keeps temperature and max_t
   const catalog = [{ id: MODEL, supportedThinkingEfforts: ["none", "off", "low", "high"] }];
   for (const suffix of ["none", "off"]) {
     const variant = resolveSyncedModelIdAndEffort(
-      "cheaperinference",
+      "kumarsumit68439-code",
       MODEL + "-" + suffix,
       catalog
     );
@@ -247,7 +247,7 @@ test("a catalog opt-out variant adds no thinking and keeps temperature and max_t
     const prepared = await prepareUpstreamBody({
       translatedBody: { max_tokens: 2000, temperature: 0.7, messages: CHAT_MESSAGES },
       modelToCall: MODEL,
-      provider: "cheaperinference",
+      provider: "kumarsumit68439-code",
       targetFormat: FORMATS.CLAUDE,
       credentials: null,
       originModel: MODEL,
@@ -310,7 +310,7 @@ test("the gate covers a reasoning rule whose target effort is none", async () =>
 });
 
 test("a default none rule keeps the thinking object the client sent", async () => {
-  for (const provider of ["cheaperinference", "agentrouter"]) {
+  for (const provider of ["kumarsumit68439-code", "agentrouter"]) {
     const clientBody = {
       model: MODEL,
       messages: CHAT_MESSAGES,
@@ -357,7 +357,7 @@ test("the gate covers a boolean thinking next to the effort opt-out", async () =
 });
 
 test("a thinking object in the routed body keeps reaching the provider", async () => {
-  for (const provider of ["cheaperinference", "agentrouter"]) {
+  for (const provider of ["kumarsumit68439-code", "agentrouter"]) {
     const clientBody = { model: MODEL, messages: CHAT_MESSAGES, max_tokens: 2000 };
     const prepared = await sendThroughTranslator(provider, FORMATS.OPENAI, clientBody, {
       ...clientBody,
@@ -419,7 +419,7 @@ test("the no-think/ alias on the Chat route drops a thinking object the client a
     });
   };
   for (const thinking of [{ type: "enabled", budget_tokens: 2048 }, { type: "disabled" }]) {
-    for (const provider of ["cheaperinference", "agentrouter"]) {
+    for (const provider of ["kumarsumit68439-code", "agentrouter"]) {
       const prepared = await sendAliased(provider, thinking);
       assert.equal(Object.hasOwn(prepared, "thinking"), false, provider + " " + thinking.type);
     }
@@ -466,7 +466,7 @@ test("a forced tool_choice keeps the client's disabled thinking only for the ver
     thinking: { type: "disabled" },
   });
   await assertOptOutGate(FORMATS.OPENAI, forcedTool, "forced tool + disabled");
-  for (const provider of ["cheaperinference", "anthropic"]) {
+  for (const provider of ["kumarsumit68439-code", "anthropic"]) {
     const prepared = await sendThroughTranslator(provider, FORMATS.OPENAI, forcedTool());
     assert.equal(
       (prepared.tool_choice as Record<string, unknown> | undefined)?.type,
@@ -479,7 +479,7 @@ test("a forced tool_choice keeps the client's disabled thinking only for the ver
 test("an operator custom budget of 0 keeps its disabled thinking next to the client's opt-out", async () => {
   setThinkingBudgetConfig({ mode: "custom", customBudget: 0 });
   try {
-    for (const provider of ["cheaperinference", "agentrouter", "anthropic", "kimi-coding-apikey"]) {
+    for (const provider of ["kumarsumit68439-code", "agentrouter", "anthropic", "kimi-coding-apikey"]) {
       const prepared = await sendThroughTranslator(provider, FORMATS.OPENAI, {
         model: MODEL,
         messages: CHAT_MESSAGES,

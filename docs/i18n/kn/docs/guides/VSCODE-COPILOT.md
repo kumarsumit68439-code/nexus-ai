@@ -8,13 +8,13 @@
 
 |                              |                                                                                                                                 |
 | ---------------------------- | ------------------------------------------------------------------------------------------------------------------------------- |
-| **ಸ್ಥಾಪಿಸಿ (VS ಕೋಡ್)**       | [ಮಾರುಕಟ್ಟೆ ಸ್ಥಳ → `diegosouzapw.omnicopilot`](https://marketplace.visualstudio.com/items?itemName=diegosouzapw.omnicopilot)     |
-| **ಸ್ಥಾಪಿಸಿ ( VSX ತೆರೆಯಿರಿ)** | [ಓಪನ್ VSX](https://open-vsx.org/extension/diegosouzapw/omnicopilot) — ಹೊಂದಾಣಿಕೆಯ ಭಾಷೆ-ಮಾದರಿ ಪೂರೈಕೆದಾರ ಮತ್ತು ಚಾಟ್ APIs ಅಗತ್ಯವಿದೆ |
+| **ಸ್ಥಾಪಿಸಿ (VS ಕೋಡ್)**       | [ಮಾರುಕಟ್ಟೆ ಸ್ಥಳ → `kumarsumit68439-code.omnicopilot`](https://marketplace.visualstudio.com/items?itemName=kumarsumit68439-code.omnicopilot)     |
+| **ಸ್ಥಾಪಿಸಿ ( VSX ತೆರೆಯಿರಿ)** | [ಓಪನ್ VSX](https://open-vsx.org/extension/kumarsumit68439-code/omnicopilot) — ಹೊಂದಾಣಿಕೆಯ ಭಾಷೆ-ಮಾದರಿ ಪೂರೈಕೆದಾರ ಮತ್ತು ಚಾಟ್ APIs ಅಗತ್ಯವಿದೆ |
 | **ಮೂಲ / ಸಮಸ್ಯೆಗಳು**          | [github.com/cheaper-inference/OmniCopilot](https://github.com/cheaper-inference/OmniCopilot) (MIT)                              |
 | **ಅಗತ್ಯವಿದೆ**                | VS ಕೋಡ್ 1.104 + (1.122 + GitHub ಸೈನ್-ಇನ್ ಅಥವಾ Copilot ಯೋಜನೆ ಇಲ್ಲದೆ ಅದನ್ನು ಬಳಸಲು)                                                |
 | **ಪ್ರಸ್ತುತ ಬಿಡುಗಡೆ**         | ಎರಡೂ ಮಳಿಗೆಗಳಲ್ಲಿOmniCopilot v1.5.5 (2026-12-13 ಬಿಡುಗಡೆಯಾಗಿದೆ)                                                                   |
 
-ಸ್ನ್ಯಾಪ್ಶಾಟ್ ಅನ್ನು ಆನ್ ಮಾಡಿ** 2026-12-02 (13:25 UTC)** , ಪ್ರಸ್ತುತ ಬಿಡುಗಡೆ:** 54,469 ಮಾರುಕಟ್ಟೆ ಸ್ಥಾಪನೆಗಳು** ಮತ್ತು** 23,856 VSX ಡೌನ್ಲೋಡ್ಗಳನ್ನು ತೆರೆಯಿರಿ** . ಇವು ವಿಭಿನ್ನ ಸ್ಟೋರ್ ಮೆಟ್ರಿಕ್ಗಳಾಗಿವೆ, ಸಂಯೋಜಿತ ಬಳಕೆದಾರರ ಎಣಿಕೆ ಅಲ್ಲ. ಮೂಲಗಳು: [ಮಾರುಕಟ್ಟೆ](https://marketplace.visualstudio.com/items?itemName=diegosouzapw.omnicopilot) ಮತ್ತು [ಓಪನ್ VSX API](https://open-vsx.org/api/diegosouzapw/omnicopilot/latest).
+ಸ್ನ್ಯಾಪ್ಶಾಟ್ ಅನ್ನು ಆನ್ ಮಾಡಿ** 2026-12-02 (13:25 UTC)** , ಪ್ರಸ್ತುತ ಬಿಡುಗಡೆ:** 54,469 ಮಾರುಕಟ್ಟೆ ಸ್ಥಾಪನೆಗಳು** ಮತ್ತು** 23,856 VSX ಡೌನ್ಲೋಡ್ಗಳನ್ನು ತೆರೆಯಿರಿ** . ಇವು ವಿಭಿನ್ನ ಸ್ಟೋರ್ ಮೆಟ್ರಿಕ್ಗಳಾಗಿವೆ, ಸಂಯೋಜಿತ ಬಳಕೆದಾರರ ಎಣಿಕೆ ಅಲ್ಲ. ಮೂಲಗಳು: [ಮಾರುಕಟ್ಟೆ](https://marketplace.visualstudio.com/items?itemName=kumarsumit68439-code.omnicopilot) ಮತ್ತು [ಓಪನ್ VSX API](https://open-vsx.org/api/kumarsumit68439-code/omnicopilot/latest).
 
 ಓಪನ್ VSX ಲಭ್ಯತೆಯು ಆ ರಿಜಿಸ್ಟ್ರಿಯನ್ನು ಬಳಸುವ ಪ್ರತಿ ಸಂಪಾದಕರೊಂದಿಗೆ ಹೊಂದಾಣಿಕೆಯನ್ನು ಸ್ಥಾಪಿಸುವುದಿಲ್ಲ. ಸಂಪಾದಕರ ಚಾಟ್ ಮತ್ತು ಭಾಷಾ-ಮಾದರಿ API ಬೆಂಬಲವನ್ನು ಪರಿಶೀಲಿಸಿ.
 
@@ -90,7 +90,7 @@ npm start
 | `npm install -g nexusai` | ಪ್ರಕಟಿತ ಪ್ಯಾಕೇಜ್ ಬದಲಿಗೆ ಮೂಲದಿಂದ ಪೂರ್ವನಿರ್ಮಾಣ ಬಂಡಲ್ — ನಿರ್ಮಾಣವನ್ನು ರವಾನಿಸುತ್ತದೆ                                                              |
 | Docker ಚಿತ್ರ               | `docker build --build-arg DASHBOARD_ALLOW_EMBED=vscode -t nexusai:embed .` — Docker ಹಬ್ನಲ್ಲಿ ಪೂರ್ವನಿರ್ಮಿತ ಚಿತ್ರ ಎಂಬೆಡ್-ಸಕ್ರಿಯಗೊಳಿಸಲಾಗಿಲ್ಲ |
 
-ಎಂಬೆಡ್-ಸಕ್ರಿಯಗೊಳಿಸಿದ ನಿರ್ಮಾಣವಿಲ್ಲದೆ ಪುಟವು ಫ್ರೇಮ್ ಮಾಡಲು ನಿರಾಕರಿಸುತ್ತದೆ, ಪ್ರತಿಕ್ರಿಯೆ ಹೆಡರ್ಗಳಿಂದ ವಿಸ್ತರಣೆಯು ಪತ್ತೆ ಮಾಡುತ್ತದೆ ಮತ್ತು ಬಾಹ್ಯ ಬ್ರೌಸರ್ಗೆ ಹಿಂತಿರುಗುತ್ತದೆ — ಏನೂ ಒಡೆಯುವುದಿಲ್ಲ ಮತ್ತು ಅದು ಒಮ್ಮೆ ಹೇಳುತ್ತದೆ. [`ENVIRONMENT.md`](../reference/ENVIRONMENT.md) ನೋಡಿ ಮತ್ತು [#10273](https://github.com/cheaper-inference/NexusAI/issues/10273) ನೀಡಿ.
+ಎಂಬೆಡ್-ಸಕ್ರಿಯಗೊಳಿಸಿದ ನಿರ್ಮಾಣವಿಲ್ಲದೆ ಪುಟವು ಫ್ರೇಮ್ ಮಾಡಲು ನಿರಾಕರಿಸುತ್ತದೆ, ಪ್ರತಿಕ್ರಿಯೆ ಹೆಡರ್ಗಳಿಂದ ವಿಸ್ತರಣೆಯು ಪತ್ತೆ ಮಾಡುತ್ತದೆ ಮತ್ತು ಬಾಹ್ಯ ಬ್ರೌಸರ್ಗೆ ಹಿಂತಿರುಗುತ್ತದೆ — ಏನೂ ಒಡೆಯುವುದಿಲ್ಲ ಮತ್ತು ಅದು ಒಮ್ಮೆ ಹೇಳುತ್ತದೆ. [`ENVIRONMENT.md`](../reference/ENVIRONMENT.md) ನೋಡಿ ಮತ್ತು [#10273](https://github.com/kumarsumit68439-code/nexus-ai/issues/10273) ನೀಡಿ.
 
 ---
 

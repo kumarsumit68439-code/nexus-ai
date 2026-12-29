@@ -242,7 +242,7 @@ Entrambe le forme scrivono 5dive** profilo di autenticazione** , e ogni posto `c
 
 La chiave API viene consegnata a 5 immersioni** stdin** (`--api-key=-`), quindi non appare mai nell'output `ps`.
 
-Puntando il profilo verso uno NexusAI** combinato** piuttosto che un singolo modello è ciò che determina il failover del fornitore della flotta: quando l'endpoint primario è andato completamente giù a metà turno nell'esecuzione registrata su [#11578](https://github.com/cheaper-inference/NexusAI/issues/11578), l'agente ha completato i passaggi rimanenti sul fallback e non è mai emersa l'interruzione.
+Puntando il profilo verso uno NexusAI** combinato** piuttosto che un singolo modello è ciò che determina il failover del fornitore della flotta: quando l'endpoint primario è andato completamente giù a metà turno nell'esecuzione registrata su [#11578](https://github.com/kumarsumit68439-code/nexus-ai/issues/11578), l'agente ha completato i passaggi rimanenti sul fallback e non è mai emersa l'interruzione.
 
 ---
 

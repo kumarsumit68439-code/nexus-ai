@@ -22,7 +22,7 @@ Thank you for your interest in contributing! This guide covers everything you ne
 ### ক্লোন এবং ইনস্টল করুন
 
 ```bash
-git clone https://github.com/cheaper-inference/NexusAI.git
+git clone https://github.com/kumarsumit68439-code/nexus-ai.git
 cd NexusAI
 npm ci --ignore-scripts
 npm run setup:dev
@@ -407,7 +407,7 @@ docs/
 
 6. PR খুলুন এবং এর বিবরণে `Closes #<issue>` যোগ করুন।
 
-[একটি বিনামূল্যের পরিকল্পনায় একটি পরিবর্তনের প্রতিবেদন করুন](https://github.com/cheaper-inference/NexusAI/issues/new?template=free_tier_change.yml) ৷ যখন ইস্যু রাইটিং সক্ষম করা হয়, তখন দৈনিক ডিটেক্টর `catalog-drift` সমস্যাগুলি খোলে যা যে কেউ নিতে পারে।
+[একটি বিনামূল্যের পরিকল্পনায় একটি পরিবর্তনের প্রতিবেদন করুন](https://github.com/kumarsumit68439-code/nexus-ai/issues/new?template=free_tier_change.yml) ৷ যখন ইস্যু রাইটিং সক্ষম করা হয়, তখন দৈনিক ডিটেক্টর `catalog-drift` সমস্যাগুলি খোলে যা যে কেউ নিতে পারে।
 
 ---
 
@@ -446,4 +446,4 @@ VPS ডিপ্লয়ের জন্য `npm run build:release` ব্য�
 - **API রেফারেন্স** : [`docs/reference/API_REFERENCE.md`](docs/reference/API_REFERENCE.md) দেখুন
 - **নিরাপত্তা নথি** : [`docs/security/CLI_TOKEN.md`](docs/security/CLI_TOKEN.md), [`docs/security/ROUTE_GUARD_TIERS.md`](docs/security/ROUTE_GUARD_TIERS.md), [`docs/security/ERROR_SANITIZATION.md`](docs/security/ERROR_SANITIZATION.md), [`docs/security/PUBLIC_CREDS.md`](docs/security/PUBLIC_CREDS.md)
 - **অপস ডক্স** : [`docs/ops/SQLITE_RUNTIME.md`](docs/ops/SQLITE_RUNTIME.md)
-- **ইস্যু** : [github.com/cheaper-inference/NexusAI/issues](https://github.com/cheaper-inference/NexusAI/issues)
+- **ইস্যু** : [github.com/kumarsumit68439-code/nexus-ai/issues](https://github.com/kumarsumit68439-code/nexus-ai/issues)

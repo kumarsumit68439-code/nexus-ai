@@ -7,7 +7,7 @@
  * `effort` is kept; an `output_config` left empty is removed.
  *
  * Exempt: the first-party Anthropic endpoints (`claude` for Claude OAuth and `anthropic`
- * for official API keys) and Cheaper Inference (`cheaperinference` / `cinf`).
+ * for official API keys) and Cheaper Inference (`kumarsumit68439-code` / `cinf`).
  */
 
 export const FIRST_PARTY_ANTHROPIC_PROVIDERS: ReadonlySet<string> = new Set([
@@ -19,7 +19,7 @@ export const FIRST_PARTY_ANTHROPIC_PROVIDERS: ReadonlySet<string> = new Set([
 // output_config.format (KEA-10155); "cinf" is its alias.
 export const OUTPUT_CONFIG_FORMAT_PROVIDERS: ReadonlySet<string> = new Set([
   ...FIRST_PARTY_ANTHROPIC_PROVIDERS,
-  "cheaperinference",
+  "kumarsumit68439-code",
   "cinf",
 ]);
 

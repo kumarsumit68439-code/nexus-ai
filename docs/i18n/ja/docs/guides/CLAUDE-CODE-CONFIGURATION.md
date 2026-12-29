@@ -71,7 +71,7 @@ The working directory differs between machines, so the same repository can show 
 | ヘッダ                     | 価値                                                               |
 | -------------------------- | ------------------------------------------------------------------ |
 | `x-nexusai-project`      | プロジェクト名、例: `nexusai`                                    |
-| `x-nexusai-project-repo` | 正規化されたリモート、例: `github.com/cheaper-inference/NexusAI` |
+| `x-nexusai-project-repo` | 正規化されたリモート、例: `github.com/kumarsumit68439-code/nexus-ai` |
 
 どちらも帰属を確認するためにのみ読み取られます。上流のプロバイダーに転送されることはありません。
 

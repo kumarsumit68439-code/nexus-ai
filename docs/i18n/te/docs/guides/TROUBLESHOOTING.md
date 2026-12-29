@@ -219,7 +219,7 @@ Avast and AVG run a heuristic that flags plain-text/Markdown files containing ma
      [System.IO.File]::ReadAllBytes("$PWD\NexusAI.Setup.<version>.exe"))
    [Convert]::ToBase64String($b)
    ```
-   అవుట్పుట్ తప్పనిసరిగా `latest.yml` → `sha512` తో సరిపోలాలి. అలా చేయకపోతే, ఫైల్ను తొలగించి, [GitHub విడుదలల పేజీ](https://github.com/cheaper-inference/NexusAI/releases) నుండి మాత్రమే మళ్లీ డౌన్లోడ్ చేయండి.
+   అవుట్పుట్ తప్పనిసరిగా `latest.yml` → `sha512` తో సరిపోలాలి. అలా చేయకపోతే, ఫైల్ను తొలగించి, [GitHub విడుదలల పేజీ](https://github.com/kumarsumit68439-code/nexus-ai/releases) నుండి మాత్రమే మళ్లీ డౌన్లోడ్ చేయండి.
 2. **+ మినహాయించడాన్ని పునరుద్ధరించండి** — దిగ్బంధం నుండి రోల్డ్-బ్యాక్ ఐటెమ్లను పునరుద్ధరించండి మరియు `%LOCALAPPDATA%\Programs\NexusAI` (Kaspersky → సెట్టింగ్లు → బెదిరింపులు మరియు మినహాయింపులు) కోసం మినహాయింపును జోడించి, ఆపై మళ్లీ ఇన్స్టాల్ చేయండి.
 3. **తప్పుడు పాజిటివ్ని నివేదించండి** — <https://opentip.kaspersky.com/>. వినియోగదారు సమర్పించిన FP నివేదికలు అనుమతి జాబితాను నిజంగా వేగవంతం చేస్తాయి.
 
@@ -403,7 +403,7 @@ v3.8.0కు _ముందు_ దిగుమతి చేసిన కనె�
 2. **శాశ్వత పరిష్కారం:** మీ `docker run` కమాండ్లో `-p 127.0.0.1:20128:20128`ను ఉపయోగించడం ద్వారా IPv4కు స్పష్టంగా బైండ్ చేయండి:
    ```bash
    docker run -d --name nexusai --restart unless-stopped --stop-timeout 40 \
-     -p 127.0.0.1:20128:20128 -v nexusai-data:/app/data cheaperinference/nexusai:latest
+     -p 127.0.0.1:20128:20128 -v nexusai-data:/app/data kumarsumit68439-code/nexusai:latest
    ```
    ఇది IPv4 బైండ్ను నిర్బంధిస్తుంది, అలాగే అన్ని హోస్ట్ ఇంటర్ఫేస్లపై ప్రాక్సీ బహిర్గతం కాకుండా నివారిస్తుంది.
 
@@ -802,7 +802,7 @@ nexusai serve --ready-timeout 180000
 
 ## ఇంకా చిక్కుకుపోయారా?
 
-- **GitHub సమస్యలు** : [github.com/cheaper-inference/NexusAI/issues](https://github.com/cheaper-inference/NexusAI/issues)
+- **GitHub సమస్యలు** : [github.com/kumarsumit68439-code/nexus-ai/issues](https://github.com/kumarsumit68439-code/nexus-ai/issues)
 - **ఆర్కిటెక్చర్** : అంతర్గత వివరాల కోసం [`docs/architecture/ARCHITECTURE.md`](../architecture/ARCHITECTURE.md) చూడండి
 - **API సూచన** : అన్ని ముగింపు పాయింట్ల కోసం [`docs/reference/API_REFERENCE.md`](../reference/API_REFERENCE.md) చూడండి
 - **ఆరోగ్య డాష్బోర్డ్** : తనిఖీ చేయండి** డాష్బోర్డ్ → ఆరోగ్యం** నిజ-సమయ సిస్టమ్ స్థితి కోసం

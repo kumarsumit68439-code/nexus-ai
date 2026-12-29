@@ -21,15 +21,15 @@ npm install -g nexusai
 ### 选项B： Docker
 
 ```bash
-docker run -d --name nexusai -p 20128:20128 cheaperinference/nexusai:latest
+docker run -d --name nexusai -p 20128:20128 kumarsumit68439-code/nexusai:latest
 ```
 
-`:latest`是最高的**发表**稳定SemVer。确实如此**不是**跟踪 git `main`。将`cheaperinference/nexusai:X.Y.Z`固定为GitOps。请参阅[图像标签/发布渠道](../guides/DOCKER_GUIDE.md#release-channels)。
+`:latest`是最高的**发表**稳定SemVer。确实如此**不是**跟踪 git `main`。将`kumarsumit68439-code/nexusai:X.Y.Z`固定为GitOps。请参阅[图像标签/发布渠道](../guides/DOCKER_GUIDE.md#release-channels)。
 
 ### 选项 C：来自源头
 
 ```bash
-git clone https://github.com/cheaper-inference/NexusAI.git
+git clone https://github.com/kumarsumit68439-code/nexus-ai.git
 cd NexusAI
 npm install
 npm run dev
@@ -164,4 +164,4 @@ NexusAI 会自动跳过出现故障的提供者，并尝试下一个。您无需
 
 - **[故障排除](../guides/TROUBLESHOOTING.md)**—常见问题和修复
 - **[Discord](https://discord.gg/U47eFqAXCn)** —社区支持
-- **[GitHub问题](https://github.com/cheaper-inference/NexusAI/issues)**报告—
+- **[GitHub问题](https://github.com/kumarsumit68439-code/nexus-ai/issues)**报告—

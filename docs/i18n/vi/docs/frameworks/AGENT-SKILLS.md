@@ -17,7 +17,7 @@ Danh mục chứa** 45 kỹ năng đặc vụ** (Quy trình cấu hình 23 REST 
 - MỘT** ID kinh điển** (`omni-auth`, `cli-serve`, v.v.)
 - MỘT**SKILL.md** tập tin trong `skills/{id}/SKILL.md` với YAML frontmatter (`name`, `description`) + nội dung đánh dấu phong phú
 - **điểm cuối REST** (kỹ năng API ) hoặc** lệnh con CLI** (kỹ năng CLI ) bắt nguồn từ thông số kỹ thuật OpenAPI và đăng ký CLI
-- MỘT**GitHub thô URL** để tìm nạp trực tiếp: `https://raw.githubusercontent.com/cheaper-inference/NexusAI/refs/heads/main/skills/{id}/SKILL.md`
+- MỘT**GitHub thô URL** để tìm nạp trực tiếp: `https://raw.githubusercontent.com/kumarsumit68439-code/nexus-ai/refs/heads/main/skills/{id}/SKILL.md`
 
 ---
 
@@ -243,7 +243,7 @@ table = resp.json()["result"]["artifacts"][0]["content"]
 ### 4. Tìm nạp thô GitHub trực tiếp (không cần máy chủ)
 
 ```bash
-BASE="https://raw.githubusercontent.com/cheaper-inference/NexusAI/refs/heads/main/skills"
+BASE="https://raw.githubusercontent.com/kumarsumit68439-code/nexus-ai/refs/heads/main/skills"
 curl "${BASE}/omni-providers/SKILL.md"
 ```
 

@@ -5,7 +5,7 @@
 ---
 
 - **상태:** 제안된 — 에서는 런타임 작업이 시작되기 전에 관리자 승인이 필요합니다.
-- **추적 문제:** [#8075](https://github.com/cheaper-inference/NexusAI/issues/8075)
+- **추적 문제:** [#8075](https://github.com/kumarsumit68439-code/nexus-ai/issues/8075)
 - **범위:** 지속성 아키텍처에만 해당. 이 결정은 외부 데이터베이스를 추가하거나 선택하지 않습니다
 
 ## 배경

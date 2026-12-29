@@ -8,13 +8,13 @@
 
 |                              |                                                                                                                       |
 | ---------------------------- | --------------------------------------------------------------------------------------------------------------------- |
-| **ઇન્સ્ટોલ કરો (VS કોડ)**    | [બજાર → `diegosouzapw.omnicopilot`](https://marketplace.visualstudio.com/items?itemName=diegosouzapw.omnicopilot)     |
-| **ઇન્સ્ટોલ કરો ( VSX ખોલો)** | [ઓપન VSX](https://open-vsx.org/extension/diegosouzapw/omnicopilot) — સુસંગત ભાષા-મૉડલ પ્રદાતા અને ચેટ APIs ની જરૂર છે |
+| **ઇન્સ્ટોલ કરો (VS કોડ)**    | [બજાર → `kumarsumit68439-code.omnicopilot`](https://marketplace.visualstudio.com/items?itemName=kumarsumit68439-code.omnicopilot)     |
+| **ઇન્સ્ટોલ કરો ( VSX ખોલો)** | [ઓપન VSX](https://open-vsx.org/extension/kumarsumit68439-code/omnicopilot) — સુસંગત ભાષા-મૉડલ પ્રદાતા અને ચેટ APIs ની જરૂર છે |
 | **સ્ત્રોત / મુદ્દાઓ**        | [github.com/cheaper-inference/OmniCopilot](https://github.com/cheaper-inference/OmniCopilot) (MIT)                    |
 | **જરૂરી છે**                 | VS કોડ 1.104 + ( GitHub સાઇન-ઇન અથવા Copilot પ્લાન વિના તેનો ઉપયોગ કરવા માટે 1.122 + )                                |
 | **વર્તમાન પ્રકાશન**          | બંને સ્ટોર્સ પર OmniCopilot v1.5.5 (2026-12-13માં પ્રકાશિત)                                                           |
 
-સ્ટોર સ્નેપશોટ ચાલુ** 2026-12-02 (13:25 UTC)** , વર્તમાન પ્રકાશન:** 54,469 માર્કેટપ્લેસ ઇન્સ્ટોલ કરે છે** અને** 23,856 ઓપન VSX ડાઉનલોડ્સ** . આ વિવિધ સ્ટોર મેટ્રિક્સ છે, સંયુક્ત વપરાશકર્તા ગણતરી નથી. સ્ત્રોતો: [માર્કેટપ્લેસ](https://marketplace.visualstudio.com/items?itemName=diegosouzapw.omnicopilot) અને [ઓપન VSX API](https://open-vsx.org/api/diegosouzapw/omnicopilot/latest).
+સ્ટોર સ્નેપશોટ ચાલુ** 2026-12-02 (13:25 UTC)** , વર્તમાન પ્રકાશન:** 54,469 માર્કેટપ્લેસ ઇન્સ્ટોલ કરે છે** અને** 23,856 ઓપન VSX ડાઉનલોડ્સ** . આ વિવિધ સ્ટોર મેટ્રિક્સ છે, સંયુક્ત વપરાશકર્તા ગણતરી નથી. સ્ત્રોતો: [માર્કેટપ્લેસ](https://marketplace.visualstudio.com/items?itemName=kumarsumit68439-code.omnicopilot) અને [ઓપન VSX API](https://open-vsx.org/api/kumarsumit68439-code/omnicopilot/latest).
 
 ઓપન VSX ઉપલબ્ધતા તે રજિસ્ટ્રીનો ઉપયોગ કરીને દરેક સંપાદક સાથે સુસંગતતા સ્થાપિત કરતી નથી. સંપાદકની ચેટ અને ભાષા-મોડેલ API સપોર્ટ તપાસો.
 
@@ -90,7 +90,7 @@ npm start
 | `npm install -g nexusai`    | પ્રકાશિત પેકેજ તેના બદલે સ્ત્રોતમાંથી પૂર્વબિલ્ટ બંડલ — બિલ્ડ મોકલે છે                                                      |
 | Docker છબી                    | `docker build --build-arg DASHBOARD_ALLOW_EMBED=vscode -t nexusai:embed .` — Docker હબ પર પ્રીબિલ્ટ ઈમેજ એમ્બેડ-સક્ષમ નથી |
 
-એમ્બેડ-સક્ષમ બિલ્ડ વિના પૃષ્ઠ ફ્રેમ કરવાનો ઇનકાર કરે છે, એક્સ્ટેંશન શોધે છે કે પ્રતિસાદ હેડરોથી અને બાહ્ય બ્રાઉઝર — પર પાછું પડે છે, કંઈ તૂટતું નથી, અને તે એકવાર આવું કહે છે. [`ENVIRONMENT.md`](../reference/ENVIRONMENT.md) જુઓ અને [#10273](https://github.com/cheaper-inference/NexusAI/issues/10273) ઇશ્યૂ કરો.
+એમ્બેડ-સક્ષમ બિલ્ડ વિના પૃષ્ઠ ફ્રેમ કરવાનો ઇનકાર કરે છે, એક્સ્ટેંશન શોધે છે કે પ્રતિસાદ હેડરોથી અને બાહ્ય બ્રાઉઝર — પર પાછું પડે છે, કંઈ તૂટતું નથી, અને તે એકવાર આવું કહે છે. [`ENVIRONMENT.md`](../reference/ENVIRONMENT.md) જુઓ અને [#10273](https://github.com/kumarsumit68439-code/nexus-ai/issues/10273) ઇશ્યૂ કરો.
 
 ---
 

@@ -46,7 +46,7 @@ docker run -d \
   --stop-timeout 40 \
   -p 20128:20128 \
   -v nexusai-data:/app/data \
-  cheaperinference/nexusai:latest
+  kumarsumit68439-code/nexusai:latest
 ```
 
 ## With Environment File
@@ -62,7 +62,7 @@ docker run -d \
   --env-file .env \
   -p 20128:20128 \
   -v nexusai-data:/app/data \
-  cheaperinference/nexusai:latest
+  kumarsumit68439-code/nexusai:latest
 ```
 
 ## Docker Compose
@@ -287,7 +287,7 @@ Qdrant does not support skipping minor versions on a single node: each start mig
 
 3. Start the sidecar again: `docker compose --profile memory up -d`.
 
-Skip the versions your volume has already run on. NexusAI v3.8.55 and earlier shipped Qdrant v1.12.4, and v3.8.56 shipped v1.17.1; the loop starts at v1.17.1 because it opens storage written by v1.12.4.
+Skip the versions your volume has already run on. NexusAI v1.0.0 and earlier shipped Qdrant v1.12.4, and v1.0.0 shipped v1.17.1; the loop starts at v1.17.1 because it opens storage written by v1.12.4.
 
 If a step fails, remove the `qdrant-upgrade` container and restore `qdrant-storage.tgz` into the volume before you try again. NexusAI keeps working meanwhile: retrieval falls back to the local store when Qdrant is unreachable.
 
@@ -407,7 +407,7 @@ Memory behavior in Docker:
 
 ### Runtime RAM for coding agents
 
-The 1 GiB Docker default is a dashboard/light-chat floor, not a production size. Long `POST /v1/responses` bodies (hundreds of messages, tens of tools) retain multiple in-memory graphs during compression. Two overlapping ~3 MiB / ~750k-token requests have aborted V8 at a **12 GiB** old-space (`FATAL ERROR: Reached heap limit`) and also hit a 16 GiB cgroup OOM. See [#7849](https://github.com/cheaper-inference/NexusAI/issues/7849).
+The 1 GiB Docker default is a dashboard/light-chat floor, not a production size. Long `POST /v1/responses` bodies (hundreds of messages, tens of tools) retain multiple in-memory graphs during compression. Two overlapping ~3 MiB / ~750k-token requests have aborted V8 at a **12 GiB** old-space (`FATAL ERROR: Reached heap limit`) and also hit a 16 GiB cgroup OOM. See [#7849](https://github.com/kumarsumit68439-code/nexus-ai/issues/7849).
 
 Size **cgroup `--memory` above the heap** — native buffers, SQLite, and compression intermediates sit outside V8.
 
@@ -423,7 +423,7 @@ Size **cgroup `--memory` above the heap** — native buffers, SQLite, and compre
 ```bash
 docker run -d --name nexusai --restart unless-stopped --stop-timeout 40 \
   -e NEXUSAI_MEMORY_MB=8192 --memory=10g \
-  -p 127.0.0.1:20128:20128 -v nexusai-data:/app/data cheaperinference/nexusai:latest
+  -p 127.0.0.1:20128:20128 -v nexusai-data:/app/data kumarsumit68439-code/nexusai:latest
 ```
 
 ## Critical Environment Variables
@@ -479,14 +479,14 @@ runtime environment variable.
 
 ### Pre-built root image + runtime subpath
 
-Published `cheaperinference/nexusai:*` images are built for the domain root. You can still
+Published `kumarsumit68439-code/nexusai:*` images are built for the domain root. You can still
 set `NEXUSAI_BASE_PATH` at runtime; the container patches the bundle once on startup.
 Pair it with the matching public origin:
 
 ```yaml
 services:
   nexusai:
-    image: cheaperinference/nexusai:latest
+    image: kumarsumit68439-code/nexusai:latest
     environment:
       NEXUSAI_BASE_PATH: /nexusai
       NEXT_PUBLIC_BASE_URL: https://myhostname.example.com/nexusai
@@ -527,7 +527,7 @@ NexusAI can be securely exposed using Caddy's automatic SSL provisioning. Ensure
 ```yaml
 services:
   nexusai:
-    image: cheaperinference/nexusai:latest
+    image: kumarsumit68439-code/nexusai:latest
     container_name: nexusai
     restart: unless-stopped
     volumes:
@@ -579,15 +579,15 @@ Endpoint tunnel panels (Cloudflare, Tailscale, ngrok) can be shown or hidden fro
 
 | Image                        | Tag      | Size               | Description                                          |
 | ---------------------------- | -------- | ------------------ | ---------------------------------------------------- |
-| `cheaperinference/nexusai` | `latest` | ~530 MB compressed | Highest **published** stable SemVer (not git `main`) |
-| `cheaperinference/nexusai` | `3.8.54` | ~530 MB compressed | Pin this class of tag for GitOps                     |
+| `kumarsumit68439-code/nexusai` | `latest` | ~530 MB compressed | Highest **published** stable SemVer (not git `main`) |
+| `kumarsumit68439-code/nexusai` | `3.8.54` | ~530 MB compressed | Pin this class of tag for GitOps                     |
 
 The same images are published to three repositories, with the same per-architecture digests:
-`cheaperinference/nexusai` (Docker Hub, the Cheaper Inference organization, from 3.8.53 on),
-`ghcr.io/cheaper-inference/nexusai` and the legacy `diegosouzapw/nexusai`, which keeps its
-pull history and still receives every release. Existing `diegosouzapw/nexusai` deployments
+`kumarsumit68439-code/nexusai` (Docker Hub, the Cheaper Inference organization, from 3.8.53 on),
+`ghcr.io/cheaper-inference/nexusai` and the legacy `kumarsumit68439-code/nexusai`, which keeps its
+pull history and still receives every release. Existing `kumarsumit68439-code/nexusai` deployments
 keep updating; switching the image name is optional. The `:next` / `:next-web` pre-release
-channel below is published to `diegosouzapw/nexusai` and GHCR only.
+channel below is published to `kumarsumit68439-code/nexusai` and GHCR only.
 
 Multi-platform manifest: `linux/amd64` + `linux/arm64` native (Apple Silicon, AWS Graviton, Raspberry Pi). Docker selects the matching architecture automatically; pass `--platform linux/amd64` if you need to force AMD64 emulation on ARM hosts.
 
@@ -620,8 +620,8 @@ If you use those providers, pull the `-web` tag of the channel you are already o
 The `next` channel is rebuilt on every push to the current default `release/v*` branch and is published for both AMD64 and ARM64. Older maintenance branches cannot overwrite it. The channel provides a pullable image for fixes that have merged into the active release branch before the next stable tag is cut.
 
 ```bash
-docker pull diegosouzapw/nexusai:next
-docker pull diegosouzapw/nexusai:next-web
+docker pull kumarsumit68439-code/nexusai:next
+docker pull kumarsumit68439-code/nexusai:next-web
 ```
 
 For Docker Compose, override the image tag used by the selected profile, then pull and recreate the service:
@@ -629,7 +629,7 @@ For Docker Compose, override the image tag used by the selected profile, then pu
 ```yaml
 services:
   nexusai:
-    image: diegosouzapw/nexusai:next
+    image: kumarsumit68439-code/nexusai:next
 ```
 
 ```bash
@@ -642,14 +642,14 @@ docker compose up -d
 `next` is a floating pre-release channel. It may change on any push to the active release branch and is **not supported for production use**. Pin the image digest while evaluating a specific build:
 
 ```bash
-docker pull diegosouzapw/nexusai:next
-docker image inspect diegosouzapw/nexusai:next --format '{{index .RepoDigests 0}}'
+docker pull kumarsumit68439-code/nexusai:next
+docker image inspect kumarsumit68439-code/nexusai:next --format '{{index .RepoDigests 0}}'
 ```
 
 Before testing, back up the NexusAI data volume or bind-mounted data directory. To roll back, restore the previously used stable version or digest and recreate the container:
 
 ```bash
-docker pull cheaperinference/nexusai:<stable-version>
+docker pull kumarsumit68439-code/nexusai:<stable-version>
 docker compose up -d
 ```
 
@@ -788,7 +788,7 @@ spec:
 
 `preStop` sleep lets kube drop Service endpoints before SIGTERM so **new** traffic stops hitting the dying process. In-flight `/v1/responses` SSE is drained up to `SHUTDOWN_TIMEOUT_MS` (default 30s) via heavyweight admission leases (#11015). New requests that still reach the process get `503` + `Retry-After: 5`. The Recreate empty-endpoint gap until the replacement is Ready remains a hard outage — that is the SQLite topology, not a probe misconfig.
 
-External Postgres / multi-writer HA is **not** a documented stock path. If you need HA, keep a single replica or run a topology the project has tested and documented separately. The Postgres/MySQL work lives in [#8075](https://github.com/cheaper-inference/NexusAI/issues/8075). Until that ships, the only supported way to multiply **large** `/v1/responses` capacity is N independent processes (next section), not `replicas > 1` on one volume.
+External Postgres / multi-writer HA is **not** a documented stock path. If you need HA, keep a single replica or run a topology the project has tested and documented separately. The Postgres/MySQL work lives in [#8075](https://github.com/kumarsumit68439-code/nexus-ai/issues/8075). Until that ships, the only supported way to multiply **large** `/v1/responses` capacity is N independent processes (next section), not `replicas > 1` on one volume.
 
 ## Scale-out: N independent processes
 
@@ -811,11 +811,11 @@ file. Passive imports store the supplied tokens without validating them at the
 token endpoint. Manual dashboard/API refresh returns `409 refresh_disabled`;
 new OAuth logins are unchanged. See [environment reference](../reference/ENVIRONMENT.md#passive-codex-token-refresh).
 
-One Node process is **one V8 heap**. Two overlapping ~3 MiB / ~750k-token coding-agent `POST /v1/responses` (RTK + Caveman) abort that heap at ~12 Gi (`FATAL ERROR: Reached heap limit`) and can OOM a 16 Gi cgroup. See [#7849](https://github.com/cheaper-inference/NexusAI/issues/7849). That measurement is a **memory-budget** warning, not a product hard-max of two concurrent long `/v1/responses`. Heavyweight chat admission is gated by an auto-derived ingest byte budget (`NEXUSAI_CHAT_MAX_INFLIGHT_BYTES`, `src/shared/middleware/admissionBudget.ts`) sized from that same V8/cgroup ceiling — overriding it upward (or setting the legacy `NEXUSAI_CHAT_MAX_HEAVY_IN_FLIGHT` request-count cap) on an already-sized process reintroduces the abort. Small chats, `/healthz`, `/v1/models`, and MCP are **not** in that cap.
+One Node process is **one V8 heap**. Two overlapping ~3 MiB / ~750k-token coding-agent `POST /v1/responses` (RTK + Caveman) abort that heap at ~12 Gi (`FATAL ERROR: Reached heap limit`) and can OOM a 16 Gi cgroup. See [#7849](https://github.com/kumarsumit68439-code/nexus-ai/issues/7849). That measurement is a **memory-budget** warning, not a product hard-max of two concurrent long `/v1/responses`. Heavyweight chat admission is gated by an auto-derived ingest byte budget (`NEXUSAI_CHAT_MAX_INFLIGHT_BYTES`, `src/shared/middleware/admissionBudget.ts`) sized from that same V8/cgroup ceiling — overriding it upward (or setting the legacy `NEXUSAI_CHAT_MAX_HEAVY_IN_FLIGHT` request-count cap) on an already-sized process reintroduces the abort. Small chats, `/healthz`, `/v1/models`, and MCP are **not** in that cap.
 
 ### One-process: more than two long `/v1/responses`
 
-A **healthy** process (heap below `NEXUSAI_CHAT_ADMISSION_HEAP_SHED_RATIO`, default `0.75`) **may** run more than two concurrent long `POST /v1/responses` when the process-wide inflight-byte budget (`NEXUSAI_CHAT_MAX_INFLIGHT_BYTES` / #10110) still has room. Bodies at or above `NEXUSAI_CHAT_LARGE_BODY_BYTES` (default 256 KiB) take the same heavyweight lease as structure-heavy requests and use the same [#10437](https://github.com/cheaper-inference/NexusAI/pull/10437) `tryAcquireHealthyHeadroom` escape (`NEXUSAI_CHAT_ADMISSION_HEALTHY_HEADROOM`). Tens of concurrent long SSE clients (operators often need 40–50) is a **memory-budget** question — size heap + primary/headroom slots + `NEXUSAI_CHAT_MAX_INFLIGHT_BYTES` — not a hard “max 2” product limit. A pressured heap still sheds with retryable `503` so #7849 does not return.
+A **healthy** process (heap below `NEXUSAI_CHAT_ADMISSION_HEAP_SHED_RATIO`, default `0.75`) **may** run more than two concurrent long `POST /v1/responses` when the process-wide inflight-byte budget (`NEXUSAI_CHAT_MAX_INFLIGHT_BYTES` / #10110) still has room. Bodies at or above `NEXUSAI_CHAT_LARGE_BODY_BYTES` (default 256 KiB) take the same heavyweight lease as structure-heavy requests and use the same [#10437](https://github.com/kumarsumit68439-code/nexus-ai/pull/10437) `tryAcquireHealthyHeadroom` escape (`NEXUSAI_CHAT_ADMISSION_HEALTHY_HEADROOM`). Tens of concurrent long SSE clients (operators often need 40–50) is a **memory-budget** question — size heap + primary/headroom slots + `NEXUSAI_CHAT_MAX_INFLIGHT_BYTES` — not a hard “max 2” product limit. A pressured heap still sheds with retryable `503` so #7849 does not return.
 
 To **multiply heaps** (independent V8 old-spaces) **today**:
 
@@ -892,7 +892,7 @@ Compose sketch (two heaps, two volumes — not `deploy.replicas: 2`):
 ```yaml
 services:
   nexusai-a:
-    image: diegosouzapw/nexusai:3.8.49
+    image: kumarsumit68439-code/nexusai:3.8.49
     environment:
       DATA_DIR: /app/data
       NEXUSAI_MEMORY_MB: "12288"
@@ -901,7 +901,7 @@ services:
     volumes: [nexusai-a-data:/app/data]
     ports: ["20128:20128"]
   nexusai-b:
-    image: diegosouzapw/nexusai:3.8.49
+    image: kumarsumit68439-code/nexusai:3.8.49
     environment:
       DATA_DIR: /app/data
       NEXUSAI_MEMORY_MB: "12288"
@@ -914,7 +914,7 @@ volumes:
   nexusai-b-data:
 ```
 
-In-process density (compression off the HTTP isolate) is [#11023](https://github.com/cheaper-inference/NexusAI/issues/11023). One logical cluster on shared durable state is [#8075](https://github.com/cheaper-inference/NexusAI/issues/8075).
+In-process density (compression off the HTTP isolate) is [#11023](https://github.com/kumarsumit68439-code/nexus-ai/issues/11023). One logical cluster on shared durable state is [#8075](https://github.com/kumarsumit68439-code/nexus-ai/issues/8075).
 
 ## Gemini regional errors inside Docker
 
@@ -955,7 +955,7 @@ error; only the authenticated model request tests Gemini eligibility.
 
 ### Host-level alternative: working IPv6 and resolver policy
 
-The reporter of [#12762](https://github.com/cheaper-inference/NexusAI/issues/12762) restored
+The reporter of [#12762](https://github.com/kumarsumit68439-code/nexus-ai/issues/12762) restored
 access in their environment by enabling container IPv6 and changing glibc address
 selection. Treat this as an environment-specific alternative. Confirm working host
 IPv6, container egress/routing and firewall rules before adjusting resolver preferences.

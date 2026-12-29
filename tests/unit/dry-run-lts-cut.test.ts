@@ -98,7 +98,7 @@ test("flag validation: exclusive modes, rollback only with execute, known adviso
     "--target-version",
     "3.8.58",
     "--previous-tag",
-    "v3.8.57",
+    "v1.0.0",
     "--advisory",
     "freeze,base-green",
   ]);
@@ -109,18 +109,18 @@ test("flag validation: exclusive modes, rollback only with execute, known adviso
 
 test("isCanonicalRemoteUrl catches every URL form of the canonical repository", () => {
   for (const url of [
-    "https://github.com/cheaper-inference/NexusAI.git",
+    "https://github.com/kumarsumit68439-code/nexus-ai.git",
     "https://github.com/cheaper-inference/nexusai",
-    "https://github.com/diegosouzapw/nexusai", // former owner — GitHub redirects it
-    "git@github.com:cheaper-inference/NexusAI.git",
-    "ssh://git@github.com/cheaper-inference/NexusAI.git",
-    "https://x-access-token:abc@github.com/cheaper-inference/NexusAI.git",
+    "https://github.com/kumarsumit68439-code/nexusai", // former owner — GitHub redirects it
+    "git@github.com:kumarsumit68439-code/nexus-ai.git",
+    "ssh://git@github.com/kumarsumit68439-code/nexus-ai.git",
+    "https://x-access-token:abc@github.com/kumarsumit68439-code/nexus-ai.git",
   ]) {
     assert.equal(isCanonicalRemoteUrl(url, CANONICAL_REPO), true, url);
   }
   for (const url of [
     "https://github.com/someone/NexusAI.git",
-    "git@github.com:cheaper-inference/NexusAI-rehearsal.git",
+    "git@github.com:kumarsumit68439-code/nexus-ai-rehearsal.git",
     "",
   ]) {
     assert.equal(isCanonicalRemoteUrl(url, CANONICAL_REPO), false, url);
@@ -351,7 +351,7 @@ on:
   workflow_dispatch:
 jobs:
   forward-port:
-    if: github.ref == 'refs/heads/stable/v3' && github.repository == 'cheaper-inference/NexusAI'
+    if: github.ref == 'refs/heads/stable/v3' && github.repository == 'kumarsumit68439-code/nexus-ai'
     runs-on: ubuntu-latest
     steps:
       - name: Check that develop exists
@@ -369,7 +369,7 @@ jobs:
       - run: git ls-remote --heads origin develop
   publish:
     needs: detect
-    if: (github.event_name != 'schedule' || github.repository == 'cheaper-inference/NexusAI') && vars.NIGHTLY_PUBLISH == 'true'
+    if: (github.event_name != 'schedule' || github.repository == 'kumarsumit68439-code/nexus-ai') && vars.NIGHTLY_PUBLISH == 'true'
     runs-on: ubuntu-latest
     steps:
       - run: echo publish
@@ -440,7 +440,7 @@ function fakeIo(remoteUrl = "https://github.com/rehearsal-bot/NexusAI.git") {
 }
 
 test("executeCut refuses a remote whose URL is the canonical repository", async () => {
-  const io = fakeIo("git@github.com:cheaper-inference/NexusAI.git");
+  const io = fakeIo("git@github.com:kumarsumit68439-code/nexus-ai.git");
   const opts = parseCutArgs(["--execute", "--remote", "rehearsal"]);
   await assert.rejects(
     executeCut(buildCutPlan(opts, goodFacts()), opts, io, async () => true),

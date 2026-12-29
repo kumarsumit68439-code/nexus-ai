@@ -1,12 +1,12 @@
 ---
 title: "Routing neutrality"
-version: 3.8.56
+version: 1.0.0
 lastUpdated: 2026-12-11
 ---
 
 # Routing neutrality
 
-This page covers NexusAI Community Edition at `release/v3.8.56`. Each statement names the file that implements it.
+This page covers NexusAI Community Edition at `release/v1.0.0`. Each statement names the file that implements it.
 
 ## What sponsorship changes
 
@@ -22,8 +22,8 @@ NexusAI's sponsors are Kimi (Moonshot AI) and Cheaper Inference. Sponsorship cha
 - Auto-Combo scoring weighs attributes of each candidate, such as quota, health, cost, latency, task fit and stability (`DEFAULT_WEIGHTS` in `open-sse/services/autoCombo/scoring.ts`). It has no sponsor term.
 - Tier classification reads provider names from `open-sse/services/tierDefaults.json`. No sponsor is listed there.
 - Only dashboard files import the featured-provider module. No routing, fallback or scoring code imports it.
-- Cheaper Inference is an API-key provider (`authType: "apikey"` in `open-sse/config/providers/registry/cheaperinference/index.ts`). It is not a keyless provider, and no seeded combo or alias points to it. It takes part in routing only after you add a key.
-- When Cheaper Inference and an existing provider offer the same bare image model id, the existing provider keeps it. Bare `nano-banana-pro` and `nano-banana-2` stay with Adobe Firefly, and the Cheaper Inference versions need the `cheaperinference/` prefix (`open-sse/config/providers/registry/cheaperinference/imageModels.ts`).
+- Cheaper Inference is an API-key provider (`authType: "apikey"` in `open-sse/config/providers/registry/kumarsumit68439-code/index.ts`). It is not a keyless provider, and no seeded combo or alias points to it. It takes part in routing only after you add a key.
+- When Cheaper Inference and an existing provider offer the same bare image model id, the existing provider keeps it. Bare `nano-banana-pro` and `nano-banana-2` stay with Adobe Firefly, and the Cheaper Inference versions need the `kumarsumit68439-code/` prefix (`open-sse/config/providers/registry/kumarsumit68439-code/imageModels.ts`).
 
 ## Provider-specific behavior
 

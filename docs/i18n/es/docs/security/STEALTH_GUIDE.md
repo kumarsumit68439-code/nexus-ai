@@ -192,7 +192,7 @@ Puntos de contacto:
 
 - `open-sse/executors/antigravity.ts` — lee `process.env.ANTIGRAVITY_CREDITS`
 - `src/lib/oauth/providers/antigravity.ts` — credencial fontanería
-- Informe original del incidente: Discusión [#1183](https://github.com/cheaper-inference/NexusAI/discussions/1183)
+- Informe original del incidente: Discusión [#1183](https://github.com/kumarsumit68439-code/nexus-ai/discussions/1183)
 
 ### Sidecar Go TLS opcional para el perfil `cli`
 

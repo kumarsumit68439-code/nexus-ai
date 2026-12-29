@@ -470,7 +470,7 @@ Etkileşimli bir oturum içinde:
 | Oturumda hesaplar değiştiriliyor / sıralar arasında bilgi istemi önbelleği sürekliliği kayboluyor | Oturum benzeşimi TTL : `0` (devre dışı)                                       | `sessionAffinityTtlMs`   |
 | Müşteriye yönelik bir istem olmadan bağlantı, akıl yürütmenin ortasında kesiliyor                 | Akış boşta denetleyicisi, yukarı akış öbeği olmadan 10 dakika sonra ateşlendi | `STREAM_IDLE_TIMEOUT_MS` |
 
-İlgili tartışmalar: [#7126](https://github.com/cheaper-inference/NexusAI/discussions/7126) (uzun görev düşüşleri), [#5718](https://github.com/cheaper-inference/NexusAI/discussions/5718) (benzerliğin neden varsayılan olarak devre dışı kaldığı). Takip: [#7287](https://github.com/cheaper-inference/NexusAI/issues/7287).
+İlgili tartışmalar: [#7126](https://github.com/kumarsumit68439-code/nexus-ai/discussions/7126) (uzun görev düşüşleri), [#5718](https://github.com/kumarsumit68439-code/nexus-ai/discussions/5718) (benzerliğin neden varsayılan olarak devre dışı kaldığı). Takip: [#7287](https://github.com/kumarsumit68439-code/nexus-ai/issues/7287).
 
 ### 1. Oturum benzeşimi — bir görüşmeyi tek bir hesaba sabitleme
 

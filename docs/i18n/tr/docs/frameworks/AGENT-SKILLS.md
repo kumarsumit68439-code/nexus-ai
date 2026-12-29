@@ -17,7 +17,7 @@ Katalog şunları içerir:** 45 Temsilci Becerisi** (23 REST API + 21 CLI + 1 ya
 - A** kanonik ID** (`omni-auth`, `cli-serve`, vb.)
 - A**SKILL.md** YAML ön maddeli `skills/{id}/SKILL.md` dosyası (`name`, `description`) + zengin işaretleme gövdesi
 - **REST uç noktaları** (API becerileri) veya**CLI alt komutları** (CLI becerileri) OpenAPI spesifikasyonundan ve CLI kayıt defterinden türetilmiştir
-- A**GitHub ham URL** canlı getirme için: `https://raw.githubusercontent.com/cheaper-inference/NexusAI/refs/heads/main/skills/{id}/SKILL.md`
+- A**GitHub ham URL** canlı getirme için: `https://raw.githubusercontent.com/kumarsumit68439-code/nexus-ai/refs/heads/main/skills/{id}/SKILL.md`
 
 ---
 
@@ -243,7 +243,7 @@ table = resp.json()["result"]["artifacts"][0]["content"]
 ### 4. Doğrudan GitHub ham getirme (sunucuya gerek yok)
 
 ```bash
-BASE="https://raw.githubusercontent.com/cheaper-inference/NexusAI/refs/heads/main/skills"
+BASE="https://raw.githubusercontent.com/kumarsumit68439-code/nexus-ai/refs/heads/main/skills"
 curl "${BASE}/omni-providers/SKILL.md"
 ```
 

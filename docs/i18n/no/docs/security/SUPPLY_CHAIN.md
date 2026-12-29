@@ -33,7 +33,7 @@ docker buildx imagetools inspect ghcr.io/cheaper-inference/nexusai:<version> --f
 docker buildx imagetools inspect ghcr.io/cheaper-inference/nexusai:<version> --format '{{ json .Provenance }}'
 ```
 
-De samme kommandoene fungerer med `-web`, `-bun`, og `-web-bun` tag-suffiksene og med `diegosouzapw/nexusai` bildet på Docker Hub.
+De samme kommandoene fungerer med `-web`, `-bun`, og `-web-bun` tag-suffiksene og med `kumarsumit68439-code/nexusai` bildet på Docker Hub.
 
 ## ⚠️ CVE-varians (blokkerende osv/Trivy-porter)
 

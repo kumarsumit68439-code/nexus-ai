@@ -57,8 +57,8 @@ rappresentante designato durante un evento online o in presenza.
 ## Applicazione
 
 Casi di comportamento offensivo, molesto o altrimenti inaccettabile possono essere segnalati ai leader della comunità responsabili dell'applicazione aprendo un avviso di sicurezza privato all'indirizzo
-<https://github.com/cheaper-inference/NexusAI/security/advisories/new>
-o inviando un'e-mail al manutentore all'indirizzo diegosouza.pw@outlook.com. Per gli incidenti sensibili alla sicurezza, vedere [`SECURITY.md`](SECURITY.md). Tutti i reclami saranno esaminati e indagati tempestivamente ed equamente.
+<https://github.com/kumarsumit68439-code/nexus-ai/security/advisories/new>
+o inviando un'e-mail al manutentore all'indirizzo sumitjilowa34@gmail.com. Per gli incidenti sensibili alla sicurezza, vedere [`SECURITY.md`](SECURITY.md). Tutti i reclami saranno esaminati e indagati tempestivamente ed equamente.
 
 Tutti i leader della comunità sono obbligati a rispettare la privacy e la sicurezza di chi segnala qualsiasi incidente.
 

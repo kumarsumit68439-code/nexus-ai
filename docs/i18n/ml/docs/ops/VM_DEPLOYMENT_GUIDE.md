@@ -133,7 +133,7 @@ EOF
 ### 2.3 കണ്ടെയ്നർ ആരംഭിക്കുക
 
 ```bash
-docker pull cheaperinference/nexusai:latest
+docker pull kumarsumit68439-code/nexusai:latest
 
 docker run -d \
   --name nexusai \
@@ -141,7 +141,7 @@ docker run -d \
   --env-file /opt/nexusai/.env \
   -p 20128:20128 \
   -v nexusai-data:/app/data \
-  cheaperinference/nexusai:latest
+  kumarsumit68439-code/nexusai:latest
 ```
 
 ### 2.4 ഇത് പ്രവർത്തിക്കുന്നുണ്ടെന്ന് സ്ഥിരീകരിക്കുക
@@ -294,13 +294,13 @@ curl -sI https://llms.seudominio.com/health
 ### പുതിയ പതിപ്പിലേക്ക് അപ്ഗ്രേഡ് ചെയ്യുക
 
 ```bash
-docker pull cheaperinference/nexusai:latest
+docker pull kumarsumit68439-code/nexusai:latest
 docker stop nexusai && docker rm nexusai
 docker run -d --name nexusai --restart unless-stopped \
   --env-file /opt/nexusai/.env \
   -p 20128:20128 \
   -v nexusai-data:/app/data \
-  cheaperinference/nexusai:latest
+  kumarsumit68439-code/nexusai:latest
 ```
 
 ### ലോഗുകൾ കാണുക

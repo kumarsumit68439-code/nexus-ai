@@ -65,7 +65,7 @@
 ## ማስፈጸም
 
 የማጎሳቆል፣ ማስፈራራት ወይም ሌላም ተቀባይነት የሌላቸው ባህሪያትን በተመለከተ የግል ደህንነት ምክርን በሚከተለው አድራሻ በመክፈት የማስፈጸሚያ ኃላፊነት ላላቸው የማህበረሰብ መሪዎች ሪፖርት ሊደረግ ይችላል።
-<https://github.com/cheaper-inference/NexusAI/security/advisories/new>
+<https://github.com/kumarsumit68439-code/nexus-ai/security/advisories/new>
 ወይም ጠባቂውን በ diagosouza.pw@outlook.com ላይ በኢሜል በመላክ። ለደህንነት-ትብ ለሆኑ ክስተቶች፣ [`SECURITY.md`](SECURITY.md) ይመልከቱ። ሁሉም ቅሬታዎች በፍጥነት እና በፍትሃዊነት ይገመገማሉ እና ይመረመራሉ።
 
 ሁሉም የማህበረሰብ መሪዎች የጋዜጠኛውን ግላዊነት እና ደህንነት የማክበር ግዴታ አለባቸው።

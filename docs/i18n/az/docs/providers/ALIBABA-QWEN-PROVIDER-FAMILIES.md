@@ -4,7 +4,7 @@
 
 ---
 
-Bu sənəd [#7854 məsələsi](https://github.com/cheaper-inference/NexusAI/issues/7854) üzrə icra qərarını qeyd edir. İctimai məhsullar dörd provayder ailəsi kimi təmsil olunur. Region ayrı məhsul deyil, əlaqə məlumatlarıdır.
+Bu sənəd [#7854 məsələsi](https://github.com/kumarsumit68439-code/nexus-ai/issues/7854) üzrə icra qərarını qeyd edir. İctimai məhsullar dörd provayder ailəsi kimi təmsil olunur. Region ayrı məhsul deyil, əlaqə məlumatlarıdır.
 
 ## Qərar
 

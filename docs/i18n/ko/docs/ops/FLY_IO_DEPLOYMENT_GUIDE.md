@@ -89,7 +89,7 @@ flyctl version
 ### 4.1 코드 복제 및 디렉토리 입력
 
 ```powershell
-git clone https://github.com/cheaper-inference/NexusAI.git
+git clone https://github.com/kumarsumit68439-code/nexus-ai.git
 cd NexusAI
 ```
 
@@ -293,7 +293,7 @@ Fly는 자동으로 머신의 롤링 업데이트를 수행합니다.
 
 ### 9.1 포크의 `fly.toml` 보존하면서 업스트림 저장소 업데이트 추적
 
-현재 저장소가 포크이고 업스트림 `https://github.com/cheaper-inference/NexusAI` 의 업데이트를 동기화하려면 아래 워크플로를 따르세요.
+현재 저장소가 포크이고 업스트림 `https://github.com/kumarsumit68439-code/nexus-ai` 의 업데이트를 동기화하려면 아래 워크플로를 따르세요.
 
 먼저 리모컨을 확인하세요.
 
@@ -309,7 +309,7 @@ git remote -v
 `upstream` 구성되지 않은 경우 추가하십시오.
 
 ```powershell
-git remote add upstream https://github.com/cheaper-inference/NexusAI.git
+git remote add upstream https://github.com/kumarsumit68439-code/nexus-ai.git
 ```
 
 업스트림과 동기화하기 전에 최신 커밋과 태그를 가져옵니다.

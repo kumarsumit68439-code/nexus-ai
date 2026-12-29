@@ -4,7 +4,7 @@
 
 ---
 
-> **Status:** Akzeptiert ·** Kontext:** [#5670](https://github.com/cheaper-inference/NexusAI/issues/5670), [#5603](https://github.com/cheaper-inference/NexusAI/issues/5603) ·** Vertrag:** `domain/routing/routerBackends.ts` (typisierter Registrierungs- — Code landet bei [#5868](https://github.com/cheaper-inference/NexusAI/pull/5868) )
+> **Status:** Akzeptiert ·** Kontext:** [#5670](https://github.com/kumarsumit68439-code/nexus-ai/issues/5670), [#5603](https://github.com/kumarsumit68439-code/nexus-ai/issues/5603) ·** Vertrag:** `domain/routing/routerBackends.ts` (typisierter Registrierungs- — Code landet bei [#5868](https://github.com/kumarsumit68439-code/nexus-ai/pull/5868) )
 
 Dieser ADR legt fest, wie `ts` (nativ), `bifrost`, `cliproxy`, `9router` und VibeProxy-kompatible Engines miteinander in Beziehung stehen, sodass Mitwirkende nicht mehr zwei architektonisch unterschiedliche Dinge miteinander vermischen. Es dokumentiert die typisierte Registrierung, die von der Router-Backend-Registrierungsarbeit als einzige Quelle der Wahrheit für dieses Modell eingeführt wurde.
 
@@ -33,7 +33,7 @@ Relay-Weiterleitung, das (historisch) ausschließlich `external` war.
 
 ## Das Register — eine einzige Quelle der Wahrheit
 
-Der `domain/routing/routerBackends.ts` Vertrag (Code landet bei [#5868](https://github.com/cheaper-inference/NexusAI/pull/5868) ) deklariert jede Engine einmal mit ihrem Lebenszyklus, ihren Funktionen, ihrer Dienstidentität, ihrem Standardport, ihrer Gesundheitskonfiguration und ihrer Telemetrieunterstützung. Verbraucher suchen über `getRouterBackend(id)`, `listRouterBackends()` und `listRouterBackendsByCapability(cap)` nach Motoren, anstatt jeden Beiwagen in ein spezielles Gehäuse zu verpacken.
+Der `domain/routing/routerBackends.ts` Vertrag (Code landet bei [#5868](https://github.com/kumarsumit68439-code/nexus-ai/pull/5868) ) deklariert jede Engine einmal mit ihrem Lebenszyklus, ihren Funktionen, ihrer Dienstidentität, ihrem Standardport, ihrer Gesundheitskonfiguration und ihrer Telemetrieunterstützung. Verbraucher suchen über `getRouterBackend(id)`, `listRouterBackends()` und `listRouterBackendsByCapability(cap)` nach Motoren, anstatt jeden Beiwagen in ein spezielles Gehäuse zu verpacken.
 
 | Backend     | Lebenszyklus | Service (Achse A) | Relais-Backend (Achse B) | Gesundheit    | Standardport |
 | ----------- | ------------ | ----------------- | ------------------------ | ------------- | ------------ |
@@ -43,7 +43,7 @@ Der `domain/routing/routerBackends.ts` Vertrag (Code landet bei [#5868](https://
 | `9router`   | `supervised` | `9router`         | — (Anbieter)             | `/api/health` | 20130        |
 | `vibeproxy` | `external`   | —                 | — (Provider-Adapter)     | `/v1/models`  | —            |
 
-¹ Die Beförderung von Bifrost zu einem eingebetteten `supervised` -Dienst (installable/startable von `/api/services/bifrost/`) wird in [#5817](https://github.com/cheaper-inference/NexusAI/pull/5817) verfolgt. Bis zur Fusion ist Bifrost `external` -only (nur über `BIFROST_BASE_URL` erreichbar).
+¹ Die Beförderung von Bifrost zu einem eingebetteten `supervised` -Dienst (installable/startable von `/api/services/bifrost/`) wird in [#5817](https://github.com/kumarsumit68439-code/nexus-ai/pull/5817) verfolgt. Bis zur Fusion ist Bifrost `external` -only (nur über `BIFROST_BASE_URL` erreichbar).
 
 `capabilities` (`chat`, `responses`, `streaming`, `tools`, `vision`, `oauth-backed`, `dashboard-embed`, `model-sync`, `native-hot-path`) können Aufrufer danach filtern, was eine Engine tatsächlich tun kann, anstatt Zweige pro ID fest zu codieren.
 
@@ -84,7 +84,7 @@ Nur der Relay-Proxy-Pfad `/api/v1/relay/chat/completions` wählt ein Dispatch-Ba
   - `ts` / Post-Fallback: die native `open-sse` translator/executor Pipeline.
 - **Abklingzeit:** pro-`baseUrl` -Fehler-Abklingzeit in `bifrostCooldown.ts`.
 
-Auswahl ist** Heute ging es auf Staffelebene um alles oder nichts** — Auf `release/v3.8.43` gibt es keinen Engine-Austausch pro Anbieter oder pro Anfrage. Das Pro-Anfrage-Gate wird durch die Sidecar-Manifest-Arbeit ( [#5869](https://github.com/cheaper-inference/NexusAI/pull/5869) manifest + [#5870](https://github.com/cheaper-inference/NexusAI/pull/5870) `shouldTryBifrostForRequest`) hinzugefügt, die es `auto` ermöglicht, nur Manifest-berechtigte Anbieter über Bifrost weiterzuleiten.
+Auswahl ist** Heute ging es auf Staffelebene um alles oder nichts** — Auf `release/v3.8.43` gibt es keinen Engine-Austausch pro Anbieter oder pro Anfrage. Das Pro-Anfrage-Gate wird durch die Sidecar-Manifest-Arbeit ( [#5869](https://github.com/kumarsumit68439-code/nexus-ai/pull/5869) manifest + [#5870](https://github.com/kumarsumit68439-code/nexus-ai/pull/5870) `shouldTryBifrostForRequest`) hinzugefügt, die es `auto` ermöglicht, nur Manifest-berechtigte Anbieter über Bifrost weiterzuleiten.
 
 ## Dashboard-Integration
 

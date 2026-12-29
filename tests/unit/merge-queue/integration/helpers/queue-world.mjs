@@ -34,7 +34,7 @@ import { startFakeGitHub } from "../../helpers/fake-github.mjs";
 import { createSandbox, inheritedGitEnvCleared } from "./git-sandbox.mjs";
 
 export const QBASE = "release/v1.0.0";
-export const APPROVER = "diegosouzapw";
+export const APPROVER = "kumarsumit68439-code";
 export const BOT_LOGIN = "omni-queue[bot]";
 const TOKEN = "ghs_e2eInstallationToken";
 /** The repository owner's token (OMNI_QUEUE_LAND_TOKEN): only the landing uses it. */

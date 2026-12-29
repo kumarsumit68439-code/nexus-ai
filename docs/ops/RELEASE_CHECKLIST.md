@@ -46,7 +46,7 @@ it restores the fully automatic flow the project had up to v3.8.48 while keeping
 WS1.3 guarantee (a leaked token cannot publish alone — there is no token).
 
 **One-time setup (owner):** npmjs.com → package `nexusai` → Settings → _Trusted
-Publisher_ → GitHub: owner `diegosouzapw`, repo `NexusAI`, workflow `npm-publish.yml`
+Publisher_ → GitHub: owner `kumarsumit68439-code`, repo `NexusAI`, workflow `npm-publish.yml`
 (environment: none). Until that exists, the automatic step fails with `ENEEDAUTH`:
 re-dispatch with `publish_mode=staged` (below) or `direct`.
 
@@ -90,8 +90,8 @@ build while release notes talk about fixes that only exist on git. Compose
 quickstarts use `:latest`; GitOps should keep pinning `X.Y.Z`. See
 [Docker release channels](../guides/DOCKER_GUIDE.md#release-channels) and #10317.
 
-**Docker Hub organization repository (`cheaperinference/nexusai`):** Docker Hub cannot
-move a repository between namespaces, so `diegosouzapw/nexusai` keeps its pull history
+**Docker Hub organization repository (`kumarsumit68439-code/nexusai`):** Docker Hub cannot
+move a repository between namespaces, so `kumarsumit68439-code/nexusai` keeps its pull history
 and every release, and the `mirror-org-dockerhub` job of `docker-publish` copies each
 released version (and `:latest` when promoted) from `ghcr.io/cheaper-inference/nexusai`
 to the organization repository. It needs the `DOCKERHUB_ORG_USERNAME` /
@@ -102,12 +102,12 @@ workflow** with `version=X.Y.Z` (and `promote_latest` for the highest stable ver
 copies the existing images, no rebuild. That repository's Docker Hub overview is set by hand:
 the API that edits it rejects Organization Access Tokens.
 Paste the contents of `deploy/dockerhub/README.md`, the same file the publish workflow sends to
-`diegosouzapw/nexusai`.
+`kumarsumit68439-code/nexusai`.
 
 The same workflow also copies every release to the legacy GHCR package
-`ghcr.io/diegosouzapw/nexusai` until 2027-06-30, so installs still pinned to it keep updating;
+`ghcr.io/kumarsumit68439-code/nexusai` until 2027-06-30, so installs still pinned to it keep updating;
 its index carries a "moved to `ghcr.io/cheaper-inference/nexusai`" description. It needs the
-`GHCR_LEGACY_TOKEN` secret (a classic personal access token of `diegosouzapw` with
+`GHCR_LEGACY_TOKEN` secret (a classic personal access token of `kumarsumit68439-code` with
 `write:packages`); without it that job skips with a "Legacy GHCR mirror skipped" warning.
 
 ### Candidate image for a frozen release
@@ -129,7 +129,7 @@ an existing snapshot.
 
 Manually dispatch with the release version to rebuild. The default
 `submit=false` builds and smoke-tests; `submit=true` also submits. Both triggers
-require matching digests for the release tag and `cheaperinference/nexusai:latest`.
+require matching digests for the release tag and `kumarsumit68439-code/nexusai:latest`.
 See the [image kit](../../deploy/digitalocean/README.md) for credentials and
 listing verification.
 
@@ -471,19 +471,19 @@ created after the tag and before Phase 12c lifts the freeze.
 
 ```bash
 # 1. Dry-run on the current tip with rehearsal parameters
-npm run release:dry-run-lts-cut -- --target-version 3.8.58 --previous-tag v3.8.57 \
+npm run release:dry-run-lts-cut -- --target-version 3.8.58 --previous-tag v1.0.0 \
   --advisory freeze,base-green
 
 # 2. Execute against a FORK remote (origin, or any remote whose URL is the canonical
 #    repository, is refused; every step asks for confirmation on the terminal)
 git remote add rehearsal https://github.com/<you>/NexusAI.git
 node scripts/release/dry-run-lts-cut.mjs --execute --remote rehearsal \
-  --target-version 3.8.58 --previous-tag v3.8.57 --advisory freeze,base-green
+  --target-version 3.8.58 --previous-tag v1.0.0 --advisory freeze,base-green
 
 # 3. Exercise the dormant workflows in the fork (workflow_dispatch where the dry-run
 #    reports a canonical-repository pin), then roll back
 node scripts/release/dry-run-lts-cut.mjs --execute --rollback --remote rehearsal \
-  --target-version 3.8.58 --previous-tag v3.8.57 --advisory freeze,base-green
+  --target-version 3.8.58 --previous-tag v1.0.0 --advisory freeze,base-green
 ```
 
 The develop bump commit is built with git plumbing (no working tree is touched) and bumps
@@ -501,7 +501,7 @@ validates that exact build (#8084 slice (a)). Same-repository PRs only; nothing 
 gh workflow run preview-artifact.yml -f pr_number=<N>   # or add the `preview-artifact` label
 gh run download <run-id> --name preview-artifact-pr<N>-<sha7> --dir preview
 cd preview && sha256sum -c SHA256SUMS
-gh attestation verify nexusai-*.tgz --repo cheaper-inference/NexusAI
+gh attestation verify nexusai-*.tgz --repo kumarsumit68439-code/nexus-ai
 npm install -g ./nexusai-*.tgz                          # preview install
 ```
 

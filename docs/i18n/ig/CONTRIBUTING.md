@@ -27,7 +27,7 @@ na usoro ime ka ihe kwekọọ.
 ### Clone & Wụnye
 
 ```bash
-git clone https://github.com/cheaper-inference/NexusAI.git
+git clone https://github.com/kumarsumit68439-code/nexus-ai.git
 cd NexusAI
 npm ci --ignore-scripts
 npm run setup:dev
@@ -413,7 +413,7 @@ Dee unit tests na `tests/unit/` nke ga-ekpuchi ma ọ dịkarịa ala:
 
 6. Mepee PR wee tinye `Closes #<issue>` na nkọwa ya.
 
-[Kwuo mgbanwe na atụmatụ efu](https://github.com/cheaper-inference/NexusAI/issues/new?template=free_tier_change.yml). Mgbe agbanyere mbipụta mbipụta, ihe nchọpụta kwa ụbọchị na-emepe okwu `catalog-drift` nke onye ọ bụla nwere ike iburu.
+[Kwuo mgbanwe na atụmatụ efu](https://github.com/kumarsumit68439-code/nexus-ai/issues/new?template=free_tier_change.yml). Mgbe agbanyere mbipụta mbipụta, ihe nchọpụta kwa ụbọchị na-emepe okwu `catalog-drift` nke onye ọ bụla nwere ike iburu.
 
 ---
 
@@ -452,4 +452,4 @@ Mgbe ahụ, jiri skills `/deploy-vps-*-cc` ndị na-eji rsync ebuga `dist/` na d
 - **API** : hụ [`docs/reference/API_REFERENCE.md`](docs/reference/API_REFERENCE.md)
 - **akwụkwọ nchekwa** : [`docs/security/CLI_TOKEN.md`](docs/security/CLI_TOKEN.md), [`docs/security/ROUTE_GUARD_TIERS.md`](docs/security/ROUTE_GUARD_TIERS.md), [`docs/security/ERROR_SANITIZATION.md`](docs/security/ERROR_SANITIZATION.md), [`docs/security/PUBLIC_CREDS.md`](docs/security/PUBLIC_CREDS.md)
 - **Ops doc** : [`docs/ops/SQLITE_RUNTIME.md`](docs/ops/SQLITE_RUNTIME.md)
-- **Okwu** : [github.com/cheaper-inference/NexusAI/issues](https://github.com/cheaper-inference/NexusAI/issues)
+- **Okwu** : [github.com/kumarsumit68439-code/nexus-ai/issues](https://github.com/kumarsumit68439-code/nexus-ai/issues)

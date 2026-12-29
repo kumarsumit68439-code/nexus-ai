@@ -143,12 +143,12 @@ handleComboChat (ከተቀመጡ ጥምረቶች ጋር ተመሳሳይ ሞተ�
 `name` ከባዶ የሞዴል መለያ ጋር ተመሳሳይ የሆነ ኮምቦ (ለምሳሌ፣
 `gpt-5.5` የተባለ ኮምቦ) **ሆን ተብሎ የተደገፈ አጠቃቀም** እንጂ ሳንካ
 አይደለም፤ በ
-[#6940](https://github.com/cheaper-inference/NexusAI/issues/6940) ላይ በተገለጸው መሠረት በእያንዳንዱ የሞዴል መለያ ደረጃ የአቅራቢ መመለሻን ለመተግበር የሚያገለግል ዘዴ ነው። የኮምቦ
+[#6940](https://github.com/kumarsumit68439-code/nexus-ai/issues/6940) ላይ በተገለጸው መሠረት በእያንዳንዱ የሞዴል መለያ ደረጃ የአቅራቢ መመለሻን ለመተግበር የሚያገለግል ዘዴ ነው። የኮምቦ
 መፍትሔ ከባዶ የሞዴል መለያ መፍትሔ በፊት ስለሚመረመር
 (`getComboForModel()` በ `src/sse/services/model.ts` ውስጥ)፣ የባዶ መለያ
 `gpt-5.5` ጥያቄ በቀጥታ ወደ አንድ አቅራቢ ከመሄድ ይልቅ በኮምቦው ዒላማዎች (ለምሳሌ፣
 `acme-responses/gpt-5.5`፣ `backup-responses/gpt-5.5`) በኩል ይመራል — ይህም ለ
-[#3227/#3233](https://github.com/cheaper-inference/NexusAI/issues/3227) የተዘጋጀውን ከኮምቦ በፊት የሚደረግ የመጻፍ-ለውጥ ቅድሚያ እንደገና ይጠቀማል፣ እና በ
+[#3227/#3233](https://github.com/kumarsumit68439-code/nexus-ai/issues/3227) የተዘጋጀውን ከኮምቦ በፊት የሚደረግ የመጻፍ-ለውጥ ቅድሚያ እንደገና ይጠቀማል፣ እና በ
 `tests/unit/responses-combo-resolution-3227.test.ts` እና
 `tests/unit/combo-name-codex-responses-rewrite.test.ts` በመመለሻ ሙከራ ይረጋገጣል።
 
@@ -185,7 +185,7 @@ curl -X POST http://localhost:20128/v1/chat/completions \
 - **`auto` combosዎን አይጠቀምም።** `auto`/`auto/*` የራሱን ዜሮ-ውቅር ያለው የእጩዎች ስብስብ ይገነባል፣ እና የተቀመጡ combosን የሚመለከተው combo በቃል `auto` ተብሎ ከተሰየመ ብቻ ነው (ይህ አይመከርም)። በcombo በኩል ለማዘዋወር ትክክለኛውን ስሙን ይላኩ — `auto`ን አይጠቀሙ።
 - **`openrouter/auto` እውነተኛ ክፍያ ያለው የOpenRouter ምርት** ("Auto Best Available") ነው፣ የNexusAI ተለዋጭ ስም አይደለም። በOpenRouter መዝገብ (`open-sse/config/providers/registry/openrouter/index.ts`) ውስጥ ያለው ብቸኛው ቋሚ የmodel መዝገብ ሲሆን በተለየ ይከፈልበታል። ከ`auto` ስብስቦች ውስጥ ለማስወገድ Settings → Routing → Hide paid models ይጠቀሙ።
 
-ይህ ሰነድ የሚያብራራውን የመጀመሪያ ግራ መጋባት ለማየት [#7992](https://github.com/cheaper-inference/NexusAI/issues/7992) እና [#7111](https://github.com/cheaper-inference/NexusAI/issues/7111) ይመልከቱ።
+ይህ ሰነድ የሚያብራራውን የመጀመሪያ ግራ መጋባት ለማየት [#7992](https://github.com/kumarsumit68439-code/nexus-ai/issues/7992) እና [#7111](https://github.com/kumarsumit68439-code/nexus-ai/issues/7111) ይመልከቱ።
 
 <a id="how-it-works-persisted-auto-combos"></a>
 

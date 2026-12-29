@@ -1,6 +1,6 @@
 # yaml-language-server: $schema=https://coderabbit.ai/integrations/schema.v2.json
 #
-# CodeRabbit review configuration for cheaper-inference/NexusAI (open-source plan,
+# CodeRabbit review configuration for kumarsumit68439-code/nexus-ai (open-source plan,
 # public repository). Reviews run on CodeRabbit's infrastructure, not on our Actions runners.
 #
 # Calibration phase (from 2026-10-28, ~2 weeks): profile `chill` and every pre-merge check

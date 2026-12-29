@@ -168,8 +168,8 @@ NexusAI สแกน HAR สำหรับ Chathub WebSocket URL แยก `acc
 
 ## อ้างอิง
 
-- ปัญหา: [#12779](https://github.com/cheaper-inference/NexusAI/issues/12779)
-- การสนทนา: [#12756](https://github.com/cheaper-inference/NexusAI/discussions/12756)
+- ปัญหา: [#12779](https://github.com/kumarsumit68439-code/nexus-ai/issues/12779)
+- การสนทนา: [#12756](https://github.com/kumarsumit68439-code/nexus-ai/discussions/12756)
 - ที่มา: `src/shared/constants/providers/web-cookie.ts` (คำจำกัดความของผู้ให้บริการ)
 - นำเข้า HAR : `src/shared/utils/m365HarImport.ts`
 - ฟิลด์ข้อมูลรับรอง: `src/shared/providers/webSessionCredentials.ts`

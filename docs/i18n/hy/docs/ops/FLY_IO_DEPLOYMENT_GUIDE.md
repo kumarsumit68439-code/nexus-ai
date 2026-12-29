@@ -89,7 +89,7 @@ flyctl version
 ### 4.1 Կլոնավորեք կոդը և մուտքագրեք գրացուցակը
 
 ```powershell
-git clone https://github.com/cheaper-inference/NexusAI.git
+git clone https://github.com/kumarsumit68439-code/nexus-ai.git
 cd NexusAI
 ```
 
@@ -293,7 +293,7 @@ Fly-ն ավտոմատ կերպով կկատարի մեքենաների շարժ�
 
 ### 9.1 Հետևել վերին հոսքի պահեստի թարմացումներին՝ պահպանելով ձեր պատառաքաղի `fly.toml`
 
-Եթե ընթացիկ պահոցը պատառաքաղ է, և դուք ցանկանում եք համաժամացնել թարմացումները վերընթաց `https://github.com/cheaper-inference/NexusAI` ից, հետևեք ստորև ներկայացված աշխատանքային ընթացքին:
+Եթե ընթացիկ պահոցը պատառաքաղ է, և դուք ցանկանում եք համաժամացնել թարմացումները վերընթաց `https://github.com/kumarsumit68439-code/nexus-ai` ից, հետևեք ստորև ներկայացված աշխատանքային ընթացքին:
 
 Նախ, ստուգեք ձեր հեռակառավարման վահանակները.
 
@@ -309,7 +309,7 @@ git remote -v
 Եթե `upstream` կազմաձևված չէ, ավելացրեք այն.
 
 ```powershell
-git remote add upstream https://github.com/cheaper-inference/NexusAI.git
+git remote add upstream https://github.com/kumarsumit68439-code/nexus-ai.git
 ```
 
 Նախքան հոսանքին հակառակ հետ համաժամեցնելը, բեռնեք վերջին պարտավորությունները և պիտակները.

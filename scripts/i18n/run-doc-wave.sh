@@ -19,9 +19,9 @@
 set -uo pipefail
 WT="${1:?uso: run-doc-wave.sh <worktree> [nome]}"; NAME="${2:-wave-$(date +%m%d-%H%M)}"
 [[ "$NAME" =~ ^[a-zA-Z0-9._-]+$ ]] || { echo "invalid wave name" >&2; exit 2; }
-OUT="${I18N_OUT:-/home/diegosouzapw/dev/proxys/NexusAI/_artifacts/i18n-waves}"
+OUT="${I18N_OUT:-/home/kumarsumit68439-code/dev/proxys/NexusAI/_artifacts/i18n-waves}"
 ENVF="${I18N_ENV:-}"   # fallback: arquivo da máquina do dono, depois o .env da própria worktree
-for c in "$ENVF" /home/diegosouzapw/dev/proxys/NexusAI/_artifacts/i18n-completion/env.translation "$1/.env"; do
+for c in "$ENVF" /home/kumarsumit68439-code/dev/proxys/NexusAI/_artifacts/i18n-completion/env.translation "$1/.env"; do
   [ -n "$c" ] && [ -r "$c" ] && { ENVF="$c"; break; }
 done
 KIT="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"

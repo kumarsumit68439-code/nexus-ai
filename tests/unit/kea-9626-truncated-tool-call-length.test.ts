@@ -24,8 +24,8 @@ test.after(async () => {
 });
 
 const model = "gpt-5.4-nano";
-const provider = "cheaperinference";
-const upstreamUrl = "https://api.cheaperinference.com/v1/chat/completions";
+const provider = "kumarsumit68439-code";
+const upstreamUrl = "https://api.kumarsumit68439-code.com/v1/chat/completions";
 const partialArguments = '{"city":"Sao';
 const completeArguments = '{"city":"Sao Paulo"}';
 const toolCall = {

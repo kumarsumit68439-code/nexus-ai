@@ -74,8 +74,8 @@ test("claude OAuth provider keeps output_config.format (control)", () => {
   assert.deepEqual(body.output_config, { effort: "high", format: TITLE_SCHEMA });
 });
 
-test("Cheaper Inference (cheaperinference and its cinf alias) keeps output_config.format (KEA-10155)", () => {
-  for (const id of ["cheaperinference", "cinf"]) {
+test("Cheaper Inference (kumarsumit68439-code and its cinf alias) keeps output_config.format (KEA-10155)", () => {
+  for (const id of ["kumarsumit68439-code", "cinf"]) {
     const body = titleGenBody();
     stripOutputConfigFormatForCompat(body, id);
     assert.deepEqual(body.output_config, { effort: "high", format: TITLE_SCHEMA });

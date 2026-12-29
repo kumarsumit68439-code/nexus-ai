@@ -217,7 +217,7 @@ livenessProbe:
 
 **Nemoj** point kubelet** živost** kod `/api/monitoring/health`. Taj put radi pravi DB/monitoring posao i pod opterećenjem će biti lažno pozitivan.
 
-Povezano: [#10052](https://github.com/cheaper-inference/NexusAI/issues/10052) (provjerava dok je petlja događaja zauzeta), [#9685](https://github.com/cheaper-inference/NexusAI/issues/9685) / [#10055](https://github.com/cheaper-inference/NexusAI/pull/10055) (high kataloške cijene), [#10117](https://github.com/cheaper-inference/NexusAI/issues/10117) (kompresijski broj tokena).
+Povezano: [#10052](https://github.com/kumarsumit68439-code/nexus-ai/issues/10052) (provjerava dok je petlja događaja zauzeta), [#9685](https://github.com/kumarsumit68439-code/nexus-ai/issues/9685) / [#10055](https://github.com/kumarsumit68439-code/nexus-ai/pull/10055) (high kataloške cijene), [#10117](https://github.com/kumarsumit68439-code/nexus-ai/issues/10117) (kompresijski broj tokena).
 
 ### systemd watchdog (zamrznuta petlja događaja)
 

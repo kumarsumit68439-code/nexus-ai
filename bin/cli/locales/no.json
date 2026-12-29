@@ -970,7 +970,7 @@
       "notRequired": "Radar krever for øyeblikket ikke en GitHub stjerne.",
       "forgotten": "Radarstjernegodkjenning er slettet.",
       "not_starred": "Vi kunne ikke finne stjernen din ennå. Stjerne depotet, og sjekk deretter på nytt.",
-      "recheckHint": "Besøk https://github.com/cheaper-inference/NexusAI, og kjør nexusai radar star --recheck.",
+      "recheckHint": "Besøk https://github.com/kumarsumit68439-code/nexus-ai, og kjør nexusai radar star --recheck.",
       "expired": "GitHub autorisasjonen utløp. Kjør kommandoen på nytt.",
       "denied": "GitHub -autorisasjon ble nektet.",
       "tryLater": "Radarstjernebekreftelse er midlertidig utilgjengelig. Prøv igjen senere.",

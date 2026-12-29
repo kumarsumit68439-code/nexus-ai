@@ -241,7 +241,7 @@ for (const redirect of ["background", "alias"]) {
 for (const failure of ["empty"]) {
   for (const mode of ["plain", "explicit", "suffix"]) {
     test(`${failure} family fallback preserves only explicit effort: ${mode}`, async () => {
-      const provider = "cheaperinference";
+      const provider = "kumarsumit68439-code";
       const model = "claude-sonnet-4.6";
       const fallback = "claude-sonnet-4.5";
       const connection = await seedConnection(provider);

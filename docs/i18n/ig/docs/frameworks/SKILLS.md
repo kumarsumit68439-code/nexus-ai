@@ -133,7 +133,7 @@ Na arịrịọ na-abụghị nkwanye, ihe na-eme mgbe ihe nlereanya ahụ kpọ
 - **Gbanyụọ ọkọlọtọ (ndabere).** NexusAI na-agba ọsọ nkà ma na-agbakwụnye nsonaazụ na nzaghachi, dị ka akọwara na [Ngwá Ọrụ Call Interception](#tool-call-interception), ma ọ dịghị akpọ ihe nlereanya ọzọ, ya mere ihe nlereanya ahụ adịghị ahụ nsonaazụ ya. Na mmecha nkata nzaghachi ka na-ejedebe na oku ngwaọrụ ihe nlereanya (`finish_reason: "tool_calls"`) ma na-ebu mmepụta na `tool_results`. Iji gaa n'ihu, onye ahịa ahụ ga-ezigaghachi nsonaazụ ya n'onwe ya.
 - **Tinye ọkọlọtọ.** Maka mmecha nkata (`/v1/chat/completions`) na ozi Anthropic (`/v1/messages`), NexusAI na-eziga nsonaazụ nka azụ na ihe nlereanya wee weghachi azịza nke ọzọ nke ihe nlereanya (`src/lib/skills/serverOwnedToolLoop.ts`). Ọ na-akpọkarị oku nsonye 3 (`MAX_FOLLOW_UPS`) n'ime mmefu ego nkeji nkeji iri abụọ (`LOOP_BUDGET_MS`). Loop na-akwụsị n'isi ụtụtụ, nzaghachi na-eburu nsonaazụ nka gbakọtara ruo ugbu a, mgbe ihe nlereanya ahụ na-akpọkwa ngwá ọrụ onye ahịa ahụ kwupụtara, mgbe mmepụta ngwá ọrụ ruru oke nha ya, ma ọ bụ mgbe nleba anya ma ọ bụ oge mmefu ego na-agwụ.
 
-Loop na-agba naanị maka APIs abụọ ahụ. Ọ naghị agba ọsọ maka arịrịọ nkwanye ma ọ bụ maka azịza API (`/v1/responses`), ihe ọ bụla ọkọlọtọ kwuru (`open-sse/handlers/chatCore/serverOwnedToolLoopGate.ts`). A na-enyocha ịgba ọsọ ya na arịrịọ nkwanye na [#22478](https://github.com/cheaper-inference/NexusAI/issues/22478).
+Loop na-agba naanị maka APIs abụọ ahụ. Ọ naghị agba ọsọ maka arịrịọ nkwanye ma ọ bụ maka azịza API (`/v1/responses`), ihe ọ bụla ọkọlọtọ kwuru (`open-sse/handlers/chatCore/serverOwnedToolLoopGate.ts`). A na-enyocha ịgba ọsọ ya na arịrịọ nkwanye na [#22478](https://github.com/kumarsumit68439-code/nexus-ai/issues/22478).
 
 ---
 

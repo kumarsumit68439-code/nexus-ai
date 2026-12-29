@@ -39,7 +39,7 @@ NexusAI 는 다음을 기반으로 하는 크로스 플랫폼 데스크탑 앱(W
 | `electron-builder` | `^26.18.0`                                                              |
 | `electron-updater` | `^6.8.11`                                                               |
 | `better-sqlite3`   | 루트 `^13.0.3` (Node-API는 — 사전 빌드하고 Electron 다시 빌드하지 않음) |
-| 앱 버전            | `3.8.56`                                                                |
+| 앱 버전            | `1.0.0`                                                                |
 | 앱 ID              | `online.nexusai.desktop`                                              |
 | 제품명             | `NexusAI`                                                             |
 
@@ -208,7 +208,7 @@ spawn(process.execPath, [serverScript], {
 
 ## 자동 업데이트
 
-GitHub 공급자(`cheaper-inference/NexusAI`)와 함께 `electron-updater` 사용합니다.
+GitHub 공급자(`kumarsumit68439-code/nexus-ai`)와 함께 `electron-updater` 사용합니다.
 
 - `autoDownload = false`, `autoInstallOnAppQuit = true`
 - `update-status` IPC 통해 렌더러로 전달되는 이벤트: `checking`, `available`, `not-available`, `downloading` ( `percent` 사용 ), `downloaded`, `error`
@@ -327,7 +327,7 @@ AppImage 서명은 선택 사항입니다. — 서명하는 경우 `LINUX_GPG_KE
 - `NexusAI-X.Y.Z-mac.dmg`, `NexusAI-X.Y.Z-arm64-mac.dmg` (macOS)
 - `NexusAI-X.Y.Z.AppImage`, `nexusai-desktop_X.Y.Z_amd64.deb` (Linux)
 
-릴리스는 GitHub 릴리스(`cheaper-inference/NexusAI`)에 게시되며, 여기서도 `electron-updater` 는 새 버전을 확인합니다.
+릴리스는 GitHub 릴리스(`kumarsumit68439-code/nexus-ai`)에 게시되며, 여기서도 `electron-updater` 는 새 버전을 확인합니다.
 
 ## 문제 해결
 

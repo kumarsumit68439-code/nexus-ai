@@ -89,7 +89,7 @@ flyctl version
 ### 4.1 Kodu Klonlayın ve Dizine Girin
 
 ```powershell
-git clone https://github.com/cheaper-inference/NexusAI.git
+git clone https://github.com/kumarsumit68439-code/nexus-ai.git
 cd NexusAI
 ```
 
@@ -293,7 +293,7 @@ Fly, makinelerin sürekli güncellemesini otomatik olarak gerçekleştirecektir.
 
 ### 9.1 Fork'unuzun `fly.toml` Korurken Yukarı Akış Depo Güncellemelerini Takip Etme
 
-Mevcut depo bir çatalsa ve `https://github.com/cheaper-inference/NexusAI` yukarı akışındaki güncellemeleri senkronize etmek istiyorsanız aşağıdaki iş akışını izleyin.
+Mevcut depo bir çatalsa ve `https://github.com/kumarsumit68439-code/nexus-ai` yukarı akışındaki güncellemeleri senkronize etmek istiyorsanız aşağıdaki iş akışını izleyin.
 
 Öncelikle uzaktan kumandalarınızı doğrulayın:
 
@@ -309,7 +309,7 @@ En azından şunları görmelisiniz:
 `upstream` yapılandırılmamışsa şunu ekleyin:
 
 ```powershell
-git remote add upstream https://github.com/cheaper-inference/NexusAI.git
+git remote add upstream https://github.com/kumarsumit68439-code/nexus-ai.git
 ```
 
 Yukarı akışla senkronize etmeden önce en son taahhütleri ve etiketleri getirin:

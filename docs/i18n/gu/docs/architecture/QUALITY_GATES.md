@@ -507,7 +507,7 @@ environment ઠીક કરો.
   અને `check:agent-skills-sync` release mode માં pass થવું આવશ્યક છે; `--check` માં અને જ્યારે `--only`
   તેને બહાર રાખે ત્યારે skip થાય છે; failure એ exit 2 છે). `changelog` step opt-in છે (`--with-changelog`, માત્ર release profile). `--profile=nightly`
   ક્યારેય version claim ને સ્પર્શતું નથી. `-- --check` સાથે તે કંઈ લખતું નથી અને જ્યારે કોઈ file
-  બદલાવાની હોય અથવા managed value ને manual edit જરૂરી હોય ત્યારે exit 1 કરે છે (બંનેની યાદી આપે છે); infrastructure failure પર exit 2. `--json` પરિણામને JSON તરીકે છાપે છે. `docker-pulls` step Docker Hub પર `diegosouzapw/nexusai` અને `cheaperinference/nexusai` ના pull counts નો સરવાળો કરે છે અને formatted badge ને `docs/badges/docker-pulls.json` માં લખે છે. `--check` માં step skip થાય છે, અને Docker Hub request નિષ્ફળ જાય તો refresh કોઈપણ હાલની badge file અખંડિત રાખીને આગળ વધે છે.
+  બદલાવાની હોય અથવા managed value ને manual edit જરૂરી હોય ત્યારે exit 1 કરે છે (બંનેની યાદી આપે છે); infrastructure failure પર exit 2. `--json` પરિણામને JSON તરીકે છાપે છે. `docker-pulls` step Docker Hub પર `kumarsumit68439-code/nexusai` અને `kumarsumit68439-code/nexusai` ના pull counts નો સરવાળો કરે છે અને formatted badge ને `docs/badges/docker-pulls.json` માં લખે છે. `--check` માં step skip થાય છે, અને Docker Hub request નિષ્ફળ જાય તો refresh કોઈપણ હાલની badge file અખંડિત રાખીને આગળ વધે છે.
 - `docs/reference/derived-facts.json` છેલ્લી refresh એ વાપરેલા facts નો snapshot છે. માત્ર
   refresh જ તેને લખે છે. README SVG generators તેને વાંચે છે, અને PR-time unit tests
   committed docs અને generated files ની તેની સાથે તુલના કરે છે — live code સાથે ક્યારેય નહીં. Suite ની એકમાત્ર
@@ -800,7 +800,7 @@ base-red ખોલતી નથી. તેથી `main` પહેલાં, મ�
 સ્કિપ થાય છે અને આઇટમમાં "not measured" નોંધાય છે.
 
 રિલીઝ સ્કોપ **દરેક PR પ્રમાણે નહીં, પરંતુ શેડ્યૂલ પર રિફ્રેશ થતી રેપોઝિટરી સ્થિતિ વાંચે છે.**
-`gh api repos/cheaper-inference/NexusAI/code-scanning/default-setup` અહેવાલ આપે છે
+`gh api repos/kumarsumit68439-code/nexus-ai/code-scanning/default-setup` અહેવાલ આપે છે
 `state: configured`, `schedule: weekly`: આ GitHubનું default-setup સ્કેન છે, દરેક pushનું
 વિશ્લેષણ નહીં. પરિણામે, એલર્ટ્સ **FIX** કરતો PR મર્જ થયા પછી રિલીઝ સ્કોપ આગામી શેડ્યૂલ્ડ
 સ્કેન ચાલે ત્યાં સુધી જૂની, વધુ ઊંચી સંખ્યા વાંચતો રહે છે. ખુલ્લા PRનું મૂલ્યાંકન PR સ્કોપમાં

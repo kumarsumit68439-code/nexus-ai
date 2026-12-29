@@ -55,7 +55,7 @@ export function parseProxyFamily(value: unknown): ProxyFamily {
 
 ## Kodėl ji egzistuoja
 
-Pristatytas PR [#3777](https://github.com/cheaper-inference/NexusAI/pull/3777). Motyvuojančios problemos:
+Pristatytas PR [#3777](https://github.com/kumarsumit68439-code/nexus-ai/pull/3777). Motyvuojančios problemos:
 
 | Problema                                             | Ką nustato direktyva                                                                                                                                                                                                                                                                                                           |
 | ---------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |

@@ -63,8 +63,8 @@ zástupca na online či osobnom podujatí.
 ## Presadzovanie
 
 Prípady zneužívania, obťažovania alebo inak neprijateľného správania možno nahlásiť vedúcim komunitám zodpovedným za presadzovanie práva otvorením súkromnej bezpečnostnej poradne na adrese
-<https://github.com/cheaper-inference/NexusAI/security/advisories/new>
-alebo e-mailom správcovi na adrese diegosouza.pw@outlook.com. Informácie o incidentoch citlivých na bezpečnosť nájdete [`SECURITY.md`](SECURITY.md). Všetky sťažnosti budú rýchlo a spravodlivo posúdené a prešetrené.
+<https://github.com/kumarsumit68439-code/nexus-ai/security/advisories/new>
+alebo e-mailom správcovi na adrese sumitjilowa34@gmail.com. Informácie o incidentoch citlivých na bezpečnosť nájdete [`SECURITY.md`](SECURITY.md). Všetky sťažnosti budú rýchlo a spravodlivo posúdené a prešetrené.
 
 Všetci vedúci komunity sú povinní rešpektovať súkromie a bezpečnosť nahlasovateľa akéhokoľvek incidentu.
 

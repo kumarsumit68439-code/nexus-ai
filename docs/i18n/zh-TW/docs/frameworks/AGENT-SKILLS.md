@@ -17,7 +17,7 @@
 - 一個**規範ID** （`omni-auth`、 `cli-serve`等）
 - 一個**SKILL.md** `skills/{id}/SKILL.md`中的文件，帶有YAML frontmatter (`name`, `description`) +豐富的 Markdown 正文
 - **REST端點**（API技能）或**CLI指令**（CLI技能）源自OpenAPI規格和CLI註冊表
-- 一個**GitHub原始URL**對於即時取得： `https://raw.githubusercontent.com/cheaper-inference/NexusAI/refs/heads/main/skills/{id}/SKILL.md`
+- 一個**GitHub原始URL**對於即時取得： `https://raw.githubusercontent.com/kumarsumit68439-code/nexus-ai/refs/heads/main/skills/{id}/SKILL.md`
 
 ---
 
@@ -243,7 +243,7 @@ table = resp.json()["result"]["artifacts"][0]["content"]
 ### 4.直接GitHub原始取得（不需要伺服器）
 
 ```bash
-BASE="https://raw.githubusercontent.com/cheaper-inference/NexusAI/refs/heads/main/skills"
+BASE="https://raw.githubusercontent.com/kumarsumit68439-code/nexus-ai/refs/heads/main/skills"
 curl "${BASE}/omni-providers/SKILL.md"
 ```
 

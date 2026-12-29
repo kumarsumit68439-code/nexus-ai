@@ -4,7 +4,7 @@ title: "LTS Security Baseline"
 
 # LTS Security Baseline (v3.9.x preparation)
 
-> **Measured:** 2026-10-10 on `release/v3.8.52` @ `cc84e9426a` (rail release 3.8.57, security + compliance).
+> **Measured:** 2026-10-10 on `release/v3.8.52` @ `cc84e9426a` (rail release 1.0.0, security + compliance).
 > **Audience:** maintainers preparing the 3.9.0 LTS cut, and anyone auditing what the LTS line ships with.
 > **Rule:** every number below was measured with the command next to it. Re-measure before quoting —
 > scanner state moves daily.
@@ -39,9 +39,9 @@ matching Dependabot alert is dismissed as `tolerable_risk`.
 
 | Source                 | Command                                                                                   | Open | Fixed | Dismissed                                                                |
 | ---------------------- | ----------------------------------------------------------------------------------------- | ---: | ----: | ------------------------------------------------------------------------ |
-| Code scanning (CodeQL) | `gh api "repos/cheaper-inference/NexusAI/code-scanning/alerts?state=open" --paginate`   |    0 |    67 | 241 (false positive 120 · won't fix 72 · used in tests 49)               |
-| Dependabot             | `gh api "repos/cheaper-inference/NexusAI/dependabot/alerts?state=open" --paginate`      |    0 |   286 | 5 (all `tolerable_risk`: braces, sprintf-js, node-forge, extract-zip ×2) |
-| Secret scanning        | `gh api "repos/cheaper-inference/NexusAI/secret-scanning/alerts?state=open" --paginate` |    0 |     — | —                                                                        |
+| Code scanning (CodeQL) | `gh api "repos/kumarsumit68439-code/nexus-ai/code-scanning/alerts?state=open" --paginate`   |    0 |    67 | 241 (false positive 120 · won't fix 72 · used in tests 49)               |
+| Dependabot             | `gh api "repos/kumarsumit68439-code/nexus-ai/dependabot/alerts?state=open" --paginate`      |    0 |   286 | 5 (all `tolerable_risk`: braces, sprintf-js, node-forge, extract-zip ×2) |
+| Secret scanning        | `gh api "repos/kumarsumit68439-code/nexus-ai/secret-scanning/alerts?state=open" --paginate` |    0 |     — | —                                                                        |
 
 Nothing was closed or dismissed while producing this baseline (Hard Rule #14).
 
@@ -57,7 +57,7 @@ State from `gh run list --workflow <file> --limit 3 --json conclusion,createdAt`
 | `dast-smoke.yml`           | PRs to `main`, `workflow_dispatch`        | Success on the release PR (2026-10-10 06:41 UTC); the run just before it was cancelled.                                                                                                                                                                                   | No (`continue-on-error`) |
 | `nightly-llm-security.yml` | nightly schedule, `workflow_dispatch`     | **Failed on every scheduled run from 2026-10-03 to 2026-10-09.** In the 2026-10-09 run both jobs failed before any probe ran (promptfoo at "Build CLI bundle", garak at "Start NexusAI"), so neither produced a verdict.                                                | No                       |
 
-The Scorecard score comes from `https://api.securityscorecards.dev/projects/github.com/cheaper-inference/NexusAI`.
+The Scorecard score comes from `https://api.securityscorecards.dev/projects/github.com/kumarsumit68439-code/nexus-ai`.
 
 ## 5. npm publish provenance
 
@@ -76,8 +76,8 @@ while producing this baseline.
 
 ```bash
 npm audit --omit=dev --json
-gh api "repos/cheaper-inference/NexusAI/code-scanning/alerts?state=open" --paginate
-gh api "repos/cheaper-inference/NexusAI/dependabot/alerts?state=open" --paginate
+gh api "repos/kumarsumit68439-code/nexus-ai/code-scanning/alerts?state=open" --paginate
+gh api "repos/kumarsumit68439-code/nexus-ai/dependabot/alerts?state=open" --paginate
 for w in codeql.yml semgrep.yml scorecard.yml dast-smoke.yml nightly-llm-security.yml; do
   gh run list --workflow "$w" --limit 3 --json conclusion,createdAt
 done

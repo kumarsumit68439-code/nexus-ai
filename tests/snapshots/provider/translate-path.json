@@ -1610,7 +1610,7 @@
       "stream": "https://api.cheapaimodel.ai/v1/chat/completions"
     }
   },
-  "cheaperinference": {
+  "kumarsumit68439-code": {
     "format": "openai",
     "headers": {
       "apiKey": {
@@ -1629,8 +1629,8 @@
       }
     },
     "url": {
-      "nonStream": "https://api.cheaperinference.com/v1/chat/completions",
-      "stream": "https://api.cheaperinference.com/v1/chat/completions"
+      "nonStream": "https://api.kumarsumit68439-code.com/v1/chat/completions",
+      "stream": "https://api.kumarsumit68439-code.com/v1/chat/completions"
     }
   },
   "cheapllm-shop": {

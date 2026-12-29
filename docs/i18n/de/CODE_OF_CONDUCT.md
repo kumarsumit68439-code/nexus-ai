@@ -58,8 +58,8 @@ Vertretung bei einer Online- oder Offline-Veranstaltung.
 ## Durchsetzung
 
 Fälle von missbräuchlichem, belästigendem oder anderweitig inakzeptablem Verhalten können den für die Durchsetzung zuständigen Gemeindevorstehern gemeldet werden, indem eine private Sicherheitsberatung unter eröffnet wird
-<https://github.com/cheaper-inference/NexusAI/security/advisories/new>
-oder per E-Mail an den Betreuer unter diegosouza.pw@outlook.com. Informationen zu sicherheitsrelevanten Vorfällen finden Sie [`SECURITY.md`](SECURITY.md). Alle Beschwerden werden zeitnah und fair geprüft und untersucht.
+<https://github.com/kumarsumit68439-code/nexus-ai/security/advisories/new>
+oder per E-Mail an den Betreuer unter sumitjilowa34@gmail.com. Informationen zu sicherheitsrelevanten Vorfällen finden Sie [`SECURITY.md`](SECURITY.md). Alle Beschwerden werden zeitnah und fair geprüft und untersucht.
 
 Alle Gemeindevorsteher sind verpflichtet, die Privatsphäre und Sicherheit des Melders eines Vorfalls zu respektieren.
 

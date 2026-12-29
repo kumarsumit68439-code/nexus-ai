@@ -226,7 +226,7 @@ Súbory, ktoré označí, sú súčasťou deklarovaných závislostí s otvoren�
      [System.IO.File]::ReadAllBytes("$PWD\NexusAI.Setup.<version>.exe"))
    [Convert]::ToBase64String($b)
    ```
-   Výstup musí zodpovedať `latest.yml` → `sha512`. Ak sa tak nestane, odstráňte súbor a znova ho stiahnite iba zo [stránky vydaní GitHub](https://github.com/cheaper-inference/NexusAI/releases).
+   Výstup musí zodpovedať `latest.yml` → `sha512`. Ak sa tak nestane, odstráňte súbor a znova ho stiahnite iba zo [stránky vydaní GitHub](https://github.com/kumarsumit68439-code/nexus-ai/releases).
 2. **Obnoviť + vylúčiť** — obnoví vrátené položky z karantény a pridá vylúčenie pre `%LOCALAPPDATA%\Programs\NexusAI` (Nastavenia Kaspersky → → Hrozby a vylúčenia), potom preinštalujte.
 3. **Nahláste falošne pozitívny výsledok** — <https://opentip.kaspersky.com/>. Hlásenia FP odoslané používateľmi skutočne zrýchľujú zaradenie do zoznamu povolených.
 
@@ -410,7 +410,7 @@ nájdete v súbore [`docs/guides/KIRO_SETUP.md`](./KIRO_SETUP.md).
 2. **Trvalá oprava:** Explicitne nastavte väzbu na IPv4 použitím `-p 127.0.0.1:20128:20128` v príkaze `docker run`:
    ```bash
    docker run -d --name nexusai --restart unless-stopped --stop-timeout 40 \
-     -p 127.0.0.1:20128:20128 -v nexusai-data:/app/data cheaperinference/nexusai:latest
+     -p 127.0.0.1:20128:20128 -v nexusai-data:/app/data kumarsumit68439-code/nexusai:latest
    ```
    Tým sa vynúti väzba IPv4 a zároveň sa zabráni sprístupneniu proxy na všetkých rozhraniach hostiteľa.
 
@@ -814,7 +814,7 @@ Diagnostická matica pre nástroje kompresie CCR (`ccr`) a `session-dedup`. Úpl
 
 ## Stále zaseknutý?
 
-- **Problémy GitHub** : [github.com/cheaper-inference/NexusAI/issues](https://github.com/cheaper-inference/NexusAI/issues)
+- **Problémy GitHub** : [github.com/kumarsumit68439-code/nexus-ai/issues](https://github.com/kumarsumit68439-code/nexus-ai/issues)
 - **Architektúra** : Interné podrobnosti nájdete [`docs/architecture/ARCHITECTURE.md`](../architecture/ARCHITECTURE.md)
 - **API Referencia** : Pozrite si [`docs/reference/API_REFERENCE.md`](../reference/API_REFERENCE.md) pre všetky koncové body
 - **Informačný panel zdravia** : Skontrolujte** Dashboard → Health** pre stav systému v reálnom čase

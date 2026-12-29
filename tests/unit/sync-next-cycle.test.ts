@@ -192,43 +192,43 @@ test("syncBackBranchName uses the first 12 hex of the synced origin/main commit"
 
 test("parseSyncArgs: PR flow by default, direct push only with the explicit flag", async () => {
   const { parseSyncArgs } = await import("../../scripts/release/sync-next-cycle.mjs");
-  assert.deepEqual(parseSyncArgs(["node", "script", "3.8.56"]), {
-    next: "3.8.56",
+  assert.deepEqual(parseSyncArgs(["node", "script", "1.0.0"]), {
+    next: "1.0.0",
     skipGreenGate: false,
     directPush: false,
     help: false,
     unknown: [],
   });
-  const all = parseSyncArgs(["node", "script", "--skip-green-gate", "3.8.56", "--direct-push"]);
-  assert.equal(all.next, "3.8.56", "the version may come after a flag");
+  const all = parseSyncArgs(["node", "script", "--skip-green-gate", "1.0.0", "--direct-push"]);
+  assert.equal(all.next, "1.0.0", "the version may come after a flag");
   assert.equal(all.skipGreenGate, true);
   assert.equal(all.directPush, true);
   assert.equal(parseSyncArgs(["node", "script", "--help"]).help, true);
   assert.equal(parseSyncArgs(["node", "script", "-h"]).help, true);
-  assert.deepEqual(parseSyncArgs(["node", "script", "3.8.56", "--force"]).unknown, ["--force"]);
+  assert.deepEqual(parseSyncArgs(["node", "script", "1.0.0", "--force"]).unknown, ["--force"]);
   assert.equal(parseSyncArgs(["node", "script"]).next, null, "missing version → null");
-  assert.equal(parseSyncArgs(["node", "script", "v3.8.56"]).next, null, "malformed version → null");
+  assert.equal(parseSyncArgs(["node", "script", "v1.0.0"]).next, null, "malformed version → null");
 });
 
 test("syncPushArgs never targets the release branch unless --direct-push was given", async () => {
   const { syncPushArgs } = await import("../../scripts/release/sync-next-cycle.mjs");
   const side = "chore/derived-sync-back-main-0123456789ab";
-  const pr = syncPushArgs({ directPush: false, branch: "release/v3.8.56", sideBranch: side });
+  const pr = syncPushArgs({ directPush: false, branch: "release/v1.0.0", sideBranch: side });
   assert.deepEqual(pr, ["push", "origin", `HEAD:refs/heads/${side}`]);
-  assert.ok(!pr.join(" ").includes("release/v3.8.56"), "PR path never names the release branch");
+  assert.ok(!pr.join(" ").includes("release/v1.0.0"), "PR path never names the release branch");
   assert.ok(!pr.some((a) => a.startsWith("-")), "no --force / --no-verify on the PR path");
-  const direct = syncPushArgs({ directPush: true, branch: "release/v3.8.56", sideBranch: side });
-  assert.deepEqual(direct, ["push", "origin", "HEAD:refs/heads/release/v3.8.56"]);
+  const direct = syncPushArgs({ directPush: true, branch: "release/v1.0.0", sideBranch: side });
+  assert.deepEqual(direct, ["push", "origin", "HEAD:refs/heads/release/v1.0.0"]);
 });
 
 test("githubRepoFromRemoteUrl reads owner/name from https and ssh remotes", async () => {
   const { githubRepoFromRemoteUrl } = await import("../../scripts/release/sync-next-cycle.mjs");
-  const want = "cheaper-inference/NexusAI";
-  assert.equal(githubRepoFromRemoteUrl("https://github.com/cheaper-inference/NexusAI.git"), want);
-  assert.equal(githubRepoFromRemoteUrl("https://github.com/cheaper-inference/NexusAI"), want);
-  assert.equal(githubRepoFromRemoteUrl("git@github.com:cheaper-inference/NexusAI.git"), want);
+  const want = "kumarsumit68439-code/nexus-ai";
+  assert.equal(githubRepoFromRemoteUrl("https://github.com/kumarsumit68439-code/nexus-ai.git"), want);
+  assert.equal(githubRepoFromRemoteUrl("https://github.com/kumarsumit68439-code/nexus-ai"), want);
+  assert.equal(githubRepoFromRemoteUrl("git@github.com:kumarsumit68439-code/nexus-ai.git"), want);
   assert.equal(
-    githubRepoFromRemoteUrl("ssh://git@github.com/cheaper-inference/NexusAI.git"),
+    githubRepoFromRemoteUrl("ssh://git@github.com/kumarsumit68439-code/nexus-ai.git"),
     want
   );
   assert.equal(githubRepoFromRemoteUrl("https://gitlab.com/a/b.git"), null, "non-GitHub → null");
@@ -238,11 +238,11 @@ test("githubRepoFromRemoteUrl reads owner/name from https and ssh remotes", asyn
 test("ghPrCreateArgs builds an argument array with --body-file and never a merge", async () => {
   const { ghPrCreateArgs, syncBackPrTitle } =
     await import("../../scripts/release/sync-next-cycle.mjs");
-  const title = syncBackPrTitle("release/v3.8.56");
-  assert.equal(title, "chore(release): sync-back main → release/v3.8.56");
+  const title = syncBackPrTitle("release/v1.0.0");
+  assert.equal(title, "chore(release): sync-back main → release/v1.0.0");
   const args = ghPrCreateArgs({
-    repo: "cheaper-inference/NexusAI",
-    base: "release/v3.8.56",
+    repo: "kumarsumit68439-code/nexus-ai",
+    base: "release/v1.0.0",
     head: "chore/derived-sync-back-main-0123456789ab",
     title,
     bodyFile: "/x/body.md",
@@ -251,13 +251,13 @@ test("ghPrCreateArgs builds an argument array with --body-file and never a merge
     "pr",
     "create",
     "--repo",
-    "cheaper-inference/NexusAI",
+    "kumarsumit68439-code/nexus-ai",
     "--base",
-    "release/v3.8.56",
+    "release/v1.0.0",
     "--head",
     "chore/derived-sync-back-main-0123456789ab",
     "--title",
-    "chore(release): sync-back main → release/v3.8.56",
+    "chore(release): sync-back main → release/v1.0.0",
     "--body-file",
     "/x/body.md",
   ]);
@@ -267,16 +267,16 @@ test("ghPrCreateArgs builds an argument array with --body-file and never a merge
 test("ghOpenPrListArgs looks up an OPEN PR for exactly this head and base", async () => {
   const { ghOpenPrListArgs } = await import("../../scripts/release/sync-next-cycle.mjs");
   const args = ghOpenPrListArgs({
-    repo: "cheaper-inference/NexusAI",
-    base: "release/v3.8.56",
+    repo: "kumarsumit68439-code/nexus-ai",
+    base: "release/v1.0.0",
     head: "chore/derived-sync-back-main-0123456789ab",
   });
   assert.equal(args[0], "pr");
   assert.equal(args[1], "list");
   const flag = (name) => args[args.indexOf(name) + 1];
-  assert.equal(flag("--repo"), "cheaper-inference/NexusAI");
+  assert.equal(flag("--repo"), "kumarsumit68439-code/nexus-ai");
   assert.equal(flag("--head"), "chore/derived-sync-back-main-0123456789ab");
-  assert.equal(flag("--base"), "release/v3.8.56");
+  assert.equal(flag("--base"), "release/v1.0.0");
   assert.equal(flag("--state"), "open");
   assert.equal(flag("--json"), "url");
 });
@@ -284,7 +284,7 @@ test("ghOpenPrListArgs looks up an OPEN PR for exactly this head and base", asyn
 test("syncBackPrBody states merge-commit-only, green gates and the ancestry check, with no AI attribution", async () => {
   const { syncBackPrBody } = await import("../../scripts/release/sync-next-cycle.mjs");
   const body = syncBackPrBody({
-    branch: "release/v3.8.56",
+    branch: "release/v1.0.0",
     mainSha: MAIN_SHA,
     prevVersion: "3.8.55",
     greenGate: "passed",
@@ -294,28 +294,28 @@ test("syncBackPrBody states merge-commit-only, green gates and the ancestry chec
   assert.match(body, /551 files on v3\.8\.50 → v3\.8\.51/);
   assert.match(body, /required gates must be green on the head/i);
   assert.ok(
-    body.includes("git merge-base --is-ancestor origin/main origin/release/v3.8.56"),
+    body.includes("git merge-base --is-ancestor origin/main origin/release/v1.0.0"),
     "post-landing ancestry check names the release branch"
   );
   assert.ok(body.includes("0123456789ab"), "names the synced main commit");
-  assert.ok(body.includes("v3.8.55"), "names the shipped version");
+  assert.ok(body.includes("v1.0.0"), "names the shipped version");
   assert.doesNotMatch(body, /co-authored-by|generated with|claude|copilot|\bAI\b|🤖/i);
 });
 
 test("syncBackNextSteps prints the PR URL and the three landing statements", async () => {
   const { syncBackNextSteps } = await import("../../scripts/release/sync-next-cycle.mjs");
   const out = syncBackNextSteps({
-    branch: "release/v3.8.56",
-    prUrl: "https://github.com/cheaper-inference/NexusAI/pull/1",
+    branch: "release/v1.0.0",
+    prUrl: "https://github.com/kumarsumit68439-code/nexus-ai/pull/1",
   });
   assert.equal(
     out.split("\n")[0],
-    "[sync-next-cycle] sync-back PR: https://github.com/cheaper-inference/NexusAI/pull/1"
+    "[sync-next-cycle] sync-back PR: https://github.com/kumarsumit68439-code/nexus-ai/pull/1"
   );
   assert.match(out, /MERGE COMMIT/);
   assert.match(out, /never squash or rebase/i);
   assert.match(out, /required gates must be green/i);
-  assert.ok(out.includes("git merge-base --is-ancestor origin/main origin/release/v3.8.56"));
+  assert.ok(out.includes("git merge-base --is-ancestor origin/main origin/release/v1.0.0"));
 });
 
 test("SYNC_USAGE documents --direct-push as refused by this repository", async () => {
@@ -340,7 +340,7 @@ test("the script never merges the PR it opens (source guard)", () => {
 });
 
 // ── Side branch name accepted by the derived-paths gate ────────────────────────────
-// v3.8.55: the gate (scripts/check/check-pr-derived-paths.mjs) rejected the PR from
+// v1.0.0: the gate (scripts/check/check-pr-derived-paths.mjs) rejected the PR from
 // chore/sync-back-main-<sha12>: derived files and translation mirrors only enter through
 // the "writers" globs of config/quality/derived-paths/*.json. A sync-back merge carries
 // all three families, so its branch has to be a writer of every one of them.
@@ -378,11 +378,11 @@ test("the sync-back side branch is a writer of every derived-paths family; the o
   assert.deepEqual(
     [...new Set(old.violations.map((v) => v.family))].sort(),
     ["baselines", "generated", "translation"],
-    "the old name was rejected in each of them (the v3.8.55 failure)"
+    "the old name was rejected in each of them (the v1.0.0 failure)"
   );
 });
 
-test("legacySyncBackBranchName keeps the pre-v3.8.56 name, with the same SHA validation", async () => {
+test("legacySyncBackBranchName keeps the pre-v1.0.0 name, with the same SHA validation", async () => {
   const { legacySyncBackBranchName } = await import("../../scripts/release/sync-next-cycle.mjs");
   assert.equal(legacySyncBackBranchName(MAIN_SHA), "chore/sync-back-main-0123456789ab");
   assert.throws(() => legacySyncBackBranchName("abc123"), /12/);
@@ -435,14 +435,14 @@ test("legacySideBranchAdvice names both branches, never opens a PR from the old 
   const withPr = legacySideBranchAdvice({
     legacy: "chore/sync-back-main-0123456789ab",
     current: "chore/derived-sync-back-main-0123456789ab",
-    prUrl: "https://github.com/cheaper-inference/NexusAI/pull/7",
+    prUrl: "https://github.com/kumarsumit68439-code/nexus-ai/pull/7",
   });
   // The whole line, not a substring search for the URL: the advice prints the open PR on its own line.
   assert.ok(
     withPr
       .split("\n")
       .includes(
-        "Open PR from the old name (close it after the new one is open): https://github.com/cheaper-inference/NexusAI/pull/7"
+        "Open PR from the old name (close it after the new one is open): https://github.com/kumarsumit68439-code/nexus-ai/pull/7"
       )
   );
 });
@@ -543,7 +543,7 @@ test("decidePublishedSideBranch: a published branch without origin/main aborts a
 
 test("decidePublishedSideBranch: old name with an open PR → legacy, exit 0, advice carries the PR line", async () => {
   const { decidePublishedSideBranch } = await import("../../scripts/release/sync-next-cycle.mjs");
-  const prUrl = "https://github.com/cheaper-inference/NexusAI/pull/22320";
+  const prUrl = "https://github.com/kumarsumit68439-code/nexus-ai/pull/22320";
   const f = decideFixture({ onOrigin: [SIDE_OLD], pr: prUrl });
   const act = decidePublishedSideBranch(f.deps);
   assert.equal(act.kind, "legacy");
@@ -922,7 +922,7 @@ case "$1" in
     esac ;;
   fetch) exit 0 ;;
   show) echo '{"version":"3.8.55"}' ;;
-  remote) echo "https://github.com/cheaper-inference/NexusAI.git" ;;
+  remote) echo "https://github.com/kumarsumit68439-code/nexus-ai.git" ;;
   ls-remote)
     for n in $FAKE_ON_ORIGIN; do
       if [ "refs/heads/$n" = "$4" ]; then printf '%s\\t%s\\n' "$FAKE_REMOTE_SHA" "$4"; fi
@@ -947,7 +947,7 @@ function runMainWithFakes({ onOrigin, ancestorRc = 0, prUrl = "" }) {
   writeFileSync(path.join(bin, "git"), FAKE_GIT, { mode: 0o755 });
   writeFileSync(path.join(bin, "gh"), FAKE_GH, { mode: 0o755 });
   const log = path.join(base, "calls.log");
-  const res = spawnSync("node", [SCRIPT_PATH, "3.8.56"], {
+  const res = spawnSync("node", [SCRIPT_PATH, "1.0.0"], {
     cwd: base,
     encoding: "utf8",
     env: {
@@ -985,7 +985,7 @@ test("main(): a branch published under the old name with no PR stops with exit 1
 });
 
 test("main(): a branch published under the old name with an open PR stops with exit 0 and the PR in the advice", () => {
-  const prUrl = "https://github.com/cheaper-inference/NexusAI/pull/22320";
+  const prUrl = "https://github.com/kumarsumit68439-code/nexus-ai/pull/22320";
   const r = runMainWithFakes({ onOrigin: [SIDE_OLD], prUrl });
   assert.equal(r.status, 0);
   assert.ok(
@@ -1008,7 +1008,7 @@ test("main(): a published branch without origin/main aborts with exit 1 before a
 });
 
 test("main(): a side branch under the current name with an open PR prints it and stops, creating nothing", () => {
-  const prUrl = "https://github.com/cheaper-inference/NexusAI/pull/22320";
+  const prUrl = "https://github.com/kumarsumit68439-code/nexus-ai/pull/22320";
   const r = runMainWithFakes({ onOrigin: [SIDE_NEW], prUrl });
   assert.equal(r.status, 0);
   assert.ok(

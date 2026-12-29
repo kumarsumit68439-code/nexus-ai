@@ -124,7 +124,7 @@ NexusAI에는 범위가 서로 다른 **두 가지** 프로세스 로컬 레인 
 
 ## 4. 단일 프로세스 긴 `/v1/responses` (건강한 헤드룸)
 
-[#10437](https://github.com/cheaper-inference/NexusAI/pull/10437) `tryAcquireHealthyHeadroom` 추가하여 힙이 `NEXUSAI_CHAT_ADMISSION_HEAP_SHED_RATIO` 보다 낮을 때 구조적으로 무거운 두 번째 요청이 허용되도록 했습니다. `admitChatRequest` 에서 사용하는 BYTE 경로(본체 ≥ `NEXUSAI_CHAT_LARGE_BODY_BYTES`, 기본값 256 KiB, `POST /v1/responses` 포함)는 다음을 사용합니다.** 같은** 탈출하다.
+[#10437](https://github.com/kumarsumit68439-code/nexus-ai/pull/10437) `tryAcquireHealthyHeadroom` 추가하여 힙이 `NEXUSAI_CHAT_ADMISSION_HEAP_SHED_RATIO` 보다 낮을 때 구조적으로 무거운 두 번째 요청이 허용되도록 했습니다. `admitChatRequest` 에서 사용하는 BYTE 경로(본체 ≥ `NEXUSAI_CHAT_LARGE_BODY_BYTES`, 기본값 256 KiB, `POST /v1/responses` 포함)는 다음을 사용합니다.** 같은** 탈출하다.
 
 이는 지원되는** 단일 프로세스** 2개 이상의 동시 긴 SSE `/v1/responses` 에 대한 레시피: 힙 및 프로세스 전체의 인플라이트 바이트 예산(`NEXUSAI_CHAT_MAX_INFLIGHT_BYTES` / #10110)이 허용하는 한도까지만 기본 + 건강한 헤드룸을 늘립니다. 수십 개의 긴 SSE 클라이언트(40-50)는 엄격한 "최대 2" 제품 제한이 아니라 메모리 예산 문제입니다. 압력이 가해진 힙은 여전히 재시도 가능한 `503` 로 인해 발생하므로 #7849 반환되지 않습니다.
 

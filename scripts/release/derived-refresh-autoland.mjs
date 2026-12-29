@@ -21,7 +21,7 @@ export {
   isReadmeDigitEdit,
 } from "./derived-refresh-digit-docs.mjs";
 
-const REPOSITORY = "cheaper-inference/NexusAI";
+const REPOSITORY = "kumarsumit68439-code/nexus-ai";
 const HEAD_BRANCH = "chore/derived-refresh";
 export const BOT_EMAIL = "41898282+github-actions[bot]@users.noreply.github.com";
 const RELEASE_BRANCH = /^release\/v\d+\.\d+\.\d+$/;

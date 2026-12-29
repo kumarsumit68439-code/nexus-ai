@@ -147,7 +147,7 @@ test("gates affect counting only: grantsFreeAccess and isFreeModel ignore them",
 
 /**
  * Frozen copy of the body of `computeFreeModelTotals` from
- * `git show origin/release/v3.8.55:open-sse/config/freeModelCatalog.ts` (lines 238-325, tip
+ * `git show origin/release/v1.0.0:open-sse/config/freeModelCatalog.ts` (lines 238-325, tip
  * 5ffa68e8354): the only gate it knows is `eligibilityGate`, and the boosts table is a parameter
  * here instead of the module constant. It proves "no data changes" by relation, so it never pins a
  * live catalog total and stays valid after the catalog is re-audited.
@@ -227,7 +227,7 @@ function referenceTotalsV3855(
   };
 }
 
-test("gate-less rows aggregate exactly as the v3.8.55 algorithm did", () => {
+test("gate-less rows aggregate exactly as the v1.0.0 algorithm did", () => {
   const plain = FREE_MODEL_BUDGETS.map(({ gates: _gates, ...m }) => m as Row);
   const depositOnly = Object.fromEntries(
     Object.entries(FREE_TIER_BOOSTS).filter(([, b]) => (b.gate ?? "deposit") === "deposit")

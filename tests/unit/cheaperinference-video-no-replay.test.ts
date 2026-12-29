@@ -3,7 +3,7 @@ import assert from "node:assert/strict";
 import http from "node:http";
 import type net from "node:net";
 import "../../open-sse/utils/proxyFetch.ts";
-import { handleCheaperInferenceVideoGeneration } from "../../open-sse/handlers/videoGeneration/cheaperinferenceVideo.ts";
+import { handleCheaperInferenceVideoGeneration } from "../../open-sse/handlers/videoGeneration/kumarsumit68439-codeVideo.ts";
 import { clearDispatcherCache } from "../../open-sse/utils/proxyDispatcher.ts";
 import { resetDbInstance } from "../../src/lib/db/core.ts";
 
@@ -69,7 +69,7 @@ test("a Cheaper Inference video POST is not replayed after the connection drops"
   const endpoint = `http://[::ffff:127.0.0.1]:${port}/v1/videos/generations`;
   const result = await handleCheaperInferenceVideoGeneration({
     model: "seedance-2.5",
-    provider: "cheaperinference",
+    provider: "kumarsumit68439-code",
     providerConfig: { baseUrl: endpoint, authHeader: "bearer" },
     body: { prompt: "a paper boat crossing a puddle", duration: 5 },
     credentials: { apiKey: "synthetic-ci-key" },

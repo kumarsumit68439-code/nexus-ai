@@ -219,7 +219,7 @@ Avast and AVG run a heuristic that flags plain-text/Markdown files containing ma
      [System.IO.File]::ReadAllBytes("$PWD\NexusAI.Setup.<version>.exe"))
    [Convert]::ToBase64String($b)
    ```
-   ප්‍රතිදානය `latest.yml` → `sha512` ට අනුරූප විය යුතුය. එය එසේ නොවේ නම්, ගොනුව මකා දමා [GitHub නිකුතු පිටුවෙන්](https://github.com/cheaper-inference/NexusAI/releases) පමණක් නැවත බාගන්න.
+   ප්‍රතිදානය `latest.yml` → `sha512` ට අනුරූප විය යුතුය. එය එසේ නොවේ නම්, ගොනුව මකා දමා [GitHub නිකුතු පිටුවෙන්](https://github.com/kumarsumit68439-code/nexus-ai/releases) පමණක් නැවත බාගන්න.
 2. **+ හැර ප්‍රතිසාධනය කරන්න** — නිරෝධායනයෙන් පෙරළන ලද අයිතම ප්‍රතිසාධනය කර `%LOCALAPPDATA%\Programs\NexusAI` සඳහා බැහැර කිරීමක් එක් කරන්න (Kaspersky → සැකසීම් → තර්ජන සහ බැහැර කිරීම්), ඉන්පසු නැවත ස්ථාපනය කරන්න.
 3. **වැරදි ධනාත්මක බව වාර්තා කරන්න** — <https://opentip.kaspersky.com/> පරිශීලක-ඉදිරිපත් කළ FP වාර්තා සත්‍ය වශයෙන්ම අවසර ලැයිස්තුගත කිරීම වේගවත් කරයි.
 
@@ -403,7 +403,7 @@ v3.8.0 ට _පෙර_ ආයාත කළ සම්බන්ධතාවල එ
 2. **ස්ථිර විසඳුම:** ඔබගේ `docker run` විධානයේ `-p 127.0.0.1:20128:20128` භාවිතයෙන් IPv4 වෙත පැහැදිලිව bind කරන්න:
    ```bash
    docker run -d --name nexusai --restart unless-stopped --stop-timeout 40 \
-     -p 127.0.0.1:20128:20128 -v nexusai-data:/app/data cheaperinference/nexusai:latest
+     -p 127.0.0.1:20128:20128 -v nexusai-data:/app/data kumarsumit68439-code/nexusai:latest
    ```
    මෙය IPv4 bind කිරීම බලගන්වන අතර සියලුම host interfaces මත proxy එක නිරාවරණය වීමද වළක්වයි.
 
@@ -807,7 +807,7 @@ nexusai serve --ready-timeout 180000
 
 ## තවමත් හිරවෙලාද?
 
-- **GitHub ගැටළු** : [github.com/cheaper-inference/NexusAI/issues](https://github.com/cheaper-inference/NexusAI/issues)
+- **GitHub ගැටළු** : [github.com/kumarsumit68439-code/nexus-ai/issues](https://github.com/kumarsumit68439-code/nexus-ai/issues)
 - **ගෘහ නිර්මාණ ශිල්පය** : අභ්යන්තර විස්තර සඳහා [`docs/architecture/ARCHITECTURE.md`](../architecture/ARCHITECTURE.md) බලන්න
 - **API යොමුව** : සියලුම අන්ත ලක්ෂ්‍ය සඳහා [`docs/reference/API_REFERENCE.md`](../reference/API_REFERENCE.md) බලන්න
 - **සෞඛ්‍ය උපකරණ පුවරුව** : පරීක්ෂා කරන්න** උපකරණ පුවරුව → Health** තත්‍ය කාලීන පද්ධති තත්ත්වය සඳහා

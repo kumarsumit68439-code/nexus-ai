@@ -63,7 +63,7 @@ Arbeidsprosessen rapporterer jobben som avbrutt, og lytterprosessen kobler seg t
 Runnerens standardinnstilling `KillMode=process` lar `Runner.Worker → npm → next-build`
 fortsette å kjøre når en enhet stoppes eller startes på nytt — en foreldreløs build fortsetter å bruke RAM og
 CPU uten noen tilknyttet jobb. Hver NexusAI-enhet har en overstyringsfil
-(`/etc/systemd/system/actions.runner.diegosouzapw-NexusAI.<name>.service.d/10-killmode.conf`)
+(`/etc/systemd/system/actions.runner.kumarsumit68439-code-NexusAI.<name>.service.d/10-killmode.conf`)
 med `KillMode=mixed`: SIGTERM sendes først til lytterprosessen, deretter SIGKILL til hele cgroup-en ved
 `TimeoutStop`. Dette trer i kraft neste gang enheten startes på nytt — start **én runner om
 gangen, kun når den er inaktiv**, med inaktivitetskontrollen og omstarten i samme kommando.

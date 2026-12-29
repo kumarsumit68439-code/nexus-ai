@@ -276,7 +276,7 @@ Stane sa to raz pri prvom spustení po inovácii. Na opätovné spustenie použi
 
 ## 1 proxy bezplatný server proxy
 
-> 🆕** Prispel [@oyi77](https://github.com/oyi77)** — PR [#1847](https://github.com/cheaper-inference/NexusAI/pull/1847) (vydanie [#1788](https://github.com/cheaper-inference/NexusAI/issues/1788) )
+> 🆕** Prispel [@oyi77](https://github.com/oyi77)** — PR [#1847](https://github.com/kumarsumit68439-code/nexus-ai/pull/1847) (vydanie [#1788](https://github.com/kumarsumit68439-code/nexus-ai/issues/1788) )
 
 NexusAI sa integruje s** [1 proxy](https://1proxy-api.aitradepulse.com)** komunitná platforma na poskytovanie prístupu** stovky bezplatných overených serverov proxy** z celého sveta. Toto je ideálne pre používateľov, ktorí nemajú vlastnú proxy infraštruktúru.
 

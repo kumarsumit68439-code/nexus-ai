@@ -10,7 +10,7 @@
 
 ```bash
 mkdir nexusai && cd nexusai
-BASE=https://raw.githubusercontent.com/cheaper-inference/NexusAI/v3.8.56
+BASE=https://raw.githubusercontent.com/kumarsumit68439-code/nexus-ai/v1.0.0
 curl -fsSLO "$BASE/docker-compose.selfhost.yml"
 curl -fsSLO "$BASE/.env.selfhost.example"
 cp .env.selfhost.example .env      # then edit the 2 lines marked "EDIT ME"
@@ -51,7 +51,7 @@ Ikki o'z-o'zidan xost faylini bo'sh katalogga yuklab oling, nashr yorlig'iga mah
 
 ```bash
 mkdir nexusai && cd nexusai
-BASE=https://raw.githubusercontent.com/cheaper-inference/NexusAI/v3.8.56
+BASE=https://raw.githubusercontent.com/kumarsumit68439-code/nexus-ai/v1.0.0
 curl -fsSLO "$BASE/docker-compose.selfhost.yml"
 curl -fsSLO "$BASE/.env.selfhost.example"
 cp .env.selfhost.example .env
@@ -84,7 +84,7 @@ Boshqa o'zgaruvchilar (`DASHBOARD_PORT`, `API_PORT`, `LIVE_WS_PORT`, `NEXUSAI_ME
 docker compose -f docker-compose.selfhost.yml up -d
 ```
 
-`cheaperinference/nexusai:latest` (ko‘p arch AMD64 + ARM64, ~ 530 MB siqilgan) va `redis:8.8.5-alpine` tortib, ikkalasini ham ishga tushiradi va ilova yuklanishidan oldin Redis sog‘lom bo‘lishini kutadi.
+`kumarsumit68439-code/nexusai:latest` (ko‘p arch AMD64 + ARM64, ~ 530 MB siqilgan) va `redis:8.8.5-alpine` tortib, ikkalasini ham ishga tushiradi va ilova yuklanishidan oldin Redis sog‘lom bo‘lishini kutadi.
 
 ### 3-bosqich — Tasdiqlash (30 s)
 
@@ -134,7 +134,7 @@ Provayderni tanlash uchun [Bepul darajalar qoʻllanmasiga](./FREE-TIERS-GUIDE.md
 
 ## Idishning hajmini aniqlash
 
-Tasvir `NEXUSAI_MEMORY_MB=1024` ni mahkamlaydi. Bu asboblar paneli va engil suhbat uchun etarli.** Kodlash agentlari** (`POST /v1/responses` dan Claude Code, Codex, Grok, …) siqish vaqtida bir nechta katta kontekstli grafiklarni saqlab qoladi va V8 ni ~ 12 GiB eski boʻshliqda bir-biriga oʻxshash ikkita uzun kontekst ( [#7849](https://github.com/cheaper-inference/NexusAI/issues/7849) ) ostida bekor qilishi mumkin.
+Tasvir `NEXUSAI_MEMORY_MB=1024` ni mahkamlaydi. Bu asboblar paneli va engil suhbat uchun etarli.** Kodlash agentlari** (`POST /v1/responses` dan Claude Code, Codex, Grok, …) siqish vaqtida bir nechta katta kontekstli grafiklarni saqlab qoladi va V8 ni ~ 12 GiB eski boʻshliqda bir-biriga oʻxshash ikkita uzun kontekst ( [#7849](https://github.com/kumarsumit68439-code/nexus-ai/issues/7849) ) ostida bekor qilishi mumkin.
 
 `.env.selfhost.example` sukut bo'yicha `NEXUSAI_MEMORY_MB=2048` — kodlash agentlari bilan ishlaydigan bitta foydalanuvchi uchun xavfsiz qavatdir. Agar siz ko'plab modellarni parallel ravishda ishlab chiqarsangiz (fusion combos) yoki `FATAL ERROR: Reached heap limit` bossangiz, uni ko'taring:
 
@@ -160,7 +160,7 @@ Bu Next.js mustaqil serverini bevosita xostingizda, xuddi shu portlarda boshqara
 Manbadan (ishlab chiqish faqat — emas, balki joylashtirish yo'li):
 
 ```bash
-git clone https://github.com/cheaper-inference/NexusAI.git
+git clone https://github.com/kumarsumit68439-code/nexus-ai.git
 cd NexusAI
 npm install
 npm run build && npm start

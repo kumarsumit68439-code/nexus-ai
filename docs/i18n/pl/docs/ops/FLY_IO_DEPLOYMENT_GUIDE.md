@@ -96,7 +96,7 @@ flyctl version
 ### 4.1 Sklonuj kod i wejdź do katalogu
 
 ```powershell
-git clone https://github.com/cheaper-inference/NexusAI.git
+git clone https://github.com/kumarsumit68439-code/nexus-ai.git
 cd NexusAI
 ```
 
@@ -300,7 +300,7 @@ Fly automatycznie przeprowadzi ciągłą aktualizację maszyn.
 
 ### 9.1 Śledzenie aktualizacji repozytorium nadrzędnego przy jednoczesnym zachowaniu `fly.toml` Twojego Forka
 
-Jeśli bieżące repozytorium jest forkiem i chcesz zsynchronizować aktualizacje z nadrzędnego `https://github.com/cheaper-inference/NexusAI`, postępuj zgodnie z poniższą procedurą.
+Jeśli bieżące repozytorium jest forkiem i chcesz zsynchronizować aktualizacje z nadrzędnego `https://github.com/kumarsumit68439-code/nexus-ai`, postępuj zgodnie z poniższą procedurą.
 
 Najpierw sprawdź swoje piloty:
 
@@ -316,7 +316,7 @@ Powinieneś zobaczyć co najmniej:
 Jeśli `upstream` nie jest skonfigurowana, dodaj ją:
 
 ```powershell
-git remote add upstream https://github.com/cheaper-inference/NexusAI.git
+git remote add upstream https://github.com/kumarsumit68439-code/nexus-ai.git
 ```
 
 Przed synchronizacją z upstream pobierz najnowsze zatwierdzenia i tagi:

@@ -33,7 +33,7 @@ docker buildx imagetools inspect ghcr.io/cheaper-inference/nexusai:<version> --f
 docker buildx imagetools inspect ghcr.io/cheaper-inference/nexusai:<version> --format '{{ json .Provenance }}'
 ```
 
-Ugyanezek a parancsok működnek a `-web`, `-bun` és `-web-bun` címkeutótagokkal és a Docker Hub `diegosouzapw/nexusai` képével.
+Ugyanezek a parancsok működnek a `-web`, `-bun` és `-web-bun` címkeutótagokkal és a Docker Hub `kumarsumit68439-code/nexusai` képével.
 
 ## ⚠️ CVE eltérés (blokkoló osv/Trivy kapuk)
 

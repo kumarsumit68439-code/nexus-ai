@@ -14,7 +14,7 @@ const RETIRED_PROVIDER = "logfare";
 const CONTROL_PROVIDER = "helixmind";
 const CONTROL_PROVIDER_IDS = [CONTROL_PROVIDER, "logfare-other"] as const;
 const MIGRATION_FILE = "20261217172717_retire_logfare_provider.sql";
-const RETIRED_LAST_ERROR = "Provider integration retired from NexusAI v3.8.56";
+const RETIRED_LAST_ERROR = "Provider integration retired from NexusAI v1.0.0";
 const RETIRED_SOURCE = "migration:retire-logfare";
 
 type ConnectionState = {

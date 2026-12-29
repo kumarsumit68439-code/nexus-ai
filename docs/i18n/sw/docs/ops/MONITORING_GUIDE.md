@@ -215,7 +215,7 @@ livenessProbe:
 
 **Usifanye** point kubelet** uhai** kwa `/api/monitoring/health`. Njia hiyo inafanya kazi DB/monitoring halisi na itakuwa chanya chini ya mzigo.
 
-Kuhusiana: [#10052](https://github.com/cheaper-inference/NexusAI/issues/10052) (huchunguza wakati kitanzi cha tukio kina shughuli nyingi), [#9685](https://github.com/cheaper-inference/NexusAI/issues/9685) / [#10055](https://github.com/cheaper-inference/NexusAI/pull/10055) (nguruwe wa bei ya katalogi), [#10117](https://github.com/cheaper-inference/NexusAI/issues/10117) (nguruwe wa kuhesabu tokeni ya mgandamizo).
+Kuhusiana: [#10052](https://github.com/kumarsumit68439-code/nexus-ai/issues/10052) (huchunguza wakati kitanzi cha tukio kina shughuli nyingi), [#9685](https://github.com/kumarsumit68439-code/nexus-ai/issues/9685) / [#10055](https://github.com/kumarsumit68439-code/nexus-ai/pull/10055) (nguruwe wa bei ya katalogi), [#10117](https://github.com/kumarsumit68439-code/nexus-ai/issues/10117) (nguruwe wa kuhesabu tokeni ya mgandamizo).
 
 ### systemd watchdog (kitanzi cha tukio kilichogandishwa)
 

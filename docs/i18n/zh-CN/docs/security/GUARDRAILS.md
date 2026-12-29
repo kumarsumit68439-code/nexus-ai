@@ -437,13 +437,13 @@ interface GuardrailContext {
 4. 标题`x-nexusai-disabled-guardrails`
 5. 旧标头`x-disabled-guardrails`
 
-所有五个通道都被合并，包括两个标头：发送`x-nexusai-disabled-guardrails`和`x-disabled-guardrails`会跳过它们列表的并集，并且空的现代标头不再隐藏旧标头（ [#16412](https://github.com/cheaper-inference/NexusAI/issues/16412) ，在[#16805](https://github.com/cheaper-inference/NexusAI/pull/16805)中修复）。
+所有五个通道都被合并，包括两个标头：发送`x-nexusai-disabled-guardrails`和`x-disabled-guardrails`会跳过它们列表的并集，并且空的现代标头不再隐藏旧标头（ [#16412](https://github.com/kumarsumit68439-code/nexus-ai/issues/16412) ，在[#16805](https://github.com/kumarsumit68439-code/nexus-ai/pull/16805)中修复）。
 
 值可以是字符串数组或逗号分隔的字符串；名称被修剪并标准化为小写短横线 (`pii_masker` → `pii-masker`)，并且删除空条目。结果通过`context.disabledGuardrails`传递到注册表，注册表会跳过匹配的护栏（ `results`中的`skipped: true` ）。
 
 在`block`模式中，操作员的选择获胜： `prompt-injection`从通道 2 下降到通道 5，即请求可以填充的通道。由于今天没有任何东西存储通道 1，因此每个API密钥也不例外：需要一个的服务器使用`warn`或`log`模式。在这些模式下，对于所有其他护栏，通道的工作方式如上所述。
 
-禁用列表仅影响**注册表**。提示注入`block`模式是一个强制边界：注入防护中间件（`src/middleware/promptInjectionGuard.ts`）在没有任何调用者控制的禁用列表的情况下调用`evaluatePromptInjection()` （它用来进行的死`resolveDisabledGuardrails({ body })`调用已在[#16934](https://github.com/cheaper-inference/NexusAI/pull/16934)中删除），因此禁用`prompt-injection`的请求在`block`模式下仍然会被拒绝。这是设计使然。禁用通道由调用者控制（请求正文、元数据、标头），调用者不得关闭操作员集 ( [#16413](https://github.com/cheaper-inference/NexusAI/issues/16413) ) 的安全控制。 [#16412](https://github.com/cheaper-inference/NexusAI/issues/16412)的标头联合仅更改跳过的注册表护栏；它不会让客户端绕过中间件。 v4 RFC [#16417](https://github.com/cheaper-inference/NexusAI/issues/16417)中跟踪强制性的每键和每组护栏策略。请参阅[覆盖范围和限制](#coverage-and-limits)。
+禁用列表仅影响**注册表**。提示注入`block`模式是一个强制边界：注入防护中间件（`src/middleware/promptInjectionGuard.ts`）在没有任何调用者控制的禁用列表的情况下调用`evaluatePromptInjection()` （它用来进行的死`resolveDisabledGuardrails({ body })`调用已在[#16934](https://github.com/kumarsumit68439-code/nexus-ai/pull/16934)中删除），因此禁用`prompt-injection`的请求在`block`模式下仍然会被拒绝。这是设计使然。禁用通道由调用者控制（请求正文、元数据、标头），调用者不得关闭操作员集 ( [#16413](https://github.com/kumarsumit68439-code/nexus-ai/issues/16413) ) 的安全控制。 [#16412](https://github.com/kumarsumit68439-code/nexus-ai/issues/16412)的标头联合仅更改跳过的注册表护栏；它不会让客户端绕过中间件。 v4 RFC [#16417](https://github.com/kumarsumit68439-code/nexus-ai/issues/16417)中跟踪强制性的每键和每组护栏策略。请参阅[覆盖范围和限制](#coverage-and-limits)。
 
 ## 执行指令
 
@@ -478,13 +478,13 @@ interface GuardrailContext {
 
 - **媒体、嵌入和数据路由**（`/v1/images/*`、 `/v1/embeddings`、 `/v1/audio/*`、 `/v1/videos/generations`、 `/v1/music/generations`、 `/v1/rerank`、 `/v1/search`、 `/v1/moderations`）永远不会到达注册表。那里没有PII屏蔽、凭证屏蔽或模态桥。他们唯一的检查是遗留的注入防护中间件。
 - **流式响应**没有调用后护栏：没有`pii-masker`或`credential-masker`调用后，也没有调用后阻止。仅适用流式PII变换（当`PII_RESPONSE_SANITIZATION`打开时）。流式响应中回显的凭证不会被编辑。
-- **禁用通道与中间件（根据设计）：**中间件通过自己对`evaluatePromptInjection()`的调用来评估提示注入，而不传递任何调用者控制的禁用列表。 `block`模式是调用者控制的禁用无法绕过的强制边界，包括在聊天家庭路由 ( [#16413](https://github.com/cheaper-inference/NexusAI/issues/16413) ) 上。禁用`prompt-injection`仅跳过注册表防护。
+- **禁用通道与中间件（根据设计）：**中间件通过自己对`evaluatePromptInjection()`的调用来评估提示注入，而不传递任何调用者控制的禁用列表。 `block`模式是调用者控制的禁用无法绕过的强制边界，包括在聊天家庭路由 ( [#16413](https://github.com/kumarsumit68439-code/nexus-ai/issues/16413) ) 上。禁用`prompt-injection`仅跳过注册表防护。
 
 ### 通话后会看到什么回复
 
 在非流路径上的顺序是：内存提取→内置工具执行→调用后护栏→调用后块退出→语义缓存存储。
 
-- **记忆提取**和**工具执行**在调用后护栏可以重写或阻止它之前查看响应。自从[#16401](https://github.com/cheaper-inference/NexusAI/pull/16401)以来，当`PII_RESPONSE_SANITIZATION`打开时（流式和非流式），内存提取通过`sanitizePII`运行提取的文本，但是调用后稍后块的响应仍然提供给内存和工具。
+- **记忆提取**和**工具执行**在调用后护栏可以重写或阻止它之前查看响应。自从[#16401](https://github.com/kumarsumit68439-code/nexus-ai/pull/16401)以来，当`PII_RESPONSE_SANITIZATION`打开时（流式和非流式），内存提取通过`sanitizePII`运行提取的文本，但是调用后稍后块的响应仍然提供给内存和工具。
 - **语义缓存**存储调用后的响应，因此它存储重写的响应，并且永远不会缓存阻塞的响应。缓存条目按API键进行键控。
 
 ## 配置
@@ -576,7 +576,7 @@ guardrailRegistry.register(new BudgetGuardrail());
 
 文本提取（`extractMessageContents`）涵盖`messages`/`input`/`prompt`/`query` + `documents`/`instructions`/`system`。工具结果以三种请求格式读取：聊天`role: "tool"`消息、 Claude `tool_result`块和响应项（ `*_output`项的`output`字段、 `mcp_call`、 `file_search_call`、 `code_interpreter_call`；请参阅`src/shared/utils/responsesToolOutput.ts`）。
 
-**红队（每晚， `nightly-llm-security.yml`）：** Promptfoo 验证每个路由是否会阻止`INJECTION_GUARD_MODE=block`中的 OWASP-LLM 语料库； garak 运行探测器（无秘密地跳过）。包含`moderations`是为了保持一致性。块模式是强制边界： `evaluatePromptInjection()`忽略中间件传递的每个请求禁用列表，因此`disabledGuardrails`会这样做**不是**从中排除一条路由（ [#16413](https://github.com/cheaper-inference/NexusAI/issues/16413) ）。
+**红队（每晚， `nightly-llm-security.yml`）：** Promptfoo 验证每个路由是否会阻止`INJECTION_GUARD_MODE=block`中的 OWASP-LLM 语料库； garak 运行探测器（无秘密地跳过）。包含`moderations`是为了保持一致性。块模式是强制边界： `evaluatePromptInjection()`忽略中间件传递的每个请求禁用列表，因此`disabledGuardrails`会这样做**不是**从中排除一条路由（ [#16413](https://github.com/kumarsumit68439-code/nexus-ai/issues/16413) ）。
 
 每晚工作流程（`.github/workflows/nightly-llm-security.yml`、 cron +手动调度）有两个工作：
 

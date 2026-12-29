@@ -215,7 +215,7 @@ livenessProbe:
 
 **etməyin** nöqtə kubelet** canlılıq** `/api/monitoring/health`. Bu yol real DB/monitoring işləyir və yük altında yanlış müsbət olacaq.
 
-Əlaqədar: [#10052](https://github.com/cheaper-inference/NexusAI/issues/10052) (hadisə dövrəsi məşğul olarkən zondlar), [#9685](https://github.com/cheaper-inference/NexusAI/issues/9685) / [#10055](https://github.com/cheaper-inference/NexusAI/pull/10055) (kataloq qiymətləri), [#10117](https://github.com/cheaper-inference/NexusAI/issues/10117) (sıxılma işarəsi sayının hesablanması).
+Əlaqədar: [#10052](https://github.com/kumarsumit68439-code/nexus-ai/issues/10052) (hadisə dövrəsi məşğul olarkən zondlar), [#9685](https://github.com/kumarsumit68439-code/nexus-ai/issues/9685) / [#10055](https://github.com/kumarsumit68439-code/nexus-ai/pull/10055) (kataloq qiymətləri), [#10117](https://github.com/kumarsumit68439-code/nexus-ai/issues/10117) (sıxılma işarəsi sayının hesablanması).
 
 ### systemd watchdog (dondurulmuş hadisə dövrəsi)
 

@@ -133,7 +133,7 @@ Akış dışı bir istekte, model enjekte edilen bir beceriyi çağırdıktan so
 - **Bayrak kapalı (varsayılan).** NexusAI [Araç Çağrısını Durdurma](#tool-call-interception) bölümünde açıklandığı gibi beceriyi çalıştırır ve sonucu yanıta ekler, ancak modeli tekrar çağırmaz, dolayısıyla model sonucu asla görmez. Sohbet Tamamlamalarında yanıt hala modelin araç çağrısıyla (`finish_reason: "tool_calls"`) bitiyor ve çıktıyı `tool_results` cinsinden taşıyor. Devam etmek için müşterinin sonucu geri göndermesi gerekir.
 - **Bayrak açık.** Sohbet Tamamlamaları (`/v1/chat/completions`) ve Anthropic Mesajları (`/v1/messages`) için NexusAI, beceri sonuçlarını modele geri gönderir ve modelin bir sonraki cevabını (`src/lib/skills/serverOwnedToolLoop.ts`) döndürür. 120 saniyelik bir bütçe (`LOOP_BUDGET_MS`) dahilinde en fazla 3 takip araması (`MAX_FOLLOW_UPS`) yapar. Döngü erken durur ve model aynı zamanda müşterinin bildirdiği bir aracı çağırdığında, araç çıktısı boyut sınırına ulaştığında veya takip sayısı veya zaman bütçesi bittiğinde yanıt o ana kadar toplanan beceri sonuçlarını taşır.
 
-Döngü yalnızca bu iki APIs için çalışır. Bayrak ne derse desin (`open-sse/handlers/chatCore/serverOwnedToolLoopGate.ts`), hiçbir zaman akış istekleri için veya Yanıtlar API (`/v1/responses`) için çalışmaz. Akış isteklerinde çalıştırılması [#22478](https://github.com/cheaper-inference/NexusAI/issues/22478) izlenir.
+Döngü yalnızca bu iki APIs için çalışır. Bayrak ne derse desin (`open-sse/handlers/chatCore/serverOwnedToolLoopGate.ts`), hiçbir zaman akış istekleri için veya Yanıtlar API (`/v1/responses`) için çalışmaz. Akış isteklerinde çalıştırılması [#22478](https://github.com/kumarsumit68439-code/nexus-ai/issues/22478) izlenir.
 
 ---
 

@@ -19,11 +19,11 @@ const { APP_CONFIG } = await import("../../src/shared/constants/appConfig.ts");
 
 const newerVersion = `${Number(APP_CONFIG.version.split(".")[0]) + 1}.0.0`;
 const existsSync = fs.existsSync;
-const hubManifest = `https://registry-1.docker.io/v2/cheaperinference/nexusai/manifests/${newerVersion}`;
+const hubManifest = `https://registry-1.docker.io/v2/kumarsumit68439-code/nexusai/manifests/${newerVersion}`;
 const ghcrManifest = `https://ghcr.io/v2/cheaper-inference/nexusai/manifests/${newerVersion}`;
 const tokenEndpoints = new Map([
   [
-    "https://auth.docker.io/token?service=registry.docker.io&scope=repository%3Acheaperinference%2Fnexusai%3Apull",
+    "https://auth.docker.io/token?service=registry.docker.io&scope=repository%3Akumarsumit68439-code%2Fnexusai%3Apull",
     "hub-token",
   ],
   [

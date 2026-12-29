@@ -140,7 +140,7 @@ Auto-scoring selects best provider/model per request
 
 ## أسماء التحرير والسرد التي تتطابق مع معرف النموذج الحقيقي
 
-التحرير والسرد الذي يكون `name` مطابقًا لمعرف النموذج المجرد (على سبيل المثال، التحرير والسرد المسمى `gpt-5.5`) هو** نمط متعمد ومدعوم** ، ليس خطأً: إنها آلية التراجع لموفر معرف النموذج الموثقة في [#6940](https://github.com/cheaper-inference/NexusAI/issues/6940). نظرًا لأنه يتم التحقق من دقة التحرير والسرد قبل تحليل معرف النموذج العاري (`getComboForModel()` في `src/sse/services/model.ts`) ، يتم توجيه طلب المعرف المجرد `gpt-5.5` عبر أهداف التحرير والسرد (على سبيل المثال `acme-responses/gpt-5.5`، `backup-responses/gpt-5.5`) بدلاً من مباشرة إلى موفر واحد — وهذا يعيد استخدام أسبقية التحرير والسرد قبل إعادة الكتابة المصممة لـ [#3227/#3233](https://github.com/cheaper-inference/NexusAI/issues/3227) ويتم اختبار الانحدار بواسطة `tests/unit/responses-combo-resolution-3227.test.ts` و `tests/unit/combo-name-codex-responses-rewrite.test.ts`.
+التحرير والسرد الذي يكون `name` مطابقًا لمعرف النموذج المجرد (على سبيل المثال، التحرير والسرد المسمى `gpt-5.5`) هو** نمط متعمد ومدعوم** ، ليس خطأً: إنها آلية التراجع لموفر معرف النموذج الموثقة في [#6940](https://github.com/kumarsumit68439-code/nexus-ai/issues/6940). نظرًا لأنه يتم التحقق من دقة التحرير والسرد قبل تحليل معرف النموذج العاري (`getComboForModel()` في `src/sse/services/model.ts`) ، يتم توجيه طلب المعرف المجرد `gpt-5.5` عبر أهداف التحرير والسرد (على سبيل المثال `acme-responses/gpt-5.5`، `backup-responses/gpt-5.5`) بدلاً من مباشرة إلى موفر واحد — وهذا يعيد استخدام أسبقية التحرير والسرد قبل إعادة الكتابة المصممة لـ [#3227/#3233](https://github.com/kumarsumit68439-code/nexus-ai/issues/3227) ويتم اختبار الانحدار بواسطة `tests/unit/responses-combo-resolution-3227.test.ts` و `tests/unit/combo-name-codex-responses-rewrite.test.ts`.
 
 يعد إنشاء مجموعة تحرير وسرد أو إعادة تسميتها لاسم يظلل معرف النموذج الحقيقي** رفض أبدا** — القيام بذلك من شأنه أن يكسر سير العمل الموثق هذا. بدلاً من ذلك (#8530)، يقوم `POST /api/combos` و `PUT /api/combos/[id]` بإرفاق حقل `warning` غير محظور بالاستجابة عندما يصطدم الاسم (الجديد) بمعرف نموذج حقيقي:
 
@@ -170,7 +170,7 @@ curl -X POST http://localhost:20128/v1/chat/completions \
 - **`auto` لا يستخدم المجموعات الخاصة بك.** يقوم `auto`/`auto/*` بإنشاء مجموعة مرشحة ذات تكوين صفري خاص به ويستشير فقط المجموعات المستمرة إذا تم تسمية المجموعة حرفيًا `auto` (غير مستحسن). للتوجيه عبر التحرير والسرد، أرسل اسمه الدقيق — وليس `auto`.
 - **`openrouter/auto` هو منتج OpenRouter حقيقي مدفوع الأجر** ("أفضل ما هو متاح تلقائيًا")، وليس الاسم المستعار NexusAI. إنه إدخال النموذج الثابت الوحيد لسجل OpenRouter (`open-sse/config/providers/registry/openrouter/index.ts`) ويتم إصدار فاتورة به بشكل منفصل. استخدم الإعدادات → Routing → لإخفاء النماذج المدفوعة لاستبعادها من مجموعات `auto`.
 
-انظر [#7992](https://github.com/cheaper-inference/NexusAI/issues/7992) و [#7111](https://github.com/cheaper-inference/NexusAI/issues/7111) للتعرف على الارتباك الأصلي في هذه المستندات.
+انظر [#7992](https://github.com/kumarsumit68439-code/nexus-ai/issues/7992) و [#7111](https://github.com/kumarsumit68439-code/nexus-ai/issues/7111) للتعرف على الارتباك الأصلي في هذه المستندات.
 
 <a id="how-it-works-persisted-auto-combos"></a>
 

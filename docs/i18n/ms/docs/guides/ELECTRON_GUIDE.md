@@ -39,7 +39,7 @@ Disahkan daripada `electron/package.json`:
 | `electron-builder` | `^26.18.0`                                                     |
 | `electron-updater` | `^6.8.11`                                                      |
 | `better-sqlite3`   | root `^13.0.3` (Node-API prabina — tiada Electron bina semula) |
-| Versi apl          | `3.8.56`                                                       |
+| Versi apl          | `1.0.0`                                                       |
 | id apl             | `online.nexusai.desktop`                                     |
 | Nama produk        | `NexusAI`                                                    |
 
@@ -208,7 +208,7 @@ Tetapkan melalui `session.defaultSession.webRequest.onHeadersReceived`. Arahan y
 
 ## Kemas kini automatik
 
-Menggunakan `electron-updater` dengan pembekal GitHub (`cheaper-inference/NexusAI`).
+Menggunakan `electron-updater` dengan pembekal GitHub (`kumarsumit68439-code/nexus-ai`).
 
 - `autoDownload = false`, `autoInstallOnAppQuit = true`
 - Acara dimajukan kepada pemapar melalui `update-status` IPC: `checking`, `available`, `not-available`, `downloading` (dengan `percent`), `downloaded`, `error`
@@ -327,7 +327,7 @@ Artifak mendarat di `electron/dist-electron/`:
 - `NexusAI-X.Y.Z-mac.dmg`, `NexusAI-X.Y.Z-arm64-mac.dmg` (macOS)
 - `NexusAI-X.Y.Z.AppImage`, `nexusai-desktop_X.Y.Z_amd64.deb` (Linux)
 
-Keluaran diterbitkan kepada GitHub Releases (`cheaper-inference/NexusAI`), yang juga merupakan tempat `electron-updater` menyemak versi baharu.
+Keluaran diterbitkan kepada GitHub Releases (`kumarsumit68439-code/nexus-ai`), yang juga merupakan tempat `electron-updater` menyemak versi baharu.
 
 ## Menyelesaikan masalah
 

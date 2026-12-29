@@ -970,7 +970,7 @@
       "notRequired": "Radar vereist momenteel geen GitHub ster.",
       "forgotten": "Radarster-autorisatie gewist.",
       "not_starred": "We konden je ster nog niet vinden. Geef de repository een ster en controleer het opnieuw.",
-      "recheckHint": "Bezoek https://github.com/cheaper-inference/NexusAI, en voer vervolgens nexusai radarster --recheck uit.",
+      "recheckHint": "Bezoek https://github.com/kumarsumit68439-code/nexus-ai, en voer vervolgens nexusai radarster --recheck uit.",
       "expired": "GitHub -machtiging verlopen. Voer de opdracht opnieuw uit.",
       "denied": "GitHub toestemming werd geweigerd.",
       "tryLater": "Radarsterverificatie is tijdelijk niet beschikbaar. Probeer het later opnieuw.",

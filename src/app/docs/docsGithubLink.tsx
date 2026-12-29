@@ -1,6 +1,6 @@
 import type { LinkItemType } from "fumadocs-ui/layouts/shared";
 
-const NEXUSAI_GITHUB_URL = "https://github.com/cheaper-inference/NexusAI";
+const NEXUSAI_GITHUB_URL = "https://github.com/kumarsumit68439-code/nexus-ai";
 
 /**
  * The /docs nav GitHub link. Fumadocs' `githubUrl` shortcut renders the glyph as

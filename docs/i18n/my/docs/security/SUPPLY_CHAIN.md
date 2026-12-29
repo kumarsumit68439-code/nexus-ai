@@ -33,7 +33,7 @@ docker buildx imagetools inspect ghcr.io/cheaper-inference/nexusai:<version> --f
 docker buildx imagetools inspect ghcr.io/cheaper-inference/nexusai:<version> --format '{{ json .Provenance }}'
 ```
 
-တူညီသော command များသည် `-web`၊ `-bun`၊ နှင့် `-web-bun` tag ၏နောက်ဆက်တွဲများနှင့် `diegosouzapw/nexusai` ပုံနှင့် Docker Hub တွင်အလုပ်လုပ်သည်။
+တူညီသော command များသည် `-web`၊ `-bun`၊ နှင့် `-web-bun` tag ၏နောက်ဆက်တွဲများနှင့် `kumarsumit68439-code/nexusai` ပုံနှင့် Docker Hub တွင်အလုပ်လုပ်သည်။
 
 ## ⚠️ CVE Variance (osv/Trivy gates များကို ပိတ်ဆို့ခြင်း)
 

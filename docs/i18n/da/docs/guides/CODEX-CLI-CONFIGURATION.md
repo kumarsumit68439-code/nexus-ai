@@ -487,7 +487,7 @@ To NexusAI standardindstillinger kan lydløst sabotere Codex CLI sessioner på f
 | Session bliver ved med at skifte konti / prompt-cache-kontinuitet går tabt mellem ture | Sessionsaffinitet TTL er `0` (deaktiveret)                            | `sessionAffinityTtlMs`   |
 | Forbindelsen dør midt i ræsonnementet uden nogen klient-vendt prompt                   | Stream inaktiv vagthund affyret efter 10 minutter uden opstrøms chunk | `STREAM_IDLE_TIMEOUT_MS` |
 
-Relaterede diskussioner: [#7126](https://github.com/cheaper-inference/NexusAI/discussions/7126) (lange opgave falder), [#5718](https://github.com/cheaper-inference/NexusAI/discussions/5718) (hvorfor affinitet deaktiveres som standard). Sporing: [#7287](https://github.com/cheaper-inference/NexusAI/issues/7287).
+Relaterede diskussioner: [#7126](https://github.com/kumarsumit68439-code/nexus-ai/discussions/7126) (lange opgave falder), [#5718](https://github.com/kumarsumit68439-code/nexus-ai/discussions/5718) (hvorfor affinitet deaktiveres som standard). Sporing: [#7287](https://github.com/kumarsumit68439-code/nexus-ai/issues/7287).
 
 ### 1. Sessionsaffinitet — fastgør én samtale til én konto
 

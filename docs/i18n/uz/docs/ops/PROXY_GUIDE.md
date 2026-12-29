@@ -276,7 +276,7 @@ Bu yangilanishdan keyin birinchi ishga tushirilganda bir marta sodir bo'ladi. Qa
 
 ## 1 proksi bepul proksi bozori
 
-> 🆕** [@oyi77](https://github.com/oyi77) hissa qo'shgan** — PR [#1847](https://github.com/cheaper-inference/NexusAI/pull/1847) (ZQe [#1788](https://github.com/cheaper-inference/NexusAI/issues/1788) )
+> 🆕** [@oyi77](https://github.com/oyi77) hissa qo'shgan** — PR [#1847](https://github.com/kumarsumit68439-code/nexus-ai/pull/1847) (ZQe [#1788](https://github.com/kumarsumit68439-code/nexus-ai/issues/1788) )
 
 NexusAI bilan birlashadi** [1 proksi](https://1proxy-api.aitradepulse.com)** kirishni ta'minlash uchun jamoat platformasi** yuzlab bepul, tasdiqlangan proksi-serverlar** butun dunyodan. Bu proksi-server infratuzilmasiga ega bo'lmagan foydalanuvchilar uchun juda mos keladi.
 

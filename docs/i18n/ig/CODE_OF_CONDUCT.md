@@ -63,7 +63,7 @@ a họpụtara ịnọchite anya obodo na mmemme dị n'ịntanetị ma ọ bụ
 ## Mmanye
 
 Enwere ike ịkọrọ ndị isi obodo na-ahụ maka mmanye ihe ngosi nke mkparị, mmekpa ahụ, ma ọ bụ omume anabataghị nke ọma site na imepe ndụmọdụ nchekwa nkeonwe na
-<https://github.com/cheaper-inference/NexusAI/security/advisories/new>
+<https://github.com/kumarsumit68439-code/nexus-ai/security/advisories/new>
 ma ọ bụ site na iziga onye na-elekọta ya email na diagosouza.pw@outlook.com. Maka ihe omume nwere mmetụta nchekwa, hụ [`SECURITY.md`](SECURITY.md). A ga-enyocha mkpesa niile ma nyochaa ngwa ngwa na nke ziri ezi.
 
 Ndị isi obodo niile nwere ọrụ ịsọpụrụ nzuzo na nchekwa nke onye nta akụkọ ihe merenụ.

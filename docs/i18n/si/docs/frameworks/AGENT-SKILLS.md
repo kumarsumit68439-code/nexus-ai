@@ -17,7 +17,7 @@
 - ඒ** කැනොනිකල් ID** (`omni-auth`, `cli-serve`, ආදිය)
 - ඒ**SKILL.md** YAML frontmatter (`name`, `description`) + රිච් මාර්ක්ඩවුන් බොඩි සමඟ `skills/{id}/SKILL.md` හි ගොනු කරන්න
 - **REST අවසාන ලක්ෂ්‍ය** (API කුසලතා) හෝ**CLI උප විධාන** (CLI කුසලතා) OpenAPI පිරිවිතර සහ CLI රෙජිස්ට්‍රි වෙතින් ව්‍යුත්පන්න කර ඇත
-- ඒ**GitHub අමු URL** සජීවීව ලබා ගැනීම සඳහා: `https://raw.githubusercontent.com/cheaper-inference/NexusAI/refs/heads/main/skills/{id}/SKILL.md`
+- ඒ**GitHub අමු URL** සජීවීව ලබා ගැනීම සඳහා: `https://raw.githubusercontent.com/kumarsumit68439-code/nexus-ai/refs/heads/main/skills/{id}/SKILL.md`
 
 ---
 
@@ -243,7 +243,7 @@ table = resp.json()["result"]["artifacts"][0]["content"]
 ### 4. සෘජු GitHub raw ලබා ගැනීම (සේවාදායකයක් අවශ්‍ය නොවේ)
 
 ```bash
-BASE="https://raw.githubusercontent.com/cheaper-inference/NexusAI/refs/heads/main/skills"
+BASE="https://raw.githubusercontent.com/kumarsumit68439-code/nexus-ai/refs/heads/main/skills"
 curl "${BASE}/omni-providers/SKILL.md"
 ```
 

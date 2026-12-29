@@ -21,15 +21,15 @@ npm install -g nexusai
 ### אפשרות ב': Docker
 
 ```bash
-docker run -d --name nexusai -p 20128:20128 cheaperinference/nexusai:latest
+docker run -d --name nexusai -p 20128:20128 kumarsumit68439-code/nexusai:latest
 ```
 
-`:latest` הוא הגבוה ביותר** פורסם** יציב SemVer. זה כן** לֹא** עקוב אחר git `main`. Pin `cheaperinference/nexusai:X.Y.Z` עבור GitOps. ראה [תגיות תמונה / ערוצי שחרור](../guides/DOCKER_GUIDE.md#release-channels).
+`:latest` הוא הגבוה ביותר** פורסם** יציב SemVer. זה כן** לֹא** עקוב אחר git `main`. Pin `kumarsumit68439-code/nexusai:X.Y.Z` עבור GitOps. ראה [תגיות תמונה / ערוצי שחרור](../guides/DOCKER_GUIDE.md#release-channels).
 
 ### אפשרות ג': ממקור
 
 ```bash
-git clone https://github.com/cheaper-inference/NexusAI.git
+git clone https://github.com/kumarsumit68439-code/nexus-ai.git
 cd NexusAI
 npm install
 npm run dev
@@ -164,4 +164,4 @@ NexusAI מדלג אוטומטית על ספקים שכשלו ומנסה את ה�
 
 - **[פתרון בעיות](../guides/TROUBLESHOOTING.md)** — בעיות ותיקונים נפוצים
 - **[Discord](https://discord.gg/U47eFqAXCn)** תמיכה בקהילה —
-- **[בעיות GitHub](https://github.com/cheaper-inference/NexusAI/issues)** — דווח על באגים
+- **[בעיות GitHub](https://github.com/kumarsumit68439-code/nexus-ai/issues)** — דווח על באגים

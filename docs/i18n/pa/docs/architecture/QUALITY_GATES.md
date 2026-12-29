@@ -539,7 +539,7 @@ documentation divergence ਨਹੀਂ ਹੁੰਦਾ: job ਨੂੰ ਦੁਬ�
   ਕਦੇ ਵੀ version claim ਨੂੰ ਨਹੀਂ ਛੁਹੰਦੀ। `-- --check` ਨਾਲ ਇਹ ਕੁਝ ਨਹੀਂ ਲਿਖਦੀ ਅਤੇ ਜਦੋਂ ਕੋਈ ਫ਼ਾਈਲ
   ਬਦਲਣੀ ਹੋਵੇ ਜਾਂ managed value ਨੂੰ manual edit ਦੀ ਲੋੜ ਹੋਵੇ ਤਾਂ exit 1 ਕਰਦੀ ਹੈ (ਦੋਵੇਂ ਦੀ ਸੂਚੀ ਦਿੰਦੀ ਹੈ);
   infrastructure failure 'ਤੇ exit 2 ਹੁੰਦਾ ਹੈ। `--json` ਨਤੀਜੇ ਨੂੰ JSON ਵਜੋਂ ਪ੍ਰਿੰਟ ਕਰਦੀ ਹੈ। `docker-pulls`
-  step Docker Hub ਉੱਤੇ `diegosouzapw/nexusai` ਅਤੇ `cheaperinference/nexusai` ਦੀਆਂ pull counts ਦਾ ਜੋੜ ਕਰਦੀ ਹੈ
+  step Docker Hub ਉੱਤੇ `kumarsumit68439-code/nexusai` ਅਤੇ `kumarsumit68439-code/nexusai` ਦੀਆਂ pull counts ਦਾ ਜੋੜ ਕਰਦੀ ਹੈ
   ਅਤੇ formatted badge ਨੂੰ `docs/badges/docker-pulls.json` ਵਿੱਚ ਲਿਖਦੀ ਹੈ। `--check` ਵਿੱਚ ਇਹ step ਛੱਡਿਆ ਜਾਂਦਾ ਹੈ,
   ਅਤੇ ਜੇ Docker Hub request ਅਸਫਲ ਹੋਵੇ ਤਾਂ refresh ਮੌਜੂਦਾ badge file ਨੂੰ ਜਿਉਂ ਦੀ ਤਿਉਂ ਰੱਖ ਕੇ ਜਾਰੀ ਰਹਿੰਦੀ ਹੈ।
 - `docs/reference/derived-facts.json` ਪਿਛਲੀ refresh ਵੱਲੋਂ ਵਰਤੇ facts ਦਾ snapshot ਹੈ। ਇਸਨੂੰ ਸਿਰਫ਼
@@ -891,7 +891,7 @@ base-red ਨਹੀਂ ਖੋਲ੍ਹਦੀ। ਇਸ ਲਈ `main` ਤੋਂ �
 ਰੈਚਟ ਛੱਡ ਦਿੱਤਾ ਜਾਂਦਾ ਹੈ ਅਤੇ ਆਈਟਮ "not measured" ਰਿਪੋਰਟ ਕਰਦੀ ਹੈ।
 
 ਰਿਲੀਜ਼ ਸਕੋਪ **ਰਿਪੋਜ਼ਟਰੀ ਦੀ ਸਥਿਤੀ ਪੜ੍ਹਦਾ ਹੈ, ਜੋ ਸ਼ਡਿਊਲ ਉੱਤੇ ਰਿਫ੍ਰੈਸ਼ ਹੁੰਦੀ ਹੈ — ਹਰ PR ਉੱਤੇ ਨਹੀਂ।**
-`gh api repos/cheaper-inference/NexusAI/code-scanning/default-setup` ਰਿਪੋਰਟ ਕਰਦਾ ਹੈ
+`gh api repos/kumarsumit68439-code/nexus-ai/code-scanning/default-setup` ਰਿਪੋਰਟ ਕਰਦਾ ਹੈ
 `state: configured`, `schedule: weekly`: GitHub ਦਾ ਡਿਫਾਲਟ-ਸੈਟਅੱਪ ਸਕੈਨ, ਹਰ ਪੁਸ਼ ਉੱਤੇ ਹੋਣ ਵਾਲਾ
 ਵਿਸ਼ਲੇਸ਼ਣ ਨਹੀਂ। ਨਤੀਜਾ: ਅਲਰਟ ਠੀਕ ਕਰਨ ਵਾਲਾ PR ਮਰਜ ਹੋਣ ਤੋਂ ਬਾਅਦ, ਅਗਲਾ ਸ਼ਡਿਊਲ ਕੀਤਾ ਸਕੈਨ ਚੱਲਣ ਤੱਕ
 ਰਿਲੀਜ਼ ਸਕੋਪ ਪੁਰਾਣੀ, ਵੱਧ ਗਿਣਤੀ ਪੜ੍ਹਦਾ ਰਹਿੰਦਾ ਹੈ। ਖੁੱਲ੍ਹੇ PR ਦਾ ਮੁਲਾਂਕਣ PR ਸਕੋਪ ਵਿੱਚ ਹੁੰਦਾ ਹੈ,

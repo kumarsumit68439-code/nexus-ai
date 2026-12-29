@@ -4,7 +4,7 @@
 
 ---
 
-> **Holati:** Qabul qilingan ·** Kontekst:** [#5670](https://github.com/cheaper-inference/NexusAI/issues/5670), [#5603](https://github.com/cheaper-inference/NexusAI/issues/5603) ·** Shartnoma:** `domain/routing/routerBackends.ts` (yozilgan ro'yxatga olish kitobi — kodi [#5868](https://github.com/cheaper-inference/NexusAI/pull/5868) bilan joylashadi)
+> **Holati:** Qabul qilingan ·** Kontekst:** [#5670](https://github.com/kumarsumit68439-code/nexus-ai/issues/5670), [#5603](https://github.com/kumarsumit68439-code/nexus-ai/issues/5603) ·** Shartnoma:** `domain/routing/routerBackends.ts` (yozilgan ro'yxatga olish kitobi — kodi [#5868](https://github.com/kumarsumit68439-code/nexus-ai/pull/5868) bilan joylashadi)
 
 Bu ADR `ts` (mahalliy), `bifrost`, `cliproxy`, `9router` va VibeProxy-ga mos dvigatellarning bir-biriga qanday aloqasi borligini aniqlaydi, shuning uchun ishtirokchilar arxitektura jihatidan bir-biridan farq qiladigan ikkita narsani birlashtirishni to'xtatadilar. U router-backend-registr tomonidan kiritilgan ro'yxatga olish kitobini ushbu model uchun yagona haqiqat manbai sifatida hujjatlashtiradi.
 
@@ -32,7 +32,7 @@ faqat `external` boʻlgan rele yoʻnaltirish backendi.
 
 ## Ro'yxatga olish kitobi — yagona haqiqat manbai
 
-`domain/routing/routerBackends.ts` shartnomasi (kod [#5868](https://github.com/cheaper-inference/NexusAI/pull/5868) bilan) har bir dvigatelni bir marta, uning ishlash davri, imkoniyatlari, xizmat identifikatori, standart port, sog'liqni saqlash konfiguratsiyasi va telemetriyani qo'llab-quvvatlashi bilan e'lon qiladi. Iste'molchilar dvigatellarni har bir yon aravachani maxsus korpus o'rniga `getRouterBackend(id)`, `listRouterBackends()` va `listRouterBackendsByCapability(cap)` orqali qidiradilar.
+`domain/routing/routerBackends.ts` shartnomasi (kod [#5868](https://github.com/kumarsumit68439-code/nexus-ai/pull/5868) bilan) har bir dvigatelni bir marta, uning ishlash davri, imkoniyatlari, xizmat identifikatori, standart port, sog'liqni saqlash konfiguratsiyasi va telemetriyani qo'llab-quvvatlashi bilan e'lon qiladi. Iste'molchilar dvigatellarni har bir yon aravachani maxsus korpus o'rniga `getRouterBackend(id)`, `listRouterBackends()` va `listRouterBackendsByCapability(cap)` orqali qidiradilar.
 
 | Backend     | Hayot davrasi | Xizmat (A o'qi) | Relay backend (o'qi B) | Salomatlik    | Standart port |
 | ----------- | ------------- | --------------- | ---------------------- | ------------- | ------------- |
@@ -42,7 +42,7 @@ faqat `external` boʻlgan rele yoʻnaltirish backendi.
 | `9router`   | `supervised`  | `9router`       | — (provayder)          | `/api/health` | 20130         |
 | `vibeproxy` | `external`    | —               | — (provayder adapteri) | `/v1/models`  | —             |
 
-¹ Bifrostning `supervised` o'rnatilgan xizmatiga ko'tarilishi (installable/startable dan `/api/services/bifrost/`) [#5817](https://github.com/cheaper-inference/NexusAI/pull/5817) da kuzatiladi; u birlashmaguncha, Bifrost `external` -only (faqat `BIFROST_BASE_URL` orqali erishish mumkin).
+¹ Bifrostning `supervised` o'rnatilgan xizmatiga ko'tarilishi (installable/startable dan `/api/services/bifrost/`) [#5817](https://github.com/kumarsumit68439-code/nexus-ai/pull/5817) da kuzatiladi; u birlashmaguncha, Bifrost `external` -only (faqat `BIFROST_BASE_URL` orqali erishish mumkin).
 
 `capabilities` (`chat`, `responses`, `streaming`, `tools`, `vision`, `oauth-backed`, `dashboard-embed`, `model-sync`, `native-hot-path`) qo‘ng‘iroq qiluvchilarga har bir ID filialini qattiq kodlashdan ko‘ra, vosita aslida nima qila olishi bo‘yicha filtrlash imkonini beradi.
 
@@ -83,7 +83,7 @@ Faqat relay proksi yo'li `/api/v1/relay/chat/completions` dispetcherlik serverin
   - `ts` / orqaga qaytish: mahalliy `open-sse` translator/executor quvur liniyasi.
 - **O'zingizni bosing:** `bifrostCooldown.ts` per-`baseUrl` muvaffaqiyatsizlik sovutish.
 
-Tanlov - bu** bugun estafeta darajasida hammasi yoki hech narsa** — `release/v3.8.43` da provayder yoki so'rov bo'yicha dvigatelni almashtirish mavjud emas. Har bir soʻrov uchun eshik yonbosh manifest ishi ( [#5869](https://github.com/cheaper-inference/NexusAI/pull/5869) manifest + [#5870](https://github.com/cheaper-inference/NexusAI/pull/5870) `shouldTryBifrostForRequest`) tomonidan qoʻshilmoqda, bu `auto` Bifrost orqali faqat manifestga mos provayderlarni yoʻnaltirish imkonini beradi.
+Tanlov - bu** bugun estafeta darajasida hammasi yoki hech narsa** — `release/v3.8.43` da provayder yoki so'rov bo'yicha dvigatelni almashtirish mavjud emas. Har bir soʻrov uchun eshik yonbosh manifest ishi ( [#5869](https://github.com/kumarsumit68439-code/nexus-ai/pull/5869) manifest + [#5870](https://github.com/kumarsumit68439-code/nexus-ai/pull/5870) `shouldTryBifrostForRequest`) tomonidan qoʻshilmoqda, bu `auto` Bifrost orqali faqat manifestga mos provayderlarni yoʻnaltirish imkonini beradi.
 
 ## Boshqaruv paneli integratsiyasi
 

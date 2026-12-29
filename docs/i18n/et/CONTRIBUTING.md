@@ -27,7 +27,7 @@ katvuse ja vastavusse viimise sammudega.
 ### Klooni ja installi
 
 ```bash
-git clone https://github.com/cheaper-inference/NexusAI.git
+git clone https://github.com/kumarsumit68439-code/nexus-ai.git
 cd NexusAI
 npm ci --ignore-scripts
 npm run setup:dev
@@ -411,7 +411,7 @@ Kirjuta üksiktestid `tests/unit/` kataloogi, kattes vähemalt:
 
 6. Avage PR ja lisage selle kirjeldusse `Closes #<issue>`.
 
-[Teatage tasuta paketi muudatusest](https://github.com/cheaper-inference/NexusAI/issues/new?template=free_tier_change.yml). Kui probleemide kirjutamine on lubatud, avab igapäevane detektor `catalog-drift` probleeme, mida igaüks saab tuvastada.
+[Teatage tasuta paketi muudatusest](https://github.com/kumarsumit68439-code/nexus-ai/issues/new?template=free_tier_change.yml). Kui probleemide kirjutamine on lubatud, avab igapäevane detektor `catalog-drift` probleeme, mida igaüks saab tuvastada.
 
 ---
 
@@ -450,4 +450,4 @@ Seejärel kasuta töövooge `/deploy-vps-*-cc`, mis kasutavad rsync-i `dist/` ed
 - **API viide** : Vt [`docs/reference/API_REFERENCE.md`](docs/reference/API_REFERENCE.md)
 - **Turvadokumendid** : [`docs/security/CLI_TOKEN.md`](docs/security/CLI_TOKEN.md), [`docs/security/ROUTE_GUARD_TIERS.md`](docs/security/ROUTE_GUARD_TIERS.md), [`docs/security/ERROR_SANITIZATION.md`](docs/security/ERROR_SANITIZATION.md), [`docs/security/PUBLIC_CREDS.md`](docs/security/PUBLIC_CREDS.md)
 - **Opsi dokumendid** : [`docs/ops/SQLITE_RUNTIME.md`](docs/ops/SQLITE_RUNTIME.md)
-- **Probleemid** : [github.com/cheaper-inference/NexusAI/issues](https://github.com/cheaper-inference/NexusAI/issues)
+- **Probleemid** : [github.com/kumarsumit68439-code/nexus-ai/issues](https://github.com/kumarsumit68439-code/nexus-ai/issues)

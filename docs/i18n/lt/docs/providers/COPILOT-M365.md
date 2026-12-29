@@ -168,8 +168,8 @@ Jei kredencialas yra įklijuotas, Bandomasis ryšys patikrina kredencialo formą
 
 ## Nuorodos
 
-- Problema: [#12779](https://github.com/cheaper-inference/NexusAI/issues/12779)
-- Diskusija: [#12756](https://github.com/cheaper-inference/NexusAI/discussions/12756)
+- Problema: [#12779](https://github.com/kumarsumit68439-code/nexus-ai/issues/12779)
+- Diskusija: [#12756](https://github.com/kumarsumit68439-code/nexus-ai/discussions/12756)
 - Šaltinis: `src/shared/constants/providers/web-cookie.ts` (tiekėjo apibrėžimas)
 - HAR importas: `src/shared/utils/m365HarImport.ts`
 - Kredencialų laukai: `src/shared/providers/webSessionCredentials.ts`

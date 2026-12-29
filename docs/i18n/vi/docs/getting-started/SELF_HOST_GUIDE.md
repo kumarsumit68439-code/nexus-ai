@@ -10,7 +10,7 @@
 
 ```bash
 mkdir nexusai && cd nexusai
-BASE=https://raw.githubusercontent.com/cheaper-inference/NexusAI/v3.8.56
+BASE=https://raw.githubusercontent.com/kumarsumit68439-code/nexus-ai/v1.0.0
 curl -fsSLO "$BASE/docker-compose.selfhost.yml"
 curl -fsSLO "$BASE/.env.selfhost.example"
 cp .env.selfhost.example .env      # then edit the 2 lines marked "EDIT ME"
@@ -51,7 +51,7 @@ Tải hai tệp tự lưu trữ xuống một thư mục trống, được ghim 
 
 ```bash
 mkdir nexusai && cd nexusai
-BASE=https://raw.githubusercontent.com/cheaper-inference/NexusAI/v3.8.56
+BASE=https://raw.githubusercontent.com/kumarsumit68439-code/nexus-ai/v1.0.0
 curl -fsSLO "$BASE/docker-compose.selfhost.yml"
 curl -fsSLO "$BASE/.env.selfhost.example"
 cp .env.selfhost.example .env
@@ -84,7 +84,7 @@ Các biến khác (`DASHBOARD_PORT`, `API_PORT`, `LIVE_WS_PORT`, `NEXUSAI_MEMORY
 docker compose -f docker-compose.selfhost.yml up -d
 ```
 
-Kéo `cheaperinference/nexusai:latest` (đa vòm AMD64 + ARM64, ~ 530 MB được nén) và `redis:8.8.5-alpine`, khởi động cả hai và đợi Redis hoạt động bình thường trước khi ứng dụng khởi động.
+Kéo `kumarsumit68439-code/nexusai:latest` (đa vòm AMD64 + ARM64, ~ 530 MB được nén) và `redis:8.8.5-alpine`, khởi động cả hai và đợi Redis hoạt động bình thường trước khi ứng dụng khởi động.
 
 ### Bước 3 — Xác minh (30 giây)
 
@@ -134,7 +134,7 @@ http://127.0.0.1:20128/v1
 
 ## Kích thước thùng chứa
 
-Hình ảnh ghim `NEXUSAI_MEMORY_MB=1024`. Thế là đủ cho bảng điều khiển và trò chuyện nhẹ nhàng.** Đại lý mã hóa** (`POST /v1/responses` từ Claude Code, Codex, Grok, …) giữ lại nhiều biểu đồ ngữ cảnh lớn trong quá trình nén và có thể hủy bỏ V8 ở ~ 12 GiB old-space trong hai ngữ cảnh dài chồng chéo ( [#7849](https://github.com/cheaper-inference/NexusAI/issues/7849) ).
+Hình ảnh ghim `NEXUSAI_MEMORY_MB=1024`. Thế là đủ cho bảng điều khiển và trò chuyện nhẹ nhàng.** Đại lý mã hóa** (`POST /v1/responses` từ Claude Code, Codex, Grok, …) giữ lại nhiều biểu đồ ngữ cảnh lớn trong quá trình nén và có thể hủy bỏ V8 ở ~ 12 GiB old-space trong hai ngữ cảnh dài chồng chéo ( [#7849](https://github.com/kumarsumit68439-code/nexus-ai/issues/7849) ).
 
 `.env.selfhost.example` mặc định là `NEXUSAI_MEMORY_MB=2048` — một mức sàn an toàn cho một người dùng đang chạy các tác nhân mã hóa. Hãy nâng nó lên nếu bạn tạo ra nhiều mô hình song song (combo kết hợp) hoặc nhấn `FATAL ERROR: Reached heap limit`:
 
@@ -160,7 +160,7 @@ nexusai
 Từ nguồn (chỉ phát triển — không phải đường dẫn triển khai):
 
 ```bash
-git clone https://github.com/cheaper-inference/NexusAI.git
+git clone https://github.com/kumarsumit68439-code/nexus-ai.git
 cd NexusAI
 npm install
 npm run build && npm start

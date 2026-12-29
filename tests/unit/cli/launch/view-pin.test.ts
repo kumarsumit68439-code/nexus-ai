@@ -185,7 +185,7 @@ function mirrorRows() {
   return ["a", "b", "c", "d"].flatMap((m) => [
     { id: `cinf/${m}`, contextTokens: 200000, capabilities: caps, kind: "model" as const },
     {
-      id: `cheaperinference/${m}`,
+      id: `kumarsumit68439-code/${m}`,
       parent: `cinf/${m}`,
       contextTokens: 200000,
       capabilities: caps,
@@ -197,15 +197,15 @@ function mirrorRows() {
 test("a pinned catalog mirror is kept even though its parent is in the view", () => {
   const a = filtered({});
   assert.deepEqual(computeView(mirrorRows(), a).ids, ["cinf/a", "cinf/b"]);
-  const { ids, view } = computeView(mirrorRows(), a, {}, { pin: "cheaperinference/c" });
-  assert.deepEqual(ids, ["cheaperinference/c", "cinf/a"]);
-  assert.equal(view.rows[0].id, "cheaperinference/c");
-  const beside = computeView(mirrorRows(), a, {}, { pin: "cheaperinference/a" });
-  assert.deepEqual(beside.ids, ["cheaperinference/a", "cinf/a"], "the parent stays too");
+  const { ids, view } = computeView(mirrorRows(), a, {}, { pin: "kumarsumit68439-code/c" });
+  assert.deepEqual(ids, ["kumarsumit68439-code/c", "cinf/a"]);
+  assert.equal(view.rows[0].id, "kumarsumit68439-code/c");
+  const beside = computeView(mirrorRows(), a, {}, { pin: "kumarsumit68439-code/a" });
+  assert.deepEqual(beside.ids, ["kumarsumit68439-code/a", "cinf/a"], "the parent stays too");
 });
 
 test("pinning a parent past the limit does not let its mirror take a slot", () => {
-  const prefs = { favorites: ["cheaperinference/d"] };
+  const prefs = { favorites: ["kumarsumit68439-code/d"] };
   const { ids } = computeView(mirrorRows(), filtered({}), prefs, { pin: "cinf/d" });
   assert.deepEqual(ids, ["cinf/d", "cinf/a"]);
 });

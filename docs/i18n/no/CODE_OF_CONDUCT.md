@@ -57,8 +57,8 @@ representant på et arrangement på nett eller fysisk.
 ## Håndhevelse
 
 Forekomster av fornærmende, trakasserende eller på annen måte uakseptabel oppførsel kan rapporteres til fellesskapets ledere som er ansvarlige for håndhevelse ved å åpne en privat sikkerhetsrådgivning på
-<https://github.com/cheaper-inference/NexusAI/security/advisories/new>
-eller ved å sende e-post til vedlikeholderen på diegosouza.pw@outlook.com. For sikkerhetssensitive hendelser, se [`SECURITY.md`](SECURITY.md). Alle klager vil bli vurdert og undersøkt raskt og rettferdig.
+<https://github.com/kumarsumit68439-code/nexus-ai/security/advisories/new>
+eller ved å sende e-post til vedlikeholderen på sumitjilowa34@gmail.com. For sikkerhetssensitive hendelser, se [`SECURITY.md`](SECURITY.md). Alle klager vil bli vurdert og undersøkt raskt og rettferdig.
 
 Alle samfunnsledere er forpliktet til å respektere personvernet og sikkerheten til reporteren av enhver hendelse.
 

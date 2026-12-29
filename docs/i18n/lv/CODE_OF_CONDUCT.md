@@ -62,8 +62,8 @@ pasākumā.
 ## Izpilde
 
 Par ļaunprātīgas, uzmākšanās vai citādi nepieņemamas rīcības gadījumiem var ziņot kopienas vadītājiem, kas ir atbildīgi par izpildi, atverot privātu drošības ieteikumu vietnē
-<https://github.com/cheaper-inference/NexusAI/security/advisories/new>
-vai nosūtot e-pastu uzturētājam uz diegosouza.pw@outlook.com. Informāciju par incidentiem, kas saistīti ar drošību, skatiet [`SECURITY.md`](SECURITY.md). Visas sūdzības tiks izskatītas un izmeklētas ātri un godīgi.
+<https://github.com/kumarsumit68439-code/nexus-ai/security/advisories/new>
+vai nosūtot e-pastu uzturētājam uz sumitjilowa34@gmail.com. Informāciju par incidentiem, kas saistīti ar drošību, skatiet [`SECURITY.md`](SECURITY.md). Visas sūdzības tiks izskatītas un izmeklētas ātri un godīgi.
 
 Visiem kopienas vadītājiem ir jāievēro jebkura incidenta ziņotāja privātums un drošība.
 

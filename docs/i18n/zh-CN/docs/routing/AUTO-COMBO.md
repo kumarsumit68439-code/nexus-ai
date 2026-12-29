@@ -140,7 +140,7 @@ Auto-scoring selects best provider/model per request
 
 ## 与真实型号 ID 匹配的组合名称
 
-`name`与裸模型 id 相同的组合（例如名为`gpt-5.5`组合）是一个**有意的、支持的模式**，不是一个错误：它是[#6940](https://github.com/cheaper-inference/NexusAI/issues/6940)中记录的每个模型 ID 提供程序回退的机制。由于组合解析在裸模型 ID 解析（ `src/sse/services/model.ts`中的`getComboForModel()` ）之前进行检查，因此对裸 ID `gpt-5.5`的请求将通过组合的目标（例如`acme-responses/gpt-5.5`、 `backup-responses/gpt-5.5`）进行路由，而不是直接发送到单个提供者—这会重用为[#3227/#3233](https://github.com/cheaper-inference/NexusAI/issues/3227)构建的组合重写前优先级，并由`tests/unit/responses-combo-resolution-3227.test.ts`和`tests/unit/combo-name-codex-responses-rewrite.test.ts`进行回归测试。
+`name`与裸模型 id 相同的组合（例如名为`gpt-5.5`组合）是一个**有意的、支持的模式**，不是一个错误：它是[#6940](https://github.com/kumarsumit68439-code/nexus-ai/issues/6940)中记录的每个模型 ID 提供程序回退的机制。由于组合解析在裸模型 ID 解析（ `src/sse/services/model.ts`中的`getComboForModel()` ）之前进行检查，因此对裸 ID `gpt-5.5`的请求将通过组合的目标（例如`acme-responses/gpt-5.5`、 `backup-responses/gpt-5.5`）进行路由，而不是直接发送到单个提供者—这会重用为[#3227/#3233](https://github.com/kumarsumit68439-code/nexus-ai/issues/3227)构建的组合重写前优先级，并由`tests/unit/responses-combo-resolution-3227.test.ts`和`tests/unit/combo-name-codex-responses-rewrite.test.ts`进行回归测试。
 
 创建组合或将组合重命名为隐藏真实模型 ID 的名称是**从未拒绝过**—这样做会破坏这个记录的工作流程。相反（#8530），当（新）名称与真实模型 ID 冲突时， `POST /api/combos`和`PUT /api/combos/[id]`将非阻塞`warning`字段附加到响应：
 
@@ -170,7 +170,7 @@ curl -X POST http://localhost:20128/v1/chat/completions \
 - **`auto`不使用你的连击。** `auto`/`auto/*`构建自己的零配置候选池，并且仅在组合字面名称为`auto`时才参考持久组合（不推荐）。要通过组合进行路由，请发送其确切名称—而不是`auto`。
 - **`openrouter/auto`是真正的付费OpenRouter产品**（“自动最佳可用”），而不是NexusAI别名。它是OpenRouter注册表 (`open-sse/config/providers/registry/openrouter/index.ts`) 的单个静态模型条目，并且单独计费。使用设置→路由→隐藏付费模型将其从`auto`池中排除。
 
-请参阅[#7992](https://github.com/cheaper-inference/NexusAI/issues/7992)和[#7111](https://github.com/cheaper-inference/NexusAI/issues/7111)以了解此文档的原始混淆。
+请参阅[#7992](https://github.com/kumarsumit68439-code/nexus-ai/issues/7992)和[#7111](https://github.com/kumarsumit68439-code/nexus-ai/issues/7111)以了解此文档的原始混淆。
 
 <a id="how-it-works-persisted-auto-combos"></a>
 

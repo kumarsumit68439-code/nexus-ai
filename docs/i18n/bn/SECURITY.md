@@ -9,7 +9,7 @@
 আপনি যদি NexusAI তে নিরাপত্তার দুর্বলতা খুঁজে পান, অনুগ্রহ করে দায়িত্বের সাথে রিপোর্ট করুন:
 
 1. **DO NOT** একটি পাবলিক GitHub সমস্যা খুলুন
-2. [GitHub নিরাপত্তা পরামর্শ](https://github.com/cheaper-inference/NexusAI/security/advisories/new) ব্যবহার করুন
+2. [GitHub নিরাপত্তা পরামর্শ](https://github.com/kumarsumit68439-code/nexus-ai/security/advisories/new) ব্যবহার করুন
 3. অন্তর্ভুক্ত করুন: বর্ণনা, প্রজনন পদক্ষেপ এবং সম্ভাব্য প্রভাব
 
 ## প্রতিক্রিয়ার সময়সীমা
@@ -37,7 +37,7 @@
 
 - **`stable/v3` যা পায়:** বাগ ফিক্স, নিরাপত্তা প্যাচ এবং প্রদানকারী আপডেট। নতুন বৈশিষ্ট্য v4 চ্যানেলে যান; LTS লাইনটি স্থিতিশীলতা-প্রথম। `npm install nexusai` ( `latest` dist-tag) পুরো v4 চক্রের সময় v3 তে থাকে।
 - **জানালার সময়কাল:** `stable/v3` পায়** 3.9.0 কাটের পর 12 মাসের জন্য বা v4.0.0 `latest` — হিসাবে প্রকাশিত হওয়ার 90 দিন পর্যন্ত যেটি পরে হয় নিরাপত্তা সংশোধন এবং সমালোচনামূলক রিগ্রেশন** . ফলস্বরূপ সমাপ্তির তারিখটি 3.9.0 রিলিজ নোটে এবং যখন কাটা হয় তখন [`ROADMAP.md`](../../../ROADMAP.md) এ রেকর্ড করা হয়।
-- **LTS লাইনে একটি দুর্বলতার প্রতিবেদন করা:** অন্য যেকোনো সংস্করণের মতো একই চ্যানেল — একটি ব্যক্তিগত [GitHub নিরাপত্তা উপদেষ্টা](https://github.com/cheaper-inference/NexusAI/security/advisories/new), কখনোই কোনো পাবলিক সমস্যা নয়। আপনি কোন সংস্করণটি পরীক্ষা করেছেন তা বলুন (উদাহরণস্বরূপ `3.9.2`); `stable/v3` এ ল্যান্ড ফিক্স করে এবং v4 এ ফরোয়ার্ড-পোর্ট করা হয়।
+- **LTS লাইনে একটি দুর্বলতার প্রতিবেদন করা:** অন্য যেকোনো সংস্করণের মতো একই চ্যানেল — একটি ব্যক্তিগত [GitHub নিরাপত্তা উপদেষ্টা](https://github.com/kumarsumit68439-code/nexus-ai/security/advisories/new), কখনোই কোনো পাবলিক সমস্যা নয়। আপনি কোন সংস্করণটি পরীক্ষা করেছেন তা বলুন (উদাহরণস্বরূপ `3.9.2`); `stable/v3` এ ল্যান্ড ফিক্স করে এবং v4 এ ফরোয়ার্ড-পোর্ট করা হয়।
 - **LTS কাটে নিরাপত্তা বেসলাইন:** মাপা স্ক্যানার স্টেট, রুট-গার্ড এবং পাবলিক-প্রমাণপত্র [`docs/security/LTS_SECURITY_BASELINE.md`](../../security/LTS_SECURITY_BASELINE.md) তে রেকর্ড করা হয়।
 
 ---
@@ -202,7 +202,7 @@ docker run -d \
   -e JWT_SECRET="$(openssl rand -base64 48)" \
   -e API_KEY_SECRET="$(openssl rand -hex 32)" \
   -e STORAGE_ENCRYPTION_KEY="$(openssl rand -hex 32)" \
-  cheaperinference/nexusai:latest
+  kumarsumit68439-code/nexusai:latest
 ```
 
 ---

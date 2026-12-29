@@ -17,7 +17,7 @@ Katalog obsahuje** 45 Dovednosti agentů** (23 REST API + 21 CLI + 1 konfigurač
 - A** kanonická ID** (`omni-auth`, `cli-serve` atd.)
 - A**SKILL.md** soubor ve `skills/{id}/SKILL.md` se YAML frontmatter (`name`, `description`) + bohaté tělo markdown
 - **REST koncové body** (API dovednosti) nebo** dílčí příkazy CLI** (CLI skills) odvozené z registru OpenAPI spec a CLI
-- A**GitHub surový URL** pro živé aportování: `https://raw.githubusercontent.com/cheaper-inference/NexusAI/refs/heads/main/skills/{id}/SKILL.md`
+- A**GitHub surový URL** pro živé aportování: `https://raw.githubusercontent.com/kumarsumit68439-code/nexus-ai/refs/heads/main/skills/{id}/SKILL.md`
 
 ---
 
@@ -243,7 +243,7 @@ table = resp.json()["result"]["artifacts"][0]["content"]
 ### 4. Přímé načtení GitHub raw (nevyžaduje se žádný server)
 
 ```bash
-BASE="https://raw.githubusercontent.com/cheaper-inference/NexusAI/refs/heads/main/skills"
+BASE="https://raw.githubusercontent.com/kumarsumit68439-code/nexus-ai/refs/heads/main/skills"
 curl "${BASE}/omni-providers/SKILL.md"
 ```
 

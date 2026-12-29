@@ -478,7 +478,7 @@ codex debug models --bundled       # ಬಂಡಲ್ ಮಾಡಲಾದ ಮಾ�
 | ಸೆಷನ್ ಖಾತೆಗಳನ್ನು ಬದಲಾಯಿಸುವುದನ್ನು ಇರಿಸುತ್ತದೆ / ಪ್ರಾಂಪ್ಟ್-ಕ್ಯಾಶ್ ನಿರಂತರತೆಯು ತಿರುವುಗಳ ನಡುವೆ ಕಳೆದುಹೋಗುತ್ತದೆ | ಸೆಷನ್ ಅಫಿನಿಟಿ TTL `0` ಆಗಿದೆ (ನಿಷ್ಕ್ರಿಯಗೊಳಿಸಲಾಗಿದೆ)                                         | `sessionAffinityTtlMs`   |
 | ಯಾವುದೇ ಕ್ಲೈಂಟ್-ಫೇಸಿಂಗ್ ಪ್ರಾಂಪ್ಟ್ ಇಲ್ಲದೆ ಸಂಪರ್ಕವು ಮಧ್ಯ-ತಾರ್ಕಿಕವಾಗಿ ಸಾಯುತ್ತದೆ                             | ಯಾವುದೇ ಅಪ್ಸ್ಟ್ರೀಮ್ ಭಾಗವಿಲ್ಲದೆ 10 ನಿಮಿಷಗಳ ನಂತರ ಸ್ಟ್ರೀಮ್ ಐಡಲ್ ವಾಚ್ಡಾಗ್ ಅನ್ನು ತೆಗೆದುಹಾಕಲಾಗಿದೆ | `STREAM_IDLE_TIMEOUT_MS` |
 
-ಸಂಬಂಧಿತ ಚರ್ಚೆಗಳು: [#7126](https://github.com/cheaper-inference/NexusAI/discussions/7126) (ದೀರ್ಘ ಕಾರ್ಯದ ಹನಿಗಳು), [#5718](https://github.com/cheaper-inference/NexusAI/discussions/5718) (ಯಾಕೆ ಸಂಬಂಧ ಡೀಫಾಲ್ಟ್ ಆಫ್ ಆಗಿದೆ). ಟ್ರ್ಯಾಕಿಂಗ್: [#7287](https://github.com/cheaper-inference/NexusAI/issues/7287).
+ಸಂಬಂಧಿತ ಚರ್ಚೆಗಳು: [#7126](https://github.com/kumarsumit68439-code/nexus-ai/discussions/7126) (ದೀರ್ಘ ಕಾರ್ಯದ ಹನಿಗಳು), [#5718](https://github.com/kumarsumit68439-code/nexus-ai/discussions/5718) (ಯಾಕೆ ಸಂಬಂಧ ಡೀಫಾಲ್ಟ್ ಆಫ್ ಆಗಿದೆ). ಟ್ರ್ಯಾಕಿಂಗ್: [#7287](https://github.com/kumarsumit68439-code/nexus-ai/issues/7287).
 
 ### 1. ಸೆಷನ್ ಬಾಂಧವ್ಯ — ಒಂದು ಸಂಭಾಷಣೆಯನ್ನು ಒಂದು ಖಾತೆಗೆ ಪಿನ್ ಮಾಡಿ
 

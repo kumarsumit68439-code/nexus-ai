@@ -215,7 +215,7 @@ livenessProbe:
 
 **немој** тачка кубелет** живост** ат `/api/monitoring/health`. Тај пут ради прави DB/monitoring посао и биће лажно позитиван под оптерећењем.
 
-Повезано: [#10052](https://github.com/cheaper-inference/NexusAI/issues/10052) (проверава док је петља догађаја заузета), [#9685](https://github.com/cheaper-inference/NexusAI/issues/9685) / [#10055](https://github.com/cheaper-inference/NexusAI/pull/10055) (свибња цена у каталогу), [#10117](https://github.com/cheaper-inference/NexusAI/issues/10117) (компресија броја токена за компресију).
+Повезано: [#10052](https://github.com/kumarsumit68439-code/nexus-ai/issues/10052) (проверава док је петља догађаја заузета), [#9685](https://github.com/kumarsumit68439-code/nexus-ai/issues/9685) / [#10055](https://github.com/kumarsumit68439-code/nexus-ai/pull/10055) (свибња цена у каталогу), [#10117](https://github.com/kumarsumit68439-code/nexus-ai/issues/10117) (компресија броја токена за компресију).
 
 ### системд ватцхдог (замрзнута петља догађаја)
 

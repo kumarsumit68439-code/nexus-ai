@@ -1,1 +1,1 @@
-- **fix(quality):** the lockfile policy gate now refuses a package whose address in a `package-lock.json` belongs to another package. ([#24150](https://github.com/cheaper-inference/NexusAI/pull/24150))
+- **fix(quality):** the lockfile policy gate now refuses a package whose address in a `package-lock.json` belongs to another package. ([#24150](https://github.com/kumarsumit68439-code/nexus-ai/pull/24150))

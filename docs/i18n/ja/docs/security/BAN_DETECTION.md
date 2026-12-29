@@ -34,7 +34,7 @@ this service has been disabled in this account                  (Antigravity)
 
 Googleクラウド コード / Antigravity 、それを`403 VALIDATION_REQUIRED`として返します。それは**健全で完全に割り当てられたアカウントでの一時的な火災**—ライブ デプロイメントで測定されました (2026 年 9 月 25 日、 `proxy_logs`): 1 つのAntigravity接続は 10 分以内にこれらの 403 のうち 33 を返し、 `active`ままでしたが、17 個のウィンドウすべてでクォータの 100 % を保持している兄弟接続は、によって永久に禁止されました。**シングル**1つ。唯一の違いは、どの試行がたまたま処理されたかということです。
 
-端末の一致は`permanent: true` (1 年間のクールダウン、自動回復なし) であるのに対し、オペレーターはブラウザーで確認プロンプトをクリアするため、この区別は重要です。このフレーズを禁止リストに残すと、 `classifyProviderError`の回復可能なクラウド コード 403 ブランチもこの文言では到達できなくなります。これは、 `accountDeactivated`が最初に—評価されるため、 [#868](https://github.com/cheaper-inference/NexusAI/pull/868)および[#6452](https://github.com/cheaper-inference/NexusAI/pull/6452)のGeminiコード アシストに追加されたプロジェクト ルートの回復が実行できなくなるためです。
+端末の一致は`permanent: true` (1 年間のクールダウン、自動回復なし) であるのに対し、オペレーターはブラウザーで確認プロンプトをクリアするため、この区別は重要です。このフレーズを禁止リストに残すと、 `classifyProviderError`の回復可能なクラウド コード 403 ブランチもこの文言では到達できなくなります。これは、 `accountDeactivated`が最初に—評価されるため、 [#868](https://github.com/kumarsumit68439-code/nexus-ai/pull/868)および[#6452](https://github.com/kumarsumit68439-code/nexus-ai/pull/6452)のGeminiコード アシストに追加されたプロジェクト ルートの回復が実行できなくなるためです。
 
 ３つ隣接して、**別**シグナル テーブルは禁止キーワード検出の一部ではありません。
 

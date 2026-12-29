@@ -71,7 +71,7 @@ De werkmap verschilt per machine, dus dezelfde repository kan onder verschillend
 | Koptekst                   | Waarde                                                                            |
 | -------------------------- | --------------------------------------------------------------------------------- |
 | `x-nexusai-project`      | Projectnaam, bijvoorbeeld `nexusai`                                             |
-| `x-nexusai-project-repo` | Genormaliseerde afstandsbediening, bijv. `github.com/cheaper-inference/NexusAI` |
+| `x-nexusai-project-repo` | Genormaliseerde afstandsbediening, bijv. `github.com/kumarsumit68439-code/nexus-ai` |
 
 Beide worden alleen gelezen ter attributie; ze worden nooit doorgestuurd naar de upstreamprovider.
 

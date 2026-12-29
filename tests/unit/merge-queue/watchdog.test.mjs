@@ -43,15 +43,15 @@ const BASE = "release/v3.8.54";
 test("assessStaleness: 90 minutes is not stale, 91 is", () => {
   assert.equal(WATCHDOG_LIMIT_MINUTES, 90);
   const states = [
-    { base: "release/v3.8.56", updatedAt: ago(91) },
+    { base: "release/v1.0.0", updatedAt: ago(91) },
     { base: "release/v3.8.54", updatedAt: ago(90) },
-    { base: "release/v3.8.55", updatedAt: ago(90.9) },
+    { base: "release/v1.0.0", updatedAt: ago(90.9) },
     { base: "release/v3.8.53", updatedAt: ago(400) },
   ];
   assert.deepEqual(assessStaleness({ states, now: NOW }), {
     stale: [
       { base: "release/v3.8.53", minutes: 400 },
-      { base: "release/v3.8.56", minutes: 91 },
+      { base: "release/v1.0.0", minutes: 91 },
     ],
   });
   assert.deepEqual(assessStaleness({ states, now: NOW, limitMinutes: 300 }), {
@@ -67,7 +67,7 @@ test("assessStaleness: a base with no state file is not reported", () => {
     assessStaleness({
       states: [
         { base: BASE, updatedAt: ago(10) },
-        { base: "release/v3.8.55", updatedAt: "not a date" },
+        { base: "release/v1.0.0", updatedAt: "not a date" },
       ],
       now: NOW,
     }),
@@ -263,8 +263,8 @@ test("assessStalled: an undelivered episode opened 30 minutes ago is not reporte
   const reasons = ["paused manually since 07:00Z, for more than 120 min"];
   const episode = (openedAt, extra = {}) => ({ since: ago(300), reasons, openedAt, ...extra });
   const states = [
-    { base: "release/v3.8.56", updatedAt: ago(2), work: true, stalled: episode(ago(31)) },
-    { base: "release/v3.8.55", updatedAt: ago(2), work: true, stalled: episode(ago(30)) },
+    { base: "release/v1.0.0", updatedAt: ago(2), work: true, stalled: episode(ago(31)) },
+    { base: "release/v1.0.0", updatedAt: ago(2), work: true, stalled: episode(ago(30)) },
     {
       base: "release/v3.8.54",
       updatedAt: ago(2),
@@ -274,7 +274,7 @@ test("assessStalled: an undelivered episode opened 30 minutes ago is not reporte
     { base: "release/v3.8.53", updatedAt: ago(2), work: true, stalled: null },
   ];
   assert.deepEqual(assessStalled({ states, now: NOW }), {
-    stalled: [{ base: "release/v3.8.56", since: ago(300), openedAt: ago(31), reasons }],
+    stalled: [{ base: "release/v1.0.0", since: ago(300), openedAt: ago(31), reasons }],
   });
   // An episode written before openedAt existed counts from its since.
   const old = [{ base: BASE, updatedAt: ago(2), work: true, stalled: { since: ago(31), reasons } }];
@@ -408,7 +408,7 @@ test("the open issue's body follows the signals: updated in place, no comment, m
   assert.equal(writes().length, before);
   // A new signal: one PATCH of the body, no comment, no new issue.
   writeState({
-    ...initialState("release/v3.8.55", ago(100)),
+    ...initialState("release/v1.0.0", ago(100)),
     paused: { reason: "manual", since: ago(100), baseSha: null, detail: "", issue: null },
   });
   before = writes().length;
@@ -421,13 +421,13 @@ test("the open issue's body follows the signals: updated in place, no comment, m
   );
   assert.deepEqual(Object.keys(made[0].body), ["body"], "the body only, the state untouched");
   const body = fake.issues.get(issue.number).body;
-  assert.ok(body.includes("`release/v3.8.55`"), body);
+  assert.ok(body.includes("`release/v1.0.0`"), body);
   assert.equal(body.split("\n")[1], mention, "the mention line is unchanged");
   assert.equal(fake.comments.get(issue.number)?.length ?? 0, 0, "no comment");
   assert.equal(watchdogIssues().length, 1);
   // Even when the approvers change, an update keeps the line the issue was created with.
   const changed = { ...config, approvers: ["someone-else"] };
-  writeState({ ...initialState("release/v3.8.56", ago(100)), inFlight: inFlight() });
+  writeState({ ...initialState("release/v1.0.0", ago(100)), inFlight: inFlight() });
   await runWatchdog({
     gh: createGitHubClient({
       token: "watchdog-token",
@@ -595,7 +595,7 @@ test("a partial run never closes or rewrites the open issue: the PR listing fail
   const number = first.issue.number;
   const body = fake.issues.get(number).body;
   // A second signal appears, and the listing fails (502 after the client's retries).
-  writeState({ ...initialState("release/v3.8.55", ago(100)), paused: pausedSince(ago(100)) });
+  writeState({ ...initialState("release/v1.0.0", ago(100)), paused: pausedSince(ago(100)) });
   fake.inject({
     method: "GET",
     path: "/pulls",
@@ -627,10 +627,10 @@ test("a partial run never closes or rewrites the open issue: the PR listing fail
   const third = await run(later(31));
   assert.equal(third.partial, false);
   assert.deepEqual(third.issue, { action: "updated", number });
-  assert.ok(fake.issues.get(number).body.includes("`release/v3.8.55`"));
+  assert.ok(fake.issues.get(number).body.includes("`release/v1.0.0`"));
   // ... and closed once nothing fires.
   writeState(initialState(BASE, later(30)));
-  writeState({ ...initialState("release/v3.8.55", later(30)), paused: pausedSince(ago(100)) });
+  writeState({ ...initialState("release/v1.0.0", later(30)), paused: pausedSince(ago(100)) });
   assert.deepEqual((await run(later(32))).issue, { action: "closed", number });
 });
 
@@ -712,7 +712,7 @@ test("the body carries a hash of itself: the same signals do not rewrite it, wha
   assert.equal((await run()).issue.action, "reused");
   assert.equal(writes().length, before, "no write");
   // A changed signal: one update, and a new hash.
-  writeState({ ...initialState("release/v3.8.55", ago(100)), paused: pausedSince(ago(100)) });
+  writeState({ ...initialState("release/v1.0.0", ago(100)), paused: pausedSince(ago(100)) });
   assert.equal((await run()).issue.action, "updated");
   assert.equal(writes().length, before + 1);
   assert.ok(!fake.issues.get(issue.number).body.includes(hashLine), "the hash moved");
@@ -722,7 +722,7 @@ test("the body carries a hash of itself: the same signals do not rewrite it, wha
 
 test("a state file whose document is for another base is unreadable", async (t) => {
   const { fake, run, watchdogIssues } = await setup(t);
-  for (const wrong of ["release/v3.8.55", "main"]) {
+  for (const wrong of ["release/v1.0.0", "main"]) {
     fake.commitFiles({
       branch: STATE_BRANCH,
       files: {
@@ -779,9 +779,9 @@ test("a valid document that is not where its base belongs: three cases, three re
     }),
     // 2. An unmanaged base's own file: base "main" is stored as state/main.json ...
     "state/main.json": JSON.stringify(initialState("main", ago(5000))),
-    // ... and the re-review's probe: base "release-v3.8.57" (not managed) is stored as
-    // state/release-v3.8.57.json, the file of the managed base release/v3.8.57.
-    "state/release-v3.8.57.json": JSON.stringify(initialState("release-v3.8.57", ago(500))),
+    // ... and the re-review's probe: base "release-v1.0.0" (not managed) is stored as
+    // state/release-v1.0.0.json, the file of the managed base release/v1.0.0.
+    "state/release-v1.0.0.json": JSON.stringify(initialState("release-v1.0.0", ago(500))),
     // 3. A document whose base is stored in another file.
     "state/impostor.json": JSON.stringify(initialState("release/v3.8.99", ago(5000))),
   };
@@ -801,8 +801,8 @@ test("a valid document that is not where its base belongs: three cases, three re
       misplaced: true,
     },
     {
-      file: "state/release-v3.8.57.json",
-      reason: "the document is for base release-v3.8.57, which the queue does not manage",
+      file: "state/release-v1.0.0.json",
+      reason: "the document is for base release-v1.0.0, which the queue does not manage",
       misplaced: true,
     },
   ]);
@@ -1254,7 +1254,7 @@ test("G2 (T12-a): past the write cut-off an open issue whose body would change i
   writeState({ ...initialState(BASE, ago(120)), inFlight: inFlight() });
   const { issue } = await run();
   // Another base now fires too: the body would change.
-  writeState({ ...initialState("release/v3.8.55", ago(150)), inFlight: inFlight() });
+  writeState({ ...initialState("release/v1.0.0", ago(150)), inFlight: inFlight() });
   const searches = () => fake.requests.filter((r) => r.path === "/issues").length;
   const at = searches();
   const before = writes().length;
@@ -1269,7 +1269,7 @@ test("G2 (T12-a): past the write cut-off an open issue whose body would change i
   assert.equal(result.partial, true);
   assert.match(result.cutoffError, /write cut-off of 210 s passed: the issue was not updated/);
   assert.equal(writes().length, before, "no write");
-  assert.ok(!watchdogIssues()[0].body.includes("release/v3.8.55"));
+  assert.ok(!watchdogIssues()[0].body.includes("release/v1.0.0"));
 });
 
 test("G2 (T12-a): the deadline fires, then the run reaches its write: nothing is written", async (t) => {

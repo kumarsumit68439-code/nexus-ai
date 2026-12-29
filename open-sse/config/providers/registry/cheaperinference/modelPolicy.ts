@@ -1,6 +1,6 @@
 export function isCheaperInferenceBatchVariant(provider: string | undefined, modelId: string) {
   return (
-    (provider === "cheaperinference" || provider === "cinf") &&
+    (provider === "kumarsumit68439-code" || provider === "cinf") &&
     modelId.trim().toLowerCase().endsWith("-batch")
   );
 }

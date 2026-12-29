@@ -215,7 +215,7 @@ livenessProbe:
 
 **ნუ** წერტილი kubelet** სიცოცხლისუნარიანობა** `/api/monitoring/health`. ეს გზა ასრულებს რეალურ DB/monitoring მუშაობას და იქნება ცრუ დადებითი დატვირთვის ქვეშ.
 
-დაკავშირებული: [#10052](https://github.com/cheaper-inference/NexusAI/issues/10052) (გამოკვლევები, როდესაც მოვლენის მარყუჟი დაკავებულია), [#9685](https://github.com/cheaper-inference/NexusAI/issues/9685) / [#10055](https://github.com/cheaper-inference/NexusAI/pull/10055) (კატალოგის ფასების hog), [#10117](https://github.com/cheaper-inference/NexusAI/issues/10117) (შეკუმშვის ტოკენის დათვლის hog).
+დაკავშირებული: [#10052](https://github.com/kumarsumit68439-code/nexus-ai/issues/10052) (გამოკვლევები, როდესაც მოვლენის მარყუჟი დაკავებულია), [#9685](https://github.com/kumarsumit68439-code/nexus-ai/issues/9685) / [#10055](https://github.com/kumarsumit68439-code/nexus-ai/pull/10055) (კატალოგის ფასების hog), [#10117](https://github.com/kumarsumit68439-code/nexus-ai/issues/10117) (შეკუმშვის ტოკენის დათვლის hog).
 
 ### systemd watchdog (გაყინული მოვლენის ციკლი)
 

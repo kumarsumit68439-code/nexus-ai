@@ -36,7 +36,7 @@ npm run test:e2e           # neobavezno, ali preporučeno
 
 `npm-publish.yml` objavljuje kroz** npm Trusted Publishing (OIDC)** prema zadanim postavkama: `stage-npm` posao (udomljen na github-u) razmjenjuje GitHub-ov id-token za kratkotrajnu npm vjerodajnicu za to pokretanje — nema dugotrajnog npm tokena u tajnama repozitorija, nema 2FA upita, priloženo porijeklo. To je zaobilaženje npm sankcija sada kada se tokeni koji preskaču 2FA povlače iz upotrebe; vraća potpuno automatski tijek koji je projekt imao do v3.8.48 uz zadržavanje WS1.3 jamstva (procurio token ne može se objaviti sam — ne postoji token).
 
-**Jednokratna postavka (vlasnik):** npmjs.com → paket `nexusai` → postavke → _Trusted Publisher_ → GitHub: vlasnik `diegosouzapw`, repo `NexusAI`, tijek rada `npm-publish.yml` (okruženje: nema). Dok to ne postoji, automatski korak ne uspijeva s `ENEEDAUTH`: ponovno slanje s `publish_mode=staged` (ispod) ili `direct`.
+**Jednokratna postavka (vlasnik):** npmjs.com → paket `nexusai` → postavke → _Trusted Publisher_ → GitHub: vlasnik `kumarsumit68439-code`, repo `NexusAI`, tijek rada `npm-publish.yml` (okruženje: nema). Dok to ne postoji, automatski korak ne uspijeva s `ENEEDAUTH`: ponovno slanje s `publish_mode=staged` (ispod) ili `direct`.
 
 Pošaljite `npm-publish.yml` na referencu kandidata sa `dry_run=true` da biste potvrdili njegovu arhivu i instalirali matricu bez objavljivanja. Sažetak izvođenja bilježi SHA-256.
 
@@ -59,9 +59,9 @@ Tijek rada npm-publish više ne objavljuje izravno: pokreće zapakirani tarball 
 
 **Docker Hub `latest` (potrebno na svakoj stabilnoj SemVer objavi):** tijek rada `docker-publish` mora označiti** oba** `X.Y.Z` i, kada se `should-promote-latest.sh` složi ovo je najviši stabilni SemVer, `:latest` s** isti sažetak** . Nakon posla: Hub `latest` digest jednak je novom SemVer digestu i `last_updated` premješten. Ne ostavljajte `:latest` na starijoj verziji dok bilješke o izdanju govore o popravcima koji postoje samo na git-u. Sastavite brzi početak korištenja `:latest`; GitOps bi trebao nastaviti pričvršćivati `X.Y.Z`. Pogledajte [Docker kanale izdanja](../guides/DOCKER_GUIDE.md#release-channels) i #10317.
 
-**repozitorij organizacije Docker Hub (`cheaperinference/nexusai`):** Docker Hub ne može premještati repozitorij između prostora imena, tako da `diegosouzapw/nexusai` čuva svoju povijest povlačenja i svako izdanje, a `mirror-org-dockerhub` posao `docker-publish` a kopira svaku izdanu verziju (i `:latest` kada je promaknut) iz `ghcr.io/cheaper-inference/nexusai` u repozitorij organizacije. Treba `DOCKERHUB_ORG_USERNAME` / `DOCKERHUB_ORG_TOKEN` tajne; bez njih posao ostaje zelen s upozorenjem "Docker Hub org mirror skipped" i ostali registri objavljuju normalno. Da biste tamo kasnije objavili izdanu verziju, pokrenite** Akcije → Zrcaljenje Docker slike na Docker Hub org → Run workflow** sa `version=X.Y.Z` (i `promote_latest` za najvišu stabilnu verziju): kopira postojeće slike, bez ponovne izgradnje. Pregled Docker čvorišta tog repozitorija postavljen je ručno: API koji ga uređuje odbija tokene za pristup organizaciji. Zalijepite sadržaj `deploy/dockerhub/README.md`, iste datoteke koju tijek rada objave šalje `diegosouzapw/nexusai`.
+**repozitorij organizacije Docker Hub (`kumarsumit68439-code/nexusai`):** Docker Hub ne može premještati repozitorij između prostora imena, tako da `kumarsumit68439-code/nexusai` čuva svoju povijest povlačenja i svako izdanje, a `mirror-org-dockerhub` posao `docker-publish` a kopira svaku izdanu verziju (i `:latest` kada je promaknut) iz `ghcr.io/cheaper-inference/nexusai` u repozitorij organizacije. Treba `DOCKERHUB_ORG_USERNAME` / `DOCKERHUB_ORG_TOKEN` tajne; bez njih posao ostaje zelen s upozorenjem "Docker Hub org mirror skipped" i ostali registri objavljuju normalno. Da biste tamo kasnije objavili izdanu verziju, pokrenite** Akcije → Zrcaljenje Docker slike na Docker Hub org → Run workflow** sa `version=X.Y.Z` (i `promote_latest` za najvišu stabilnu verziju): kopira postojeće slike, bez ponovne izgradnje. Pregled Docker čvorišta tog repozitorija postavljen je ručno: API koji ga uređuje odbija tokene za pristup organizaciji. Zalijepite sadržaj `deploy/dockerhub/README.md`, iste datoteke koju tijek rada objave šalje `kumarsumit68439-code/nexusai`.
 
-Isti tijek rada također kopira svako izdanje u naslijeđeni GHCR paket `ghcr.io/diegosouzapw/nexusai` do 2027-06-30, tako da se instalacije koje su još uvijek prikvačene na njega stalno ažuriraju; njegov indeks nosi opis "premješteno u `ghcr.io/cheaper-inference/nexusai`". Treba `GHCR_LEGACY_TOKEN` tajnu (klasični osobni pristupni token `diegosouzapw` sa `write:packages`); bez njega taj posao preskače s upozorenjem "Legacy GHCR mirror skipped".
+Isti tijek rada također kopira svako izdanje u naslijeđeni GHCR paket `ghcr.io/kumarsumit68439-code/nexusai` do 2027-06-30, tako da se instalacije koje su još uvijek prikvačene na njega stalno ažuriraju; njegov indeks nosi opis "premješteno u `ghcr.io/cheaper-inference/nexusai`". Treba `GHCR_LEGACY_TOKEN` tajnu (klasični osobni pristupni token `kumarsumit68439-code` sa `write:packages`); bez njega taj posao preskače s upozorenjem "Legacy GHCR mirror skipped".
 
 ### Slika kandidata za smrznuto izdanje
 
@@ -71,7 +71,7 @@ Isti tijek rada također kopira svako izdanje u naslijeđeni GHCR paket `ghcr.io
 
 Nakon što tijek rada dosegne zadanu granu, [tijek rada slike DigitalOcean Marketplace](../../.github/workflows/digitalocean-marketplace.yml) može slijediti uspješan** Objavi na Docker Hubu** pokrenuti za stabilnu oznaku. Varijabla spremišta `DO_MARKETPLACE_AUTO` zadana je za ručno slanje samo kada nije postavljena ili `off`. Koristite `build` za snimku i HTTPS dimni test ili `submit` da također pošaljete testiranu snimku na pregled. Automatsko pokretanje preskače verzije s postojećom snimkom.
 
-Ručno slanje s verzijom izdanja za ponovnu izgradnju. Zadana `submit=false` verzija i dimni testovi; `submit=true` također podnosi. Oba okidača zahtijevaju podudarne sažetke za oznaku izdanja i `cheaperinference/nexusai:latest`. Pogledajte [komplet slika](../../deploy/digitalocean/README.md) za vjerodajnice i potvrdu popisa.
+Ručno slanje s verzijom izdanja za ponovnu izgradnju. Zadana `submit=false` verzija i dimni testovi; `submit=true` također podnosi. Oba okidača zahtijevaju podudarne sažetke za oznaku izdanja i `kumarsumit68439-code/nexusai:latest`. Pogledajte [komplet slika](../../deploy/digitalocean/README.md) za vjerodajnice i potvrdu popisa.
 
 ## Ubrzana staza za hitne ispravke (oznaka `hotfix`)
 
@@ -385,19 +385,19 @@ Pokrenite provjeru stvarnog rezanja dok je zamrzavanje izdanja 3.9.0 još uvijek
 
 ```bash
 # 1. Dry-run on the current tip with rehearsal parameters
-npm run release:dry-run-lts-cut -- --target-version 3.8.58 --previous-tag v3.8.57 \
+npm run release:dry-run-lts-cut -- --target-version 3.8.58 --previous-tag v1.0.0 \
   --advisory freeze,base-green
 
 # 2. Execute against a FORK remote (origin, or any remote whose URL is the canonical
 #    repository, is refused; every step asks for confirmation on the terminal)
 git remote add rehearsal https://github.com/<you>/NexusAI.git
 node scripts/release/dry-run-lts-cut.mjs --execute --remote rehearsal \
-  --target-version 3.8.58 --previous-tag v3.8.57 --advisory freeze,base-green
+  --target-version 3.8.58 --previous-tag v1.0.0 --advisory freeze,base-green
 
 # 3. Exercise the dormant workflows in the fork (workflow_dispatch where the dry-run
 #    reports a canonical-repository pin), then roll back
 node scripts/release/dry-run-lts-cut.mjs --execute --rollback --remote rehearsal \
-  --target-version 3.8.58 --previous-tag v3.8.57 --advisory freeze,base-green
+  --target-version 3.8.58 --previous-tag v1.0.0 --advisory freeze,base-green
 ```
 
 Development bump commit izgrađen je s git plumbingom (nije dotaknuto radno stablo) i bumpuje istih pet datoteka kao cycle-open commit: `package.json`, `open-sse/package.json`, `electron/package.json`, `package-lock.json` i `docs/openapi.yaml`. Odjeljak `[4.0.0]` CHANGELOG i njegova i18n zrcala otvaraju se na `develop` nakon toga, prije njegovog prvog PR. Skripta se nikad ne mijenja npm dist-tags — probajte one na paketu za struganje.
@@ -410,7 +410,7 @@ Development bump commit izgrađen je s git plumbingom (nije dotaknuto radno stab
 gh workflow run preview-artifact.yml -f pr_number=<N>   # or add the `preview-artifact` label
 gh run download <run-id> --name preview-artifact-pr<N>-<sha7> --dir preview
 cd preview && sha256sum -c SHA256SUMS
-gh attestation verify nexusai-*.tgz --repo cheaper-inference/NexusAI
+gh attestation verify nexusai-*.tgz --repo kumarsumit68439-code/nexus-ai
 npm install -g ./nexusai-*.tgz                          # preview install
 ```
 

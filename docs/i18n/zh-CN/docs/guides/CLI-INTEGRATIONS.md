@@ -242,7 +242,7 @@ nexusai setup-5dive --model failover-demo --auth-profile nexusai --agent worker1
 
 API密钥已交给 5dive**标准输入**(`--api-key=-`)，因此它永远不会出现在`ps`输出中。
 
-将个人资料指向NexusAI**组合**使车队提供者进行故障转移的不是单一模型：当主要端点在[#11578](https://github.com/cheaper-inference/NexusAI/issues/11578)上记录的运行中中途发生硬故障时，代理完成了回退中的剩余步骤，并且从未出现中断。
+将个人资料指向NexusAI**组合**使车队提供者进行故障转移的不是单一模型：当主要端点在[#11578](https://github.com/kumarsumit68439-code/nexus-ai/issues/11578)上记录的运行中中途发生硬故障时，代理完成了回退中的剩余步骤，并且从未出现中断。
 
 ---
 

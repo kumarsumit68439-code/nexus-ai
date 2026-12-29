@@ -1,1 +1,1 @@
-- **feat(dashboard):** let Search Tools pick saved search and fetch combos (`model` routing with `provider` exclusivity on the Search and Scrape tabs) ([#24327](https://github.com/cheaper-inference/NexusAI/pull/24327)) — thanks @drewbitt
+- **feat(dashboard):** let Search Tools pick saved search and fetch combos (`model` routing with `provider` exclusivity on the Search and Scrape tabs) ([#24327](https://github.com/kumarsumit68439-code/nexus-ai/pull/24327)) — thanks @drewbitt

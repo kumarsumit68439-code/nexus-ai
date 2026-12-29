@@ -479,7 +479,7 @@ codex debug models --bundled       # ബണ്ടിൽ ചെയ്ത മോ�
 | സെഷൻ അക്കൗണ്ടുകൾ മാറിക്കൊണ്ടിരിക്കുന്നു / തിരിവുകൾക്കിടയിൽ പ്രോംപ്റ്റ്-കാഷെ തുടർച്ച നഷ്ടപ്പെടുന്നു | സെഷൻ അഫിനിറ്റി TTL `0` ആണ് (അപ്രാപ്തമാക്കിയത്)                                             | `sessionAffinityTtlMs`   |
 | ക്ലയൻ്റ് ഫേസിംഗ് പ്രോംപ്റ്റ് ഇല്ലാതെ കണക്ഷൻ മദ്ധ്യത്തിൽ യുക്തിസഹമായി മരിക്കുന്നു                   | സ്ട്രീം നിഷ്ക്രിയ വാച്ച്ഡോഗ് 10 മിനിറ്റിന് ശേഷം അപ്സ്ട്രീം ചങ്ക് ഇല്ലാതെ പ്രവർത്തിക്കുന്നു | `STREAM_IDLE_TIMEOUT_MS` |
 
-ബന്ധപ്പെട്ട ചർച്ചകൾ: [#7126](https://github.com/cheaper-inference/NexusAI/discussions/7126) (ലോംഗ് ടാസ്ക് ഡ്രോപ്പുകൾ), [#5718](https://github.com/cheaper-inference/NexusAI/discussions/5718) (എന്തുകൊണ്ട് അഫിനിറ്റി ഡിഫോൾട്ട് ഓഫ് ചെയ്യുന്നു). ട്രാക്കിംഗ്: [#7287](https://github.com/cheaper-inference/NexusAI/issues/7287).
+ബന്ധപ്പെട്ട ചർച്ചകൾ: [#7126](https://github.com/kumarsumit68439-code/nexus-ai/discussions/7126) (ലോംഗ് ടാസ്ക് ഡ്രോപ്പുകൾ), [#5718](https://github.com/kumarsumit68439-code/nexus-ai/discussions/5718) (എന്തുകൊണ്ട് അഫിനിറ്റി ഡിഫോൾട്ട് ഓഫ് ചെയ്യുന്നു). ട്രാക്കിംഗ്: [#7287](https://github.com/kumarsumit68439-code/nexus-ai/issues/7287).
 
 ### 1. സെഷൻ അഫിനിറ്റി — ഒരു സംഭാഷണം ഒരു അക്കൗണ്ടിലേക്ക് പിൻ ചെയ്യുക
 

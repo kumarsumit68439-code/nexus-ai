@@ -27,7 +27,7 @@ UI/UX, i18n, CLI, βάση δεδομένων και build/deploy στα συμ�
 ### Κλωνοποίηση & Εγκατάσταση
 
 ```bash
-git clone https://github.com/cheaper-inference/NexusAI.git
+git clone https://github.com/kumarsumit68439-code/nexus-ai.git
 cd NexusAI
 npm ci --ignore-scripts
 npm run setup:dev
@@ -407,7 +407,7 @@ docs/
 
 6. Ανοίξτε το PR και προσθέστε `Closes #<issue>` στην περιγραφή του.
 
-[Αναφέρετε μια αλλαγή σε ένα δωρεάν πρόγραμμα](https://github.com/cheaper-inference/NexusAI/issues/new?template=free_tier_change.yml). Όταν είναι ενεργοποιημένη η εγγραφή προβλημάτων, ο ημερήσιος ανιχνευτής ανοίγει ζητήματα `catalog-drift` που μπορεί να βρει ο καθένας.
+[Αναφέρετε μια αλλαγή σε ένα δωρεάν πρόγραμμα](https://github.com/kumarsumit68439-code/nexus-ai/issues/new?template=free_tier_change.yml). Όταν είναι ενεργοποιημένη η εγγραφή προβλημάτων, ο ημερήσιος ανιχνευτής ανοίγει ζητήματα `catalog-drift` που μπορεί να βρει ο καθένας.
 
 ---
 
@@ -446,4 +446,4 @@ docs/
 - **API Αναφορά** : Βλέπε [`docs/reference/API_REFERENCE.md`](docs/reference/API_REFERENCE.md)
 - **Έγγραφα ασφαλείας** : [`docs/security/CLI_TOKEN.md`](docs/security/CLI_TOKEN.md), [`docs/security/ROUTE_GUARD_TIERS.md`](docs/security/ROUTE_GUARD_TIERS.md), [`docs/security/ERROR_SANITIZATION.md`](docs/security/ERROR_SANITIZATION.md), [`docs/security/PUBLIC_CREDS.md`](docs/security/PUBLIC_CREDS.md)
 - **Έγγραφα λειτουργιών** : [`docs/ops/SQLITE_RUNTIME.md`](docs/ops/SQLITE_RUNTIME.md)
-- **Θέματα** : [github.com/cheaper-inference/NexusAI/issues](https://github.com/cheaper-inference/NexusAI/issues)
+- **Θέματα** : [github.com/kumarsumit68439-code/nexus-ai/issues](https://github.com/kumarsumit68439-code/nexus-ai/issues)

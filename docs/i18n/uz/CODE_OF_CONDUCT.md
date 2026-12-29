@@ -41,8 +41,8 @@ Ushbu Xulq-atvor kodeksi hamjamiyatning barcha makonlarida, shuningdek, shaxs ja
 ## Amalga oshirish
 
 Qo'pollik, ta'qib qilish yoki boshqa yo'l bilan qabul qilib bo'lmaydigan xatti-harakatlar holatlari to'g'risida maxsus xavfsizlik bo'yicha maslahatchi ochish orqali ijro uchun mas'ul bo'lgan jamoa rahbarlariga xabar berilishi mumkin.
-<https://github.com/cheaper-inference/NexusAI/security/advisories/new>
-yoki xizmat ko'rsatuvchiga diegosouza.pw@outlook.com elektron pochta orqali. Xavfsizlikka sezgir hodisalar uchun [`SECURITY.md`](SECURITY.md) qarang. Barcha shikoyatlar tez va adolatli ko'rib chiqiladi va tekshiriladi.
+<https://github.com/kumarsumit68439-code/nexus-ai/security/advisories/new>
+yoki xizmat ko'rsatuvchiga sumitjilowa34@gmail.com elektron pochta orqali. Xavfsizlikka sezgir hodisalar uchun [`SECURITY.md`](SECURITY.md) qarang. Barcha shikoyatlar tez va adolatli ko'rib chiqiladi va tekshiriladi.
 
 Jamiyatning barcha yetakchilari har qanday voqea haqida muxbirning shaxsiy hayoti va xavfsizligini hurmat qilishlari shart.
 

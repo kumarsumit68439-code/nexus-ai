@@ -36,7 +36,7 @@ npm run test:e2e           # nav obligāti, bet ir ieteicams
 
 `npm-publish.yml` publicē caur** npm Trusted Publishing (OIDC)** pēc noklusējuma: `stage-npm` uzdevums (hosted github) apmaina GitHub id-tokenu pret īslaicīgu npm pilnvaru šai izpildei. — nav ilgstošas npm pilnvaras repozitorija noslēpumos, nav 2FA uzvednes, ir pievienota izcelsme. Tā ir apiet npm sankcijas tagad, kad marķieri, kas izlaiž 2FA, tiek anulēti; tas atjauno pilnībā automātisko plūsmu, kas projektam bija līdz v3.8.48, vienlaikus saglabājot WS1.3 garantiju (noplūdušu marķieri nevar publicēt atsevišķi, — nav marķiera).
 
-**Vienreizēja iestatīšana (īpašnieks):** npmjs.com → pakotne `nexusai` → Iestatījumi → _Trusted Publisher_ → GitHub: īpašnieks `diegosouzapw`, repo `NexusAI`, darbplūsma `npm-publish.yml` (vide: nav). Kamēr tas nepastāv, automātiskā darbība neizdodas, izmantojot `ENEEDAUTH`: atkārtoti nosūtīt ar `publish_mode=staged` (zemāk) vai `direct`.
+**Vienreizēja iestatīšana (īpašnieks):** npmjs.com → pakotne `nexusai` → Iestatījumi → _Trusted Publisher_ → GitHub: īpašnieks `kumarsumit68439-code`, repo `NexusAI`, darbplūsma `npm-publish.yml` (vide: nav). Kamēr tas nepastāv, automātiskā darbība neizdodas, izmantojot `ENEEDAUTH`: atkārtoti nosūtīt ar `publish_mode=staged` (zemāk) vai `direct`.
 
 Nosūtiet `npm-publish.yml` uz kandidāta atsauci ar `dry_run=true`, lai apstiprinātu tā tarbolu un instalētu matricu bez publicēšanas. Darbības kopsavilkums ieraksta SHA-256.
 
@@ -59,9 +59,9 @@ npm-publish darbplūsma vairs nepublicē tiešu: tā sāknēt pakotnes tarbolu (
 
 **Docker Hub `latest` (nepieciešams katrā stabilā SemVer publicēšanā):** `docker-publish` darbplūsmai ir jāatzīmē** gan** `X.Y.Z` un, ja `should-promote-latest.sh` piekrīt, tas ir visaugstākais stabilais SemVer, `:latest` ar** tas pats īssavilkums** . Pēc darba: centrmezgla `latest` īssavilkums ir vienāds ar jauno SemVer īssavilkumu un `last_updated` pārvietots. Neatstājiet `:latest` vecākā būvniecībā, kamēr piezīmēs par laidienu ir runāts par labojumiem, kas pastāv tikai vietnē git. Veidot īsos pamācības izmantojiet `:latest`; GitOps ir jāturpina piespraust `X.Y.Z`. Skatiet [Docker izlaišanas kanālus](../guides/DOCKER_GUIDE.md#release-channels) un #10317.
 
-**Docker Hub organizācijas repozitorijs (`cheaperinference/nexusai`):** Docker Hub nevar pārvietot repozitoriju starp nosaukumvietām, tāpēc `diegosouzapw/nexusai` saglabā savu izvilkšanas vēsturi un katru izlaidumu, un `mirror-org-dockerhub` uzdevums `docker-publish` kopē katru izlaisto versiju (un `:latest` kad tas tiek paaugstināts) no `ghcr.io/cheaper-inference/nexusai` uz organizācijas repozitoriju. Tam nepieciešami `DOCKERHUB_ORG_USERNAME` / `DOCKERHUB_ORG_TOKEN` noslēpumi; bez tiem darbs paliek zaļš ar brīdinājumu "Docker Hub org spogulis izlaists", un pārējie reģistri publicē normāli. Lai vēlāk tur publicētu izlaisto versiju, palaidiet** Darbības → Spoguļot Docker attēlu uz Docker Hub org → Palaist darbplūsmu** ar `version=X.Y.Z` (un `promote_latest` augstākajai stabilajai versijai): tas kopē esošos attēlus, bez pārbūves. Šīs krātuves Docker hub pārskats ir iestatīts manuāli: API, kas to rediģē, noraida organizācijas piekļuves pilnvaras. Ielīmējiet `deploy/dockerhub/README.md` saturu — to pašu failu, ko publicēšanas darbplūsma nosūta uz `diegosouzapw/nexusai`.
+**Docker Hub organizācijas repozitorijs (`kumarsumit68439-code/nexusai`):** Docker Hub nevar pārvietot repozitoriju starp nosaukumvietām, tāpēc `kumarsumit68439-code/nexusai` saglabā savu izvilkšanas vēsturi un katru izlaidumu, un `mirror-org-dockerhub` uzdevums `docker-publish` kopē katru izlaisto versiju (un `:latest` kad tas tiek paaugstināts) no `ghcr.io/cheaper-inference/nexusai` uz organizācijas repozitoriju. Tam nepieciešami `DOCKERHUB_ORG_USERNAME` / `DOCKERHUB_ORG_TOKEN` noslēpumi; bez tiem darbs paliek zaļš ar brīdinājumu "Docker Hub org spogulis izlaists", un pārējie reģistri publicē normāli. Lai vēlāk tur publicētu izlaisto versiju, palaidiet** Darbības → Spoguļot Docker attēlu uz Docker Hub org → Palaist darbplūsmu** ar `version=X.Y.Z` (un `promote_latest` augstākajai stabilajai versijai): tas kopē esošos attēlus, bez pārbūves. Šīs krātuves Docker hub pārskats ir iestatīts manuāli: API, kas to rediģē, noraida organizācijas piekļuves pilnvaras. Ielīmējiet `deploy/dockerhub/README.md` saturu — to pašu failu, ko publicēšanas darbplūsma nosūta uz `kumarsumit68439-code/nexusai`.
 
-Tā pati darbplūsma arī kopē katru laidienu uz mantoto GHCR pakotni `ghcr.io/diegosouzapw/nexusai` līdz 2027.06.30., tāpēc tai joprojām piestiprinātās instalācijas tiek atjauninātas. tā indeksam ir apraksts "pārvietots uz `ghcr.io/cheaper-inference/nexusai`". Tam nepieciešams `GHCR_LEGACY_TOKEN` noslēpums (klasisks `diegosouzapw` personiskās piekļuves marķieris ar `write:packages`); bez tā, ka darbs tiek izlaists ar brīdinājumu "Legacy GHCR spogulis izlaists".
+Tā pati darbplūsma arī kopē katru laidienu uz mantoto GHCR pakotni `ghcr.io/kumarsumit68439-code/nexusai` līdz 2027.06.30., tāpēc tai joprojām piestiprinātās instalācijas tiek atjauninātas. tā indeksam ir apraksts "pārvietots uz `ghcr.io/cheaper-inference/nexusai`". Tam nepieciešams `GHCR_LEGACY_TOKEN` noslēpums (klasisks `kumarsumit68439-code` personiskās piekļuves marķieris ar `write:packages`); bez tā, ka darbs tiek izlaists ar brīdinājumu "Legacy GHCR spogulis izlaists".
 
 ### Iesaldētā izlaiduma kandidāta attēls
 
@@ -71,7 +71,7 @@ Tā pati darbplūsma arī kopē katru laidienu uz mantoto GHCR pakotni `ghcr.io/
 
 Kad darbplūsma sasniedz noklusējuma atzaru, [DigitalOcean Marketplace attēla darbplūsma](../../.github/workflows/digitalocean-marketplace.yml) var turpināties veiksmīgi** Publicēt vietnē Docker Hub** palaist stabilu tagu. Repozitorija mainīgajam `DO_MARKETPLACE_AUTO` pēc noklusējuma ir manuāla nosūtīšana tikai tad, ja ir atiestatīts vai `off`. Izmantojiet `build` momentuzņēmumam un HTTPS dūmu pārbaudei vai `submit`, lai arī nosūtītu pārbaudīto momentuzņēmumu pārskatīšanai. Automātiski palaiž versijas ar esošu momentuzņēmumu.
 
-Manuāli nosūtiet kopā ar laidiena versiju, lai atjaunotu. Noklusējuma `submit=false` būvē un dūmu pārbaudes; `submit=true` arī iesniedz. Abiem aktivizētājiem ir nepieciešami atbilstoši laidiena taga un `cheaperinference/nexusai:latest` īssavilkumi. Skatiet [attēlu komplektu](../../deploy/digitalocean/README.md), lai iegūtu akreditācijas datus un ieraksta verifikāciju.
+Manuāli nosūtiet kopā ar laidiena versiju, lai atjaunotu. Noklusējuma `submit=false` būvē un dūmu pārbaudes; `submit=true` arī iesniedz. Abiem aktivizētājiem ir nepieciešami atbilstoši laidiena taga un `kumarsumit68439-code/nexusai:latest` īssavilkumi. Skatiet [attēlu komplektu](../../deploy/digitalocean/README.md), lai iegūtu akreditācijas datus un ieraksta verifikāciju.
 
 ## Ātrā kritisko labojumu plūsma (etiķete `hotfix`)
 
@@ -385,19 +385,19 @@ Palaidiet īsto griezumu sausajā režīmā, kamēr 3.9.0 izlaiduma iesaldēšan
 
 ```bash
 # 1. Dry-run on the current tip with rehearsal parameters
-npm run release:dry-run-lts-cut -- --target-version 3.8.58 --previous-tag v3.8.57 \
+npm run release:dry-run-lts-cut -- --target-version 3.8.58 --previous-tag v1.0.0 \
   --advisory freeze,base-green
 
 # 2. Execute against a FORK remote (origin, or any remote whose URL is the canonical
 #    repository, is refused; every step asks for confirmation on the terminal)
 git remote add rehearsal https://github.com/<you>/NexusAI.git
 node scripts/release/dry-run-lts-cut.mjs --execute --remote rehearsal \
-  --target-version 3.8.58 --previous-tag v3.8.57 --advisory freeze,base-green
+  --target-version 3.8.58 --previous-tag v1.0.0 --advisory freeze,base-green
 
 # 3. Exercise the dormant workflows in the fork (workflow_dispatch where the dry-run
 #    reports a canonical-repository pin), then roll back
 node scripts/release/dry-run-lts-cut.mjs --execute --rollback --remote rehearsal \
-  --target-version 3.8.58 --previous-tag v3.8.57 --advisory freeze,base-green
+  --target-version 3.8.58 --previous-tag v1.0.0 --advisory freeze,base-green
 ```
 
 Izstrādes izsitumu izpilde ir veidota, izmantojot git santehniku (nav pieskarties nevienam darba kokam), un tā izciļ tos pašus piecus failus kā cikliskā atvēršana: `package.json`, `open-sse/package.json`, `electron/package.json`, `package-lock.json` un `docs/openapi.yaml`. `[4.0.0]` CHANGELOG sadaļa un tās i18n spoguļi tiek atvērti `develop` pēc tam, pirms tā pirmā PR. Skripts nekad nemainās npm dist-tags — atkārto tos, kas atrodas uz iepakojuma.
@@ -410,7 +410,7 @@ Izstrādes izsitumu izpilde ir veidota, izmantojot git santehniku (nav pieskarti
 gh workflow run preview-artifact.yml -f pr_number=<N>   # or add the `preview-artifact` label
 gh run download <run-id> --name preview-artifact-pr<N>-<sha7> --dir preview
 cd preview && sha256sum -c SHA256SUMS
-gh attestation verify nexusai-*.tgz --repo cheaper-inference/NexusAI
+gh attestation verify nexusai-*.tgz --repo kumarsumit68439-code/nexus-ai
 npm install -g ./nexusai-*.tgz                          # preview install
 ```
 

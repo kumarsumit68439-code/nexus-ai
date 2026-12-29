@@ -40,7 +40,7 @@ export default function HeroSection() {
             {t("getStarted")}
           </button>
           <a
-            href="https://github.com/cheaper-inference/NexusAI"
+            href="https://github.com/kumarsumit68439-code/nexus-ai"
             target="_blank"
             rel="noopener noreferrer"
             className="w-full sm:w-auto h-12 px-8 rounded-lg border border-border bg-surface hover:bg-surface-2 text-text-main text-base font-semibold transition-all flex items-center justify-center gap-2"

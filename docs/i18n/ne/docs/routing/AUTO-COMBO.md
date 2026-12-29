@@ -160,7 +160,7 @@ Intelligent Auto सम्पादकले वैकल्पिक प्र�
 
 ## वास्तविक मोडल आइडीसँग मिल्ने कम्बो नामहरू
 
-`name` वास्तविक मोडल आइडी (जस्तै, `gpt-5.5`) सँग ठ्याक्कै समान भएको कम्बो **जानाजानी अपनाइएको र समर्थित ढाँचा** हो, बग होइन: यो [#6940](https://github.com/cheaper-inference/NexusAI/issues/6940) मा दस्तावेजीकृत प्रति-मोडल-आइडी प्रदायक फलब्याकको संयन्त्र हो। कम्बो रिजोल्युसन bare-model-id रिजोल्युसनभन्दा पहिले जाँचिने भएकाले (`src/sse/services/model.ts` मा `getComboForModel()`), bare id `gpt-5.5` का लागि गरिएको अनुरोध सिधै एउटै प्रदायकमा नपुगी कम्बोका लक्ष्यहरू (जस्तै, `acme-responses/gpt-5.5`, `backup-responses/gpt-5.5`) मार्फत रुट गरिन्छ — यसले [#3227/#3233](https://github.com/cheaper-inference/NexusAI/issues/3227) का लागि बनाइएको कम्बो-before-rewrite प्राथमिकता पुनः प्रयोग गर्छ र `tests/unit/responses-combo-resolution-3227.test.ts` तथा `tests/unit/combo-name-codex-responses-rewrite.test.ts` द्वारा रिग्रेसन-परीक्षण गरिएको छ।
+`name` वास्तविक मोडल आइडी (जस्तै, `gpt-5.5`) सँग ठ्याक्कै समान भएको कम्बो **जानाजानी अपनाइएको र समर्थित ढाँचा** हो, बग होइन: यो [#6940](https://github.com/kumarsumit68439-code/nexus-ai/issues/6940) मा दस्तावेजीकृत प्रति-मोडल-आइडी प्रदायक फलब्याकको संयन्त्र हो। कम्बो रिजोल्युसन bare-model-id रिजोल्युसनभन्दा पहिले जाँचिने भएकाले (`src/sse/services/model.ts` मा `getComboForModel()`), bare id `gpt-5.5` का लागि गरिएको अनुरोध सिधै एउटै प्रदायकमा नपुगी कम्बोका लक्ष्यहरू (जस्तै, `acme-responses/gpt-5.5`, `backup-responses/gpt-5.5`) मार्फत रुट गरिन्छ — यसले [#3227/#3233](https://github.com/kumarsumit68439-code/nexus-ai/issues/3227) का लागि बनाइएको कम्बो-before-rewrite प्राथमिकता पुनः प्रयोग गर्छ र `tests/unit/responses-combo-resolution-3227.test.ts` तथा `tests/unit/combo-name-codex-responses-rewrite.test.ts` द्वारा रिग्रेसन-परीक्षण गरिएको छ।
 
 वास्तविक मोडल आइडीलाई छायामा पार्ने नाममा कम्बो सिर्जना वा पुनःनामकरण गर्न **कहिल्यै अस्वीकार गरिँदैन** — यसो गर्दा यो दस्तावेजीकृत कार्यप्रवाह भङ्ग हुनेछ। यसको सट्टा (#8530), (नयाँ) नाम वास्तविक मोडल आइडीसँग ठोक्किँदा `POST /api/combos` र `PUT /api/combos/[id]` ले प्रतिक्रियामा गैर-अवरोधकारी `warning` फिल्ड थप्छन्:
 
@@ -192,7 +192,7 @@ curl -X POST http://localhost:20128/v1/chat/completions \
 - **`auto` ले तपाईंका कम्बोहरू प्रयोग गर्दैन।** `auto`/`auto/*` ले आफ्नै शून्य-कन्फिगरेसन उम्मेदवार पूल बनाउँछ र कम्बोको नाम शाब्दिक रूपमा `auto` भएमा मात्र सुरक्षित गरिएका कम्बोहरू हेर्छ (सिफारिस गरिएको छैन)। कम्बोमार्फत रुट गर्न यसको ठ्याक्कै नाम पठाउनुहोस् — `auto` होइन।
 - **`openrouter/auto` वास्तविक सशुल्क OpenRouter उत्पादन हो** ("Auto Best Available"), NexusAI को एलियास होइन। यो OpenRouter रजिस्ट्री (`open-sse/config/providers/registry/openrouter/index.ts`) को एक मात्र स्थिर मोडेल प्रविष्टि हो र यसको बिल छुट्टै लाग्छ। `auto` पूलबाट यसलाई हटाउन सेटिङहरू → रुटिङ → सशुल्क मोडेलहरू लुकाउनुहोस् प्रयोग गर्नुहोस्।
 
-यसले दस्तावेजीकरण गरेको मूल भ्रमका लागि [#7992](https://github.com/cheaper-inference/NexusAI/issues/7992) र [#7111](https://github.com/cheaper-inference/NexusAI/issues/7111) हेर्नुहोस्।
+यसले दस्तावेजीकरण गरेको मूल भ्रमका लागि [#7992](https://github.com/kumarsumit68439-code/nexus-ai/issues/7992) र [#7111](https://github.com/kumarsumit68439-code/nexus-ai/issues/7111) हेर्नुहोस्।
 
 <a id="how-it-works-persisted-auto-combos"></a>
 

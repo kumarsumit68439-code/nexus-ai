@@ -17,7 +17,7 @@
 - എ** കാനോനിക്കൽ ID** (`omni-auth`, `cli-serve`, മുതലായവ)
 - എ**SKILL.md** YAML ഫ്രണ്ട്മാറ്റർ (`name`, `description`) + റിച്ച് മാർക്ക്ഡൗൺ ബോഡി ഉപയോഗിച്ച് `skills/{id}/SKILL.md` ൽ ഫയൽ ചെയ്യുക
 - **REST അവസാന പോയിൻ്റുകൾ** (API കഴിവുകൾ) അല്ലെങ്കിൽ**CLI ഉപകമാൻഡുകൾ** (CLI കഴിവുകൾ) OpenAPI സ്പെക്കിൽ നിന്നും CLI രജിസ്ട്രിയിൽ നിന്നും ഉരുത്തിരിഞ്ഞതാണ്
-- എ**GitHub റോ URL** തത്സമയം ലഭ്യമാക്കുന്നതിന്: `https://raw.githubusercontent.com/cheaper-inference/NexusAI/refs/heads/main/skills/{id}/SKILL.md`
+- എ**GitHub റോ URL** തത്സമയം ലഭ്യമാക്കുന്നതിന്: `https://raw.githubusercontent.com/kumarsumit68439-code/nexus-ai/refs/heads/main/skills/{id}/SKILL.md`
 
 ---
 
@@ -243,7 +243,7 @@ table = resp.json()["result"]["artifacts"][0]["content"]
 ### 4. നേരിട്ടുള്ള GitHub raw Fatch (സെർവർ ആവശ്യമില്ല)
 
 ```bash
-BASE="https://raw.githubusercontent.com/cheaper-inference/NexusAI/refs/heads/main/skills"
+BASE="https://raw.githubusercontent.com/kumarsumit68439-code/nexus-ai/refs/heads/main/skills"
 curl "${BASE}/omni-providers/SKILL.md"
 ```
 

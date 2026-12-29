@@ -13,7 +13,7 @@ import { StoreEditionProvider } from "@/shared/hooks/useStoreEdition";
 
 const STORAGE_KEY = "nexusai-vscode-copilot-banner-dismissed-v1";
 const MARKETPLACE_URL =
-  "https://marketplace.visualstudio.com/items?itemName=diegosouzapw.omnicopilot";
+  "https://marketplace.visualstudio.com/items?itemName=kumarsumit68439-code.omnicopilot";
 
 vi.mock("next-intl", () => ({ useTranslations: () => (k: string) => k }));
 

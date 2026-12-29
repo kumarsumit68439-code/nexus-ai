@@ -16,7 +16,7 @@ const LAYOUT = path.resolve(__dirname, "../../../src/app/docs/layout.tsx");
 describe("docs GitHub nav link", () => {
   it("is an external icon link named GitHub", () => {
     expect(docsGithubLink.type).toBe("icon");
-    expect(docsGithubLink.url).toBe("https://github.com/cheaper-inference/NexusAI");
+    expect(docsGithubLink.url).toBe("https://github.com/kumarsumit68439-code/nexus-ai");
     expect(docsGithubLink.label).toBe("GitHub");
     expect(docsGithubLink.text).toBe("GitHub");
     expect(docsGithubLink.external).toBe(true);

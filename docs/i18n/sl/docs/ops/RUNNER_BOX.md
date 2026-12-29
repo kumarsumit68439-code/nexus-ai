@@ -43,7 +43,7 @@ Pravilo 75 minut ne zazna gradnje, nad katero je GitHub že obupal. Ko `Runner.L
 
 ## Enote izvajalnikov: KillMode
 
-Privzeti `KillMode=process` izvajalnika pusti procese `Runner.Worker → npm → next-build` žive, ko je enota ustavljena ali znova zagnana — osirotela gradnja še naprej porablja RAM in CPE, ne da bi bila pripeta k opravilu. Vsaka enota NexusAI vsebuje dopolnilno konfiguracijo (`/etc/systemd/system/actions.runner.diegosouzapw-NexusAI.<name>.service.d/10-killmode.conf`) z nastavitvijo `KillMode=mixed`: najprej pošlje SIGTERM poslušalcu, ob `TimeoutStop` pa SIGKILL celotni kontrolni skupini. Uveljavi se ob naslednjem ponovnem zagonu enote — znova zaženite **po enega izvajalnika naenkrat in samo, ko je nedejaven**, pri čemer morata biti preverjanje nedejavnosti in ponovni zagon izvedena z istim ukazom.
+Privzeti `KillMode=process` izvajalnika pusti procese `Runner.Worker → npm → next-build` žive, ko je enota ustavljena ali znova zagnana — osirotela gradnja še naprej porablja RAM in CPE, ne da bi bila pripeta k opravilu. Vsaka enota NexusAI vsebuje dopolnilno konfiguracijo (`/etc/systemd/system/actions.runner.kumarsumit68439-code-NexusAI.<name>.service.d/10-killmode.conf`) z nastavitvijo `KillMode=mixed`: najprej pošlje SIGTERM poslušalcu, ob `TimeoutStop` pa SIGKILL celotni kontrolni skupini. Uveljavi se ob naslednjem ponovnem zagonu enote — znova zaženite **po enega izvajalnika naenkrat in samo, ko je nedejaven**, pri čemer morata biti preverjanje nedejavnosti in ponovni zagon izvedena z istim ukazom.
 
 ## Pravila delovanja
 

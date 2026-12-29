@@ -242,7 +242,7 @@ Begge skjemaene skriver ett 5-dykk** auth-profil** , og hvert `claude` sete som 
 
 API nøkkelen overleveres til 5dive on** stdin** (`--api-key=-`), så det vises aldri i `ps` -utdata.
 
-Peker profilen mot en NexusAI** kombinasjon** snarere enn en enkelt modell er det som får flåteleverandøren failover: når det primære endepunktet gikk hardt ned midt i svingen, registrert på [#11578](https://github.com/cheaper-inference/NexusAI/issues/11578), fullførte agenten sine gjenværende trinn på reserven og kom aldri til overflaten.
+Peker profilen mot en NexusAI** kombinasjon** snarere enn en enkelt modell er det som får flåteleverandøren failover: når det primære endepunktet gikk hardt ned midt i svingen, registrert på [#11578](https://github.com/kumarsumit68439-code/nexus-ai/issues/11578), fullførte agenten sine gjenværende trinn på reserven og kom aldri til overflaten.
 
 ---
 

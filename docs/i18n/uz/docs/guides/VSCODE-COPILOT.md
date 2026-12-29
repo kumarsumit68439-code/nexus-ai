@@ -8,13 +8,13 @@
 
 |                                |                                                                                                                    |
 | ------------------------------ | ------------------------------------------------------------------------------------------------------------------ |
-| **O'rnatish (VS Code)**        | [Bozor → `diegosouzapw.omnicopilot`](https://marketplace.visualstudio.com/items?itemName=diegosouzapw.omnicopilot) |
-| **O'rnatish ( VSX ni oching)** | [Ochiq VSX](https://open-vsx.org/extension/diegosouzapw/omnicopilot) — mos til-model provayderi va APIs chat kerak |
+| **O'rnatish (VS Code)**        | [Bozor → `kumarsumit68439-code.omnicopilot`](https://marketplace.visualstudio.com/items?itemName=kumarsumit68439-code.omnicopilot) |
+| **O'rnatish ( VSX ni oching)** | [Ochiq VSX](https://open-vsx.org/extension/kumarsumit68439-code/omnicopilot) — mos til-model provayderi va APIs chat kerak |
 | **Manba / muammolar**          | [github.com/cheaper-inference/OmniCopilot](https://github.com/cheaper-inference/OmniCopilot) (MIT)                 |
 | **Talab qiladi**               | VS Code 1.104 + ( GitHub kirish yoki Copilot rejasisiz foydalanish uchun 1.122 + )                                 |
 | **Joriy nashr**                | OmniCopilot v1.5.5 ikkala do'konda (2026-12-13-da chiqarilgan)                                                     |
 
-Suratni saqlash yoqilgan** 2026-12-02 (13:25 UTC)** , joriy nashr:** 54 469 bozor oʻrnatildi** va** 23 856 ochiq VSX yuklab olish** . Bular umumiy foydalanuvchilar soni emas, balki turli xil doʻkon koʻrsatkichlari. Manbalar: [Marketplace](https://marketplace.visualstudio.com/items?itemName=diegosouzapw.omnicopilot) va [Open VSX API](https://open-vsx.org/api/diegosouzapw/omnicopilot/latest).
+Suratni saqlash yoqilgan** 2026-12-02 (13:25 UTC)** , joriy nashr:** 54 469 bozor oʻrnatildi** va** 23 856 ochiq VSX yuklab olish** . Bular umumiy foydalanuvchilar soni emas, balki turli xil doʻkon koʻrsatkichlari. Manbalar: [Marketplace](https://marketplace.visualstudio.com/items?itemName=kumarsumit68439-code.omnicopilot) va [Open VSX API](https://open-vsx.org/api/kumarsumit68439-code/omnicopilot/latest).
 
 Open VSX mavjudligi o'z-o'zidan ushbu registrdan foydalanadigan har bir muharrir bilan moslikni o'rnatmaydi. Muharrirning chat va til modeli API yordamini tekshiring.
 
@@ -90,7 +90,7 @@ npm start
 | `npm install -g nexusai` | Nashr qilingan paket o'rniga manbadan oldindan tuzilgan — to'plamini jo'natadi                                                                  |
 | Docker tasviri             | `docker build --build-arg DASHBOARD_ALLOW_EMBED=vscode -t nexusai:embed .` — Docker Hub-da oldindan o‘rnatilgan tasvirni o‘rnatish yoqilmagan |
 
-O'rnatilgan qurilmasiz sahifani ramkalashdan bosh tortsa, kengaytma javob sarlavhalaridan — tashqi brauzerga qaytganini aniqlaydi va hech narsa buzilmaydi va u bir marta aytadi. [`ENVIRONMENT.md`](../reference/ENVIRONMENT.md) ga qarang va [#10273](https://github.com/cheaper-inference/NexusAI/issues/10273) chiqaring.
+O'rnatilgan qurilmasiz sahifani ramkalashdan bosh tortsa, kengaytma javob sarlavhalaridan — tashqi brauzerga qaytganini aniqlaydi va hech narsa buzilmaydi va u bir marta aytadi. [`ENVIRONMENT.md`](../reference/ENVIRONMENT.md) ga qarang va [#10273](https://github.com/kumarsumit68439-code/nexus-ai/issues/10273) chiqaring.
 
 ---
 

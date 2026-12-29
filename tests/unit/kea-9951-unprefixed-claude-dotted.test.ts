@@ -50,15 +50,15 @@ test("with no active connection serving it, a bare hyphenated Claude id stays am
 });
 
 test("exactly one active connection serving the dotted id resolves the bare hyphenated id to it", async () => {
-  await connectWithModels("cheaperinference", ["claude-opus-5.5", "claude-sonnet-5.5"]);
+  await connectWithModels("kumarsumit68439-code", ["claude-opus-5.5", "claude-sonnet-5.5"]);
 
   const opus = await getModelInfoCore("claude-opus-5-5", null);
   assert.equal(errorType(opus), undefined);
-  assert.equal(opus.provider, "cheaperinference");
+  assert.equal(opus.provider, "kumarsumit68439-code");
   assert.equal(opus.model, "claude-opus-5.5");
 
   const sonnet = await getModelInfoCore("claude-sonnet-5-5", null);
-  assert.equal(sonnet.provider, "cheaperinference");
+  assert.equal(sonnet.provider, "kumarsumit68439-code");
   assert.equal(sonnet.model, "claude-sonnet-5.5");
 });
 
@@ -72,7 +72,7 @@ test("two active connections serving the dotted id: the one connected first keep
   await connectWithModels("openrouter", ["claude-opus-5.5"]);
   const info = await getModelInfoCore("claude-opus-5-5", null);
   assert.equal(errorType(info), undefined);
-  assert.equal(info.provider, "cheaperinference");
+  assert.equal(info.provider, "kumarsumit68439-code");
   assert.equal(info.model, "claude-opus-5.5");
   assert.deepEqual((info as Record<string, unknown>).failoverTargets, [
     "openrouter/claude-opus-5.5",

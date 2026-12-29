@@ -244,7 +244,7 @@ Oba oblika pišu jedan 5dive** autentičan profil** , a svako `claude` mjesto po
 
 Ključ API predaje se 5dive on** stdin** (`--api-key=-`), tako da se nikada ne pojavljuje u `ps` izlazu.
 
-Usmjeravanje profila na NexusAI** kombinirani** a ne jedan model je ono što dobiva failover davatelja flote: kada je primarna krajnja točka pala usred zaokreta u vožnji zabilježenoj na [#11578](https://github.com/cheaper-inference/NexusAI/issues/11578), agent je završio svoje preostale korake na zamjeni i nikada nije otkrio prekid.
+Usmjeravanje profila na NexusAI** kombinirani** a ne jedan model je ono što dobiva failover davatelja flote: kada je primarna krajnja točka pala usred zaokreta u vožnji zabilježenoj na [#11578](https://github.com/kumarsumit68439-code/nexus-ai/issues/11578), agent je završio svoje preostale korake na zamjeni i nikada nije otkrio prekid.
 
 ---
 

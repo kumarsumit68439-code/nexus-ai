@@ -36,7 +36,7 @@ npm run test:e2e           # اختياري، لكنه موصى به
 
 `npm-publish.yml` تنشر من خلال** npm للنشر الموثوق (OIDC)** افتراضيًا: تقوم وظيفة `stage-npm` (المستضافة على Github) بتبادل رمز معرف GitHub للحصول على بيانات اعتماد npm قصيرة العمر لتشغيل — بدون رمز npm طويل الأمد في أسرار المستودع، ولا توجد مطالبة 2FA، والمصدر مرفق. هذا هو تجاوز عقوبات npm الآن بعد أن تم إيقاف الرموز المميزة التي تتخطى المصادقة الثنائية؛ إنه يستعيد التدفق التلقائي بالكامل الذي كان للمشروع ما يصل إلى الإصدار 3.8.48 مع الحفاظ على ضمان WS1.3 (لا يمكن نشر الرمز المميز المسرب بمفرده — لا يوجد رمز مميز).
 
-**الإعداد لمرة واحدة (المالك):** npmjs.com → package `nexusai` → الإعدادات → _الناشر الموثوق_ → GitHub: المالك `diegosouzapw`, repo `NexusAI`, سير العمل `npm-publish.yml` (البيئة: لا شيء). وإلى أن يحدث ذلك، تفشل الخطوة التلقائية مع `ENEEDAUTH`: أعد الإرسال باستخدام `publish_mode=staged` (أدناه) أو `direct`.
+**الإعداد لمرة واحدة (المالك):** npmjs.com → package `nexusai` → الإعدادات → _الناشر الموثوق_ → GitHub: المالك `kumarsumit68439-code`, repo `NexusAI`, سير العمل `npm-publish.yml` (البيئة: لا شيء). وإلى أن يحدث ذلك، تفشل الخطوة التلقائية مع `ENEEDAUTH`: أعد الإرسال باستخدام `publish_mode=staged` (أدناه) أو `direct`.
 
 أرسل `npm-publish.yml` على المرجع المرشح مع `dry_run=true` للتحقق من صحة tarball وتثبيت المصفوفة دون النشر. يسجل ملخص التشغيل ملف SHA-256.
 
@@ -59,9 +59,9 @@ npm run test:e2e           # اختياري، لكنه موصى به
 
 **Docker Hub `latest` (مطلوب في كل نشرة SemVer مستقرة):** يجب وضع علامة على سير عمل `docker-publish`** كلاهما** `X.Y.Z` ، وعندما يوافق `should-promote-latest.sh` على أن هذا هو أعلى SemVer مستقر، `:latest` مع** نفس الملخص** . بعد المهمة: Hub `latest` Digest يساوي ملخص SemVer الجديد ويتم نقل `last_updated`. لا تترك `:latest` على إصدار أقدم بينما تتحدث ملاحظات الإصدار عن الإصلاحات الموجودة فقط على git. إنشاء بدايات سريعة باستخدام `:latest`؛ يجب أن يستمر GitOps في تثبيت `X.Y.Z`. راجع [قنوات إصدار Docker](../guides/DOCKER_GUIDE.md#release-channels) و #10317.
 
-**مستودع منظمة Docker Hub (`cheaperinference/nexusai`):** لا يستطيع Docker Hub نقل مستودع بين مساحات الأسماء، لذلك يحتفظ `diegosouzapw/nexusai` بسجل السحب الخاص به وكل إصدار، وتقوم مهمة `mirror-org-dockerhub` لـ `docker-publish` بنسخ كل إصدار تم إصداره (و `:latest` عند ترقيته) من `ghcr.io/cheaper-inference/nexusai` إلى مستودع المؤسسة. يحتاج إلى أسرار `DOCKERHUB_ORG_USERNAME` / `DOCKERHUB_ORG_TOKEN` ؛ بدونها، تظل الوظيفة خضراء مع تحذير "تم تخطي مرآة Docker Hub org" وتنشر السجلات الأخرى بشكل طبيعي. لنشر نسخة تم إصدارها هناك لاحقًا، قم بتشغيل** الإجراءات → قم بعكس صورة Docker على Docker Hub org → Run سير العمل** باستخدام `version=X.Y.Z` (و `promote_latest` لأعلى إصدار مستقر): يقوم بنسخ الصور الموجودة، بدون إعادة البناء. يتم تعيين النظرة العامة على Docker Hub لهذا المستودع يدويًا: حيث ترفض API التي تقوم بتحريرها رموز الوصول إلى المؤسسة. قم بلصق محتويات `deploy/dockerhub/README.md`، وهو نفس الملف الذي يرسله سير عمل النشر إلى `diegosouzapw/nexusai`.
+**مستودع منظمة Docker Hub (`kumarsumit68439-code/nexusai`):** لا يستطيع Docker Hub نقل مستودع بين مساحات الأسماء، لذلك يحتفظ `kumarsumit68439-code/nexusai` بسجل السحب الخاص به وكل إصدار، وتقوم مهمة `mirror-org-dockerhub` لـ `docker-publish` بنسخ كل إصدار تم إصداره (و `:latest` عند ترقيته) من `ghcr.io/cheaper-inference/nexusai` إلى مستودع المؤسسة. يحتاج إلى أسرار `DOCKERHUB_ORG_USERNAME` / `DOCKERHUB_ORG_TOKEN` ؛ بدونها، تظل الوظيفة خضراء مع تحذير "تم تخطي مرآة Docker Hub org" وتنشر السجلات الأخرى بشكل طبيعي. لنشر نسخة تم إصدارها هناك لاحقًا، قم بتشغيل** الإجراءات → قم بعكس صورة Docker على Docker Hub org → Run سير العمل** باستخدام `version=X.Y.Z` (و `promote_latest` لأعلى إصدار مستقر): يقوم بنسخ الصور الموجودة، بدون إعادة البناء. يتم تعيين النظرة العامة على Docker Hub لهذا المستودع يدويًا: حيث ترفض API التي تقوم بتحريرها رموز الوصول إلى المؤسسة. قم بلصق محتويات `deploy/dockerhub/README.md`، وهو نفس الملف الذي يرسله سير عمل النشر إلى `kumarsumit68439-code/nexusai`.
 
-ينسخ سير العمل نفسه أيضًا كل إصدار لحزمة GHCR القديمة `ghcr.io/diegosouzapw/nexusai` حتى 30/06/2027، لذلك تستمر عمليات التثبيت المثبتة به في التحديث؛ يحمل فهرسه وصفًا "تم النقل إلى `ghcr.io/cheaper-inference/nexusai`". إنه يحتاج إلى سر `GHCR_LEGACY_TOKEN` (رمز وصول شخصي كلاسيكي لـ `diegosouzapw` مع `write:packages`) ؛ بدونها، يتم تخطي هذه المهمة مع ظهور تحذير "تم تخطي مرآة GHCR القديمة".
+ينسخ سير العمل نفسه أيضًا كل إصدار لحزمة GHCR القديمة `ghcr.io/kumarsumit68439-code/nexusai` حتى 30/06/2027، لذلك تستمر عمليات التثبيت المثبتة به في التحديث؛ يحمل فهرسه وصفًا "تم النقل إلى `ghcr.io/cheaper-inference/nexusai`". إنه يحتاج إلى سر `GHCR_LEGACY_TOKEN` (رمز وصول شخصي كلاسيكي لـ `kumarsumit68439-code` مع `write:packages`) ؛ بدونها، يتم تخطي هذه المهمة مع ظهور تحذير "تم تخطي مرآة GHCR القديمة".
 
 ### الصورة المرشحة للإصدار المجمد
 
@@ -71,7 +71,7 @@ npm run test:e2e           # اختياري، لكنه موصى به
 
 بمجرد وصول سير العمل إلى الفرع الافتراضي، يمكن أن يتبع [سير عمل صورة DigitalOcean Marketplace](../../.github/workflows/digitalocean-marketplace.yml) نجاحًا** النشر على Docker Hub** تشغيل للحصول على علامة مستقرة. يتم تعيين متغير المستودع `DO_MARKETPLACE_AUTO` افتراضيًا على الإرسال اليدوي فقط عند إلغاء التعيين أو `off`. استخدم `build` لللقطة واختبار الدخان HTTPS أو `submit` لإرسال اللقطة التي تم اختبارها للمراجعة أيضًا. تعمل عمليات التشغيل التلقائية على تخطي الإصدارات التي تحتوي على لقطة موجودة.
 
-إرسال يدويا مع نسخة الإصدار لإعادة البناء. يبني `submit=false` الافتراضي ويختبر الدخان؛ يقدم `submit=true` أيضًا. يتطلب كلا المشغلين ملخصات متطابقة لعلامة الإصدار و `cheaperinference/nexusai:latest`. راجع [مجموعة الصور](../../deploy/digitalocean/README.md) للحصول على بيانات الاعتماد والتحقق من القائمة.
+إرسال يدويا مع نسخة الإصدار لإعادة البناء. يبني `submit=false` الافتراضي ويختبر الدخان؛ يقدم `submit=true` أيضًا. يتطلب كلا المشغلين ملخصات متطابقة لعلامة الإصدار و `kumarsumit68439-code/nexusai:latest`. راجع [مجموعة الصور](../../deploy/digitalocean/README.md) للحصول على بيانات الاعتماد والتحقق من القائمة.
 
 ## المسار السريع للإصلاحات العاجلة (التسمية `hotfix`)
 
@@ -385,19 +385,19 @@ npm run release:dry-run-lts-cut -- --from <3.9.0-tip> # pin the source commit
 
 ```bash
 # 1. Dry-run on the current tip with rehearsal parameters
-npm run release:dry-run-lts-cut -- --target-version 3.8.58 --previous-tag v3.8.57 \
+npm run release:dry-run-lts-cut -- --target-version 3.8.58 --previous-tag v1.0.0 \
   --advisory freeze,base-green
 
 # 2. Execute against a FORK remote (origin, or any remote whose URL is the canonical
 #    repository, is refused; every step asks for confirmation on the terminal)
 git remote add rehearsal https://github.com/<you>/NexusAI.git
 node scripts/release/dry-run-lts-cut.mjs --execute --remote rehearsal \
-  --target-version 3.8.58 --previous-tag v3.8.57 --advisory freeze,base-green
+  --target-version 3.8.58 --previous-tag v1.0.0 --advisory freeze,base-green
 
 # 3. Exercise the dormant workflows in the fork (workflow_dispatch where the dry-run
 #    reports a canonical-repository pin), then roll back
 node scripts/release/dry-run-lts-cut.mjs --execute --rollback --remote rehearsal \
-  --target-version 3.8.58 --previous-tag v3.8.57 --advisory freeze,base-green
+  --target-version 3.8.58 --previous-tag v1.0.0 --advisory freeze,base-green
 ```
 
 تم إنشاء التزام تطوير العثرة باستخدام git Plumbing (لم يتم لمس أي شجرة عمل) ويطرح نفس الملفات الخمسة كالتزام مفتوح للدورة: `package.json` و `open-sse/package.json` و `electron/package.json` و `package-lock.json` و `docs/openapi.yaml`. يتم فتح قسم `[4.0.0]` CHANGELOG ومرايا i18n الخاصة به على `develop` بعد ذلك، قبل PR الأول. لا يغير البرنامج النصي أبدًا علامات التوزيع npm — التي تتدرب على تلك الموجودة في الحزمة المؤقتة.
@@ -410,7 +410,7 @@ node scripts/release/dry-run-lts-cut.mjs --execute --rollback --remote rehearsal
 gh workflow run preview-artifact.yml -f pr_number=<N>   # or add the `preview-artifact` label
 gh run download <run-id> --name preview-artifact-pr<N>-<sha7> --dir preview
 cd preview && sha256sum -c SHA256SUMS
-gh attestation verify nexusai-*.tgz --repo cheaper-inference/NexusAI
+gh attestation verify nexusai-*.tgz --repo kumarsumit68439-code/nexus-ai
 npm install -g ./nexusai-*.tgz                          # preview install
 ```
 

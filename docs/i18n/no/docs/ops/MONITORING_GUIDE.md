@@ -215,7 +215,7 @@ livenessProbe:
 
 **Ikke gjør det** punkt kubelet** livlighet** på `/api/monitoring/health`. Den banen gjør virkelig DB/monitoring -arbeid og vil være falsk-positiv under belastning.
 
-Relatert: [#10052](https://github.com/cheaper-inference/NexusAI/issues/10052) (sonder mens hendelsessløyfen er opptatt), [#9685](https://github.com/cheaper-inference/NexusAI/issues/9685) / [#10055](https://github.com/cheaper-inference/NexusAI/pull/10055) (katalogprissvin), [#10117](https://github.com/cheaper-inference/NexusAI/issues/10117) (kompresjonstoken-count hog).
+Relatert: [#10052](https://github.com/kumarsumit68439-code/nexus-ai/issues/10052) (sonder mens hendelsessløyfen er opptatt), [#9685](https://github.com/kumarsumit68439-code/nexus-ai/issues/9685) / [#10055](https://github.com/kumarsumit68439-code/nexus-ai/pull/10055) (katalogprissvin), [#10117](https://github.com/kumarsumit68439-code/nexus-ai/issues/10117) (kompresjonstoken-count hog).
 
 ### systemd watchdog (frossen hendelsesløkke)
 

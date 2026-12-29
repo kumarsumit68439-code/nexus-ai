@@ -277,7 +277,7 @@ Hii hufanyika mara moja kwenye uanzishaji wa kwanza baada ya kusasisha. Tumia `m
 
 ## Wakala 1 Soko la Wakala Huru
 
-> 🆕** Imechangiwa na [@oyi77](https://github.com/oyi77)** — PR [#1847](https://github.com/cheaper-inference/NexusAI/pull/1847) (Toleo [#1788](https://github.com/cheaper-inference/NexusAI/issues/1788) )
+> 🆕** Imechangiwa na [@oyi77](https://github.com/oyi77)** — PR [#1847](https://github.com/kumarsumit68439-code/nexus-ai/pull/1847) (Toleo [#1788](https://github.com/kumarsumit68439-code/nexus-ai/issues/1788) )
 
 NexusAI inaunganishwa na** [wakala 1](https://1proxy-api.aitradepulse.com)** jukwaa la jamii kutoa ufikiaji** mamia ya proksi zisizolipishwa, zilizothibitishwa** kutoka duniani kote. Hii ni sawa kwa watumiaji ambao hawana miundombinu yao ya seva mbadala.
 

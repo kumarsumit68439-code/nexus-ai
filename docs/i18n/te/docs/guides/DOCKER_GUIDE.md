@@ -39,7 +39,7 @@ docker run -d \
   --stop-timeout 40 \
   -p 20128:20128 \
   -v nexusai-data:/app/data \
-  cheaperinference/nexusai:latest
+  kumarsumit68439-code/nexusai:latest
 ```
 
 ## పర్యావరణ ఫైల్తో
@@ -55,7 +55,7 @@ docker run -d \
   --env-file .env \
   -p 20128:20128 \
   -v nexusai-data:/app/data \
-  cheaperinference/nexusai:latest
+  kumarsumit68439-code/nexusai:latest
 ```
 
 ## Docker Compose
@@ -323,7 +323,7 @@ Docker లో మెమరీ ప్రవర్తన:
 
 ### కోడింగ్ ఏజెంట్ల కోసం రన్టైమ్ RAM
 
-1 GiB Docker డిఫాల్ట్ అనేది dashboard/light-chat ఫ్లోర్, ఉత్పత్తి పరిమాణం కాదు. పొడవాటి `POST /v1/responses` వస్తువులు (వందలాది సందేశాలు, పదుల సంఖ్యలో సాధనాలు) కుదింపు సమయంలో బహుళ ఇన్-మెమరీ గ్రాఫ్లను కలిగి ఉంటాయి. రెండు అతివ్యాప్తి చెందుతున్న ~ 3 MiB / ~ 750k-టోకెన్ అభ్యర్థనలు ఒక సమయంలో V8ని రద్దు చేశాయి** 12 GiB** పాత-స్పేస్ (`FATAL ERROR: Reached heap limit`) మరియు 16 GiB cgroup OOM ని కూడా కొట్టండి. [#7849](https://github.com/cheaper-inference/NexusAI/issues/7849) చూడండి.
+1 GiB Docker డిఫాల్ట్ అనేది dashboard/light-chat ఫ్లోర్, ఉత్పత్తి పరిమాణం కాదు. పొడవాటి `POST /v1/responses` వస్తువులు (వందలాది సందేశాలు, పదుల సంఖ్యలో సాధనాలు) కుదింపు సమయంలో బహుళ ఇన్-మెమరీ గ్రాఫ్లను కలిగి ఉంటాయి. రెండు అతివ్యాప్తి చెందుతున్న ~ 3 MiB / ~ 750k-టోకెన్ అభ్యర్థనలు ఒక సమయంలో V8ని రద్దు చేశాయి** 12 GiB** పాత-స్పేస్ (`FATAL ERROR: Reached heap limit`) మరియు 16 GiB cgroup OOM ని కూడా కొట్టండి. [#7849](https://github.com/kumarsumit68439-code/nexus-ai/issues/7849) చూడండి.
 
 పరిమాణం** కుప్ప పైన cgroup `--memory`** — స్థానిక బఫర్లు, SQLite, మరియు కంప్రెషన్ ఇంటర్మీడియట్లు V8 వెలుపల ఉన్నాయి.
 
@@ -339,7 +339,7 @@ Docker లో మెమరీ ప్రవర్తన:
 ```bash
 docker run -d --name nexusai --restart unless-stopped --stop-timeout 40 \
   -e NEXUSAI_MEMORY_MB=8192 --memory=10g \
-  -p 127.0.0.1:20128:20128 -v nexusai-data:/app/data cheaperinference/nexusai:latest
+  -p 127.0.0.1:20128:20128 -v nexusai-data:/app/data kumarsumit68439-code/nexusai:latest
 ```
 
 ## కీలకమైన ఎన్విరాన్మెంట్ వేరియబుల్స్
@@ -385,12 +385,12 @@ docker compose --profile base up -d --build
 
 ### ముందుగా నిర్మించిన రూట్ ఇమేజ్ + రన్టైమ్ సబ్పాత్
 
-ప్రచురించబడిన `cheaperinference/nexusai:*` చిత్రాలు డొమైన్ రూట్ కోసం నిర్మించబడ్డాయి. మీరు ఇప్పటికీ రన్టైమ్లో `NEXUSAI_BASE_PATH` సెట్ చేయవచ్చు; కంటైనర్ స్టార్టప్లో ఒకసారి బండిల్ను ప్యాచ్ చేస్తుంది. సరిపోలే పబ్లిక్ మూలంతో దీన్ని జత చేయండి:
+ప్రచురించబడిన `kumarsumit68439-code/nexusai:*` చిత్రాలు డొమైన్ రూట్ కోసం నిర్మించబడ్డాయి. మీరు ఇప్పటికీ రన్టైమ్లో `NEXUSAI_BASE_PATH` సెట్ చేయవచ్చు; కంటైనర్ స్టార్టప్లో ఒకసారి బండిల్ను ప్యాచ్ చేస్తుంది. సరిపోలే పబ్లిక్ మూలంతో దీన్ని జత చేయండి:
 
 ```yaml
 services:
   nexusai:
-    image: cheaperinference/nexusai:latest
+    image: kumarsumit68439-code/nexusai:latest
     environment:
       NEXUSAI_BASE_PATH: /nexusai
       NEXT_PUBLIC_BASE_URL: https://myhostname.example.com/nexusai
@@ -417,7 +417,7 @@ Docker హెల్త్చెక్ యాక్టివ్ `NEXUSAI_BASE_PAT
 ```yaml
 services:
   nexusai:
-    image: cheaperinference/nexusai:latest
+    image: kumarsumit68439-code/nexusai:latest
     container_name: nexusai
     restart: unless-stopped
     volumes:
@@ -464,10 +464,10 @@ Docker డిప్లాయ్మెంట్లకు సంబంధించ
 
 | చిత్రం                         | ట్యాగ్ చేయండి | పరిమాణం                 | వివరణ                                                 |
 | ---------------------------- | -------- | --------------------- | ---------------------------------------------------- |
-| `cheaperinference/nexusai` | `latest` | ~ 530 MB కంప్రెస్ చేయబడింది | అత్యధికం** ప్రచురించబడింది** స్థిరమైన SemVer (git `main` కాదు) |
-| `cheaperinference/nexusai` | `3.8.54` | ~ 530 MB కంప్రెస్ చేయబడింది | GitOps కోసం ఈ తరగతి ట్యాగ్ని పిన్ చేయండి                       |
+| `kumarsumit68439-code/nexusai` | `latest` | ~ 530 MB కంప్రెస్ చేయబడింది | అత్యధికం** ప్రచురించబడింది** స్థిరమైన SemVer (git `main` కాదు) |
+| `kumarsumit68439-code/nexusai` | `3.8.54` | ~ 530 MB కంప్రెస్ చేయబడింది | GitOps కోసం ఈ తరగతి ట్యాగ్ని పిన్ చేయండి                       |
 
-అదే చిత్రాలు మూడు రిపోజిటరీలకు ప్రచురించబడతాయి, అదే ప్రతి-ఆర్కిటెక్చర్ డైజెస్ట్లతో: `cheaperinference/nexusai` (Docker హబ్, చౌకైన అనుమితి సంస్థ, 3.8.53 నుండి), `ghcr.io/cheaper-inference/nexusai` మరియు లెగసీ `diegosouzapw/nexusai`, ఇది పుల్ హిస్టరీని ఉంచుతుంది మరియు ఇప్పటికీ ప్రతి విడుదలను అందుకుంటుంది. ఇప్పటికే ఉన్న `diegosouzapw/nexusai` విస్తరణలు అప్డేట్ అవుతూ ఉంటాయి; చిత్రం పేరు మార్చడం ఐచ్ఛికం. దిగువన ఉన్న `:next` / `:next-web` ప్రీ-రిలీజ్ ఛానెల్ `diegosouzapw/nexusai` మరియు GHCR కి మాత్రమే ప్రచురించబడింది.
+అదే చిత్రాలు మూడు రిపోజిటరీలకు ప్రచురించబడతాయి, అదే ప్రతి-ఆర్కిటెక్చర్ డైజెస్ట్లతో: `kumarsumit68439-code/nexusai` (Docker హబ్, చౌకైన అనుమితి సంస్థ, 3.8.53 నుండి), `ghcr.io/cheaper-inference/nexusai` మరియు లెగసీ `kumarsumit68439-code/nexusai`, ఇది పుల్ హిస్టరీని ఉంచుతుంది మరియు ఇప్పటికీ ప్రతి విడుదలను అందుకుంటుంది. ఇప్పటికే ఉన్న `kumarsumit68439-code/nexusai` విస్తరణలు అప్డేట్ అవుతూ ఉంటాయి; చిత్రం పేరు మార్చడం ఐచ్ఛికం. దిగువన ఉన్న `:next` / `:next-web` ప్రీ-రిలీజ్ ఛానెల్ `kumarsumit68439-code/nexusai` మరియు GHCR కి మాత్రమే ప్రచురించబడింది.
 
 బహుళ-ప్లాట్ఫారమ్ మానిఫెస్ట్: `linux/amd64` + `linux/arm64` స్థానికం (యాపిల్ సిలికాన్, AWS గ్రావిటన్, రాస్ప్బెర్రీ పై). Docker స్వయంచాలకంగా సరిపోలే నిర్మాణాన్ని ఎంచుకుంటుంది; మీరు ARM హోస్ట్లపై AMD64 ఎమ్యులేషన్ను బలవంతంగా చేయవలసి వస్తే `--platform linux/amd64` పాస్ చేయండి.
 
@@ -502,8 +502,8 @@ NexusAI స్థిరమైన విడుదలలు, యాక్టివ
 `next` ఛానెల్ ప్రస్తుత డిఫాల్ట్ `release/v*` బ్రాంచ్కు ప్రతి పుష్పై పునర్నిర్మించబడింది మరియు AMD64 మరియు ARM64 రెండింటికీ ప్రచురించబడుతుంది. పాత నిర్వహణ శాఖలు దీన్ని ఓవర్రైట్ చేయలేవు. తదుపరి స్థిరమైన ట్యాగ్ను కత్తిరించే ముందు క్రియాశీల విడుదల శాఖలో విలీనం చేసిన పరిష్కారాల కోసం ఛానెల్ లాగదగిన చిత్రాన్ని అందిస్తుంది.
 
 ```bash
-docker pull diegosouzapw/nexusai:next
-docker pull diegosouzapw/nexusai:next-web
+docker pull kumarsumit68439-code/nexusai:next
+docker pull kumarsumit68439-code/nexusai:next-web
 ```
 
 Docker కంపోజ్ కోసం, ఎంచుకున్న ప్రొఫైల్ ఉపయోగించిన ఇమేజ్ ట్యాగ్ని భర్తీ చేసి, ఆపై సేవను లాగి, పునఃసృష్టించండి:
@@ -511,7 +511,7 @@ Docker కంపోజ్ కోసం, ఎంచుకున్న ప్రొ
 ```yaml
 services:
   nexusai:
-    image: diegosouzapw/nexusai:next
+    image: kumarsumit68439-code/nexusai:next
 ```
 
 ```bash
@@ -524,14 +524,14 @@ docker compose up -d
 `next` అనేది ఫ్లోటింగ్ ప్రీ-రిలీజ్ ఛానెల్. యాక్టివ్ రిలీజ్ బ్రాంచ్కి ఏదైనా పుష్లో ఇది మారవచ్చు మరియు ఇది** ఉత్పత్తి వినియోగానికి మద్దతు లేదు** . నిర్దిష్ట బిల్డ్ను మూల్యాంకనం చేస్తున్నప్పుడు ఇమేజ్ డైజెస్ట్ను పిన్ చేయండి:
 
 ```bash
-docker pull diegosouzapw/nexusai:next
-docker image inspect diegosouzapw/nexusai:next --format '{{index .RepoDigests 0}}'
+docker pull kumarsumit68439-code/nexusai:next
+docker image inspect kumarsumit68439-code/nexusai:next --format '{{index .RepoDigests 0}}'
 ```
 
 పరీక్షించే ముందు, NexusAI డేటా వాల్యూమ్ లేదా బైండ్-మౌంటెడ్ డేటా డైరెక్టరీని బ్యాకప్ చేయండి. వెనక్కి వెళ్లడానికి, గతంలో ఉపయోగించిన స్థిరమైన వెర్షన్ను పునరుద్ధరించండి లేదా కంటైనర్ను డైజెస్ట్ చేసి మళ్లీ సృష్టించండి:
 
 ```bash
-docker pull cheaperinference/nexusai:<stable-version>
+docker pull kumarsumit68439-code/nexusai:<stable-version>
 docker compose up -d
 ```
 
@@ -668,7 +668,7 @@ spec:
 
 `preStop` స్లీప్ SIGTERM కంటే ముందు kube డ్రాప్ సర్వీస్ ముగింపు పాయింట్లను అనుమతిస్తుంది** కొత్త** మరణిస్తున్న ప్రక్రియలో ట్రాఫిక్ నిలిచిపోతుంది. విమానంలో `/v1/responses` SSE హెవీవెయిట్ అడ్మిషన్ లీజుల (#11015) ద్వారా `SHUTDOWN_TIMEOUT_MS` (డిఫాల్ట్ 30సె) వరకు ఖాళీ చేయబడుతుంది. ఇప్పటికీ ప్రక్రియను చేరుకునే కొత్త అభ్యర్థనలు `503` + `Retry-After: 5` పొందుతాయి. భర్తీ సిద్ధమయ్యే వరకు ఖాళీ-ఎండ్పాయింట్ గ్యాప్ను రీక్రియేట్ చేయడం అనేది SQLite టోపోలాజీ అయిన హార్డ్ అవుట్టేజ్ — గా మిగిలిపోయింది, ప్రోబ్ మిస్కాన్ఫిగర్ కాదు.
 
-బాహ్య Postgres / బహుళ రచయిత HA** కాదు** డాక్యుమెంట్ చేయబడిన స్టాక్ మార్గం. మీకు HA అవసరమైతే, ఒకే ప్రతిరూపాన్ని ఉంచండి లేదా ప్రాజెక్ట్ పరీక్షించి, డాక్యుమెంట్ చేసిన టోపోలాజీని అమలు చేయండి. Postgres/MySQL పని [#8075](https://github.com/cheaper-inference/NexusAI/issues/8075) లో నివసిస్తుంది. అది రవాణా అయ్యే వరకు, గుణించటానికి మాత్రమే మద్దతు ఉన్న మార్గం** పెద్ద** `/v1/responses` సామర్థ్యం N స్వతంత్ర ప్రక్రియలు (తదుపరి విభాగం), ఒక వాల్యూమ్లో `replicas > 1` కాదు.
+బాహ్య Postgres / బహుళ రచయిత HA** కాదు** డాక్యుమెంట్ చేయబడిన స్టాక్ మార్గం. మీకు HA అవసరమైతే, ఒకే ప్రతిరూపాన్ని ఉంచండి లేదా ప్రాజెక్ట్ పరీక్షించి, డాక్యుమెంట్ చేసిన టోపోలాజీని అమలు చేయండి. Postgres/MySQL పని [#8075](https://github.com/kumarsumit68439-code/nexus-ai/issues/8075) లో నివసిస్తుంది. అది రవాణా అయ్యే వరకు, గుణించటానికి మాత్రమే మద్దతు ఉన్న మార్గం** పెద్ద** `/v1/responses` సామర్థ్యం N స్వతంత్ర ప్రక్రియలు (తదుపరి విభాగం), ఒక వాల్యూమ్లో `replicas > 1` కాదు.
 
 ## స్కేల్-అవుట్: N స్వతంత్ర ప్రక్రియలు
 
@@ -678,11 +678,11 @@ spec:
 
 నిష్క్రియ ఉదాహరణ రిఫ్రెష్ అవసరమైనప్పుడు కనెక్షన్ని మళ్లీ రీడ్ చేస్తుంది మరియు వేరే, గడువు లేని యాక్సెస్ టోకెన్ను మాత్రమే స్వీకరిస్తుంది. లేదంటే కనెక్షన్ గడువు ముగియకుండా లేదా నిష్క్రియం చేయకుండా లేదా రిఫ్రెష్ బ్రేకర్ వైఫల్యాన్ని లెక్కించకుండా రిఫ్రెష్ నిలిపివేయబడుతుంది. నిజమైన అప్స్ట్రీమ్ ప్రమాణీకరణ వైఫల్యాలు ఇప్పటికీ సాధారణ వైఫల్య అకౌంటింగ్, ఎక్స్పోనెన్షియల్ కూల్డౌన్ మరియు సాధారణ క్లయింట్ ఎర్రర్ను ఉపయోగిస్తాయి; ఖాతా డీయాక్టివేషన్ శాశ్వతంగా ఉంటుంది. యాక్సెస్ టోకెన్ల గడువు ముగిసేలోపు యజమాని యొక్క తిప్పబడిన టోకెన్లను సమకాలీకరించండి (డిఫాల్ట్ ప్రోయాక్టివ్ రిఫ్రెష్ లీడ్ ఐదు నిమిషాలు), లేదా Codex auth ఫైల్ని మళ్లీ దిగుమతి చేయండి. నిష్క్రియ దిగుమతులు సరఫరా చేయబడిన టోకెన్లను టోకెన్ ఎండ్పాయింట్లో ధృవీకరించకుండా నిల్వ చేస్తాయి. మాన్యువల్ dashboard/API రిఫ్రెష్ రిటర్న్స్ `409 refresh_disabled`; కొత్త OAuth లాగిన్లు మారవు. [పర్యావరణ సూచనను](../reference/ENVIRONMENT.md#passive-codex-token-refresh) చూడండి.
 
-ఒక నోడ్ ప్రక్రియ** ఒక V8 కుప్ప** . రెండు అతివ్యాప్తి చెందుతున్న ~ 3 MiB / ~ 750k-టోకెన్ కోడింగ్-ఏజెంట్ `POST /v1/responses` (RTK + కేవ్మ్యాన్) ~ 12 Gi (`FATAL ERROR: Reached heap limit`) వద్ద ఆ కుప్పను నిలిపివేస్తుంది మరియు 16 Gi cgroupని OOM చేయవచ్చు. [#7849](https://github.com/cheaper-inference/NexusAI/issues/7849) చూడండి. ఆ కొలత a** మెమరీ-బడ్జెట్** హెచ్చరిక, రెండు ఏకకాల పొడవైన `/v1/responses` యొక్క హార్డ్-గరిష్ట ఉత్పత్తి కాదు. హెవీవెయిట్ చాట్ అడ్మిషన్ స్వయంచాలకంగా ఉత్పన్నమైన ఇంజెస్ట్ బైట్ బడ్జెట్ (`NEXUSAI_CHAT_MAX_INFLIGHT_BYTES`, `src/shared/middleware/admissionBudget.ts`) ద్వారా గేట్ చేయబడింది, అదే V8/cgroup సీలింగ్ — నుండి పరిమాణాన్ని కలిగి ఉంటుంది, ఇది ఇప్పటికే పరిమాణంలో ఉన్న ప్రక్రియపై దానిని పైకి (లేదా లెగసీ `NEXUSAI_CHAT_MAX_HEAVY_IN_FLIGHT` రిక్వెస్ట్-కౌంట్ క్యాప్ని సెట్ చేయడం) తిరిగి ప్రవేశపెడుతుంది. చిన్న చాట్లు, `/healthz`, `/v1/models`, మరియు MCP** కాదు** ఆ టోపీలో.
+ఒక నోడ్ ప్రక్రియ** ఒక V8 కుప్ప** . రెండు అతివ్యాప్తి చెందుతున్న ~ 3 MiB / ~ 750k-టోకెన్ కోడింగ్-ఏజెంట్ `POST /v1/responses` (RTK + కేవ్మ్యాన్) ~ 12 Gi (`FATAL ERROR: Reached heap limit`) వద్ద ఆ కుప్పను నిలిపివేస్తుంది మరియు 16 Gi cgroupని OOM చేయవచ్చు. [#7849](https://github.com/kumarsumit68439-code/nexus-ai/issues/7849) చూడండి. ఆ కొలత a** మెమరీ-బడ్జెట్** హెచ్చరిక, రెండు ఏకకాల పొడవైన `/v1/responses` యొక్క హార్డ్-గరిష్ట ఉత్పత్తి కాదు. హెవీవెయిట్ చాట్ అడ్మిషన్ స్వయంచాలకంగా ఉత్పన్నమైన ఇంజెస్ట్ బైట్ బడ్జెట్ (`NEXUSAI_CHAT_MAX_INFLIGHT_BYTES`, `src/shared/middleware/admissionBudget.ts`) ద్వారా గేట్ చేయబడింది, అదే V8/cgroup సీలింగ్ — నుండి పరిమాణాన్ని కలిగి ఉంటుంది, ఇది ఇప్పటికే పరిమాణంలో ఉన్న ప్రక్రియపై దానిని పైకి (లేదా లెగసీ `NEXUSAI_CHAT_MAX_HEAVY_IN_FLIGHT` రిక్వెస్ట్-కౌంట్ క్యాప్ని సెట్ చేయడం) తిరిగి ప్రవేశపెడుతుంది. చిన్న చాట్లు, `/healthz`, `/v1/models`, మరియు MCP** కాదు** ఆ టోపీలో.
 
 ### ఒక-ప్రక్రియ: రెండు కంటే ఎక్కువ పొడవైన `/v1/responses`
 
-ఎ** ఆరోగ్యకరమైన** ప్రక్రియ ( `NEXUSAI_CHAT_ADMISSION_HEAP_SHED_RATIO` క్రింద కుప్ప , డిఫాల్ట్ `0.75`)** మే** ప్రాసెస్-వైడ్ ఇన్ఫ్లైట్-బైట్ బడ్జెట్ (`NEXUSAI_CHAT_MAX_INFLIGHT_BYTES` / #10110) ఇప్పటికీ గదిని కలిగి ఉన్నప్పుడు రెండు కంటే ఎక్కువ ఏకకాల పొడవైన `POST /v1/responses` అమలు చేయండి. `NEXUSAI_CHAT_LARGE_BODY_BYTES` వద్ద లేదా అంతకంటే ఎక్కువ ఉన్న సంస్థలు (డిఫాల్ట్ 256 KiB) స్ట్రక్చర్-హెవీ రిక్వెస్ట్ల మాదిరిగానే హెవీవెయిట్ లీజును తీసుకుంటాయి మరియు అదే [#10437](https://github.com/cheaper-inference/NexusAI/pull/10437) `tryAcquireHealthyHeadroom` ఎస్కేప్ (`NEXUSAI_CHAT_ADMISSION_HEALTHY_HEADROOM`)ని ఉపయోగిస్తాయి. పదుల ఏకకాల పొడవైన SSE క్లయింట్లు (ఆపరేటర్లకు తరచుగా 40–50 అవసరం) a** మెమరీ-బడ్జెట్** ప్రశ్న — పరిమాణం కుప్ప + primary/headroom స్లాట్లు + `NEXUSAI_CHAT_MAX_INFLIGHT_BYTES` — కఠినమైన “గరిష్ట 2” ఉత్పత్తి పరిమితి కాదు. ఒత్తిడితో కూడిన కుప్ప ఇప్పటికీ మళ్లీ ప్రయత్నించదగిన `503` తో షెడ్ అవుతుంది కాబట్టి #7849 తిరిగి రాదు.
+ఎ** ఆరోగ్యకరమైన** ప్రక్రియ ( `NEXUSAI_CHAT_ADMISSION_HEAP_SHED_RATIO` క్రింద కుప్ప , డిఫాల్ట్ `0.75`)** మే** ప్రాసెస్-వైడ్ ఇన్ఫ్లైట్-బైట్ బడ్జెట్ (`NEXUSAI_CHAT_MAX_INFLIGHT_BYTES` / #10110) ఇప్పటికీ గదిని కలిగి ఉన్నప్పుడు రెండు కంటే ఎక్కువ ఏకకాల పొడవైన `POST /v1/responses` అమలు చేయండి. `NEXUSAI_CHAT_LARGE_BODY_BYTES` వద్ద లేదా అంతకంటే ఎక్కువ ఉన్న సంస్థలు (డిఫాల్ట్ 256 KiB) స్ట్రక్చర్-హెవీ రిక్వెస్ట్ల మాదిరిగానే హెవీవెయిట్ లీజును తీసుకుంటాయి మరియు అదే [#10437](https://github.com/kumarsumit68439-code/nexus-ai/pull/10437) `tryAcquireHealthyHeadroom` ఎస్కేప్ (`NEXUSAI_CHAT_ADMISSION_HEALTHY_HEADROOM`)ని ఉపయోగిస్తాయి. పదుల ఏకకాల పొడవైన SSE క్లయింట్లు (ఆపరేటర్లకు తరచుగా 40–50 అవసరం) a** మెమరీ-బడ్జెట్** ప్రశ్న — పరిమాణం కుప్ప + primary/headroom స్లాట్లు + `NEXUSAI_CHAT_MAX_INFLIGHT_BYTES` — కఠినమైన “గరిష్ట 2” ఉత్పత్తి పరిమితి కాదు. ఒత్తిడితో కూడిన కుప్ప ఇప్పటికీ మళ్లీ ప్రయత్నించదగిన `503` తో షెడ్ అవుతుంది కాబట్టి #7849 తిరిగి రాదు.
 
 కు** కుప్పలను గుణించండి** (స్వతంత్ర V8 పాత-స్పేసెస్)** నేడు** :
 
@@ -703,7 +703,7 @@ spec:
 ```yaml
 services:
   nexusai-a:
-    image: diegosouzapw/nexusai:3.8.49
+    image: kumarsumit68439-code/nexusai:3.8.49
     environment:
       DATA_DIR: /app/data
       NEXUSAI_MEMORY_MB: "12288"
@@ -712,7 +712,7 @@ services:
     volumes: [nexusai-a-data:/app/data]
     ports: ["20128:20128"]
   nexusai-b:
-    image: diegosouzapw/nexusai:3.8.49
+    image: kumarsumit68439-code/nexusai:3.8.49
     environment:
       DATA_DIR: /app/data
       NEXUSAI_MEMORY_MB: "12288"
@@ -725,7 +725,7 @@ volumes:
   nexusai-b-data:
 ```
 
-ప్రక్రియలో సాంద్రత ( HTTP ఐసోలేట్ నుండి కుదింపు) [#11023](https://github.com/cheaper-inference/NexusAI/issues/11023). భాగస్వామ్య మన్నికైన స్థితిలో ఒక లాజికల్ క్లస్టర్ [#8075](https://github.com/cheaper-inference/NexusAI/issues/8075).
+ప్రక్రియలో సాంద్రత ( HTTP ఐసోలేట్ నుండి కుదింపు) [#11023](https://github.com/kumarsumit68439-code/nexus-ai/issues/11023). భాగస్వామ్య మన్నికైన స్థితిలో ఒక లాజికల్ క్లస్టర్ [#8075](https://github.com/kumarsumit68439-code/nexus-ai/issues/8075).
 
 ## Docker లోపల Gemini ప్రాంతీయ లోపాలు
 
@@ -748,7 +748,7 @@ docker compose exec nexusai node -e 'require("node:dns").lookup("generativelangu
 
 ### హోస్ట్-స్థాయి ప్రత్యామ్నాయం: పని చేసే IPv6 మరియు పరిష్కార విధానం
 
-[#12762](https://github.com/cheaper-inference/NexusAI/issues/12762) యొక్క రిపోర్టర్ కంటైనర్ IPv6 ని ప్రారంభించడం ద్వారా మరియు glibc చిరునామా ఎంపికను మార్చడం ద్వారా వారి వాతావరణంలో యాక్సెస్ని పునరుద్ధరించారు. దీనిని పర్యావరణ-నిర్దిష్ట ప్రత్యామ్నాయంగా పరిగణించండి. పరిష్కర్త ప్రాధాన్యతలను సర్దుబాటు చేయడానికి ముందు వర్కింగ్ హోస్ట్ IPv6, కంటైనర్ egress/routing మరియు ఫైర్వాల్ నియమాలను నిర్ధారించండి. ఒక ప్రైవేట్ ULA చిరునామా పబ్లిక్ IPv6 కనెక్టివిటీని ఏర్పాటు చేయదు.
+[#12762](https://github.com/kumarsumit68439-code/nexus-ai/issues/12762) యొక్క రిపోర్టర్ కంటైనర్ IPv6 ని ప్రారంభించడం ద్వారా మరియు glibc చిరునామా ఎంపికను మార్చడం ద్వారా వారి వాతావరణంలో యాక్సెస్ని పునరుద్ధరించారు. దీనిని పర్యావరణ-నిర్దిష్ట ప్రత్యామ్నాయంగా పరిగణించండి. పరిష్కర్త ప్రాధాన్యతలను సర్దుబాటు చేయడానికి ముందు వర్కింగ్ హోస్ట్ IPv6, కంటైనర్ egress/routing మరియు ఫైర్వాల్ నియమాలను నిర్ధారించండి. ఒక ప్రైవేట్ ULA చిరునామా పబ్లిక్ IPv6 కనెక్టివిటీని ఏర్పాటు చేయదు.
 
 కంపోజ్ యొక్క డిఫాల్ట్ నెట్వర్క్కు ఇప్పటికే జోడించబడిన సేవల కోసం, ఈ భాగం ఆ నెట్వర్క్లో IPv6 ప్రారంభిస్తుంది; మీ మిగిలిన సేవ, పోర్ట్లు, వాల్యూమ్లు మరియు కాన్ఫిగరేషన్ను అలాగే ఉంచుకోండి:
 

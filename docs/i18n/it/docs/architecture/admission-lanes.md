@@ -118,7 +118,7 @@ Le corsie a livello di byte limitano il percorso di parsing/compressione ad alto
 
 ## 4. `/v1/responses` lungo a un processo (headroom sano)
 
-[#10437](https://github.com/cheaper-inference/NexusAI/pull/10437) ha aggiunto `tryAcquireHealthyHeadroom` in modo che una seconda richiesta strutturalmente pesante sia ammessa quando l'heap è inferiore `NEXUSAI_CHAT_ADMISSION_HEAP_SHED_RATIO`. Il percorso BYTE utilizzato da `admitChatRequest` (corpi ≥ `NEXUSAI_CHAT_LARGE_BODY_BYTES`, default 256 KiB, incluso `POST /v1/responses`) utilizza il** Stesso** fuga.
+[#10437](https://github.com/kumarsumit68439-code/nexus-ai/pull/10437) ha aggiunto `tryAcquireHealthyHeadroom` in modo che una seconda richiesta strutturalmente pesante sia ammessa quando l'heap è inferiore `NEXUSAI_CHAT_ADMISSION_HEAP_SHED_RATIO`. Il percorso BYTE utilizzato da `admitChatRequest` (corpi ≥ `NEXUSAI_CHAT_LARGE_BODY_BYTES`, default 256 KiB, incluso `POST /v1/responses`) utilizza il** Stesso** fuga.
 
 Questo è il supportato** un processo** ricetta per più di due SSE `/v1/responses` lunghi simultanei: aumenta il margine sano + primario solo per quanto consentito dall'heap e dal budget di byte di volo a livello di processo (`NEXUSAI_CHAT_MAX_INFLIGHT_BYTES` / #10110). Decine di client SSE lunghi (40-50) sono una questione di budget di memoria, non un limite rigido di prodotto "max 2". Un mucchio sotto pressione perde comunque `503` riprovabile, quindi #7849 non ritorna.
 

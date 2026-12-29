@@ -136,7 +136,7 @@ sistem 2 tərəfindən isə seçim əsasında aktivləşdirildikdən sonra təmi
 
 ## 4. Bir proses uzun `/v1/responses` (sağlam başlıq)
 
-[#10437](https://github.com/cheaper-inference/NexusAI/pull/10437) `tryAcquireHealthyHeadroom` əlavə etdi, beləliklə yığın `NEXUSAI_CHAT_ADMISSION_HEAP_SHED_RATIO` dən aşağı olduqda ikinci struktur cəhətdən ağır sorğu qəbul edilir. `admitChatRequest` tərəfindən istifadə edilən BYTE yolu (bədənlər ≥ `NEXUSAI_CHAT_LARGE_BODY_BYTES`, standart 256 KiB, `POST /v1/responses` daxil olmaqla) istifadə edir** eyni** qaçmaq.
+[#10437](https://github.com/kumarsumit68439-code/nexus-ai/pull/10437) `tryAcquireHealthyHeadroom` əlavə etdi, beləliklə yığın `NEXUSAI_CHAT_ADMISSION_HEAP_SHED_RATIO` dən aşağı olduqda ikinci struktur cəhətdən ağır sorğu qəbul edilir. `admitChatRequest` tərəfindən istifadə edilən BYTE yolu (bədənlər ≥ `NEXUSAI_CHAT_LARGE_BODY_BYTES`, standart 256 KiB, `POST /v1/responses` daxil olmaqla) istifadə edir** eyni** qaçmaq.
 
 Bu dəstəklənir** bir proses** ikidən çox eyni vaxtda uzun SSE `/v1/responses` üçün resept: ilkin + sağlam başlıq boşluğunu yalnız yığın və proses boyu uçuş bayt büdcəsinin (`NEXUSAI_CHAT_MAX_INFLIGHT_BYTES` / #10110) imkan verdiyi qədər artırın. Onlarla uzun SSE müştərisi (40-50) yaddaş büdcəsi sualıdır, çətin "maksimum 2" məhsul limiti deyil. Təzyiqli yığın hələ də təkrar cəhd edilə bilən `503` ilə tökülür, buna görə də #7849 geri qayıtmır.
 

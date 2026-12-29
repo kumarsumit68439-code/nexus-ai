@@ -15,7 +15,7 @@ import { logger } from "../utils/logger.ts";
 export const AI_HORDE_API_BASE = "https://aihorde.net/api";
 export const AI_HORDE_ANONYMOUS_KEY = "0000000000";
 export const AI_HORDE_CLIENT_AGENT =
-  "NexusAI:3.8.49:https://github.com/cheaper-inference/NexusAI";
+  "NexusAI:3.8.49:https://github.com/kumarsumit68439-code/nexus-ai";
 export const AI_HORDE_CATALOG_POLL_MS = 30_000;
 // The catalog endpoint is a fixed, trusted NexusAI-controlled URL (not
 // user-supplied), so it does not need SSRF host validation — but it still

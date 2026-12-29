@@ -194,7 +194,7 @@ Punti ta' kuntatt:
 
 - `open-sse/executors/antigravity.ts` — jaqra `process.env.ANTIGRAVITY_CREDITS`
 - `src/lib/oauth/providers/antigravity.ts` — credential plumbing
-- Rapport oriġinali tal-inċident: Diskussjoni [#1183](https://github.com/cheaper-inference/NexusAI/discussions/1183)
+- Rapport oriġinali tal-inċident: Diskussjoni [#1183](https://github.com/kumarsumit68439-code/nexus-ai/discussions/1183)
 
 ### Fakultattiv Go TLS sidecar għall-profil `cli`
 

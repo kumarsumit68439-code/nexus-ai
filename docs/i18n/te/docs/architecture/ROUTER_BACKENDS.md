@@ -4,7 +4,7 @@
 
 ---
 
-> **స్థితి:** ఆమోదించబడింది ·** సందర్భం:** [#5670](https://github.com/cheaper-inference/NexusAI/issues/5670), [#5603](https://github.com/cheaper-inference/NexusAI/issues/5603) ·** ఒప్పందం:** `domain/routing/routerBackends.ts` ( [#5868](https://github.com/cheaper-inference/NexusAI/pull/5868) తో టైప్ చేసిన రిజిస్ట్రీ — కోడ్ ల్యాండ్స్)
+> **స్థితి:** ఆమోదించబడింది ·** సందర్భం:** [#5670](https://github.com/kumarsumit68439-code/nexus-ai/issues/5670), [#5603](https://github.com/kumarsumit68439-code/nexus-ai/issues/5603) ·** ఒప్పందం:** `domain/routing/routerBackends.ts` ( [#5868](https://github.com/kumarsumit68439-code/nexus-ai/pull/5868) తో టైప్ చేసిన రిజిస్ట్రీ — కోడ్ ల్యాండ్స్)
 
 ఈ ADR `ts` (స్థానిక), `bifrost`, `cliproxy`, `9router`, మరియు VibeProxy-అనుకూల ఇంజిన్లు ఒకదానికొకటి ఎలా సంబంధం కలిగి ఉన్నాయో తెలియజేస్తుంది, కాబట్టి కంట్రిబ్యూటర్లు నిర్మాణపరంగా విభిన్నమైన రెండు విషయాలను సమ్మిళితం చేయడం ఆపివేస్తారు. ఇది రౌటర్-బ్యాకెండ్-రిజిస్ట్రీ వర్క్ ద్వారా పరిచయం చేయబడిన టైప్ చేసిన రిజిస్ట్రీని ఆ మోడల్కు సత్యం యొక్క ఏకైక మూలంగా డాక్యుమెంట్ చేస్తుంది.
 
@@ -31,7 +31,7 @@
 
 ## రిజిస్ట్రీ — సత్యం యొక్క ఏకైక మూలం
 
-`domain/routing/routerBackends.ts` ఒప్పందం ( [#5868](https://github.com/cheaper-inference/NexusAI/pull/5868) తో కూడిన కోడ్) ప్రతి ఇంజిన్ను దాని జీవితచక్రం, సామర్థ్యాలు, సేవా గుర్తింపు, డిఫాల్ట్ పోర్ట్, ఆరోగ్య కాన్ఫిగరేషన్ మరియు టెలిమెట్రీ మద్దతుతో ఒకసారి ప్రకటిస్తుంది. వినియోగదారులు ప్రతి సైడ్కార్కు ప్రత్యేక కేసింగ్కు బదులుగా `getRouterBackend(id)`, `listRouterBackends()`, మరియు `listRouterBackendsByCapability(cap)` ద్వారా ఇంజిన్లను చూస్తారు.
+`domain/routing/routerBackends.ts` ఒప్పందం ( [#5868](https://github.com/kumarsumit68439-code/nexus-ai/pull/5868) తో కూడిన కోడ్) ప్రతి ఇంజిన్ను దాని జీవితచక్రం, సామర్థ్యాలు, సేవా గుర్తింపు, డిఫాల్ట్ పోర్ట్, ఆరోగ్య కాన్ఫిగరేషన్ మరియు టెలిమెట్రీ మద్దతుతో ఒకసారి ప్రకటిస్తుంది. వినియోగదారులు ప్రతి సైడ్కార్కు ప్రత్యేక కేసింగ్కు బదులుగా `getRouterBackend(id)`, `listRouterBackends()`, మరియు `listRouterBackendsByCapability(cap)` ద్వారా ఇంజిన్లను చూస్తారు.
 
 | బ్యాకెండ్   | జీవితచక్రం   | సేవ (అక్షం A) | రిలే బ్యాకెండ్ (అక్షం B) | ఆరోగ్యం       | డిఫాల్ట్ పోర్ట్ |
 | ----------- | ------------ | ------------- | ------------------------ | ------------- | --------------- |
@@ -41,7 +41,7 @@
 | `9router`   | `supervised` | `9router`     | — (ప్రొవైడర్)            | `/api/health` | 20130           |
 | `vibeproxy` | `external`   | —             | — (ప్రొవైడర్ అడాప్టర్)   | `/v1/models`  | —               |
 
-¹ `supervised` ఎంబెడెడ్ సేవకు ( `/api/services/bifrost/` నుండిinstallable/startable ) Bifrost యొక్క ప్రమోషన్ [#5817](https://github.com/cheaper-inference/NexusAI/pull/5817) లో ట్రాక్ చేయబడుతుంది; ఇది విలీనం అయ్యే వరకు, Bifrost `external` -only ( `BIFROST_BASE_URL` ద్వారా మాత్రమే చేరుకోవచ్చు).
+¹ `supervised` ఎంబెడెడ్ సేవకు ( `/api/services/bifrost/` నుండిinstallable/startable ) Bifrost యొక్క ప్రమోషన్ [#5817](https://github.com/kumarsumit68439-code/nexus-ai/pull/5817) లో ట్రాక్ చేయబడుతుంది; ఇది విలీనం అయ్యే వరకు, Bifrost `external` -only ( `BIFROST_BASE_URL` ద్వారా మాత్రమే చేరుకోవచ్చు).
 
 `capabilities` (`chat`, `responses`, `streaming`, `tools`, `vision`, `oauth-backed`, `dashboard-embed`, `model-sync`, `native-hot-path`) పర్-ఐడి బ్రాంచ్లను హార్డ్-కోడింగ్ చేయడం కంటే ఇంజిన్ వాస్తవానికి ఏమి చేయగలదో కాలర్లను ఫిల్టర్ చేయనివ్వండి.
 
@@ -99,7 +99,7 @@
   - `ts` / పోస్ట్-ఫాల్బ్యాక్: స్థానిక `open-sse` translator/executor పైప్లైన్.
 - **కూల్డౌన్:** `bifrostCooldown.ts` లో per-`baseUrl` వైఫల్యం కూల్డౌన్.
 
-ఎంపిక ఉంది** ఈ రోజు రిలే స్థాయిలో అన్నీ లేదా ఏమీ లేవు** — `release/v3.8.43` లో ప్రతి ప్రొవైడర్ లేదా ప్రతి అభ్యర్థన ఇంజిన్ స్వాప్ లేదు. ప్రతి అభ్యర్థన గేట్ సైడ్కార్-మానిఫెస్ట్ వర్క్ ( [#5869](https://github.com/cheaper-inference/NexusAI/pull/5869) మానిఫెస్ట్ + [#5870](https://github.com/cheaper-inference/NexusAI/pull/5870) `shouldTryBifrostForRequest`) ద్వారా జోడించబడుతోంది, ఇది Bifrost ద్వారా మానిఫెస్ట్-అర్హత ఉన్న ప్రొవైడర్లను మాత్రమే `auto` మార్గాన్ని అనుమతిస్తుంది.
+ఎంపిక ఉంది** ఈ రోజు రిలే స్థాయిలో అన్నీ లేదా ఏమీ లేవు** — `release/v3.8.43` లో ప్రతి ప్రొవైడర్ లేదా ప్రతి అభ్యర్థన ఇంజిన్ స్వాప్ లేదు. ప్రతి అభ్యర్థన గేట్ సైడ్కార్-మానిఫెస్ట్ వర్క్ ( [#5869](https://github.com/kumarsumit68439-code/nexus-ai/pull/5869) మానిఫెస్ట్ + [#5870](https://github.com/kumarsumit68439-code/nexus-ai/pull/5870) `shouldTryBifrostForRequest`) ద్వారా జోడించబడుతోంది, ఇది Bifrost ద్వారా మానిఫెస్ట్-అర్హత ఉన్న ప్రొవైడర్లను మాత్రమే `auto` మార్గాన్ని అనుమతిస్తుంది.
 
 ## డ్యాష్బోర్డ్ అనుసంధానం
 

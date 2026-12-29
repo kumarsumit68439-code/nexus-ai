@@ -29,7 +29,7 @@ const preflightBlock = (enabled) => ({
   concurrency: 4,
 });
 const configWith = (enabled) => ({ ...shipped, preflight: preflightBlock(enabled) });
-const BASE = "release/v3.8.56";
+const BASE = "release/v1.0.0";
 const HEAD = "1".repeat(40);
 const OTHER_HEAD = "2".repeat(40);
 const TIP = "3".repeat(40);
@@ -98,7 +98,7 @@ const entryOf = (status, extra = {}) => ({
 const tested = (status, extra = {}) =>
   entryOf(status, {
     batchId: "pf101",
-    candidateRef: `omni-queue/release-v3.8.56/pf101-${COMMIT.slice(0, 12)}`,
+    candidateRef: `omni-queue/release-v1.0.0/pf101-${COMMIT.slice(0, 12)}`,
     candidateSha: COMMIT,
     baseSha: TIP,
     startedAt: "2026-12-08T11:05:00.000Z",
@@ -309,7 +309,7 @@ test("a PR in flight and a PR without the queue label are not judged by the rule
     inFlight: {
       batchId: "b7",
       kind: "batch",
-      candidateRef: `omni-queue/release-v3.8.56/b7-${COMMIT.slice(0, 12)}`,
+      candidateRef: `omni-queue/release-v1.0.0/b7-${COMMIT.slice(0, 12)}`,
       candidateSha: COMMIT,
       baseSha: TIP,
       prs: [{ n: 101, head: HEAD }],

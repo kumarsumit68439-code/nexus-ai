@@ -13,7 +13,7 @@ const model = "gemini-2.5-flash";
 let authKey: string;
 
 before(async () => {
-  await harness.seedConnection("cheaperinference");
+  await harness.seedConnection("kumarsumit68439-code");
   authKey = (await harness.seedApiKey()).key;
 });
 
@@ -44,7 +44,7 @@ function buildChatRequest(headers: Record<string, string>) {
     authKey,
     headers,
     body: {
-      model: `cheaperinference/${model}`,
+      model: `kumarsumit68439-code/${model}`,
       stream: false,
       temperature: 0.7,
       messages: [{ role: "user", content: "Return a brief inference result." }],
@@ -61,7 +61,7 @@ for (const header of ["X-Request-Id", "Idempotency-Key"]) {
       const firstDispatch = Promise.withResolvers<void>();
       let upstreamCalls = 0;
       t.mock.method(globalThis, "fetch", async (url: string | URL) => {
-        assert.equal(String(url), "https://api.cheaperinference.com/v1/chat/completions");
+        assert.equal(String(url), "https://api.kumarsumit68439-code.com/v1/chat/completions");
         upstreamCalls++;
         if (upstreamCalls === 1) {
           firstDispatch.resolve();
@@ -85,7 +85,7 @@ for (const header of ["X-Request-Id", "Idempotency-Key"]) {
 
       assert.equal(original.status, 200, originalBody);
       assert.equal(repeated.status, 200, repeatedBody);
-      assert.equal(upstreamCalls, 1, "expected one dispatch to cheaperinference for the pair");
+      assert.equal(upstreamCalls, 1, "expected one dispatch to kumarsumit68439-code for the pair");
       assert.equal(repeated.headers.get("X-NexusAI-Idempotent"), "true");
       assert.deepEqual(JSON.parse(repeatedBody), JSON.parse(originalBody));
     });
@@ -96,7 +96,7 @@ test("KEA-9623: a 300-character X-Request-Id gets replaced and does not deduplic
   t.mock.timers.enable({ apis: ["Date"], now: Date.now() });
   let upstreamCalls = 0;
   t.mock.method(globalThis, "fetch", async (url: string | URL) => {
-    assert.equal(String(url), "https://api.cheaperinference.com/v1/chat/completions");
+    assert.equal(String(url), "https://api.kumarsumit68439-code.com/v1/chat/completions");
     upstreamCalls++;
     return harness.buildOpenAIResponse("The inference result is ready.", model);
   });

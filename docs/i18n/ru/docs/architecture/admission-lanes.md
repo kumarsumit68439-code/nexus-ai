@@ -128,7 +128,7 @@ Combo (приоритет / циклический перебор) и fusion р�
 
 ## 4. Длинный `/v1/responses` для одного процесса (здоровый запас)
 
-[#10437](https://github.com/cheaper-inference/NexusAI/pull/10437) добавил `tryAcquireHealthyHeadroom`, поэтому второй структурно-тяжелый запрос допускается, когда куча находится ниже `NEXUSAI_CHAT_ADMISSION_HEAP_SHED_RATIO`. Путь BYTE используемый `admitChatRequest` (тела ≥ `NEXUSAI_CHAT_LARGE_BODY_BYTES`, по умолчанию 256 KiB, включая `POST /v1/responses`), использует** такой же** побег.
+[#10437](https://github.com/kumarsumit68439-code/nexus-ai/pull/10437) добавил `tryAcquireHealthyHeadroom`, поэтому второй структурно-тяжелый запрос допускается, когда куча находится ниже `NEXUSAI_CHAT_ADMISSION_HEAP_SHED_RATIO`. Путь BYTE используемый `admitChatRequest` (тела ≥ `NEXUSAI_CHAT_LARGE_BODY_BYTES`, по умолчанию 256 KiB, включая `POST /v1/responses`), использует** такой же** побег.
 
 Это поддерживаемый** однопроцессный** Рецепт для более чем двух одновременных длинных SSE `/v1/responses`: повышайте основной запас работоспособности + только настолько, насколько это позволяют куча и общепроцессный бюджет байтов (`NEXUSAI_CHAT_MAX_INFLIGHT_BYTES` / #10110). Десятки длинных клиентов SSE (40–50) — это вопрос бюджета памяти, а не жесткий предел продукта «максимум 2». Нажатая куча по-прежнему теряется с помощью повторной попытки `503`, поэтому #7849 не возвращается.
 

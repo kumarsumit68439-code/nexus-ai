@@ -9,7 +9,7 @@
 Ti o ba ṣe awari ailagbara aabo ni NexusAI, jọwọ jabo rẹ ni ifojusọna:
 
 1. **DO NOT** ṣii ọrọ GitHub ti gbogbo eniyan
-2. Lo [GitHub Awọn imọran Aabo](https://github.com/cheaper-inference/NexusAI/security/advisories/new)
+2. Lo [GitHub Awọn imọran Aabo](https://github.com/kumarsumit68439-code/nexus-ai/security/advisories/new)
 3. Pẹlu: apejuwe, awọn igbesẹ ẹda, ati ipa ti o pọju
 
 ## Àkókò Ìdáhùn
@@ -37,7 +37,7 @@ Lẹhin 3.8.59 ti ikede atẹle jẹ** 3.9.0** , eyi ti o ṣii laini atilẹyin
 
 - **Kini `stable/v3` gba:** awọn atunṣe kokoro, awọn abulẹ aabo ati awọn imudojuiwọn olupese. Awọn ẹya tuntun lọ si ikanni v4; ila LTS jẹ iduroṣinṣin-akọkọ. `npm install nexusai` (tag dist- `latest` ) duro lori v3 lakoko gbogbo iyipo v4.
 - **Iye akoko window:** `stable/v3` gba** awọn atunṣe aabo ati awọn atunṣe to ṣe pataki fun awọn oṣu 12 lẹhin gige 3.9.0, tabi titi di ọjọ 90 lẹhin ti v4.0.0 ti ṣejade bi `latest` — eyikeyi ti o ba jẹ nigbamii** . Ọjọ ipari abajade ti wa ni igbasilẹ ni awọn akọsilẹ itusilẹ 3.9.0 ati ni [`ROADMAP.md`](../../../ROADMAP.md) nigbati gige ba ṣẹlẹ.
-- **Ijabọ ailagbara kan ninu laini LTS :** ikanni kanna bi eyikeyi miiran ti ikede — a ikọkọ [GitHub Aabo Advisory](https://github.com/cheaper-inference/NexusAI/security/advisories/new), ko kan àkọsílẹ oro. Sọ iru ẹya ti o ni idanwo (fun apẹẹrẹ `3.9.2`); ṣe atunṣe ilẹ lori `stable/v3` ati pe a firanṣẹ siwaju si v4.
+- **Ijabọ ailagbara kan ninu laini LTS :** ikanni kanna bi eyikeyi miiran ti ikede — a ikọkọ [GitHub Aabo Advisory](https://github.com/kumarsumit68439-code/nexus-ai/security/advisories/new), ko kan àkọsílẹ oro. Sọ iru ẹya ti o ni idanwo (fun apẹẹrẹ `3.9.2`); ṣe atunṣe ilẹ lori `stable/v3` ati pe a firanṣẹ siwaju si v4.
 - **Ipilẹ aabo ni gige LTS :** ipinle scanner wiwọn, oluso ipa-ọna ati awọn ẹri-ẹri ti gbogbo eniyan ti wa ni igbasilẹ ni [`docs/security/LTS_SECURITY_BASELINE.md`](../../security/LTS_SECURITY_BASELINE.md).
 
 ---
@@ -202,7 +202,7 @@ docker run -d \
   -e JWT_SECRET="$(openssl rand -base64 48)" \
   -e API_KEY_SECRET="$(openssl rand -hex 32)" \
   -e STORAGE_ENCRYPTION_KEY="$(openssl rand -hex 32)" \
-  cheaperinference/nexusai:latest
+  kumarsumit68439-code/nexusai:latest
 ```
 
 ---

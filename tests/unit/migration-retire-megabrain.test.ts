@@ -15,7 +15,7 @@ const RETIRED_ALIAS = "mb";
 const CONTROL_PROVIDER = "helixmind";
 const CONTROL_PROVIDER_IDS = [CONTROL_PROVIDER, "megabrain-other", "mb-other"] as const;
 const MIGRATION_FILE = "20261227190000_retire_megabrain.sql";
-const RETIRED_LAST_ERROR = "Provider integration retired from NexusAI v3.8.57";
+const RETIRED_LAST_ERROR = "Provider integration retired from NexusAI v1.0.0";
 const RETIRED_SOURCE = "migration:retire-megabrain";
 
 type ConnectionState = {

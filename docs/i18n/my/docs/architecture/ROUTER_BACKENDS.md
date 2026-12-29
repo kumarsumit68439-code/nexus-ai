@@ -4,7 +4,7 @@
 
 ---
 
-> **အခြေအနေ-** လက်ခံသည် ·** အကြောင်းအရာ-** [#5670](https://github.com/cheaper-inference/NexusAI/issues/5670), [#5603](https://github.com/cheaper-inference/NexusAI/issues/5603) ·** စာချုပ်-** `domain/routing/routerBackends.ts` (ရိုက်ထည့်ထားသော registry — ကုဒ်သည် [#5868](https://github.com/cheaper-inference/NexusAI/pull/5868) ဖြင့် ရောက်သွားသည်)
+> **အခြေအနေ-** လက်ခံသည် ·** အကြောင်းအရာ-** [#5670](https://github.com/kumarsumit68439-code/nexus-ai/issues/5670), [#5603](https://github.com/kumarsumit68439-code/nexus-ai/issues/5603) ·** စာချုပ်-** `domain/routing/routerBackends.ts` (ရိုက်ထည့်ထားသော registry — ကုဒ်သည် [#5868](https://github.com/kumarsumit68439-code/nexus-ai/pull/5868) ဖြင့် ရောက်သွားသည်)
 
 ဤ ADR `ts` (ဇာတိ), `bifrost`, `cliproxy`, `9router`, နှင့် VibeProxy-သဟဇာတသုံးနိုင်သောအင်ဂျင်များ တစ်ခုနှင့်တစ်ခု ဆက်စပ်နေပုံကို အမှတ်အသားပြုထားသောကြောင့် ပံ့ပိုးကူညီသူများသည် ဗိသုကာလက်ရာကွဲပြားသည့် အရာနှစ်ခုကို ပေါင်းစပ်နေခြင်းကို ရပ်လိုက်ပါ။ ၎င်းသည် router-backend-registry မှ မိတ်ဆက်ထားသော ရိုက်ထည့်ထားသော registry ကို ထိုမော်ဒယ်အတွက် အမှန်တရား၏ တစ်ခုတည်းသောအရင်းအမြစ်အဖြစ် မှတ်တမ်းတင်ထားသည်။
 
@@ -31,7 +31,7 @@ backend မဟုတ်ပါ။ `bifrost` မှာမူ ပြောင်း
 
 ## မှတ်ပုံတင်ခြင်း — အမှန်တရား၏တစ်ခုတည်းသောအရင်းအမြစ်
 
-`domain/routing/routerBackends.ts` စာချုပ် (code lands with [#5868](https://github.com/cheaper-inference/NexusAI/pull/5868) ) သည် ၎င်း၏ဘဝစက်ဝန်း၊ စွမ်းဆောင်ရည်များ၊ ဝန်ဆောင်မှုအထောက်အထား၊ ပုံသေပို့တ်၊ ကျန်းမာရေးပြင်ဆင်မှုနှင့် တယ်လီမီတာပံ့ပိုးမှုတို့ဖြင့် အင်ဂျင်တိုင်းကို တစ်ကြိမ်ကြေငြာသည်။ စားသုံးသူများသည် ဘေးတွဲကားတစ်ခုစီတွင် အထူးအကာစွပ်အစား `getRouterBackend(id)`၊ `listRouterBackends()` နှင့် `listRouterBackendsByCapability(cap)` မှတစ်ဆင့် အင်ဂျင်များကို ကြည့်ရှုကြသည်။
+`domain/routing/routerBackends.ts` စာချုပ် (code lands with [#5868](https://github.com/kumarsumit68439-code/nexus-ai/pull/5868) ) သည် ၎င်း၏ဘဝစက်ဝန်း၊ စွမ်းဆောင်ရည်များ၊ ဝန်ဆောင်မှုအထောက်အထား၊ ပုံသေပို့တ်၊ ကျန်းမာရေးပြင်ဆင်မှုနှင့် တယ်လီမီတာပံ့ပိုးမှုတို့ဖြင့် အင်ဂျင်တိုင်းကို တစ်ကြိမ်ကြေငြာသည်။ စားသုံးသူများသည် ဘေးတွဲကားတစ်ခုစီတွင် အထူးအကာစွပ်အစား `getRouterBackend(id)`၊ `listRouterBackends()` နှင့် `listRouterBackendsByCapability(cap)` မှတစ်ဆင့် အင်ဂျင်များကို ကြည့်ရှုကြသည်။
 
 | နောက်ခံလူ   | ဘဝဖြစ်စဥ်    | ဝန်ဆောင်မှု (ဝင်ရိုး A) | Relay backend (ဝင်ရိုး B)  | ကျန်းမာရေး    | ပုံသေ ဆိပ်ကမ်း |
 | ----------- | ------------ | ----------------------- | -------------------------- | ------------- | -------------- |
@@ -41,7 +41,7 @@ backend မဟုတ်ပါ။ `bifrost` မှာမူ ပြောင်း
 | `9router`   | `supervised` | `9router`               | — (ပံ့ပိုးသူ)              | `/api/health` | 20130          |
 | `vibeproxy` | `external`   | —                       | — (ဝန်ဆောင်မှုပေးသူ ဒက်တာ) | `/v1/models`  | —              |
 
-¹ Bifrost ၏ ပရိုမိုးရှင်းကို `supervised` မြှုပ်သွင်းထားသော ဝန်ဆောင်မှု (installable/startable မှ `/api/services/bifrost/`) ကို [#5817](https://github.com/cheaper-inference/NexusAI/pull/5817) တွင် ခြေရာခံထားသည်။ ပေါင်းစည်းသည်အထိ Bifrost သည် `external` -only ( `BIFROST_BASE_URL` မှတဆင့်သာရောက်ရှိနိုင်သည်)။
+¹ Bifrost ၏ ပရိုမိုးရှင်းကို `supervised` မြှုပ်သွင်းထားသော ဝန်ဆောင်မှု (installable/startable မှ `/api/services/bifrost/`) ကို [#5817](https://github.com/kumarsumit68439-code/nexus-ai/pull/5817) တွင် ခြေရာခံထားသည်။ ပေါင်းစည်းသည်အထိ Bifrost သည် `external` -only ( `BIFROST_BASE_URL` မှတဆင့်သာရောက်ရှိနိုင်သည်)။
 
 `capabilities` (`chat`, `responses`, `streaming`, `tools`, `vision`, `oauth-backed`, `dashboard-embed`, `model-sync`, `native-hot-path`) သည် ခေါ်ဆိုသူများအား hard-coding per-id အကိုင်းအခက်များထက် အမှန်တကယ်လုပ်ဆောင်နိုင်သည်များကို စစ်ထုတ်နိုင်စေပါသည်။
 
@@ -100,7 +100,7 @@ relay proxy လမ်းကြောင်း `/api/v1/relay/chat/completions` �
   - `ts` / post-fallback: ဇာတိ `open-sse` translator/executor ပိုက်လိုင်း။
 - **စိတ်လျော့သည်:** `bifrostCooldown.ts` တွင် per-`baseUrl` ကျရှုံးမှု cooldown ။
 
-ရွေးချယ်မှုဖြစ်ပါသည်။** ဒီနေ့ relay အဆင့်မှာ အားလုံး-ဒါမှမဟုတ် ဘာမှမရှိဘူး။** — တွင် `release/v3.8.43` တွင် per-provider သို့မဟုတ် per-request engine swap မရှိပါ။ တစ်ခုချင်းတောင်းဆိုချက်ဂိတ်ကို ဘေးတွဲ-မန်နီးဖက်စ်အလုပ် ( [#5869](https://github.com/cheaper-inference/NexusAI/pull/5869) manifest + [#5870](https://github.com/cheaper-inference/NexusAI/pull/5870) `shouldTryBifrostForRequest`) က Bifrost မှတစ်ဆင့် ထင်ရှားသောအရည်အချင်းပြည့်မီသောဝန်ဆောင်မှုပေးသူများကိုသာ `auto` လမ်းကြောင်းသို့ လမ်းကြောင်းပေးစေပါသည်။
+ရွေးချယ်မှုဖြစ်ပါသည်။** ဒီနေ့ relay အဆင့်မှာ အားလုံး-ဒါမှမဟုတ် ဘာမှမရှိဘူး။** — တွင် `release/v3.8.43` တွင် per-provider သို့မဟုတ် per-request engine swap မရှိပါ။ တစ်ခုချင်းတောင်းဆိုချက်ဂိတ်ကို ဘေးတွဲ-မန်နီးဖက်စ်အလုပ် ( [#5869](https://github.com/kumarsumit68439-code/nexus-ai/pull/5869) manifest + [#5870](https://github.com/kumarsumit68439-code/nexus-ai/pull/5870) `shouldTryBifrostForRequest`) က Bifrost မှတစ်ဆင့် ထင်ရှားသောအရည်အချင်းပြည့်မီသောဝန်ဆောင်မှုပေးသူများကိုသာ `auto` လမ်းကြောင်းသို့ လမ်းကြောင်းပေးစေပါသည်။
 
 ## Dashboard ပေါင်းစည်းမှု
 

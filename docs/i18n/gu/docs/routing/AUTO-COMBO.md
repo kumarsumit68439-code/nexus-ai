@@ -158,10 +158,10 @@ Auto-scoring પ્રતિ વિનંતી શ્રેષ્ઠ provider/m
 ## વાસ્તવિક મોડેલ ID સાથે મેળ ખાતા કોમ્બોના નામ
 
 જે કોમ્બોનું `name` બેર મોડેલ ID (જેમ કે `gpt-5.5`) જેવું જ હોય, તે **ઇરાદાપૂર્વક અપનાવવામાં આવેલી અને સમર્થિત પદ્ધતિ છે**, બગ નથી: તે
-[#6940](https://github.com/cheaper-inference/NexusAI/issues/6940) માં દસ્તાવેજીકૃત પ્રતિ-મોડેલ-ID પ્રોવાઇડર ફૉલબૅક માટેની વ્યવસ્થા છે. કોમ્બો રિઝોલ્યુશન બેર-મોડેલ-ID રિઝોલ્યુશન પહેલાં તપાસવામાં આવતું હોવાથી
+[#6940](https://github.com/kumarsumit68439-code/nexus-ai/issues/6940) માં દસ્તાવેજીકૃત પ્રતિ-મોડેલ-ID પ્રોવાઇડર ફૉલબૅક માટેની વ્યવસ્થા છે. કોમ્બો રિઝોલ્યુશન બેર-મોડેલ-ID રિઝોલ્યુશન પહેલાં તપાસવામાં આવતું હોવાથી
 (`src/sse/services/model.ts` માં `getComboForModel()`), બેર ID `gpt-5.5` માટેની વિનંતી સીધી એક જ પ્રોવાઇડર પાસે જવાને બદલે કોમ્બોના ટાર્ગેટ્સ (જેમ કે
 `acme-responses/gpt-5.5`, `backup-responses/gpt-5.5`) મારફતે રૂટ થાય છે — આ
-[#3227/#3233](https://github.com/cheaper-inference/NexusAI/issues/3227) માટે બનાવવામાં આવેલી કોમ્બો-પહેલાં-રીરાઇટ પ્રાથમિકતાનો પુનઃઉપયોગ કરે છે અને
+[#3227/#3233](https://github.com/kumarsumit68439-code/nexus-ai/issues/3227) માટે બનાવવામાં આવેલી કોમ્બો-પહેલાં-રીરાઇટ પ્રાથમિકતાનો પુનઃઉપયોગ કરે છે અને
 `tests/unit/responses-combo-resolution-3227.test.ts` તથા
 `tests/unit/combo-name-codex-responses-rewrite.test.ts` દ્વારા રિગ્રેશન-ટેસ્ટ કરવામાં આવે છે.
 
@@ -197,7 +197,7 @@ curl -X POST http://localhost:20128/v1/chat/completions \
 - **`auto` તમારા કોમ્બોઝનો ઉપયોગ કરતું નથી.** `auto`/`auto/*` પોતાનું શૂન્ય-કન્ફિગરેશન ઉમેદવાર પૂલ બનાવે છે અને માત્ર ત્યારે જ persisted કોમ્બોઝનો ઉપયોગ કરે છે જ્યારે કોઈ કોમ્બોનું શાબ્દિક નામ `auto` હોય (જેની ભલામણ કરવામાં આવતી નથી). કોમ્બો મારફતે રૂટ કરવા માટે તેનું ચોક્કસ નામ મોકલો — `auto` નહીં.
 - **`openrouter/auto` એક વાસ્તવિક પેઇડ OpenRouter પ્રોડક્ટ છે** ("Auto Best Available"), NexusAI ઉપનામ નથી. તે OpenRouter રજિસ્ટ્રી (`open-sse/config/providers/registry/openrouter/index.ts`)ની એકમાત્ર સ્થિર મોડેલ એન્ટ્રી છે અને તેનું બિલિંગ અલગથી થાય છે. તેને `auto` પૂલમાંથી બાકાત રાખવા માટે સેટિંગ્સ → રૂટિંગ → પેઇડ મોડેલ્સ છુપાવોનો ઉપયોગ કરો.
 
-આ દસ્તાવેજમાં સમજાવેલી મૂળ ગૂંચવણ માટે [#7992](https://github.com/cheaper-inference/NexusAI/issues/7992) અને [#7111](https://github.com/cheaper-inference/NexusAI/issues/7111) જુઓ.
+આ દસ્તાવેજમાં સમજાવેલી મૂળ ગૂંચવણ માટે [#7992](https://github.com/kumarsumit68439-code/nexus-ai/issues/7992) અને [#7111](https://github.com/kumarsumit68439-code/nexus-ai/issues/7111) જુઓ.
 
 <a id="how-it-works-persisted-auto-combos"></a>
 

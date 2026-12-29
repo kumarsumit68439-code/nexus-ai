@@ -22,7 +22,7 @@ Thank you for your interest in contributing! This guide covers everything you ne
 ### Klonlayın və Quraşdırın
 
 ```bash
-git clone https://github.com/cheaper-inference/NexusAI.git
+git clone https://github.com/kumarsumit68439-code/nexus-ai.git
 cd NexusAI
 npm ci --ignore-scripts
 npm run setup:dev
@@ -408,7 +408,7 @@ Model təriflərini `open-sse/config/providerRegistry.ts` faylına əlavə edin.
 
 6. PR açın və onun təsvirinə `Closes #<issue>` əlavə edin.
 
-[Pulsuz plana dəyişiklik barədə məlumat verin](https://github.com/cheaper-inference/NexusAI/issues/new?template=free_tier_change.yml). Problemin yazılması aktiv olduqda, gündəlik detektor hər kəsin ala biləcəyi `catalog-drift` məsələlərini açır.
+[Pulsuz plana dəyişiklik barədə məlumat verin](https://github.com/kumarsumit68439-code/nexus-ai/issues/new?template=free_tier_change.yml). Problemin yazılması aktiv olduqda, gündəlik detektor hər kəsin ala biləcəyi `catalog-drift` məsələlərini açır.
 
 ---
 
@@ -447,4 +447,4 @@ Daha sonra `dist/` qovluğunu uzaq `app/` qovluğuna rsync edən `/deploy-vps-*-
 - **API İstinad** : Bax [`docs/reference/API_REFERENCE.md`](docs/reference/API_REFERENCE.md)
 - **Təhlükəsizlik sənədləri** : [`docs/security/CLI_TOKEN.md`](docs/security/CLI_TOKEN.md), [`docs/security/ROUTE_GUARD_TIERS.md`](docs/security/ROUTE_GUARD_TIERS.md), [`docs/security/ERROR_SANITIZATION.md`](docs/security/ERROR_SANITIZATION.md), [`docs/security/PUBLIC_CREDS.md`](docs/security/PUBLIC_CREDS.md)
 - **Əməliyyat sənədləri** : [`docs/ops/SQLITE_RUNTIME.md`](docs/ops/SQLITE_RUNTIME.md)
-- **Məsələlər** : [github.com/cheaper-inference/NexusAI/issues](https://github.com/cheaper-inference/NexusAI/issues)
+- **Məsələlər** : [github.com/kumarsumit68439-code/nexus-ai/issues](https://github.com/kumarsumit68439-code/nexus-ai/issues)

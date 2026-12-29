@@ -9,7 +9,7 @@
 Pokud objevíte chybu zabezpečení v NexusAI, nahlaste ji prosím zodpovědně:
 
 1. **DO NOT** otevřít veřejný problém GitHub
-2. Použijte [bezpečnostní doporučení GitHub](https://github.com/cheaper-inference/NexusAI/security/advisories/new)
+2. Použijte [bezpečnostní doporučení GitHub](https://github.com/kumarsumit68439-code/nexus-ai/security/advisories/new)
 3. Zahrnuje: popis, kroky reprodukce a potenciální dopad
 
 ## Harmonogram reakce
@@ -37,7 +37,7 @@ Po 3.8.59 je další verze** 3.9.0** , která otevírá linku dlouhodobé podpor
 
 - **Co `stable/v3` dostává:** opravy chyb, bezpečnostní záplaty a aktualizace poskytovatelů. Nové funkce jdou na kanál v4; linie LTS je na prvním místě stability. `npm install nexusai` ( `latest` dist-tag) zůstává na v3 během celého cyklu v4.
 - **Doba trvání okna:** `stable/v3` přijímá** opravy zabezpečení a kritické regrese po dobu 12 měsíců po snížení verze 3.9.0 nebo do 90 dnů po vydání verze 4.0.0 jako `latest` — podle toho, co nastane později** . Výsledné koncové datum je zaznamenáno v poznámkách k vydání 3.9.0 a v [`ROADMAP.md`](../../../ROADMAP.md), když dojde ke snížení.
-- **Nahlášení chyby zabezpečení v řádku LTS :** stejný kanál jako jakákoli jiná verze — soukromá [bezpečnostní rada GitHub](https://github.com/cheaper-inference/NexusAI/security/advisories/new), nikdy veřejný problém. Řekněte, kterou verzi jste testovali (například `3.9.2`); opravy přistávají na `stable/v3` a jsou přeneseny na v4.
+- **Nahlášení chyby zabezpečení v řádku LTS :** stejný kanál jako jakákoli jiná verze — soukromá [bezpečnostní rada GitHub](https://github.com/kumarsumit68439-code/nexus-ai/security/advisories/new), nikdy veřejný problém. Řekněte, kterou verzi jste testovali (například `3.9.2`); opravy přistávají na `stable/v3` a jsou přeneseny na v4.
 - **Bezpečnostní základní linie při snížení LTS :** naměřený stav skeneru, strážní a veřejné doklady jsou zaznamenány v [`docs/security/LTS_SECURITY_BASELINE.md`](../../security/LTS_SECURITY_BASELINE.md).
 
 ---
@@ -202,7 +202,7 @@ docker run -d \
   -e JWT_SECRET="$(openssl rand -base64 48)" \
   -e API_KEY_SECRET="$(openssl rand -hex 32)" \
   -e STORAGE_ENCRYPTION_KEY="$(openssl rand -hex 32)" \
-  cheaperinference/nexusai:latest
+  kumarsumit68439-code/nexusai:latest
 ```
 
 ---

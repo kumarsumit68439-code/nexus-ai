@@ -8,13 +8,13 @@
 
 |                   |                                                                                                                      |
 | ----------------- | -------------------------------------------------------------------------------------------------------------------- |
-| **ጫን (VS ኮድ)**    | [የገበያ ቦታ → `diegosouzapw.omnicopilot`](https://marketplace.visualstudio.com/items?itemName=diegosouzapw.omnicopilot) |
-| **ጫን ( VSX ክፈት)** | [VSX](https://open-vsx.org/extension/diegosouzapw/omnicopilot) — ክፈት ተኳሃኝ የቋንቋ-ሞዴል አቅራቢ እና APIs ቻት ይፈልጋል             |
+| **ጫን (VS ኮድ)**    | [የገበያ ቦታ → `kumarsumit68439-code.omnicopilot`](https://marketplace.visualstudio.com/items?itemName=kumarsumit68439-code.omnicopilot) |
+| **ጫን ( VSX ክፈት)** | [VSX](https://open-vsx.org/extension/kumarsumit68439-code/omnicopilot) — ክፈት ተኳሃኝ የቋንቋ-ሞዴል አቅራቢ እና APIs ቻት ይፈልጋል             |
 | **ምንጭ / ጉዳዮች**    | [github.com/cheaper-inference/OmniCopilot](https://github.com/cheaper-inference/OmniCopilot) (MIT)                   |
 | **ይጠይቃል**         | VS ኮድ 1.104 + (1.122 + ያለ GitHub መግቢያ ወይም Copilot እቅድ ለመጠቀም)                                                         |
 | **የአሁኑ ልቀት**      | OmniCopilot v1.5.5 በሁለቱም መደብሮች (የተለቀቀው 2026-12-13)                                                                   |
 
-ቅጽበታዊ ገጽ እይታን ያከማቹ** 2026-12-02 (13:25 UTC)** አሁን የተለቀቀው** 54,469 የገበያ ቦታ ተጭኗል** እና** 23,856 VSX ውርዶችን ክፈት** . እነዚህ የተለያዩ የመደብር መለኪያዎች እንጂ የተዋሃዱ የተጠቃሚ ብዛት አይደሉም። ምንጮች [፡ የገበያ ቦታ](https://marketplace.visualstudio.com/items?itemName=diegosouzapw.omnicopilot) እና [ክፍት VSX API](https://open-vsx.org/api/diegosouzapw/omnicopilot/latest).
+ቅጽበታዊ ገጽ እይታን ያከማቹ** 2026-12-02 (13:25 UTC)** አሁን የተለቀቀው** 54,469 የገበያ ቦታ ተጭኗል** እና** 23,856 VSX ውርዶችን ክፈት** . እነዚህ የተለያዩ የመደብር መለኪያዎች እንጂ የተዋሃዱ የተጠቃሚ ብዛት አይደሉም። ምንጮች [፡ የገበያ ቦታ](https://marketplace.visualstudio.com/items?itemName=kumarsumit68439-code.omnicopilot) እና [ክፍት VSX API](https://open-vsx.org/api/kumarsumit68439-code/omnicopilot/latest).
 
 ክፍት VSX መገኘት በራሱ ያንን መዝገብ በመጠቀም ከእያንዳንዱ አርታኢ ጋር ተኳሃኝነትን አያመጣም። የአርታዒውን ውይይት እና የቋንቋ ሞዴል API ድጋፍን ያረጋግጡ።
 
@@ -90,7 +90,7 @@ npm start
 | `npm install -g nexusai` | የታተመው ጥቅል በምትኩ ቀድሞ የተሰራ የጥቅል — ግንባታን ከምንጩ ይልካል።                                                                                 |
 | Docker ምስል                 | `docker build --build-arg DASHBOARD_ALLOW_EMBED=vscode -t nexusai:embed .` — በ Docker Hub ላይ አስቀድሞ የተሰራው ምስል ለመክተት የነቃ አይደለም። |
 
-ያለ መክተት የነቃ ግንባታ ገጹን ለመቅረጽ ፈቃደኛ አይሆንም፣ ቅጥያው ከምላሽ ራስጌዎች ያገኘው እና ወደ ውጫዊው አሳሽ — ምንም ነገር እንደማይሰበር ይገነዘባል እና አንዴ እንዲህ ይላል። [`ENVIRONMENT.md`](../reference/ENVIRONMENT.md) ይመልከቱ እና [#10273](https://github.com/cheaper-inference/NexusAI/issues/10273) እትም.
+ያለ መክተት የነቃ ግንባታ ገጹን ለመቅረጽ ፈቃደኛ አይሆንም፣ ቅጥያው ከምላሽ ራስጌዎች ያገኘው እና ወደ ውጫዊው አሳሽ — ምንም ነገር እንደማይሰበር ይገነዘባል እና አንዴ እንዲህ ይላል። [`ENVIRONMENT.md`](../reference/ENVIRONMENT.md) ይመልከቱ እና [#10273](https://github.com/kumarsumit68439-code/nexus-ai/issues/10273) እትም.
 
 ---
 

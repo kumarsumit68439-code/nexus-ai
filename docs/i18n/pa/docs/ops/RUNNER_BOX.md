@@ -43,7 +43,7 @@ ssh root@192.168.0.113 'chmod +x /opt/nexusai-ops/runner-janitor.sh; apt-get ins
 
 ## Runner units: KillMode
 
-Runner ਦਾ ਮੂਲ `KillMode=process`, unit ਨੂੰ ਬੰਦ ਜਾਂ restart ਕਰਨ ਵੇਲੇ `Runner.Worker → npm → next-build` ਨੂੰ ਚੱਲਦਾ ਛੱਡ ਦਿੰਦਾ ਹੈ — ਇੱਕ orphan build ਬਿਨਾਂ ਕਿਸੇ ਜੁੜੀ ਹੋਈ ਜੌਬ ਦੇ RAM ਅਤੇ CPU ਵਰਤਦਾ ਰਹਿੰਦਾ ਹੈ। ਹਰ NexusAI unit ਵਿੱਚ `KillMode=mixed` ਵਾਲਾ ਇੱਕ drop-in (`/etc/systemd/system/actions.runner.diegosouzapw-NexusAI.<name>.service.d/10-killmode.conf`) ਹੁੰਦਾ ਹੈ: ਪਹਿਲਾਂ listener ਨੂੰ SIGTERM, ਫਿਰ `TimeoutStop` ਉੱਤੇ ਪੂਰੇ cgroup ਨੂੰ SIGKILL। ਇਹ unit ਦੇ ਅਗਲੇ restart 'ਤੇ ਪ੍ਰਭਾਵੀ ਹੁੰਦਾ ਹੈ — **ਇੱਕ ਸਮੇਂ ਸਿਰਫ਼ ਇੱਕ runner ਨੂੰ, ਅਤੇ ਕੇਵਲ ਉਸ ਦੇ ਨਿਸ਼ਕਿਰਿਆ ਹੋਣ ਵੇਲੇ** restart ਕਰੋ, ਅਤੇ idle check ਤੇ restart ਨੂੰ ਇੱਕੋ command ਵਿੱਚ ਰੱਖੋ।
+Runner ਦਾ ਮੂਲ `KillMode=process`, unit ਨੂੰ ਬੰਦ ਜਾਂ restart ਕਰਨ ਵੇਲੇ `Runner.Worker → npm → next-build` ਨੂੰ ਚੱਲਦਾ ਛੱਡ ਦਿੰਦਾ ਹੈ — ਇੱਕ orphan build ਬਿਨਾਂ ਕਿਸੇ ਜੁੜੀ ਹੋਈ ਜੌਬ ਦੇ RAM ਅਤੇ CPU ਵਰਤਦਾ ਰਹਿੰਦਾ ਹੈ। ਹਰ NexusAI unit ਵਿੱਚ `KillMode=mixed` ਵਾਲਾ ਇੱਕ drop-in (`/etc/systemd/system/actions.runner.kumarsumit68439-code-NexusAI.<name>.service.d/10-killmode.conf`) ਹੁੰਦਾ ਹੈ: ਪਹਿਲਾਂ listener ਨੂੰ SIGTERM, ਫਿਰ `TimeoutStop` ਉੱਤੇ ਪੂਰੇ cgroup ਨੂੰ SIGKILL। ਇਹ unit ਦੇ ਅਗਲੇ restart 'ਤੇ ਪ੍ਰਭਾਵੀ ਹੁੰਦਾ ਹੈ — **ਇੱਕ ਸਮੇਂ ਸਿਰਫ਼ ਇੱਕ runner ਨੂੰ, ਅਤੇ ਕੇਵਲ ਉਸ ਦੇ ਨਿਸ਼ਕਿਰਿਆ ਹੋਣ ਵੇਲੇ** restart ਕਰੋ, ਅਤੇ idle check ਤੇ restart ਨੂੰ ਇੱਕੋ command ਵਿੱਚ ਰੱਖੋ।
 
 ## ਓਪਰੇਟਿੰਗ ਨਿਯਮ
 

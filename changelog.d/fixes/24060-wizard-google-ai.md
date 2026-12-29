@@ -1,1 +1,1 @@
-- **fix(onboarding):** the first-run wizard can add Google AI again. It sent the provider id `google`, which the server refused with "Invalid provider"; it now sends `gemini`. ([#24060](https://github.com/cheaper-inference/NexusAI/pull/24060))
+- **fix(onboarding):** the first-run wizard can add Google AI again. It sent the provider id `google`, which the server refused with "Invalid provider"; it now sends `gemini`. ([#24060](https://github.com/kumarsumit68439-code/nexus-ai/pull/24060))

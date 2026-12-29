@@ -1,6 +1,6 @@
 ---
 title: "Radar Free-Model Catalog"
-version: 3.8.56
+version: 1.0.0
 lastUpdated: 2026-12-18
 ---
 
@@ -385,7 +385,7 @@ sets `mode` to `enforce` and any `enforceAfter` timestamp has been reached. With
 `enforceAfter` set to `null`, enforcement starts immediately.
 
 Once enforcement starts, live catalog updates, promotions, offers, and Intel
-require a star on the [NexusAI GitHub repository](https://github.com/cheaper-inference/NexusAI).
+require a star on the [NexusAI GitHub repository](https://github.com/kumarsumit68439-code/nexus-ai).
 The public pages, catalog totals and methodology, referrals, and feed health are
 open without a star. The release catalog also stays available. Routing,
 `/v1/models`, and `auto` use the release catalog.
@@ -607,7 +607,7 @@ and remaining tokens are available only with authentication.
 
 ### How to send a promotion lead
 
-Use the [Radar promotion lead form on GitHub](https://github.com/cheaper-inference/NexusAI/issues/new?template=promotion_lead.yml)
+Use the [Radar promotion lead form on GitHub](https://github.com/kumarsumit68439-code/nexus-ai/issues/new?template=promotion_lead.yml)
 to tell us about a provider offer. Enter the provider name, the offer link on its own site, and
 what the offer includes. If the provider has no offer page, link to its homepage and explain
 where you saw the offer in the details.

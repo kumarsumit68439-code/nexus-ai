@@ -27,7 +27,7 @@ UI/UX-ի, i18n-ի, CLI-ի, տվյալների բազայի և կառուցման
 ### Կլոնավորում և տեղադրում
 
 ```bash
-git clone https://github.com/cheaper-inference/NexusAI.git
+git clone https://github.com/kumarsumit68439-code/nexus-ai.git
 cd NexusAI
 npm ci --ignore-scripts
 npm run setup:dev
@@ -411,7 +411,7 @@ docs/
 
 6. Բացեք PR ն և ավելացրեք `Closes #<issue>` դրա նկարագրությանը:
 
-[Հաղորդեք անվճար պլանի փոփոխության մասին](https://github.com/cheaper-inference/NexusAI/issues/new?template=free_tier_change.yml) : Երբ խնդիրների գրումը միացված է, ամենօրյա դետեկտորը բացում է `catalog-drift` խնդիրները, որոնք յուրաքանչյուրը կարող է վերցնել:
+[Հաղորդեք անվճար պլանի փոփոխության մասին](https://github.com/kumarsumit68439-code/nexus-ai/issues/new?template=free_tier_change.yml) : Երբ խնդիրների գրումը միացված է, ամենօրյա դետեկտորը բացում է `catalog-drift` խնդիրները, որոնք յուրաքանչյուրը կարող է վերցնել:
 
 ---
 
@@ -450,4 +450,4 @@ VPS-ում տեղակայելու համար օգտագործեք `npm run build
 - **API Հղում** Տե՛ս [`docs/reference/API_REFERENCE.md`](docs/reference/API_REFERENCE.md)
 - **Անվտանգության փաստաթղթեր** ՝ [`docs/security/CLI_TOKEN.md`](docs/security/CLI_TOKEN.md), [`docs/security/ROUTE_GUARD_TIERS.md`](docs/security/ROUTE_GUARD_TIERS.md), [`docs/security/ERROR_SANITIZATION.md`](docs/security/ERROR_SANITIZATION.md), [`docs/security/PUBLIC_CREDS.md`](docs/security/PUBLIC_CREDS.md)
 - **Գործողությունների փաստաթղթեր** ՝ [`docs/ops/SQLITE_RUNTIME.md`](docs/ops/SQLITE_RUNTIME.md)
-- **Հարցեր** ՝ [github.com/cheaper-inference/NexusAI/issues](https://github.com/cheaper-inference/NexusAI/issues)
+- **Հարցեր** ՝ [github.com/kumarsumit68439-code/nexus-ai/issues](https://github.com/kumarsumit68439-code/nexus-ai/issues)

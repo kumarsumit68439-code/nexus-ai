@@ -126,7 +126,7 @@ mgbe niile, sistemụ 2 na-amanyekwa ya ozugbo agbanyere opt-in.
 
 ## 4. Otu usoro ogologo `/v1/responses` (ahụike-isi ụlọ)
 
-[#10437](https://github.com/cheaper-inference/NexusAI/pull/10437) gbakwunyere `tryAcquireHealthyHeadroom` ya mere a na-anabata arịrịọ nke abụọ dị oke arọ mgbe ikpo ya dị n'okpuru `NEXUSAI_CHAT_ADMISSION_HEAP_SHED_RATIO`. Ụzọ BYTE nke `admitChatRequest` na-eji (ahụ ≥ `NEXUSAI_CHAT_LARGE_BODY_BYTES`, ndabara 256 KiB, gụnyere `POST /v1/responses`) na-eji** otu** mgbapụ.
+[#10437](https://github.com/kumarsumit68439-code/nexus-ai/pull/10437) gbakwunyere `tryAcquireHealthyHeadroom` ya mere a na-anabata arịrịọ nke abụọ dị oke arọ mgbe ikpo ya dị n'okpuru `NEXUSAI_CHAT_ADMISSION_HEAP_SHED_RATIO`. Ụzọ BYTE nke `admitChatRequest` na-eji (ahụ ≥ `NEXUSAI_CHAT_LARGE_BODY_BYTES`, ndabara 256 KiB, gụnyere `POST /v1/responses`) na-eji** otu** mgbapụ.
 
 Nke a bụ ihe akwadoro** otu usoro** Ntụziaka maka ihe karịrị abụọ concurrent ogologo SSE `/v1/responses`: bulie isi + ahụike-headroom naanị ruo ikpo na usoro-wide inflight-byte mmefu ego (`NEXUSAI_CHAT_MAX_INFLIGHT_BYTES` / #10110) kwere. Ọtụtụ iri ndị ahịa SSE dị ogologo (40-50) bụ ajụjụ nchekwa mmefu ego, ọ bụghị oke ngwaahịa “max 2” siri ike. Obo nwere nrụgide ka na-awụfu na `503` enwere ike ịnwale ka #7849 ghara ịlaghachi.
 

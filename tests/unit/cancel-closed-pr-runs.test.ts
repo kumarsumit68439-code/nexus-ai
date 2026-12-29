@@ -3,7 +3,7 @@ import assert from "node:assert/strict";
 
 const { selectRunsToCancel } = await import("../../scripts/ci/cancel-closed-pr-runs.mjs");
 
-const REPO = "cheaper-inference/NexusAI";
+const REPO = "kumarsumit68439-code/nexus-ai";
 const ctx = { prNumber: 42, headRef: "fix/thing", headRepo: REPO, selfRunId: 999 };
 
 function run(over: Record<string, unknown>) {

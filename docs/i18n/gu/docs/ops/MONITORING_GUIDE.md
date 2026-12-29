@@ -215,7 +215,7 @@ livenessProbe:
 
 **ના કરો** બિંદુ કુબેલેટ** જીવંતતા** `/api/monitoring/health` પર તે પાથ વાસ્તવિક DB/monitoring કામ કરે છે અને લોડ હેઠળ ખોટા-પોઝિટિવ હશે.
 
-સંબંધિત: [#10052](https://github.com/cheaper-inference/NexusAI/issues/10052) (ઇવેન્ટ લૂપ વ્યસ્ત હોય ત્યારે ચકાસણી), [#9685](https://github.com/cheaper-inference/NexusAI/issues/9685) / [#10055](https://github.com/cheaper-inference/NexusAI/pull/10055) (કેટલોગ પ્રાઇસિંગ હોગ), [#10117](https://github.com/cheaper-inference/NexusAI/issues/10117) (કમ્પ્રેશન ટોકન-કાઉન્ટ હોગ).
+સંબંધિત: [#10052](https://github.com/kumarsumit68439-code/nexus-ai/issues/10052) (ઇવેન્ટ લૂપ વ્યસ્ત હોય ત્યારે ચકાસણી), [#9685](https://github.com/kumarsumit68439-code/nexus-ai/issues/9685) / [#10055](https://github.com/kumarsumit68439-code/nexus-ai/pull/10055) (કેટલોગ પ્રાઇસિંગ હોગ), [#10117](https://github.com/kumarsumit68439-code/nexus-ai/issues/10117) (કમ્પ્રેશન ટોકન-કાઉન્ટ હોગ).
 
 ### સિસ્ટમ્ડ વોચડોગ (ફ્રોઝન ઇવેન્ટ લૂપ)
 

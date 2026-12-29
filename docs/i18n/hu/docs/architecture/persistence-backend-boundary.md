@@ -5,7 +5,7 @@
 ---
 
 - **Állapot:** A javasolt — a futásidejű munka megkezdése előtt a karbantartó jóváhagyása szükséges
-- **Nyomon követési probléma:** [#8075](https://github.com/cheaper-inference/NexusAI/issues/8075)
+- **Nyomon követési probléma:** [#8075](https://github.com/kumarsumit68439-code/nexus-ai/issues/8075)
 - **Hatály:** Csak tartós architektúra; ez a döntés nem ad hozzá vagy választ ki külső adatbázist
 
 ## Kontextus

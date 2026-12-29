@@ -5,7 +5,7 @@
 ---
 
 - **Matsayi:** — da aka tsara yana buƙatar amincewar mai kulawa kafin fara aikin lokacin gudu
-- **Batun bin diddigi:** [#8075](https://github.com/cheaper-inference/NexusAI/issues/8075)
+- **Batun bin diddigi:** [#8075](https://github.com/kumarsumit68439-code/nexus-ai/issues/8075)
 - **Iyakar:** Dagewar gine-gine kawai; wannan shawarar ba ta ƙara ko zaɓi bayanan waje ba
 
 ## Yanayi

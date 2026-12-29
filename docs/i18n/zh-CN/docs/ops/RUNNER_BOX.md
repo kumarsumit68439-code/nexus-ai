@@ -64,7 +64,7 @@ worker 会将作业报告为已取消，而监听器会自行恢复上线。
 runner 的默认 `KillMode=process` 会在单元停止或重启后留下仍在运行的
 `Runner.Worker → npm → next-build`——孤儿构建会在没有关联作业的情况下继续消耗内存和
 CPU。每个 NexusAI 单元都带有一个 drop-in 配置
-（`/etc/systemd/system/actions.runner.diegosouzapw-NexusAI.<name>.service.d/10-killmode.conf`），
+（`/etc/systemd/system/actions.runner.kumarsumit68439-code-NexusAI.<name>.service.d/10-killmode.conf`），
 其中设置了 `KillMode=mixed`：先向监听器发送 SIGTERM，然后在达到 `TimeoutStop` 时向
 整个 cgroup 发送 SIGKILL。该设置会在单元下次重启时生效——每次**仅重启一个 runner，
 并且只能在其空闲时进行**，同时必须在同一条命令中执行空闲检查和重启。

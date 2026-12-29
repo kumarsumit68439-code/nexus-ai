@@ -226,7 +226,7 @@ Avast ଏବଂ AVG ଏକ ହ୍ୟୁରିଷ୍ଟିକ୍ ଚଲାଇଥ�
      [System.IO.File]::ReadAllBytes("$PWD\NexusAI.Setup.<version>.exe"))
    [Convert]::ToBase64String($b)
    ```
-   ଆଉଟପୁଟ୍ `latest.yml` → `sha512` ସହିତ ମେଳ ହେବା ଜରୁରୀ। ଯଦି ତାହା ନହୁଏ, ଫାଇଲ୍ ଡିଲିଟ୍ କରନ୍ତୁ ଏବଂ କେବଳ [GitHub ରିଲିଜ୍ ପେଜରୁ](https://github.com/cheaper-inference/NexusAI/releases) ପୁନ - ଡାଉନଲୋଡ୍ କରନ୍ତୁ।
+   ଆଉଟପୁଟ୍ `latest.yml` → `sha512` ସହିତ ମେଳ ହେବା ଜରୁରୀ। ଯଦି ତାହା ନହୁଏ, ଫାଇଲ୍ ଡିଲିଟ୍ କରନ୍ତୁ ଏବଂ କେବଳ [GitHub ରିଲିଜ୍ ପେଜରୁ](https://github.com/kumarsumit68439-code/nexus-ai/releases) ପୁନ - ଡାଉନଲୋଡ୍ କରନ୍ତୁ।
 2. **+ ବାଦ ଦିଅନ୍ତୁ।** — କ୍ୱାଣ୍ଟିନରୁ ରୋଲଡ୍-ବ୍ୟାକ୍ ଆଇଟମଗୁଡିକ ପୁନ restore ସ୍ଥାପନ କରନ୍ତୁ ଏବଂ `%LOCALAPPDATA%\Programs\NexusAI` (Kaspersky → ସେଟିଂସମୂହ → ଧମକ ଏବଂ ବହିଷ୍କାର) ପାଇଁ ଏକ ବହିଷ୍କାର ଯୋଗ କରନ୍ତୁ, ତାପରେ ପୁନ rein ସଂସ୍ଥାପନ କରନ୍ତୁ।
 3. **ମିଥ୍ୟା ପଜିଟିଭ୍ ରିପୋର୍ଟ କରନ୍ତୁ।** — <https://opentip.kaspersky.com/> ଉପଭୋକ୍ତା-ଉପସ୍ଥାପିତ FP ରିପୋର୍ଟଗୁଡିକ ପ୍ରକୃତରେ ଅନୁମତି ତାଲିକାକୁ ତ୍ୱରାନ୍ୱିତ କରେ।
 
@@ -410,7 +410,7 @@ v3.8.0 _ପୂର୍ବରୁ_ ଇମ୍ପୋର୍ଟ କରାଯାଇଥି
 2. **ସ୍ଥାୟୀ ସମାଧାନ:** ଆପଣଙ୍କ `docker run` କମାଣ୍ଡରେ `-p 127.0.0.1:20128:20128` ବ୍ୟବହାର କରି ସ୍ପଷ୍ଟ ଭାବରେ IPv4 ସହିତ ବାଇଣ୍ଡ୍ କରନ୍ତୁ:
    ```bash
    docker run -d --name nexusai --restart unless-stopped --stop-timeout 40 \
-     -p 127.0.0.1:20128:20128 -v nexusai-data:/app/data cheaperinference/nexusai:latest
+     -p 127.0.0.1:20128:20128 -v nexusai-data:/app/data kumarsumit68439-code/nexusai:latest
    ```
    ଏହା IPv4 ବାଇଣ୍ଡ୍କୁ ବାଧ୍ୟତାମୂଳକ କରେ ଏବଂ ସମସ୍ତ ହୋଷ୍ଟ ଇଣ୍ଟରଫେସରେ ପ୍ରକ୍ସିକୁ ଉନ୍ମୁକ୍ତ କରିବାରୁ ମଧ୍ୟ ରୋକେ।
 
@@ -815,7 +815,7 @@ nexusai serve --ready-timeout 180000
 
 ## ତଥାପି ଅଟକି ଯାଇଛନ୍ତି କି?
 
-- **GitHub ଇସ୍ୟୁ।** : [github.com/cheaper-inference/NexusAI/issues](https://github.com/cheaper-inference/NexusAI/issues)
+- **GitHub ଇସ୍ୟୁ।** : [github.com/kumarsumit68439-code/nexus-ai/issues](https://github.com/kumarsumit68439-code/nexus-ai/issues)
 - **ସ୍ଥାପତ୍ୟ** : ଆଭ୍ୟନ୍ତରୀଣ ବିବରଣୀ ପାଇଁ [`docs/architecture/ARCHITECTURE.md`](../architecture/ARCHITECTURE.md) ଦେଖନ୍ତୁ।
 - **API ସନ୍ଦର୍ଭ** : ସମସ୍ତ ଶେଷ ପଏଣ୍ଟ ପାଇଁ [`docs/reference/API_REFERENCE.md`](../reference/API_REFERENCE.md) ଦେଖନ୍ତୁ।
 - **ସ୍ୱାସ୍ଥ୍ୟ ଡ୍ୟାସବୋର୍ଡ।** : ଯାଞ୍ଚ କରନ୍ତୁ।** ଡ୍ୟାସବୋର୍ଡ → ସ୍ୱାସ୍ଥ୍ୟ** ବାସ୍ତବ ସମୟ ସିଷ୍ଟମ୍ ସ୍ଥିତି ପାଇଁ।

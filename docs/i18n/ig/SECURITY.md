@@ -9,7 +9,7 @@
 Ọ bụrụ na ị chọpụta adịghị ike nchekwa na NexusAI, biko kọọ ya nke ọma:
 
 1. **DO NOT** mepee okwu GitHub ọha
-2. Jiri [GitHub Ndụmọdụ nchekwa](https://github.com/cheaper-inference/NexusAI/security/advisories/new)
+2. Jiri [GitHub Ndụmọdụ nchekwa](https://github.com/kumarsumit68439-code/nexus-ai/security/advisories/new)
 3. Gụnye: nkọwa, usoro mmeputakwa na mmetụta nwere ike ime
 
 ## Oge Nzaghachi
@@ -37,7 +37,7 @@ Mgbe 3.8.59 ọzọ version bụ** 3.9.0** , nke na-emepe ahịrị nkwado ogolo
 
 - **Ihe `stable/v3` na-enweta:** ndozi ahụhụ, patches nche na mmelite ndị na-eweta. Ihe ọhụrụ na-aga na ọwa v4; ahịrị LTS bụ nkwụsi ike-mbụ. `npm install nexusai` (mkpado `latest` dist) na-anọ na v3 n'oge okirikiri v4 dum.
 - **Ogologo oge windo:** `stable/v3` na-anata** ndozi nchekwa na ntughari dị egwu maka ọnwa 12 ka ebipụchara 3.9.0, ma ọ bụ ruo ụbọchị 90 ka ebipụtara v4.0.0 dị ka `latest` — nke ọ bụla mechara.** . A na-edekọ ụbọchị ngwụcha arụpụta na ndetu ntọhapụ 3.9.0 yana na [`ROADMAP.md`](../../../ROADMAP.md) mgbe mbelata ahụ mere.
-- **Na-ekwupụta adịghị ike na ahịrị LTS :** otu ọwa dị ka ụdị ọ bụla ọzọ — [ndụmọdụ nchekwa GitHub](https://github.com/cheaper-inference/NexusAI/security/advisories/new) nkeonwe, ọ nweghị nsogbu ọhaneze. Kwuo ụdị nke ị nwalere (dịka ọmụmaatụ `3.9.2`); na-edozi ala na `stable/v3` ma na-ebugharị ya na v4.
+- **Na-ekwupụta adịghị ike na ahịrị LTS :** otu ọwa dị ka ụdị ọ bụla ọzọ — [ndụmọdụ nchekwa GitHub](https://github.com/kumarsumit68439-code/nexus-ai/security/advisories/new) nkeonwe, ọ nweghị nsogbu ọhaneze. Kwuo ụdị nke ị nwalere (dịka ọmụmaatụ `3.9.2`); na-edozi ala na `stable/v3` ma na-ebugharị ya na v4.
 - **Ntọala nchekwa na mbelata LTS :** steeti nyocha tụrụ atụ, ndị nche ụzọ na ihe akaebe ọha na-edekọ na [`docs/security/LTS_SECURITY_BASELINE.md`](../../security/LTS_SECURITY_BASELINE.md).
 
 ---
@@ -202,7 +202,7 @@ docker run -d \
   -e JWT_SECRET="$(openssl rand -base64 48)" \
   -e API_KEY_SECRET="$(openssl rand -hex 32)" \
   -e STORAGE_ENCRYPTION_KEY="$(openssl rand -hex 32)" \
-  cheaperinference/nexusai:latest
+  kumarsumit68439-code/nexusai:latest
 ```
 
 ---

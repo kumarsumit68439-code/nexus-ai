@@ -36,7 +36,7 @@ npm run test:e2e           # опционално, али препоручено
 
 `npm-publish.yml` објављује кроз** нпм Трустед Публисхинг (OIDC)** подразумевано: `stage-npm` посао (хостован на гитхуб-у) размењује GitHub-ов ид-токен за краткотрајне нпм акредитиве за то покретање — нема дуготрајног нпм токена у тајнама спремишта, нема 2ФА промпт, приложено порекло. То је заобилажење нпм санкција сада када се токени који прескачу 2ФА повлаче; враћа потпуно аутоматски ток који је пројекат имао до в3.8.48 уз задржавање WS1.3 гаранције (процурели токен не може да објави сам — нема токена).
 
-**Једнократно подешавање (власник):** нпмјс.цом → пакет `nexusai` → Подешавања → _Трустед Публисхер_ → GitHub: власник `diegosouzapw`, репо `NexusAI`, ток посла `npm-publish.yml` (окружење: нема). Док то не постоји, аутоматски корак не успе са `ENEEDAUTH`: поново отпреми са `publish_mode=staged` (испод) или `direct`.
+**Једнократно подешавање (власник):** нпмјс.цом → пакет `nexusai` → Подешавања → _Трустед Публисхер_ → GitHub: власник `kumarsumit68439-code`, репо `NexusAI`, ток посла `npm-publish.yml` (окружење: нема). Док то не постоји, аутоматски корак не успе са `ENEEDAUTH`: поново отпреми са `publish_mode=staged` (испод) или `direct`.
 
 Пошаљите `npm-publish.yml` на реф кандидата са `dry_run=true` да потврдите његову архивску датотеку и инсталирате матрицу без објављивања. Резиме покретања бележи SHA-256.
 
@@ -59,9 +59,9 @@ npm run test:e2e           # опционално, али препоручено
 
 **Docker Хуб `latest` (потребно при сваком стабилном SemVer објављивању):** `docker-publish` радни ток мора означити** обоје** `X.Y.Z` и, када се `should-promote-latest.sh` слаже, ово је највиша стабилна SemVer, `:latest` са** исти дигест** . После посла: Хуб `latest` дигест је једнак новом SemVer дигест и `last_updated` је померен. Не остављајте `:latest` на старијој верзији док белешке о издању говоре о исправкама које постоје само на гит-у. Састављање брзих почетака користите `:latest`; GitOps треба да настави да закачи `X.Y.Z`. Погледајте [канале за издавање Docker](../guides/DOCKER_GUIDE.md#release-channels) и #10317.
 
-**Docker Хуб организационо складиште (`cheaperinference/nexusai`):** Docker Хуб не може да помера спремиште између простора имена, тако да `diegosouzapw/nexusai` чува своју историју повлачења и свако издање, а `mirror-org-dockerhub` посао `docker-publish` копира сваку објављену верзију (и `:latest` када се унапреди) из `ghcr.io/cheaper-inference/nexusai` у репозиторијум организације. Потребне су тајне `DOCKERHUB_ORG_USERNAME` / `DOCKERHUB_ORG_TOKEN` ; без њих посао остаје зелен са упозорењем „Docker Хуб орг огледало прескочено“ и други регистри се објављују нормално. Да бисте касније тамо објавили објављену верзију, покрените** Радње → Пресликавање Docker слике у Docker Хуб орг → Покрени ток посла** са `version=X.Y.Z` (и `promote_latest` за највишу стабилну верзију): копира постојеће слике, без реконструкције. Преглед Docker Хуб-а тог спремишта се поставља ручно: API који га уређује одбија токене за приступ организацији. Налепите садржај `deploy/dockerhub/README.md`, исте датотеке коју ток посла за објављивање шаље `diegosouzapw/nexusai`.
+**Docker Хуб организационо складиште (`kumarsumit68439-code/nexusai`):** Docker Хуб не може да помера спремиште између простора имена, тако да `kumarsumit68439-code/nexusai` чува своју историју повлачења и свако издање, а `mirror-org-dockerhub` посао `docker-publish` копира сваку објављену верзију (и `:latest` када се унапреди) из `ghcr.io/cheaper-inference/nexusai` у репозиторијум организације. Потребне су тајне `DOCKERHUB_ORG_USERNAME` / `DOCKERHUB_ORG_TOKEN` ; без њих посао остаје зелен са упозорењем „Docker Хуб орг огледало прескочено“ и други регистри се објављују нормално. Да бисте касније тамо објавили објављену верзију, покрените** Радње → Пресликавање Docker слике у Docker Хуб орг → Покрени ток посла** са `version=X.Y.Z` (и `promote_latest` за највишу стабилну верзију): копира постојеће слике, без реконструкције. Преглед Docker Хуб-а тог спремишта се поставља ручно: API који га уређује одбија токене за приступ организацији. Налепите садржај `deploy/dockerhub/README.md`, исте датотеке коју ток посла за објављивање шаље `kumarsumit68439-code/nexusai`.
 
-Исти ток посла такође копира свако издање у застарели GHCR пакет `ghcr.io/diegosouzapw/nexusai` до 30.06.2027, тако да се инсталације које су и даље закачене за њега стално ажурирају; његов индекс носи опис "премештено у `ghcr.io/cheaper-inference/nexusai`". Потребна му је тајна `GHCR_LEGACY_TOKEN` (класични лични токен за приступ `diegosouzapw` са `write:packages`); без тога тај посао прескаче са упозорењем „Легаци GHCR миррор прескочен“.
+Исти ток посла такође копира свако издање у застарели GHCR пакет `ghcr.io/kumarsumit68439-code/nexusai` до 30.06.2027, тако да се инсталације које су и даље закачене за њега стално ажурирају; његов индекс носи опис "премештено у `ghcr.io/cheaper-inference/nexusai`". Потребна му је тајна `GHCR_LEGACY_TOKEN` (класични лични токен за приступ `kumarsumit68439-code` са `write:packages`); без тога тај посао прескаче са упозорењем „Легаци GHCR миррор прескочен“.
 
 ### Слика кандидата за замрзнуто издање
 
@@ -71,7 +71,7 @@ npm run test:e2e           # опционално, али препоручено
 
 Када ток посла достигне подразумевану грану, [радни ток слике DigitalOcean Маркетплаце-а](../../.github/workflows/digitalocean-marketplace.yml) може успешно да следи** Објавите у Docker Хуб-у** трчите за стабилну ознаку. Променљива спремишта `DO_MARKETPLACE_AUTO` подразумевано подразумева ручно слање само када није постављена или `off`. Користите `build` за снимак и HTTPS смоке тест или `submit` да такође пошаљете тестирани снимак на преглед. Аутоматско покретање прескочи верзије са постојећим снимком.
 
-Ручно пошаљите са верзијом издања за реконструкцију. Подразумевана `submit=false` гради и димне тестове; `submit=true` такође подноси. Оба покретача захтевају подударне сажетке за ознаку издања и `cheaperinference/nexusai:latest`. Погледајте [комплет слика](../../deploy/digitalocean/README.md) за акредитиве и верификацију листе.
+Ручно пошаљите са верзијом издања за реконструкцију. Подразумевана `submit=false` гради и димне тестове; `submit=true` такође подноси. Оба покретача захтевају подударне сажетке за ознаку издања и `kumarsumit68439-code/nexusai:latest`. Погледајте [комплет слика](../../deploy/digitalocean/README.md) за акредитиве и верификацију листе.
 
 ## Брза трака за хитне исправке (ознака `hotfix`)
 
@@ -385,19 +385,19 @@ npm run release:dry-run-lts-cut -- --from <3.9.0-tip> # pin the source commit
 
 ```bash
 # 1. Dry-run on the current tip with rehearsal parameters
-npm run release:dry-run-lts-cut -- --target-version 3.8.58 --previous-tag v3.8.57 \
+npm run release:dry-run-lts-cut -- --target-version 3.8.58 --previous-tag v1.0.0 \
   --advisory freeze,base-green
 
 # 2. Execute against a FORK remote (origin, or any remote whose URL is the canonical
 #    repository, is refused; every step asks for confirmation on the terminal)
 git remote add rehearsal https://github.com/<you>/NexusAI.git
 node scripts/release/dry-run-lts-cut.mjs --execute --remote rehearsal \
-  --target-version 3.8.58 --previous-tag v3.8.57 --advisory freeze,base-green
+  --target-version 3.8.58 --previous-tag v1.0.0 --advisory freeze,base-green
 
 # 3. Exercise the dormant workflows in the fork (workflow_dispatch where the dry-run
 #    reports a canonical-repository pin), then roll back
 node scripts/release/dry-run-lts-cut.mjs --execute --rollback --remote rehearsal \
-  --target-version 3.8.58 --previous-tag v3.8.57 --advisory freeze,base-green
+  --target-version 3.8.58 --previous-tag v1.0.0 --advisory freeze,base-green
 ```
 
 Урезивање бумп-а за развој је направљено помоћу гит-а (ниједно радно стабло се не дира) и урезује истих пет датотека као урезивање са отвореним циклусом: `package.json`, `open-sse/package.json`, `electron/package.json`, `package-lock.json` и `docs/openapi.yaml`. `[4.0.0]` CHANGELOG одељак и његова и18н огледала се отварају на `develop` касније, пре његовог првог PR. Скрипта никада не мења нпм дист-тагове — увежбава оне на Сцратцх пакету.
@@ -410,7 +410,7 @@ node scripts/release/dry-run-lts-cut.mjs --execute --rollback --remote rehearsal
 gh workflow run preview-artifact.yml -f pr_number=<N>   # or add the `preview-artifact` label
 gh run download <run-id> --name preview-artifact-pr<N>-<sha7> --dir preview
 cd preview && sha256sum -c SHA256SUMS
-gh attestation verify nexusai-*.tgz --repo cheaper-inference/NexusAI
+gh attestation verify nexusai-*.tgz --repo kumarsumit68439-code/nexus-ai
 npm install -g ./nexusai-*.tgz                          # preview install
 ```
 

@@ -225,7 +225,7 @@ Awọn faili ti o ṣe asia jẹ awọn apakan iṣura ti ikede, awọn igbẹk�
      [System.IO.File]::ReadAllBytes("$PWD\NexusAI.Setup.<version>.exe"))
    [Convert]::ToBase64String($b)
    ```
-   Iṣẹjade gbọdọ baramu `latest.yml` → `sha512`. Ti ko ba ṣe bẹ, paarẹ faili naa ki o tun ṣe igbasilẹ nikan lati [oju-iwe awọn idasilẹ GitHub](https://github.com/cheaper-inference/NexusAI/releases).
+   Iṣẹjade gbọdọ baramu `latest.yml` → `sha512`. Ti ko ba ṣe bẹ, paarẹ faili naa ki o tun ṣe igbasilẹ nikan lati [oju-iwe awọn idasilẹ GitHub](https://github.com/kumarsumit68439-code/nexus-ai/releases).
 2. **Mu pada + ifesi** — mu pada awọn nkan ti a ti yiyi pada lati ipinya ati ṣafikun iyasoto fun `%LOCALAPPDATA%\Programs\NexusAI` (Awọn Eto Kaspersky → → Awọn Irokeke ati Awọn imukuro), lẹhinna tun fi sii.
 3. **Jabo awọn eke rere** — <https://opentip.kaspersky.com/>. Awọn ijabọ FP ti olumulo ti fi silẹ ni tootọ mu kikojọ gbigba laaye.
 
@@ -409,7 +409,7 @@ wo [`docs/guides/KIRO_SETUP.md`](./KIRO_SETUP.md).
 2. **Àtúnṣe títí láé:** Ṣe bind sí IPv4 ní tààrà nípa lílo `-p 127.0.0.1:20128:20128` nínú àṣẹ `docker run` rẹ:
    ```bash
    docker run -d --name nexusai --restart unless-stopped --stop-timeout 40 \
-     -p 127.0.0.1:20128:20128 -v nexusai-data:/app/data cheaperinference/nexusai:latest
+     -p 127.0.0.1:20128:20128 -v nexusai-data:/app/data kumarsumit68439-code/nexusai:latest
    ```
    Èyí ń fi agbára mú bind IPv4, ó sì tún ń dènà fífi proxy hàn lórí gbogbo interface host.
 
@@ -815,7 +815,7 @@ Awọn aami aisan diẹ sii:
 
 ## Tun Di?
 
-- **GitHub awon oran** : [github.com/cheaper-inference/NexusAI/issues](https://github.com/cheaper-inference/NexusAI/issues)
+- **GitHub awon oran** : [github.com/kumarsumit68439-code/nexus-ai/issues](https://github.com/kumarsumit68439-code/nexus-ai/issues)
 - **Faaji** Wo [`docs/architecture/ARCHITECTURE.md`](../architecture/ARCHITECTURE.md) fun awọn alaye inu
 - **API Reference** : Wo [`docs/reference/API_REFERENCE.md`](../reference/API_REFERENCE.md) fun gbogbo awọn aaye ipari
 - **Dasibodu ilera** : Ṣayẹwo** Dasibodu → Health** fun gidi-akoko eto ipo

@@ -65,7 +65,7 @@ worker ଜବ୍କୁ ବାତିଲ୍ ହୋଇଛି ବୋଲି ରିପ
 Runnerର ଡିଫଲ୍ଟ `KillMode=process`, କୌଣସି unit ବନ୍ଦ କିମ୍ବା restart ହେଲେ
 `Runner.Worker → npm → next-build`କୁ ଚାଲୁ ଛାଡ଼ିଦିଏ — ସଂଲଗ୍ନ ଜବ୍ ନଥିବା ଏକ orphan build RAM ଏବଂ
 CPU ବ୍ୟବହାର କରିଚାଲେ। ପ୍ରତ୍ୟେକ NexusAI unitରେ
-(`/etc/systemd/system/actions.runner.diegosouzapw-NexusAI.<name>.service.d/10-killmode.conf`)
+(`/etc/systemd/system/actions.runner.kumarsumit68439-code-NexusAI.<name>.service.d/10-killmode.conf`)
 ପଥରେ `KillMode=mixed` ସହିତ ଗୋଟିଏ drop-in ରହେ: ପ୍ରଥମେ listenerକୁ SIGTERM, ତା’ପରେ
 `TimeoutStop`ରେ ସମ୍ପୂର୍ଣ୍ଣ cgroupକୁ SIGKILL। Unitର ପରବର୍ତ୍ତୀ restartରେ ଏହା କାର୍ଯ୍ୟକାରୀ ହୁଏ — **ଗୋଟିଏ ସମୟରେ
 କେବଳ ଗୋଟିଏ runnerକୁ, ଏବଂ ତାହା ନିଷ୍କ୍ରିୟ ଥିବାବେଳେ ମାତ୍ର** restart କରନ୍ତୁ, idle check ଏବଂ restartକୁ ସମାନ commandରେ ରଖନ୍ତୁ।

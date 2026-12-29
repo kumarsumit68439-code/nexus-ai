@@ -22,7 +22,7 @@ De regelset "Vereist groene poorten bij actieve vrijgave" vereist groene `Gate /
 2. Open één pull-aanvraag voor de treintak. Valideer die PR met zijn eigen volledige CI op de huidige basistip. Controleer de basistip en de goedgekeurde lidkoppen opnieuw voordat u landt. Ververs de trein en zijn CI wanneer de gevalideerde kandidaat verandert.
 3. Land de trein PR met een merge commit onder de toepasselijke wachtrijmodus. In de live-modus behoudt de `merge-ff` landingsmethode van de wachtrij de merge-commits. De oorspronkelijke ledenhoofden worden bereikbaar vanaf de releasetak. GitHub markeert het lid PRs als samengevoegd en de commits behouden hun auteurs.
 
-Een openbaar voorbeeld is [PR #21071](https://github.com/cheaper-inference/NexusAI/pull/21071). Het combineerde PRs met 18 leden en kwam op 24-11-2026 terecht met een fusieverplichting.
+Een openbaar voorbeeld is [PR #21071](https://github.com/kumarsumit68439-code/nexus-ai/pull/21071). Het combineerde PRs met 18 leden en kwam op 24-11-2026 terecht met een fusieverplichting.
 
 Een sync-back van `main` naar de volgende release branch komt ook terecht via een merge commit. Het behouden van de voorouders `main` is vereist voor latere synchronisaties. Zie [Werkboomisolatie](WORKTREE_ISOLATION.md#sync-back-landings-are-merge-commits-never-squash).
 

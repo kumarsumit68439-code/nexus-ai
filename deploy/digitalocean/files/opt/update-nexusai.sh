@@ -16,7 +16,7 @@ if [ ! -f "$ENV_FILE" ]; then
 fi
 
 if [ -n "$TARGET" ]; then
-  NEW_IMAGE="cheaperinference/nexusai:${TARGET}"
+  NEW_IMAGE="kumarsumit68439-code/nexusai:${TARGET}"
   if grep -q '^NEXUSAI_IMAGE=' "$ENV_FILE"; then
     sed -i "s|^NEXUSAI_IMAGE=.*|NEXUSAI_IMAGE=${NEW_IMAGE}|" "$ENV_FILE"
   else

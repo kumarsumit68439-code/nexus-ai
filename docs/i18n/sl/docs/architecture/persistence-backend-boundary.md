@@ -5,7 +5,7 @@
 ---
 
 - **status:** Predlagani — zahteva odobritev vzdrževalca, preden se začne izvajalno delo
-- **Težava pri sledenju:** [#8075](https://github.com/cheaper-inference/NexusAI/issues/8075)
+- **Težava pri sledenju:** [#8075](https://github.com/kumarsumit68439-code/nexus-ai/issues/8075)
 - **Področje uporabe:** Samo vztrajna arhitektura; ta odločitev ne dodaja ali izbira zunanje baze podatkov
 
 ## Kontekst

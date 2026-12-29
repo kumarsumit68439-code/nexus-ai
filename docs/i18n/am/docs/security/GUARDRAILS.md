@@ -436,13 +436,13 @@ interface GuardrailContext {
 4. ራስጌ `x-nexusai-disabled-guardrails`
 5. የቆየ ራስጌ `x-disabled-guardrails`
 
-አምስቱም ቻናሎች ተዋህደዋል፣ ሁለቱ ራስጌዎችም ተካትተዋል፡ ሁለቱንም `x-nexusai-disabled-guardrails` እና `x-disabled-guardrails` መላክ የዝርዝሮቻቸውን ህብረት ዘለለ፣ እና ባዶ ዘመናዊ ራስጌ ቅርሱን አይደብቀውም ( [#16412](https://github.com/cheaper-inference/NexusAI/issues/16412) ፣ [#16805](https://github.com/cheaper-inference/NexusAI/pull/16805) ውስጥ የተስተካከለ)።
+አምስቱም ቻናሎች ተዋህደዋል፣ ሁለቱ ራስጌዎችም ተካትተዋል፡ ሁለቱንም `x-nexusai-disabled-guardrails` እና `x-disabled-guardrails` መላክ የዝርዝሮቻቸውን ህብረት ዘለለ፣ እና ባዶ ዘመናዊ ራስጌ ቅርሱን አይደብቀውም ( [#16412](https://github.com/kumarsumit68439-code/nexus-ai/issues/16412) ፣ [#16805](https://github.com/kumarsumit68439-code/nexus-ai/pull/16805) ውስጥ የተስተካከለ)።
 
 እሴቶች የሕብረቁምፊዎች ድርድር ወይም በነጠላ ሰረዝ የተለያየ ሕብረቁምፊ ሊሆን ይችላል; ስሞች ተስተካክለው ወደ ንዑስ ሆሄ (`pii_masker` → `pii-masker`) ተስተካክለው ባዶ ምዝግቦች ይጣላሉ። ውጤቱም በ `context.disabledGuardrails` በኩል ወደ መዝገቡ ተላልፏል፣ እሱም የሚዛመዱ የጥበቃ መስመሮችን (`skipped: true` in `results`) ያልፋል።
 
 በ `block` ሁነታ የኦፕሬተሩ ምርጫ ያሸንፋል `prompt-injection` ከሰርጥ 2 ወደ 5 ይወርዳል፣ ጥያቄው መሙላት ይችላል። ዛሬ ቻናል 1ን ምንም እንደማያከማች፣ በ API ቁልፍ ምንም የተለየ ነገር የለም፡ አንድ የሚያስፈልገው አገልጋይ `warn` ወይም `log` ሞድ ይጠቀማል። በእነዚያ ሁነታዎች እና ለእያንዳንዱ ሌላ የጥበቃ መስመር ሰርጦቹ ከላይ እንደተገለፀው ይሰራሉ።
 
-የማሰናከል ዝርዝሩ የሚነካው በ** መዝገብ ቤት** . ፈጣን መርፌ `block` ሁነታ የግዴታ ወሰን ነው፡ የመርፌ ጠባቂው መካከለኛ `evaluatePromptInjection()` (`src/middleware/promptInjectionGuard.ts`) ያለ ምንም የደዋይ ቁጥጥር ዝርዝር አሰናክል (የሞተው `resolveDisabledGuardrails({ body })` ጥሪ በ [#16934](https://github.com/cheaper-inference/NexusAI/pull/16934) ውስጥ ተወግዷል) ስለዚህ `prompt-injection` የሚያሰናክል ጥያቄ አሁንም በ `block` ሁነታ ውድቅ ተደርጓል። ይህ በንድፍ ነው. ቻናሎቹን ያሰናክሉታል በጠዋሚ ቁጥጥር ስር ናቸው (የጥያቄ አካል፣ ሜታዳታ፣ ራስጌዎች) እና ደዋይ የኦፕሬተሩን ስብስብ ( [#16413](https://github.com/cheaper-inference/NexusAI/issues/16413) ) የደህንነት መቆጣጠሪያ ማጥፋት መቻል የለበትም። ከ [#16412](https://github.com/cheaper-inference/NexusAI/issues/16412) የሚገኘው የራስጌ ማህበር የሚለወጠው የመመዝገቢያ መከላከያ መንገዶች የተዘለሉበትን ብቻ ነው። ደንበኛ መሃከለኛ ዌር እንዲያልፍ አይፈቅድም። የግዴታ የያንዳንዱ ቁልፍ እና የቡድን የጥበቃ ፖሊሲዎች በ v4 RFC [#16417](https://github.com/cheaper-inference/NexusAI/issues/16417) ውስጥ ይከተላሉ። [ሽፋን እና ገደቦችን](#coverage-and-limits) ይመልከቱ።
+የማሰናከል ዝርዝሩ የሚነካው በ** መዝገብ ቤት** . ፈጣን መርፌ `block` ሁነታ የግዴታ ወሰን ነው፡ የመርፌ ጠባቂው መካከለኛ `evaluatePromptInjection()` (`src/middleware/promptInjectionGuard.ts`) ያለ ምንም የደዋይ ቁጥጥር ዝርዝር አሰናክል (የሞተው `resolveDisabledGuardrails({ body })` ጥሪ በ [#16934](https://github.com/kumarsumit68439-code/nexus-ai/pull/16934) ውስጥ ተወግዷል) ስለዚህ `prompt-injection` የሚያሰናክል ጥያቄ አሁንም በ `block` ሁነታ ውድቅ ተደርጓል። ይህ በንድፍ ነው. ቻናሎቹን ያሰናክሉታል በጠዋሚ ቁጥጥር ስር ናቸው (የጥያቄ አካል፣ ሜታዳታ፣ ራስጌዎች) እና ደዋይ የኦፕሬተሩን ስብስብ ( [#16413](https://github.com/kumarsumit68439-code/nexus-ai/issues/16413) ) የደህንነት መቆጣጠሪያ ማጥፋት መቻል የለበትም። ከ [#16412](https://github.com/kumarsumit68439-code/nexus-ai/issues/16412) የሚገኘው የራስጌ ማህበር የሚለወጠው የመመዝገቢያ መከላከያ መንገዶች የተዘለሉበትን ብቻ ነው። ደንበኛ መሃከለኛ ዌር እንዲያልፍ አይፈቅድም። የግዴታ የያንዳንዱ ቁልፍ እና የቡድን የጥበቃ ፖሊሲዎች በ v4 RFC [#16417](https://github.com/kumarsumit68439-code/nexus-ai/issues/16417) ውስጥ ይከተላሉ። [ሽፋን እና ገደቦችን](#coverage-and-limits) ይመልከቱ።
 
 ## የአፈጻጸም ትዕዛዝ
 
@@ -477,13 +477,13 @@ interface GuardrailContext {
 
 - **ሚዲያ፣ መክተቻዎች እና የውሂብ መንገዶች** (`/v1/images/*`, `/v1/embeddings`, `/v1/audio/*`, `/v1/videos/generations`, `/v1/music/generations`, `/v1/rerank`, `/v1/search`, `/v1/moderations`) በጭራሽ ወደ መዝገብ ቤት አይደርሱም. ምንም PII መሸፈኛ፣ ምስክርነት ማስክ ወይም ሞዳሊቲ ድልድይ እዚያ አይሰራም። የእነሱ ብቸኛ ቼክ የቅርስ መርፌ-ጠባቂ መካከለኛ ዕቃዎች ነው።
 - **የተላለፉ ምላሾች** ከጥሪ በኋላ የጥበቃ መንገዶችን አታግኝ፡ ከጥሪ በኋላ `pii-masker` ወይም `credential-masker` የለም፣ እና ከጥሪ በኋላ ምንም እገዳ የለም። የዥረት PII ለውጥ ብቻ ነው የሚሰራው ( `PII_RESPONSE_SANITIZATION` ሲበራ)። በዥረት ምላሽ የተመለሰ ምስክርነት አልተቀነሰም።
-- **ቻናሎችን ከመካከለኛው ዌር ጋር አሰናክል (በንድፍ)፡-** መሃከለኛው ዌር በራሱ ወደ `evaluatePromptInjection()` በመደወል አፋጣኝ መርፌን ይገመግማል፣ ምንም በጠዋፊ ቁጥጥር የሚደረግበትን አሰናክል ዝርዝር ሳያልፉ። `block` ሁነታ በቻት-ቤተሰብ መስመሮችን ( [#16413](https://github.com/cheaper-inference/NexusAI/issues/16413) ) ላይ ጨምሮ በጠዋቂ ቁጥጥር ስር ያሉትን ማሰናከል የማይችሉበት የግዴታ ወሰን ነው። `prompt-injection` ማሰናከል የመመዝገቢያ ጥበቃን ብቻ ይዘላል።
+- **ቻናሎችን ከመካከለኛው ዌር ጋር አሰናክል (በንድፍ)፡-** መሃከለኛው ዌር በራሱ ወደ `evaluatePromptInjection()` በመደወል አፋጣኝ መርፌን ይገመግማል፣ ምንም በጠዋፊ ቁጥጥር የሚደረግበትን አሰናክል ዝርዝር ሳያልፉ። `block` ሁነታ በቻት-ቤተሰብ መስመሮችን ( [#16413](https://github.com/kumarsumit68439-code/nexus-ai/issues/16413) ) ላይ ጨምሮ በጠዋቂ ቁጥጥር ስር ያሉትን ማሰናከል የማይችሉበት የግዴታ ወሰን ነው። `prompt-injection` ማሰናከል የመመዝገቢያ ጥበቃን ብቻ ይዘላል።
 
 ### ከጥሪው በፊት ምን ምላሽ እንደሚሰጥ
 
 ዥረት በሌለው መንገድ ላይ ትዕዛዙ ነው፡ የማህደረ ትውስታ ማውጣት → አብሮገነብ መሳሪያ ማስፈጸሚያ → ከጥሪ በኋላ መከላከያ መንገዶች → ከጥሪ በኋላ መውጣት → የትርጉም መሸጎጫ ማከማቻን አግድ።
 
-- **ማህደረ ትውስታ ማውጣት** እና** የመሳሪያ አፈፃፀም** ከጥሪ በኋላ ጠባቂዎች እንደገና መፃፍ ወይም ማገድ ከመቻላቸው በፊት ምላሹን ይመልከቱ። ከ [#16401](https://github.com/cheaper-inference/NexusAI/pull/16401) ጀምሮ፣ የማስታወሻ ማውጣቱ `PII_RESPONSE_SANITIZATION` በሚበራበት ጊዜ (በዥረት መልቀቅም ሆነ በዥረት የማይተላለፍ) የወጣውን ጽሑፍ በ `sanitizePII` በኩል ያስኬዳል፣ ነገር ግን ከጥሪ በኋላ የሚከለክለው ምላሽ አሁንም ለማህደረ ትውስታ እና ለመሳሪያዎች ቀርቧል።
+- **ማህደረ ትውስታ ማውጣት** እና** የመሳሪያ አፈፃፀም** ከጥሪ በኋላ ጠባቂዎች እንደገና መፃፍ ወይም ማገድ ከመቻላቸው በፊት ምላሹን ይመልከቱ። ከ [#16401](https://github.com/kumarsumit68439-code/nexus-ai/pull/16401) ጀምሮ፣ የማስታወሻ ማውጣቱ `PII_RESPONSE_SANITIZATION` በሚበራበት ጊዜ (በዥረት መልቀቅም ሆነ በዥረት የማይተላለፍ) የወጣውን ጽሑፍ በ `sanitizePII` በኩል ያስኬዳል፣ ነገር ግን ከጥሪ በኋላ የሚከለክለው ምላሽ አሁንም ለማህደረ ትውስታ እና ለመሳሪያዎች ቀርቧል።
 - **የፍቺ መሸጎጫ** ከጥሪው በኋላ ምላሹን ያከማቻል፣ ስለዚህ በድጋሚ የተፃፈውን ምላሽ ያከማቻል፣ እና የታገደ ምላሽ በጭራሽ አይሸጎጥም። የመሸጎጫ ምዝግቦች በ API ቁልፍ ተቆልፈዋል።
 
 ## ማዋቀር
@@ -575,7 +575,7 @@ guardrailRegistry.register(new BudgetGuardrail());
 
 የጽሑፍ ማውጣት (`extractMessageContents`) `messages`/`input`/`prompt`/`query` + `documents`/`instructions`/`system` ይሸፍናል. የመሳሪያ ውጤቶች በሦስቱ የጥያቄ ቅርጸቶች ይነበባሉ `role: "tool"` መልዕክቶችን ይወያዩ፣ Claude `tool_result` ብሎኮች እና ምላሾች ንጥሎች (የ `output` የ `*_output` ንጥሎች መስክ፣ `mcp_call`፣ `file_search_call`፣ `code_interpreter_call`፣ `src/shared/utils/responsesToolOutput.ts` ይመልከቱ)።
 
-**ቀይ-ቡድን (በሌሊት, `nightly-llm-security.yml`):** Quickfoo እያንዳንዱ መንገድ `INJECTION_GUARD_MODE=block` ውስጥ OWASP-LLM ኮርፐስ የሚያግድ መሆኑን ያረጋግጣል; ጋራክ ምርመራዎችን ያካሂዳል (ያለ ምስጢር ይዘላል)። `moderations` ወጥነት እንዲኖረው ተካቷል. የማገጃ ሁነታ የግዴታ ወሰን ነው `evaluatePromptInjection()` በየጥያቄው የሚቀርበውን ዝርዝር አሰናክል መካከለኛ ዌር ያልፋል፣ ስለዚህ `disabledGuardrails` ያደርጋል** አይደለም** ከእሱ ( [#16413](https://github.com/cheaper-inference/NexusAI/issues/16413) ) መንገድን ነጻ ማድረግ.
+**ቀይ-ቡድን (በሌሊት, `nightly-llm-security.yml`):** Quickfoo እያንዳንዱ መንገድ `INJECTION_GUARD_MODE=block` ውስጥ OWASP-LLM ኮርፐስ የሚያግድ መሆኑን ያረጋግጣል; ጋራክ ምርመራዎችን ያካሂዳል (ያለ ምስጢር ይዘላል)። `moderations` ወጥነት እንዲኖረው ተካቷል. የማገጃ ሁነታ የግዴታ ወሰን ነው `evaluatePromptInjection()` በየጥያቄው የሚቀርበውን ዝርዝር አሰናክል መካከለኛ ዌር ያልፋል፣ ስለዚህ `disabledGuardrails` ያደርጋል** አይደለም** ከእሱ ( [#16413](https://github.com/kumarsumit68439-code/nexus-ai/issues/16413) ) መንገድን ነጻ ማድረግ.
 
 የምሽት የስራ ፍሰት (`.github/workflows/nightly-llm-security.yml`፣ cron + በእጅ መላክ) ሁለት ስራዎች አሉት፡-
 

@@ -48,7 +48,7 @@ async function connect(provider: string) {
 }
 
 async function resolveWith(providers: string[]) {
-  for (const provider of ["anthropic", "cheaperinference", NON_SPONSOR_PEER]) {
+  for (const provider of ["anthropic", "kumarsumit68439-code", NON_SPONSOR_PEER]) {
     await deletion.deleteProviderConnectionsByProvider(provider);
   }
   for (const provider of providers) {
@@ -61,7 +61,7 @@ async function resolveWith(providers: string[]) {
 }
 
 test("Anthropic keeps a bare Claude id whether its peer is the sponsor or not", async () => {
-  const withSponsor = await resolveWith(["anthropic", "cheaperinference"]);
+  const withSponsor = await resolveWith(["anthropic", "kumarsumit68439-code"]);
   const withPeer = await resolveWith(["anthropic", NON_SPONSOR_PEER]);
   assert.deepEqual(withSponsor, withPeer);
   assert.deepEqual(withSponsor, {
@@ -72,18 +72,18 @@ test("Anthropic keeps a bare Claude id whether its peer is the sponsor or not", 
 });
 
 test("without the model maker, a sponsor peer gets no tie-break on a bare Claude id", async () => {
-  const both = await resolveWith(["cheaperinference", NON_SPONSOR_PEER]);
-  const reversed = await resolveWith([NON_SPONSOR_PEER, "cheaperinference"]);
+  const both = await resolveWith(["kumarsumit68439-code", NON_SPONSOR_PEER]);
+  const reversed = await resolveWith([NON_SPONSOR_PEER, "kumarsumit68439-code"]);
   // KEA-6305: the provider connected first keeps the bare id, in either order.
   assert.equal(both.errorType, undefined);
   assert.equal(reversed.errorType, undefined);
-  assert.equal(both.provider, "cheaperinference");
+  assert.equal(both.provider, "kumarsumit68439-code");
   assert.equal(reversed.provider, NON_SPONSOR_PEER);
   assert.equal(both.model, reversed.model);
   // A single active server resolves the same way for the sponsor and the peer.
-  const sponsorOnly = await resolveWith(["cheaperinference"]);
+  const sponsorOnly = await resolveWith(["kumarsumit68439-code"]);
   const peerOnly = await resolveWith([NON_SPONSOR_PEER]);
-  assert.equal(sponsorOnly.provider, "cheaperinference");
+  assert.equal(sponsorOnly.provider, "kumarsumit68439-code");
   assert.equal(peerOnly.provider, NON_SPONSOR_PEER);
   assert.equal(sponsorOnly.model, peerOnly.model);
 });

@@ -89,7 +89,7 @@ flyctl version
 ### 4.1 କୋଡ୍ କ୍ଲୋନ୍ କରନ୍ତୁ ଏବଂ ଡିରେକ୍ଟୋରୀ ପ୍ରବେଶ କରନ୍ତୁ।
 
 ```powershell
-git clone https://github.com/cheaper-inference/NexusAI.git
+git clone https://github.com/kumarsumit68439-code/nexus-ai.git
 cd NexusAI
 ```
 
@@ -293,7 +293,7 @@ flyctl secrets set KEY=value -a nexusai
 
 ### 9.1 ଆପଣଙ୍କର ଫର୍କର `fly.toml` ସଂରକ୍ଷଣ କରିବା ସମୟରେ ଅପଷ୍ଟ୍ରିମ୍ ରେପୋଜିଟୋରୀ ଅପଡେଟ୍ ଗୁଡିକ ଟ୍ରାକିଂ।
 
-ଯଦି ସାମ୍ପ୍ରତିକ ସଂଗ୍ରହାଳୟ ଏକ ଫଙ୍କ ଅଟେ ଏବଂ ଆପଣ ଅପଷ୍ଟ୍ରିମ୍ `https://github.com/cheaper-inference/NexusAI` ରୁ ଅଦ୍ୟତନଗୁଡିକ ସିଙ୍କ କରିବାକୁ ଚାହୁଁଛନ୍ତି, ନିମ୍ନରେ କାର୍ଯ୍ୟଧାରାକୁ ଅନୁସରଣ କରନ୍ତୁ।
+ଯଦି ସାମ୍ପ୍ରତିକ ସଂଗ୍ରହାଳୟ ଏକ ଫଙ୍କ ଅଟେ ଏବଂ ଆପଣ ଅପଷ୍ଟ୍ରିମ୍ `https://github.com/kumarsumit68439-code/nexus-ai` ରୁ ଅଦ୍ୟତନଗୁଡିକ ସିଙ୍କ କରିବାକୁ ଚାହୁଁଛନ୍ତି, ନିମ୍ନରେ କାର୍ଯ୍ୟଧାରାକୁ ଅନୁସରଣ କରନ୍ତୁ।
 
 ପ୍ରଥମେ, ଆପଣଙ୍କର ରିମୋଟଗୁଡିକ ଯାଞ୍ଚ କରନ୍ତୁ:
 
@@ -309,7 +309,7 @@ git remote -v
 ଯଦି `upstream` ବିନ୍ୟାସ ହୋଇନାହିଁ, ଏହାକୁ ଯୋଡନ୍ତୁ:
 
 ```powershell
-git remote add upstream https://github.com/cheaper-inference/NexusAI.git
+git remote add upstream https://github.com/kumarsumit68439-code/nexus-ai.git
 ```
 
 ଅପଷ୍ଟ୍ରିମ ସହିତ ସିଙ୍କ୍ କରିବା ପୂର୍ବରୁ, ସର୍ବଶେଷ କାର୍ଯ୍ୟ ଏବଂ ଟ୍ୟାଗ୍ ଆଣ:

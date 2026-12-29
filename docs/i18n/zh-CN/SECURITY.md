@@ -9,7 +9,7 @@
 如果您发现NexusAI中存在安全漏洞，请负责任地报告：
 
 1. **DO NOT**公开GitHub问题
-2. 使用[GitHub安全公告](https://github.com/cheaper-inference/NexusAI/security/advisories/new)
+2. 使用[GitHub安全公告](https://github.com/kumarsumit68439-code/nexus-ai/security/advisories/new)
 3. 包括：描述、复制步骤和潜在影响
 
 ## 响应时间表
@@ -37,7 +37,7 @@
 
 - **`stable/v3`收到什么：**错误修复、安全补丁和提供者更新。新功能进入v4通道； LTS线是稳定第一的。 `npm install nexusai` （ `latest` dist-tag）在整个 v4 周期中保留在 v3 上。
 - **窗口持续时间：** `stable/v3`收到**3.9.0 版本削减后 12 个月内的安全修复和关键回归，或 v4.0.0 发布为`latest` —后 90 天（以较晚者为准）** 。最终的结束日期记录在 3.9.0 发行说明中以及削减发生时的[`ROADMAP.md`](../../../ROADMAP.md)中。
-- **报告LTS行中的漏洞：**与任何其他版本相同的频道—是私人[GitHub安全建议](https://github.com/cheaper-inference/NexusAI/security/advisories/new)，绝不是公开问题。说出您测试的版本（例如`3.9.2`）；修复了`stable/v3`上的问题并向前移植到 v4。
+- **报告LTS行中的漏洞：**与任何其他版本相同的频道—是私人[GitHub安全建议](https://github.com/kumarsumit68439-code/nexus-ai/security/advisories/new)，绝不是公开问题。说出您测试的版本（例如`3.9.2`）；修复了`stable/v3`上的问题并向前移植到 v4。
 - **LTS削减时的安全基线：**测量的扫描仪状态、路由保护和公共凭证证明记录在[`docs/security/LTS_SECURITY_BASELINE.md`](../../security/LTS_SECURITY_BASELINE.md)中。
 
 ---
@@ -202,7 +202,7 @@ docker run -d \
   -e JWT_SECRET="$(openssl rand -base64 48)" \
   -e API_KEY_SECRET="$(openssl rand -hex 32)" \
   -e STORAGE_ENCRYPTION_KEY="$(openssl rand -hex 32)" \
-  cheaperinference/nexusai:latest
+  kumarsumit68439-code/nexusai:latest
 ```
 
 ---

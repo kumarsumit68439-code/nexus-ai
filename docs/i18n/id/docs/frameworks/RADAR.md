@@ -303,7 +303,7 @@ Promosi memerlukan `live` di header dan mengembalikan `wrong_tier` untuk nilai l
 
 `GET /health` feed melaporkan `starGate` dengan `mode` (`off` atau `enforce`) dan `enforceAfter` (stempel waktu atau `null`). Akses hanya berubah ketika server umpan menyetel `mode` ke `enforce` dan stempel waktu `enforceAfter` telah tercapai. Dengan `enforceAfter` disetel ke `null`, penegakan segera dimulai.
 
-Setelah penerapan dimulai, pembaruan katalog langsung, promosi, penawaran, dan Intel memerlukan bintang di [repositori NexusAI GitHub](https://github.com/cheaper-inference/NexusAI). Halaman publik, total katalog dan metodologi, rujukan, dan kesehatan feed dibuka tanpa bintang. Katalog rilis juga tetap tersedia. Perutean, `/v1/models`, dan `auto` menggunakan katalog rilis.
+Setelah penerapan dimulai, pembaruan katalog langsung, promosi, penawaran, dan Intel memerlukan bintang di [repositori NexusAI GitHub](https://github.com/kumarsumit68439-code/nexus-ai). Halaman publik, total katalog dan metodologi, rujukan, dan kesehatan feed dibuka tanpa bintang. Katalog rilis juga tetap tersedia. Perutean, `/v1/models`, dan `auto` menggunakan katalog rilis.
 
 ### Otorisasi dan verifikasi
 
@@ -474,7 +474,7 @@ Semua titik akhir Radar memerlukan autentikasi melalui `isAuthenticated()` (`src
 
 ### Cara mengirim prospek promosi
 
-Gunakan [formulir prospek promosi Radar di GitHub](https://github.com/cheaper-inference/NexusAI/issues/new?template=promotion_lead.yml) untuk memberi tahu kami tentang penawaran penyedia. Masukkan nama penyedia, tautan penawaran di situsnya sendiri, dan apa saja yang termasuk dalam penawaran tersebut. Jika penyedia tidak memiliki halaman penawaran, tautkan ke halaman beranda dan jelaskan di mana Anda melihat penawaran tersebut secara detail.
+Gunakan [formulir prospek promosi Radar di GitHub](https://github.com/kumarsumit68439-code/nexus-ai/issues/new?template=promotion_lead.yml) untuk memberi tahu kami tentang penawaran penyedia. Masukkan nama penyedia, tautan penawaran di situsnya sendiri, dan apa saja yang termasuk dalam penawaran tersebut. Jika penyedia tidak memiliki halaman penawaran, tautkan ke halaman beranda dan jelaskan di mana Anda melihat penawaran tersebut secara detail.
 
 Tambahkan tanggal akhir jika Anda mengetahuinya, di mana Anda melihat penawaran tersebut, dan tautan sumber terpisah jika Anda memilikinya. Selesaikan kedua konfirmasi. Kotak centang hadiah bersifat opsional. Bidang tautan rujukan dan istilah program rujukan bersifat opsional dan publik.
 

@@ -89,7 +89,7 @@ flyctl version
 ### 4.1 Sao chép mã và nhập thư mục
 
 ```powershell
-git clone https://github.com/cheaper-inference/NexusAI.git
+git clone https://github.com/kumarsumit68439-code/nexus-ai.git
 cd NexusAI
 ```
 
@@ -293,7 +293,7 @@ Fly sẽ tự động thực hiện cập nhật luân phiên các máy.
 
 ### 9.1 Theo dõi các cập nhật kho lưu trữ ngược dòng trong khi bảo toàn `fly.toml` fork của bạn
 
-Nếu kho lưu trữ hiện tại là một nhánh và bạn muốn đồng bộ hóa các bản cập nhật từ `https://github.com/cheaper-inference/NexusAI` ngược dòng, hãy làm theo quy trình làm việc bên dưới.
+Nếu kho lưu trữ hiện tại là một nhánh và bạn muốn đồng bộ hóa các bản cập nhật từ `https://github.com/kumarsumit68439-code/nexus-ai` ngược dòng, hãy làm theo quy trình làm việc bên dưới.
 
 Trước tiên, hãy xác minh điều khiển từ xa của bạn:
 
@@ -309,7 +309,7 @@ Bạn nên xem ít nhất:
 Nếu `upstream` chưa được định cấu hình, hãy thêm nó:
 
 ```powershell
-git remote add upstream https://github.com/cheaper-inference/NexusAI.git
+git remote add upstream https://github.com/kumarsumit68439-code/nexus-ai.git
 ```
 
 Trước khi đồng bộ hóa với thượng nguồn, hãy tìm nạp các thẻ và cam kết mới nhất:

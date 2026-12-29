@@ -15,8 +15,8 @@ It uses `nexusai-24-04/` and the parts of `common/` referenced by the template.
 Upstream is MIT-licensed. See [LICENSE.digitalocean](LICENSE.digitalocean).
 
 Keep `files/`, `common/` and `scripts/` byte-for-byte with upstream apart from the
-Docker image repository (`cheaperinference/nexusai`) and the links to
-`github.com/cheaper-inference/NexusAI`, so future upstream diffs show only those
+Docker image repository (`kumarsumit68439-code/nexusai`) and the links to
+`github.com/kumarsumit68439-code/nexus-ai`, so future upstream diffs show only those
 local changes. The template uses paths relative to this directory and adds a
 manifest post-processor that records the snapshot ID.
 
@@ -45,7 +45,7 @@ packer build template.json
 
 The last build in `packer-manifest.json` records the snapshot ID after the colon
 in its `artifact_id`. With the template defaults, the snapshot contains whatever
-`cheaperinference/nexusai:latest` pointed to at build time.
+`kumarsumit68439-code/nexusai:latest` pointed to at build time.
 
 ## Update the listing
 
@@ -63,7 +63,7 @@ repository variable so the job can read it before entering the
 | `build`               | Build the snapshot and run the HTTPS smoke test without submitting it. |
 | `submit`              | Build, smoke-test and submit the snapshot for review.                  |
 
-The workflow checks that the release tag and `cheaperinference/nexusai:latest`
+The workflow checks that the release tag and `kumarsumit68439-code/nexusai:latest`
 have the same digest. When the Marketplace accepts a snapshot, the workflow tags it
 `nexusai-submitted`. Automatic runs skip the build if a tagged
 `nexusai-<version>-*` snapshot exists. If the version only has untagged snapshots,
@@ -106,5 +106,5 @@ failed HTTPS check leaves no Caddy log.
 
 Droplets created from earlier images keep the `NEXUSAI_IMAGE` setting in
 `/opt/nexusai/.env` pointed at the `nexusai:latest` image in Docker Hub's
-`diegosouzapw` namespace. Both Docker Hub repositories must keep receiving releases
+`kumarsumit68439-code` namespace. Both Docker Hub repositories must keep receiving releases
 so these Droplets and newly provisioned ones can update.

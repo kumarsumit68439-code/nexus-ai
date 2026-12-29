@@ -130,7 +130,7 @@ nem okoz 503-as hibát egy másiknál”) az 1. rendszer feltétel nélkül, a 2
 
 ## 4. Egyfolyamatos hosszú `/v1/responses` (egészséges fejtér)
 
-[#10437](https://github.com/cheaper-inference/NexusAI/pull/10437) hozzáadta `tryAcquireHealthyHeadroom` így egy második szerkezetileg nehéz kérés is elfogadásra kerül, ha a kupac `NEXUSAI_CHAT_ADMISSION_HEAP_SHED_RATIO` alatt van. A `admitChatRequest` által használt BYTE út (testek ≥ `NEXUSAI_CHAT_LARGE_BODY_BYTES`, alapértelmezett 256 KiB, beleértve `POST /v1/responses`) a** azonos** menekülés.
+[#10437](https://github.com/kumarsumit68439-code/nexus-ai/pull/10437) hozzáadta `tryAcquireHealthyHeadroom` így egy második szerkezetileg nehéz kérés is elfogadásra kerül, ha a kupac `NEXUSAI_CHAT_ADMISSION_HEAP_SHED_RATIO` alatt van. A `admitChatRequest` által használt BYTE út (testek ≥ `NEXUSAI_CHAT_LARGE_BODY_BYTES`, alapértelmezett 256 KiB, beleértve `POST /v1/responses`) a** azonos** menekülés.
 
 Ez a támogatott** egyfolyamatos** kettőnél több egyidejű hosszú SSE `/v1/responses` receptje: csak addig emelje az elsődleges + egészséges mozgásterét, ameddig a kupac és az egész folyamatra kiterjedő beszállási bájt költségvetés (`NEXUSAI_CHAT_MAX_INFLIGHT_BYTES` / #10110) lehetővé teszi. A több tíz hosszú SSE kliens (40-50) ez a memória-költségvetés kérdése, nem pedig egy kemény „max 2” termékkorlát. A nyomás alatt lévő kupac továbbra is lemerül az újrapróbálható `503` vel, így #7849 nem tér vissza.
 

@@ -4,7 +4,7 @@
 
 ---
 
-> **Matsayi:** Karɓa ·** Magana:** [#5670](https://github.com/cheaper-inference/NexusAI/issues/5670), [#5603](https://github.com/cheaper-inference/NexusAI/issues/5603) ·** Kwangila:** `domain/routing/routerBackends.ts` (rubuta wuraren rajistar lambar — tare da [#5868](https://github.com/cheaper-inference/NexusAI/pull/5868) )
+> **Matsayi:** Karɓa ·** Magana:** [#5670](https://github.com/kumarsumit68439-code/nexus-ai/issues/5670), [#5603](https://github.com/kumarsumit68439-code/nexus-ai/issues/5603) ·** Kwangila:** `domain/routing/routerBackends.ts` (rubuta wuraren rajistar lambar — tare da [#5868](https://github.com/kumarsumit68439-code/nexus-ai/pull/5868) )
 
 Wannan ADR yana nuna yadda `ts` ( ɗan ƙasa), `bifrost`, `cliproxy`, `9router`, da injuna masu jituwa na VibeProxy ke da alaƙa da juna, don haka masu ba da gudummawa sun daina haɗa abubuwa biyu waɗanda suka bambanta da tsarin gine-gine. Yana tattara nau'in rajistar da aikin rejista-backend-registry ya gabatar a matsayin tushen gaskiya guda ɗaya na wannan ƙirar.
 
@@ -32,7 +32,7 @@ ya kasance `external` kawai.
 
 ## Rijistar — tushen gaskiya guda ɗaya
 
-Kwangilar `domain/routing/routerBackends.ts` (ƙasashen lambar tare da [#5868](https://github.com/cheaper-inference/NexusAI/pull/5868) ) tana bayyana kowane injin sau ɗaya, tare da tsarin rayuwar sa, iyawar sa, shaidar sabis, tashar tashar jiragen ruwa, tsarin kiwon lafiya, da tallafin telemetry. Masu cin kasuwa suna duban injuna ta hanyar `getRouterBackend(id)`, `listRouterBackends()`, da `listRouterBackendsByCapability(cap)` maimakon yin casing na musamman kowane motar gefe.
+Kwangilar `domain/routing/routerBackends.ts` (ƙasashen lambar tare da [#5868](https://github.com/kumarsumit68439-code/nexus-ai/pull/5868) ) tana bayyana kowane injin sau ɗaya, tare da tsarin rayuwar sa, iyawar sa, shaidar sabis, tashar tashar jiragen ruwa, tsarin kiwon lafiya, da tallafin telemetry. Masu cin kasuwa suna duban injuna ta hanyar `getRouterBackend(id)`, `listRouterBackends()`, da `listRouterBackendsByCapability(cap)` maimakon yin casing na musamman kowane motar gefe.
 
 | Baya        | Rayuwar Rayuwa | Sabis (axis A) | Relay backend (axis B)  | Lafiya        | Tsohuwar tashar jiragen ruwa |
 | ----------- | -------------- | -------------- | ----------------------- | ------------- | ---------------------------- |
@@ -42,7 +42,7 @@ Kwangilar `domain/routing/routerBackends.ts` (ƙasashen lambar tare da [#5868](h
 | `9router`   | `supervised`   | `9router`      | — (mai bayarwa)         | `/api/health` | 20130                        |
 | `vibeproxy` | `external`     | —              | — (adaftar mai bayarwa) | `/v1/models`  | —                            |
 
-¹ Ana sa ido kan haɓakar Bifrost zuwa sabis na haɗa `supervised` (installable/startable daga `/api/services/bifrost/`) a cikin [#5817](https://github.com/cheaper-inference/NexusAI/pull/5817) ; har sai ya haɗu, Bifrost shine `external` -only (ana iya isa gare shi kawai ta hanyar `BIFROST_BASE_URL`).
+¹ Ana sa ido kan haɓakar Bifrost zuwa sabis na haɗa `supervised` (installable/startable daga `/api/services/bifrost/`) a cikin [#5817](https://github.com/kumarsumit68439-code/nexus-ai/pull/5817) ; har sai ya haɗu, Bifrost shine `external` -only (ana iya isa gare shi kawai ta hanyar `BIFROST_BASE_URL`).
 
 `capabilities` (`chat`, `responses`, `streaming`, `tools`, `vision`, `oauth-backed`, `dashboard-embed`, `model-sync`, `native-hot-path`) bari masu kira su tace ta abin da injin zai iya yi a zahiri maimakon maƙarƙashiya ta kowane rassan id.
 
@@ -100,7 +100,7 @@ Hanyar wakili na relay ne kawai `/api/v1/relay/chat/completions` ke zaɓin baya;
   - `ts` / bayan faduwa: bututun `open-sse` translator/executor na asali.
 - **Kwantar da hankali:** per-`baseUrl` gazawar sanyi a cikin `bifrostCooldown.ts`.
 
-Zabi shine** komai-ko-komai a matakin relay yau** — babu mai ba da ko wacce buƙatun musanya na injin a kan `release/v3.8.43`. Ana ƙara ƙofa ta kowace buƙata ta hanyar aikin nuna gefen mota ( [#5869](https://github.com/cheaper-inference/NexusAI/pull/5869) bayyanuwar + [#5870](https://github.com/cheaper-inference/NexusAI/pull/5870) `shouldTryBifrostForRequest`), wanda ke ba da damar hanyar `auto` kawai masu ba da damar bayyana-cancantar ta hanyar Bifrost.
+Zabi shine** komai-ko-komai a matakin relay yau** — babu mai ba da ko wacce buƙatun musanya na injin a kan `release/v3.8.43`. Ana ƙara ƙofa ta kowace buƙata ta hanyar aikin nuna gefen mota ( [#5869](https://github.com/kumarsumit68439-code/nexus-ai/pull/5869) bayyanuwar + [#5870](https://github.com/kumarsumit68439-code/nexus-ai/pull/5870) `shouldTryBifrostForRequest`), wanda ke ba da damar hanyar `auto` kawai masu ba da damar bayyana-cancantar ta hanyar Bifrost.
 
 ## Haɗawa da dashboard
 

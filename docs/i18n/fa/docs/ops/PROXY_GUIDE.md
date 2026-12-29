@@ -276,7 +276,7 @@ Legacy key_value store → proxy_registry + proxy_assignments
 
 ## 1پروکسی بازار پراکسی رایگان
 
-> 🆕** ارائه شده توسط [@oyi77](https://github.com/oyi77)** — PR [#1847](https://github.com/cheaper-inference/NexusAI/pull/1847) (مسئله [#1788](https://github.com/cheaper-inference/NexusAI/issues/1788) )
+> 🆕** ارائه شده توسط [@oyi77](https://github.com/oyi77)** — PR [#1847](https://github.com/kumarsumit68439-code/nexus-ai/pull/1847) (مسئله [#1788](https://github.com/kumarsumit68439-code/nexus-ai/issues/1788) )
 
 NexusAI با ادغام می شود** [1 پروکسی](https://1proxy-api.aitradepulse.com)** پلت فرم جامعه برای ارائه دسترسی به** صدها پروکسی رایگان و معتبر** از سراسر جهان این برای کاربرانی که زیرساخت پروکسی خود را ندارند عالی است.
 

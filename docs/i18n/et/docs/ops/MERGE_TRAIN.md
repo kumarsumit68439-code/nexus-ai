@@ -22,7 +22,7 @@ Reeglikomplekt "Nõua aktiivsel vabastamisel rohelisi väravaid" nõuab peas roh
 2. Avage üks tõmbetaotlus rongiharu jaoks. Kinnitage see PR oma täieliku CI praegusel baasotsal. Enne maandumist kontrollige uuesti aluse otsa ja heakskiidetud osade päid. Kui valideeritud kandidaat muutub, värskendage rongi ja selle CI.
 3. Maandage rong PR koos liitmiskohustusega kehtivas järjekorrarežiimis. Reaalajas režiimis säilitab järjekorra `merge-ff` maandumismeetod liitmiskohustused. Algsed liikmepead muutuvad vabastusharust ligipääsetavaks. GitHub märgib liikme PRs liidetuks ja kohustuste autorid jäävad alles.
 
-Avalik näide on [PR #21071](https://github.com/cheaper-inference/NexusAI/pull/21071). See ühendas 18 liiget PRs ja saavutati ühinemiskohustusega 24.11.2026.
+Avalik näide on [PR #21071](https://github.com/kumarsumit68439-code/nexus-ai/pull/21071). See ühendas 18 liiget PRs ja saavutati ühinemiskohustusega 24.11.2026.
 
 Sünkroonimine `main` -lt järgmisele väljalaskeharule toimub samuti ühendamise kaudu. Hilisemate sünkroonimiste jaoks on vaja säilitada `main` esivanemad. Vt [Tööpuu isoleerimine](WORKTREE_ISOLATION.md#sync-back-landings-are-merge-commits-never-squash).
 

@@ -226,7 +226,7 @@ Fail yang dibenderakannya ialah bahagian stok kebergantungan sumber terbuka yang
      [System.IO.File]::ReadAllBytes("$PWD\NexusAI.Setup.<version>.exe"))
    [Convert]::ToBase64String($b)
    ```
-   Keluaran mesti sepadan dengan `latest.yml` → `sha512`. Jika tidak, padamkan fail dan muat turun semula hanya dari [halaman keluaran GitHub](https://github.com/cheaper-inference/NexusAI/releases).
+   Keluaran mesti sepadan dengan `latest.yml` → `sha512`. Jika tidak, padamkan fail dan muat turun semula hanya dari [halaman keluaran GitHub](https://github.com/kumarsumit68439-code/nexus-ai/releases).
 2. **Pulihkan + exclude** — memulihkan item yang digulung semula daripada kuarantin dan tambah pengecualian untuk `%LOCALAPPDATA%\Programs\NexusAI` (Kaspersky → Tetapan → Ancaman dan Pengecualian), kemudian pasang semula.
 3. **Laporkan positif palsu** — <https://opentip.kaspersky.com/>. Laporan FP yang diserahkan pengguna benar-benar mempercepatkan penyenaraian dibenarkan.
 
@@ -410,7 +410,7 @@ lihat [`docs/guides/KIRO_SETUP.md`](./KIRO_SETUP.md).
 2. **Pembaikan kekal:** Ikat kepada IPv4 secara eksplisit dengan menggunakan `-p 127.0.0.1:20128:20128` dalam perintah `docker run` anda:
    ```bash
    docker run -d --name nexusai --restart unless-stopped --stop-timeout 40 \
-     -p 127.0.0.1:20128:20128 -v nexusai-data:/app/data cheaperinference/nexusai:latest
+     -p 127.0.0.1:20128:20128 -v nexusai-data:/app/data kumarsumit68439-code/nexusai:latest
    ```
    Ini memaksa pengikatan IPv4 dan turut mengelakkan proksi daripada didedahkan pada semua antara muka hos.
 
@@ -815,7 +815,7 @@ Lebih banyak gejala:
 
 ## Masih Terperangkap?
 
-- **GitHub Isu** : [github.com/cheaper-inference/NexusAI/issues](https://github.com/cheaper-inference/NexusAI/issues)
+- **GitHub Isu** : [github.com/kumarsumit68439-code/nexus-ai/issues](https://github.com/kumarsumit68439-code/nexus-ai/issues)
 - **Seni bina** : Lihat [`docs/architecture/ARCHITECTURE.md`](../architecture/ARCHITECTURE.md) untuk butiran dalaman
 - **API Rujukan** : Lihat [`docs/reference/API_REFERENCE.md`](../reference/API_REFERENCE.md) untuk semua titik akhir
 - **Papan Pemuka Kesihatan** : Semak** Papan pemuka → Kesihatan** untuk status sistem masa nyata

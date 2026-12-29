@@ -140,7 +140,7 @@ Il-preferenzi kkonfigurati jużaw il-passaġġ Auto konxju tal-kont: context-cac
 
 ## Ismijiet Combo Li jaqblu ma' Id Mudell Reali
 
-Combo li `name` tagħha huwa identiku għal id mudell vojt (eż. combo jismu `gpt-5.5`) huwa** mudell intenzjonat, appoġġjat** , mhux bug: huwa l-mekkaniżmu għall-backup tal-fornitur għal kull mudell-id dokumentat [#6940](https://github.com/cheaper-inference/NexusAI/issues/6940). Minħabba li r-riżoluzzjoni tal-combo tiġi ċċekkjata qabel ir-riżoluzzjoni tal-id tal-mudell vojt (`getComboForModel()` `src/sse/services/model.ts`), talba għall-id vojta `gpt-5.5` tiġi mgħoddija mill-miri tal-combo (eż. `acme-responses/gpt-5.5`, `backup-responses/gpt-5.5`) minflok direttament lejn fornitur wieħed — dan jerġa' juża l-preċedenza tal-combo-before-rewrite mibni għal [/ rigressjoni #3227-#3233](https://github.com/cheaper-inference/NexusAI/issues/3227) `tests/unit/responses-combo-resolution-3227.test.ts` `tests/unit/combo-name-codex-responses-rewrite.test.ts`
+Combo li `name` tagħha huwa identiku għal id mudell vojt (eż. combo jismu `gpt-5.5`) huwa** mudell intenzjonat, appoġġjat** , mhux bug: huwa l-mekkaniżmu għall-backup tal-fornitur għal kull mudell-id dokumentat [#6940](https://github.com/kumarsumit68439-code/nexus-ai/issues/6940). Minħabba li r-riżoluzzjoni tal-combo tiġi ċċekkjata qabel ir-riżoluzzjoni tal-id tal-mudell vojt (`getComboForModel()` `src/sse/services/model.ts`), talba għall-id vojta `gpt-5.5` tiġi mgħoddija mill-miri tal-combo (eż. `acme-responses/gpt-5.5`, `backup-responses/gpt-5.5`) minflok direttament lejn fornitur wieħed — dan jerġa' juża l-preċedenza tal-combo-before-rewrite mibni għal [/ rigressjoni #3227-#3233](https://github.com/kumarsumit68439-code/nexus-ai/issues/3227) `tests/unit/responses-combo-resolution-3227.test.ts` `tests/unit/combo-name-codex-responses-rewrite.test.ts`
 
 Ħolqien jew isem ġdid ta 'combo għal isem li shadows id mudell reali huwa** qatt miċħuda** — li tagħmel hekk tkisser dan il-fluss tax-xogħol dokumentat. Minflok (#8530), `POST /api/combos` u `PUT /api/combos/[id]` jehmeż qasam `warning` li ma jimblokkax mar-rispons meta l-isem (ġdid) jaħbat ma’ id mudell reali:
 
@@ -170,7 +170,7 @@ curl -X POST http://localhost:20128/v1/chat/completions \
 - **`auto` ma jużax il-combos tiegħek.** `auto`/`auto/*` jibni l-grupp ta' kandidati zero-config tiegħu stess u jikkonsulta biss combos persistenti jekk combo jisimha litteralment `auto` (mhux rakkomandat). Biex tgħaddi minn combo, ibgħat l-isem eżatt tagħha — mhux `auto`.
 - **`openrouter/auto` huwa prodott OpenRouter reali mħallas** ("Awto Aħjar Disponibbli"), mhux alias NexusAI. Hija l-entrata waħda tal-mudell statiku tar-reġistru OpenRouter (`open-sse/config/providers/registry/openrouter/index.ts`) u hija ffatturata separatament. Uża Settings → Routing → Aħbi mudelli mħallsa biex teskludiha minn `auto` pools.
 
-Ara [#7992](https://github.com/cheaper-inference/NexusAI/issues/7992) u [#7111](https://github.com/cheaper-inference/NexusAI/issues/7111) ghat-tahwida oriğinali dan id-dokumenti.
+Ara [#7992](https://github.com/kumarsumit68439-code/nexus-ai/issues/7992) u [#7111](https://github.com/kumarsumit68439-code/nexus-ai/issues/7111) ghat-tahwida oriğinali dan id-dokumenti.
 
 <a id="how-it-works-persisted-auto-combos"></a>
 

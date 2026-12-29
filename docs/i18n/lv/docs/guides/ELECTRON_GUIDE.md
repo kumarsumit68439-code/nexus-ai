@@ -39,7 +39,7 @@ Apstiprināts no `electron/package.json`:
 | `electron-builder` | `^26.18.0`                                                     |
 | `electron-updater` | `^6.8.11`                                                      |
 | `better-sqlite3`   | saknes `^13.0.3` (Node-API priekšbūvē — bez Electron pārbūves) |
-| Lietotnes versija  | `3.8.56`                                                       |
+| Lietotnes versija  | `1.0.0`                                                       |
 | Lietotnes id       | `online.nexusai.desktop`                                     |
 | Produkta nosaukums | `NexusAI`                                                    |
 
@@ -208,7 +208,7 @@ Iestatīt, izmantojot `session.defaultSession.webRequest.onHeadersReceived`. Iev
 
 ## Automātiska atjaunināšana
 
-Izmanto `electron-updater` ar GitHub nodrošinātāju (`cheaper-inference/NexusAI`).
+Izmanto `electron-updater` ar GitHub nodrošinātāju (`kumarsumit68439-code/nexus-ai`).
 
 - `autoDownload = false`, `autoInstallOnAppQuit = true`
 - Notikumi, kas pārsūtīti renderētājam, izmantojot `update-status` IPC: `checking`, `available`, `not-available`, `downloading` (ar `percent`), `downloaded`, `error`
@@ -327,7 +327,7 @@ Artefakti nokļūst `electron/dist-electron/`:
 - `NexusAI-X.Y.Z-mac.dmg`, `NexusAI-X.Y.Z-arm64-mac.dmg` (macOS)
 - `NexusAI-X.Y.Z.AppImage`, `nexusai-desktop_X.Y.Z_amd64.deb` (Linux)
 
-Laidieni tiek publicēti GitHub Releases (`cheaper-inference/NexusAI`), kur arī `electron-updater` pārbauda jaunas versijas.
+Laidieni tiek publicēti GitHub Releases (`kumarsumit68439-code/nexus-ai`), kur arī `electron-updater` pārbauda jaunas versijas.
 
 ## Problēmu novēršana
 

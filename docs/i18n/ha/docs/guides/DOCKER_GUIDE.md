@@ -39,7 +39,7 @@ docker run -d \
   --stop-timeout 40 \
   -p 20128:20128 \
   -v nexusai-data:/app/data \
-  cheaperinference/nexusai:latest
+  kumarsumit68439-code/nexusai:latest
 ```
 
 ## Tare da Fayil na Muhalli
@@ -55,7 +55,7 @@ docker run -d \
   --env-file .env \
   -p 20128:20128 \
   -v nexusai-data:/app/data \
-  cheaperinference/nexusai:latest
+  kumarsumit68439-code/nexusai:latest
 ```
 
 ## Docker Compose
@@ -322,7 +322,7 @@ Halin ƙwaƙwalwar ajiya a cikin Docker:
 
 ### Runtime RAM don coding agents
 
-Tsohuwar 1 GiB Docker bene ne na dashboard/light-chat, ba girman samarwa ba. Dogayen jikin `POST /v1/responses` (daruruwan saƙonni, dubun kayan aikin) suna riƙe da jadawalin ƙwaƙwalwar ajiya da yawa yayin matsawa. Buƙatun alamar alama guda biyu ~ 3 MiB / ~ 750k sun soke V8 a wata** 12 GiB** tsohon sarari (`FATAL ERROR: Reached heap limit`) da kuma buga 16 GiB cgroup OOM. Duba [#7849](https://github.com/cheaper-inference/NexusAI/issues/7849).
+Tsohuwar 1 GiB Docker bene ne na dashboard/light-chat, ba girman samarwa ba. Dogayen jikin `POST /v1/responses` (daruruwan saƙonni, dubun kayan aikin) suna riƙe da jadawalin ƙwaƙwalwar ajiya da yawa yayin matsawa. Buƙatun alamar alama guda biyu ~ 3 MiB / ~ 750k sun soke V8 a wata** 12 GiB** tsohon sarari (`FATAL ERROR: Reached heap limit`) da kuma buga 16 GiB cgroup OOM. Duba [#7849](https://github.com/kumarsumit68439-code/nexus-ai/issues/7849).
 
 Girman** tara `--memory` sama da tudun** — masu buffer na asali, SQLite, da matsakaitan matsawa suna zaune a wajen V8.
 
@@ -338,7 +338,7 @@ Girman** tara `--memory` sama da tudun** — masu buffer na asali, SQLite, da ma
 ```bash
 docker run -d --name nexusai --restart unless-stopped --stop-timeout 40 \
   -e NEXUSAI_MEMORY_MB=8192 --memory=10g \
-  -p 127.0.0.1:20128:20128 -v nexusai-data:/app/data cheaperinference/nexusai:latest
+  -p 127.0.0.1:20128:20128 -v nexusai-data:/app/data kumarsumit68439-code/nexusai:latest
 ```
 
 ## Muhimman Canje-canjen Muhalli
@@ -384,12 +384,12 @@ docker compose --profile base up -d --build
 
 ### Tushen hoton da aka riga aka gina + runtime subpath
 
-An gina hotunan `cheaperinference/nexusai:*` da aka buga don tushen yankin. Kuna iya saita `NEXUSAI_BASE_PATH` a lokacin aiki; kwandon yana faci gunkin sau ɗaya a farawa. Haɗa shi tare da madaidaicin asalin jama'a:
+An gina hotunan `kumarsumit68439-code/nexusai:*` da aka buga don tushen yankin. Kuna iya saita `NEXUSAI_BASE_PATH` a lokacin aiki; kwandon yana faci gunkin sau ɗaya a farawa. Haɗa shi tare da madaidaicin asalin jama'a:
 
 ```yaml
 services:
   nexusai:
-    image: cheaperinference/nexusai:latest
+    image: kumarsumit68439-code/nexusai:latest
     environment:
       NEXUSAI_BASE_PATH: /nexusai
       NEXT_PUBLIC_BASE_URL: https://myhostname.example.com/nexusai
@@ -416,7 +416,7 @@ Za a iya fallasa NexusAI amintacce ta amfani da tanadin SSL na Caddy ta atomatik
 ```yaml
 services:
   nexusai:
-    image: cheaperinference/nexusai:latest
+    image: kumarsumit68439-code/nexusai:latest
     container_name: nexusai
     restart: unless-stopped
     volumes:
@@ -463,10 +463,10 @@ Ana iya nuna ko ɓoye bangarorin tunnel na endpoint (Cloudflare, Tailscale, ngro
 
 | Hoto                         | Tag      | Girman           | Bayani                                               |
 | ---------------------------- | -------- | ---------------- | ---------------------------------------------------- |
-| `cheaperinference/nexusai` | `latest` | ~ 530 MB matsawa | Mafi girma** aka buga** barga SemVer (ba git `main`) |
-| `cheaperinference/nexusai` | `3.8.54` | ~ 530 MB matsawa | Sanya wannan ajin tag don GitOps                     |
+| `kumarsumit68439-code/nexusai` | `latest` | ~ 530 MB matsawa | Mafi girma** aka buga** barga SemVer (ba git `main`) |
+| `kumarsumit68439-code/nexusai` | `3.8.54` | ~ 530 MB matsawa | Sanya wannan ajin tag don GitOps                     |
 
-Ana buga hotuna iri ɗaya zuwa ɗakunan ajiya guda uku, tare da nau'ikan tsarin gine-gine iri ɗaya: `cheaperinference/nexusai` (Docker Hub, Ƙungiyar Ƙwararrun Ƙwararru, daga 3.8.53 a kan), `ghcr.io/cheaper-inference/nexusai` da kuma gadon `diegosouzapw/nexusai`, wanda ke kiyaye tarihin ja kuma har yanzu yana karɓar kowane saki. Zazzage ayyukan `diegosouzapw/nexusai` na ci gaba da sabuntawa; canza sunan hoton zaɓi ne. Ana buga tashar pre-saki `:next` / `:next-web` da ke ƙasa zuwa `diegosouzapw/nexusai` da GHCR kawai.
+Ana buga hotuna iri ɗaya zuwa ɗakunan ajiya guda uku, tare da nau'ikan tsarin gine-gine iri ɗaya: `kumarsumit68439-code/nexusai` (Docker Hub, Ƙungiyar Ƙwararrun Ƙwararru, daga 3.8.53 a kan), `ghcr.io/cheaper-inference/nexusai` da kuma gadon `kumarsumit68439-code/nexusai`, wanda ke kiyaye tarihin ja kuma har yanzu yana karɓar kowane saki. Zazzage ayyukan `kumarsumit68439-code/nexusai` na ci gaba da sabuntawa; canza sunan hoton zaɓi ne. Ana buga tashar pre-saki `:next` / `:next-web` da ke ƙasa zuwa `kumarsumit68439-code/nexusai` da GHCR kawai.
 
 Bayyanar dandali da yawa: `linux/amd64` + `linux/arm64` na asali (Apple Silicon, AWS Graviton, Rasberi Pi). Docker yana zaɓar ƙirar da ta dace ta atomatik; wuce `--platform linux/amd64` idan kuna buƙatar tilasta yin koyi da AMD64 akan rundunonin ARM.
 
@@ -501,8 +501,8 @@ Idan kuna amfani da waɗancan masu ba da sabis, ja alamar `-web` ta tashar da ku
 Ana sake gina tashar `next` akan kowane tura zuwa reshen `release/v*` na yanzu kuma ana buga shi duka biyun AMD64 da ARM64. Tsofaffin rassan kulawa ba za su iya sake rubuta shi ba. Tashar tana ba da hoto mai yuwuwa don gyare-gyaren da suka haɗa cikin reshen sakin aiki kafin a yanke alamar ta gaba.
 
 ```bash
-docker pull diegosouzapw/nexusai:next
-docker pull diegosouzapw/nexusai:next-web
+docker pull kumarsumit68439-code/nexusai:next
+docker pull kumarsumit68439-code/nexusai:next-web
 ```
 
 Don rubuta Docker, soke alamar hoton da bayanan da aka zaɓa ke amfani da shi, sannan ja da sake ƙirƙirar sabis ɗin:
@@ -510,7 +510,7 @@ Don rubuta Docker, soke alamar hoton da bayanan da aka zaɓa ke amfani da shi, s
 ```yaml
 services:
   nexusai:
-    image: diegosouzapw/nexusai:next
+    image: kumarsumit68439-code/nexusai:next
 ```
 
 ```bash
@@ -523,14 +523,14 @@ docker compose up -d
 `next` tashar farko ce mai iyo. Yana iya canzawa akan kowane turawa zuwa reshen sakin aiki kuma shine** ba a tallafawa don amfanin samarwa** . Sanya narke hoton yayin da ake kimanta takamaiman gini:
 
 ```bash
-docker pull diegosouzapw/nexusai:next
-docker image inspect diegosouzapw/nexusai:next --format '{{index .RepoDigests 0}}'
+docker pull kumarsumit68439-code/nexusai:next
+docker image inspect kumarsumit68439-code/nexusai:next --format '{{index .RepoDigests 0}}'
 ```
 
 Kafin gwaji, yi tanadin ƙarar bayanan NexusAI ko kundin bayanan da aka ɗaure. Don mirgine baya, mayar da sigar da aka yi amfani da ita a baya ko narkar da kuma sake ƙirƙirar akwati:
 
 ```bash
-docker pull cheaperinference/nexusai:<stable-version>
+docker pull kumarsumit68439-code/nexusai:<stable-version>
 docker compose up -d
 ```
 
@@ -667,7 +667,7 @@ spec:
 
 barci `preStop` yana barin kube sauke wuraren ƙarshen sabis kafin SIGTERM haka** sabo** zirga-zirga yana tsayawa yana bugun tsarin mutuwa. A cikin jirgin `/v1/responses` SSE ana zubar da shi har zuwa `SHUTDOWN_TIMEOUT_MS` (tsoho na 30s) ta hanyar haya mai nauyi (#11015). Sabbin buƙatun da har yanzu suka kai ga aiwatar da samun `503` + `Retry-After: 5`. Sake ƙirƙira tazarar ƙarshen ƙarshen fanko har sai an shirya wanda zai maye gurbin ya kasance mai wuyar ƙarancin — wanda shine SQLite topology, ba kuskuren bincike ba.
 
-Postgres na waje/marubuci da yawa HA shine** ba** hanyar haja da aka rubuta. Idan kuna buƙatar HA, adana kwafi ɗaya ko gudanar da topology aikin ya gwada kuma an rubuta shi daban. Aikin Postgres/MySQL yana zaune a cikin [#8075](https://github.com/cheaper-inference/NexusAI/issues/8075). Har sai wannan jirgi, hanya ɗaya da aka goyan baya don haɓaka** babba** Ƙarfin `/v1/responses` shine N matakai masu zaman kansu (sashe na gaba), ba `replicas > 1` akan ƙarar ɗaya ba.
+Postgres na waje/marubuci da yawa HA shine** ba** hanyar haja da aka rubuta. Idan kuna buƙatar HA, adana kwafi ɗaya ko gudanar da topology aikin ya gwada kuma an rubuta shi daban. Aikin Postgres/MySQL yana zaune a cikin [#8075](https://github.com/kumarsumit68439-code/nexus-ai/issues/8075). Har sai wannan jirgi, hanya ɗaya da aka goyan baya don haɓaka** babba** Ƙarfin `/v1/responses` shine N matakai masu zaman kansu (sashe na gaba), ba `replicas > 1` akan ƙarar ɗaya ba.
 
 ## Sikeli-fita: N matakai masu zaman kansu
 
@@ -677,11 +677,11 @@ Dole ne kwafin asusun Codex ɗaya kada ya cinye alamar wartsakewar amfanin guda 
 
 Misalin m yana sake karanta haɗin kai lokacin da ake buƙatar wartsakewa kuma yana ɗaukar wata alama ce ta daban, mara ƙarewa. In ba haka ba ana kashe wartsakewa ba tare da ƙarewa ko kashe haɗin haɗin gwiwa ko ƙirga gazawar mai wartsawa ba. Haƙiƙanin gazawar tantancewa ta sama har yanzu tana amfani da lissafin gazawar al'ada, sanyi mai faɗi da kuskuren abokin ciniki na yau da kullun; kashe asusu ya kasance na dindindin. Haɗa alamun jujjuyawar mai shi kafin alamun samun damar ƙarewa (tsofaffin jagorar wartsakewa shine mintuna biyar), ko sake shigo da fayil ɗin Codex auth. Shigo da keɓaɓɓu yana adana alamun da aka kawo ba tare da inganta su a ƙarshen alamar ba. Manual dashboard/API refresh dawo `409 refresh_disabled`; sababbin login OAuth ba su canzawa. Duba [bayanin muhalli](../reference/ENVIRONMENT.md#passive-codex-token-refresh).
 
-Ɗayan tsari na Node shine** guda V8** . ~ 3 MiB / ~ 750k-token codeing-agent `POST /v1/responses` (RTK + Caveman) sun zubar da tsibin a ~ 12 Gi (`FATAL ERROR: Reached heap limit`) kuma suna iya OOM a 16 Gi rukuni. Duba [#7849](https://github.com/cheaper-inference/NexusAI/issues/7849). Wannan ma'aunin shine a** ƙwaƙwalwar ajiya-kasafin kuɗi** gargadi, ba samfur mai wuya-max na tsayin `/v1/responses` guda biyu na lokaci ɗaya ba. An shigar da shigar da hira mai nauyi ta hanyar kasafin kudin shigar da aka samu ta atomatik (`NEXUSAI_CHAT_MAX_INFLIGHT_BYTES`, `src/shared/middleware/admissionBudget.ts`) mai girman daga wancan V8/cgroup rufin — wanda ya tsallake shi sama (ko saita madaidaicin ƙidaya `NEXUSAI_CHAT_MAX_HEAVY_IN_FLIGHT` ) akan tsari mai girman gaske yana sake dawo da zubar da ciki. Ƙananan hirarraki, `/healthz`, `/v1/models`, da MCP sune** ba** a cikin wannan hular.
+Ɗayan tsari na Node shine** guda V8** . ~ 3 MiB / ~ 750k-token codeing-agent `POST /v1/responses` (RTK + Caveman) sun zubar da tsibin a ~ 12 Gi (`FATAL ERROR: Reached heap limit`) kuma suna iya OOM a 16 Gi rukuni. Duba [#7849](https://github.com/kumarsumit68439-code/nexus-ai/issues/7849). Wannan ma'aunin shine a** ƙwaƙwalwar ajiya-kasafin kuɗi** gargadi, ba samfur mai wuya-max na tsayin `/v1/responses` guda biyu na lokaci ɗaya ba. An shigar da shigar da hira mai nauyi ta hanyar kasafin kudin shigar da aka samu ta atomatik (`NEXUSAI_CHAT_MAX_INFLIGHT_BYTES`, `src/shared/middleware/admissionBudget.ts`) mai girman daga wancan V8/cgroup rufin — wanda ya tsallake shi sama (ko saita madaidaicin ƙidaya `NEXUSAI_CHAT_MAX_HEAVY_IN_FLIGHT` ) akan tsari mai girman gaske yana sake dawo da zubar da ciki. Ƙananan hirarraki, `/healthz`, `/v1/models`, da MCP sune** ba** a cikin wannan hular.
 
 ### Tsari ɗaya: fiye da dogayen `/v1/responses` biyu
 
-A** lafiya** tsari (tuni kasa `NEXUSAI_CHAT_ADMISSION_HEAP_SHED_RATIO`, tsoho `0.75`)** mai yiwuwa** gudanar da `POST /v1/responses` fiye da biyu na lokaci ɗaya lokacin da tsarin kasafin-faɗin inflight-byte (`NEXUSAI_CHAT_MAX_INFLIGHT_BYTES` / #10110) har yanzu yana da ɗaki. Jiki a ko sama da `NEXUSAI_CHAT_LARGE_BODY_BYTES` (tsoho 256 KiB) suna ɗaukar haya mai nauyi iri ɗaya kamar buƙatun-nauyin tsari kuma suna amfani da tseren [#10437](https://github.com/cheaper-inference/NexusAI/pull/10437) `tryAcquireHealthyHeadroom` guda ɗaya (`NEXUSAI_CHAT_ADMISSION_HEALTHY_HEADROOM`). Dubun abokan cinikin SSE na lokaci ɗaya (masu aiki galibi suna buƙatar 40-50) shine a** ƙwaƙwalwar ajiya-kasafin kuɗi** tambaya — girman tulin + primary/headroom ramummuka + `NEXUSAI_CHAT_MAX_INFLIGHT_BYTES` — ba ƙaƙƙarfan ƙayyadaddun samfur "max 2". Tulin da aka matsi har yanzu yana zubar da `503` mai sake gwadawa don kada #7849 ya dawo.
+A** lafiya** tsari (tuni kasa `NEXUSAI_CHAT_ADMISSION_HEAP_SHED_RATIO`, tsoho `0.75`)** mai yiwuwa** gudanar da `POST /v1/responses` fiye da biyu na lokaci ɗaya lokacin da tsarin kasafin-faɗin inflight-byte (`NEXUSAI_CHAT_MAX_INFLIGHT_BYTES` / #10110) har yanzu yana da ɗaki. Jiki a ko sama da `NEXUSAI_CHAT_LARGE_BODY_BYTES` (tsoho 256 KiB) suna ɗaukar haya mai nauyi iri ɗaya kamar buƙatun-nauyin tsari kuma suna amfani da tseren [#10437](https://github.com/kumarsumit68439-code/nexus-ai/pull/10437) `tryAcquireHealthyHeadroom` guda ɗaya (`NEXUSAI_CHAT_ADMISSION_HEALTHY_HEADROOM`). Dubun abokan cinikin SSE na lokaci ɗaya (masu aiki galibi suna buƙatar 40-50) shine a** ƙwaƙwalwar ajiya-kasafin kuɗi** tambaya — girman tulin + primary/headroom ramummuka + `NEXUSAI_CHAT_MAX_INFLIGHT_BYTES` — ba ƙaƙƙarfan ƙayyadaddun samfur "max 2". Tulin da aka matsi har yanzu yana zubar da `503` mai sake gwadawa don kada #7849 ya dawo.
 
 Zuwa** ninka tsibi** (tsofaffin wuraren V8 masu zaman kansu)** yau** :
 
@@ -702,7 +702,7 @@ Hardware: lokaci-lokaci tsayin `/v1/responses` shine a** ƙwaƙwalwar ajiya-kasa
 ```yaml
 services:
   nexusai-a:
-    image: diegosouzapw/nexusai:3.8.49
+    image: kumarsumit68439-code/nexusai:3.8.49
     environment:
       DATA_DIR: /app/data
       NEXUSAI_MEMORY_MB: "12288"
@@ -711,7 +711,7 @@ services:
     volumes: [nexusai-a-data:/app/data]
     ports: ["20128:20128"]
   nexusai-b:
-    image: diegosouzapw/nexusai:3.8.49
+    image: kumarsumit68439-code/nexusai:3.8.49
     environment:
       DATA_DIR: /app/data
       NEXUSAI_MEMORY_MB: "12288"
@@ -724,7 +724,7 @@ volumes:
   nexusai-b-data:
 ```
 
-Yawan aiki (matsi daga keɓe HTTP ) shine [#11023](https://github.com/cheaper-inference/NexusAI/issues/11023). Ɗayan tari mai ma'ana akan yanayi mai dorewa da aka raba shine [#8075](https://github.com/cheaper-inference/NexusAI/issues/8075).
+Yawan aiki (matsi daga keɓe HTTP ) shine [#11023](https://github.com/kumarsumit68439-code/nexus-ai/issues/11023). Ɗayan tari mai ma'ana akan yanayi mai dorewa da aka raba shine [#8075](https://github.com/kumarsumit68439-code/nexus-ai/issues/8075).
 
 ## Gemini kurakurai na yanki a cikin Docker
 
@@ -747,7 +747,7 @@ Sauya `nexusai` tare da sabis ɗin da kuke gudanarwa (misali, `nexusai-web`). Wa
 
 ### Madadin matakin mai watsa shiri: IPv6 aiki da manufofin warwarewa
 
-Mai ba da rahoto na [#12762](https://github.com/cheaper-inference/NexusAI/issues/12762) ya dawo da damar shiga cikin muhallinsu ta hanyar ba da damar IPv6 kwantena da canza zaɓin adireshin glibc. Bi da wannan azaman madadin takamaiman yanayi. Tabbatar da IPv6 mai aiki, kwantena egress/routing da dokokin Tacewar zaɓi kafin daidaita abubuwan zaɓi. Adireshin ULA mai zaman kansa da kansa baya kafa haɗin IPv6 na jama'a.
+Mai ba da rahoto na [#12762](https://github.com/kumarsumit68439-code/nexus-ai/issues/12762) ya dawo da damar shiga cikin muhallinsu ta hanyar ba da damar IPv6 kwantena da canza zaɓin adireshin glibc. Bi da wannan azaman madadin takamaiman yanayi. Tabbatar da IPv6 mai aiki, kwantena egress/routing da dokokin Tacewar zaɓi kafin daidaita abubuwan zaɓi. Adireshin ULA mai zaman kansa da kansa baya kafa haɗin IPv6 na jama'a.
 
 Don ayyukan da aka riga aka haɗe zuwa tsohuwar hanyar sadarwa ta Compose, wannan guntu yana ba da damar IPv6 akan wannan hanyar sadarwa; Riƙe sauran sabis ɗinku, tashar jiragen ruwa, kundin girma da daidaitawa:
 

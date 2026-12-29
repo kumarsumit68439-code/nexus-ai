@@ -215,7 +215,7 @@ livenessProbe:
 
 **አትሥራ** ነጥብ kubelet** መኖር** በ `/api/monitoring/health`. ያ መንገድ ትክክለኛ DB/monitoring ይሰራል እና በጭነት ውስጥ የውሸት አዎንታዊ ይሆናል።
 
-ተዛማጅ [#10052](https://github.com/cheaper-inference/NexusAI/issues/10052) (የክስተቱ ምልልስ ስራ በሚበዛበት ጊዜ ይመረምራል)፣ [#9685](https://github.com/cheaper-inference/NexusAI/issues/9685) / [#10055](https://github.com/cheaper-inference/NexusAI/pull/10055) (ካታሎግ ዋጋ hog)፣ [#10117](https://github.com/cheaper-inference/NexusAI/issues/10117) (የመጭመቂያ ቶከን-ቆጠራ hog)።
+ተዛማጅ [#10052](https://github.com/kumarsumit68439-code/nexus-ai/issues/10052) (የክስተቱ ምልልስ ስራ በሚበዛበት ጊዜ ይመረምራል)፣ [#9685](https://github.com/kumarsumit68439-code/nexus-ai/issues/9685) / [#10055](https://github.com/kumarsumit68439-code/nexus-ai/pull/10055) (ካታሎግ ዋጋ hog)፣ [#10117](https://github.com/kumarsumit68439-code/nexus-ai/issues/10117) (የመጭመቂያ ቶከን-ቆጠራ hog)።
 
 ### ሲስተምድ ጠባቂ (የቀዘቀዘ የክስተት ዑደት)
 

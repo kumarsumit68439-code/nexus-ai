@@ -71,7 +71,7 @@ Claude 코드는 복원된 구성을 사용하여 응답해야 합니다. 여전
 
 > NexusAI 계속 실행 중인 동안 먼저 [클라이언트 구성을 되돌립니다](#revert-client-configuration).
 
-전역 npm 설치에는 `nexusai uninstall` 명령(v3.8.56 +)이 있습니다. `nexusai` PM2 프로세스가 있으면 삭제하고 전역 npm 패키지를 제거합니다. 소스 체크아웃에서 동일한 제거 프로그램이 `npm run uninstall` 및 `npm run uninstall:full` 로 실행됩니다. `npm run uninstall` 전역 패키지를 건너뛰므로 `npm uninstall -g nexusai` 사용하여 하나를 제거합니다.
+전역 npm 설치에는 `nexusai uninstall` 명령(v1.0.0 +)이 있습니다. `nexusai` PM2 프로세스가 있으면 삭제하고 전역 npm 패키지를 제거합니다. 소스 체크아웃에서 동일한 제거 프로그램이 `npm run uninstall` 및 `npm run uninstall:full` 로 실행됩니다. `npm run uninstall` 전역 패키지를 건너뛰므로 `npm uninstall -g nexusai` 사용하여 하나를 제거합니다.
 
 ### 데이터를 유지하세요
 
@@ -139,9 +139,9 @@ docker rm nexusai
 docker volume rm nexusai-data
 
 # (Optional) Remove the image
-docker rmi cheaperinference/nexusai:latest
+docker rmi kumarsumit68439-code/nexusai:latest
 # Older installs pulled the legacy name:
-docker rmi diegosouzapw/nexusai:latest
+docker rmi kumarsumit68439-code/nexusai:latest
 ```
 
 ### Docker 작성

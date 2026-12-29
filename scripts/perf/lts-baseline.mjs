@@ -1,6 +1,6 @@
 #!/usr/bin/env node
 /**
- * perf:lts-baseline — reproducible performance baseline for the 3.9.0 LTS rail (3.8.56).
+ * perf:lts-baseline — reproducible performance baseline for the 3.9.0 LTS rail (1.0.0).
  *
  * Orchestrates the existing perf probes and writes ONE JSON document so two runs on the
  * SAME host can be diffed:

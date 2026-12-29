@@ -9,7 +9,7 @@
 ଯଦି ଆପଣ NexusAI ରେ ଏକ ସୁରକ୍ଷା ଦୁର୍ବଳତା ଆବିଷ୍କାର କରନ୍ତି, ଦୟାକରି ଏହାକୁ ଦାୟିତ୍ ibly ପୂର୍ଣ୍ଣ ଭାବରେ ରିପୋର୍ଟ କରନ୍ତୁ:
 
 1. **DO NOT** ଏକ ସର୍ବସାଧାରଣ GitHub ସମସ୍ୟା ଖୋଲନ୍ତୁ।
-2. [GitHub ସୁରକ୍ଷା ଉପଦେଷ୍ଟା](https://github.com/cheaper-inference/NexusAI/security/advisories/new) ବ୍ୟବହାର କରନ୍ତୁ।
+2. [GitHub ସୁରକ୍ଷା ଉପଦେଷ୍ଟା](https://github.com/kumarsumit68439-code/nexus-ai/security/advisories/new) ବ୍ୟବହାର କରନ୍ତୁ।
 3. ଅନ୍ତର୍ଭୂକ୍ତ କରନ୍ତୁ: ବର୍ଣ୍ଣନା, ପ୍ରଜନନ ପଦକ୍ଷେପ, ଏବଂ ସମ୍ଭାବ୍ୟ ପ୍ରଭାବ।
 
 ## ପ୍ରତିକ୍ରିୟା ସମୟସୀମା
@@ -37,7 +37,7 @@
 
 - **`stable/v3` ଯାହା ଗ୍ରହଣ କରେ:** ତ୍ରୁଟି ସମାଧାନ, ସୁରକ୍ଷା ପ୍ୟାଚ୍ ଏବଂ ପ୍ରଦାନକାରୀ ଅଦ୍ୟତନଗୁଡ଼ିକ। ନୂତନ ବ features ଶିଷ୍ଟ୍ୟଗୁଡିକ v4 ଚ୍ୟାନେଲକୁ ଯାଆନ୍ତି; LTS ରେଖା ହେଉଛି ସ୍ଥିରତା-ପ୍ରଥମ। `npm install nexusai` ( `latest` dist-tag) ସମଗ୍ର v4 ଚକ୍ର ସମୟରେ v3 ରେ ରହିଥାଏ।
 - **ୱିଣ୍ଡୋ ଅବଧି:** `stable/v3` ଗ୍ରହଣ କରେ।** 3.9.0 କଟ୍ ପରେ 12 ମାସ ପାଇଁ ସୁରକ୍ଷା ଫିକ୍ସ ଏବଂ ଜଟିଳ ରିଗ୍ରେସନ୍, କିମ୍ବା v4.0.0 ର 90 ଦିନ ପର୍ଯ୍ୟନ୍ତ `latest` — ଭାବରେ ପ୍ରକାଶିତ ହେବା ଯାଏଁ ଯାହା ପରେ।** । ଫଳାଫଳ ଶେଷ ତାରିଖ 3.9.0 ରିଲିଜ୍ ନୋଟରେ ଏବଂ କଟ୍ ଘଟିବା ସମୟରେ [`ROADMAP.md`](../../../ROADMAP.md) ରେ ରେକର୍ଡ କରାଯାଇଛି।
-- **LTS ଲାଇନରେ ଏକ ଦୁର୍ବଳତା ରିପୋର୍ଟ କରିବା:** ଅନ୍ୟ କ version ଣସି ସଂସ୍କରଣ — ସହିତ ସମାନ ଚ୍ୟାନେଲ ଏକ ବ୍ୟକ୍ତିଗତ [GitHub ସୁରକ୍ଷା ପରାମର୍ଶଦାତା](https://github.com/cheaper-inference/NexusAI/security/advisories/new), କଦାପି ସର୍ବସାଧାରଣ ପ୍ରସଙ୍ଗ ନୁହେଁ। ଆପଣ କେଉଁ ସଂସ୍କରଣ ପରୀକ୍ଷା କରିଛନ୍ତି କୁହନ୍ତୁ (ଉଦାହରଣ ସ୍ୱରୂପ `3.9.2`); `stable/v3` ରେ ଜମି ସ୍ଥିର କରେ ଏବଂ v4 କୁ ଅଗ୍ରଗାମୀ ହୋଇଛି।
+- **LTS ଲାଇନରେ ଏକ ଦୁର୍ବଳତା ରିପୋର୍ଟ କରିବା:** ଅନ୍ୟ କ version ଣସି ସଂସ୍କରଣ — ସହିତ ସମାନ ଚ୍ୟାନେଲ ଏକ ବ୍ୟକ୍ତିଗତ [GitHub ସୁରକ୍ଷା ପରାମର୍ଶଦାତା](https://github.com/kumarsumit68439-code/nexus-ai/security/advisories/new), କଦାପି ସର୍ବସାଧାରଣ ପ୍ରସଙ୍ଗ ନୁହେଁ। ଆପଣ କେଉଁ ସଂସ୍କରଣ ପରୀକ୍ଷା କରିଛନ୍ତି କୁହନ୍ତୁ (ଉଦାହରଣ ସ୍ୱରୂପ `3.9.2`); `stable/v3` ରେ ଜମି ସ୍ଥିର କରେ ଏବଂ v4 କୁ ଅଗ୍ରଗାମୀ ହୋଇଛି।
 - **LTS କଟରେ ସୁରକ୍ଷା ଭିତ୍ତିଭୂମି:** ମାପ ହୋଇଥିବା ସ୍କାନର୍ ସ୍ଥିତି, ମାର୍ଗ-ଗାର୍ଡ ଏବଂ ସର୍ବସାଧାରଣ-ପ୍ରମାଣପତ୍ର ପ୍ରମାଣ [`docs/security/LTS_SECURITY_BASELINE.md`](../../security/LTS_SECURITY_BASELINE.md) ରେ ରେକର୍ଡ କରାଯାଇଛି।
 
 ---
@@ -202,7 +202,7 @@ docker run -d \
   -e JWT_SECRET="$(openssl rand -base64 48)" \
   -e API_KEY_SECRET="$(openssl rand -hex 32)" \
   -e STORAGE_ENCRYPTION_KEY="$(openssl rand -hex 32)" \
-  cheaperinference/nexusai:latest
+  kumarsumit68439-code/nexusai:latest
 ```
 
 ---

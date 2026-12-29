@@ -22,7 +22,7 @@ Zestaw reguł „Wymagaj zielonych bram w aktywnym wydaniu” wymaga zielonych `
 2. Otwórz jedno żądanie ściągnięcia dla gałęzi pociągu. Sprawdź, czy PR ma własne pełne CI na bieżącej końcówce podstawy. Przed lądowaniem sprawdź ponownie końcówkę podstawy i zatwierdzone główki prętów. Odśwież pociąg i jego CI, gdy zmieni się zatwierdzony kandydat.
 3. Wyląduj pociągiem PR za pomocą zatwierdzenia scalania w odpowiednim trybie kolejki. W trybie na żywo metoda lądowania `merge-ff` kolejki zachowuje zatwierdzenia scalania. Oryginalne głowy członków stają się dostępne z gałęzi wydania. GitHub oznacza element PRs jako połączony, a zatwierdzenia zachowują swoich autorów.
 
-Publiczny przykład to [PR #21071](https://github.com/cheaper-inference/NexusAI/pull/21071). Połączył 18 członków PRs i wylądował z zatwierdzeniem połączenia 24.11.2026.
+Publiczny przykład to [PR #21071](https://github.com/kumarsumit68439-code/nexus-ai/pull/21071). Połączył 18 członków PRs i wylądował z zatwierdzeniem połączenia 24.11.2026.
 
 Synchronizacja zwrotna z `main` do następnej gałęzi wydania również następuje poprzez zatwierdzenie scalania. Do późniejszych synchronizacji zwrotnych wymagane jest zachowanie pochodzenia `main`. Zobacz [Izolacja drzewa roboczego](WORKTREE_ISOLATION.md#sync-back-landings-are-merge-commits-never-squash).
 

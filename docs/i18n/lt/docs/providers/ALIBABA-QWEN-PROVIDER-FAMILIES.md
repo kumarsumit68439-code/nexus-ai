@@ -4,7 +4,7 @@
 
 ---
 
-Šiame dokumente įrašytas [#7854 leidimo](https://github.com/cheaper-inference/NexusAI/issues/7854) įgyvendinimo sprendimas. Viešieji produktai pateikiami kaip keturios tiekėjų šeimos. Regionas yra ryšio duomenys, o ne atskiras produktas.
+Šiame dokumente įrašytas [#7854 leidimo](https://github.com/kumarsumit68439-code/nexus-ai/issues/7854) įgyvendinimo sprendimas. Viešieji produktai pateikiami kaip keturios tiekėjų šeimos. Regionas yra ryšio duomenys, o ne atskiras produktas.
 
 ## Sprendimas
 

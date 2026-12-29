@@ -1,7 +1,7 @@
 import type { RegistryEntry, RegistryModel } from "../../shared.ts";
 
 /**
- * Cheaper Inference (https://api.cheaperinference.com) — cost-ranked OpenAI-compatible
+ * Cheaper Inference (https://api.kumarsumit68439-code.com) — cost-ranked OpenAI-compatible
  * gateway, NexusAI Open Source Friend.
  *
  * Catalog captured from a live `GET /v1/models` on 2026-07-31 (42 entries: these 39
@@ -11,7 +11,7 @@ import type { RegistryEntry, RegistryModel } from "../../shared.ts";
  * verbatim; they are not inferred from the model name.
  *
  * The gateway also serves a native `/v1/responses` endpoint (`responsesBaseUrl`).
- * It is stateless and REQUIRES `store:false` — see executors/cheaperinference.ts,
+ * It is stateless and REQUIRES `store:false` — see executors/kumarsumit68439-code.ts,
  * which injects it and resolves the URL from the per-model `targetFormat` tag.
  *
  * KEA-9430: Claude prompt caching uses the native `/v1/messages` endpoint.
@@ -253,18 +253,18 @@ export const CHEAPERINFERENCE_MODELS: RegistryModel[] = [
   { id: "minimax-m2.7", name: "MiniMax M2.7", supportsReasoning: true, toolCalling: true },
 ];
 
-export const cheaperinferenceProvider: RegistryEntry = {
-  id: "cheaperinference",
+export const kumarsumit68439-codeProvider: RegistryEntry = {
+  id: "kumarsumit68439-code",
   alias: "cinf",
   format: "openai",
-  executor: "cheaperinference",
-  baseUrl: "https://api.cheaperinference.com/v1/chat/completions",
-  modelsUrl: "https://api.cheaperinference.com/v1/models",
+  executor: "kumarsumit68439-code",
+  baseUrl: "https://api.kumarsumit68439-code.com/v1/chat/completions",
+  modelsUrl: "https://api.kumarsumit68439-code.com/v1/models",
   // The gateway serves a native, STATELESS /v1/responses endpoint alongside
   // /v1/chat/completions. Consumed by CheaperInferenceExecutor.buildUrl for the
   // models tagged targetFormat: "openai-responses" above.
-  responsesBaseUrl: "https://api.cheaperinference.com/v1/responses",
-  messagesUrl: "https://api.cheaperinference.com/v1/messages",
+  responsesBaseUrl: "https://api.kumarsumit68439-code.com/v1/responses",
+  messagesUrl: "https://api.kumarsumit68439-code.com/v1/messages",
   authType: "apikey",
   authHeader: "bearer",
   models: CHEAPERINFERENCE_MODELS,

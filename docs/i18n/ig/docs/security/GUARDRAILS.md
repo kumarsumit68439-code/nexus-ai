@@ -738,8 +738,8 @@ onwe ha. Ọ nwere ọwa ise, a na-agụ ha n’usoro a ma jikọta ha n’otu n
 A na-ejikọta ọwa ise niile, gụnyere header abụọ ahụ: izipu
 `x-nexusai-disabled-guardrails` na `x-disabled-guardrails` abụọ na-amapụ njikọ
 aha ndị dị na ha, ebe header ọgbara ọhụrụ efu anaghịzi ezobe nke ochie
-([#16412](https://github.com/cheaper-inference/NexusAI/issues/16412), e doziri ya na
-[#16805](https://github.com/cheaper-inference/NexusAI/pull/16805)).
+([#16412](https://github.com/kumarsumit68439-code/nexus-ai/issues/16412), e doziri ya na
+[#16805](https://github.com/kumarsumit68439-code/nexus-ai/pull/16805)).
 
 Ụkpụrụ nwere ike ịbụ arrays nke strings ma ọ bụ string kewara site na rikoma; a na-ewepụ oghere
 n’aha ma hazie ha ka ọ bụrụ lowercase kebab-case (`pii_masker` → `pii-masker`), a na-atụfukwa
@@ -753,16 +753,16 @@ oke nchekwa a na-apụghị ịgafe: middleware injection-guard
 (`src/middleware/promptInjectionGuard.ts`) na-akpọ `evaluatePromptInjection()`
 na-enweghị ndepụta nkwụsị nke onye na-akpọ na-achịkwa (a wepụrụ oku nwụrụ anwụ
 `resolveDisabledGuardrails({ body })` ọ na-emebu na
-[#16934](https://github.com/cheaper-inference/NexusAI/pull/16934)), yabụ arịrịọ
+[#16934](https://github.com/kumarsumit68439-code/nexus-ai/pull/16934)), yabụ arịrịọ
 na-ewepụ `prompt-injection` ka a ka na-ajụ ya n’ọnọdụ `block`. Nke a bụ atụmatụ e mere.
 Ọwa nkwụsị ndị a bụ nke onye na-akpọ na-achịkwa (ahụ arịrịọ,
 metadata, headers), onye na-akpọ arịrịọ ekwesịghị inwe ike ịgbanyụ njikwa nchekwa
 nke onye na-arụ ọrụ setịpụrụ
-([#16413](https://github.com/cheaper-inference/NexusAI/issues/16413)). Njikọ header
-sitere na [#16412](https://github.com/cheaper-inference/NexusAI/issues/16412)
+([#16413](https://github.com/kumarsumit68439-code/nexus-ai/issues/16413)). Njikọ header
+sitere na [#16412](https://github.com/kumarsumit68439-code/nexus-ai/issues/16412)
 na-agbanwe naanị guardrail registry ndị a na-amapụ; ọ naghị enye onye ahịa ohere
 ịgafe middleware. A na-edekọ iwu guardrail dị mkpa kwa-key na kwa-group na v4 RFC
-[#16417](https://github.com/cheaper-inference/NexusAI/issues/16417).
+[#16417](https://github.com/kumarsumit68439-code/nexus-ai/issues/16417).
 Lee [Mkpuchi na oke](#coverage-and-limits).
 
 ## Usoro Mmezu
@@ -808,7 +808,7 @@ Ejikọtala ndekọ guardrail naanị na chat pipeline. A na-edobe oke ndị a s
   nlele ha bụ middleware injection-guard ochie.
 - **Nzaghachi streaming** anaghị enweta guardrail post-call: enweghị `pii-masker` ma ọ bụ `credential-masker` post-call, yana enweghị nkwụsị post-call. Naanị streaming PII transform na-arụ ọrụ (mgbe `PII_RESPONSE_SANITIZATION` dị na). A naghị eme redaction credential e kwughachiri azụ na nzaghachi streaming.
 - **Ọwa nkwụsị megide middleware (site n’ichepụta):** middleware na-enyocha prompt injection site na oku nke ya na `evaluatePromptInjection()`, n’enweghị iziga ndepụta nkwụsị nke onye kpọrọ oku na-achịkwa. Ọnọdụ `block` bụ ókè dị mkpa nke nkwụsị onye kpọrọ oku na-achịkwa enweghị ike ịgafe, gụnyere na routes ezinụlọ chat
-  ([#16413](https://github.com/cheaper-inference/NexusAI/issues/16413)). Ịkwụsị
+  ([#16413](https://github.com/kumarsumit68439-code/nexus-ai/issues/16413)). Ịkwụsị
   `prompt-injection` na-amapụ naanị guardrail nke ndekọ ahụ.
 
 ### Ihe na-ahụ nzaghachi tupu post-call
@@ -816,7 +816,7 @@ Ejikọtala ndekọ guardrail naanị na chat pipeline. A na-edobe oke ndị a s
 N’ụzọ na-abụghị streaming, usoro ahụ bụ: iwepụta ebe nchekwa → mmezu built-in tool → guardrails post-call → ọpụpụ nkwụsị post-call → nchekwa semantic-cache.
 
 - **Iwepụta ebe nchekwa** na **mmezu tool** na-ahụ nzaghachi tupu guardrails post-call enwee ike ịgbanwe ma ọ bụ kwụsị ya. Kemgbe
-  [#16401](https://github.com/cheaper-inference/NexusAI/pull/16401), iwepụta ebe nchekwa
+  [#16401](https://github.com/kumarsumit68439-code/nexus-ai/pull/16401), iwepụta ebe nchekwa
   na-agafe ederede ewepụtara site na `sanitizePII` mgbe
   `PII_RESPONSE_SANITIZATION` dị na (ma streaming ma na-abụghị streaming), mana nzaghachi
   nke post-call mechara kwụsị ka enyelarị ebe nchekwa na tools ya.
@@ -931,7 +931,7 @@ Mwepụta ederede (`extractMessageContents`) na-ekpuchi `messages`/`input`/`prom
 OWASP-LLM corpus mgbe `INJECTION_GUARD_MODE=block`; garak na-eme probes (ọ na-amafe ma ọ bụrụ na enweghị secret).
 A gụnyere `moderations` maka ịdị n'otu. Ọnọdụ block bụ oke iwu nke a ghaghị ịgbaso: `evaluatePromptInjection()`
 na-eleghara ndepụta gbanyụọ kwa-arịrịọ nke middleware na-enye ya anya, ya mere
-`disabledGuardrails` **anaghị** ewepụ ụzọ site na ya ([#16413](https://github.com/cheaper-inference/NexusAI/issues/16413)).
+`disabledGuardrails` **anaghị** ewepụ ụzọ site na ya ([#16413](https://github.com/kumarsumit68439-code/nexus-ai/issues/16413)).
 
 Usoro nightly (`.github/workflows/nightly-llm-security.yml`, cron + manual
 dispatch) nwere ọrụ abụọ:

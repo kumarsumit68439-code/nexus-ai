@@ -1,7 +1,7 @@
 openapi: 3.1.0
 info:
   title: NexusAI API
-  version: 3.8.57
+  version: 1.0.0
   description: |
     NexusAI is a local-first AI API proxy router. It provides an OpenAI-compatible
     endpoint that routes requests to multiple AI providers with load balancing,
@@ -20370,12 +20370,12 @@ components:
           type: string
           format: uri
           description: GitHub raw URL of the SKILL.md file
-          example: "https://raw.githubusercontent.com/cheaper-inference/NexusAI/refs/heads/main/skills/omni-providers/SKILL.md"
+          example: "https://raw.githubusercontent.com/kumarsumit68439-code/nexus-ai/refs/heads/main/skills/omni-providers/SKILL.md"
         githubUrl:
           type: string
           format: uri
           description: GitHub blob URL for viewing the SKILL.md in the browser
-          example: "https://github.com/cheaper-inference/NexusAI/blob/main/skills/omni-providers/SKILL.md"
+          example: "https://github.com/kumarsumit68439-code/nexus-ai/blob/main/skills/omni-providers/SKILL.md"
 
     SkillCoverage:
       type: object

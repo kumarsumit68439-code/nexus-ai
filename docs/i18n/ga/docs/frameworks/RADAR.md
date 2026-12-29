@@ -317,7 +317,7 @@ Maidir leis an gcatalóg agus na tarchuir, glacann `parseServedTierHeader()` `co
 
 Tuairiscíonn `GET /health` an fhotha `starGate` le `mode` (`off` nó `enforce`) agus `enforceAfter` (stampa ama nó `null`). Ní athraíonn rochtain ach amháin nuair a shocraíonn an freastalaí beatha `mode` go `enforce` agus nuair a shroichtear stampa ama ar bith `enforceAfter`. Agus `enforceAfter` socraithe go `null`, tosaítear ar an bhforfheidhmiú láithreach.
 
-Nuair a thosaíonn an forfheidhmiú, teastaíonn réalta ar [stór GitHub NexusAI](https://github.com/cheaper-inference/NexusAI)
+Nuair a thosaíonn an forfheidhmiú, teastaíonn réalta ar [stór GitHub NexusAI](https://github.com/kumarsumit68439-code/nexus-ai)
 le haghaidh nuashonruithe beo na catalóige, promóisin, tairiscintí agus Intel.
 Tá na leathanaigh phoiblí, iomláin agus modheolaíocht na catalóige, atreoruithe
 agus sláinte an fhotha oscailte gan réalta. Fanann catalóg na heisiúna ar fáil
@@ -504,7 +504,7 @@ Cloíonn na hiomláin atá ann cheana agus `perModel` le `?excludeTosAvoid=1`. N
 
 ### Conas leid chur chun cinn a sheoladh
 
-Úsáid [foirm leid cur chun cinn Radar ar GitHub](https://github.com/cheaper-inference/NexusAI/issues/new?template=promotion_lead.yml)
+Úsáid [foirm leid cur chun cinn Radar ar GitHub](https://github.com/kumarsumit68439-code/nexus-ai/issues/new?template=promotion_lead.yml)
 chun insint dúinn faoi thairiscint soláthraí. Cuir isteach ainm an tsoláthraí,
 an nasc chuig an tairiscint ar a shuíomh féin, agus an méid atá sa tairiscint.
 Mura bhfuil leathanach tairisceana ag an soláthraí, nasc chuig a leathanach baile

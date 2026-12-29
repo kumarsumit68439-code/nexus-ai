@@ -970,7 +970,7 @@
       "notRequired": "રડારને હાલમાં GitHub સ્ટારની જરૂર નથી.",
       "forgotten": "રડાર સ્ટાર અધિકૃતતા સાફ.",
       "not_starred": "અમે હજી તમારો સ્ટાર શોધી શક્યા નથી. રીપોઝીટરીને સ્ટાર કરો, પછી ફરી તપાસો.",
-      "recheckHint": "https://github.com/cheaper-inference/NexusAI, ની મુલાકાત લો પછી nexusai રડાર સ્ટાર --recheck ચલાવો.",
+      "recheckHint": "https://github.com/kumarsumit68439-code/nexus-ai, ની મુલાકાત લો પછી nexusai રડાર સ્ટાર --recheck ચલાવો.",
       "expired": "GitHub અધિકૃતતા સમાપ્ત. આદેશ ફરીથી ચલાવો.",
       "denied": "GitHub અધિકૃતતા નકારી હતી.",
       "tryLater": "રડાર સ્ટાર ચકાસણી અસ્થાયી રૂપે અનુપલબ્ધ છે. પછીથી ફરી પ્રયાસ કરો.",

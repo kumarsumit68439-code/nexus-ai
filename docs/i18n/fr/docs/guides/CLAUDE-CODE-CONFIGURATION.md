@@ -71,7 +71,7 @@ Le répertoire de travail diffère selon les machines, de sorte que le même ré
 | En-tête                    | Valeur                                                                        |
 | -------------------------- | ----------------------------------------------------------------------------- |
 | `x-nexusai-project`      | Nom du projet, par exemple `nexusai`                                        |
-| `x-nexusai-project-repo` | Télécommande normalisée, par exemple `github.com/cheaper-inference/NexusAI` |
+| `x-nexusai-project-repo` | Télécommande normalisée, par exemple `github.com/kumarsumit68439-code/nexus-ai` |
 
 Les deux ne sont lus que pour attribution ; ils ne sont jamais transmis au fournisseur en amont.
 

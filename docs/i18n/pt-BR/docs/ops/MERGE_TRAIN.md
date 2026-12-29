@@ -22,7 +22,7 @@ O conjunto de regras "Exigir portões verdes na liberação ativa" exige `Gate /
 2. Abra uma solicitação pull para o ramal do trem. Valide esse PR com seu próprio CI completo na ponta base atual. Verifique novamente a ponta da base e as cabeças dos membros aprovadas antes de pousar. Atualize o trem e seu CI quando o candidato validado mudar.
 3. Aterre o trem PR com um commit de mesclagem no modo de fila aplicável. No modo ao vivo, o método de destino `merge-ff` da fila preserva os commits de mesclagem. Os chefes dos membros originais tornam-se acessíveis a partir do branch de lançamento. GitHub marca o membro PRs como mesclado e os commits mantêm seus autores.
 
-Um exemplo público é [PR #21071](https://github.com/cheaper-inference/NexusAI/pull/21071). Ele combinou 18 membros PRs e chegou com um commit de mesclagem em 24/11/2026.
+Um exemplo público é [PR #21071](https://github.com/kumarsumit68439-code/nexus-ai/pull/21071). Ele combinou 18 membros PRs e chegou com um commit de mesclagem em 24/11/2026.
 
 Uma sincronização de `main` para o próximo branch de lançamento também chega por meio de um commit de mesclagem. Preservar a ancestralidade `main` é necessário para sincronizações posteriores. Consulte [Isolamento da árvore de trabalho](WORKTREE_ISOLATION.md#sync-back-landings-are-merge-commits-never-squash).
 

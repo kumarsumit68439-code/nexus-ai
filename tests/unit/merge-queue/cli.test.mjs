@@ -300,7 +300,7 @@ test("status --base on a base without state, and with nothing labeled", async (t
   assert.equal(await run(["status"]), 0);
   assert.match(lines.out.join("\n"), /no managed base has queue state or PRs with the queue label/);
   lines.out.length = 0;
-  assert.equal(await run(["status", "--base", "release/v3.8.55"]), 0);
+  assert.equal(await run(["status", "--base", "release/v1.0.0"]), 0);
   assert.match(lines.out.join("\n"), /state: none yet/);
   assert.match(lines.out.join("\n"), /labeled PRs \(0\):/);
 });
@@ -308,7 +308,7 @@ test("status --base on a base without state, and with nothing labeled", async (t
 test("without --base, a paused base with no labeled PR still shows in status and history", async (t) => {
   const { run, lines, fake } = await setup(t);
   const paused = {
-    ...initialState("release/v3.8.55", "2026-11-13T09:00:00Z"),
+    ...initialState("release/v1.0.0", "2026-11-13T09:00:00Z"),
     paused: {
       reason: "base-red",
       since: "2026-11-13T09:30:00Z",
@@ -334,7 +334,7 @@ test("without --base, a paused base with no labeled PR still shows in status and
   const text = lines.out.join("\n");
   assert.match(text, /== release\/v3\.8\.54/);
   assert.match(text, /== release\/v3\.8\.55\npaused: base-red since 2026-11-13 09:30Z/);
-  assert.ok(text.indexOf("== release/v3.8.54") < text.indexOf("== release/v3.8.55"), "sorted");
+  assert.ok(text.indexOf("== release/v3.8.54") < text.indexOf("== release/v1.0.0"), "sorted");
   assert.ok(!/== (main|release\/v3\.8\.99|release\/v3\.8\.1)\b/.test(text), text);
   assert.ok(!text.includes("no managed base"));
   assert.deepEqual(lines.err, [
@@ -344,7 +344,7 @@ test("without --base, a paused base with no labeled PR still shows in status and
   lines.out.length = 0;
   lines.err.length = 0;
   assert.equal(await run(["history"]), 0);
-  assert.ok(lines.out.includes("== release/v3.8.55"));
+  assert.ok(lines.out.includes("== release/v1.0.0"));
   assert.ok(lines.out.includes("2026-11-13 09:30Z  base-red-paused  red"));
   assert.ok(lines.out.includes("== release/v3.8.54"));
 });
@@ -354,14 +354,14 @@ test("status prints the heartbeat age and STALE", async (t) => {
   // NOW is 12:00. In flight, saved at 10:00: work, 2 h old → STALE.
   writeState(fake, sampleState());
   // Saved 6 h ago, nothing in flight, no pause, nothing labeled: idle, so only the age.
-  writeState(fake, initialState("release/v3.8.55", "2026-11-13T06:00:00Z"));
+  writeState(fake, initialState("release/v1.0.0", "2026-11-13T06:00:00Z"));
   // Labeled PRs, saved 90 min ago: not STALE yet (the limit is exclusive; an idle healthy base
   // saves every 60 to 65 minutes and scheduled runs are often late).
-  writeState(fake, initialState("release/v3.8.56", "2026-11-13T10:30:00Z"));
-  fake.addPull({ number: 21, labels: ["omni-queue"], base: { ref: "release/v3.8.56" } });
+  writeState(fake, initialState("release/v1.0.0", "2026-11-13T10:30:00Z"));
+  fake.addPull({ number: 21, labels: ["omni-queue"], base: { ref: "release/v1.0.0" } });
   // Labeled PRs, saved 91 min ago → STALE.
-  writeState(fake, initialState("release/v3.8.57", "2026-11-13T10:29:00Z"));
-  fake.addPull({ number: 22, labels: ["omni-queue"], base: { ref: "release/v3.8.57" } });
+  writeState(fake, initialState("release/v1.0.0", "2026-11-13T10:29:00Z"));
+  fake.addPull({ number: 22, labels: ["omni-queue"], base: { ref: "release/v1.0.0" } });
   // Paused, nothing labeled, saved 3 h ago: a pause is work → STALE.
   writeState(fake, {
     ...initialState("release/v3.8.58", "2026-11-13T09:00:00Z"),
@@ -387,9 +387,9 @@ test("status prints the heartbeat age and STALE", async (t) => {
   const section = (base) => text.split(`== ${base}\n`)[1].split("\n== ")[0];
   const stale = " · STALE: no tick has saved it for more than 90 min while the base has work";
   assert.ok(section("release/v3.8.54").includes(`state saved 2 h ago${stale}`), text);
-  assert.ok(section("release/v3.8.55").includes("state saved 6 h ago\n"), text);
-  assert.ok(section("release/v3.8.56").includes("state saved 1 h 30 min ago\n"), text);
-  assert.ok(section("release/v3.8.57").includes(`state saved 1 h 31 min ago${stale}`), text);
+  assert.ok(section("release/v1.0.0").includes("state saved 6 h ago\n"), text);
+  assert.ok(section("release/v1.0.0").includes("state saved 1 h 30 min ago\n"), text);
+  assert.ok(section("release/v1.0.0").includes(`state saved 1 h 31 min ago${stale}`), text);
   assert.ok(section("release/v3.8.58").includes(`state saved 3 h ago${stale}`), text);
   assert.ok(section("release/v3.8.59").includes(`state saved 2 h ago${stale}`), text);
   assert.equal(text.match(/STALE/g).length, 4);
@@ -787,7 +787,7 @@ test("why assembles the PR snapshot and prints the eligibility verdict", async (
   fake.timeline.set(50, [
     {
       event: "labeled",
-      actor: { login: "diegosouzapw" },
+      actor: { login: "kumarsumit68439-code" },
       created_at: "2026-11-13T11:00:00Z",
       label: { name: "omni-queue" },
     },
@@ -813,7 +813,7 @@ test("why assembles the PR snapshot and prints the eligibility verdict", async (
         actions: [{ type: "comment", pr: 50, key: "approval-missing-abc", body: "x" }],
         approval: {
           valid: true,
-          actor: "diegosouzapw",
+          actor: "kumarsumit68439-code",
           labeledAt: "2026-11-13T11:00:00Z",
           reason: null,
         },
@@ -826,7 +826,7 @@ test("why assembles the PR snapshot and prints the eligibility verdict", async (
   assert.equal(seen.pr.headSha, pull.head.sha);
   assert.deepEqual(seen.pr.labels, ["omni-queue", "hold"]);
   assert.deepEqual(seen.pr.files, ["AGENTS.md"]);
-  assert.equal(seen.pr.timeline[0].actor, "diegosouzapw");
+  assert.equal(seen.pr.timeline[0].actor, "kumarsumit68439-code");
   assert.equal(seen.pr.prGreenCheck, "success", "latest run per name wins");
   assert.equal(seen.pr.mergeable, true);
   assert.deepEqual(seen.ctx.freezeIssues, [
@@ -838,7 +838,7 @@ test("why assembles the PR snapshot and prints the eligibility verdict", async (
   const text = lines.out.join("\n");
   assert.match(text, /verdict: NOT eligible/);
   assert.match(text, /- blocked-label: hold/);
-  assert.match(text, /approval: valid by diegosouzapw at 2026-11-13 11:00Z/);
+  assert.match(text, /approval: valid by kumarsumit68439-code at 2026-11-13 11:00Z/);
   assert.match(text, /protected surface: yes/);
   assert.match(text, /next tick would comment \(approval-missing-abc\)/);
 });
@@ -854,7 +854,7 @@ test("why on an unmanaged base skips the state and reports eligibility", async (
         eligible: true,
         reasons: [],
         actions: [],
-        approval: { valid: true, actor: "diegosouzapw", labeledAt: NOW, reason: null },
+        approval: { valid: true, actor: "kumarsumit68439-code", labeledAt: NOW, reason: null },
         protectedSurface: false,
       };
     },
@@ -872,7 +872,7 @@ test("why shows quarantine until the base moves, then holds a retried head", asy
   fake.timeline.set(53, [
     {
       event: "labeled",
-      actor: { login: "diegosouzapw" },
+      actor: { login: "kumarsumit68439-code" },
       created_at: "2026-11-13T11:00:00Z",
       label: { name: config.label },
     },
@@ -883,7 +883,7 @@ test("why shows quarantine until the base moves, then holds a retried head", asy
       state: "success",
       creator: { login: "omni-queue[bot]" },
       created_at: "2026-11-13T11:00:05Z",
-      description: "approved by diegosouzapw",
+      description: "approved by kumarsumit68439-code",
     },
   ]);
   const state = initialState(BASE, NOW);
@@ -911,7 +911,7 @@ test("G6 (T14-a): why judges the PR gates and the lane as the tick does (real el
   const { run, lines, fake } = await setup(t);
   const labeled = (label, created_at = "2026-11-13T11:00:00Z") => ({
     event: "labeled",
-    actor: { login: "diegosouzapw" },
+    actor: { login: "kumarsumit68439-code" },
     created_at,
     label: { name: label },
   });
@@ -1139,7 +1139,7 @@ test("why prints the preflight line after the lane: off, no entry, and every sta
       eligible: true,
       reasons: [],
       actions: [],
-      approval: { valid: true, actor: "diegosouzapw", labeledAt, reason: null },
+      approval: { valid: true, actor: "kumarsumit68439-code", labeledAt, reason: null },
       protectedSurface: false,
     }),
   };

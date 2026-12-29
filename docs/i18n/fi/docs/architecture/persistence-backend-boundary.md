@@ -5,7 +5,7 @@
 ---
 
 - **Status:** Ehdotettu — vaatii ylläpitäjän hyväksynnän ennen ajonaikaisen työn alkamista
-- **Seurantaongelma:** [#8075](https://github.com/cheaper-inference/NexusAI/issues/8075)
+- **Seurantaongelma:** [#8075](https://github.com/kumarsumit68439-code/nexus-ai/issues/8075)
 - **Laajuus:** Vain pysyvyysarkkitehtuuri; tämä päätös ei lisää tai valitse ulkoista tietokantaa
 
 ## Konteksti

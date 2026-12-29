@@ -39,7 +39,7 @@ docker run -d \
   --stop-timeout 40 \
   -p 20128:20128 \
   -v nexusai-data:/app/data \
-  cheaperinference/nexusai:latest
+  kumarsumit68439-code/nexusai:latest
 ```
 
 ## 附環境文件
@@ -55,7 +55,7 @@ docker run -d \
   --env-file .env \
   -p 20128:20128 \
   -v nexusai-data:/app/data \
-  cheaperinference/nexusai:latest
+  kumarsumit68439-code/nexusai:latest
 ```
 
 ## Docker Compose
@@ -330,7 +330,7 @@ Docker 中的記憶體行為：
 
 ### Coding agent 的執行階段 RAM
 
-1 GiB 的 Docker 預設值是儀表板／輕量聊天的最低配置，不是正式環境的大小。較長的 `POST /v1/responses` 本文（數百則訊息、數十個工具）會在壓縮期間保留多個記憶體內圖形。兩個重疊的約 3 MiB／約 750k token 請求，曾在 **12 GiB** old-space 下中止 V8（`FATAL ERROR: Reached heap limit`），也曾觸發 16 GiB cgroup OOM。請參閱 [#7849](https://github.com/cheaper-inference/NexusAI/issues/7849)。
+1 GiB 的 Docker 預設值是儀表板／輕量聊天的最低配置，不是正式環境的大小。較長的 `POST /v1/responses` 本文（數百則訊息、數十個工具）會在壓縮期間保留多個記憶體內圖形。兩個重疊的約 3 MiB／約 750k token 請求，曾在 **12 GiB** old-space 下中止 V8（`FATAL ERROR: Reached heap limit`），也曾觸發 16 GiB cgroup OOM。請參閱 [#7849](https://github.com/kumarsumit68439-code/nexus-ai/issues/7849)。
 
 將 cgroup `--memory` 設定為高於堆積的大小——原生緩衝區、SQLite 及壓縮中間資料都位於 V8 之外。
 
@@ -346,7 +346,7 @@ Docker 中的記憶體行為：
 ```bash
 docker run -d --name nexusai --restart unless-stopped --stop-timeout 40 \
   -e NEXUSAI_MEMORY_MB=8192 --memory=10g \
-  -p 127.0.0.1:20128:20128 -v nexusai-data:/app/data cheaperinference/nexusai:latest
+  -p 127.0.0.1:20128:20128 -v nexusai-data:/app/data kumarsumit68439-code/nexusai:latest
 ```
 
 ## 關鍵環境變數
@@ -392,12 +392,12 @@ docker compose --profile base up -d --build
 
 ### 預先建置根鏡像+運行時子路徑
 
-已發布的`cheaperinference/nexusai:*`映像是為域根而建置的。您仍然可以在運行時設定`NEXUSAI_BASE_PATH` ；容器在啟動時修補一次包。將其與匹配的公共來源配對：
+已發布的`kumarsumit68439-code/nexusai:*`映像是為域根而建置的。您仍然可以在運行時設定`NEXUSAI_BASE_PATH` ；容器在啟動時修補一次包。將其與匹配的公共來源配對：
 
 ```yaml
 services:
   nexusai:
-    image: cheaperinference/nexusai:latest
+    image: kumarsumit68439-code/nexusai:latest
     environment:
       NEXUSAI_BASE_PATH: /nexusai
       NEXT_PUBLIC_BASE_URL: https://myhostname.example.com/nexusai
@@ -424,7 +424,7 @@ NexusAI 可使用 Caddy 的自動 SSL 設定來安全地公開服務。請確保
 ```yaml
 services:
   nexusai:
-    image: cheaperinference/nexusai:latest
+    image: kumarsumit68439-code/nexusai:latest
     container_name: nexusai
     restart: unless-stopped
     volumes:
@@ -475,10 +475,10 @@ Docker 部署的儀表板支援在 `Dashboard → Endpoints` 上一鍵啟用 **C
 
 | 影像                         | 標籤     | 尺寸         | 描述                                         |
 | ---------------------------- | -------- | ------------ | -------------------------------------------- |
-| `cheaperinference/nexusai` | `latest` | ~ 530 MB壓縮 | 最高**發表**穩定的SemVer （不是 git `main`） |
-| `cheaperinference/nexusai` | `3.8.54` | ~ 530 MB壓縮 | 為GitOps固定此類標籤                         |
+| `kumarsumit68439-code/nexusai` | `latest` | ~ 530 MB壓縮 | 最高**發表**穩定的SemVer （不是 git `main`） |
+| `kumarsumit68439-code/nexusai` | `3.8.54` | ~ 530 MB壓縮 | 為GitOps固定此類標籤                         |
 
-相同的影像發佈到三個儲存庫，具有相同的每個架構摘要： `cheaperinference/nexusai` （Docker Hub，廉價推理組織，從 3.8.53 開始）、 `ghcr.io/cheaper-inference/nexusai`和舊版`diegosouzapw/nexusai`，它保留其拉取歷史記錄並仍然接收每個版本。現有的`diegosouzapw/nexusai`部署不斷更新；切換映像名稱是可選的。下面的`:next` / `:next-web`預發布頻道僅發佈到`diegosouzapw/nexusai`和GHCR 。
+相同的影像發佈到三個儲存庫，具有相同的每個架構摘要： `kumarsumit68439-code/nexusai` （Docker Hub，廉價推理組織，從 3.8.53 開始）、 `ghcr.io/cheaper-inference/nexusai`和舊版`kumarsumit68439-code/nexusai`，它保留其拉取歷史記錄並仍然接收每個版本。現有的`kumarsumit68439-code/nexusai`部署不斷更新；切換映像名稱是可選的。下面的`:next` / `:next-web`預發布頻道僅發佈到`kumarsumit68439-code/nexusai`和GHCR 。
 
 多平台清單： `linux/amd64` + `linux/arm64`本機（Apple Silicon、 AWS Graviton、Raspberry Pi）。 Docker自動選擇符合的架構；如果需要在ARM主機上強制進行AMD64模擬，請傳遞`--platform linux/amd64` 。
 
@@ -513,8 +513,8 @@ NexusAI為穩定版本、主動版本分支測試和開發建置發佈單獨的D
 `next`通道會在每次推送到目前預設`release/v*`分支時重建，並針對AMD64和ARM64發布。較舊的維護分支無法覆蓋它。該通道為在下一個穩定標籤被刪除之前已合併到活動發布分支中的修復程序提供了可拉取的圖像。
 
 ```bash
-docker pull diegosouzapw/nexusai:next
-docker pull diegosouzapw/nexusai:next-web
+docker pull kumarsumit68439-code/nexusai:next
+docker pull kumarsumit68439-code/nexusai:next-web
 ```
 
 對於Docker Compose，覆蓋所選設定檔使用的鏡像標籤，然後拉取並重新建立服務：
@@ -522,7 +522,7 @@ docker pull diegosouzapw/nexusai:next-web
 ```yaml
 services:
   nexusai:
-    image: diegosouzapw/nexusai:next
+    image: kumarsumit68439-code/nexusai:next
 ```
 
 ```bash
@@ -535,14 +535,14 @@ docker compose up -d
 `next`是一個浮動預發布頻道。它可能會在任何推送到活動發布分支時發生變化，並且是**不支援生產用途**。在評估特定建置時固定影像摘要：
 
 ```bash
-docker pull diegosouzapw/nexusai:next
-docker image inspect diegosouzapw/nexusai:next --format '{{index .RepoDigests 0}}'
+docker pull kumarsumit68439-code/nexusai:next
+docker image inspect kumarsumit68439-code/nexusai:next --format '{{index .RepoDigests 0}}'
 ```
 
 測試前，請備份NexusAI資料卷或綁定掛載的資料目錄。若要回滾，請還原先前使用的穩定版本或摘要並重新建立容器：
 
 ```bash
-docker pull cheaperinference/nexusai:<stable-version>
+docker pull kumarsumit68439-code/nexusai:<stable-version>
 docker compose up -d
 ```
 
@@ -672,7 +672,7 @@ spec:
 
 `preStop` 睡眠會讓 kube 在 SIGTERM 前移除 Service 端點，因此**新的**流量不會再送至即將終止的程序。進行中的 `/v1/responses` SSE 會透過重量級准入租約 (#11015) 排空，最長可達 `SHUTDOWN_TIMEOUT_MS`（預設 30 秒）。仍抵達該程序的新請求會取得 `503` + `Retry-After: 5`。在替代程序 Ready 前的 Recreate 空端點間隔仍是完全中斷 — 這是 SQLite 拓撲的特性，而不是探查設定錯誤。
 
-外部 Postgres / 多寫入器 HA **不是**有文件記載的標準路徑。如果需要 HA，請維持單一複本，或執行專案已另行測試並記載的拓撲。Postgres/MySQL 的工作進度位於 [#8075](https://github.com/cheaper-inference/NexusAI/issues/8075)。在該功能推出前，唯一支援增加**大型** `/v1/responses` 容量的方法，是使用 N 個彼此獨立的程序（下一節），而不是在單一磁碟區上設定 `replicas > 1`。
+外部 Postgres / 多寫入器 HA **不是**有文件記載的標準路徑。如果需要 HA，請維持單一複本，或執行專案已另行測試並記載的拓撲。Postgres/MySQL 的工作進度位於 [#8075](https://github.com/kumarsumit68439-code/nexus-ai/issues/8075)。在該功能推出前，唯一支援增加**大型** `/v1/responses` 容量的方法，是使用 N 個彼此獨立的程序（下一節），而不是在單一磁碟區上設定 `replicas > 1`。
 
 ## 擴展：N 個獨立程序
 
@@ -683,11 +683,11 @@ spec:
 
 被動執行個體會在需要重新整理時重新讀取連線，且只會採用不同且尚未過期的存取權杖。否則會停用重新整理，但不會使連線過期或停用連線，也不會計入重新整理斷路器失敗。實際的上游驗證失敗仍會使用正常的失敗計算、指數冷卻時間和正常的用戶端錯誤；帳戶停用仍是永久性的。請在存取權杖過期前同步擁有者輪替後的權杖（預設的主動重新整理提前時間為五分鐘），或重新匯入 Codex 認證檔案。被動匯入會儲存所提供的權杖，而不會在權杖端點驗證這些權杖。手動儀表板/API 重新整理會傳回 `409 refresh_disabled`；新的 OAuth 登入不受影響。請參閱[環境參考](../reference/ENVIRONMENT.md#passive-codex-token-refresh)。
 
-一個 Node 程序就是**一個 V8 堆積**。兩個重疊的約 3 MiB / 約 750k 權杖編碼代理程式 `POST /v1/responses`（RTK + Caveman）會在約 12 Gi 時中止該堆積（`FATAL ERROR: Reached heap limit`），並可能使 16 Gi 的 cgroup 發生 OOM。請參閱 [#7849](https://github.com/cheaper-inference/NexusAI/issues/7849)。這項測量是**記憶體預算**警告，而不是產品對兩個並行的長時間 `/v1/responses` 所設的硬性上限。重量級聊天請求的准入會由自動推導的輸入位元組預算（`NEXUSAI_CHAT_MAX_INFLIGHT_BYTES`、`src/shared/middleware/admissionBudget.ts`）控管，其大小根據相同的 V8/cgroup 上限決定——在已完成大小設定的程序上將其向上覆寫（或設定舊版的 `NEXUSAI_CHAT_MAX_HEAVY_IN_FLIGHT` 請求數上限）會重新引發中止。小型聊天、`/healthz`、`/v1/models` 和 MCP **不**受此上限限制。
+一個 Node 程序就是**一個 V8 堆積**。兩個重疊的約 3 MiB / 約 750k 權杖編碼代理程式 `POST /v1/responses`（RTK + Caveman）會在約 12 Gi 時中止該堆積（`FATAL ERROR: Reached heap limit`），並可能使 16 Gi 的 cgroup 發生 OOM。請參閱 [#7849](https://github.com/kumarsumit68439-code/nexus-ai/issues/7849)。這項測量是**記憶體預算**警告，而不是產品對兩個並行的長時間 `/v1/responses` 所設的硬性上限。重量級聊天請求的准入會由自動推導的輸入位元組預算（`NEXUSAI_CHAT_MAX_INFLIGHT_BYTES`、`src/shared/middleware/admissionBudget.ts`）控管，其大小根據相同的 V8/cgroup 上限決定——在已完成大小設定的程序上將其向上覆寫（或設定舊版的 `NEXUSAI_CHAT_MAX_HEAVY_IN_FLIGHT` 請求數上限）會重新引發中止。小型聊天、`/healthz`、`/v1/models` 和 MCP **不**受此上限限制。
 
 ### 單一程序：超過兩個長時間 `/v1/responses`
 
-當程序健康時（堆積低於 `NEXUSAI_CHAT_ADMISSION_HEAP_SHED_RATIO`，預設值為 `0.75`），如果程序範圍內的進行中位元組預算（`NEXUSAI_CHAT_MAX_INFLIGHT_BYTES` / #10110）仍有餘裕，則**可以**執行超過兩個並行的長時間 `POST /v1/responses`。大小達到或超過 `NEXUSAI_CHAT_LARGE_BODY_BYTES`（預設為 256 KiB）的主體，會取得與結構重量級請求相同的重量級租約，並使用相同的 [#10437](https://github.com/cheaper-inference/NexusAI/pull/10437) `tryAcquireHealthyHeadroom` 例外路徑（`NEXUSAI_CHAT_ADMISSION_HEALTHY_HEADROOM`）。數十個並行的長時間 SSE 用戶端（操作人員通常需要 40–50 個）是**記憶體預算**問題——需要調整堆積大小 + 主要/額外空間插槽 + `NEXUSAI_CHAT_MAX_INFLIGHT_BYTES`——而不是產品硬性「最多 2 個」的限制。受壓的堆積仍會以可重試的 `503` 捨棄請求，因此 #7849 不會再次發生。
+當程序健康時（堆積低於 `NEXUSAI_CHAT_ADMISSION_HEAP_SHED_RATIO`，預設值為 `0.75`），如果程序範圍內的進行中位元組預算（`NEXUSAI_CHAT_MAX_INFLIGHT_BYTES` / #10110）仍有餘裕，則**可以**執行超過兩個並行的長時間 `POST /v1/responses`。大小達到或超過 `NEXUSAI_CHAT_LARGE_BODY_BYTES`（預設為 256 KiB）的主體，會取得與結構重量級請求相同的重量級租約，並使用相同的 [#10437](https://github.com/kumarsumit68439-code/nexus-ai/pull/10437) `tryAcquireHealthyHeadroom` 例外路徑（`NEXUSAI_CHAT_ADMISSION_HEALTHY_HEADROOM`）。數十個並行的長時間 SSE 用戶端（操作人員通常需要 40–50 個）是**記憶體預算**問題——需要調整堆積大小 + 主要/額外空間插槽 + `NEXUSAI_CHAT_MAX_INFLIGHT_BYTES`——而不是產品硬性「最多 2 個」的限制。受壓的堆積仍會以可重試的 `503` 捨棄請求，因此 #7849 不會再次發生。
 
 若要在**今天**增加堆積數量（獨立的 V8 old-space）：
 
@@ -721,7 +721,7 @@ Compose 範例（兩個 heap、兩個磁碟區——不是 `deploy.replicas: 2`�
 ```yaml
 services:
   nexusai-a:
-    image: diegosouzapw/nexusai:3.8.49
+    image: kumarsumit68439-code/nexusai:3.8.49
     environment:
       DATA_DIR: /app/data
       NEXUSAI_MEMORY_MB: "12288"
@@ -730,7 +730,7 @@ services:
     volumes: [nexusai-a-data:/app/data]
     ports: ["20128:20128"]
   nexusai-b:
-    image: diegosouzapw/nexusai:3.8.49
+    image: kumarsumit68439-code/nexusai:3.8.49
     environment:
       DATA_DIR: /app/data
       NEXUSAI_MEMORY_MB: "12288"
@@ -743,7 +743,7 @@ volumes:
   nexusai-b-data:
 ```
 
-程序內密度（壓縮功能從 HTTP isolate 移出）請參閱 [#11023](https://github.com/cheaper-inference/NexusAI/issues/11023)。共用持久狀態上的單一邏輯叢集請參閱 [#8075](https://github.com/cheaper-inference/NexusAI/issues/8075)。
+程序內密度（壓縮功能從 HTTP isolate 移出）請參閱 [#11023](https://github.com/kumarsumit68439-code/nexus-ai/issues/11023)。共用持久狀態上的單一邏輯叢集請參閱 [#8075](https://github.com/kumarsumit68439-code/nexus-ai/issues/8075)。
 
 ## Docker 內的 Gemini 區域錯誤
 
@@ -775,7 +775,7 @@ docker compose exec nexusai node -e 'require("node:dns").lookup("generativelangu
 
 ### 主機層級替代方案：可運作的 IPv6 與解析器原則
 
-[#12762](https://github.com/cheaper-inference/NexusAI/issues/12762) 的回報者在其環境中啟用容器 IPv6 並變更 glibc 位址選取後恢復了存取權。請將此視為環境特定的替代方案。在調整解析器偏好設定前，先確認主機 IPv6、容器對外連線／路由和防火牆規則均可正常運作。單獨存在的私人 ULA 位址並不能證明具備公開 IPv6 連線能力。
+[#12762](https://github.com/kumarsumit68439-code/nexus-ai/issues/12762) 的回報者在其環境中啟用容器 IPv6 並變更 glibc 位址選取後恢復了存取權。請將此視為環境特定的替代方案。在調整解析器偏好設定前，先確認主機 IPv6、容器對外連線／路由和防火牆規則均可正常運作。單獨存在的私人 ULA 位址並不能證明具備公開 IPv6 連線能力。
 
 對於已連接至 Compose 預設網路的服務，以下片段會在該網路上啟用 IPv6；請保留服務、連接埠、磁碟區和設定的其餘部分：
 

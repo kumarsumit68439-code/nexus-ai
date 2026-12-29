@@ -63,7 +63,7 @@ worker-ът отчита задачата като отменена, а listener
 Стойността по подразбиране `KillMode=process` на runner-а оставя `Runner.Worker → npm → next-build`
 да работят, когато даден unit бъде спрян или рестартиран — осиротял build продължава да използва RAM и
 CPU без прикачена задача. Всеки unit на NexusAI съдържа drop-in файл
-(`/etc/systemd/system/actions.runner.diegosouzapw-NexusAI.<name>.service.d/10-killmode.conf`)
+(`/etc/systemd/system/actions.runner.kumarsumit68439-code-NexusAI.<name>.service.d/10-killmode.conf`)
 с `KillMode=mixed`: първо SIGTERM към listener-а, след това SIGKILL към цялата cgroup при
 `TimeoutStop`. Настройката влиза в сила при следващото рестартиране на unit-а — рестартирайте **по един runner
 наведнъж и само когато не е активен**, като проверката за неактивност и рестартирането са в една и съща команда.

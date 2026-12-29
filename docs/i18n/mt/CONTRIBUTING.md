@@ -27,7 +27,7 @@ u mal-passi ta' rikonċiljazzjoni.
 ### Klonu & Installa
 
 ```bash
-git clone https://github.com/cheaper-inference/NexusAI.git
+git clone https://github.com/kumarsumit68439-code/nexus-ai.git
 cd NexusAI
 npm ci --ignore-scripts
 npm run setup:dev
@@ -421,7 +421,7 @@ Ikteb testijiet unitarji f'`tests/unit/` li jkopru mill-inqas:
 
 6. Iftaħ il-PR u żid `Closes #<issue>` mad-deskrizzjoni tiegħu.
 
-[Irrapporta bidla għal pjan b'xejn](https://github.com/cheaper-inference/NexusAI/issues/new?template=free_tier_change.yml).
+[Irrapporta bidla għal pjan b'xejn](https://github.com/kumarsumit68439-code/nexus-ai/issues/new?template=free_tier_change.yml).
 Meta l-kitba tal-issues tkun attivata, id-detector ta' kuljum jiftaħ issues `catalog-drift` li kulħadd jista' jieħu f'idejh.
 
 ---
@@ -459,4 +459,4 @@ Għad-displokki VPS, uża `npm run build:release` (mhux `npm run build`) — dan
 - **Referenza tal-API**: Ara [`docs/reference/API_REFERENCE.md`](docs/reference/API_REFERENCE.md)
 - **Dokumentazzjoni tas-sigurtà**: [`docs/security/CLI_TOKEN.md`](docs/security/CLI_TOKEN.md), [`docs/security/ROUTE_GUARD_TIERS.md`](docs/security/ROUTE_GUARD_TIERS.md), [`docs/security/ERROR_SANITIZATION.md`](docs/security/ERROR_SANITIZATION.md), [`docs/security/PUBLIC_CREDS.md`](docs/security/PUBLIC_CREDS.md)
 - **Dokumentazzjoni tal-operazzjonijiet**: [`docs/ops/SQLITE_RUNTIME.md`](docs/ops/SQLITE_RUNTIME.md)
-- **Kwistjonijiet**: [github.com/cheaper-inference/NexusAI/issues](https://github.com/cheaper-inference/NexusAI/issues)
+- **Kwistjonijiet**: [github.com/kumarsumit68439-code/nexus-ai/issues](https://github.com/kumarsumit68439-code/nexus-ai/issues)

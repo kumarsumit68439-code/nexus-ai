@@ -22,7 +22,7 @@ Thank you for your interest in contributing! This guide covers everything you ne
 ### کلون اور انسٹال کریں۔
 
 ```bash
-git clone https://github.com/cheaper-inference/NexusAI.git
+git clone https://github.com/kumarsumit68439-code/nexus-ai.git
 cd NexusAI
 npm ci --ignore-scripts
 npm run setup:dev
@@ -408,7 +408,7 @@ OAuth اسناد `src/lib/oauth/constants/oauth.ts` میں اور سروس `src/
 
 6. PR کھولیں اور اس کی تفصیل میں `Closes #<issue>` شامل کریں۔
 
-[مفت پلان میں تبدیلی کی اطلاع دیں](https://github.com/cheaper-inference/NexusAI/issues/new?template=free_tier_change.yml) ۔ جب ایشو رائٹنگ کو فعال کیا جاتا ہے، ڈیلی ڈیٹیکٹر `catalog-drift` مسائل کھولتا ہے جسے کوئی بھی اٹھا سکتا ہے۔
+[مفت پلان میں تبدیلی کی اطلاع دیں](https://github.com/kumarsumit68439-code/nexus-ai/issues/new?template=free_tier_change.yml) ۔ جب ایشو رائٹنگ کو فعال کیا جاتا ہے، ڈیلی ڈیٹیکٹر `catalog-drift` مسائل کھولتا ہے جسے کوئی بھی اٹھا سکتا ہے۔
 
 ---
 
@@ -447,4 +447,4 @@ VPS پر ڈیپلائمنٹ کے لیے، `npm run build` کے بجائے `npm r
 - **API حوالہ** : [`docs/reference/API_REFERENCE.md`](docs/reference/API_REFERENCE.md) دیکھیں
 - **سیکیورٹی دستاویزات** : [`docs/security/CLI_TOKEN.md`](docs/security/CLI_TOKEN.md), [`docs/security/ROUTE_GUARD_TIERS.md`](docs/security/ROUTE_GUARD_TIERS.md), [`docs/security/ERROR_SANITIZATION.md`](docs/security/ERROR_SANITIZATION.md), [`docs/security/PUBLIC_CREDS.md`](docs/security/PUBLIC_CREDS.md)
 - **آپریشن دستاویزات** : [`docs/ops/SQLITE_RUNTIME.md`](docs/ops/SQLITE_RUNTIME.md)
-- **مسائل** : [github.com/cheaper-inference/NexusAI/issues](https://github.com/cheaper-inference/NexusAI/issues)
+- **مسائل** : [github.com/kumarsumit68439-code/nexus-ai/issues](https://github.com/kumarsumit68439-code/nexus-ai/issues)

@@ -215,7 +215,7 @@ livenessProbe:
 
 **नगर्नुहोस्** बिन्दु कुबेलेट** जीवन्तता** `/api/monitoring/health`। त्यो मार्गले वास्तविक DB/monitoring काम गर्छ र लोड अन्तर्गत गलत-सकारात्मक हुनेछ।
 
-सम्बन्धित: [#10052](https://github.com/cheaper-inference/NexusAI/issues/10052) (घटना लुप व्यस्त हुँदा जाँच), [#9685](https://github.com/cheaper-inference/NexusAI/issues/9685) / [#10055](https://github.com/cheaper-inference/NexusAI/pull/10055) (क्याटलग मूल्य निर्धारण होग), [#10117](https://github.com/cheaper-inference/NexusAI/issues/10117) (कम्प्रेसन टोकन-काउन्ट हग)।
+सम्बन्धित: [#10052](https://github.com/kumarsumit68439-code/nexus-ai/issues/10052) (घटना लुप व्यस्त हुँदा जाँच), [#9685](https://github.com/kumarsumit68439-code/nexus-ai/issues/9685) / [#10055](https://github.com/kumarsumit68439-code/nexus-ai/pull/10055) (क्याटलग मूल्य निर्धारण होग), [#10117](https://github.com/kumarsumit68439-code/nexus-ai/issues/10117) (कम्प्रेसन टोकन-काउन्ट हग)।
 
 ### systemd watchdog (फ्रोजन घटना लुप)
 

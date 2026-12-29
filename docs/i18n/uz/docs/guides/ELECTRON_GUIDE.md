@@ -39,7 +39,7 @@ NexusAI oʻzaro platformali ish stoli ilovasini (Windows / macOS / Linux) joʻna
 | `electron-builder`   | `^26.18.0`                                                              |
 | `electron-updater`   | `^6.8.11`                                                               |
 | `better-sqlite3`     | root `^13.0.3` (tugun-API — oldindan quradi, Electron qayta qurilmaydi) |
-| Ilova versiyasi      | `3.8.56`                                                                |
+| Ilova versiyasi      | `1.0.0`                                                                |
 | Ilova identifikatori | `online.nexusai.desktop`                                              |
 | Mahsulot nomi        | `NexusAI`                                                             |
 
@@ -208,7 +208,7 @@ Jarayon muhiti ilova ishga tushganda yozib olinadi, shuning uchun ilova ishlayot
 
 ## Avtomatik yangilash
 
-GitHub provayderi (`cheaper-inference/NexusAI`) bilan `electron-updater` foydalanadi.
+GitHub provayderi (`kumarsumit68439-code/nexus-ai`) bilan `electron-updater` foydalanadi.
 
 - `autoDownload = false`, `autoInstallOnAppQuit = true`
 - Voqealar `update-status` IPC orqali rendererga yoʻnaltirildi: `checking`, `available`, `not-available`, `downloading` ( `percent` bilan), `downloaded`, `error`
@@ -327,7 +327,7 @@ Artefaktlar `electron/dist-electron/` tushadi:
 - `NexusAI-X.Y.Z-mac.dmg`, `NexusAI-X.Y.Z-arm64-mac.dmg` (macOS)
 - `NexusAI-X.Y.Z.AppImage`, `nexusai-desktop_X.Y.Z_amd64.deb` (Linux)
 
-Relizlar GitHub Releases (`cheaper-inference/NexusAI`) da chop etiladi, bu yerda `electron-updater` yangi versiyalarni tekshiradi.
+Relizlar GitHub Releases (`kumarsumit68439-code/nexus-ai`) da chop etiladi, bu yerda `electron-updater` yangi versiyalarni tekshiradi.
 
 ## Muammolarni bartaraf qilish; nosozliklarni TUZATISH
 

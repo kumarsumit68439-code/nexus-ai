@@ -4,7 +4,7 @@
 
 ---
 
-> **حیثیت:** قبول شدہ ·** سیاق و سباق:** [#5670](https://github.com/cheaper-inference/NexusAI/issues/5670), [#5603](https://github.com/cheaper-inference/NexusAI/issues/5603) ·** معاہدہ:** `domain/routing/routerBackends.ts` (ٹائپ شدہ رجسٹری — کوڈ [#5868](https://github.com/cheaper-inference/NexusAI/pull/5868) کے ساتھ آتا ہے)
+> **حیثیت:** قبول شدہ ·** سیاق و سباق:** [#5670](https://github.com/kumarsumit68439-code/nexus-ai/issues/5670), [#5603](https://github.com/kumarsumit68439-code/nexus-ai/issues/5603) ·** معاہدہ:** `domain/routing/routerBackends.ts` (ٹائپ شدہ رجسٹری — کوڈ [#5868](https://github.com/kumarsumit68439-code/nexus-ai/pull/5868) کے ساتھ آتا ہے)
 
 یہ ADR یہ بتاتا ہے کہ کس طرح `ts` (آبائی)، `bifrost`، `cliproxy`، `9router`، اور VibeProxy-مطابقت رکھنے والے انجن ایک دوسرے سے تعلق رکھتے ہیں، اس لیے تعاون کنندگان دو چیزوں کو آپس میں ملانا بند کر دیتے ہیں جو تعمیراتی طور پر الگ ہیں۔ یہ اس ماڈل کے لیے سچائی کے واحد ذریعہ کے طور پر روٹر-بیک اینڈ-رجسٹری ورک کے ذریعے متعارف کرائی گئی ٹائپ شدہ رجسٹری کو دستاویز کرتا ہے۔
 
@@ -32,7 +32,7 @@
 
 ## رجسٹری — سچائی کا واحد ذریعہ ہے۔
 
-`domain/routing/routerBackends.ts` معاہدہ ( [#5868](https://github.com/cheaper-inference/NexusAI/pull/5868) کے ساتھ کوڈ لینڈ کرتا ہے) ہر انجن کو اس کے لائف سائیکل، صلاحیتوں، سروس کی شناخت، ڈیفالٹ پورٹ، ہیلتھ کنفیگریشن، اور ٹیلی میٹری سپورٹ کے ساتھ ایک بار ظاہر کرتا ہے۔ صارفین `getRouterBackend(id)`، `listRouterBackends()`، اور `listRouterBackendsByCapability(cap)` کے ذریعے ہر سائیڈ کار کو خصوصی کیس کرنے کے بجائے انجنوں کو دیکھتے ہیں۔
+`domain/routing/routerBackends.ts` معاہدہ ( [#5868](https://github.com/kumarsumit68439-code/nexus-ai/pull/5868) کے ساتھ کوڈ لینڈ کرتا ہے) ہر انجن کو اس کے لائف سائیکل، صلاحیتوں، سروس کی شناخت، ڈیفالٹ پورٹ، ہیلتھ کنفیگریشن، اور ٹیلی میٹری سپورٹ کے ساتھ ایک بار ظاہر کرتا ہے۔ صارفین `getRouterBackend(id)`، `listRouterBackends()`، اور `listRouterBackendsByCapability(cap)` کے ذریعے ہر سائیڈ کار کو خصوصی کیس کرنے کے بجائے انجنوں کو دیکھتے ہیں۔
 
 | بیک اینڈ    | لائف سائیکل  | سروس (محور A) | ریلے پسدید (محور B)    | صحت           | ڈیفالٹ پورٹ |
 | ----------- | ------------ | ------------- | ---------------------- | ------------- | ----------- |
@@ -42,7 +42,7 @@
 | `9router`   | `supervised` | `9router`     | — (فراہم کرنے والا)    | `/api/health` | 20130       |
 | `vibeproxy` | `external`   | —             | — (فراہم کنندہ اڈاپٹر) | `/v1/models`  | —           |
 
-¹ بیفروسٹ کی `supervised` ایمبیڈڈ سروس (installable/startable سے `/api/services/bifrost/`) میں پروموشن کو [#5817](https://github.com/cheaper-inference/NexusAI/pull/5817) میں ٹریک کیا جاتا ہے۔ جب تک یہ ضم نہیں ہو جاتا، Bifrost `external` -only ہے (صرف `BIFROST_BASE_URL` کے ذریعے قابل رسائی)۔
+¹ بیفروسٹ کی `supervised` ایمبیڈڈ سروس (installable/startable سے `/api/services/bifrost/`) میں پروموشن کو [#5817](https://github.com/kumarsumit68439-code/nexus-ai/pull/5817) میں ٹریک کیا جاتا ہے۔ جب تک یہ ضم نہیں ہو جاتا، Bifrost `external` -only ہے (صرف `BIFROST_BASE_URL` کے ذریعے قابل رسائی)۔
 
 `capabilities` (`chat`, `responses`, `streaming`, `tools`, `vision`, `oauth-backed`, `dashboard-embed`, `model-sync`, `native-hot-path`) کال کرنے والوں کو فلٹر کرنے دیتا ہے کہ ایک انجن اصل میں کیا کر سکتا ہے بجائے اس کے کہ سخت کوڈنگ فی آئی ڈی برانچز۔
 
@@ -100,7 +100,7 @@
   - `ts` / پوسٹ فال بیک: مقامی `open-sse` translator/executor پائپ لائن۔
 - **کولڈاؤن:** `bifrostCooldown.ts` میں per-`baseUrl` کی ناکامی کولڈاؤن۔
 
-انتخاب ہے۔** آج ریلے کی سطح پر سب یا کچھ بھی نہیں۔** — `release/v3.8.43` پر کوئی فی فراہم کنندہ یا فی درخواست انجن سویپ نہیں ہے۔ فی درخواست گیٹ سائڈ کار مینی فیسٹ ورک ( [#5869](https://github.com/cheaper-inference/NexusAI/pull/5869) مینی فیسٹ + [#5870](https://github.com/cheaper-inference/NexusAI/pull/5870) `shouldTryBifrostForRequest`) کے ذریعے شامل کیا جا رہا ہے، جو `auto` Bifrost کے ذریعے صرف مینی فیسٹ کے اہل فراہم کنندگان کو روٹ کرنے دیتا ہے۔
+انتخاب ہے۔** آج ریلے کی سطح پر سب یا کچھ بھی نہیں۔** — `release/v3.8.43` پر کوئی فی فراہم کنندہ یا فی درخواست انجن سویپ نہیں ہے۔ فی درخواست گیٹ سائڈ کار مینی فیسٹ ورک ( [#5869](https://github.com/kumarsumit68439-code/nexus-ai/pull/5869) مینی فیسٹ + [#5870](https://github.com/kumarsumit68439-code/nexus-ai/pull/5870) `shouldTryBifrostForRequest`) کے ذریعے شامل کیا جا رہا ہے، جو `auto` Bifrost کے ذریعے صرف مینی فیسٹ کے اہل فراہم کنندگان کو روٹ کرنے دیتا ہے۔
 
 ## ڈیش بورڈ انضمام
 

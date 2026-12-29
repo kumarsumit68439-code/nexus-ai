@@ -5,7 +5,7 @@
 ---
 
 - **Holati:** Taklif etilayotgan — ish vaqti boshlanishidan oldin ta'minotchining roziligini talab qiladi
-- **Kuzatuv muammosi:** [#8075](https://github.com/cheaper-inference/NexusAI/issues/8075)
+- **Kuzatuv muammosi:** [#8075](https://github.com/kumarsumit68439-code/nexus-ai/issues/8075)
 - **Qo'llash doirasi:** Faqat doimiy arxitektura; ushbu qaror tashqi ma'lumotlar bazasini qo'shmaydi yoki tanlamaydi
 
 ## Kontekst

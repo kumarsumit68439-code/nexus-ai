@@ -124,7 +124,7 @@ combo (עדיפות / round-robin) ו-fusion מפצלים N יעדי מודל ת
 
 ## 4. `/v1/responses` ארוך בתהליך אחד (מרווח ראש בריא)
 
-[#10437](https://github.com/cheaper-inference/NexusAI/pull/10437) הוסיף `tryAcquireHealthyHeadroom` כך שבקשה שנייה כבדה מבחינה מבנית מתקבלת כאשר הערימה מתחת ל- `NEXUSAI_CHAT_ADMISSION_HEAP_SHED_RATIO`. נתיב BYTE המשמש את `admitChatRequest` (גוף ≥ `NEXUSAI_CHAT_LARGE_BODY_BYTES`, ברירת המחדל 256 KiB, כולל `POST /v1/responses`) משתמש ב-** אוֹתוֹ** לִברוֹחַ.
+[#10437](https://github.com/kumarsumit68439-code/nexus-ai/pull/10437) הוסיף `tryAcquireHealthyHeadroom` כך שבקשה שנייה כבדה מבחינה מבנית מתקבלת כאשר הערימה מתחת ל- `NEXUSAI_CHAT_ADMISSION_HEAP_SHED_RATIO`. נתיב BYTE המשמש את `admitChatRequest` (גוף ≥ `NEXUSAI_CHAT_LARGE_BODY_BYTES`, ברירת המחדל 256 KiB, כולל `POST /v1/responses`) משתמש ב-** אוֹתוֹ** לִברוֹחַ.
 
 זה הנתמך** תהליך אחד** מתכון ליותר משני SSE `/v1/responses` ארוכים בו-זמנית: הגדל את מרווח + בריא-ראש ראשי רק ככל שהערימה ותקציב הבתים בטיסה (`NEXUSAI_CHAT_MAX_INFLIGHT_BYTES` / #10110) הכוללים את התהליך. עשרות לקוחות SSE ארוכים (40-50) היא שאלת תקציב הזיכרון, לא מגבלת מוצר קשה "מקסימום 2". ערימה בלחץ עדיין נשפכת עם `503` שניתן לנסות שוב אז #7849 לא חוזר.
 

@@ -160,13 +160,13 @@ Mapendeleo yaliyosanidiwa hutumia njia ya kiotomatiki inayotambua akaunti: akiba
 Combo ambayo `name` yake inafanana kabisa na kitambulisho tupu cha modeli (kwa mfano, combo yenye jina
 `gpt-5.5`) ni **muundo unaokusudiwa na unaoungwa mkono**, si hitilafu: ndiyo
 utaratibu wa kutumia fallback ya mtoa huduma kwa kila kitambulisho cha modeli, kama ilivyoandikwa katika
-[#6940](https://github.com/cheaper-inference/NexusAI/issues/6940). Kwa kuwa utatuzi wa combo
+[#6940](https://github.com/kumarsumit68439-code/nexus-ai/issues/6940). Kwa kuwa utatuzi wa combo
 hukaguliwa kabla ya utatuzi wa kitambulisho tupu cha modeli
 (`getComboForModel()` katika `src/sse/services/model.ts`), ombi la kitambulisho tupu
 `gpt-5.5` hupitishwa kupitia malengo ya combo (kwa mfano,
 `acme-responses/gpt-5.5`, `backup-responses/gpt-5.5`) badala ya kwenda moja kwa moja kwa
 mtoa huduma mmoja — hii hutumia tena kipaumbele cha combo-kabla-ya-kuandika-upya kilichoundwa kwa ajili ya
-[#3227/#3233](https://github.com/cheaper-inference/NexusAI/issues/3227) na
+[#3227/#3233](https://github.com/kumarsumit68439-code/nexus-ai/issues/3227) na
 hujaribiwa dhidi ya urejeshaji wa hitilafu na `tests/unit/responses-combo-resolution-3227.test.ts` na
 `tests/unit/combo-name-codex-responses-rewrite.test.ts`.
 
@@ -203,7 +203,7 @@ Makosa mawili ya kawaida:
 - **`auto` haitumii combo zako.** `auto`/`auto/*` huunda kundi lake la watahiniwa lisilohitaji usanidi na huangalia combo zilizohifadhiwa tu ikiwa combo imepewa jina halisi la `auto` (jambo ambalo halipendekezwi). Ili kuelekeza kupitia combo, tuma jina lake kamili — si `auto`.
 - **`openrouter/auto` ni bidhaa halisi ya OpenRouter yenye malipo** ("Auto Best Available"), si lakabu la NexusAI. Ndiyo ingizo moja tuli la model katika sajili ya OpenRouter (`open-sse/config/providers/registry/openrouter/index.ts`) na hutozwa kando. Tumia Mipangilio → Uelekezaji → Ficha modeli zenye malipo ili kuiondoa kwenye makundi ya `auto`.
 
-Angalia [#7992](https://github.com/cheaper-inference/NexusAI/issues/7992) na [#7111](https://github.com/cheaper-inference/NexusAI/issues/7111) kwa mkanganyiko wa awali unaoelezwa hapa.
+Angalia [#7992](https://github.com/kumarsumit68439-code/nexus-ai/issues/7992) na [#7111](https://github.com/kumarsumit68439-code/nexus-ai/issues/7111) kwa mkanganyiko wa awali unaoelezwa hapa.
 
 <a id="how-it-works-persisted-auto-combos"></a>
 

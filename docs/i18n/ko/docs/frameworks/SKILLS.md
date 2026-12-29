@@ -133,7 +133,7 @@ enum SkillStatus {
 - **플래그 꺼짐(기본값)** NexusAI [도구 호출 차단](#tool-call-interception) 에 설명된 대로 스킬을 실행하고 응답에 결과를 추가하지만 모델을 다시 호출하지 않으므로 모델은 결과를 볼 수 없습니다. 채팅 완료 시 응답은 여전히 모델의 도구 호출(`finish_reason: "tool_calls"`)로 끝나고 출력은 `tool_results` 로 전달됩니다. 계속하려면 클라이언트가 결과를 다시 보내야 합니다.
 - **플래그를 설정하세요.** 채팅 완료(`/v1/chat/completions`) 및 Anthropic 메시지(`/v1/messages`)의 경우 NexusAI 기술 결과를 모델로 다시 보내고 모델의 다음 답변(`src/lib/skills/serverOwnedToolLoop.ts`)을 반환합니다. 120초 예산(`LOOP_BUDGET_MS`) 내에서 최대 3개의 후속 호출(`MAX_FOLLOW_UPS`)을 수행합니다. 모델이 클라이언트가 선언한 도구를 호출할 때, 도구 출력이 크기 제한에 도달할 때 또는 후속 조치 횟수나 시간 예산이 소진될 때 루프가 일찍 중지되고 응답은 지금까지 수집된 기술 결과를 전달합니다.
 
-루프는 두 개의 APIs 에 대해서만 실행됩니다. 플래그에 표시된 내용(`open-sse/handlers/chatCore/serverOwnedToolLoopGate.ts`)에 관계없이 스트리밍 요청이나 응답 API (`/v1/responses`)에 대해서는 실행되지 않습니다. 스트리밍 요청에 대해 실행하는 것은 [#22478](https://github.com/cheaper-inference/NexusAI/issues/22478) 에서 추적됩니다.
+루프는 두 개의 APIs 에 대해서만 실행됩니다. 플래그에 표시된 내용(`open-sse/handlers/chatCore/serverOwnedToolLoopGate.ts`)에 관계없이 스트리밍 요청이나 응답 API (`/v1/responses`)에 대해서는 실행되지 않습니다. 스트리밍 요청에 대해 실행하는 것은 [#22478](https://github.com/kumarsumit68439-code/nexus-ai/issues/22478) 에서 추적됩니다.
 
 ---
 

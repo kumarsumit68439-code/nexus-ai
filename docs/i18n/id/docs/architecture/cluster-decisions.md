@@ -4,7 +4,7 @@
 
 ---
 
-**Status:** proposal (menunggu ulasan @diegosouzapw)** Tanggal:** 20-06-2026** Referensi:** [#3932](https://github.com/cheaper-inference/NexusAI/issues/3932), PR #4381
+**Status:** proposal (menunggu ulasan @kumarsumit68439-code)** Tanggal:** 20-06-2026** Referensi:** [#3932](https://github.com/kumarsumit68439-code/nexus-ai/issues/3932), PR #4381
 
 ## TL;DR
 

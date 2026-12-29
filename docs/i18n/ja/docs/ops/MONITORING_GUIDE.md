@@ -215,7 +215,7 @@ livenessProbe:
 
 **しないでください**ポイントキュベレット**活気**`/api/monitoring/health`で。このパスは実際のDB/monitoring作業を実行し、負荷がかかると誤検知が発生します。
 
-関連: [#10052](https://github.com/cheaper-inference/NexusAI/issues/10052) (イベント ループがビジー状態の間のプローブ)、 [#9685](https://github.com/cheaper-inference/NexusAI/issues/9685) / [#10055](https://github.com/cheaper-inference/NexusAI/pull/10055) (カタログ価格の高騰)、 [#10117](https://github.com/cheaper-inference/NexusAI/issues/10117) (圧縮トークン数の高騰)。
+関連: [#10052](https://github.com/kumarsumit68439-code/nexus-ai/issues/10052) (イベント ループがビジー状態の間のプローブ)、 [#9685](https://github.com/kumarsumit68439-code/nexus-ai/issues/9685) / [#10055](https://github.com/kumarsumit68439-code/nexus-ai/pull/10055) (カタログ価格の高騰)、 [#10117](https://github.com/kumarsumit68439-code/nexus-ai/issues/10117) (圧縮トークン数の高騰)。
 
 ### systemd ウォッチドッグ (凍結されたイベント ループ)
 

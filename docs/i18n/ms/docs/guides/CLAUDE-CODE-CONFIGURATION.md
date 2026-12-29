@@ -71,7 +71,7 @@ Direktori kerja berbeza antara mesin, jadi repositori yang sama boleh muncul di 
 | Pengepala                  | Nilai                                                                            |
 | -------------------------- | -------------------------------------------------------------------------------- |
 | `x-nexusai-project`      | Nama projek, cth `nexusai`                                                     |
-| `x-nexusai-project-repo` | Alat kawalan jauh yang dinormalkan, cth `github.com/cheaper-inference/NexusAI` |
+| `x-nexusai-project-repo` | Alat kawalan jauh yang dinormalkan, cth `github.com/kumarsumit68439-code/nexus-ai` |
 
 Kedua-duanya hanya dibaca untuk atribusi; mereka tidak pernah dimajukan kepada pembekal huluan.
 

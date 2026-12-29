@@ -21,15 +21,15 @@ npm install -g nexusai
 ### Pagpipilian B: Docker
 
 ```bash
-docker run -d --name nexusai -p 20128:20128 cheaperinference/nexusai:latest
+docker run -d --name nexusai -p 20128:20128 kumarsumit68439-code/nexusai:latest
 ```
 
-ang `:latest` ang pinakamataas** inilathala** matatag SemVer. ginagawa nito** hindi** subaybayan ang git `main`. I-pin `cheaperinference/nexusai:X.Y.Z` para sa GitOps. Tingnan [ang Mga Tag ng Larawan / Mga Channel ng Paglabas](../guides/DOCKER_GUIDE.md#release-channels).
+ang `:latest` ang pinakamataas** inilathala** matatag SemVer. ginagawa nito** hindi** subaybayan ang git `main`. I-pin `kumarsumit68439-code/nexusai:X.Y.Z` para sa GitOps. Tingnan [ang Mga Tag ng Larawan / Mga Channel ng Paglabas](../guides/DOCKER_GUIDE.md#release-channels).
 
 ### Pagpipilian C: Mula sa Pinagmulan
 
 ```bash
-git clone https://github.com/cheaper-inference/NexusAI.git
+git clone https://github.com/kumarsumit68439-code/nexus-ai.git
 cd NexusAI
 npm install
 npm run dev
@@ -164,4 +164,4 @@ Awtomatikong nilalaktawan ng NexusAI ang mga provider na hindi gumana at sinusub
 
 - **[Pag-troubleshoot](../guides/TROUBLESHOOTING.md)** — Mga karaniwang isyu at pag-aayos
 - **[Discord](https://discord.gg/U47eFqAXCn)** — Suporta sa komunidad
-- **[GitHub Mga Isyu](https://github.com/cheaper-inference/NexusAI/issues)** — Mag-ulat ng mga bug
+- **[GitHub Mga Isyu](https://github.com/kumarsumit68439-code/nexus-ai/issues)** — Mag-ulat ng mga bug

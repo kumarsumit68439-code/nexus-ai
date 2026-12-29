@@ -140,11 +140,11 @@ handleComboChat (persisted combos ഉപയോഗിക്കുന്ന അത
 
 ## യഥാർത്ഥ Model Id-നുമായി പൊരുത്തപ്പെടുന്ന Combo പേരുകൾ
 
-`name` ഒരു bare model id-നോട് (ഉദാ. `gpt-5.5`) സമാനമായിരിക്കുന്ന combo ഒരു **ഉദ്ദേശപൂർവവും പിന്തുണയ്ക്കപ്പെടുന്നതുമായ മാതൃകയാണ്**, ബഗ് അല്ല: ഇത് [#6940](https://github.com/cheaper-inference/NexusAI/issues/6940)-ൽ രേഖപ്പെടുത്തിയിരിക്കുന്ന ഓരോ model-id-ക്കുമുള്ള provider fallback-ിനുള്ള സംവിധാനമാണ്. Combo resolution, bare-model-id resolution-ന് മുമ്പ്
+`name` ഒരു bare model id-നോട് (ഉദാ. `gpt-5.5`) സമാനമായിരിക്കുന്ന combo ഒരു **ഉദ്ദേശപൂർവവും പിന്തുണയ്ക്കപ്പെടുന്നതുമായ മാതൃകയാണ്**, ബഗ് അല്ല: ഇത് [#6940](https://github.com/kumarsumit68439-code/nexus-ai/issues/6940)-ൽ രേഖപ്പെടുത്തിയിരിക്കുന്ന ഓരോ model-id-ക്കുമുള്ള provider fallback-ിനുള്ള സംവിധാനമാണ്. Combo resolution, bare-model-id resolution-ന് മുമ്പ്
 (`src/sse/services/model.ts`-ലെ `getComboForModel()`) പരിശോധിക്കുന്നതിനാൽ, bare id
 `gpt-5.5`-നുള്ള request നേരിട്ട് ഒരൊറ്റ provider-ലേക്ക് പോകാതെ combo-യുടെ targets
 (ഉദാ. `acme-responses/gpt-5.5`, `backup-responses/gpt-5.5`) വഴിയാണ്
-route ചെയ്യപ്പെടുന്നത് — ഇത് [#3227/#3233](https://github.com/cheaper-inference/NexusAI/issues/3227)-നായി
+route ചെയ്യപ്പെടുന്നത് — ഇത് [#3227/#3233](https://github.com/kumarsumit68439-code/nexus-ai/issues/3227)-നായി
 നിർമിച്ച combo-before-rewrite precedence വീണ്ടും ഉപയോഗിക്കുന്നു; കൂടാതെ
 `tests/unit/responses-combo-resolution-3227.test.ts`, `tests/unit/combo-name-codex-responses-rewrite.test.ts` എന്നിവയിലൂടെ
 regression-test ചെയ്തിട്ടുമുണ്ട്.
@@ -182,7 +182,7 @@ curl -X POST http://localhost:20128/v1/chat/completions \
 - **`auto` നിങ്ങളുടെ കോംബോകൾ ഉപയോഗിക്കില്ല.** `auto`/`auto/*` സ്വന്തം സീറോ-കോൺഫിഗ് സ്ഥാനാർഥി പൂൾ നിർമ്മിക്കുകയും, ഒരു കോംബോയ്ക്ക് അക്ഷരാർത്ഥത്തിൽ `auto` എന്ന് പേര് നൽകിയിട്ടുണ്ടെങ്കിൽ മാത്രമേ സംരക്ഷിച്ച കോംബോകൾ പരിഗണിക്കുകയുമുള്ളൂ (ഇത് ശുപാർശ ചെയ്യുന്നില്ല). ഒരു കോംബോയിലൂടെ റൂട്ട് ചെയ്യാൻ `auto` അല്ല, അതിന്റെ കൃത്യമായ പേര് അയയ്ക്കുക.
 - **`openrouter/auto` ഒരു യഥാർത്ഥ പണമടച്ച OpenRouter ഉൽപ്പന്നമാണ്** ("Auto Best Available"), NexusAI അപരനാമമല്ല. OpenRouter രജിസ്ട്രിയിലെ (`open-sse/config/providers/registry/openrouter/index.ts`) ഏക സ്റ്റാറ്റിക് മോഡൽ എൻട്രിയാണിത്, ഇതിന് പ്രത്യേകം ബില്ലിംഗ് നടത്തും. `auto` പൂളിൽ നിന്ന് ഇത് ഒഴിവാക്കാൻ ക്രമീകരണങ്ങൾ → റൂട്ടിംഗ് → പണമടച്ച മോഡലുകൾ മറയ്ക്കുക ഉപയോഗിക്കുക.
 
-ഇത് രേഖപ്പെടുത്താൻ കാരണമായ ആദ്യകാല ആശയക്കുഴപ്പത്തിനായി [#7992](https://github.com/cheaper-inference/NexusAI/issues/7992), [#7111](https://github.com/cheaper-inference/NexusAI/issues/7111) കാണുക.
+ഇത് രേഖപ്പെടുത്താൻ കാരണമായ ആദ്യകാല ആശയക്കുഴപ്പത്തിനായി [#7992](https://github.com/kumarsumit68439-code/nexus-ai/issues/7992), [#7111](https://github.com/kumarsumit68439-code/nexus-ai/issues/7111) കാണുക.
 
 <a id="how-it-works-persisted-auto-combos"></a>
 

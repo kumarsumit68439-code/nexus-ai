@@ -125,7 +125,7 @@ ovillkorligen av system 1 och av system 2 när det uttryckligen har aktiverats.
 
 ## 4. En process lång `/v1/responses` (hälsosam takhöjd)
 
-[#10437](https://github.com/cheaper-inference/NexusAI/pull/10437) lade till `tryAcquireHealthyHeadroom` så att en andra strukturellt tung begäran tillåts när högen är under `NEXUSAI_CHAT_ADMISSION_HEAP_SHED_RATIO`. BYTE sökvägen som används av `admitChatRequest` (kroppar ≥ `NEXUSAI_CHAT_LARGE_BODY_BYTES`, standard 256 KiB, inklusive `POST /v1/responses`) använder** samma** fly.
+[#10437](https://github.com/kumarsumit68439-code/nexus-ai/pull/10437) lade till `tryAcquireHealthyHeadroom` så att en andra strukturellt tung begäran tillåts när högen är under `NEXUSAI_CHAT_ADMISSION_HEAP_SHED_RATIO`. BYTE sökvägen som används av `admitChatRequest` (kroppar ≥ `NEXUSAI_CHAT_LARGE_BODY_BYTES`, standard 256 KiB, inklusive `POST /v1/responses`) använder** samma** fly.
 
 Detta är det som stöds** en process** recept för mer än två samtidiga långa SSE `/v1/responses`: höj den primära + -hälsohöjden endast så långt som högen och den processomfattande budgeten för inflight-byte (`NEXUSAI_CHAT_MAX_INFLIGHT_BYTES` / #10110) tillåter. Tiotals långa SSE klienter (40–50) är frågan om minnesbudget, inte en hård produktgräns för "max 2". En pressad hög fäller fortfarande med omprövningsbar `503` så att #7849 inte kommer tillbaka.
 

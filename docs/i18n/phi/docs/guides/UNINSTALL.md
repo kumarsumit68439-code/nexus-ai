@@ -71,7 +71,7 @@ Dapat tumugon Claude Code gamit ang na-restore na configuration. Kung tumuturo p
 
 > [I-revert muna ang configuration ng client](#revert-client-configuration), habang tumatakbo pa rin ang NexusAI.
 
-Ang isang pandaigdigang pag-install ng npm ay may `nexusai uninstall` command (v3.8.56 +). Tinatanggal nito ang proseso `nexusai` PM2, kung mayroon man, at inaalis ang pandaigdigang npm package. Mula sa isang source checkout, ang parehong uninstaller ay tumatakbo bilang `npm run uninstall` at `npm run uninstall:full`. Nilaktawan `npm run uninstall` ang pandaigdigang pakete, kaya alisin ang isa na may `npm uninstall -g nexusai`.
+Ang isang pandaigdigang pag-install ng npm ay may `nexusai uninstall` command (v1.0.0 +). Tinatanggal nito ang proseso `nexusai` PM2, kung mayroon man, at inaalis ang pandaigdigang npm package. Mula sa isang source checkout, ang parehong uninstaller ay tumatakbo bilang `npm run uninstall` at `npm run uninstall:full`. Nilaktawan `npm run uninstall` ang pandaigdigang pakete, kaya alisin ang isa na may `npm uninstall -g nexusai`.
 
 ### Panatilihin ang Iyong Data
 
@@ -139,9 +139,9 @@ docker rm nexusai
 docker volume rm nexusai-data
 
 # (Optional) Remove the image
-docker rmi cheaperinference/nexusai:latest
+docker rmi kumarsumit68439-code/nexusai:latest
 # Older installs pulled the legacy name:
-docker rmi diegosouzapw/nexusai:latest
+docker rmi kumarsumit68439-code/nexusai:latest
 ```
 
 ### Docker Gumawa

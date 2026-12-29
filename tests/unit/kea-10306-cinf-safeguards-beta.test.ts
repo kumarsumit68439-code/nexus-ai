@@ -1,13 +1,13 @@
 import test from "node:test";
 import assert from "node:assert/strict";
-import { CheaperInferenceExecutor } from "../../open-sse/executors/cheaperinference.ts";
+import { CheaperInferenceExecutor } from "../../open-sse/executors/kumarsumit68439-code.ts";
 
 // KEA-10306: Claude Code's auto-mode classifier sends the top-level `safeguards` field together
 // with `anthropic-beta: dangerous-tool-use-2026-09-03`. On the Cheaper Inference Messages lane
 // the body kept `safeguards` but the executor dropped every client beta, so the upstream got
 // the field without the beta that asks it to act on it.
 const creds = { apiKey: "k" };
-const MESSAGES_URL = "https://api.cheaperinference.com/v1/messages";
+const MESSAGES_URL = "https://api.kumarsumit68439-code.com/v1/messages";
 
 function headersFor(model: string, clientBeta: string, body: Record<string, unknown>) {
   const ex = new CheaperInferenceExecutor();

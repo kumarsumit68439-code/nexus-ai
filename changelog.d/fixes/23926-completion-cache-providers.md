@@ -1,1 +1,1 @@
-- **fix(cli):** `nexusai completion refresh` now caches the configured providers, so zsh completes them after `keys add`, `keys remove`, `providers add` and `providers remove`. Before, the list was always empty. ([#23926](https://github.com/cheaper-inference/NexusAI/pull/23926))
+- **fix(cli):** `nexusai completion refresh` now caches the configured providers, so zsh completes them after `keys add`, `keys remove`, `providers add` and `providers remove`. Before, the list was always empty. ([#23926](https://github.com/kumarsumit68439-code/nexus-ai/pull/23926))

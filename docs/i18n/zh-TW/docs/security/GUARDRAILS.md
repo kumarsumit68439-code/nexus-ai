@@ -626,8 +626,8 @@ interface GuardrailContext {
 
 五個來源都會合併，兩個 header 也包含在內：同時傳送
 `x-nexusai-disabled-guardrails` 和 `x-disabled-guardrails` 時，會略過兩者清單的聯集；空的現代 header 不再隱藏 legacy header
-([#16412](https://github.com/cheaper-inference/NexusAI/issues/16412)，已於
-[#16805](https://github.com/cheaper-inference/NexusAI/pull/16805) 修正)。
+([#16412](https://github.com/kumarsumit68439-code/nexus-ai/issues/16412)，已於
+[#16805](https://github.com/kumarsumit68439-code/nexus-ai/pull/16805) 修正)。
 
 值可以是字串陣列或以逗號分隔的字串；名稱會先移除前後空白，再正規化為小寫 kebab-case（`pii_masker` → `pii-masker`），並移除空項目。結果會透過 `context.disabledGuardrails` 傳遞至 registry，由 registry 略過相符的 guardrail（在 `results` 中標示 `skipped: true`）。
 
@@ -636,8 +636,8 @@ interface GuardrailContext {
 停用清單只會影響 **registry**。Prompt injection 的 `block` 模式是強制性的邊界：injection-guard middleware
 (`src/middleware/promptInjectionGuard.ts`) 會呼叫 `evaluatePromptInjection()`，不會使用任何由呼叫端控制的停用清單（過去使用的無效
 `resolveDisabledGuardrails({ body })` 呼叫已在
-[#16934](https://github.com/cheaper-inference/NexusAI/pull/16934) 中移除），因此即使 request 停用了 `prompt-injection`，在 `block` 模式下仍會被拒絕。這是刻意的設計。停用管道由呼叫端控制（request body、metadata、headers），呼叫端不得停用操作員設定的安全控制
-([#16413](https://github.com/cheaper-inference/NexusAI/issues/16413))。來自 [#16412](https://github.com/cheaper-inference/NexusAI/issues/16412) 的 header 聯集只會變更哪些 registry guardrail 被略過；不會讓 client 繞過 middleware。每個金鑰與每個群組的強制 guardrail 原則，記錄於 v4 RFC [#16417](https://github.com/cheaper-inference/NexusAI/issues/16417)。請參閱[涵蓋範圍與限制](#coverage-and-limits)。
+[#16934](https://github.com/kumarsumit68439-code/nexus-ai/pull/16934) 中移除），因此即使 request 停用了 `prompt-injection`，在 `block` 模式下仍會被拒絕。這是刻意的設計。停用管道由呼叫端控制（request body、metadata、headers），呼叫端不得停用操作員設定的安全控制
+([#16413](https://github.com/kumarsumit68439-code/nexus-ai/issues/16413))。來自 [#16412](https://github.com/kumarsumit68439-code/nexus-ai/issues/16412) 的 header 聯集只會變更哪些 registry guardrail 被略過；不會讓 client 繞過 middleware。每個金鑰與每個群組的強制 guardrail 原則，記錄於 v4 RFC [#16417](https://github.com/kumarsumit68439-code/nexus-ai/issues/16417)。請參閱[涵蓋範圍與限制](#coverage-and-limits)。
 
 ## 執行指令
 
@@ -682,7 +682,7 @@ interface GuardrailContext {
 - **停用管道與中介軟體的關係（設計如此）：**中介軟體會透過自行呼叫
   `evaluatePromptInjection()` 評估提示注入，不會傳入任何由呼叫端控制的停用清單。
   `block` 模式是呼叫端控制的停用設定無法繞過的強制邊界，包括聊天系列路由
-  （[#16413](https://github.com/cheaper-inference/NexusAI/issues/16413)）。停用
+  （[#16413](https://github.com/kumarsumit68439-code/nexus-ai/issues/16413)）。停用
   `prompt-injection` 只會略過註冊表防護機制。
 
 ### 呼叫後處理前，哪些元件會看到回應
@@ -690,7 +690,7 @@ interface GuardrailContext {
 在非串流路徑上，順序為：記憶體擷取 → 內建工具執行 → 呼叫後防護機制 → 呼叫後封鎖退出 → 語意快取儲存。
 
 - **記憶體擷取**和**工具執行**會在呼叫後防護機制能夠改寫或封鎖回應之前看到該回應。自
-  [#16401](https://github.com/cheaper-inference/NexusAI/pull/16401) 起，當
+  [#16401](https://github.com/kumarsumit68439-code/nexus-ai/pull/16401) 起，當
   `PII_RESPONSE_SANITIZATION` 開啟時，記憶體擷取會透過 `sanitizePII` 處理擷取出的文字
   （串流與非串流皆然），但之後遭到呼叫後處理封鎖的回應，仍已提供給記憶體與工具。
 - **語意快取**會在呼叫後處理完成後儲存回應，因此儲存的是改寫後的回應，而遭封鎖的回應永遠不會進入快取。快取項目會依每個 API 金鑰建立索引。
@@ -802,7 +802,7 @@ Audio Bridge 則為設定、能力、STT 模型選擇、憑證檢查與轉錄提
 `INJECTION_GUARD_MODE=block` 下會封鎖 OWASP-LLM 語料庫；garak 會執行探測（沒有密鑰時跳過）。
 `moderations` 為保持一致性而納入。封鎖模式是必要的邊界：`evaluatePromptInjection()`
 會忽略中介軟體傳入的每個請求停用清單，因此 `disabledGuardrails` **不會**讓路由免於此防護
-（[#16413](https://github.com/cheaper-inference/NexusAI/issues/16413)）。
+（[#16413](https://github.com/kumarsumit68439-code/nexus-ai/issues/16413)）。
 
 每晚工作流程（`.github/workflows/nightly-llm-security.yml`，cron + 手動
 dispatch）包含兩個工作：

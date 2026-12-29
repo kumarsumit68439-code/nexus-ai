@@ -77,7 +77,7 @@ export function nonImageMediaFailures(
   );
   const declared = getInputModalities(caps.provider, caps.model, undefined, target.connectionId);
   const textOnly = isTextOnlyChatTransport(caps.provider);
-  const ciProvider = caps.provider === "cinf" || caps.provider === "cheaperinference";
+  const ciProvider = caps.provider === "cinf" || caps.provider === "kumarsumit68439-code";
   // Preserve unknown PDF/file eligibility on other providers; explicit declarations
   // and proven CI transport limits still override permissive fallback behavior.
   /** Prefer explicit declarations and verified transport limits over compatibility fallbacks. */

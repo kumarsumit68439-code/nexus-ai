@@ -480,7 +480,7 @@ codex debug models --bundled       # ჩაშენებული მოდე
 | სესია აგრძელებს ანგარიშების გადართვას / ქეშის უწყვეტობა იკარგება მონაცვლეობას შორის | სესიის კავშირი TTL არის `0` (გამორთულია)                                     | `sessionAffinityTtlMs`   |
 | კავშირი კვდება შუალედში, კლიენტის მოთხოვნის გარეშე                                  | ნაკადის უმოქმედო მცველმა გასროლა 10 წუთის შემდეგ ზემო დინების ნაწილის გარეშე | `STREAM_IDLE_TIMEOUT_MS` |
 
-დაკავშირებული დისკუსიები: [#7126](https://github.com/cheaper-inference/NexusAI/discussions/7126) (ხანგრძლივი ამოცანის ვარდნა), [#5718](https://github.com/cheaper-inference/NexusAI/discussions/5718) (რატომ გამორთულია ნაგულისხმევი კავშირი). თვალყურის დევნება: [#7287](https://github.com/cheaper-inference/NexusAI/issues/7287).
+დაკავშირებული დისკუსიები: [#7126](https://github.com/kumarsumit68439-code/nexus-ai/discussions/7126) (ხანგრძლივი ამოცანის ვარდნა), [#5718](https://github.com/kumarsumit68439-code/nexus-ai/discussions/5718) (რატომ გამორთულია ნაგულისხმევი კავშირი). თვალყურის დევნება: [#7287](https://github.com/kumarsumit68439-code/nexus-ai/issues/7287).
 
 ### 1. სესიის კავშირი — დაამაგრეთ ერთი საუბარი ერთ ანგარიშზე
 

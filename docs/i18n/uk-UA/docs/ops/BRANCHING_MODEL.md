@@ -48,7 +48,7 @@ flowchart LR
 Перевірте відкрите заморожування, перш ніж вважати, що потрібну гілку можна об’єднати:
 
 ```bash
-gh issue list --repo cheaper-inference/NexusAI --label release-freeze --state open
+gh issue list --repo kumarsumit68439-code/nexus-ai --label release-freeze --state open
 ```
 
 Механіка злиття (власник `queue` мітка → Mergify) задокументована в [MERGE_TRAIN.md](./MERGE_TRAIN.md).

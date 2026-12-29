@@ -17,7 +17,7 @@
 - اے** کیننیکل ID** (`omni-auth`، `cli-serve`، وغیرہ)
 - اے**SKILL.md** `skills/{id}/SKILL.md` میں فائل YAML فرنٹ میٹر (`name`, `description`) + امیر مارک ڈاؤن باڈی کے ساتھ
 - **REST اختتامی نکات** (API مہارت) یا**CLI ذیلی کمانڈز** (CLI مہارت) OpenAPI spec اور CLI رجسٹری سے ماخوذ
-- اے**GitHub خام URL** لائیو بازیافت کے لیے: `https://raw.githubusercontent.com/cheaper-inference/NexusAI/refs/heads/main/skills/{id}/SKILL.md`
+- اے**GitHub خام URL** لائیو بازیافت کے لیے: `https://raw.githubusercontent.com/kumarsumit68439-code/nexus-ai/refs/heads/main/skills/{id}/SKILL.md`
 
 ---
 
@@ -243,7 +243,7 @@ table = resp.json()["result"]["artifacts"][0]["content"]
 ### 4. براہ راست GitHub خام بازیافت (کوئی سرور درکار نہیں)
 
 ```bash
-BASE="https://raw.githubusercontent.com/cheaper-inference/NexusAI/refs/heads/main/skills"
+BASE="https://raw.githubusercontent.com/kumarsumit68439-code/nexus-ai/refs/heads/main/skills"
 curl "${BASE}/omni-providers/SKILL.md"
 ```
 

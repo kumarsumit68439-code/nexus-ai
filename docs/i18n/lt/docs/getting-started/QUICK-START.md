@@ -21,15 +21,15 @@ npm install -g nexusai
 ### B variantas: Docker
 
 ```bash
-docker run -d --name nexusai -p 20128:20128 cheaperinference/nexusai:latest
+docker run -d --name nexusai -p 20128:20128 kumarsumit68439-code/nexusai:latest
 ```
 
-`:latest` yra aukščiausia** paskelbta** stabilus SemVer. Taip** ne** sekti git `main`. Smeigtukas `cheaperinference/nexusai:X.Y.Z` skirtas GitOps. Žr. [Vaizdo žymos / išleidimo kanalai](../guides/DOCKER_GUIDE.md#release-channels).
+`:latest` yra aukščiausia** paskelbta** stabilus SemVer. Taip** ne** sekti git `main`. Smeigtukas `kumarsumit68439-code/nexusai:X.Y.Z` skirtas GitOps. Žr. [Vaizdo žymos / išleidimo kanalai](../guides/DOCKER_GUIDE.md#release-channels).
 
 ### C variantas: iš šaltinio
 
 ```bash
-git clone https://github.com/cheaper-inference/NexusAI.git
+git clone https://github.com/kumarsumit68439-code/nexus-ai.git
 cd NexusAI
 npm install
 npm run dev
@@ -164,4 +164,4 @@ NexusAI automatiškai praleidžia neveikiančius tiekėjus ir išbando kitą. Ju
 
 - **[Trikčių šalinimas](../guides/TROUBLESHOOTING.md)** — Dažnos problemos ir pataisymai
 - **[Discord](https://discord.gg/U47eFqAXCn)** — bendruomenės parama
-- **[GitHub problemos](https://github.com/cheaper-inference/NexusAI/issues)** — Pranešti apie klaidas
+- **[GitHub problemos](https://github.com/kumarsumit68439-code/nexus-ai/issues)** — Pranešti apie klaidas

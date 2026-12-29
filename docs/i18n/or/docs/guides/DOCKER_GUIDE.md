@@ -39,7 +39,7 @@ docker run -d \
   --stop-timeout 40 \
   -p 20128:20128 \
   -v nexusai-data:/app/data \
-  cheaperinference/nexusai:latest
+  kumarsumit68439-code/nexusai:latest
 ```
 
 ## ପରିବେଶ ଫାଇଲ୍ ସହିତ।
@@ -55,7 +55,7 @@ docker run -d \
   --env-file .env \
   -p 20128:20128 \
   -v nexusai-data:/app/data \
-  cheaperinference/nexusai:latest
+  kumarsumit68439-code/nexusai:latest
 ```
 
 ## Docker Compose
@@ -321,7 +321,7 @@ Docker ରେ ସ୍ମୃତି ଆଚରଣ:
 
 ### କୋଡିଂ ଏଜେଣ୍ଟମାନଙ୍କ ପାଇଁ ଚାଲିବା ସମୟ RAM
 
-1 GiB Docker ଡିଫଲ୍ଟ ହେଉଛି ଏକ dashboard/light-chat ଚଟାଣ, ଉତ୍ପାଦନ ଆକାର ନୁହେଁ। ଲମ୍ବା `POST /v1/responses` ଶରୀର (ଶହ ଶହ ବାର୍ତ୍ତା, ଦଶ ଉପକରଣ) ସଙ୍କୋଚନ ସମୟରେ ଏକାଧିକ ଇନ-ମେମୋରୀ ଗ୍ରାଫ୍ ରଖେ। ଦୁଇଟି ଓଭରଲିପ୍ ~ 3 MiB / ~ 750k- ଟୋକେନ୍ ଅନୁରୋଧଗୁଡ଼ିକ V8 କୁ a ରେ ଛାଡି ଦେଇଛି।** 12 GiB** ପୁରୁଣା-ସ୍ପେସ୍ (`FATAL ERROR: Reached heap limit`) ଏବଂ ଏକ 16 GiB cgroup OOM ମଧ୍ୟ ହିଟ୍ କରନ୍ତୁ। [#7849](https://github.com/cheaper-inference/NexusAI/issues/7849) ଦେଖନ୍ତୁ।
+1 GiB Docker ଡିଫଲ୍ଟ ହେଉଛି ଏକ dashboard/light-chat ଚଟାଣ, ଉତ୍ପାଦନ ଆକାର ନୁହେଁ। ଲମ୍ବା `POST /v1/responses` ଶରୀର (ଶହ ଶହ ବାର୍ତ୍ତା, ଦଶ ଉପକରଣ) ସଙ୍କୋଚନ ସମୟରେ ଏକାଧିକ ଇନ-ମେମୋରୀ ଗ୍ରାଫ୍ ରଖେ। ଦୁଇଟି ଓଭରଲିପ୍ ~ 3 MiB / ~ 750k- ଟୋକେନ୍ ଅନୁରୋଧଗୁଡ଼ିକ V8 କୁ a ରେ ଛାଡି ଦେଇଛି।** 12 GiB** ପୁରୁଣା-ସ୍ପେସ୍ (`FATAL ERROR: Reached heap limit`) ଏବଂ ଏକ 16 GiB cgroup OOM ମଧ୍ୟ ହିଟ୍ କରନ୍ତୁ। [#7849](https://github.com/kumarsumit68439-code/nexus-ai/issues/7849) ଦେଖନ୍ତୁ।
 
 ଆକାର।** ଗଦା ଉପରେ cgroup `--memory`** — ଦେଶୀ ବଫର୍, SQLite, ଏବଂ ସଙ୍କୋଚନ ମଧ୍ୟସ୍ଥିମାନେ V8 ବାହାରେ ବସନ୍ତି।
 
@@ -337,7 +337,7 @@ Docker ରେ ସ୍ମୃତି ଆଚରଣ:
 ```bash
 docker run -d --name nexusai --restart unless-stopped --stop-timeout 40 \
   -e NEXUSAI_MEMORY_MB=8192 --memory=10g \
-  -p 127.0.0.1:20128:20128 -v nexusai-data:/app/data cheaperinference/nexusai:latest
+  -p 127.0.0.1:20128:20128 -v nexusai-data:/app/data kumarsumit68439-code/nexusai:latest
 ```
 
 ## ଗୁରୁତ୍ୱପୂର୍ଣ୍ଣ ପରିବେଶ ଭେରିଏବଲ୍ଗୁଡ଼ିକ
@@ -383,12 +383,12 @@ docker compose --profile base up -d --build
 
 ### ପୂର୍ବ-ନିର୍ମିତ ମୂଳ ପ୍ରତିଛବି + ଚାଲିବା ସମୟ ଉପପଥ।
 
-ପ୍ରକାଶିତ `cheaperinference/nexusai:*` ପ୍ରତିଛବିଗୁଡ଼ିକ ଡୋମେନ୍ ମୂଳ ପାଇଁ ନିର୍ମିତ। ଆପଣ ତଥାପି ଚାଲିବା ସମୟରେ `NEXUSAI_BASE_PATH` ସେଟ୍ କରିପାରିବେ; କଣ୍ଟେନର୍ ଷ୍ଟାର୍ଟଅପ୍ ରେ ଥରେ ବଣ୍ଡଲ୍ ପ୍ୟାଚ୍ କରେ। ଏହାକୁ ମେଳ ଖାଉଥିବା ଜନସାଧାରଣ ଉତ୍ପତ୍ତି ସହିତ ଯୋଡନ୍ତୁ:
+ପ୍ରକାଶିତ `kumarsumit68439-code/nexusai:*` ପ୍ରତିଛବିଗୁଡ଼ିକ ଡୋମେନ୍ ମୂଳ ପାଇଁ ନିର୍ମିତ। ଆପଣ ତଥାପି ଚାଲିବା ସମୟରେ `NEXUSAI_BASE_PATH` ସେଟ୍ କରିପାରିବେ; କଣ୍ଟେନର୍ ଷ୍ଟାର୍ଟଅପ୍ ରେ ଥରେ ବଣ୍ଡଲ୍ ପ୍ୟାଚ୍ କରେ। ଏହାକୁ ମେଳ ଖାଉଥିବା ଜନସାଧାରଣ ଉତ୍ପତ୍ତି ସହିତ ଯୋଡନ୍ତୁ:
 
 ```yaml
 services:
   nexusai:
-    image: cheaperinference/nexusai:latest
+    image: kumarsumit68439-code/nexusai:latest
     environment:
       NEXUSAI_BASE_PATH: /nexusai
       NEXT_PUBLIC_BASE_URL: https://myhostname.example.com/nexusai
@@ -415,7 +415,7 @@ NexusAI କ୍ୟାଡିର ସ୍ୱୟଂଚାଳିତ SSL ପ୍ରୋଭ
 ```yaml
 services:
   nexusai:
-    image: cheaperinference/nexusai:latest
+    image: kumarsumit68439-code/nexusai:latest
     container_name: nexusai
     restart: unless-stopped
     volumes:
@@ -462,10 +462,10 @@ Docker ଡିପ୍ଲୟମେଣ୍ଟଗୁଡ଼ିକ ପାଇଁ ଡ୍�
 
 | ପ୍ରତିଛବି।                       | ଟ୍ୟାଗ୍ କରନ୍ତୁ। | ଆକାର।            | ବର୍ଣ୍ଣନା                                         |
 | ---------------------------- | ---------- | ---------------- | ---------------------------------------------- |
-| `cheaperinference/nexusai` | `latest`   | ~ 530 MB ସଙ୍କୋଚିତ। | ସର୍ବୋଚ୍ଚ** ପ୍ରକାଶିତ।** ସ୍ଥିର SemVer (git `main` ନୁହେଁ) |
-| `cheaperinference/nexusai` | `3.8.54`   | ~ 530 MB ସଙ୍କୋଚିତ। | GitOps ପାଇଁ ଏହି ଶ୍ରେଣୀର ଟ୍ୟାଗ୍ ପିନ୍ କରନ୍ତୁ।             |
+| `kumarsumit68439-code/nexusai` | `latest`   | ~ 530 MB ସଙ୍କୋଚିତ। | ସର୍ବୋଚ୍ଚ** ପ୍ରକାଶିତ।** ସ୍ଥିର SemVer (git `main` ନୁହେଁ) |
+| `kumarsumit68439-code/nexusai` | `3.8.54`   | ~ 530 MB ସଙ୍କୋଚିତ। | GitOps ପାଇଁ ଏହି ଶ୍ରେଣୀର ଟ୍ୟାଗ୍ ପିନ୍ କରନ୍ତୁ।             |
 
-ସମାନ ଚିତ୍ରଗୁଡ଼ିକ ତିନୋଟି ସଂଗ୍ରହାଳୟରେ ପ୍ରକାଶିତ ହୋଇଛି, ସମାନ ପ୍ରତି ସ୍ଥାପତ୍ୟ ହଜମ ସହିତ: `cheaperinference/nexusai` (Docker ହବ୍, ଶସ୍ତା ଇନଫେରେନ୍ସ ସଂଗଠନ, 3.8.53 ରୁ), `ghcr.io/cheaper-inference/nexusai` ଏବଂ ଉତ୍ତରାଧିକାରୀ `diegosouzapw/nexusai`, ଯାହା ଏହାର ଇତିହାସକୁ ବଜାୟ ରଖିଥାଏ ଏବଂ ତଥାପି ପ୍ରତ୍ୟେକ ପ୍ରକାଶନ ଗ୍ରହଣ କରିଥାଏ। ବିଦ୍ୟମାନ `diegosouzapw/nexusai` ନିୟୋଜନଗୁଡ଼ିକ ଅଦ୍ୟତନ ଜାରି ରଖେ; ପ୍ରତିଛବି ନାମ ପରିବର୍ତ୍ତନ କରିବା ଇଚ୍ଛାଧୀନ ଅଟେ। ନିମ୍ନରେ `:next` / `:next-web` ପ୍ରି-ରିଲିଜ୍ ଚ୍ୟାନେଲ୍ କେବଳ `diegosouzapw/nexusai` ଏବଂ GHCR ରେ ପ୍ରକାଶିତ।
+ସମାନ ଚିତ୍ରଗୁଡ଼ିକ ତିନୋଟି ସଂଗ୍ରହାଳୟରେ ପ୍ରକାଶିତ ହୋଇଛି, ସମାନ ପ୍ରତି ସ୍ଥାପତ୍ୟ ହଜମ ସହିତ: `kumarsumit68439-code/nexusai` (Docker ହବ୍, ଶସ୍ତା ଇନଫେରେନ୍ସ ସଂଗଠନ, 3.8.53 ରୁ), `ghcr.io/cheaper-inference/nexusai` ଏବଂ ଉତ୍ତରାଧିକାରୀ `kumarsumit68439-code/nexusai`, ଯାହା ଏହାର ଇତିହାସକୁ ବଜାୟ ରଖିଥାଏ ଏବଂ ତଥାପି ପ୍ରତ୍ୟେକ ପ୍ରକାଶନ ଗ୍ରହଣ କରିଥାଏ। ବିଦ୍ୟମାନ `kumarsumit68439-code/nexusai` ନିୟୋଜନଗୁଡ଼ିକ ଅଦ୍ୟତନ ଜାରି ରଖେ; ପ୍ରତିଛବି ନାମ ପରିବର୍ତ୍ତନ କରିବା ଇଚ୍ଛାଧୀନ ଅଟେ। ନିମ୍ନରେ `:next` / `:next-web` ପ୍ରି-ରିଲିଜ୍ ଚ୍ୟାନେଲ୍ କେବଳ `kumarsumit68439-code/nexusai` ଏବଂ GHCR ରେ ପ୍ରକାଶିତ।
 
 ମଲ୍ଟି ପ୍ଲାଟଫର୍ମ ମନିଫେଷ୍ଟ: `linux/amd64` + `linux/arm64` ଦେଶୀ (ଆପଲ୍ ସିଲିକନ୍, AWS ଗ୍ରାଭିଟନ୍, ରାସବେରୀ ପି)। Docker ସ୍ୱୟଂଚାଳିତ ଭାବରେ ମେଳ ଖାଉଥିବା ସ୍ଥାପତ୍ୟକୁ ବାଛିଥାଏ; `--platform linux/amd64` ପାସ୍ କର ଯଦି ତୁମେ ARM ହୋଷ୍ଟ ଉପରେ AMD64 ଏମୁଲେସନକୁ ବାଧ୍ୟ କରିବାକୁ ପଡିବ।
 
@@ -500,8 +500,8 @@ NexusAI ସ୍ଥିର ପ୍ରକାଶନ, ସକ୍ରିୟ ପ୍ରକ�
 `next` ଚ୍ୟାନେଲଟି ବର୍ତ୍ତମାନର ଡିଫଲ୍ଟ `release/v*` ଶାଖାର ପ୍ରତ୍ୟେକ ଧକ୍କା ଉପରେ ପୁନ ilt ନିର୍ମାଣ ହୋଇଛି ଏବଂ ଉଭୟ AMD64 ଏବଂ ARM64 ପାଇଁ ପ୍ରକାଶିତ। ପୁରାତନ ରକ୍ଷଣାବେକ୍ଷଣ ଶାଖା ଏହାକୁ ନବଲିଖନ କରିପାରିବ ନାହିଁ। ପରବର୍ତ୍ତୀ ସ୍ଥିର ଟ୍ୟାଗ୍ କାଟିବା ପୂର୍ବରୁ ସକ୍ରିୟ ରିଲିଜ୍ ଶାଖାରେ ମିଶ୍ରିତ ହୋଇଥିବା ଫିକ୍ସଗୁଡିକ ପାଇଁ ଚ୍ୟାନେଲ ଏକ ଆକର୍ଷଣୀୟ ଚିତ୍ର ପ୍ରଦାନ କରିଥାଏ।
 
 ```bash
-docker pull diegosouzapw/nexusai:next
-docker pull diegosouzapw/nexusai:next-web
+docker pull kumarsumit68439-code/nexusai:next
+docker pull kumarsumit68439-code/nexusai:next-web
 ```
 
 Docker ରଚନା ପାଇଁ, ମନୋନୀତ ପ୍ରୋଫାଇଲ୍ ଦ୍ୱାରା ବ୍ୟବହୃତ ଇମେଜ୍ ଟ୍ୟାଗ୍ କୁ ନବଲିଖନ କରନ୍ତୁ, ତାପରେ ସେବାକୁ ଟାଣନ୍ତୁ ଏବଂ ପୁନ re ନିର୍ମାଣ କରନ୍ତୁ:
@@ -509,7 +509,7 @@ Docker ରଚନା ପାଇଁ, ମନୋନୀତ ପ୍ରୋଫାଇଲ୍
 ```yaml
 services:
   nexusai:
-    image: diegosouzapw/nexusai:next
+    image: kumarsumit68439-code/nexusai:next
 ```
 
 ```bash
@@ -522,14 +522,14 @@ docker compose up -d
 `next` ହେଉଛି ଏକ ଭାସମାନ ପ୍ରି-ରିଲିଜ୍ ଚ୍ୟାନେଲ୍। ଏହା ସକ୍ରିୟ ରିଲିଜ୍ ଶାଖାକୁ ଯେକ push ଣସି ଧକ୍କାରେ ପରିବର୍ତ୍ତନ ହୋଇପାରେ ଏବଂ ଅଟେ।** ଉତ୍ପାଦନ ବ୍ୟବହାର ପାଇଁ ସମର୍ଥିତ ନୁହେଁ।** । ଏକ ନିର୍ଦ୍ଦିଷ୍ଟ ନିର୍ମାଣର ମୂଲ୍ୟାଙ୍କନ କରିବା ସମୟରେ ପ୍ରତିଛବି ହଜମକୁ ପିନ୍ କରନ୍ତୁ:
 
 ```bash
-docker pull diegosouzapw/nexusai:next
-docker image inspect diegosouzapw/nexusai:next --format '{{index .RepoDigests 0}}'
+docker pull kumarsumit68439-code/nexusai:next
+docker image inspect kumarsumit68439-code/nexusai:next --format '{{index .RepoDigests 0}}'
 ```
 
 ପରୀକ୍ଷଣ ପୂର୍ବରୁ, NexusAI ଡାଟା ଭଲ୍ୟୁମ୍ କିମ୍ବା ବାଇଣ୍ଡ-ମାଉଣ୍ଟେଡ୍ ଡାଟା ଡିରେକ୍ଟୋରୀକୁ ବ୍ୟାକଅପ୍ କରନ୍ତୁ। ପଛକୁ ଗଡ଼ିବା ପାଇଁ, ପୂର୍ବରୁ ବ୍ୟବହୃତ ସ୍ଥିର ସଂସ୍କରଣକୁ ପୁନ restore ସ୍ଥାପନ କରନ୍ତୁ କିମ୍ବା ପାତ୍ରକୁ ହଜମ କରନ୍ତୁ ଏବଂ ପୁନ ate ନିର୍ମାଣ କରନ୍ତୁ:
 
 ```bash
-docker pull cheaperinference/nexusai:<stable-version>
+docker pull kumarsumit68439-code/nexusai:<stable-version>
 docker compose up -d
 ```
 
@@ -666,7 +666,7 @@ spec:
 
 `preStop` ଶୋଇବା SIGTERM ପୂର୍ବରୁ kube ଡ୍ରପ୍ ସର୍ଭିସ୍ ଏଣ୍ଡପଏଣ୍ଟଗୁଡ଼ିକୁ ଛାଡିଦିଏ।** ନୂତନ** ଟ୍ରାଫିକ୍ ମରିବା ପ୍ରକ୍ରିୟାକୁ ବନ୍ଦ କରିଦିଏ। ଫ୍ଲାଇଟ୍ `/v1/responses` SSE ହେଭିୱେଟ୍ ଆଡମିଶନ ଲିଜ୍ (#11015) ମାଧ୍ୟମରେ `SHUTDOWN_TIMEOUT_MS` (ଡିଫଲ୍ଟ 30s) ପର୍ଯ୍ୟନ୍ତ ନିଷ୍କାସିତ ହୁଏ। ନୂତନ ଅନୁରୋଧ ଯାହାକି ଏପର୍ଯ୍ୟନ୍ତ ପ୍ରକ୍ରିୟାରେ ପହଞ୍ଚେ `503` + `Retry-After: 5` ପାଇଥାଏ। ଖାଲି-ଏଣ୍ଡପଏଣ୍ଟ ଫାଙ୍କ ସୃଷ୍ଟି କରନ୍ତୁ ଯେପର୍ଯ୍ୟନ୍ତ ପ୍ରତିସ୍ଥାପନ ପ୍ରସ୍ତୁତ ନହେବା ପର୍ଯ୍ୟନ୍ତ ଏକ କଠିନ ଆଉଟେଜ୍ — ରହିଥାଏ ଯାହାକି SQLite ଟପୋଲୋଜି ଅଟେ, ଏକ ଅନୁସନ୍ଧାନ ଭୁଲ୍ ନୁହେଁ।
 
-ବାହ୍ୟ Postgres / ବହୁ-ଲେଖକ HA ହେଉଛି।** ନୁହେଁ** ଏକ ଡକ୍ୟୁମେଣ୍ଟ୍ ହୋଇଥିବା ଷ୍ଟକ୍ ପଥ। ଯଦି ଆପଣ HA ଆବଶ୍ୟକ କରନ୍ତି, ଗୋଟିଏ ପ୍ରତିକୃତି ରଖନ୍ତୁ କିମ୍ବା ଏକ ଟପୋଲୋଜି ଚଲାନ୍ତୁ, ପ୍ରୋଜେକ୍ଟ ପୃଥକ ଭାବରେ ପରୀକ୍ଷଣ ଏବଂ ଡକ୍ୟୁମେଣ୍ଟ୍ ହୋଇଛି। Postgres/MySQL କାର୍ଯ୍ୟ [#8075](https://github.com/cheaper-inference/NexusAI/issues/8075) ରେ ରୁହେ। ସେହି ଜାହାଜ ପର୍ଯ୍ୟନ୍ତ, ଗୁଣନ କରିବାର ଏକମାତ୍ର ସମର୍ଥିତ ଉପାୟ।** ବଡ** `/v1/responses` କ୍ଷମତା ହେଉଛି N ସ୍ independent ାଧୀନ ପ୍ରକ୍ରିୟା (ପରବର୍ତ୍ତୀ ବିଭାଗ), ଗୋଟିଏ ଭଲ୍ୟୁମରେ `replicas > 1` ନୁହେଁ।
+ବାହ୍ୟ Postgres / ବହୁ-ଲେଖକ HA ହେଉଛି।** ନୁହେଁ** ଏକ ଡକ୍ୟୁମେଣ୍ଟ୍ ହୋଇଥିବା ଷ୍ଟକ୍ ପଥ। ଯଦି ଆପଣ HA ଆବଶ୍ୟକ କରନ୍ତି, ଗୋଟିଏ ପ୍ରତିକୃତି ରଖନ୍ତୁ କିମ୍ବା ଏକ ଟପୋଲୋଜି ଚଲାନ୍ତୁ, ପ୍ରୋଜେକ୍ଟ ପୃଥକ ଭାବରେ ପରୀକ୍ଷଣ ଏବଂ ଡକ୍ୟୁମେଣ୍ଟ୍ ହୋଇଛି। Postgres/MySQL କାର୍ଯ୍ୟ [#8075](https://github.com/kumarsumit68439-code/nexus-ai/issues/8075) ରେ ରୁହେ। ସେହି ଜାହାଜ ପର୍ଯ୍ୟନ୍ତ, ଗୁଣନ କରିବାର ଏକମାତ୍ର ସମର୍ଥିତ ଉପାୟ।** ବଡ** `/v1/responses` କ୍ଷମତା ହେଉଛି N ସ୍ independent ାଧୀନ ପ୍ରକ୍ରିୟା (ପରବର୍ତ୍ତୀ ବିଭାଗ), ଗୋଟିଏ ଭଲ୍ୟୁମରେ `replicas > 1` ନୁହେଁ।
 
 ## ମାପକାଠି: N ସ୍ independent ାଧୀନ ପ୍ରକ୍ରିୟା।
 
@@ -676,11 +676,11 @@ spec:
 
 ଯେତେବେଳେ ଏକ ସତେଜ ଆବଶ୍ୟକ ହୁଏ ଏବଂ କେବଳ ଏକ ଭିନ୍ନ, ଅପ୍ରତ୍ୟାଶିତ ଆକ୍ସେସ୍ ଟୋକେନ୍ ଗ୍ରହଣ କରେ, ପାସ୍ ଇନଷ୍ଟାଣ୍ଟ ସଂଯୋଗକୁ ପୁନ ere ପ ads ଼ିଥାଏ। ଅନ୍ୟଥା ସଂଯୋଗର ଅବଧି ସମାପ୍ତ କିମ୍ବା ନିଷ୍କ୍ରିୟ ନକରି କିମ୍ବା ସତେଜ-ବ୍ରେକର୍ ବିଫଳତାକୁ ଗଣନା ନକରି ସତେଜ ଅକ୍ଷମ ହୋଇଥାଏ। ପ୍ରକୃତ ଅପଷ୍ଟ୍ରିମ ପ୍ରାମାଣିକିକରଣ ବିଫଳତା ତଥାପି ସାଧାରଣ ବିଫଳତା ଆକାଉଣ୍ଟିଂ, ଏକ୍ସପୋନ୍ସନାଲ କୁଲଡାଉନ୍ ଏବଂ ସାଧାରଣ କ୍ଲାଏଣ୍ଟ ତ୍ରୁଟି ବ୍ୟବହାର କରେ। ଖାତା ନିଷ୍କ୍ରିୟତା ସ୍ଥାୟୀ ରହିଥାଏ। ଆକ୍ସେସ୍ ଟୋକେନ୍ ସମାପ୍ତ ହେବା ପୂର୍ବରୁ ମାଲିକଙ୍କ ଘୂର୍ଣ୍ଣିତ ଟୋକେନ୍ଗୁଡ଼ିକୁ ସିଙ୍କ୍ରୋନାଇଜ୍ କରନ୍ତୁ (ଡିଫଲ୍ଟ ସକ୍ରିୟ ରିଫ୍ରେସ୍ ଲିଡ୍ ପାଞ୍ଚ ମିନିଟ୍), କିମ୍ବା Codex auth ଫାଇଲ୍ ପୁନ - ଆମଦାନୀ କରନ୍ତୁ। ପାସିଭ୍ ଆମଦାନୀଗୁଡିକ ଟୋକେନ୍ ଶେଷ ପଏଣ୍ଟରେ ବ ating ଧ ନକରି ଯୋଗାଇ ଦିଆଯାଇଥିବା ଟୋକେନ୍ ଗୁଡ଼ିକୁ ଗଚ୍ଛିତ କରେ। ମାନୁଆଲ୍ dashboard/API ସତେଜ `409 refresh_disabled` ରିଟର୍ନ କରେ। ନୂତନ OAuth ଲଗଇନ୍ ଗୁଡିକ ଅପରିବର୍ତ୍ତିତ। [ପରିବେଶ ସନ୍ଦର୍ଭ](../reference/ENVIRONMENT.md#passive-codex-token-refresh) ଦେଖନ୍ତୁ।
 
-ଗୋଟିଏ ନୋଡ୍ ପ୍ରକ୍ରିୟା ହେଉଛି।** ଗୋଟିଏ V8 ରାଶି।** । ଦୁଇଟି ଓଭରଲିପିଂ ~ 3 MiB / ~ 750k- ଟୋକେନ୍ କୋଡିଂ-ଏଜେଣ୍ଟ `POST /v1/responses` (RTK + ଗୁମ୍ଫା) ~ 12 Gi (`FATAL ERROR: Reached heap limit`) ରେ ଗଦା ହୋଇ ଛାଡିଦିଏ ଏବଂ OOM ଏକ 16 Gi cgroup କରିପାରିବ। [#7849](https://github.com/cheaper-inference/NexusAI/issues/7849) ଦେଖନ୍ତୁ। ସେହି ମାପ ହେଉଛି a** ସ୍ମୃତି-ବଜେଟ୍** ଚେତାବନୀ, ଦୁଇଟି ସମାନ ଲମ୍ବା `/v1/responses` ର ଏକ ଉତ୍ପାଦ ହାର୍ଡ-ମ୍ୟାକ୍ସ ନୁହେଁ। ହେଭିୱେଟ୍ ଚାଟ୍ ଆଡମିଶନ ଏକ ଅଟୋ-ଉତ୍ପାଦିତ ଇଙ୍ଗେଷ୍ଟ ବାଇଟ୍ ବଜେଟ୍ (`NEXUSAI_CHAT_MAX_INFLIGHT_BYTES`, `src/shared/middleware/admissionBudget.ts`) ଦ୍ z ାରା ସମାନ V8/cgroup ସିଲିଂ — ରୁ ଏହାକୁ ଆକାରକୁ ଅତିକ୍ରମ କରି (କିମ୍ବା ଉତ୍ତରାଧିକାରୀ `NEXUSAI_CHAT_MAX_HEAVY_IN_FLIGHT` ଅନୁରୋଧ-ଗଣନା କ୍ୟାପ୍ ସେଟିଂ) ପୂର୍ବରୁ ଆକାରର ପ୍ରକ୍ରିୟାରେ ଗର୍ଭପାତକୁ ପୁନ tr ଉତ୍ପାଦନ କରିଥାଏ। ଛୋଟ ଚାଟ୍, `/healthz`, `/v1/models`, ଏବଂ MCP ହେଉଛି।** ନୁହେଁ** ସେହି କ୍ୟାପ୍ ରେ।
+ଗୋଟିଏ ନୋଡ୍ ପ୍ରକ୍ରିୟା ହେଉଛି।** ଗୋଟିଏ V8 ରାଶି।** । ଦୁଇଟି ଓଭରଲିପିଂ ~ 3 MiB / ~ 750k- ଟୋକେନ୍ କୋଡିଂ-ଏଜେଣ୍ଟ `POST /v1/responses` (RTK + ଗୁମ୍ଫା) ~ 12 Gi (`FATAL ERROR: Reached heap limit`) ରେ ଗଦା ହୋଇ ଛାଡିଦିଏ ଏବଂ OOM ଏକ 16 Gi cgroup କରିପାରିବ। [#7849](https://github.com/kumarsumit68439-code/nexus-ai/issues/7849) ଦେଖନ୍ତୁ। ସେହି ମାପ ହେଉଛି a** ସ୍ମୃତି-ବଜେଟ୍** ଚେତାବନୀ, ଦୁଇଟି ସମାନ ଲମ୍ବା `/v1/responses` ର ଏକ ଉତ୍ପାଦ ହାର୍ଡ-ମ୍ୟାକ୍ସ ନୁହେଁ। ହେଭିୱେଟ୍ ଚାଟ୍ ଆଡମିଶନ ଏକ ଅଟୋ-ଉତ୍ପାଦିତ ଇଙ୍ଗେଷ୍ଟ ବାଇଟ୍ ବଜେଟ୍ (`NEXUSAI_CHAT_MAX_INFLIGHT_BYTES`, `src/shared/middleware/admissionBudget.ts`) ଦ୍ z ାରା ସମାନ V8/cgroup ସିଲିଂ — ରୁ ଏହାକୁ ଆକାରକୁ ଅତିକ୍ରମ କରି (କିମ୍ବା ଉତ୍ତରାଧିକାରୀ `NEXUSAI_CHAT_MAX_HEAVY_IN_FLIGHT` ଅନୁରୋଧ-ଗଣନା କ୍ୟାପ୍ ସେଟିଂ) ପୂର୍ବରୁ ଆକାରର ପ୍ରକ୍ରିୟାରେ ଗର୍ଭପାତକୁ ପୁନ tr ଉତ୍ପାଦନ କରିଥାଏ। ଛୋଟ ଚାଟ୍, `/healthz`, `/v1/models`, ଏବଂ MCP ହେଉଛି।** ନୁହେଁ** ସେହି କ୍ୟାପ୍ ରେ।
 
 ### ଗୋଟିଏ ପ୍ରକ୍ରିୟା: ଦୁଇଟିରୁ ଅଧିକ ଲମ୍ବା `/v1/responses`
 
-କ** ସୁସ୍ଥ** ପ୍ରକ୍ରିୟା ( `NEXUSAI_CHAT_ADMISSION_HEAP_SHED_RATIO` ତଳେ ରାଶି, ଡିଫଲ୍ଟ `0.75`)** ହୋଇପାରେ।** ଦୁଇଟି ସମକକ୍ଷ ଲମ୍ବା `POST /v1/responses` ରୁ ଅଧିକ ଚଲାନ୍ତୁ ଯେତେବେଳେ ପ୍ରକ୍ରିୟା-ପ୍ରଶସ୍ତ ଇନଫ୍ଲାଇଟ୍-ବାଇଟ୍ ବଜେଟ୍ (`NEXUSAI_CHAT_MAX_INFLIGHT_BYTES` / #10110) ରେ ରୁମ୍ ଅଛି। `NEXUSAI_CHAT_LARGE_BODY_BYTES` କିମ୍ବା ତା’ଠାରୁ ଅଧିକ ସଂସ୍ଥାଗୁଡ଼ିକ (ଡିଫଲ୍ଟ 256 KiB) ସଂରଚନା-ଭାରୀ ଅନୁରୋଧ ପରି ସମାନ ହେଭିୱେଟ୍ ଲିଜ୍ ନେଇଥାଏ ଏବଂ ସମାନ [#10437](https://github.com/cheaper-inference/NexusAI/pull/10437) `tryAcquireHealthyHeadroom` ଏସ୍କେପ୍ (`NEXUSAI_CHAT_ADMISSION_HEALTHY_HEADROOM`) ବ୍ୟବହାର କରେ। ଦଶଟି ସମନ୍ୱିତ ଲମ୍ବା SSE କ୍ଲାଏଣ୍ଟ (ଅପରେଟରମାନେ ପ୍ରାୟତ 40 40-50 ଆବଶ୍ୟକ କରନ୍ତି) ହେଉଛି a** ସ୍ମୃତି-ବଜେଟ୍** ପ୍ରଶ୍ନ — ଆକାର ରାଶି + primary/headroom ସ୍ଲଟ୍ + `NEXUSAI_CHAT_MAX_INFLIGHT_BYTES` — କଠିନ “ସର୍ବାଧିକ 2” ଉତ୍ପାଦ ସୀମା ନୁହେଁ। ଏକ ଚାପିତ ରାଶି ଏପର୍ଯ୍ୟନ୍ତ ପୁନ ry ଚେଷ୍ଟା ଯୋଗ୍ୟ `503` ସହିତ s ାଳିଥାଏ ତେଣୁ #7849 ଫେରି ନଥାଏ।
+କ** ସୁସ୍ଥ** ପ୍ରକ୍ରିୟା ( `NEXUSAI_CHAT_ADMISSION_HEAP_SHED_RATIO` ତଳେ ରାଶି, ଡିଫଲ୍ଟ `0.75`)** ହୋଇପାରେ।** ଦୁଇଟି ସମକକ୍ଷ ଲମ୍ବା `POST /v1/responses` ରୁ ଅଧିକ ଚଲାନ୍ତୁ ଯେତେବେଳେ ପ୍ରକ୍ରିୟା-ପ୍ରଶସ୍ତ ଇନଫ୍ଲାଇଟ୍-ବାଇଟ୍ ବଜେଟ୍ (`NEXUSAI_CHAT_MAX_INFLIGHT_BYTES` / #10110) ରେ ରୁମ୍ ଅଛି। `NEXUSAI_CHAT_LARGE_BODY_BYTES` କିମ୍ବା ତା’ଠାରୁ ଅଧିକ ସଂସ୍ଥାଗୁଡ଼ିକ (ଡିଫଲ୍ଟ 256 KiB) ସଂରଚନା-ଭାରୀ ଅନୁରୋଧ ପରି ସମାନ ହେଭିୱେଟ୍ ଲିଜ୍ ନେଇଥାଏ ଏବଂ ସମାନ [#10437](https://github.com/kumarsumit68439-code/nexus-ai/pull/10437) `tryAcquireHealthyHeadroom` ଏସ୍କେପ୍ (`NEXUSAI_CHAT_ADMISSION_HEALTHY_HEADROOM`) ବ୍ୟବହାର କରେ। ଦଶଟି ସମନ୍ୱିତ ଲମ୍ବା SSE କ୍ଲାଏଣ୍ଟ (ଅପରେଟରମାନେ ପ୍ରାୟତ 40 40-50 ଆବଶ୍ୟକ କରନ୍ତି) ହେଉଛି a** ସ୍ମୃତି-ବଜେଟ୍** ପ୍ରଶ୍ନ — ଆକାର ରାଶି + primary/headroom ସ୍ଲଟ୍ + `NEXUSAI_CHAT_MAX_INFLIGHT_BYTES` — କଠିନ “ସର୍ବାଧିକ 2” ଉତ୍ପାଦ ସୀମା ନୁହେଁ। ଏକ ଚାପିତ ରାଶି ଏପର୍ଯ୍ୟନ୍ତ ପୁନ ry ଚେଷ୍ଟା ଯୋଗ୍ୟ `503` ସହିତ s ାଳିଥାଏ ତେଣୁ #7849 ଫେରି ନଥାଏ।
 
 କୁ** ଗଦା ବ ly ାନ୍ତୁ।** (ସ୍ independent ାଧୀନ V8 ପୁରୁଣା ସ୍ଥାନଗୁଡିକ)** ଆଜି** :
 
@@ -701,7 +701,7 @@ spec:
 ```yaml
 services:
   nexusai-a:
-    image: diegosouzapw/nexusai:3.8.49
+    image: kumarsumit68439-code/nexusai:3.8.49
     environment:
       DATA_DIR: /app/data
       NEXUSAI_MEMORY_MB: "12288"
@@ -710,7 +710,7 @@ services:
     volumes: [nexusai-a-data:/app/data]
     ports: ["20128:20128"]
   nexusai-b:
-    image: diegosouzapw/nexusai:3.8.49
+    image: kumarsumit68439-code/nexusai:3.8.49
     environment:
       DATA_DIR: /app/data
       NEXUSAI_MEMORY_MB: "12288"
@@ -723,7 +723,7 @@ volumes:
   nexusai-b-data:
 ```
 
-ଇନ୍-ପ୍ରୋସେସ୍ ସାନ୍ଧ୍ରତା ( HTTP ପୃଥକ ଭାବରେ ସଙ୍କୋଚନ) ହେଉଛି [#11023](https://github.com/cheaper-inference/NexusAI/issues/11023)। ଅଂଶୀଦାର ସ୍ଥାୟୀ ଅବସ୍ଥାରେ ଗୋଟିଏ ଲଜିକାଲ୍ କ୍ଲଷ୍ଟର ହେଉଛି [#8075](https://github.com/cheaper-inference/NexusAI/issues/8075)।
+ଇନ୍-ପ୍ରୋସେସ୍ ସାନ୍ଧ୍ରତା ( HTTP ପୃଥକ ଭାବରେ ସଙ୍କୋଚନ) ହେଉଛି [#11023](https://github.com/kumarsumit68439-code/nexus-ai/issues/11023)। ଅଂଶୀଦାର ସ୍ଥାୟୀ ଅବସ୍ଥାରେ ଗୋଟିଏ ଲଜିକାଲ୍ କ୍ଲଷ୍ଟର ହେଉଛି [#8075](https://github.com/kumarsumit68439-code/nexus-ai/issues/8075)।
 
 ## Docker ଭିତରେGemini ଆଞ୍ଚଳିକ ତ୍ରୁଟି।
 
@@ -746,7 +746,7 @@ docker compose exec nexusai node -e 'require("node:dns").lookup("generativelangu
 
 ### ହୋଷ୍ଟ ସ୍ତରୀୟ ବିକଳ୍ପ: କାର୍ଯ୍ୟ କରୁଥିବା IPv6 ଏବଂ ସମାଧାନକାରୀ ନୀତି।
 
-[#12762](https://github.com/cheaper-inference/NexusAI/issues/12762) ର ସାମ୍ବାଦିକ କଣ୍ଟେନର IPv6 କୁ ସକ୍ଷମ କରି ଏବଂ glibc ଠିକଣା ଚୟନକୁ ପରିବର୍ତ୍ତନ କରି ସେମାନଙ୍କ ପରିବେଶରେ ପ୍ରବେଶକୁ ପୁନ restored ସ୍ଥାପିତ କଲା। ଏହାକୁ ଏକ ପରିବେଶ ନିର୍ଦ୍ଦିଷ୍ଟ ବିକଳ୍ପ ଭାବରେ ବ୍ୟବହାର କରନ୍ତୁ। ସମାଧାନକାରୀ ପସନ୍ଦଗୁଡିକ ସଜାଡିବା ପୂର୍ବରୁ କାର୍ଯ୍ୟ କରୁଥିବା ହୋଷ୍ଟ IPv6, କଣ୍ଟେନର egress/routing ଏବଂ ଫାୟାରୱାଲ ନିୟମ ନିଶ୍ଚିତ କରନ୍ତୁ। ଏକ ବ୍ୟକ୍ତିଗତ ULA ଠିକଣା ନିଜେ ସର୍ବସାଧାରଣ IPv6 ସଂଯୋଗ ସ୍ଥାପନ କରେ ନାହିଁ।
+[#12762](https://github.com/kumarsumit68439-code/nexus-ai/issues/12762) ର ସାମ୍ବାଦିକ କଣ୍ଟେନର IPv6 କୁ ସକ୍ଷମ କରି ଏବଂ glibc ଠିକଣା ଚୟନକୁ ପରିବର୍ତ୍ତନ କରି ସେମାନଙ୍କ ପରିବେଶରେ ପ୍ରବେଶକୁ ପୁନ restored ସ୍ଥାପିତ କଲା। ଏହାକୁ ଏକ ପରିବେଶ ନିର୍ଦ୍ଦିଷ୍ଟ ବିକଳ୍ପ ଭାବରେ ବ୍ୟବହାର କରନ୍ତୁ। ସମାଧାନକାରୀ ପସନ୍ଦଗୁଡିକ ସଜାଡିବା ପୂର୍ବରୁ କାର୍ଯ୍ୟ କରୁଥିବା ହୋଷ୍ଟ IPv6, କଣ୍ଟେନର egress/routing ଏବଂ ଫାୟାରୱାଲ ନିୟମ ନିଶ୍ଚିତ କରନ୍ତୁ। ଏକ ବ୍ୟକ୍ତିଗତ ULA ଠିକଣା ନିଜେ ସର୍ବସାଧାରଣ IPv6 ସଂଯୋଗ ସ୍ଥାପନ କରେ ନାହିଁ।
 
 ରଚନା ପୂର୍ବରୁ ଡିଫଲ୍ଟ ନେଟୱାର୍କ ସହିତ ସଂଲଗ୍ନ ହୋଇଥିବା ସେବାଗୁଡିକ ପାଇଁ, ଏହି ଖଣ୍ଡଟି ସେହି ନେଟୱାର୍କରେ IPv6 ସକ୍ଷମ କରିଥାଏ। ଆପଣଙ୍କର ଅବଶିଷ୍ଟ ସେବା, ପୋର୍ଟ, ଭଲ୍ୟୁମ୍ ଏବଂ ବିନ୍ୟାସକୁ ବଜାୟ ରଖନ୍ତୁ:
 

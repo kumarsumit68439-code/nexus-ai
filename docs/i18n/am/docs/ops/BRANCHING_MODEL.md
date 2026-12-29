@@ -53,7 +53,7 @@ flowchart LR
 የሚፈልጉትን ቅርንጫፍ ሊዋሃድ ይችላል ብለው ከመገመትዎ በፊት ክፍት ቅዝቃዜ እንዳለ ያረጋግጡ፡
 
 ```bash
-gh issue list --repo cheaper-inference/NexusAI --label release-freeze --state open
+gh issue list --repo kumarsumit68439-code/nexus-ai --label release-freeze --state open
 ```
 
 ውህደት ሜካኒክስ (ባለቤት `queue` መለያ → Mergify) በ [MERGE_TRAIN.md](./MERGE_TRAIN.md) ውስጥ ተመዝግቧል።

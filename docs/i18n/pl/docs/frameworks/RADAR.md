@@ -291,7 +291,7 @@ Promocje wymagają `live` w nagłówku i zwracają `wrong_tier` dla dowolnej inn
 
 `GET /health` kanału raportuje `starGate` z `mode` (`off` lub `enforce`) i `enforceAfter` (znacznik czasu lub `null`). Dostęp zmienia się tylko wtedy, gdy serwer kanałów informacyjnych ustawi `mode` na `enforce` i osiągnięty zostanie dowolny znacznik czasu `enforceAfter`. Gdy `enforceAfter` jest ustawione na `null`, egzekwowanie rozpoczyna się natychmiast.
 
-Po rozpoczęciu egzekwowania, aktualizacje katalogów na żywo, promocje, oferty i firma Intel wymagają gwiazdki w [repozytorium NexusAI GitHub](https://github.com/cheaper-inference/NexusAI). Strony publiczne, sumy katalogów i metodologia, skierowania i stan pasz są otwarte bez gwiazdki. Katalog wydań również pozostaje dostępny. Routing, `/v1/models` i `auto` korzystają z katalogu wydań.
+Po rozpoczęciu egzekwowania, aktualizacje katalogów na żywo, promocje, oferty i firma Intel wymagają gwiazdki w [repozytorium NexusAI GitHub](https://github.com/kumarsumit68439-code/nexus-ai). Strony publiczne, sumy katalogów i metodologia, skierowania i stan pasz są otwarte bez gwiazdki. Katalog wydań również pozostaje dostępny. Routing, `/v1/models` i `auto` korzystają z katalogu wydań.
 
 ### Autoryzuj i weryfikuj
 
@@ -471,7 +471,7 @@ Wszystkie punkty końcowe Radaru wymagają uwierzytelnienia za pośrednictwem `i
 
 ### Jak wysłać lead promocyjny
 
-Skorzystaj z [formularza kontaktowego dotyczącego promocji Radar na GitHub,](https://github.com/cheaper-inference/NexusAI/issues/new?template=promotion_lead.yml) aby poinformować nas o ofercie dostawcy. Wprowadź nazwę dostawcy, link do oferty na jego własnej stronie i zawartość oferty. Jeśli dostawca nie ma strony z ofertami, link do jego strony głównej i szczegółowo wyjaśnij, gdzie widziałeś ofertę.
+Skorzystaj z [formularza kontaktowego dotyczącego promocji Radar na GitHub,](https://github.com/kumarsumit68439-code/nexus-ai/issues/new?template=promotion_lead.yml) aby poinformować nas o ofercie dostawcy. Wprowadź nazwę dostawcy, link do oferty na jego własnej stronie i zawartość oferty. Jeśli dostawca nie ma strony z ofertami, link do jego strony głównej i szczegółowo wyjaśnij, gdzie widziałeś ofertę.
 
 Dodaj datę końcową, jeśli ją znasz, miejsce, w którym widziałeś ofertę i osobny link źródłowy, jeśli taki posiadasz. Wypełnij oba potwierdzenia. Pole wyboru nagrody jest opcjonalne. Pola linku polecającego i warunków programu polecającego są opcjonalne i publiczne.
 

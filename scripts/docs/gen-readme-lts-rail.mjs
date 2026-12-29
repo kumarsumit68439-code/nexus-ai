@@ -1,6 +1,6 @@
 // README "road to v3.9.0 LTS" rail in the Cheaper Inference UI Kit style: one horizontal rail
 // with the prepare window (v3.8.50–v3.8.54, solid ok line), the validation window
-// (v3.8.55–v3.8.59, dashed info line) and the v3.9.0 LTS node (accent, pulsing glow). A copper dot
+// (v1.0.0–v3.8.59, dashed info line) and the v3.9.0 LTS node (accent, pulsing glow). A copper dot
 // travels the rail left to right on a 10 s loop. Output is committed as
 // docs/diagrams/readme-lts-rail.svg; tests/unit/docs/readme-lts-rail-svg.test.ts fails when the
 // committed file no longer matches this generator.
@@ -30,9 +30,9 @@ const RAIL_END = 1072;
 const NODES = [
   { x: 132, v: "v3.8.50–.53", l1: "Registry, decomposition,", l2: "headless mode", kind: "prep" },
   { x: 280, v: "v3.8.54", l1: "Release infrastructure,", l2: "last prepare release", kind: "prep" },
-  { x: 412, v: "v3.8.55", l1: "Characterization", l2: "tests, boundaries", kind: "val" },
-  { x: 540, v: "v3.8.56", l1: "Canary and", l2: "performance baseline", kind: "val" },
-  { x: 668, v: "v3.8.57", l1: "Security and", l2: "compliance sweep", kind: "val" },
+  { x: 412, v: "v1.0.0", l1: "Characterization", l2: "tests, boundaries", kind: "val" },
+  { x: 540, v: "v1.0.0", l1: "Canary and", l2: "performance baseline", kind: "val" },
+  { x: 668, v: "v1.0.0", l1: "Security and", l2: "compliance sweep", kind: "val" },
   { x: 796, v: "v3.8.58", l1: "Dry run of", l2: "the 3.9.0 cut", kind: "val" },
   { x: 924, v: "v3.8.59", l1: "Final freeze,", l2: "GO / NO-GO", kind: "val" },
   { x: RAIL_END, v: "v3.9.0 LTS", l1: "stable/v3 line;", l2: "v4 opens on develop", kind: "lts" },
@@ -84,8 +84,8 @@ export async function renderReadmeLtsRail() {
     svgOpen({
       viewBox: `0 0 ${W} ${H}`,
       title:
-        "NexusAI release rail: v3.8.50 to v3.8.54 prepare, v3.8.55 to v3.8.59 validate, then v3.9.0 LTS.",
-      desc: "A horizontal rail. The prepare window (v3.8.50 to v3.8.54) is a solid line, the validation window (v3.8.55 to v3.8.59, fixes first, improvements still land) is a dashed line, and it ends at a pulsing v3.9.0 LTS node. A dot travels slowly along the rail from left to right. There is no v3.8.60.",
+        "NexusAI release rail: v3.8.50 to v3.8.54 prepare, v1.0.0 to v3.8.59 validate, then v3.9.0 LTS.",
+      desc: "A horizontal rail. The prepare window (v3.8.50 to v3.8.54) is a solid line, the validation window (v1.0.0 to v3.8.59, fixes first, improvements still land) is a dashed line, and it ends at a pulsing v3.9.0 LTS node. A dot travels slowly along the rail from left to right. There is no v3.8.60.",
       extraCss: EXTRA_CSS,
     }) +
       `  <defs>\n    <path id="lr-rail" d="M ${RAIL_START} ${RAIL_Y} L ${RAIL_END} ${RAIL_Y}"/>\n  </defs>\n` +

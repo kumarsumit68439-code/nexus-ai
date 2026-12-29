@@ -71,7 +71,7 @@ Claude Code-ը պետք է արձագանքի վերականգնված կոնֆ�
 
 > Սկզբում [վերականգնեք հաճախորդի կազմաձևումը](#revert-client-configuration), մինչ NexusAI դեռ աշխատում է:
 
-Համաշխարհային npm տեղադրումն ունի `nexusai uninstall` հրամանը (v3.8.56 +): Այն ջնջում է `nexusai` PM2 գործընթացը, եթե կա, և հեռացնում է գլոբալ npm փաթեթը։ Աղբյուրի վճարումից նույն ապատեղադրիչն աշխատում է որպես `npm run uninstall` և `npm run uninstall:full`: `npm run uninstall` բաց է թողնում գլոբալ փաթեթը, ուստի հեռացրեք մեկը `npm uninstall -g nexusai` ով:
+Համաշխարհային npm տեղադրումն ունի `nexusai uninstall` հրամանը (v1.0.0 +): Այն ջնջում է `nexusai` PM2 գործընթացը, եթե կա, և հեռացնում է գլոբալ npm փաթեթը։ Աղբյուրի վճարումից նույն ապատեղադրիչն աշխատում է որպես `npm run uninstall` և `npm run uninstall:full`: `npm run uninstall` բաց է թողնում գլոբալ փաթեթը, ուստի հեռացրեք մեկը `npm uninstall -g nexusai` ով:
 
 ### Պահպանեք Ձեր տվյալները
 
@@ -139,9 +139,9 @@ docker rm nexusai
 docker volume rm nexusai-data
 
 # (Optional) Remove the image
-docker rmi cheaperinference/nexusai:latest
+docker rmi kumarsumit68439-code/nexusai:latest
 # Older installs pulled the legacy name:
-docker rmi diegosouzapw/nexusai:latest
+docker rmi kumarsumit68439-code/nexusai:latest
 ```
 
 ### Docker Կազմել

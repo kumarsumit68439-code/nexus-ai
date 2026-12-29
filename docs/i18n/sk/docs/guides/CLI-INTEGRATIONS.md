@@ -244,7 +244,7 @@ Obe formy píšu jeden 5 ponor** autorizačný profil** a každé sedadlo `claud
 
 Kľúč API je odovzdaný 5dive** stdin** (`--api-key=-`), takže sa nikdy nezobrazí vo výstupe `ps`.
 
-Nasmerovanie profilu na NexusAI** kombo** skôr než jediný model je to, čo spôsobí zlyhanie poskytovateľa flotily: keď sa primárny koncový bod v polovici ťahu zaznamenaného na [#11578](https://github.com/cheaper-inference/NexusAI/issues/11578) zrútil, agent dokončil zostávajúce kroky v núdzovom režime a výpadok sa nikdy neobjavil.
+Nasmerovanie profilu na NexusAI** kombo** skôr než jediný model je to, čo spôsobí zlyhanie poskytovateľa flotily: keď sa primárny koncový bod v polovici ťahu zaznamenaného na [#11578](https://github.com/kumarsumit68439-code/nexus-ai/issues/11578) zrútil, agent dokončil zostávajúce kroky v núdzovom režime a výpadok sa nikdy neobjavil.
 
 ---
 

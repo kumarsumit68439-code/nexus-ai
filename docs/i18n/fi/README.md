@@ -10,7 +10,7 @@
 
 # NexusAI — Ilmainen AI-yhdyskäytävä
 
-**Tekijä: [Diego Souza](https://github.com/diegosouzapw)**
+**Tekijä: [Sumit Jilowa](https://github.com/kumarsumit68439-code)**
 
 <img src="../../diagrams/readme-hero.svg" width="100%" alt="NexusAI — Älä koskaan lopeta koodaamista. Jokainen tekoälytyökalu → 541 palveluntarjoajaa — 140+ ilmaistarjouksella — yhden päätepisteen kautta. Claude Code, Codex, Cursor, Cline, Copilot ja Antigravity yhdistettynä ilmaiseen Claudeen / GPT:hen / Geminiin automaattisella varalla käytettävällä reitityksellä. RTK + Caveman -pinottu pakkaus säästää 15–95 % tokeneista (~89 % keskimäärin) — rajat eivät tule koskaan vastaan. 541 tekoälypalveluntarjoajaa · 140+ ilmaistarjouksella · 22 reititysstrategiaa · aloitus 0 dollarilla. ~11,8 mrd ilmaista tokenia kuukaudessa, kun jokainen katalogirivi lasketaan mukaan, päättyneet tarjoukset mukaan lukien"/>
 
@@ -31,19 +31,19 @@ NexusAI tuo kymmenien tekoälypalveluntarjoajien ilmaiset käyttöoikeustasot yh
 
 [![npm-versio](https://img.shields.io/npm/v/nexusai?logo=npm&color=e5ac82&labelColor=20211c)](https://www.npmjs.com/package/nexusai)
 [![npm-lataukset kuukaudessa](https://img.shields.io/npm/dm/nexusai?label=npm%2Fmonth&logo=npm&color=e5ac82&labelColor=20211c)](https://www.npmjs.com/package/nexusai)
-[![Docker Hub](https://img.shields.io/docker/v/cheaperinference/nexusai?label=Docker%20Hub&logo=docker&color=e5ac82&labelColor=20211c)](https://hub.docker.com/r/cheaperinference/nexusai)
-[![Docker-pullaukset](https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2Fcheaper-inference%2FNexusAI%2FHEAD%2Fdocs%2Fbadges%2Fdocker-pulls.json&color=e5ac82&labelColor=20211c)](https://hub.docker.com/r/cheaperinference/nexusai)
-[![Viimeisin julkaisu](https://img.shields.io/github/v/release/cheaper-inference/NexusAI?label=latest%20release&logo=github&color=e5ac82&labelColor=20211c)](https://github.com/cheaper-inference/NexusAI/releases/latest)
-[![Julkaisuversion resurssilataukset](https://img.shields.io/github/downloads/cheaper-inference/NexusAI/total?style=flat&label=release%20asset%20downloads&logo=github&color=e5ac82&labelColor=20211c)](https://github.com/cheaper-inference/NexusAI/releases)
-[![Tähdet](https://img.shields.io/github/stars/cheaper-inference/NexusAI?style=flat&logo=github&logoColor=white&label=Stars&color=e5ac82&labelColor=20211c)](https://github.com/cheaper-inference/NexusAI)
+[![Docker Hub](https://img.shields.io/docker/v/kumarsumit68439-code/nexusai?label=Docker%20Hub&logo=docker&color=e5ac82&labelColor=20211c)](https://hub.docker.com/r/kumarsumit68439-code/nexusai)
+[![Docker-pullaukset](https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2Fcheaper-inference%2FNexusAI%2FHEAD%2Fdocs%2Fbadges%2Fdocker-pulls.json&color=e5ac82&labelColor=20211c)](https://hub.docker.com/r/kumarsumit68439-code/nexusai)
+[![Viimeisin julkaisu](https://img.shields.io/github/v/release/kumarsumit68439-code/nexus-ai?label=latest%20release&logo=github&color=e5ac82&labelColor=20211c)](https://github.com/kumarsumit68439-code/nexus-ai/releases/latest)
+[![Julkaisuversion resurssilataukset](https://img.shields.io/github/downloads/kumarsumit68439-code/nexus-ai/total?style=flat&label=release%20asset%20downloads&logo=github&color=e5ac82&labelColor=20211c)](https://github.com/kumarsumit68439-code/nexus-ai/releases)
+[![Tähdet](https://img.shields.io/github/stars/kumarsumit68439-code/nexus-ai?style=flat&logo=github&logoColor=white&label=Stars&color=e5ac82&labelColor=20211c)](https://github.com/kumarsumit68439-code/nexus-ai)
 [![Lisenssi: MIT](https://img.shields.io/badge/License-MIT-yellow.svg?style=flat-square&color=e5ac82&labelColor=20211c)](../../../LICENSE)
 
 <p align="center">
   <a href="https://www.npmjs.com/package/nexusai"><img src="../../assets/badges/npm.svg" height="48" alt="Asenna NexusAI npm:llä"/></a>
-  <a href="https://hub.docker.com/r/cheaperinference/nexusai"><img src="../../assets/badges/docker.svg" height="48" alt="Suorita NexusAI Dockerilla"/></a>
-  <a href="https://github.com/cheaper-inference/NexusAI/releases/latest"><img src="../../assets/badges/macos.svg" height="48" alt="Lataa NexusAI macOS:lle"/></a>
-  <a href="https://github.com/cheaper-inference/NexusAI/releases/latest"><img src="../../assets/badges/windows.svg" height="48" alt="Lataa NexusAI Windowsille"/></a>
-  <a href="https://github.com/cheaper-inference/NexusAI/releases/latest"><img src="../../assets/badges/linux.svg" height="48" alt="Lataa NexusAI Linuxille"/></a>
+  <a href="https://hub.docker.com/r/kumarsumit68439-code/nexusai"><img src="../../assets/badges/docker.svg" height="48" alt="Suorita NexusAI Dockerilla"/></a>
+  <a href="https://github.com/kumarsumit68439-code/nexus-ai/releases/latest"><img src="../../assets/badges/macos.svg" height="48" alt="Lataa NexusAI macOS:lle"/></a>
+  <a href="https://github.com/kumarsumit68439-code/nexus-ai/releases/latest"><img src="../../assets/badges/windows.svg" height="48" alt="Lataa NexusAI Windowsille"/></a>
+  <a href="https://github.com/kumarsumit68439-code/nexus-ai/releases/latest"><img src="../../assets/badges/linux.svg" height="48" alt="Lataa NexusAI Linuxille"/></a>
 </p>
 
 <br/>
@@ -151,8 +151,8 @@ NexusAI tuo kymmenien tekoälypalveluntarjoajien ilmaiset käyttöoikeustasot yh
 
 **👋 Seuraa ylläpitäjää — saat tiedon uusista palveluntarjoajista, julkaisuista ja vinkeistä ensimmäisten joukossa:**
 
-[![Seuraa Diegoa LinkedInissä](https://img.shields.io/badge/Follow_Diego_on-LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white&color=e5ac82&labelColor=20211c)](https://www.linkedin.com/in/diegosouzapw/)
-[![Seuraa käyttäjää @diegosouzapw GitHubissa](https://img.shields.io/github/followers/diegosouzapw?style=for-the-badge&logo=github&logoColor=white&label=Follow%20on%20GitHub&color=e5ac82&labelColor=20211c)](https://github.com/diegosouzapw)
+[![Seuraa Diegoa LinkedInissä](https://img.shields.io/badge/Follow_Diego_on-LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white&color=e5ac82&labelColor=20211c)](https://www.linkedin.com/in/kumarsumit68439-code/)
+[![Seuraa käyttäjää @kumarsumit68439-code GitHubissa](https://img.shields.io/github/followers/kumarsumit68439-code?style=for-the-badge&logo=github&logoColor=white&label=Follow%20on%20GitHub&color=e5ac82&labelColor=20211c)](https://github.com/kumarsumit68439-code)
 
 [![Discord](https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white&color=e5ac82&labelColor=20211c)](https://discord.gg/U47eFqAXCn)
 [![Telegram](https://img.shields.io/badge/Telegram-26A5E4?style=for-the-badge&logo=telegram&logoColor=white&color=e5ac82&labelColor=20211c)](https://t.me/nexusaiOficial)
@@ -162,10 +162,10 @@ NexusAI tuo kymmenien tekoälypalveluntarjoajien ilmaiset käyttöoikeustasot yh
 
 **Kysymykset, palveluntarjoajavinkit, etenemissuunnitelma ja tuki → [Discord](https://discord.gg/U47eFqAXCn) · [Telegram](https://t.me/nexusaiOficial) · WhatsApp [🌍 Global](https://chat.whatsapp.com/FvuCbrpZmQ6I85n2vW5QIC?s=cl&p=a&mlu=4) / [🇧🇷 Brasilia](https://chat.whatsapp.com/KWgatljAjmbELQory59Oti?s=cl&p=a&mlu=4) / [📢 Virallinen kanava](https://whatsapp.com/channel/0029VbDwC7A3wtb5PN6a5t2R) / [Portaali](https://portal.sthub.com.br/communities/groups/st-hub/channels/Nexusai-World-8kRjmK)**
 
-[![Tähdet](https://img.shields.io/github/stars/cheaper-inference/NexusAI?style=flat&logo=github&logoColor=white&label=Stars&color=e5ac82&labelColor=20211c)](https://github.com/cheaper-inference/NexusAI)
+[![Tähdet](https://img.shields.io/github/stars/kumarsumit68439-code/nexus-ai?style=flat&logo=github&logoColor=white&label=Stars&color=e5ac82&labelColor=20211c)](https://github.com/kumarsumit68439-code/nexus-ai)
 <a href="https://trendshift.io/repositories/23589" target="_blank"><img src="https://trendshift.io/api/badge/repositories/23589" alt="cheaper-inference%2FNexusAI | Trendshift" style="width: 250px; height: 55px;" width="250" height="55"/></a>
-[![Tähtihistorian sijoitus](https://api.star-history.com/badge?repo=cheaper-inference/NexusAI&theme=dark)](https://www.star-history.com/cheaper-inference/nexusai)
-[![olud.ai](https://olud.ai/badge.php?tool=diegosouzapw-nexusai)](https://olud.ai/project/diegosouzapw-nexusai.html)
+[![Tähtihistorian sijoitus](https://api.star-history.com/badge?repo=kumarsumit68439-code/nexus-ai&theme=dark)](https://www.star-history.com/cheaper-inference/nexusai)
+[![olud.ai](https://olud.ai/badge.php?tool=kumarsumit68439-code-nexusai)](https://olud.ai/project/kumarsumit68439-code-nexusai.html)
 [![GitHub-sijoitus](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fwww.nexusai.online%2Fdata%2Franking-badges.json&query=%24.values.globalRank&label=GitHub%20rank&logo=github&logoColor=white&color=e5ac82&labelColor=20211c)](https://www.nexusai.online/community/#ranking)
 [![Avoimen lähdekoodin LLM-yhdyskäytävät](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fwww.nexusai.online%2Fdata%2Franking-badges.json&query=%24.values.nichePosition&label=Open-source%20LLM%20gateways&color=e5ac82&labelColor=20211c)](https://www.nexusai.online/community/#ranking)
 
@@ -179,7 +179,7 @@ NexusAI tuo kymmenien tekoälypalveluntarjoajien ilmaiset käyttöoikeustasot yh
 
 ## Gateway kasvaa jatkuvasti
 
-<img src="../../diagrams/readme-lts-rail.svg" width="100%" alt="NexusAIn julkaisuhaara. Valmisteluikkuna: v3.8.50–v3.8.53 (rekisteri, hajotus, headless-tila) ja v3.8.54 (julkaisuinfrastruktuuri, viimeinen valmistelujulkaisu). Validointi-ikkuna, korjaukset ensin ja parannuksia julkaistaan edelleen: v3.8.55 karakterisointitestit ja rajat, v3.8.56 canary ja suorituskyvyn perustaso, v3.8.57 tietoturva- ja vaatimustenmukaisuustarkastus, v3.8.58 version 3.9.0 julkaisun harjoitus, v3.8.59 lopullinen jäädytys ja GO/NO-GO. Sen jälkeen v3.9.0 LTS: stable/v3-haara, ja v4 avautuu develop-haarassa. v3.8.60-versiota ei ole."/>
+<img src="../../diagrams/readme-lts-rail.svg" width="100%" alt="NexusAIn julkaisuhaara. Valmisteluikkuna: v3.8.50–v3.8.53 (rekisteri, hajotus, headless-tila) ja v3.8.54 (julkaisuinfrastruktuuri, viimeinen valmistelujulkaisu). Validointi-ikkuna, korjaukset ensin ja parannuksia julkaistaan edelleen: v1.0.0 karakterisointitestit ja rajat, v1.0.0 canary ja suorituskyvyn perustaso, v1.0.0 tietoturva- ja vaatimustenmukaisuustarkastus, v3.8.58 version 3.9.0 julkaisun harjoitus, v3.8.59 lopullinen jäädytys ja GO/NO-GO. Sen jälkeen v3.9.0 LTS: stable/v3-haara, ja v4 avautuu develop-haarassa. v3.8.60-versiota ei ole."/>
 
 <p align="center"><b><a href="../../../ROADMAP.md">Tiekartta</a></b> · <a href="../../ops/RELEASE_STRATEGY.md">Julkaisustrategia</a> · <a href="../../ops/LTS_GO_NO_GO.md">LTS GO/NO-GO -tarkistuslista</a> · <a href="SECURITY.md#lts-support-window-v39x">LTS-tuki-ikkuna</a></p>
 
@@ -386,7 +386,7 @@ Estetyt, vanhentuneet ja krediitittömät yhteydet ovat päätetiloja, eivät j�
   </a>
 </p>
 
-> **Haluatko liittyä avoimen lähdekoodin ystäväksi?** Nämä yritykset tukevat avointa lähdekoodia ja auttavat pitämään NexusAIn liikkeessä — ja kerromme julkisesti, mihin jokainen niiden meille antama token käytetään. Ota yhteyttä: [diegosouza.pw@outlook.com](mailto:diegosouza.pw@outlook.com)
+> **Haluatko liittyä avoimen lähdekoodin ystäväksi?** Nämä yritykset tukevat avointa lähdekoodia ja auttavat pitämään NexusAIn liikkeessä — ja kerromme julkisesti, mihin jokainen niiden meille antama token käytetään. Ota yhteyttä: [sumitjilowa34@gmail.com](mailto:sumitjilowa34@gmail.com)
 
 <table>
   <tr>
@@ -408,16 +408,16 @@ Estetyt, vanhentuneet ja krediitittömät yhteydet ovat päätetiloja, eivät j�
   </tr>
   <tr>
     <td align="center" width="150">
-      <a href="https://cheaperinference.com/?utm_source=nexusai">
+      <a href="https://kumarsumit68439-code.com/?utm_source=nexusai">
         <img src="../../../public/providers/cli-generic.svg" width="64" alt="Cheaper Inference"/>
       </a>
-      <br/><b>Cheaper Inference</b><br/><sub>cheaperinference.com</sub><br/><br/>
+      <br/><b>Cheaper Inference</b><br/><sub>kumarsumit68439-code.com</sub><br/><br/>
       <img src="https://img.shields.io/badge/Open_Source_Friend-31f889?style=flat-square&labelColor=04170d" alt="Avoimen lähdekoodin ystävä"/>
     </td>
     <td>
       Kiitos <b>Cheaper Inferencelle</b>, NexusAIn avoimen lähdekoodin ystävälle, tämän projektin tukemisesta! Cheaper Inference on kustannusten mukaan järjestetty yhdyskäytävä, joka jälleenmyy 42 huippumallia — Claude, GPT-5.x, Gemini, Kimi K3, GLM, DeepSeek, Grok ja MiniMax — yhden OpenAI-yhteensopivan päätepisteen kautta ja ohjaa jokaisen pyynnön halvimmalle kelvolliselle palveluntarjoajalle veloittamatta koskaan enempää kuin mallin valmistajan listahinta.
       <br/><br/>
-      <b>Ensiluokkainen tuki NexusAIssa:</b> Chat Completions, natiivi <code>/v1/responses</code>-päätepiste, konenäkö, työkalukutsut ja 3 kuvamallia (<code>grok-imagine</code>, <code>nano-banana-pro</code>, <code>nano-banana-2</code>, käytettävissä muodossa <code>cheaperinference/&lt;model&gt;</code>). <a href="https://cheaperinference.com/?utm_source=nexusai"><b>Hanki API-avain →</b></a>
+      <b>Ensiluokkainen tuki NexusAIssa:</b> Chat Completions, natiivi <code>/v1/responses</code>-päätepiste, konenäkö, työkalukutsut ja 3 kuvamallia (<code>grok-imagine</code>, <code>nano-banana-pro</code>, <code>nano-banana-2</code>, käytettävissä muodossa <code>kumarsumit68439-code/&lt;model&gt;</code>). <a href="https://kumarsumit68439-code.com/?utm_source=nexusai"><b>Hanki API-avain →</b></a>
     </td>
   </tr>
 </table>
@@ -464,11 +464,11 @@ NexusAI on MIT-lisensoitu ja sitä ylläpidetään avoimesti. Jos se säästää
 
 <table>
   <tr><th align="left">Menetelmä</th><th align="left">Sopii parhaiten</th><th align="left">Linkki</th></tr>
-  <tr><td nowrap><b>Anna repositoriolle tähti</b></td><td>Ilmaista, ja se parantaa näkyvyyttä</td><td><a href="https://github.com/cheaper-inference/NexusAI">Anna NexusAIlle tähti</a></td></tr>
-  <tr><td nowrap><b>GitHub Sponsors</b></td><td>Kertaluonteinen tai kuukausittainen. Henkilökohtaisten tilien sponsoroinneista ei peritä alustamaksua</td><td><a href="https://github.com/sponsors/diegosouzapw">github.com/sponsors/diegosouzapw</a></td></tr>
-  <tr><td nowrap><b>Ko-fi</b></td><td>Nopea kertaluonteinen tippi, lahjoittajan ei tarvitse rekisteröityä</td><td><a href="https://ko-fi.com/diegosouzapw">ko-fi.com/diegosouzapw</a></td></tr>
-  <tr><td nowrap><b>Buy Me a Coffee</b></td><td>Pieni, epämuodollinen ele</td><td><a href="https://www.buymeacoffee.com/diegosouzapw">buymeacoffee.com/diegosouzapw</a></td></tr>
-  <tr><td nowrap><b>Liberapay</b></td><td>Toistuva tuki, voittoa tavoittelemattoman tahon ylläpitämä</td><td><a href="https://liberapay.com/diegosouzapw">liberapay.com/diegosouzapw</a></td></tr>
+  <tr><td nowrap><b>Anna repositoriolle tähti</b></td><td>Ilmaista, ja se parantaa näkyvyyttä</td><td><a href="https://github.com/kumarsumit68439-code/nexus-ai">Anna NexusAIlle tähti</a></td></tr>
+  <tr><td nowrap><b>GitHub Sponsors</b></td><td>Kertaluonteinen tai kuukausittainen. Henkilökohtaisten tilien sponsoroinneista ei peritä alustamaksua</td><td><a href="https://github.com/sponsors/kumarsumit68439-code">github.com/sponsors/kumarsumit68439-code</a></td></tr>
+  <tr><td nowrap><b>Ko-fi</b></td><td>Nopea kertaluonteinen tippi, lahjoittajan ei tarvitse rekisteröityä</td><td><a href="https://ko-fi.com/kumarsumit68439-code">ko-fi.com/kumarsumit68439-code</a></td></tr>
+  <tr><td nowrap><b>Buy Me a Coffee</b></td><td>Pieni, epämuodollinen ele</td><td><a href="https://www.buymeacoffee.com/kumarsumit68439-code">buymeacoffee.com/kumarsumit68439-code</a></td></tr>
+  <tr><td nowrap><b>Liberapay</b></td><td>Toistuva tuki, voittoa tavoittelemattoman tahon ylläpitämä</td><td><a href="https://liberapay.com/kumarsumit68439-code">liberapay.com/kumarsumit68439-code</a></td></tr>
   <tr><td nowrap><b>Open Collective</b><br/><sub>yritykset, laskut</sub></td><td>Avautuu pian: yhteisö odottaa verotuksellisen isännän hyväksyntää eikä vielä vastaanota maksuja</td><td><a href="https://opencollective.com/nexusai">opencollective.com/nexusai</a></td></tr>
   <tr><td nowrap><b>PIX</b> (Brasilia)</td><td>Välitön, ei maksuja</td><td>Avain ja QR-koodi alla</td></tr>
   <tr><td nowrap><b>Kryptovaluutat</b></td><td>BTC, ETH, USDT-TRC20, USDC-Solana (Monero tulossa pian)</td><td>Osoitteet alla</td></tr>
@@ -506,7 +506,7 @@ Pix copia-e-cola:
 > [!IMPORTANT]
 > Lähetä kutakin kolikkoa vain ilmoitetussa verkossa. Väärässä verkossa tehty siirto voi johtaa varojen menettämiseen.
 
-Löysitkö virheen tai haluatko antaa palautetta? Avaa [keskustelu](https://github.com/cheaper-inference/NexusAI/discussions).
+Löysitkö virheen tai haluatko antaa palautetta? Avaa [keskustelu](https://github.com/kumarsumit68439-code/nexus-ai/discussions).
 
 <br/>
 
@@ -528,53 +528,53 @@ Yllä olevat luvut ovat peräisin tämän julkaisun mukana toimitetusta luettelo
 
 <a id="v3856"></a>
 
-### v3.8.56 (2026-12-24)
+### v1.0.0 (2026-12-24)
 
-Uusin julkaisu. [Julkaisutiedot](https://github.com/cheaper-inference/NexusAI/releases/tag/v3.8.56).
+Uusin julkaisu. [Julkaisutiedot](https://github.com/kumarsumit68439-code/nexus-ai/releases/tag/v1.0.0).
 
-- **Budjettisäännöt.** Aseta henkilökohtaiset kulutusrajat API-avainryhmille sekä jaetut poolit ja henkilökohtaiset ohitukset. Mikään ei muutu, ennen kuin luot säännön. [Budjettisäännöt](../../guides/BUDGET_RULES.md) · [PR #22334](https://github.com/cheaper-inference/NexusAI/pull/22334)
-- **Claude 5.6 -mallit.** Claude Opus 5.6 ja Claude Sonnet 5.6 ovat saatavilla palveluntarjoajilla Anthropic, Claude Code, Amazon Bedrock ja Vertex AI. Oletusmallit pysyvät samoina. [PR #23794](https://github.com/cheaper-inference/NexusAI/pull/23794)
-- **Pysyvä päättely.** Ota `/v1/responses`-päätepisteessä käyttöön pysyvä tila Codex app-server- ja OpenAI API -avaimella muodostettavissa yhteyksissä, jotta yksi pyyntö voi jatkaa päättelyä enintään 24 tunnin ajan. Käytä tässä versiossa suoratoistoa. [PR #23118](https://github.com/cheaper-inference/NexusAI/pull/23118)
-- **Oh My Pi.** Määritä ja käynnistä `omp` CLI:stä ja valitse kullekin sen roolille malli hallintapaneelissa. [CLI-integraatiot](docs/guides/CLI-INTEGRATIONS.md) · [PR #12816](https://github.com/cheaper-inference/NexusAI/pull/12816)
-- **Haku ja OCR.** Käytä DeepSeek Search- ja Fetch-rajapintoja tai lähetä asiakirjoja palveluihin OCR.space, LlamaParse, Datalab, Unstructured ja Nutrient. [Hakutyökalustudio](docs/frameworks/SEARCH_TOOLS_STUDIO.md#deepseek-search-and-fetch) · [PR #22790](https://github.com/cheaper-inference/NexusAI/pull/22790)
-- **Puhe ja paikalliset mallit.** Tekstistä puheeksi -toiminto tukee nyt Azure AI Speechia, Vercel AI Gatewayta ja paikallista Ollamaa. Jan, KoboldCpp, GPT4All, SGLang ja TabbyAPI liittyvät paikallisina keskustelusuoritusympäristöinä. [PR #18786](https://github.com/cheaper-inference/NexusAI/pull/18786) · [PR #22465](https://github.com/cheaper-inference/NexusAI/pull/22465)
-- **Ylläpito.** Webhook ilmoittaa tilin, jonka todennus epäonnistui. Kun palvelimella on niukasti resursseja, taustapyynnöt hylätään ennen vuorovaikutteisia pyyntöjä. [Webhookit](docs/frameworks/WEBHOOKS.md#connectionauth_failed) · [PR #22647](https://github.com/cheaper-inference/NexusAI/pull/22647)
+- **Budjettisäännöt.** Aseta henkilökohtaiset kulutusrajat API-avainryhmille sekä jaetut poolit ja henkilökohtaiset ohitukset. Mikään ei muutu, ennen kuin luot säännön. [Budjettisäännöt](../../guides/BUDGET_RULES.md) · [PR #22334](https://github.com/kumarsumit68439-code/nexus-ai/pull/22334)
+- **Claude 5.6 -mallit.** Claude Opus 5.6 ja Claude Sonnet 5.6 ovat saatavilla palveluntarjoajilla Anthropic, Claude Code, Amazon Bedrock ja Vertex AI. Oletusmallit pysyvät samoina. [PR #23794](https://github.com/kumarsumit68439-code/nexus-ai/pull/23794)
+- **Pysyvä päättely.** Ota `/v1/responses`-päätepisteessä käyttöön pysyvä tila Codex app-server- ja OpenAI API -avaimella muodostettavissa yhteyksissä, jotta yksi pyyntö voi jatkaa päättelyä enintään 24 tunnin ajan. Käytä tässä versiossa suoratoistoa. [PR #23118](https://github.com/kumarsumit68439-code/nexus-ai/pull/23118)
+- **Oh My Pi.** Määritä ja käynnistä `omp` CLI:stä ja valitse kullekin sen roolille malli hallintapaneelissa. [CLI-integraatiot](docs/guides/CLI-INTEGRATIONS.md) · [PR #12816](https://github.com/kumarsumit68439-code/nexus-ai/pull/12816)
+- **Haku ja OCR.** Käytä DeepSeek Search- ja Fetch-rajapintoja tai lähetä asiakirjoja palveluihin OCR.space, LlamaParse, Datalab, Unstructured ja Nutrient. [Hakutyökalustudio](docs/frameworks/SEARCH_TOOLS_STUDIO.md#deepseek-search-and-fetch) · [PR #22790](https://github.com/kumarsumit68439-code/nexus-ai/pull/22790)
+- **Puhe ja paikalliset mallit.** Tekstistä puheeksi -toiminto tukee nyt Azure AI Speechia, Vercel AI Gatewayta ja paikallista Ollamaa. Jan, KoboldCpp, GPT4All, SGLang ja TabbyAPI liittyvät paikallisina keskustelusuoritusympäristöinä. [PR #18786](https://github.com/kumarsumit68439-code/nexus-ai/pull/18786) · [PR #22465](https://github.com/kumarsumit68439-code/nexus-ai/pull/22465)
+- **Ylläpito.** Webhook ilmoittaa tilin, jonka todennus epäonnistui. Kun palvelimella on niukasti resursseja, taustapyynnöt hylätään ennen vuorovaikutteisia pyyntöjä. [Webhookit](docs/frameworks/WEBHOOKS.md#connectionauth_failed) · [PR #22647](https://github.com/kumarsumit68439-code/nexus-ai/pull/22647)
 
 <a id="v3855"></a>
 
-### v3.8.55 (2026-12-06)
+### v1.0.0 (2026-12-06)
 
-`nexusai launch` koodityökaluille, kustannus- ja tunnusrajat API-avainta kohti, valinnainen kirjautuminen pääsyavaimella, avainten haltijoille tarkoitettu opt-in-kiintiösivu, aikaperusteiset yhdistelmäaikataulut sekä Radar, joka ei enää tarvitse tukija-avainta. [Julkaisutiedot](https://github.com/cheaper-inference/NexusAI/releases/tag/v3.8.55).
+`nexusai launch` koodityökaluille, kustannus- ja tunnusrajat API-avainta kohti, valinnainen kirjautuminen pääsyavaimella, avainten haltijoille tarkoitettu opt-in-kiintiösivu, aikaperusteiset yhdistelmäaikataulut sekä Radar, joka ei enää tarvitse tukija-avainta. [Julkaisutiedot](https://github.com/kumarsumit68439-code/nexus-ai/releases/tag/v1.0.0).
 
 <a id="v3854"></a>
 
 ### v3.8.54 (2026-11-17)
 
-Auto-yhdistelmien tiliasetukset, `expiry-first`- ja `jev`-strategiat, päätepistekohtaiset yhdistelmät, uudelleenkäytettävät API-avainkäytännöt sekä kirjautuminen ChatGPT:llä tai Microsoft 365 Copilotilla. [Julkaisutiedot](https://github.com/cheaper-inference/NexusAI/releases/tag/v3.8.54).
+Auto-yhdistelmien tiliasetukset, `expiry-first`- ja `jev`-strategiat, päätepistekohtaiset yhdistelmät, uudelleenkäytettävät API-avainkäytännöt sekä kirjautuminen ChatGPT:llä tai Microsoft 365 Copilotilla. [Julkaisutiedot](https://github.com/kumarsumit68439-code/nexus-ai/releases/tag/v3.8.54).
 
 <a id="v3853"></a>
 
 ### v3.8.53 (2026-11-06)
 
-Uudistettu koontinäyttö, tiimien kustannuspaikat, Entra ID API-käyttöä varten, kaksivaiheinen koontinäyttöön kirjautuminen ja Kubernetes-luettelotiedostot. [Julkaisutiedot](https://github.com/cheaper-inference/NexusAI/releases/tag/v3.8.53).
+Uudistettu koontinäyttö, tiimien kustannuspaikat, Entra ID API-käyttöä varten, kaksivaiheinen koontinäyttöön kirjautuminen ja Kubernetes-luettelotiedostot. [Julkaisutiedot](https://github.com/kumarsumit68439-code/nexus-ai/releases/tag/v3.8.53).
 
 <a id="v3852"></a>
 
 ### v3.8.52 (2026-10-19)
 
-Headless-tila, mallien etsinnän suodattimet, avainkohtainen mallien kiinnittäminen, Nadir-reititin ja LLMLingua-pakkaussivuvaunu. [Julkaisutiedot](https://github.com/cheaper-inference/NexusAI/releases/tag/v3.8.52).
+Headless-tila, mallien etsinnän suodattimet, avainkohtainen mallien kiinnittäminen, Nadir-reititin ja LLMLingua-pakkaussivuvaunu. [Julkaisutiedot](https://github.com/kumarsumit68439-code/nexus-ai/releases/tag/v3.8.52).
 
 <a id="v3851"></a>
 
 ### v3.8.51 (2026-09-30)
 
-Tilausensisijainen reititys, `quota-weighted`-strategia, orkestroinnin koontinäyttö, laajennettu kielituki ja OpenCode v2 -laajennus. [Julkaisutiedot](https://github.com/cheaper-inference/NexusAI/releases/tag/v3.8.51).
+Tilausensisijainen reititys, `quota-weighted`-strategia, orkestroinnin koontinäyttö, laajennettu kielituki ja OpenCode v2 -laajennus. [Julkaisutiedot](https://github.com/kumarsumit68439-code/nexus-ai/releases/tag/v3.8.51).
 
 <a id="v3850"></a>
 
 ### v3.8.50 (2026-08-26)
 
-Modality Bridge, käytön mukaan otettava Radar-luettelo, OmniConductor-laivueen delegointi ja tuki työpöytäsovelluksen yhdistämiselle käynnissä olevaan palvelimeen. [Julkaisutiedot](https://github.com/cheaper-inference/NexusAI/releases/tag/v3.8.50).
+Modality Bridge, käytön mukaan otettava Radar-luettelo, OmniConductor-laivueen delegointi ja tuki työpöytäsovelluksen yhdistämiselle käynnissä olevaan palvelimeen. [Julkaisutiedot](https://github.com/kumarsumit68439-code/nexus-ai/releases/tag/v3.8.50).
 
 Katso [CHANGELOG.md](CHANGELOG.md) kaikista muutoksista ja [ROADMAP.md](../../../ROADMAP.md) suunnitelluista töistä.
 
@@ -825,9 +825,9 @@ Palveluntarjoajien rajat ja kelpoisuusehdot muuttuvat; tarkista palveluntarjoaja
 
 <p align="center">
   <a href="https://www.npmjs.com/package/nexusai"><img src="https://img.shields.io/npm/dm/nexusai?logo=npm&label=npm%20downloads&color=e5ac82&labelColor=20211c" alt="npm-lataukset kuukaudessa"/></a>
-  <a href="https://hub.docker.com/r/cheaperinference/nexusai"><img src="https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2Fcheaper-inference%2FNexusAI%2FHEAD%2Fdocs%2Fbadges%2Fdocker-pulls.json&color=e5ac82&labelColor=20211c" alt="diegosouzapw/nexusai- ja cheaperinference/nexusai-kuvien yhdistetyt Docker-lataukset"/></a>
-  <a href="https://github.com/cheaper-inference/NexusAI/releases"><img src="https://img.shields.io/github/downloads/cheaper-inference/NexusAI/total?logo=github&label=release%20asset%20downloads&color=e5ac82&labelColor=20211c" alt="GitHub-julkaisuresurssien lataukset"/></a>
-  <a href="https://open-vsx.org/extension/diegosouzapw/omnicopilot"><img src="https://img.shields.io/open-vsx/v/diegosouzapw/omnicopilot?label=OmniCopilot%20on%20Open%20VSX&color=e5ac82&labelColor=20211c" alt="OmniCopilotin versio Open VSX:ssä"/></a>
+  <a href="https://hub.docker.com/r/kumarsumit68439-code/nexusai"><img src="https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2Fcheaper-inference%2FNexusAI%2FHEAD%2Fdocs%2Fbadges%2Fdocker-pulls.json&color=e5ac82&labelColor=20211c" alt="kumarsumit68439-code/nexusai- ja kumarsumit68439-code/nexusai-kuvien yhdistetyt Docker-lataukset"/></a>
+  <a href="https://github.com/kumarsumit68439-code/nexus-ai/releases"><img src="https://img.shields.io/github/downloads/kumarsumit68439-code/nexus-ai/total?logo=github&label=release%20asset%20downloads&color=e5ac82&labelColor=20211c" alt="GitHub-julkaisuresurssien lataukset"/></a>
+  <a href="https://open-vsx.org/extension/kumarsumit68439-code/omnicopilot"><img src="https://img.shields.io/open-vsx/v/kumarsumit68439-code/omnicopilot?label=OmniCopilot%20on%20Open%20VSX&color=e5ac82&labelColor=20211c" alt="OmniCopilotin versio Open VSX:ssä"/></a>
   <a href="https://github.com/zoispag/nexusai-tray/releases"><img src="https://img.shields.io/github/downloads/zoispag/nexusai-tray/total?logo=apple&label=NexusAITray%20downloads&color=e5ac82&labelColor=20211c" alt="NexusAITray DMG -lataukset"/></a>
 </p>
 
@@ -836,10 +836,10 @@ Palveluntarjoajien rajat ja kelpoisuusehdot muuttuvat; tarkista palveluntarjoaja
 <table>
   <tr><th align="left">Alusta</th><th align="left">Asennus</th><th align="left">Huomautukset</th></tr>
   <tr><td align="left" nowrap><b>npm (Node.js)</b></td><td align="left" nowrap><code>npm install -g --ignore-scripts --include=optional nexusai</code> → <code>nexusai</code></td><td align="left">Windows, macOS ja Linux. Node.js <code>&gt;=22.22.2 &lt;23</code> tai <code>&gt;=24 &lt;27</code></td></tr>
-  <tr><td align="left" nowrap><b>Docker</b></td><td align="left"><code>docker run -d -p 20128:20128 -v nexusai-data:/app/data cheaperinference/nexusai:latest</code></td><td align="left"><code>linux/amd64</code> ja <code>linux/arm64</code>. Aiemmat kuvat ja <code>next</code>-kanava säilyvät osoitteessa <code>diegosouzapw/nexusai</code></td></tr>
+  <tr><td align="left" nowrap><b>Docker</b></td><td align="left"><code>docker run -d -p 20128:20128 -v nexusai-data:/app/data kumarsumit68439-code/nexusai:latest</code></td><td align="left"><code>linux/amd64</code> ja <code>linux/arm64</code>. Aiemmat kuvat ja <code>next</code>-kanava säilyvät osoitteessa <code>kumarsumit68439-code/nexusai</code></td></tr>
   <tr><td align="left" nowrap><b>Podman</b></td><td align="left" nowrap><code>podman compose</code> tai Quadlet</td><td align="left">Valmiit yksiköt sijaitsevat hakemistossa <a href="../../../contrib/podman/README.md"><code>contrib/podman</code></a></td></tr>
   <tr><td align="left" nowrap><b>Headless-palvelin / VPS</b></td><td align="left" nowrap><code>nexusai serve --headless</code></td><td align="left">Vain API, hallintapaneeli poissa käytöstä. Vahvistettu Compose-paketti sijaitsee hakemistossa <a href="../../../contrib/vps/README.md"><code>contrib/vps</code></a></td></tr>
-  <tr><td align="left" nowrap><b>Työpöytäsovellus (Electron)</b></td><td align="left" nowrap><a href="https://github.com/cheaper-inference/NexusAI/releases/latest">Lataa julkaisuista</a></td><td align="left">Windows <code>.exe</code>, macOS <code>.dmg</code> (Intel ja Apple Silicon), Linux <code>.AppImage</code> ja <code>.deb</code> (x64 ja arm64)</td></tr>
+  <tr><td align="left" nowrap><b>Työpöytäsovellus (Electron)</b></td><td align="left" nowrap><a href="https://github.com/kumarsumit68439-code/nexus-ai/releases/latest">Lataa julkaisuista</a></td><td align="left">Windows <code>.exe</code>, macOS <code>.dmg</code> (Intel ja Apple Silicon), Linux <code>.AppImage</code> ja <code>.deb</code> (x64 ja arm64)</td></tr>
   <tr><td align="left" nowrap><b>Järjestelmäalusta CLI:stä</b></td><td align="left" nowrap><code>nexusai serve --tray</code></td><td align="left">macOS, Windows ja graafinen Linux. Alustan valikosta voi avata hallintapaneelin ja lokit, ottaa automaattisen käynnistyksen käyttöön tai poistaa sen käytöstä sekä pysäyttää palvelimen</td></tr>
   <tr><td align="left" nowrap><b>macOS:n valikkorivi (NexusAITray)</b></td><td align="left" nowrap><code>brew install --cask zoispag/tap/nexusai-tray</code></td><td align="left">Yhteisön sovellus. Valvoo palvelinta ja päivittää sen automaattisesti. Apple Silicon, macOS 13+. <a href="#nexusaitray">Lisätietoja alla</a></td></tr>
   <tr><td align="left" nowrap><b>Linux-ilmaisin (nexusai-tray-linux)</b></td><td align="left" nowrap><a href="https://github.com/Susanthakuri92/nexusai-tray-linux">Asenna sen repositoriosta</a></td><td align="left">Yhteisön sovellus. KDE Plasma 6 -pienoisohjelma sekä Qt-ilmaisin GNOMEen, XFCE:lle ja laatoittaville ikkunanhallintaohjelmille. Valvoo palvelinta ja näyttää kiintiöt sekä lokit. Tekijä on testannut sen KDE Plasma 6:ssa</td></tr>
@@ -866,14 +866,14 @@ Kerätty 2026-12-23.
 | Mittari                                            |      Määrä | Laajuus                                                                                                 |
 | -------------------------------------------------- | ---------: | ------------------------------------------------------------------------------------------------------- |
 | npm-lataukset viimeisten 30 päivän aikana          |   249,000+ | `nexusai`, keräyspäivää edeltävät 30 päivää                                                           |
-| Docker-pullaukset, molemmat näköistiedostot        | 2,688,000+ | `diegosouzapw/nexusai` ja `cheaperinference/nexusai`, helmikuusta 2026 lähtien                      |
+| Docker-pullaukset, molemmat näköistiedostot        | 2,688,000+ | `kumarsumit68439-code/nexusai` ja `kumarsumit68439-code/nexusai`, helmikuusta 2026 lähtien                      |
 | Kaikki GitHub-julkaisuversion resurssien lataukset |   775,000+ | Asennusohjelmat sekä päivitysluettelot, lähdearkistot, SBOM-tiedostot ja valinnaiset paketit            |
 | Discord-jäsenet                                    |      2,578 | Projektin Discord-palvelimen jäsenet                                                                    |
 | Telegram-jäsenet                                   |      2,414 | Projektin Telegram-ryhmän jäsenet                                                                       |
 | WhatsApp-seuraajat                                 |        379 | Projektin WhatsApp-kanavan seuraajat                                                                    |
 | npm-lataukset ensimmäisestä julkaisusta lähtien    | 1,450,000+ | `nexusai`, 14. helmikuuta – 15. marraskuuta 2026                                                      |
-| Docker-pullaukset, historiallinen näköistiedosto   |  2,167,893 | `diegosouzapw/nexusai`, helmikuu – 29. marraskuuta 2026                                               |
-| Docker-pullaukset, organisaation näköistiedosto    |      7,906 | `cheaperinference/nexusai`, virallinen näköistiedosto, 16.–29. marraskuuta 2026                       |
+| Docker-pullaukset, historiallinen näköistiedosto   |  2,167,893 | `kumarsumit68439-code/nexusai`, helmikuu – 29. marraskuuta 2026                                               |
+| Docker-pullaukset, organisaation näköistiedosto    |      7,906 | `kumarsumit68439-code/nexusai`, virallinen näköistiedosto, 16.–29. marraskuuta 2026                       |
 | Työpöydän asennusohjelmien lataukset               |   201,000+ | `.exe`-, `.dmg`-, `.AppImage`- tai `.deb`-päätteiset julkaisuvarat, 283 julkaisua, 16. marraskuuta 2026 |
 | OmniCopilot, VS Code Marketplace                   |    54,400+ | Marketplace-`install`-tilasto, 2. joulukuuta 2026                                                       |
 | OmniCopilot, Open VSX                              |    23,800+ | Open VSX:n `downloadCount`, 2. joulukuuta 2026                                                          |
@@ -897,8 +897,8 @@ Asenna **OmniCopilot**, käynnistä NexusAI-palvelimesi (laajennus käyttää ol
 
 <table>
   <tr><th align="left">Kauppa</th><th align="left">Asennus</th><th align="left">Editorit</th><th align="right">Tilanne 2. joulukuuta 2026</th></tr>
-  <tr><td align="left" nowrap><b>VS Code Marketplace</b></td><td align="left"><a href="https://marketplace.visualstudio.com/items?itemName=diegosouzapw.omnicopilot">diegosouzapw.omnicopilot</a></td><td align="left">VS Code Stable ja Insiders</td><td align="right">54,400+ asennusta</td></tr>
-  <tr><td align="left" nowrap><b>Open VSX Registry</b></td><td align="left"><a href="https://open-vsx.org/extension/diegosouzapw/omnicopilot">diegosouzapw/omnicopilot</a></td><td align="left">Cursor, Windsurf, VSCodium, Theia, code-server, Gitpod, Antigravity, Kiro</td><td align="right">23,800+ latausta</td></tr>
+  <tr><td align="left" nowrap><b>VS Code Marketplace</b></td><td align="left"><a href="https://marketplace.visualstudio.com/items?itemName=kumarsumit68439-code.omnicopilot">kumarsumit68439-code.omnicopilot</a></td><td align="left">VS Code Stable ja Insiders</td><td align="right">54,400+ asennusta</td></tr>
+  <tr><td align="left" nowrap><b>Open VSX Registry</b></td><td align="left"><a href="https://open-vsx.org/extension/kumarsumit68439-code/omnicopilot">kumarsumit68439-code/omnicopilot</a></td><td align="left">Cursor, Windsurf, VSCodium, Theia, code-server, Gitpod, Antigravity, Kiro</td><td align="right">23,800+ latausta</td></tr>
 </table>
 
 <sub>Molempien kauppojen nykyinen julkaisu: <b>1.5.5</b> (julkaistu 13. joulukuuta 2026). Marketplace-asennukset ja Open VSX -lataukset ovat eri mittareita, eikä niitä lasketa yhteen. Haaran on toteutettava VS Coden chat-palveluntarjoajan API, jotta mallit tulevat näkyviin.</sub>
@@ -1259,7 +1259,7 @@ Käytä näitä vain asiakkaissa, jotka eivät voi liittää `Authorization: Bea
 
 ```bash
 docker run -d --name nexusai --restart unless-stopped --stop-timeout 40 \
-  -p 127.0.0.1:20128:20128 -v nexusai-data:/app/data cheaperinference/nexusai:latest
+  -p 127.0.0.1:20128:20128 -v nexusai-data:/app/data kumarsumit68439-code/nexusai:latest
 ```
 
 `:latest` seuraa korkeimman **julkaistun** vakaan SemVer-version tunnistetta. Se ei seuraa gitin `main`-haaraa. Kiinnitä GitOps-käyttöä varten versioon `:X.Y.Z`. Katso [Docker-julkaisukanavat](docs/guides/DOCKER_GUIDE.md#release-channels). Näköistiedosto kiinnittää arvon **`NEXUSAI_MEMORY_MB=1024`**. Se riittää hallintapaneeliin ja kevyeen keskusteluun. **Koodausagentit** (Claude Coden, Codexin, Grokin, … lähettämät pyynnöt osoitteeseen `POST /v1/responses`) tarvitsevat paljon suuremman V8-keon, tai prosessi antaa virheen `FATAL ERROR` noin 12 GiB:n kohdalla kahden päällekkäisen pitkän kontekstin aikana. Mitoita säilö keon kokoa suuremmaksi (natiivipuskurit sijaitsevat V8:n ulkopuolella):
@@ -1273,13 +1273,13 @@ docker run -d --name nexusai --restart unless-stopped --stop-timeout 40 \
 ```bash
 docker run -d --name nexusai --restart unless-stopped --stop-timeout 40 \
   -e NEXUSAI_MEMORY_MB=8192 --memory=10g \
-  -p 127.0.0.1:20128:20128 -v nexusai-data:/app/data cheaperinference/nexusai:latest
+  -p 127.0.0.1:20128:20128 -v nexusai-data:/app/data kumarsumit68439-code/nexusai:latest
 ```
 
 Koko taulukko: [Docker-opas — ajonaikainen RAM](docs/guides/DOCKER_GUIDE.md#runtime-ram-for-coding-agents).
 
-> **Dockerin esijulkaisukanava:** `diegosouzapw/nexusai:next` ja
-> `diegosouzapw/nexusai:next-web` seuraavat nykyistä oletushaaraa `release/v*`.
+> **Dockerin esijulkaisukanava:** `kumarsumit68439-code/nexusai:next` ja
+> `kumarsumit68439-code/nexusai:next-web` seuraavat nykyistä oletushaaraa `release/v*`.
 > Nämä muuttuvat tunnisteet on tarkoitettu vain julkaisemattomien korjausten testaamiseen,
 > eikä niitä **tueta tuotantokäytössä**. Katso
 > [Docker-julkaisukanavat](docs/guides/DOCKER_GUIDE.md#release-channels).
@@ -1437,7 +1437,7 @@ Tilannekuva 2026-12-23: **4,065 yksilöllistä videota** (YouTube 2,547 · TikTo
 
 ### Jos teit videon
 
-**Teitkö videon NexusAIsta?** Avaa [ongelma](https://github.com/cheaper-inference/NexusAI/issues/new) tai [keskustelu](https://github.com/cheaper-inference/NexusAI/discussions), jossa on linkki, niin lisäämme sen tänne.
+**Teitkö videon NexusAIsta?** Avaa [ongelma](https://github.com/kumarsumit68439-code/nexus-ai/issues/new) tai [keskustelu](https://github.com/kumarsumit68439-code/nexus-ai/discussions), jossa on linkki, niin lisäämme sen tänne.
 
 <br/>
 
@@ -1453,18 +1453,18 @@ Tilannekuva 2026-12-23: **4,065 yksilöllistä videota** (YouTube 2,547 · TikTo
 
 | Kanava                                               | Missä / miten                                                                                                                |
 | ---------------------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------- |
-| 💼 **LinkedIn** — seuraa ylläpitäjää                 | [linkedin.com/in/diegosouzapw](https://www.linkedin.com/in/diegosouzapw/)                                                    |
-| 🐙 **GitHub** — seuraa julkaisuja ja vinkkejä varten | [@diegosouzapw](https://github.com/diegosouzapw)                                                                             |
+| 💼 **LinkedIn** — seuraa ylläpitäjää                 | [linkedin.com/in/kumarsumit68439-code](https://www.linkedin.com/in/kumarsumit68439-code/)                                                    |
+| 🐙 **GitHub** — seuraa julkaisuja ja vinkkejä varten | [@kumarsumit68439-code](https://github.com/kumarsumit68439-code)                                                                             |
 | 💬 **Discord**                                       | [discord.gg/U47eFqAXCn](https://discord.gg/U47eFqAXCn)                                                                       |
 | ✈️ **Telegram**                                      | [t.me/nexusaiOficial](https://t.me/nexusaiOficial)                                                                       |
 | 🟢 **WhatsApp — 🌍 maailmanlaajuinen**               | [liity ryhmään](https://chat.whatsapp.com/FvuCbrpZmQ6I85n2vW5QIC?s=cl&p=a&mlu=4)                                             |
 | 🟢 **WhatsApp — 🇧🇷 Brasilia**                        | [liity ryhmään](https://chat.whatsapp.com/KWgatljAjmbELQory59Oti?s=cl&p=a&mlu=4)                                             |
 | 🌍 **Verkkosivusto**                                 | [nexusai.online](https://nexusai.online)                                                                                 |
 | 🌍 **🌍StHub NexusAI -yhteisö (maksuton)**         | [sthubin portaali](https://portal.sthub.com.br/communities/groups/st-hub/channels/Nexusai-World-8kRjmK)                    |
-| 📦 **Lähdekoodi**                                    | [github.com/cheaper-inference/NexusAI](https://github.com/cheaper-inference/NexusAI)                                     |
-| 🐛 **Ilmoita virheestä**                             | [avaa ongelma](https://github.com/cheaper-inference/NexusAI/issues) — liitä `npm run system-info` -tuloste                 |
+| 📦 **Lähdekoodi**                                    | [github.com/kumarsumit68439-code/nexus-ai](https://github.com/kumarsumit68439-code/nexus-ai)                                     |
+| 🐛 **Ilmoita virheestä**                             | [avaa ongelma](https://github.com/kumarsumit68439-code/nexus-ai/issues) — liitä `npm run system-info` -tuloste                 |
 | 🤝 **Osallistu**                                     | [CONTRIBUTING.md](CONTRIBUTING.md) · [Haaroitus- ja julkaisumalli](docs/ops/BRANCHING_MODEL.md) · valitse `good first issue` |
-| 💚 **Tue projektia**                                 | [Tapoja tukea ↑](#-support-nexusai) · [GitHub Sponsors](https://github.com/sponsors/diegosouzapw)                          |
+| 💚 **Tue projektia**                                 | [Tapoja tukea ↑](#-support-nexusai) · [GitHub Sponsors](https://github.com/sponsors/kumarsumit68439-code)                          |
 
 </div>
 
@@ -1477,7 +1477,7 @@ Tilannekuva 2026-12-23: **4,065 yksilöllistä videota** (YouTube 2,547 · TikTo
 
 ## Teknologiapino
 
-Mihin NexusAI perustuu, kuten [`package.json`](../../../package.json) määrittää haarassa `release/v3.8.56`.
+Mihin NexusAI perustuu, kuten [`package.json`](../../../package.json) määrittää haarassa `release/v1.0.0`.
 
 <table>
   <tr><th align="left">Taso</th><th align="left">Teknologia</th></tr>
@@ -1497,7 +1497,7 @@ Mihin NexusAI perustuu, kuten [`package.json`](../../../package.json) määritt�
   <tr><td nowrap><b>Testaus</b></td><td>Node.js-testiajo + Vitest + Playwright — yli 9 500 testitiedostoa hakemistossa <code>tests/</code> (yksikkö-, integraatio-, E2E-, tietoturva- ja ekosysteemitestit)</td></tr>
   <tr><td nowrap><b>Alustat</b></td><td>npm (Windows / macOS / Linux) · Docker (linux/amd64, linux/arm64) · Kubernetes (Kustomize + Helm) · työpöytä (Electron) · Android (Termux) · PWA</td></tr>
   <tr><td nowrap><b>CI/CD</b></td><td>GitHub Actions — npm-julkaisu Trusted Publishingin (OIDC) kautta ja Docker Hub -näköistiedostot julkaisun yhteydessä</td></tr>
-  <tr><td nowrap><b>Linkit</b></td><td><a href="https://nexusai.online">Verkkosivusto</a> · <a href="https://www.npmjs.com/package/nexusai">npm</a> · <a href="https://hub.docker.com/r/cheaperinference/nexusai">Docker Hub</a></td></tr>
+  <tr><td nowrap><b>Linkit</b></td><td><a href="https://nexusai.online">Verkkosivusto</a> · <a href="https://www.npmjs.com/package/nexusai">npm</a> · <a href="https://hub.docker.com/r/kumarsumit68439-code/nexusai">Docker Hub</a></td></tr>
 </table>
 
 <br/>
@@ -2205,7 +2205,7 @@ Sydämellinen kiitos ihmisille, jotka rahoittavat NexusAIa omista varoistaan —
 
 <sub>Julkiset GitHub Sponsors -sponsoroinnit tarkistettu uudelleen 17.11.2026 GitHub Sponsors GraphQL API:n kautta: 13 julkista sponsorointia (4 aktiivista, 9 aiempaa) yhteensä 17 sponsoroinnista. GitHubin <code>isActive</code>-tila määrittää yllä olevat aktiivisuusmerkinnät; aiempia julkisia kertaluonteisia tukijoita kiitetään edelleen, ja yksityiset sponsorit pysyvät nimettöminä. Ko-fi-, Buy Me a Coffee-, Liberapay-, PIX- ja kryptolahjoituksia ei ole lueteltu, koska niillä ei ole julkista sponsoritietuetta.</sub>
 
-<b><a href="https://github.com/sponsors/diegosouzapw">💖 Ryhdy sponsoriksi →</a></b> — jokainen dollari pitää NexusAIn ilmaisena ja riippumattomana.
+<b><a href="https://github.com/sponsors/kumarsumit68439-code">💖 Ryhdy sponsoriksi →</a></b> — jokainen dollari pitää NexusAIn ilmaisena ja riippumattomana.
 
 </div>
 
@@ -2219,7 +2219,7 @@ Sydämellinen kiitos ihmisille, jotka rahoittavat NexusAIa omista varoistaan —
 
 </div>
 
-[![Osallistujat](https://contrib.rocks/image?repo=cheaper-inference/NexusAI&max=1317&columns=20&anon=1)](https://github.com/cheaper-inference/NexusAI/graphs/contributors)
+[![Osallistujat](https://contrib.rocks/image?repo=kumarsumit68439-code/nexus-ai&max=1317&columns=20&anon=1)](https://github.com/kumarsumit68439-code/nexus-ai/graphs/contributors)
 
 <sub>Auditoitu 17.11.2026 version <code>release/v3.8.54</code> commitissa <code>a9539085bd</code> (13 520 commitia, koko historia): <b>1 317 normalisoitua ihmisen Git-identiteettiä</b> — 943 esiintyy commitien tekijöinä (ylläpitäjä mukaan lukien) ja 374 ainoastaan eksplisiittisissä <code>Co-authored-by</code>-jälkimerkinnöissä. Laskennassa käytetään <code>.mailmap</code>-tiedostoa, sähköpostiosoitteita verrataan kirjainkoosta riippumatta, numeeriset ja tavalliset GitHubin noreply-osoitteet yhdistetään vain, kun ne koodaavat saman käyttäjätunnuksen, ja laskennasta jätetään pois 138 botti-, agentti-, palvelu- ja paikkamerkki-identiteettiä sekä jälkimerkintöjen arvot, jotka eivät ole sähköpostiosoitteita. Tavallisia sähköpostiosoitteita ei yhdistetä pelkästään siksi, että niiden näyttönimet täsmäävät. Aiempi luku (1 074 commitissa <code>1c7135e0fb</code>) mitattiin historiasta, joka sisälsi vain 7 972 kyseisen commitin 12 041 commitista; tämän menetelmän uudelleenajo koko commitin <code>1c7135e0fb</code> historiassa antaa tulokseksi 1 235, joten kasvu johtuu uusista osallistujista eikä väljemmästä menetelmästä. Yllä oleva kuva on peräisin GitHub Contributors API -rajapinnasta (944 identiteettiä), ja siinä näkyy vähemmän kasvoja kuin Git-laskennassa.</sub>
 
@@ -2256,9 +2256,9 @@ gh release create "v${VERSION}" --title "v${VERSION}" --generate-notes
 
 <a href="https://www.star-history.com/?repos=cheaper-inference%2FNexusAI&type=date&legend=top-left">
  <picture>
-   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=cheaper-inference/NexusAI&type=date&theme=dark&legend=top-left" />
-   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=cheaper-inference/NexusAI&type=date&legend=top-left" />
-   <img alt="Tähtihistoriakaavio" src="https://api.star-history.com/chart?repos=cheaper-inference/NexusAI&type=date&legend=top-left" />
+   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=kumarsumit68439-code/nexus-ai&type=date&theme=dark&legend=top-left" />
+   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=kumarsumit68439-code/nexus-ai&type=date&legend=top-left" />
+   <img alt="Tähtihistoriakaavio" src="https://api.star-history.com/chart?repos=kumarsumit68439-code/nexus-ai&type=date&legend=top-left" />
  </picture>
 </a>
 
@@ -2270,11 +2270,11 @@ gh release create "v${VERSION}" --title "v${VERSION}" --generate-notes
 
 ## StarMapper
 
-<a href="https://starmapper.bruniaux.com/diegosouzapw/nexusai">
+<a href="https://starmapper.bruniaux.com/kumarsumit68439-code/nexusai">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://starmapper.bruniaux.com/api/map-image/diegosouzapw/nexusai?theme=dark" />
-    <source media="(prefers-color-scheme: light)" srcset="https://starmapper.bruniaux.com/api/map-image/diegosouzapw/nexusai?theme=light" />
-    <img alt="StarMapper" src="https://starmapper.bruniaux.com/api/map-image/diegosouzapw/nexusai" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://starmapper.bruniaux.com/api/map-image/kumarsumit68439-code/nexusai?theme=dark" />
+    <source media="(prefers-color-scheme: light)" srcset="https://starmapper.bruniaux.com/api/map-image/kumarsumit68439-code/nexusai?theme=light" />
+    <img alt="StarMapper" src="https://starmapper.bruniaux.com/api/map-image/kumarsumit68439-code/nexusai" />
   </picture>
 </a>
 </div>
@@ -2418,7 +2418,7 @@ MIT-lisenssi – katso lisätietoja kohdasta [LICENSE](../../../LICENSE).
 
 **[⬆ Takaisin alkuun](#nexusai--the-free-ai-gateway)** · Rakennettu ❤️:llä avoimen lähdekoodin tekoäly-yhteisölle.
 
-<sub>Tekijä: <a href="https://github.com/diegosouzapw">Diego Souza</a> · NexusAI v3.8.57 · Node ≥22.22.2 · MIT-lisenssi · <a href="https://nexusai.online">nexusai.online</a></sub>
+<sub>Tekijä: <a href="https://github.com/kumarsumit68439-code">Sumit Jilowa</a> · NexusAI v1.0.0 · Node ≥22.22.2 · MIT-lisenssi · <a href="https://nexusai.online">nexusai.online</a></sub>
 
 </div>
 <!-- GitHub Discussions käytössä yhteisön kysymyksiä ja vastauksia varten -->

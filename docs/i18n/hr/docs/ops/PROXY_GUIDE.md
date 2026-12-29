@@ -276,7 +276,7 @@ To se događa jednom prilikom prvog pokretanja nakon nadogradnje. Koristite `mig
 
 ## 1proxy Besplatno tržište proxy poslužitelja
 
-> 🆕** Doprinio [@oyi77](https://github.com/oyi77)** — PR [#1847](https://github.com/cheaper-inference/NexusAI/pull/1847) (Izdanje [#1788](https://github.com/cheaper-inference/NexusAI/issues/1788) )
+> 🆕** Doprinio [@oyi77](https://github.com/oyi77)** — PR [#1847](https://github.com/kumarsumit68439-code/nexus-ai/pull/1847) (Izdanje [#1788](https://github.com/kumarsumit68439-code/nexus-ai/issues/1788) )
 
 NexusAI se integrira s** [1proxy](https://1proxy-api.aitradepulse.com)** platforma zajednice za pružanje pristupa** stotine besplatnih provjerenih proxyja** iz cijelog svijeta. Ovo je savršeno za korisnike koji nemaju vlastitu proxy infrastrukturu.
 

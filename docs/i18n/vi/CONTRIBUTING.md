@@ -22,7 +22,7 @@ Thank you for your interest in contributing! This guide covers everything you ne
 ### Sao chép & Cài đặt
 
 ```bash
-git clone https://github.com/cheaper-inference/NexusAI.git
+git clone https://github.com/kumarsumit68439-code/nexus-ai.git
 cd NexusAI
 npm ci --ignore-scripts
 npm run setup:dev
@@ -408,7 +408,7 @@ Viết các kiểm thử đơn vị trong `tests/unit/`, tối thiểu bao gồm
 
 6. Mở PR và thêm `Closes #<issue>` vào mô tả của nó.
 
-[Báo cáo thay đổi đối với gói miễn phí](https://github.com/cheaper-inference/NexusAI/issues/new?template=free_tier_change.yml). Khi tính năng ghi vấn đề được bật, trình phát hiện hàng ngày sẽ mở ra các vấn đề `catalog-drift` mà bất kỳ ai cũng có thể xử lý.
+[Báo cáo thay đổi đối với gói miễn phí](https://github.com/kumarsumit68439-code/nexus-ai/issues/new?template=free_tier_change.yml). Khi tính năng ghi vấn đề được bật, trình phát hiện hàng ngày sẽ mở ra các vấn đề `catalog-drift` mà bất kỳ ai cũng có thể xử lý.
 
 ---
 
@@ -446,4 +446,4 @@ Sau đó, hãy sử dụng các skill `/deploy-vps-*-cc` để đồng bộ `dis
 - **tham khảo API** : Xem [`docs/reference/API_REFERENCE.md`](docs/reference/API_REFERENCE.md)
 - **Tài liệu bảo mật** : [`docs/security/CLI_TOKEN.md`](docs/security/CLI_TOKEN.md), [`docs/security/ROUTE_GUARD_TIERS.md`](docs/security/ROUTE_GUARD_TIERS.md), [`docs/security/ERROR_SANITIZATION.md`](docs/security/ERROR_SANITIZATION.md), [`docs/security/PUBLIC_CREDS.md`](docs/security/PUBLIC_CREDS.md)
 - **Tài liệu hoạt động** : [`docs/ops/SQLITE_RUNTIME.md`](docs/ops/SQLITE_RUNTIME.md)
-- **Vấn đề** : [github.com/cheaper-inference/NexusAI/issues](https://github.com/cheaper-inference/NexusAI/issues)
+- **Vấn đề** : [github.com/kumarsumit68439-code/nexus-ai/issues](https://github.com/kumarsumit68439-code/nexus-ai/issues)

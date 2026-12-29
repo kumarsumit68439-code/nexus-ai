@@ -215,7 +215,7 @@ livenessProbe:
 
 **Ne pas** point de Kubelet** vivacité** chez `/api/monitoring/health`. Ce chemin fait un vrai travail DB/monitoring et donnera des faux positifs sous charge.
 
-Connexes : [#10052](https://github.com/cheaper-inference/NexusAI/issues/10052) (sonde pendant que la boucle d'événements est occupée), [#9685](https://github.com/cheaper-inference/NexusAI/issues/9685) / [#10055](https://github.com/cheaper-inference/NexusAI/pull/10055) (porc de tarification du catalogue), [#10117](https://github.com/cheaper-inference/NexusAI/issues/10117) (porc du nombre de jetons de compression).
+Connexes : [#10052](https://github.com/kumarsumit68439-code/nexus-ai/issues/10052) (sonde pendant que la boucle d'événements est occupée), [#9685](https://github.com/kumarsumit68439-code/nexus-ai/issues/9685) / [#10055](https://github.com/kumarsumit68439-code/nexus-ai/pull/10055) (porc de tarification du catalogue), [#10117](https://github.com/kumarsumit68439-code/nexus-ai/issues/10117) (porc du nombre de jetons de compression).
 
 ### systemd watchdog (boucle d'événements gelée)
 

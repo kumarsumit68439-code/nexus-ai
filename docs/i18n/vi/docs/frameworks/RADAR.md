@@ -286,7 +286,7 @@ Quảng cáo yêu cầu `live` trong tiêu đề và trả về `wrong_tier` cho
 
 `GET /health` của nguồn cấp dữ liệu báo cáo `starGate` với `mode` (`off` hoặc `enforce`) và `enforceAfter` (dấu thời gian hoặc `null`). Quyền truy cập chỉ thay đổi khi máy chủ nguồn cấp dữ liệu đặt `mode` thành `enforce` và đã đạt đến bất kỳ dấu thời gian `enforceAfter`. Khi `enforceAfter` được đặt thành `null`, quá trình thực thi sẽ bắt đầu ngay lập tức.
 
-Sau khi quá trình thực thi bắt đầu, các bản cập nhật danh mục trực tiếp, chương trình khuyến mãi, ưu đãi và Intel yêu cầu một ngôi sao trên [kho lưu trữ NexusAI GitHub](https://github.com/cheaper-inference/NexusAI). Các trang công khai, tổng số danh mục và phương pháp, giới thiệu và trạng thái nguồn cấp dữ liệu được mở mà không có dấu sao. Danh mục phát hành cũng có sẵn. Định tuyến, `/v1/models` và `auto` sử dụng danh mục phát hành.
+Sau khi quá trình thực thi bắt đầu, các bản cập nhật danh mục trực tiếp, chương trình khuyến mãi, ưu đãi và Intel yêu cầu một ngôi sao trên [kho lưu trữ NexusAI GitHub](https://github.com/kumarsumit68439-code/nexus-ai). Các trang công khai, tổng số danh mục và phương pháp, giới thiệu và trạng thái nguồn cấp dữ liệu được mở mà không có dấu sao. Danh mục phát hành cũng có sẵn. Định tuyến, `/v1/models` và `auto` sử dụng danh mục phát hành.
 
 ### Ủy quyền và xác minh
 
@@ -455,7 +455,7 @@ Tất cả các điểm cuối của Radar đều yêu cầu xác thực thông 
 
 ### Cách gửi khách hàng tiềm năng khuyến mãi
 
-Sử dụng [biểu mẫu khách hàng tiềm năng về quảng cáo Radar trên GitHub](https://github.com/cheaper-inference/NexusAI/issues/new?template=promotion_lead.yml) để cho chúng tôi biết về ưu đãi của nhà cung cấp. Nhập tên nhà cung cấp, liên kết ưu đãi trên trang web của chính họ và ưu đãi bao gồm những gì. Nếu nhà cung cấp không có trang ưu đãi, hãy liên kết đến trang chủ của họ và giải thích chi tiết nơi bạn thấy ưu đãi.
+Sử dụng [biểu mẫu khách hàng tiềm năng về quảng cáo Radar trên GitHub](https://github.com/kumarsumit68439-code/nexus-ai/issues/new?template=promotion_lead.yml) để cho chúng tôi biết về ưu đãi của nhà cung cấp. Nhập tên nhà cung cấp, liên kết ưu đãi trên trang web của chính họ và ưu đãi bao gồm những gì. Nếu nhà cung cấp không có trang ưu đãi, hãy liên kết đến trang chủ của họ và giải thích chi tiết nơi bạn thấy ưu đãi.
 
 Thêm ngày kết thúc nếu bạn biết, nơi bạn nhìn thấy ưu đãi và liên kết nguồn riêng nếu có. Hoàn thành cả hai xác nhận. Hộp kiểm phần thưởng là tùy chọn. Các trường liên kết giới thiệu và điều khoản chương trình giới thiệu đều là tùy chọn và công khai.
 

@@ -275,7 +275,7 @@ Legacy key_value store → proxy_registry + proxy_assignments
 
 ## 1proxy 無料プロキシマーケットプレイス
 
-> 🆕 **[@oyi77](https://github.com/oyi77) による提供** — PR [#1847](https://github.com/cheaper-inference/NexusAI/pull/1847)（Issue [#1788](https://github.com/cheaper-inference/NexusAI/issues/1788)）
+> 🆕 **[@oyi77](https://github.com/oyi77) による提供** — PR [#1847](https://github.com/kumarsumit68439-code/nexus-ai/pull/1847)（Issue [#1788](https://github.com/kumarsumit68439-code/nexus-ai/issues/1788)）
 
 NexusAI は **[1proxy](https://1proxy-api.aitradepulse.com)** コミュニティプラットフォームと統合し、世界中から提供される **数百件の無料かつ検証済みのプロキシ** にアクセスできるようにします。独自のプロキシインフラストラクチャを持たないユーザーに最適です。
 

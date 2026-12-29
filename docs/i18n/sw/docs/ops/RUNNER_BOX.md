@@ -63,7 +63,7 @@ huripoti job kuwa imeghairiwa na listener hurudi mtandaoni yenyewe.
 `KillMode=process` chaguo-msingi ya runner huacha `Runner.Worker → npm → next-build`
 zikiendelea kutekelezwa wakati unit inaposimamishwa au kuanzishwa upya — build yatima huendelea kutumia RAM na
 CPU bila job iliyoambatishwa. Kila unit ya NexusAI ina faili ya nyongeza
-(`/etc/systemd/system/actions.runner.diegosouzapw-NexusAI.<name>.service.d/10-killmode.conf`)
+(`/etc/systemd/system/actions.runner.kumarsumit68439-code-NexusAI.<name>.service.d/10-killmode.conf`)
 yenye `KillMode=mixed`: SIGTERM hutumwa kwa listener kwanza, kisha SIGKILL kwa cgroup nzima wakati wa
 `TimeoutStop`. Huanza kutumika unit itakapoanzishwa upya mara inayofuata — anzisha upya **runner moja kwa
 wakati mmoja, wakati tu haitumiki**, huku ukaguzi wa kutotumika na uanzishaji upya vikiwa katika command moja.

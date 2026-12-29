@@ -39,7 +39,7 @@ docker run -d \
   --stop-timeout 40 \
   -p 20128:20128 \
   -v nexusai-data:/app/data \
-  cheaperinference/nexusai:latest
+  kumarsumit68439-code/nexusai:latest
 ```
 
 ## Atrof-muhit fayli bilan
@@ -55,7 +55,7 @@ docker run -d \
   --env-file .env \
   -p 20128:20128 \
   -v nexusai-data:/app/data \
-  cheaperinference/nexusai:latest
+  kumarsumit68439-code/nexusai:latest
 ```
 
 ## Docker Compose
@@ -324,7 +324,7 @@ Docker-da xotira harakati:
 
 ### Kodlash agentlari uchun ish vaqti RAM
 
-1 GiB Docker standarti ishlab chiqarish hajmi emas, balki dashboard/light-chat qavatdir. Uzoq `POST /v1/responses` jismlar (yuzlab xabarlar, o'nlab vositalar) siqish vaqtida bir nechta xotiradagi grafiklarni saqlaydi. Ikkita bir-biriga o'xshash ~ 3 MiB / ~ 750k token so'rovlari V8ni bir vaqtning o'zida bekor qildi.** 12 GiB** old-space (`FATAL ERROR: Reached heap limit`) va shuningdek, 16 GiB cgroup OOM urdi. [#7849](https://github.com/cheaper-inference/NexusAI/issues/7849) ga qarang.
+1 GiB Docker standarti ishlab chiqarish hajmi emas, balki dashboard/light-chat qavatdir. Uzoq `POST /v1/responses` jismlar (yuzlab xabarlar, o'nlab vositalar) siqish vaqtida bir nechta xotiradagi grafiklarni saqlaydi. Ikkita bir-biriga o'xshash ~ 3 MiB / ~ 750k token so'rovlari V8ni bir vaqtning o'zida bekor qildi.** 12 GiB** old-space (`FATAL ERROR: Reached heap limit`) va shuningdek, 16 GiB cgroup OOM urdi. [#7849](https://github.com/kumarsumit68439-code/nexus-ai/issues/7849) ga qarang.
 
 Hajmi** cgroup `--memory` to'pning ustida** — mahalliy buferlari, SQLite va siqish vositachilari V8 dan tashqarida joylashgan.
 
@@ -340,7 +340,7 @@ Yalang'och metalldagi `nexusai serve` `NEXUSAI_MEMORY_MB` bo'lganda ~ ning 35% R
 ```bash
 docker run -d --name nexusai --restart unless-stopped --stop-timeout 40 \
   -e NEXUSAI_MEMORY_MB=8192 --memory=10g \
-  -p 127.0.0.1:20128:20128 -v nexusai-data:/app/data cheaperinference/nexusai:latest
+  -p 127.0.0.1:20128:20128 -v nexusai-data:/app/data kumarsumit68439-code/nexusai:latest
 ```
 
 ## Muhim muhit o‘zgaruvchilari
@@ -386,12 +386,12 @@ docker compose --profile base up -d --build
 
 ### Oldindan yaratilgan ildiz tasviri + ish vaqti subpath
 
-Chop etilgan `cheaperinference/nexusai:*` tasvirlari domen ildizi uchun qurilgan. Siz hali ham ish vaqtida `NEXUSAI_BASE_PATH` o'rnatishingiz mumkin; konteyner ishga tushirilganda paketni bir marta yamaladi. Uni mos keladigan umumiy manba bilan bog'lang:
+Chop etilgan `kumarsumit68439-code/nexusai:*` tasvirlari domen ildizi uchun qurilgan. Siz hali ham ish vaqtida `NEXUSAI_BASE_PATH` o'rnatishingiz mumkin; konteyner ishga tushirilganda paketni bir marta yamaladi. Uni mos keladigan umumiy manba bilan bog'lang:
 
 ```yaml
 services:
   nexusai:
-    image: cheaperinference/nexusai:latest
+    image: kumarsumit68439-code/nexusai:latest
     environment:
       NEXUSAI_BASE_PATH: /nexusai
       NEXT_PUBLIC_BASE_URL: https://myhostname.example.com/nexusai
@@ -418,7 +418,7 @@ NexusAI Caddy-ning avtomatik SSL provayderi yordamida xavfsiz tarzda ochilishi m
 ```yaml
 services:
   nexusai:
-    image: cheaperinference/nexusai:latest
+    image: kumarsumit68439-code/nexusai:latest
     container_name: nexusai
     restart: unless-stopped
     volumes:
@@ -465,10 +465,10 @@ Endpoint tunnel panellarini (Cloudflare, Tailscale, ngrok) faol tunnel holatini 
 
 | Rasm                         | teg      | Hajmi             | Tavsif                                                         |
 | ---------------------------- | -------- | ----------------- | -------------------------------------------------------------- |
-| `cheaperinference/nexusai` | `latest` | ~ 530 MB siqilgan | Eng yuqori** nashr etilgan** barqaror SemVer (git `main` emas) |
-| `cheaperinference/nexusai` | `3.8.54` | ~ 530 MB siqilgan | GitOps uchun ushbu teg sinfini mahkamlang                      |
+| `kumarsumit68439-code/nexusai` | `latest` | ~ 530 MB siqilgan | Eng yuqori** nashr etilgan** barqaror SemVer (git `main` emas) |
+| `kumarsumit68439-code/nexusai` | `3.8.54` | ~ 530 MB siqilgan | GitOps uchun ushbu teg sinfini mahkamlang                      |
 
-Xuddi shu tasvirlar uchta repozitoriyda, bir xil arxitektura dayjestlari bilan chop etiladi: `cheaperinference/nexusai` (Docker Hub, Arzon xulosalar tashkiloti, 3.8.53 dan boshlab), `ghcr.io/cheaper-inference/nexusai` va eskirgan `diegosouzapw/nexusai` oʻzining tortishish tarixini saqlaydi va hali ham har bir nashrni oladi. Mavjud `diegosouzapw/nexusai` joylashtirishlari yangilanib turadi; tasvir nomini almashtirish ixtiyoriy. Quyidagi `:next` / `:next-web` pre-reliz kanali faqat `diegosouzapw/nexusai` va GHCR uchun nashr etiladi.
+Xuddi shu tasvirlar uchta repozitoriyda, bir xil arxitektura dayjestlari bilan chop etiladi: `kumarsumit68439-code/nexusai` (Docker Hub, Arzon xulosalar tashkiloti, 3.8.53 dan boshlab), `ghcr.io/cheaper-inference/nexusai` va eskirgan `kumarsumit68439-code/nexusai` oʻzining tortishish tarixini saqlaydi va hali ham har bir nashrni oladi. Mavjud `kumarsumit68439-code/nexusai` joylashtirishlari yangilanib turadi; tasvir nomini almashtirish ixtiyoriy. Quyidagi `:next` / `:next-web` pre-reliz kanali faqat `kumarsumit68439-code/nexusai` va GHCR uchun nashr etiladi.
 
 Ko'p platformali manifest: `linux/amd64` + `linux/arm64` mahalliy (Apple Silicon, AWS Graviton, Raspberry Pi). Docker mos keladigan arxitekturani avtomatik ravishda tanlaydi; ARM xostlarida AMD64 emulyatsiyasini majburlash kerak bo'lsa, `--platform linux/amd64` dan o'ting.
 
@@ -503,8 +503,8 @@ Agar siz ushbu provayderlardan foydalansangiz, — da bo'lgan kanalingizning `-w
 `next` kanali joriy standart `release/v*` bo'limiga har bir surishda qayta quriladi va AMD64 va ARM64 uchun chop etiladi. Eski texnik xizmat ko'rsatish shoxlari uni qayta yoza olmaydi. Kanal keyingi barqaror teg kesilgunga qadar faol reliz filialiga birlashtirilgan tuzatishlar uchun tortiladigan tasvirni taqdim etadi.
 
 ```bash
-docker pull diegosouzapw/nexusai:next
-docker pull diegosouzapw/nexusai:next-web
+docker pull kumarsumit68439-code/nexusai:next
+docker pull kumarsumit68439-code/nexusai:next-web
 ```
 
 Docker Compose uchun tanlangan profil tomonidan ishlatiladigan rasm tegini bekor qiling, keyin torting va xizmatni qayta yarating:
@@ -512,7 +512,7 @@ Docker Compose uchun tanlangan profil tomonidan ishlatiladigan rasm tegini bekor
 ```yaml
 services:
   nexusai:
-    image: diegosouzapw/nexusai:next
+    image: kumarsumit68439-code/nexusai:next
 ```
 
 ```bash
@@ -525,14 +525,14 @@ docker compose up -d
 `next` - suzuvchi pre-reliz kanali. U faol reliz bo'limiga har qanday surishda o'zgarishi mumkin va shunday bo'ladi** ishlab chiqarishda foydalanish uchun qo'llab-quvvatlanmaydi** . Muayyan tuzilishni baholashda tasvir dayjestini mahkamlang:
 
 ```bash
-docker pull diegosouzapw/nexusai:next
-docker image inspect diegosouzapw/nexusai:next --format '{{index .RepoDigests 0}}'
+docker pull kumarsumit68439-code/nexusai:next
+docker image inspect kumarsumit68439-code/nexusai:next --format '{{index .RepoDigests 0}}'
 ```
 
 Sinovdan oldin NexusAI ma'lumotlar hajmi yoki bog'langan ma'lumotlar katalogining zaxira nusxasini yarating. Orqaga qaytarish uchun avval ishlatilgan barqaror versiyani tiklang yoki konteynerni hazm qiling va qayta yarating:
 
 ```bash
-docker pull cheaperinference/nexusai:<stable-version>
+docker pull kumarsumit68439-code/nexusai:<stable-version>
 docker compose up -d
 ```
 
@@ -657,7 +657,7 @@ spec:
 
 `preStop` uyqusi kube xizmatining so'nggi nuqtalarini SIGTERM oldin tushirishga imkon beradi** yangi** trafik o'lish jarayoniga urishni to'xtatadi. Parvozdagi `/v1/responses` SSE og'ir vaznli kirish ijarasi (#11015) orqali `SHUTDOWN_TIMEOUT_MS` gacha (standart 30s) sarflanadi. Jarayonga yetib boradigan yangi so'rovlar `503` + `Retry-After: 5` oladi. O'zgartirish tayyor bo'lgunga qadar qayta yaratish bo'sh so'nggi nuqta bo'shlig'i prob noto'g'ri konfiguratsiyasi emas, balki SQLite topologiyasi bo'lgan qattiq uzilish — bo'lib qoladi.
 
-Tashqi Postgres / ko'p yozuvchi HA hisoblanadi** emas** hujjatlashtirilgan zaxira yo'li. Agar sizga HA kerak bo'lsa, bitta nusxani saqlang yoki loyiha sinovdan o'tkazgan va alohida hujjatlashtirilgan topologiyani ishga tushiring. Postgres/MySQL ishi [#8075](https://github.com/cheaper-inference/NexusAI/issues/8075) da yashaydi. Bu kemalar qadar, ko'paytirishning yagona qo'llab-quvvatlanadigan usuli** katta** `/v1/responses` sig'imi N mustaqil jarayon (keyingi bo'lim), bir jilddagi `replicas > 1` emas.
+Tashqi Postgres / ko'p yozuvchi HA hisoblanadi** emas** hujjatlashtirilgan zaxira yo'li. Agar sizga HA kerak bo'lsa, bitta nusxani saqlang yoki loyiha sinovdan o'tkazgan va alohida hujjatlashtirilgan topologiyani ishga tushiring. Postgres/MySQL ishi [#8075](https://github.com/kumarsumit68439-code/nexus-ai/issues/8075) da yashaydi. Bu kemalar qadar, ko'paytirishning yagona qo'llab-quvvatlanadigan usuli** katta** `/v1/responses` sig'imi N mustaqil jarayon (keyingi bo'lim), bir jilddagi `replicas > 1` emas.
 
 ## Kengaytirish: N mustaqil jarayon
 
@@ -667,11 +667,11 @@ Bitta Codex hisobining nusxalari uning bir martalik yangilanish tokenini mustaqi
 
 Passiv misol yangilash kerak bo'lganda ulanishni qayta o'qiydi va faqat boshqa, muddati tugamagan kirish tokenini qabul qiladi. Aks holda, ulanish muddati tugamasdan yoki o'chirilmasdan yoki yangilash-to'xtatuvchining xatosini hisoblamasdan yangilash o'chiriladi. Haqiqiy yuqori oqim autentifikatsiya xatoliklari hali ham oddiy nosozlik hisobi, eksponensial sovutish va oddiy mijoz xatosidan foydalanadi; hisobni o'chirish doimiy bo'lib qoladi. Kirish tokenlari muddati tugashidan oldin egasining aylantirilgan tokenlarini sinxronlashtiring (standart proaktiv yangilash muddati besh daqiqa) yoki Codex auth faylini qayta import qiling. Passiv importlar taqdim etilgan tokenlarni tokenning oxirgi nuqtasida tasdiqlamasdan saqlaydi. Qo'lda dashboard/API yangilash `409 refresh_disabled` ni qaytaradi; yangi OAuth loginlari o'zgarmadi. [Atrof-muhit ma'lumotnomasiga](../reference/ENVIRONMENT.md#passive-codex-token-refresh) qarang.
 
-Bitta tugun jarayoni** bitta V8 to'plami** . Ikkita bir-biriga o'xshash ~ 3 MiB / ~ 750k-token kodlash agenti `POST /v1/responses` (RTK + Caveman) bu yig'ilishni ~ 12 Gi (`FATAL ERROR: Reached heap limit`) da bekor qiladi va 16 Gi cguruhni OOM qilishi mumkin. [#7849](https://github.com/cheaper-inference/NexusAI/issues/7849) qarang. Bu o'lchov a** xotira byudjeti** ogohlantirish, ikki bir vaqtda uzoq `/v1/responses` bir mahsulot qattiq-max emas. Og'ir vaznli chatga kirish o'sha V8/cgroup shiftidan — o'lchamiga ega bo'lgan avtomatik qabul qilingan bayt byudjeti (`NEXUSAI_CHAT_MAX_INFLIGHT_BYTES`, `src/shared/middleware/admissionBudget.ts`) bilan bog'lanadi va uni yuqoriga ko'tarib (yoki eski `NEXUSAI_CHAT_MAX_HEAVY_IN_FLIGHT` so'rovlar soni chegarasini o'rnatish) allaqachon o'lchamdagi jarayonda bekor qilishni qaytadan kiritadi. Kichik chatlar, `/healthz`, `/v1/models` va MCP** emas** o'sha qopqoqda.
+Bitta tugun jarayoni** bitta V8 to'plami** . Ikkita bir-biriga o'xshash ~ 3 MiB / ~ 750k-token kodlash agenti `POST /v1/responses` (RTK + Caveman) bu yig'ilishni ~ 12 Gi (`FATAL ERROR: Reached heap limit`) da bekor qiladi va 16 Gi cguruhni OOM qilishi mumkin. [#7849](https://github.com/kumarsumit68439-code/nexus-ai/issues/7849) qarang. Bu o'lchov a** xotira byudjeti** ogohlantirish, ikki bir vaqtda uzoq `/v1/responses` bir mahsulot qattiq-max emas. Og'ir vaznli chatga kirish o'sha V8/cgroup shiftidan — o'lchamiga ega bo'lgan avtomatik qabul qilingan bayt byudjeti (`NEXUSAI_CHAT_MAX_INFLIGHT_BYTES`, `src/shared/middleware/admissionBudget.ts`) bilan bog'lanadi va uni yuqoriga ko'tarib (yoki eski `NEXUSAI_CHAT_MAX_HEAVY_IN_FLIGHT` so'rovlar soni chegarasini o'rnatish) allaqachon o'lchamdagi jarayonda bekor qilishni qaytadan kiritadi. Kichik chatlar, `/healthz`, `/v1/models` va MCP** emas** o'sha qopqoqda.
 
 ### Bitta jarayon: ikkitadan ortiq uzun `/v1/responses`
 
-A** sog'lom** jarayon ( `NEXUSAI_CHAT_ADMISSION_HEAP_SHED_RATIO` ostidagi yig'ma, standart `0.75`)** mumkin** jarayon boʻyicha parvoz-bayt byudjeti (`NEXUSAI_CHAT_MAX_INFLIGHT_BYTES` / #10110) hali ham joy boʻlsa, bir vaqtning oʻzida ikkitadan ortiq uzun `POST /v1/responses` ishga tushiring. `NEXUSAI_CHAT_LARGE_BODY_BYTES` (standart 256 KiB) yoki undan yuqori bo‘lgan jismlar tuzilmaviy talablar bilan bir xil og‘ir vaznli ijarani oladi va bir xil [#10437](https://github.com/cheaper-inference/NexusAI/pull/10437) `tryAcquireHealthyHeadroom` escape (`NEXUSAI_CHAT_ADMISSION_HEALTHY_HEADROOM`) dan foydalanadi. Bir vaqtning o'zida o'nlab uzoq SSE mijozlari (operatorlar ko'pincha 40-50 talab qiladi) - bu** xotira byudjeti** savol — hajmi uymoq + primary/headroom uyalar + `NEXUSAI_CHAT_MAX_INFLIGHT_BYTES` — emas qattiq "max 2" mahsulot chegarasi. Bosim ostidagi to'p hali ham qayta urinib ko'riladigan `503` bilan to'kiladi, shuning uchun #7849 qaytmaydi.
+A** sog'lom** jarayon ( `NEXUSAI_CHAT_ADMISSION_HEAP_SHED_RATIO` ostidagi yig'ma, standart `0.75`)** mumkin** jarayon boʻyicha parvoz-bayt byudjeti (`NEXUSAI_CHAT_MAX_INFLIGHT_BYTES` / #10110) hali ham joy boʻlsa, bir vaqtning oʻzida ikkitadan ortiq uzun `POST /v1/responses` ishga tushiring. `NEXUSAI_CHAT_LARGE_BODY_BYTES` (standart 256 KiB) yoki undan yuqori bo‘lgan jismlar tuzilmaviy talablar bilan bir xil og‘ir vaznli ijarani oladi va bir xil [#10437](https://github.com/kumarsumit68439-code/nexus-ai/pull/10437) `tryAcquireHealthyHeadroom` escape (`NEXUSAI_CHAT_ADMISSION_HEALTHY_HEADROOM`) dan foydalanadi. Bir vaqtning o'zida o'nlab uzoq SSE mijozlari (operatorlar ko'pincha 40-50 talab qiladi) - bu** xotira byudjeti** savol — hajmi uymoq + primary/headroom uyalar + `NEXUSAI_CHAT_MAX_INFLIGHT_BYTES` — emas qattiq "max 2" mahsulot chegarasi. Bosim ostidagi to'p hali ham qayta urinib ko'riladigan `503` bilan to'kiladi, shuning uchun #7849 qaytmaydi.
 
 Kimga** to'plamlarni ko'paytiring** (mustaqil V8 eski joylar)** bugun** :
 
@@ -692,7 +692,7 @@ Eskizni tuzing (ikkita to'plam, ikki jild — emas `deploy.replicas: 2`):
 ```yaml
 services:
   nexusai-a:
-    image: diegosouzapw/nexusai:3.8.49
+    image: kumarsumit68439-code/nexusai:3.8.49
     environment:
       DATA_DIR: /app/data
       NEXUSAI_MEMORY_MB: "12288"
@@ -701,7 +701,7 @@ services:
     volumes: [nexusai-a-data:/app/data]
     ports: ["20128:20128"]
   nexusai-b:
-    image: diegosouzapw/nexusai:3.8.49
+    image: kumarsumit68439-code/nexusai:3.8.49
     environment:
       DATA_DIR: /app/data
       NEXUSAI_MEMORY_MB: "12288"
@@ -714,7 +714,7 @@ volumes:
   nexusai-b-data:
 ```
 
-Jarayondagi zichlik ( HTTP izolyatsiyasini siqish) [#11023](https://github.com/cheaper-inference/NexusAI/issues/11023) teng. Umumiy chidamli holatdagi mantiqiy klasterlardan biri [#8075](https://github.com/cheaper-inference/NexusAI/issues/8075) dir.
+Jarayondagi zichlik ( HTTP izolyatsiyasini siqish) [#11023](https://github.com/kumarsumit68439-code/nexus-ai/issues/11023) teng. Umumiy chidamli holatdagi mantiqiy klasterlardan biri [#8075](https://github.com/kumarsumit68439-code/nexus-ai/issues/8075) dir.
 
 ## Docker ichidagi Gemini mintaqaviy xatolar
 
@@ -737,7 +737,7 @@ docker compose exec nexusai node -e 'require("node:dns").lookup("generativelangu
 
 ### Xost darajasidagi muqobil: ishlaydigan IPv6 va rezolyutsiya siyosati
 
-[#12762](https://github.com/cheaper-inference/NexusAI/issues/12762) muxbiri IPv6 konteynerini yoqish va glibc manzilini tanlashni o'zgartirish orqali o'z muhitiga kirishni tikladi. Buni atrof-muhitga xos alternativa sifatida ko'ring. Resolver parametrlarini sozlashdan oldin ishchi xost IPv6, konteyner egress/routing va xavfsizlik devori qoidalarini tasdiqlang. Shaxsiy ULA manzili o'z-o'zidan umumiy IPv6 ulanishini o'rnatmaydi.
+[#12762](https://github.com/kumarsumit68439-code/nexus-ai/issues/12762) muxbiri IPv6 konteynerini yoqish va glibc manzilini tanlashni o'zgartirish orqali o'z muhitiga kirishni tikladi. Buni atrof-muhitga xos alternativa sifatida ko'ring. Resolver parametrlarini sozlashdan oldin ishchi xost IPv6, konteyner egress/routing va xavfsizlik devori qoidalarini tasdiqlang. Shaxsiy ULA manzili o'z-o'zidan umumiy IPv6 ulanishini o'rnatmaydi.
 
 Compose standart tarmog‘iga allaqachon biriktirilgan xizmatlar uchun ushbu fragment o‘sha tarmoqdagi IPv6 yoqadi; xizmatingiz, portlar, hajmlar va konfiguratsiyaning qolgan qismini saqlab qoling:
 

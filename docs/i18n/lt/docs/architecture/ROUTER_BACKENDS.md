@@ -4,7 +4,7 @@
 
 ---
 
-> **Būsena:** Priimta ·** Kontekstas:** [#5670](https://github.com/cheaper-inference/NexusAI/issues/5670), [#5603](https://github.com/cheaper-inference/NexusAI/issues/5603) ·** Sutartis:** `domain/routing/routerBackends.ts` (įvestas registro — kodas patenka į [#5868](https://github.com/cheaper-inference/NexusAI/pull/5868) )
+> **Būsena:** Priimta ·** Kontekstas:** [#5670](https://github.com/kumarsumit68439-code/nexus-ai/issues/5670), [#5603](https://github.com/kumarsumit68439-code/nexus-ai/issues/5603) ·** Sutartis:** `domain/routing/routerBackends.ts` (įvestas registro — kodas patenka į [#5868](https://github.com/kumarsumit68439-code/nexus-ai/pull/5868) )
 
 Šis ADR nustato, kaip `ts` (native), `bifrost`, `cliproxy`, `9router` ir su VibeProxy suderinami varikliai yra susiję vienas su kitu, todėl bendradarbiai nustoja maišyti du architektūriškai skirtingus dalykus. Jame dokumentuojamas įvestas registras, įvestas maršrutizatoriaus-backend-registry, kaip vienintelis to modelio tiesos šaltinis.
 
@@ -34,7 +34,7 @@ nukreipimo posistemė, kuri (istoriškai) buvo tik `external`.
 
 ## Registras — vienintelis tiesos šaltinis
 
-`domain/routing/routerBackends.ts` sutartyje (kodas patenka į [#5868](https://github.com/cheaper-inference/NexusAI/pull/5868) ) vieną kartą deklaruojamas kiekvienas variklis, nurodant jo gyvavimo ciklą, galimybes, paslaugos tapatybę, numatytąjį prievadą, sveikatos konfigūraciją ir telemetrijos palaikymą. Vartotojai variklius ieško naudodami `getRouterBackend(id)`, `listRouterBackends()` ir `listRouterBackendsByCapability(cap)`, o ne specialius kiekvienos šoninės priekabos korpusus.
+`domain/routing/routerBackends.ts` sutartyje (kodas patenka į [#5868](https://github.com/kumarsumit68439-code/nexus-ai/pull/5868) ) vieną kartą deklaruojamas kiekvienas variklis, nurodant jo gyvavimo ciklą, galimybes, paslaugos tapatybę, numatytąjį prievadą, sveikatos konfigūraciją ir telemetrijos palaikymą. Vartotojai variklius ieško naudodami `getRouterBackend(id)`, `listRouterBackends()` ir `listRouterBackendsByCapability(cap)`, o ne specialius kiekvienos šoninės priekabos korpusus.
 
 | Backend     | Gyvenimo ciklas | Paslauga (A ašis) | Perdavimo užpakalinė dalis (B ašis) | Sveikata      | Numatytasis prievadas |
 | ----------- | --------------- | ----------------- | ----------------------------------- | ------------- | --------------------- |
@@ -44,7 +44,7 @@ nukreipimo posistemė, kuri (istoriškai) buvo tik `external`.
 | `9router`   | `supervised`    | `9router`         | — (tiekėjas)                        | `/api/health` | 20130                 |
 | `vibeproxy` | `external`      | —                 | — (tiekėjo adapteris)               | `/v1/models`  | —                     |
 
-¹ Bifrost reklama į `supervised` įterptąją paslaugą (installable/startable iš `/api/services/bifrost/`) stebima [#5817](https://github.com/cheaper-inference/NexusAI/pull/5817) ; kol susilieja, Bifrost yra `external` -only (pasiekiamas tik per `BIFROST_BASE_URL`).
+¹ Bifrost reklama į `supervised` įterptąją paslaugą (installable/startable iš `/api/services/bifrost/`) stebima [#5817](https://github.com/kumarsumit68439-code/nexus-ai/pull/5817) ; kol susilieja, Bifrost yra `external` -only (pasiekiamas tik per `BIFROST_BASE_URL`).
 
 `capabilities` (`chat`, `responses`, `streaming`, `tools`, `vision`, `oauth-backed`, `dashboard-embed`, `model-sync`, `native-hot-path`) leiskite skambintojams filtruoti pagal tai, ką iš tikrųjų gali atlikti variklis, o ne pagal kodavimą per ID šakas.
 
@@ -85,7 +85,7 @@ Tik perdavimo tarpinio serverio kelias `/api/v1/relay/chat/completions` pasirenk
   - `ts` / post-fallback: vietinis `open-sse` translator/executor dujotiekis.
 - **Atvėsinimas:** per-`baseUrl` gedimo vėsinimas `bifrostCooldown.ts`.
 
-Pasirinkimas yra** „viskas arba nieko“ šiandien estafečių lygyje** — nėra `release/v3.8.43` variklio keitimo pagal tiekėją arba pagal užklausą. Užklausos vartus prideda šoninio priekabos manifesto darbas ( [#5869](https://github.com/cheaper-inference/NexusAI/pull/5869) manifest + [#5870](https://github.com/cheaper-inference/NexusAI/pull/5870) `shouldTryBifrostForRequest`), kuris leidžia `auto` nukreipti tik manifestą atitinkančius teikėjus per Bifrost.
+Pasirinkimas yra** „viskas arba nieko“ šiandien estafečių lygyje** — nėra `release/v3.8.43` variklio keitimo pagal tiekėją arba pagal užklausą. Užklausos vartus prideda šoninio priekabos manifesto darbas ( [#5869](https://github.com/kumarsumit68439-code/nexus-ai/pull/5869) manifest + [#5870](https://github.com/kumarsumit68439-code/nexus-ai/pull/5870) `shouldTryBifrostForRequest`), kuris leidžia `auto` nukreipti tik manifestą atitinkančius teikėjus per Bifrost.
 
 ## Integravimas į valdymo skydelį
 

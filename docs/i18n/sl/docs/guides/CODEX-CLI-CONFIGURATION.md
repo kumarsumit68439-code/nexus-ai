@@ -478,7 +478,7 @@ Dve privzeti nastavitvi NexusAI lahko tiho sabotirata večurne seje Codex CLI. N
 | Seja še naprej preklaplja med računi/kontinuiteta predpomnilnika pozivov je izgubljena med obrati | Afiniteta seje TTL je `0` (onemogočeno)                                     | `sessionAffinityTtlMs`   |
 | Povezava prekine med sklepanjem brez poziva odjemalca                                             | Nedejavni nadzornik toka se je sprožil po 10 minutah brez navzgornjega dela | `STREAM_IDLE_TIMEOUT_MS` |
 
-Sorodne razprave: [#7126](https://github.com/cheaper-inference/NexusAI/discussions/7126) (dolga naloga pade), [#5718](https://github.com/cheaper-inference/NexusAI/discussions/5718) (zakaj je afiniteta privzeto izklopljena). Sledenje: [#7287](https://github.com/cheaper-inference/NexusAI/issues/7287).
+Sorodne razprave: [#7126](https://github.com/kumarsumit68439-code/nexus-ai/discussions/7126) (dolga naloga pade), [#5718](https://github.com/kumarsumit68439-code/nexus-ai/discussions/5718) (zakaj je afiniteta privzeto izklopljena). Sledenje: [#7287](https://github.com/kumarsumit68439-code/nexus-ai/issues/7287).
 
 ### 1. Afiniteta seje — pripnite en pogovor na en račun
 

@@ -17,7 +17,7 @@ De catalogus bevat** 45 Agentvaardigheden** (23 REST API + 21 CLI + 1 configurat
 - A** canonieke ID** (`omni-auth`, `cli-serve`, enz.)
 - A**SKILL.md** bestand in `skills/{id}/SKILL.md` met YAML frontmatter (`name`, `description`) + rich markdown body
 - **REST -eindpunten** (API vaardigheden) of**CLI subopdrachten** (CLI vaardigheden) afgeleid van het OpenAPI spec- en CLI -register
-- A**GitHub rauwe URL** voor live ophalen: `https://raw.githubusercontent.com/cheaper-inference/NexusAI/refs/heads/main/skills/{id}/SKILL.md`
+- A**GitHub rauwe URL** voor live ophalen: `https://raw.githubusercontent.com/kumarsumit68439-code/nexus-ai/refs/heads/main/skills/{id}/SKILL.md`
 
 ---
 
@@ -243,7 +243,7 @@ table = resp.json()["result"]["artifacts"][0]["content"]
 ### 4. Direct GitHub raw ophalen (geen server vereist)
 
 ```bash
-BASE="https://raw.githubusercontent.com/cheaper-inference/NexusAI/refs/heads/main/skills"
+BASE="https://raw.githubusercontent.com/kumarsumit68439-code/nexus-ai/refs/heads/main/skills"
 curl "${BASE}/omni-providers/SKILL.md"
 ```
 

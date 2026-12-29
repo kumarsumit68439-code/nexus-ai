@@ -22,7 +22,7 @@ Awọn “Beere awọn ẹnu-ọna alawọ ewe lori itusilẹ lọwọ” awọn
 2. Ṣii ibeere fifa ọkan fun ẹka ọkọ oju irin. Fidi PR yẹn pẹlu CI kikun tirẹ lori imọran ipilẹ lọwọlọwọ. Tun ṣayẹwo imọran ipilẹ ati awọn olori ọmọ ẹgbẹ ti a fọwọsi ṣaaju ibalẹ. Sọ ọkọ oju irin naa ati CI rẹ nigbati oludije ti a fọwọsi ba yipada.
 3. Gbe PR reluwe lọ pẹlu ifarapọ kan labẹ ipo isinyi to wulo. Ni ipo ifiwe, ọna ibalẹ `merge-ff` ti isinyi ṣe itọju awọn iṣẹ idapọ. Awọn olori ọmọ ẹgbẹ atilẹba ti o le de ọdọ lati ẹka itusilẹ. GitHub ṣe samisi ọmọ ẹgbẹ PRs bi a ti dapọ ati pe awọn iṣẹ ṣe idaduro awọn onkọwe wọn.
 
-Apeere ti gbogbo eniyan ni [PR #21071](https://github.com/cheaper-inference/NexusAI/pull/21071). O darapọ PRs ọmọ ẹgbẹ 18 o si balẹ pẹlu ifarapọ kan ni 2026-11-24.
+Apeere ti gbogbo eniyan ni [PR #21071](https://github.com/kumarsumit68439-code/nexus-ai/pull/21071). O darapọ PRs ọmọ ẹgbẹ 18 o si balẹ pẹlu ifarapọ kan ni 2026-11-24.
 
 Amuṣiṣẹpọ-pada lati `main` si ẹka itusilẹ t’okan tun gbele nipasẹ ifarapọ kan. Titọju idile `main` nilo fun awọn amuṣiṣẹpọ nigbamii. Wo [Iyasọtọ Worktree](WORKTREE_ISOLATION.md#sync-back-landings-are-merge-commits-never-squash).
 

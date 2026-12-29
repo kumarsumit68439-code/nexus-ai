@@ -57,8 +57,8 @@ působení ve funkci jmenovaného zástupce na online či prezenční akci.
 ## Vynucení
 
 Případy hrubého, obtěžujícího nebo jinak nepřijatelného chování lze nahlásit vedoucím komunit odpovědným za vymáhání prostřednictvím otevření soukromé bezpečnostní poradny na adrese
-<https://github.com/cheaper-inference/NexusAI/security/advisories/new>
-nebo zasláním e-mailu správci na adresu diegosouza.pw@outlook.com. Informace o incidentech citlivých na zabezpečení naleznete v [`SECURITY.md`](SECURITY.md). Všechny stížnosti budou rychle a spravedlivě přezkoumány a prošetřeny.
+<https://github.com/kumarsumit68439-code/nexus-ai/security/advisories/new>
+nebo zasláním e-mailu správci na adresu sumitjilowa34@gmail.com. Informace o incidentech citlivých na zabezpečení naleznete v [`SECURITY.md`](SECURITY.md). Všechny stížnosti budou rychle a spravedlivě přezkoumány a prošetřeny.
 
 Všichni vedoucí komunity jsou povinni respektovat soukromí a bezpečnost oznamovatele jakéhokoli incidentu.
 

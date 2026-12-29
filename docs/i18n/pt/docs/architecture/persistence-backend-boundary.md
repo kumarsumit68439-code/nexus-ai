@@ -5,7 +5,7 @@
 ---
 
 - **Estatuto:** — proposto requer a aprovação do mantenedor antes do início do trabalho em tempo de execução
-- **Problema de rastreio:** [#8075](https://github.com/cheaper-inference/NexusAI/issues/8075)
+- **Problema de rastreio:** [#8075](https://github.com/kumarsumit68439-code/nexus-ai/issues/8075)
 - **Âmbito:** Apenas arquitetura de persistência; esta decisão não adiciona ou seleciona uma base de dados externa
 
 ## Contexto

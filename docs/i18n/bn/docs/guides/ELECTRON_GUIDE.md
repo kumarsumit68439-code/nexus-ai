@@ -39,7 +39,7 @@ NexusAI একটি ক্রস-প্ল্যাটফর্ম ডেস্
 | `electron-builder` | `^26.18.0`                                                            |
 | `electron-updater` | `^6.8.11`                                                             |
 | `better-sqlite3`   | রুট `^13.0.3` (নোড-এপিআই পূর্বনির্মাণ করে — না Electron পুনর্নির্মাণ) |
-| অ্যাপ সংস্করণ      | `3.8.56`                                                              |
+| অ্যাপ সংস্করণ      | `1.0.0`                                                              |
 | অ্যাপ আইডি         | `online.nexusai.desktop`                                            |
 | পণ্যের নাম         | `NexusAI`                                                           |
 
@@ -208,7 +208,7 @@ spawn(process.execPath, [serverScript], {
 
 ## স্বয়ংক্রিয় আপডেট
 
-GitHub প্রদানকারীর সাথে `electron-updater` ব্যবহার করে (`cheaper-inference/NexusAI`)।
+GitHub প্রদানকারীর সাথে `electron-updater` ব্যবহার করে (`kumarsumit68439-code/nexus-ai`)।
 
 - `autoDownload = false`, `autoInstallOnAppQuit = true`
 - `update-status` IPC এর মাধ্যমে রেন্ডারারের কাছে ইভেন্ট ফরওয়ার্ড করা হয়েছে : `checking`, `available`, `not-available`, `downloading` ( `percent` সহ ), `downloaded`, `error`
@@ -327,7 +327,7 @@ AppImage স্বাক্ষর হল ঐচ্ছিক — সেট `LINUX
 - `NexusAI-X.Y.Z-mac.dmg`, `NexusAI-X.Y.Z-arm64-mac.dmg` (macOS)
 - `NexusAI-X.Y.Z.AppImage`, `nexusai-desktop_X.Y.Z_amd64.deb` (Linux)
 
-রিলিজগুলি GitHub রিলিজে প্রকাশিত হয় (`cheaper-inference/NexusAI`), যেখানে `electron-updater` নতুন সংস্করণের জন্য পরীক্ষা করে।
+রিলিজগুলি GitHub রিলিজে প্রকাশিত হয় (`kumarsumit68439-code/nexus-ai`), যেখানে `electron-updater` নতুন সংস্করণের জন্য পরীক্ষা করে।
 
 ## সমস্যা সমাধান
 

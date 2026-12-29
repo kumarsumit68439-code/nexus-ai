@@ -191,7 +191,7 @@ Punkty dotykowe:
 
 - `open-sse/executors/antigravity.ts` — czyta `process.env.ANTIGRAVITY_CREDITS`
 - `src/lib/oauth/providers/antigravity.ts` — poświadczenie hydrauliki
-- Oryginalny raport z incydentu: Dyskusja [#1183](https://github.com/cheaper-inference/NexusAI/discussions/1183)
+- Oryginalny raport z incydentu: Dyskusja [#1183](https://github.com/kumarsumit68439-code/nexus-ai/discussions/1183)
 
 ### Opcjonalny wózek boczny Go TLS dla profilu `cli`
 

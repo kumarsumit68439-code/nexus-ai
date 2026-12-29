@@ -71,7 +71,7 @@ Radni direktorij se razlikuje između strojeva, tako da se isti repozitorij mož
 | Zaglavlje                  | Vrijednost                                                             |
 | -------------------------- | ---------------------------------------------------------------------- |
 | `x-nexusai-project`      | Naziv projekta, npr. `nexusai`                                       |
-| `x-nexusai-project-repo` | Normalizirani daljinski, npr. `github.com/cheaper-inference/NexusAI` |
+| `x-nexusai-project-repo` | Normalizirani daljinski, npr. `github.com/kumarsumit68439-code/nexus-ai` |
 
 Oba se čitaju samo radi atribucije; nikad se ne prosljeđuju uzlaznom davatelju.
 

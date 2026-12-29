@@ -5,7 +5,7 @@
 ---
 
 - **Stato:** — proposta richiede l'approvazione del manutentore prima che inizi il lavoro di runtime
-- **Problema di monitoraggio:** [#8075](https://github.com/cheaper-inference/NexusAI/issues/8075)
+- **Problema di monitoraggio:** [#8075](https://github.com/kumarsumit68439-code/nexus-ai/issues/8075)
 - **Ambito:** Solo architettura di persistenza; questa decisione non aggiunge né seleziona un database esterno
 
 ## Contesto

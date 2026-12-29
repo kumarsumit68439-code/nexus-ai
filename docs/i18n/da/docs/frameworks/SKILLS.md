@@ -133,7 +133,7 @@ På en ikke-streaming-anmodning afhænger hvad der sker, efter at modellen kalde
 - **Flag fra (standard).** NexusAI kører færdigheden og tilføjer resultatet til svaret, som beskrevet i [Tool Call Interception](#tool-call-interception), men det kalder ikke modellen igen, så modellen ser aldrig resultatet. Ved Chat-afslutninger ender svaret stadig med modellens værktøjskald (`finish_reason: "tool_calls"`) og bærer output i `tool_results`. For at fortsætte skal klienten selv sende resultatet tilbage.
 - **Flag på.** For chat-afslutninger (`/v1/chat/completions`) og Anthropic -meddelelser (`/v1/messages`), sender NexusAI færdighedsresultaterne tilbage til modellen og returnerer modellens næste svar (`src/lib/skills/serverOwnedToolLoop.ts`). Den foretager højst 3 opfølgende opkald (`MAX_FOLLOW_UPS`) inden for et 120-sekunders budget (`LOOP_BUDGET_MS`). Sløjfen stopper tidligt, og svaret bærer de færdighedsresultater, der er indsamlet hidtil, når modellen også kalder et værktøj, som klienten har erklæret, når værktøjsoutputtet når sin størrelsesgrænse, eller når opfølgningsantallet eller tidsbudgettet løber ud.
 
-Løkken kører kun for de to APIs. Den kører aldrig for streaminganmodninger eller for svarene API (`/v1/responses`), hvad end flaget siger (`open-sse/handlers/chatCore/serverOwnedToolLoopGate.ts`). At køre det på streaminganmodninger spores i [#22478](https://github.com/cheaper-inference/NexusAI/issues/22478).
+Løkken kører kun for de to APIs. Den kører aldrig for streaminganmodninger eller for svarene API (`/v1/responses`), hvad end flaget siger (`open-sse/handlers/chatCore/serverOwnedToolLoopGate.ts`). At køre det på streaminganmodninger spores i [#22478](https://github.com/kumarsumit68439-code/nexus-ai/issues/22478).
 
 ---
 

@@ -58,7 +58,7 @@ runner のデフォルトである `KillMode=process` では、ユニットを�
 `Runner.Worker → npm → next-build` が動作し続けます。孤立した build が、ジョブが紐付いていないまま RAM と
 CPU を消費し続けます。すべての NexusAI ユニットには、
 `KillMode=mixed` を設定する drop-in
-（`/etc/systemd/system/actions.runner.diegosouzapw-NexusAI.<name>.service.d/10-killmode.conf`）
+（`/etc/systemd/system/actions.runner.kumarsumit68439-code-NexusAI.<name>.service.d/10-killmode.conf`）
 があります。まず listener に SIGTERM を送り、`TimeoutStop` の時点で cgroup 全体に
 SIGKILL を送ります。この設定は、ユニットの次回再起動時に有効になります。**一度に 1 つの runner のみを、アイドル時に限って**再起動し、アイドル確認と再起動を同じコマンド内で実行してください。
 

@@ -62,8 +62,8 @@ representant vid ett evenemang online eller på plats.
 ## Tillämpning
 
 Fall av kränkande, trakasserande eller på annat sätt oacceptabelt beteende kan rapporteras till de samhällsledare som ansvarar för efterlevnaden genom att öppna en privat säkerhetsrådgivning på
-<https://github.com/cheaper-inference/NexusAI/security/advisories/new>
-eller genom att maila underhållaren på diegosouza.pw@outlook.com. För säkerhetskänsliga incidenter, se [`SECURITY.md`](SECURITY.md). Alla klagomål kommer att granskas och utredas snabbt och rättvist.
+<https://github.com/kumarsumit68439-code/nexus-ai/security/advisories/new>
+eller genom att maila underhållaren på sumitjilowa34@gmail.com. För säkerhetskänsliga incidenter, se [`SECURITY.md`](SECURITY.md). Alla klagomål kommer att granskas och utredas snabbt och rättvist.
 
 Alla samhällsledare är skyldiga att respektera integriteten och säkerheten för reportern av varje incident.
 

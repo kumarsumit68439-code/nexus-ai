@@ -277,7 +277,7 @@ Tai nutinka vieną kartą pirmą kartą paleidžiant po atnaujinimo. Norėdami p
 
 ## 1proxy Nemokama tarpinio serverio prekyvietė
 
-> 🆕** Prisidėjo [@oyi77](https://github.com/oyi77)** — PR [#1847](https://github.com/cheaper-inference/NexusAI/pull/1847) ( [#1788](https://github.com/cheaper-inference/NexusAI/issues/1788) problema)
+> 🆕** Prisidėjo [@oyi77](https://github.com/oyi77)** — PR [#1847](https://github.com/kumarsumit68439-code/nexus-ai/pull/1847) ( [#1788](https://github.com/kumarsumit68439-code/nexus-ai/issues/1788) problema)
 
 NexusAI integruojasi su** [1 tarpinis serveris](https://1proxy-api.aitradepulse.com)** bendruomenės platforma, prie kurios galima suteikti prieigą** šimtai nemokamų, patvirtintų tarpinių serverių** iš viso pasaulio. Tai puikiai tinka vartotojams, kurie neturi savo tarpinio serverio infrastruktūros.
 

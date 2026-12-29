@@ -10,7 +10,7 @@
 
 # NexusAI — 免費 AI 閘道
 
-**由 [Diego Souza](https://github.com/diegosouzapw) 建立**
+**由 [Sumit Jilowa](https://github.com/kumarsumit68439-code) 建立**
 
 <img src="../../diagrams/readme-hero.svg" width="100%" alt="NexusAI — 永不停止編碼。每個 AI 工具 → 541 個提供者 — 其中 140+ 提供免費方案 — 透過單一端點使用。將 Claude Code、Codex、Cursor、Cline、Copilot 與 Antigravity 導入免費的 Claude / GPT / Gemini，並自動回退。RTK + Caveman 堆疊式壓縮可節省 15–95% 的 token（平均約 89%）— 永遠不會觸及限制。541 個 AI 提供者 · 140+ 提供免費方案 · 22 種路由策略 · $0 即可開始。每月約 11.8B 個免費 token，累計目錄中的每一列，包含已結束的方案"/>
 
@@ -31,19 +31,19 @@ NexusAI 將數十個 AI 提供者的免費方案置於單一 `/v1` API 之後，
 
 [![npm 版本](https://img.shields.io/npm/v/nexusai?logo=npm&color=e5ac82&labelColor=20211c)](https://www.npmjs.com/package/nexusai)
 [![每月 npm 下載量](https://img.shields.io/npm/dm/nexusai?label=npm%2Fmonth&logo=npm&color=e5ac82&labelColor=20211c)](https://www.npmjs.com/package/nexusai)
-[![Docker Hub](https://img.shields.io/docker/v/cheaperinference/nexusai?label=Docker%20Hub&logo=docker&color=e5ac82&labelColor=20211c)](https://hub.docker.com/r/cheaperinference/nexusai)
-[![Docker 提取次數](https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2Fcheaper-inference%2FNexusAI%2FHEAD%2Fdocs%2Fbadges%2Fdocker-pulls.json&color=e5ac82&labelColor=20211c)](https://hub.docker.com/r/cheaperinference/nexusai)
-[![最新發行版本](https://img.shields.io/github/v/release/cheaper-inference/NexusAI?label=latest%20release&logo=github&color=e5ac82&labelColor=20211c)](https://github.com/cheaper-inference/NexusAI/releases/latest)
-[![發行資產下載量](https://img.shields.io/github/downloads/cheaper-inference/NexusAI/total?style=flat&label=release%20asset%20downloads&logo=github&color=e5ac82&labelColor=20211c)](https://github.com/cheaper-inference/NexusAI/releases)
-[![星星](https://img.shields.io/github/stars/cheaper-inference/NexusAI?style=flat&logo=github&logoColor=white&label=Stars&color=e5ac82&labelColor=20211c)](https://github.com/cheaper-inference/NexusAI)
+[![Docker Hub](https://img.shields.io/docker/v/kumarsumit68439-code/nexusai?label=Docker%20Hub&logo=docker&color=e5ac82&labelColor=20211c)](https://hub.docker.com/r/kumarsumit68439-code/nexusai)
+[![Docker 提取次數](https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2Fcheaper-inference%2FNexusAI%2FHEAD%2Fdocs%2Fbadges%2Fdocker-pulls.json&color=e5ac82&labelColor=20211c)](https://hub.docker.com/r/kumarsumit68439-code/nexusai)
+[![最新發行版本](https://img.shields.io/github/v/release/kumarsumit68439-code/nexus-ai?label=latest%20release&logo=github&color=e5ac82&labelColor=20211c)](https://github.com/kumarsumit68439-code/nexus-ai/releases/latest)
+[![發行資產下載量](https://img.shields.io/github/downloads/kumarsumit68439-code/nexus-ai/total?style=flat&label=release%20asset%20downloads&logo=github&color=e5ac82&labelColor=20211c)](https://github.com/kumarsumit68439-code/nexus-ai/releases)
+[![星星](https://img.shields.io/github/stars/kumarsumit68439-code/nexus-ai?style=flat&logo=github&logoColor=white&label=Stars&color=e5ac82&labelColor=20211c)](https://github.com/kumarsumit68439-code/nexus-ai)
 [![授權條款：MIT](https://img.shields.io/badge/License-MIT-yellow.svg?style=flat-square&color=e5ac82&labelColor=20211c)](../../../LICENSE)
 
 <p align="center">
   <a href="https://www.npmjs.com/package/nexusai"><img src="../../assets/badges/npm.svg" height="48" alt="使用 npm 安裝 NexusAI"/></a>
-  <a href="https://hub.docker.com/r/cheaperinference/nexusai"><img src="../../assets/badges/docker.svg" height="48" alt="使用 Docker 執行 NexusAI"/></a>
-  <a href="https://github.com/cheaper-inference/NexusAI/releases/latest"><img src="../../assets/badges/macos.svg" height="48" alt="下載 macOS 版 NexusAI"/></a>
-  <a href="https://github.com/cheaper-inference/NexusAI/releases/latest"><img src="../../assets/badges/windows.svg" height="48" alt="下載 Windows 版 NexusAI"/></a>
-  <a href="https://github.com/cheaper-inference/NexusAI/releases/latest"><img src="../../assets/badges/linux.svg" height="48" alt="下載 Linux 版 NexusAI"/></a>
+  <a href="https://hub.docker.com/r/kumarsumit68439-code/nexusai"><img src="../../assets/badges/docker.svg" height="48" alt="使用 Docker 執行 NexusAI"/></a>
+  <a href="https://github.com/kumarsumit68439-code/nexus-ai/releases/latest"><img src="../../assets/badges/macos.svg" height="48" alt="下載 macOS 版 NexusAI"/></a>
+  <a href="https://github.com/kumarsumit68439-code/nexus-ai/releases/latest"><img src="../../assets/badges/windows.svg" height="48" alt="下載 Windows 版 NexusAI"/></a>
+  <a href="https://github.com/kumarsumit68439-code/nexus-ai/releases/latest"><img src="../../assets/badges/linux.svg" height="48" alt="下載 Linux 版 NexusAI"/></a>
 </p>
 
 <br/>
@@ -151,8 +151,8 @@ NexusAI 將數十個 AI 提供者的免費方案置於單一 `/v1` API 之後，
 
 **👋 追蹤維護者 — 第一時間取得新提供者、版本更新與技巧：**
 
-[![在 LinkedIn 上追蹤 Diego](https://img.shields.io/badge/Follow_Diego_on-LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white&color=e5ac82&labelColor=20211c)](https://www.linkedin.com/in/diegosouzapw/)
-[![在 GitHub 上追蹤 @diegosouzapw](https://img.shields.io/github/followers/diegosouzapw?style=for-the-badge&logo=github&logoColor=white&label=Follow%20on%20GitHub&color=e5ac82&labelColor=20211c)](https://github.com/diegosouzapw)
+[![在 LinkedIn 上追蹤 Diego](https://img.shields.io/badge/Follow_Diego_on-LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white&color=e5ac82&labelColor=20211c)](https://www.linkedin.com/in/kumarsumit68439-code/)
+[![在 GitHub 上追蹤 @kumarsumit68439-code](https://img.shields.io/github/followers/kumarsumit68439-code?style=for-the-badge&logo=github&logoColor=white&label=Follow%20on%20GitHub&color=e5ac82&labelColor=20211c)](https://github.com/kumarsumit68439-code)
 
 [![Discord](https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white&color=e5ac82&labelColor=20211c)](https://discord.gg/U47eFqAXCn)
 [![Telegram](https://img.shields.io/badge/Telegram-26A5E4?style=for-the-badge&logo=telegram&logoColor=white&color=e5ac82&labelColor=20211c)](https://t.me/nexusaiOficial)
@@ -162,10 +162,10 @@ NexusAI 將數十個 AI 提供者的免費方案置於單一 `/v1` API 之後，
 
 **問題、提供者建議、路線圖與支援 → [Discord](https://discord.gg/U47eFqAXCn) · [Telegram](https://t.me/nexusaiOficial) · WhatsApp [🌍 全球](https://chat.whatsapp.com/FvuCbrpZmQ6I85n2vW5QIC?s=cl&p=a&mlu=4) / [🇧🇷 巴西](https://chat.whatsapp.com/KWgatljAjmbELQory59Oti?s=cl&p=a&mlu=4) / [📢 官方頻道](https://whatsapp.com/channel/0029VbDwC7A3wtb5PN6a5t2R) / [入口網站](https://portal.sthub.com.br/communities/groups/st-hub/channels/Nexusai-World-8kRjmK)**
 
-[![星星](https://img.shields.io/github/stars/cheaper-inference/NexusAI?style=flat&logo=github&logoColor=white&label=Stars&color=e5ac82&labelColor=20211c)](https://github.com/cheaper-inference/NexusAI)
+[![星星](https://img.shields.io/github/stars/kumarsumit68439-code/nexus-ai?style=flat&logo=github&logoColor=white&label=Stars&color=e5ac82&labelColor=20211c)](https://github.com/kumarsumit68439-code/nexus-ai)
 <a href="https://trendshift.io/repositories/23589" target="_blank"><img src="https://trendshift.io/api/badge/repositories/23589" alt="cheaper-inference%2FNexusAI | Trendshift" style="width: 250px; height: 55px;" width="250" height="55"/></a>
-[![星星歷史排名](https://api.star-history.com/badge?repo=cheaper-inference/NexusAI&theme=dark)](https://www.star-history.com/cheaper-inference/nexusai)
-[![olud.ai](https://olud.ai/badge.php?tool=diegosouzapw-nexusai)](https://olud.ai/project/diegosouzapw-nexusai.html)
+[![星星歷史排名](https://api.star-history.com/badge?repo=kumarsumit68439-code/nexus-ai&theme=dark)](https://www.star-history.com/cheaper-inference/nexusai)
+[![olud.ai](https://olud.ai/badge.php?tool=kumarsumit68439-code-nexusai)](https://olud.ai/project/kumarsumit68439-code-nexusai.html)
 [![GitHub 排名](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fwww.nexusai.online%2Fdata%2Franking-badges.json&query=%24.values.globalRank&label=GitHub%20rank&logo=github&logoColor=white&color=e5ac82&labelColor=20211c)](https://www.nexusai.online/community/#ranking)
 [![開放原始碼 LLM 閘道](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fwww.nexusai.online%2Fdata%2Franking-badges.json&query=%24.values.nichePosition&label=Open-source%20LLM%20gateways&color=e5ac82&labelColor=20211c)](https://www.nexusai.online/community/#ranking)
 
@@ -179,7 +179,7 @@ NexusAI 將數十個 AI 提供者的免費方案置於單一 `/v1` API 之後，
 
 ## 閘道持續成長
 
-<img src="../../diagrams/readme-lts-rail.svg" width="100%" alt="NexusAI 發布流程。準備期間：v3.8.50 至 v3.8.53（registry、分解、無頭模式），以及 v3.8.54（發布基礎設施，最後一個準備版本）。驗證期間，優先處理修正，同時持續加入改進：v3.8.55 特徵測試與邊界、v3.8.56 金絲雀版本與效能基準、v3.8.57 安全性與合規性全面檢查、v3.8.58 3.9.0 版本切出的演練、v3.8.59 最終凍結與 GO/NO-GO。接著是 v3.9.0 LTS：穩定的 stable/v3 分支，而 v4 則在 develop 上開啟。沒有 v3.8.60。"/>
+<img src="../../diagrams/readme-lts-rail.svg" width="100%" alt="NexusAI 發布流程。準備期間：v3.8.50 至 v3.8.53（registry、分解、無頭模式），以及 v3.8.54（發布基礎設施，最後一個準備版本）。驗證期間，優先處理修正，同時持續加入改進：v1.0.0 特徵測試與邊界、v1.0.0 金絲雀版本與效能基準、v1.0.0 安全性與合規性全面檢查、v3.8.58 3.9.0 版本切出的演練、v3.8.59 最終凍結與 GO/NO-GO。接著是 v3.9.0 LTS：穩定的 stable/v3 分支，而 v4 則在 develop 上開啟。沒有 v3.8.60。"/>
 
 <p align="center"><b><a href="../../../ROADMAP.md">路線圖</a></b> · <a href="../../ops/RELEASE_STRATEGY.md">發行策略</a> · <a href="../../ops/LTS_GO_NO_GO.md">LTS GO/NO-GO 檢查清單</a> · <a href="SECURITY.md#lts-support-window-v39x">LTS 支援期間</a></p>
 
@@ -386,7 +386,7 @@ CLI 接受 22 種策略中的 15 種。儀表板和組合 API 接受全部 22 �
   </a>
 </p>
 
-> **想成為開源夥伴嗎？** 這些公司支持開源並協助 NexusAI 持續運作——而且我們會公開說明他們提供的每一個 token 的用途。歡迎聯絡：[diegosouza.pw@outlook.com](mailto:diegosouza.pw@outlook.com)
+> **想成為開源夥伴嗎？** 這些公司支持開源並協助 NexusAI 持續運作——而且我們會公開說明他們提供的每一個 token 的用途。歡迎聯絡：[sumitjilowa34@gmail.com](mailto:sumitjilowa34@gmail.com)
 
 <table>
   <tr>
@@ -408,16 +408,16 @@ CLI 接受 22 種策略中的 15 種。儀表板和組合 API 接受全部 22 �
   </tr>
   <tr>
     <td align="center" width="150">
-      <a href="https://cheaperinference.com/?utm_source=nexusai">
+      <a href="https://kumarsumit68439-code.com/?utm_source=nexusai">
         <img src="../../../public/providers/cli-generic.svg" width="64" alt="Cheaper Inference"/>
       </a>
-      <br/><b>Cheaper Inference</b><br/><sub>cheaperinference.com</sub><br/><br/>
+      <br/><b>Cheaper Inference</b><br/><sub>kumarsumit68439-code.com</sub><br/><br/>
       <img src="https://img.shields.io/badge/Open_Source_Friend-31f889?style=flat-square&labelColor=04170d" alt="開源夥伴"/>
     </td>
     <td>
       感謝 NexusAI 的開源夥伴 <b>Cheaper Inference</b> 支持本專案！Cheaper Inference 是依成本排序的閘道，轉售 42 個前沿模型——Claude、GPT-5.x、Gemini、Kimi K3、GLM、DeepSeek、Grok 與 MiniMax——透過單一相容於 OpenAI 的端點提供服務，將每個請求路由至符合條件且價格最低的提供者，而且收費絕不高於模型製造商的牌價。
       <br/><br/>
-      <b>NexusAI 的一級支援：</b>Chat Completions、原生的 <code>/v1/responses</code> 端點、視覺、工具呼叫，以及 3 個影像模型（<code>grok-imagine</code>、<code>nano-banana-pro</code>、<code>nano-banana-2</code>，可透過 <code>cheaperinference/&lt;model&gt;</code> 存取）。<a href="https://cheaperinference.com/?utm_source=nexusai"><b>取得 API 金鑰 →</b></a>
+      <b>NexusAI 的一級支援：</b>Chat Completions、原生的 <code>/v1/responses</code> 端點、視覺、工具呼叫，以及 3 個影像模型（<code>grok-imagine</code>、<code>nano-banana-pro</code>、<code>nano-banana-2</code>，可透過 <code>kumarsumit68439-code/&lt;model&gt;</code> 存取）。<a href="https://kumarsumit68439-code.com/?utm_source=nexusai"><b>取得 API 金鑰 →</b></a>
     </td>
   </tr>
 </table>
@@ -464,11 +464,11 @@ NexusAI 採用 MIT 授權，並以開放方式維護。如果它為您節省了�
 
 <table>
   <tr><th align="left">方式</th><th align="left">最適合</th><th align="left">連結</th></tr>
-  <tr><td nowrap><b>為儲存庫加星號</b></td><td>免費，而且有助於提升曝光度</td><td><a href="https://github.com/cheaper-inference/NexusAI">為 NexusAI 加星號</a></td></tr>
-  <tr><td nowrap><b>GitHub Sponsors</b></td><td>一次性或每月贊助。來自個人帳戶的贊助不收取平台費用</td><td><a href="https://github.com/sponsors/diegosouzapw">github.com/sponsors/diegosouzapw</a></td></tr>
-  <tr><td nowrap><b>Ko-fi</b></td><td>快速的一次性小費，捐款者無需註冊</td><td><a href="https://ko-fi.com/diegosouzapw">ko-fi.com/diegosouzapw</a></td></tr>
-  <tr><td nowrap><b>Buy Me a Coffee</b></td><td>小額、非正式的心意</td><td><a href="https://www.buymeacoffee.com/diegosouzapw">buymeacoffee.com/diegosouzapw</a></td></tr>
-  <tr><td nowrap><b>Liberapay</b></td><td>定期贊助，由非營利組織運作</td><td><a href="https://liberapay.com/diegosouzapw">liberapay.com/diegosouzapw</a></td></tr>
+  <tr><td nowrap><b>為儲存庫加星號</b></td><td>免費，而且有助於提升曝光度</td><td><a href="https://github.com/kumarsumit68439-code/nexus-ai">為 NexusAI 加星號</a></td></tr>
+  <tr><td nowrap><b>GitHub Sponsors</b></td><td>一次性或每月贊助。來自個人帳戶的贊助不收取平台費用</td><td><a href="https://github.com/sponsors/kumarsumit68439-code">github.com/sponsors/kumarsumit68439-code</a></td></tr>
+  <tr><td nowrap><b>Ko-fi</b></td><td>快速的一次性小費，捐款者無需註冊</td><td><a href="https://ko-fi.com/kumarsumit68439-code">ko-fi.com/kumarsumit68439-code</a></td></tr>
+  <tr><td nowrap><b>Buy Me a Coffee</b></td><td>小額、非正式的心意</td><td><a href="https://www.buymeacoffee.com/kumarsumit68439-code">buymeacoffee.com/kumarsumit68439-code</a></td></tr>
+  <tr><td nowrap><b>Liberapay</b></td><td>定期贊助，由非營利組織運作</td><td><a href="https://liberapay.com/kumarsumit68439-code">liberapay.com/kumarsumit68439-code</a></td></tr>
   <tr><td nowrap><b>Open Collective</b><br/><sub>公司、發票</sub></td><td>即將開放：該集體正在等待財務託管方核准，目前尚不接受捐款</td><td><a href="https://opencollective.com/nexusai">opencollective.com/nexusai</a></td></tr>
   <tr><td nowrap><b>PIX</b>（巴西）</td><td>即時且免手續費</td><td>下方的金鑰與 QR 碼</td></tr>
   <tr><td nowrap><b>加密貨幣</b></td><td>BTC、ETH、USDT-TRC20、USDC-Solana（Monero 即將推出）</td><td>下方的地址</td></tr>
@@ -506,7 +506,7 @@ Pix 複製貼上：
 > [!IMPORTANT]
 > 每種幣別只能透過所示的網路傳送。透過錯誤的網路轉帳可能會導致資金遺失。
 
-發現錯誤或有任何意見回饋？請開啟一個[討論](https://github.com/cheaper-inference/NexusAI/discussions)。
+發現錯誤或有任何意見回饋？請開啟一個[討論](https://github.com/kumarsumit68439-code/nexus-ai/discussions)。
 
 <br/>
 
@@ -528,53 +528,53 @@ Radar 會在版本發布之間持續更新已簽署的免費方案目錄。即�
 
 <a id="v3856"></a>
 
-### v3.8.56 (2026-12-24)
+### v1.0.0 (2026-12-24)
 
-最新版本。[版本資訊](https://github.com/cheaper-inference/NexusAI/releases/tag/v3.8.56)。
+最新版本。[版本資訊](https://github.com/kumarsumit68439-code/nexus-ai/releases/tag/v1.0.0)。
 
-- **預算規則。** 為 API 金鑰群組中的每位人員設定支出上限，並支援共用額度池與個人覆寫設定。除非您建立規則，否則不會有任何變更。[預算規則](../../guides/BUDGET_RULES.md) · [PR #22334](https://github.com/cheaper-inference/NexusAI/pull/22334)
-- **Claude 5.6 模型。** Claude Opus 5.6 和 Claude Sonnet 5.6 現已可在 Anthropic、Claude Code、Amazon Bedrock 和 Vertex AI 上使用。預設模型維持不變。[PR #23794](https://github.com/cheaper-inference/NexusAI/pull/23794)
-- **持久推理。** 在 Codex app-server 和 OpenAI API 金鑰連線上，於 `/v1/responses` 選擇啟用 Persistent 模式，讓單一請求最多可持續推理 24 小時。此版本請使用串流。[PR #23118](https://github.com/cheaper-inference/NexusAI/pull/23118)
-- **Oh My Pi。** 從 CLI 設定並啟動 `omp`，並在儀表板中為其各個角色選擇模型。[CLI 整合](docs/guides/CLI-INTEGRATIONS.md) · [PR #12816](https://github.com/cheaper-inference/NexusAI/pull/12816)
-- **搜尋與 OCR。** 使用 DeepSeek Search 和 Fetch API，或將文件傳送至 OCR.space、LlamaParse、Datalab、Unstructured 和 Nutrient。[搜尋工具工作室](docs/frameworks/SEARCH_TOOLS_STUDIO.md#deepseek-search-and-fetch) · [PR #22790](https://github.com/cheaper-inference/NexusAI/pull/22790)
-- **語音與本機模型。** 文字轉語音新增 Azure AI Speech、Vercel AI Gateway 和本機 Ollama。Jan、KoboldCpp、GPT4All、SGLang 和 TabbyAPI 加入本機聊天執行環境。[PR #18786](https://github.com/cheaper-inference/NexusAI/pull/18786) · [PR #22465](https://github.com/cheaper-inference/NexusAI/pull/22465)
-- **作業。** Webhook 會指出驗證失敗的帳戶。當伺服器資源不足時，背景請求會在互動式請求之前遭到拒絕。[Webhooks](docs/frameworks/WEBHOOKS.md#connectionauth_failed) · [PR #22647](https://github.com/cheaper-inference/NexusAI/pull/22647)
+- **預算規則。** 為 API 金鑰群組中的每位人員設定支出上限，並支援共用額度池與個人覆寫設定。除非您建立規則，否則不會有任何變更。[預算規則](../../guides/BUDGET_RULES.md) · [PR #22334](https://github.com/kumarsumit68439-code/nexus-ai/pull/22334)
+- **Claude 5.6 模型。** Claude Opus 5.6 和 Claude Sonnet 5.6 現已可在 Anthropic、Claude Code、Amazon Bedrock 和 Vertex AI 上使用。預設模型維持不變。[PR #23794](https://github.com/kumarsumit68439-code/nexus-ai/pull/23794)
+- **持久推理。** 在 Codex app-server 和 OpenAI API 金鑰連線上，於 `/v1/responses` 選擇啟用 Persistent 模式，讓單一請求最多可持續推理 24 小時。此版本請使用串流。[PR #23118](https://github.com/kumarsumit68439-code/nexus-ai/pull/23118)
+- **Oh My Pi。** 從 CLI 設定並啟動 `omp`，並在儀表板中為其各個角色選擇模型。[CLI 整合](docs/guides/CLI-INTEGRATIONS.md) · [PR #12816](https://github.com/kumarsumit68439-code/nexus-ai/pull/12816)
+- **搜尋與 OCR。** 使用 DeepSeek Search 和 Fetch API，或將文件傳送至 OCR.space、LlamaParse、Datalab、Unstructured 和 Nutrient。[搜尋工具工作室](docs/frameworks/SEARCH_TOOLS_STUDIO.md#deepseek-search-and-fetch) · [PR #22790](https://github.com/kumarsumit68439-code/nexus-ai/pull/22790)
+- **語音與本機模型。** 文字轉語音新增 Azure AI Speech、Vercel AI Gateway 和本機 Ollama。Jan、KoboldCpp、GPT4All、SGLang 和 TabbyAPI 加入本機聊天執行環境。[PR #18786](https://github.com/kumarsumit68439-code/nexus-ai/pull/18786) · [PR #22465](https://github.com/kumarsumit68439-code/nexus-ai/pull/22465)
+- **作業。** Webhook 會指出驗證失敗的帳戶。當伺服器資源不足時，背景請求會在互動式請求之前遭到拒絕。[Webhooks](docs/frameworks/WEBHOOKS.md#connectionauth_failed) · [PR #22647](https://github.com/kumarsumit68439-code/nexus-ai/pull/22647)
 
 <a id="v3855"></a>
 
-### v3.8.55 (2026-12-06)
+### v1.0.0 (2026-12-06)
 
-適用於編碼工具的 `nexusai launch`、每個 API 金鑰的成本與 token 限制、選用的 passkey 登入、供金鑰持有者使用的選擇加入配額頁面、以時間為基礎的組合排程，以及不再需要 supporter key 的 Radar。[版本資訊](https://github.com/cheaper-inference/NexusAI/releases/tag/v3.8.55)。
+適用於編碼工具的 `nexusai launch`、每個 API 金鑰的成本與 token 限制、選用的 passkey 登入、供金鑰持有者使用的選擇加入配額頁面、以時間為基礎的組合排程，以及不再需要 supporter key 的 Radar。[版本資訊](https://github.com/kumarsumit68439-code/nexus-ai/releases/tag/v1.0.0)。
 
 <a id="v3854"></a>
 
 ### v3.8.54 (2026-11-17)
 
-Auto 組合的帳戶偏好設定、`expiry-first` 和 `jev` 策略、依端點設定的組合、可重複使用的 API 金鑰政策，以及使用 ChatGPT 或 Microsoft 365 Copilot 登入。[版本資訊](https://github.com/cheaper-inference/NexusAI/releases/tag/v3.8.54)。
+Auto 組合的帳戶偏好設定、`expiry-first` 和 `jev` 策略、依端點設定的組合、可重複使用的 API 金鑰政策，以及使用 ChatGPT 或 Microsoft 365 Copilot 登入。[版本資訊](https://github.com/kumarsumit68439-code/nexus-ai/releases/tag/v3.8.54)。
 
 <a id="v3853"></a>
 
 ### v3.8.53 (2026-11-06)
 
-重新設計的儀表板、團隊成本中心、用於 API 存取的 Entra ID、儀表板雙因素登入，以及 Kubernetes 資訊清單。[版本資訊](https://github.com/cheaper-inference/NexusAI/releases/tag/v3.8.53)。
+重新設計的儀表板、團隊成本中心、用於 API 存取的 Entra ID、儀表板雙因素登入，以及 Kubernetes 資訊清單。[版本資訊](https://github.com/kumarsumit68439-code/nexus-ai/releases/tag/v3.8.53)。
 
 <a id="v3852"></a>
 
 ### v3.8.52 (2026-10-19)
 
-無頭模式、模型探索篩選條件、依金鑰固定模型、Nadir 路由器，以及 LLMLingua 壓縮 sidecar。[版本資訊](https://github.com/cheaper-inference/NexusAI/releases/tag/v3.8.52)。
+無頭模式、模型探索篩選條件、依金鑰固定模型、Nadir 路由器，以及 LLMLingua 壓縮 sidecar。[版本資訊](https://github.com/kumarsumit68439-code/nexus-ai/releases/tag/v3.8.52)。
 
 <a id="v3851"></a>
 
 ### v3.8.51 (2026-09-30)
 
-訂閱優先路由、`quota-weighted` 策略、協調儀表板、擴充的語言支援，以及 OpenCode v2 外掛程式。[版本資訊](https://github.com/cheaper-inference/NexusAI/releases/tag/v3.8.51)。
+訂閱優先路由、`quota-weighted` 策略、協調儀表板、擴充的語言支援，以及 OpenCode v2 外掛程式。[版本資訊](https://github.com/kumarsumit68439-code/nexus-ai/releases/tag/v3.8.51)。
 
 <a id="v3850"></a>
 
 ### v3.8.50 (2026-08-26)
 
-Modality Bridge、可選加入的 Radar 目錄、OmniConductor 機群委派，以及支援將桌面應用程式連線至執行中的伺服器。[版本資訊](https://github.com/cheaper-inference/NexusAI/releases/tag/v3.8.50)。
+Modality Bridge、可選加入的 Radar 目錄、OmniConductor 機群委派，以及支援將桌面應用程式連線至執行中的伺服器。[版本資訊](https://github.com/kumarsumit68439-code/nexus-ai/releases/tag/v3.8.50)。
 
 如需所有變更，請參閱 [CHANGELOG.md](CHANGELOG.md)；如需規劃中的工作，請參閱 [ROADMAP.md](../../../ROADMAP.md)。
 
@@ -825,9 +825,9 @@ Provider 的限制與資格可能變更；依賴配額前請先確認 Provider�
 
 <p align="center">
   <a href="https://www.npmjs.com/package/nexusai"><img src="https://img.shields.io/npm/dm/nexusai?logo=npm&label=npm%20downloads&color=e5ac82&labelColor=20211c" alt="每月 npm 下載次數"/></a>
-  <a href="https://hub.docker.com/r/cheaperinference/nexusai"><img src="https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2Fcheaper-inference%2FNexusAI%2FHEAD%2Fdocs%2Fbadges%2Fdocker-pulls.json&color=e5ac82&labelColor=20211c" alt="diegosouzapw/nexusai 與 cheaperinference/nexusai 的 Docker 下載總數"/></a>
-  <a href="https://github.com/cheaper-inference/NexusAI/releases"><img src="https://img.shields.io/github/downloads/cheaper-inference/NexusAI/total?logo=github&label=release%20asset%20downloads&color=e5ac82&labelColor=20211c" alt="GitHub 發行資產下載次數"/></a>
-  <a href="https://open-vsx.org/extension/diegosouzapw/omnicopilot"><img src="https://img.shields.io/open-vsx/v/diegosouzapw/omnicopilot?label=OmniCopilot%20on%20Open%20VSX&color=e5ac82&labelColor=20211c" alt="Open VSX 上的 OmniCopilot 版本"/></a>
+  <a href="https://hub.docker.com/r/kumarsumit68439-code/nexusai"><img src="https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2Fcheaper-inference%2FNexusAI%2FHEAD%2Fdocs%2Fbadges%2Fdocker-pulls.json&color=e5ac82&labelColor=20211c" alt="kumarsumit68439-code/nexusai 與 kumarsumit68439-code/nexusai 的 Docker 下載總數"/></a>
+  <a href="https://github.com/kumarsumit68439-code/nexus-ai/releases"><img src="https://img.shields.io/github/downloads/kumarsumit68439-code/nexus-ai/total?logo=github&label=release%20asset%20downloads&color=e5ac82&labelColor=20211c" alt="GitHub 發行資產下載次數"/></a>
+  <a href="https://open-vsx.org/extension/kumarsumit68439-code/omnicopilot"><img src="https://img.shields.io/open-vsx/v/kumarsumit68439-code/omnicopilot?label=OmniCopilot%20on%20Open%20VSX&color=e5ac82&labelColor=20211c" alt="Open VSX 上的 OmniCopilot 版本"/></a>
   <a href="https://github.com/zoispag/nexusai-tray/releases"><img src="https://img.shields.io/github/downloads/zoispag/nexusai-tray/total?logo=apple&label=NexusAITray%20downloads&color=e5ac82&labelColor=20211c" alt="NexusAITray DMG 下載次數"/></a>
 </p>
 
@@ -836,10 +836,10 @@ Provider 的限制與資格可能變更；依賴配額前請先確認 Provider�
 <table>
   <tr><th align="left">平台</th><th align="left">安裝</th><th align="left">備註</th></tr>
   <tr><td align="left" nowrap><b>npm (Node.js)</b></td><td align="left" nowrap><code>npm install -g --ignore-scripts --include=optional nexusai</code> → <code>nexusai</code></td><td align="left">Windows、macOS 與 Linux。Node.js <code>&gt;=22.22.2 &lt;23</code> 或 <code>&gt;=24 &lt;27</code></td></tr>
-  <tr><td align="left" nowrap><b>Docker</b></td><td align="left"><code>docker run -d -p 20128:20128 -v nexusai-data:/app/data cheaperinference/nexusai:latest</code></td><td align="left"><code>linux/amd64</code> 與 <code>linux/arm64</code>。較早的映像檔與 <code>next</code> 頻道仍使用 <code>diegosouzapw/nexusai</code></td></tr>
+  <tr><td align="left" nowrap><b>Docker</b></td><td align="left"><code>docker run -d -p 20128:20128 -v nexusai-data:/app/data kumarsumit68439-code/nexusai:latest</code></td><td align="left"><code>linux/amd64</code> 與 <code>linux/arm64</code>。較早的映像檔與 <code>next</code> 頻道仍使用 <code>kumarsumit68439-code/nexusai</code></td></tr>
   <tr><td align="left" nowrap><b>Podman</b></td><td align="left" nowrap><code>podman compose</code> 或 Quadlet</td><td align="left">已準備好的單元檔位於 <a href="../../../contrib/podman/README.md"><code>contrib/podman</code></a></td></tr>
   <tr><td align="left" nowrap><b>無頭伺服器 / VPS</b></td><td align="left" nowrap><code>nexusai serve --headless</code></td><td align="left">僅提供 API，關閉儀表板。強化版 Compose 套件位於 <a href="../../../contrib/vps/README.md"><code>contrib/vps</code></a></td></tr>
-  <tr><td align="left" nowrap><b>桌面應用程式 (Electron)</b></td><td align="left" nowrap><a href="https://github.com/cheaper-inference/NexusAI/releases/latest">從 Releases 下載</a></td><td align="left">Windows <code>.exe</code>、macOS <code>.dmg</code>（Intel 與 Apple Silicon）、Linux <code>.AppImage</code> 與 <code>.deb</code>（x64 與 arm64）</td></tr>
+  <tr><td align="left" nowrap><b>桌面應用程式 (Electron)</b></td><td align="left" nowrap><a href="https://github.com/kumarsumit68439-code/nexus-ai/releases/latest">從 Releases 下載</a></td><td align="left">Windows <code>.exe</code>、macOS <code>.dmg</code>（Intel 與 Apple Silicon）、Linux <code>.AppImage</code> 與 <code>.deb</code>（x64 與 arm64）</td></tr>
   <tr><td align="left" nowrap><b>從 CLI 使用系統匣</b></td><td align="left" nowrap><code>nexusai serve --tray</code></td><td align="left">macOS、Windows 與圖形化 Linux。系統匣選單會開啟儀表板與記錄、切換自動啟動，以及停止伺服器</td></tr>
   <tr><td align="left" nowrap><b>macOS 選單列 (NexusAITray)</b></td><td align="left" nowrap><code>brew install --cask zoispag/tap/nexusai-tray</code></td><td align="left">社群應用程式。監控伺服器並自動更新。Apple Silicon、macOS 13+。<a href="#nexusaitray">以下詳述</a></td></tr>
   <tr><td align="left" nowrap><b>Linux 系統匣（nexusai-tray-linux）</b></td><td align="left" nowrap><a href="https://github.com/Susanthakuri92/nexusai-tray-linux">從其儲存庫安裝</a></td><td align="left">社群應用程式。KDE Plasma 6 小工具，另提供適用於 GNOME、XFCE 和平鋪式視窗管理員的 Qt 系統匣。監督伺服器並顯示配額與記錄。其作者已在 KDE Plasma 6 上完成測試</td></tr>
@@ -866,14 +866,14 @@ Provider 的限制與資格可能變更；依賴配額前請先確認 Provider�
 | 指標                             |       數量 | 範圍                                                                                          |
 | -------------------------------- | ---------: | --------------------------------------------------------------------------------------------- |
 | npm 近 30 天下載量               |   249,000+ | `nexusai`，收集日期前的 30 天                                                               |
-| Docker 下載次數，兩個映像檔      | 2,688,000+ | `diegosouzapw/nexusai` and `cheaperinference/nexusai`, 自 2026 年 2 月起                  |
+| Docker 下載次數，兩個映像檔      | 2,688,000+ | `kumarsumit68439-code/nexusai` and `kumarsumit68439-code/nexusai`, 自 2026 年 2 月起                  |
 | 所有 GitHub 發行資產下載量       |   775,000+ | 安裝程式、更新資訊清單、原始碼封存檔、SBOM 和選用套件                                         |
 | Discord 成員                     |      2,578 | 專案 Discord 伺服器的成員                                                                     |
 | Telegram 成員                    |      2,414 | 專案 Telegram 群組的成員                                                                      |
 | WhatsApp 追蹤者                  |        379 | 專案 WhatsApp 頻道的追蹤者                                                                    |
 | npm 自首次發布以來的下載量       | 1,450,000+ | `nexusai`，2026 年 2 月 14 日 – 11 月 15 日                                                 |
-| Docker 歷史映像拉取次數          |  2,167,893 | `diegosouzapw/nexusai`，2026 年 2 月 – 11 月 29 日                                          |
-| Docker 組織映像拉取次數          |      7,906 | `cheaperinference/nexusai`，官方映像，2026 年 11 月 16 – 29 日                              |
+| Docker 歷史映像拉取次數          |  2,167,893 | `kumarsumit68439-code/nexusai`，2026 年 2 月 – 11 月 29 日                                          |
+| Docker 組織映像拉取次數          |      7,906 | `kumarsumit68439-code/nexusai`，官方映像，2026 年 11 月 16 – 29 日                              |
 | 桌面安裝程式下載量               |   201,000+ | 以 `.exe`、`.dmg`、`.AppImage` 或 `.deb` 結尾的發行資產，283 個版本，截至 2026 年 11 月 16 日 |
 | OmniCopilot，VS Code Marketplace |    54,400+ | Marketplace 的 `install` 統計，截至 2026 年 12 月 2 日                                        |
 | OmniCopilot，Open VSX            |    23,800+ | Open VSX 的 `downloadCount`，截至 2026 年 12 月 2 日                                          |
@@ -897,8 +897,8 @@ Provider 的限制與資格可能變更；依賴配額前請先確認 Provider�
 
 <table>
   <tr><th align="left">商店</th><th align="left">安裝</th><th align="left">編輯器</th><th align="right">快照，2026 年 12 月 2 日</th></tr>
-  <tr><td align="left" nowrap><b>VS Code Marketplace</b></td><td align="left"><a href="https://marketplace.visualstudio.com/items?itemName=diegosouzapw.omnicopilot">diegosouzapw.omnicopilot</a></td><td align="left">VS Code 穩定版和 Insiders</td><td align="right">54,400+ 次安裝</td></tr>
-  <tr><td align="left" nowrap><b>Open VSX Registry</b></td><td align="left"><a href="https://open-vsx.org/extension/diegosouzapw/omnicopilot">diegosouzapw/omnicopilot</a></td><td align="left">Cursor、Windsurf、VSCodium、Theia、code-server、Gitpod、Antigravity、Kiro</td><td align="right">23,800+ 次下載</td></tr>
+  <tr><td align="left" nowrap><b>VS Code Marketplace</b></td><td align="left"><a href="https://marketplace.visualstudio.com/items?itemName=kumarsumit68439-code.omnicopilot">kumarsumit68439-code.omnicopilot</a></td><td align="left">VS Code 穩定版和 Insiders</td><td align="right">54,400+ 次安裝</td></tr>
+  <tr><td align="left" nowrap><b>Open VSX Registry</b></td><td align="left"><a href="https://open-vsx.org/extension/kumarsumit68439-code/omnicopilot">kumarsumit68439-code/omnicopilot</a></td><td align="left">Cursor、Windsurf、VSCodium、Theia、code-server、Gitpod、Antigravity、Kiro</td><td align="right">23,800+ 次下載</td></tr>
 </table>
 
 <sub>兩個商店目前的版本：<b>1.5.5</b>（發布於 2026 年 12 月 13 日）。Marketplace 安裝次數和 Open VSX 下載次數是不同的指標，不會相加。分支必須實作 VS Code 的 chat-provider API，模型才會顯示。</sub>
@@ -1260,7 +1260,7 @@ Ollama tags:      http://localhost:20128/vscode/YOUR_KEY/api/tags
 
 ```bash
 docker run -d --name nexusai --restart unless-stopped --stop-timeout 40 \
-  -p 127.0.0.1:20128:20128 -v nexusai-data:/app/data cheaperinference/nexusai:latest
+  -p 127.0.0.1:20128:20128 -v nexusai-data:/app/data kumarsumit68439-code/nexusai:latest
 ```
 
 `:latest` 會跟隨最高的**已發布**穩定 SemVer 版本，不會追蹤 git `main`。若使用 GitOps，請固定使用 `:X.Y.Z`。請參閱 [Docker 發行通道](docs/guides/DOCKER_GUIDE.md#release-channels)。映像固定使用 **`NEXUSAI_MEMORY_MB=1024`**。這足以支援儀表板和輕量聊天。**程式碼代理**（來自 Claude Code、Codex、Grok 等的 `POST /v1/responses`）需要大得多的 V8 堆積，否則在兩個重疊的長內容環境下，程序會在約 12 GiB 時出現 `FATAL ERROR`。請將容器大小設定為高於堆積的大小（原生緩衝區位於 V8 之外）：
@@ -1274,13 +1274,13 @@ docker run -d --name nexusai --restart unless-stopped --stop-timeout 40 \
 ```bash
 docker run -d --name nexusai --restart unless-stopped --stop-timeout 40 \
   -e NEXUSAI_MEMORY_MB=8192 --memory=10g \
-  -p 127.0.0.1:20128:20128 -v nexusai-data:/app/data cheaperinference/nexusai:latest
+  -p 127.0.0.1:20128:20128 -v nexusai-data:/app/data kumarsumit68439-code/nexusai:latest
 ```
 
 完整表格：[Docker 指南 — 執行時 RAM](docs/guides/DOCKER_GUIDE.md#runtime-ram-for-coding-agents)。
 
-> **預發布 Docker 通道：** `diegosouzapw/nexusai:next` 和
-> `diegosouzapw/nexusai:next-web` 會跟隨目前預設的 `release/v*`
+> **預發布 Docker 通道：** `kumarsumit68439-code/nexusai:next` 和
+> `kumarsumit68439-code/nexusai:next-web` 會跟隨目前預設的 `release/v*`
 > 分支。這些可變標籤僅用於測試尚未發布的修正，**不支援用於正式環境**。請參閱
 > [Docker 發行通道](docs/guides/DOCKER_GUIDE.md#release-channels)。
 
@@ -1436,7 +1436,7 @@ Linux/systemd Quadlet 設定。
 
 ### 如果你製作了影片
 
-**製作了關於 NexusAI 的影片嗎？** 請開啟 [問題](https://github.com/cheaper-inference/NexusAI/issues/new) 或 [討論](https://github.com/cheaper-inference/NexusAI/discussions)，附上連結，我們會將其新增至此處。
+**製作了關於 NexusAI 的影片嗎？** 請開啟 [問題](https://github.com/kumarsumit68439-code/nexus-ai/issues/new) 或 [討論](https://github.com/kumarsumit68439-code/nexus-ai/discussions)，附上連結，我們會將其新增至此處。
 
 <br/>
 
@@ -1452,18 +1452,18 @@ Linux/systemd Quadlet 設定。
 
 | 頻道                                     | 位置／方式                                                                                                       |
 | ---------------------------------------- | ---------------------------------------------------------------------------------------------------------------- |
-| 💼 **LinkedIn** — 關注維護者             | [linkedin.com/in/diegosouzapw](https://www.linkedin.com/in/diegosouzapw/)                                        |
-| 🐙 **GitHub** — 關注以取得發布資訊與技巧 | [@diegosouzapw](https://github.com/diegosouzapw)                                                                 |
+| 💼 **LinkedIn** — 關注維護者             | [linkedin.com/in/kumarsumit68439-code](https://www.linkedin.com/in/kumarsumit68439-code/)                                        |
+| 🐙 **GitHub** — 關注以取得發布資訊與技巧 | [@kumarsumit68439-code](https://github.com/kumarsumit68439-code)                                                                 |
 | 💬 **Discord**                           | [discord.gg/U47eFqAXCn](https://discord.gg/U47eFqAXCn)                                                           |
 | ✈️ **Telegram**                          | [t.me/nexusaiOficial](https://t.me/nexusaiOficial)                                                           |
 | 🟢 **WhatsApp — 🌍 全球**                | [加入群組](https://chat.whatsapp.com/FvuCbrpZmQ6I85n2vW5QIC?s=cl&p=a&mlu=4)                                      |
 | 🟢 **WhatsApp — 🇧🇷 巴西**                | [加入群組](https://chat.whatsapp.com/KWgatljAjmbELQory59Oti?s=cl&p=a&mlu=4)                                      |
 | 🌍 **網站**                              | [nexusai.online](https://nexusai.online)                                                                     |
 | 🌍 **🌍StHub NexusAI 社群（免費）**    | [StHub 入口網站](https://portal.sthub.com.br/communities/groups/st-hub/channels/Nexusai-World-8kRjmK)          |
-| 📦 **原始碼**                            | [github.com/cheaper-inference/NexusAI](https://github.com/cheaper-inference/NexusAI)                         |
-| 🐛 **回報錯誤**                          | [開啟問題](https://github.com/cheaper-inference/NexusAI/issues) — 附上 `npm run system-info` 的輸出            |
+| 📦 **原始碼**                            | [github.com/kumarsumit68439-code/nexus-ai](https://github.com/kumarsumit68439-code/nexus-ai)                         |
+| 🐛 **回報錯誤**                          | [開啟問題](https://github.com/kumarsumit68439-code/nexus-ai/issues) — 附上 `npm run system-info` 的輸出            |
 | 🤝 **參與貢獻**                          | [CONTRIBUTING.md](CONTRIBUTING.md) · [分支與發布模型](docs/ops/BRANCHING_MODEL.md) · 挑選一個 `good first issue` |
-| 💚 **支持專案**                          | [支持方式 ↑](#-support-nexusai) · [GitHub Sponsors](https://github.com/sponsors/diegosouzapw)                  |
+| 💚 **支持專案**                          | [支持方式 ↑](#-support-nexusai) · [GitHub Sponsors](https://github.com/sponsors/kumarsumit68439-code)                  |
 
 </div>
 
@@ -1476,7 +1476,7 @@ Linux/systemd Quadlet 設定。
 
 ## 技術堆疊
 
-如 `release/v3.8.56` 上的 [`package.json`](../../../package.json) 所宣告，NexusAI 所採用的技術。
+如 `release/v1.0.0` 上的 [`package.json`](../../../package.json) 所宣告，NexusAI 所採用的技術。
 
 <table>
   <tr><th align="left">層級</th><th align="left">技術</th></tr>
@@ -1496,7 +1496,7 @@ Linux/systemd Quadlet 設定。
   <tr><td nowrap><b>測試</b></td><td>Node.js 測試執行器 + Vitest + Playwright — <code>tests/</code> 下有 9,500+ 個測試檔案（單元、整合、E2E、安全性、生態系統）</td></tr>
   <tr><td nowrap><b>平台</b></td><td>npm（Windows / macOS / Linux）· Docker（linux/amd64、linux/arm64）· Kubernetes（Kustomize + Helm）· 桌面（Electron）· Android（Termux）· PWA</td></tr>
   <tr><td nowrap><b>CI/CD</b></td><td>GitHub Actions — 透過 Trusted Publishing（OIDC）發布 npm，以及在發布時推送 Docker Hub 映像</td></tr>
-  <tr><td nowrap><b>連結</b></td><td><a href="https://nexusai.online">網站</a> · <a href="https://www.npmjs.com/package/nexusai">npm</a> · <a href="https://hub.docker.com/r/cheaperinference/nexusai">Docker Hub</a></td></tr>
+  <tr><td nowrap><b>連結</b></td><td><a href="https://nexusai.online">網站</a> · <a href="https://www.npmjs.com/package/nexusai">npm</a> · <a href="https://hub.docker.com/r/kumarsumit68439-code/nexusai">Docker Hub</a></td></tr>
 </table>
 
 <br/>
@@ -2204,7 +2204,7 @@ HTTP API、OpenAPI、MCP、A2A、ACP 和雲端代理程式。主題：**API 與�
 
 <sub>GitHub Sponsors 公開贊助資料已透過 GitHub Sponsors GraphQL API 於 2026-11-17 重新驗證：總計 17 筆贊助中有 13 筆公開贊助（4 筆目前有效、9 筆過往贊助）。上方的有效狀態標籤由 GitHub 的 <code>isActive</code> 狀態決定；過往的公開一次性支持者仍會獲得感謝，而私人贊助者則維持匿名。Ko-fi、Buy Me a Coffee、Liberapay、PIX 與加密貨幣捐款未列出，因為它們沒有公開的贊助者紀錄。</sub>
 
-<b><a href="https://github.com/sponsors/diegosouzapw">💖 成為贊助者 →</a></b> — 每一美元都讓 NexusAI 持續免費且獨立。
+<b><a href="https://github.com/sponsors/kumarsumit68439-code">💖 成為贊助者 →</a></b> — 每一美元都讓 NexusAI 持續免費且獨立。
 
 </div>
 
@@ -2218,7 +2218,7 @@ HTTP API、OpenAPI、MCP、A2A、ACP 和雲端代理程式。主題：**API 與�
 
 </div>
 
-[![貢獻者](https://contrib.rocks/image?repo=cheaper-inference/NexusAI&max=1317&columns=20&anon=1)](https://github.com/cheaper-inference/NexusAI/graphs/contributors)
+[![貢獻者](https://contrib.rocks/image?repo=kumarsumit68439-code/nexus-ai&max=1317&columns=20&anon=1)](https://github.com/kumarsumit68439-code/nexus-ai/graphs/contributors)
 
 <sub>於 2026-11-17 在 <code>release/v3.8.54</code> 提交 <code>a9539085bd</code> 上完成稽核（13,520 次提交，完整歷史）：<b>1,317 個正規化的人類 Git 身分</b> — 其中 943 個以提交作者身分出現（包含維護者），另有 374 個僅出現在明確的 <code>Co-authored-by</code> 尾註中。此統計套用 <code>.mailmap</code>，不區分大小寫比對電子郵件地址，僅在數字形式與一般 GitHub noreply 地址編碼相同帳號名稱時合併，排除 138 個機器人／代理程式／服務／佔位身分，以及不是電子郵件地址的尾註值；不會僅因一般電子郵件地址的顯示名稱相同就將其合併。先前在 <code>1c7135e0fb</code> 的數字（1,074）是以僅包含該提交 12,041 次提交中 7,972 次提交的歷史記錄測量；在 <code>1c7135e0fb</code> 的完整歷史上重新執行此方法得到 1,235，因此自那時起的增加來自新貢獻者，而非較寬鬆的方法。上方圖片取自 GitHub Contributors API（944 個身分），顯示的頭像數量少於 Git 統計。</sub>
 
@@ -2255,9 +2255,9 @@ gh release create "v${VERSION}" --title "v${VERSION}" --generate-notes
 
 <a href="https://www.star-history.com/?repos=cheaper-inference%2FNexusAI&type=date&legend=top-left">
  <picture>
-   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=cheaper-inference/NexusAI&type=date&theme=dark&legend=top-left" />
-   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=cheaper-inference/NexusAI&type=date&legend=top-left" />
-   <img alt="星星歷史圖表" src="https://api.star-history.com/chart?repos=cheaper-inference/NexusAI&type=date&legend=top-left" />
+   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=kumarsumit68439-code/nexus-ai&type=date&theme=dark&legend=top-left" />
+   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=kumarsumit68439-code/nexus-ai&type=date&legend=top-left" />
+   <img alt="星星歷史圖表" src="https://api.star-history.com/chart?repos=kumarsumit68439-code/nexus-ai&type=date&legend=top-left" />
  </picture>
 </a>
 
@@ -2269,11 +2269,11 @@ gh release create "v${VERSION}" --title "v${VERSION}" --generate-notes
 
 ## StarMapper
 
-<a href="https://starmapper.bruniaux.com/diegosouzapw/nexusai">
+<a href="https://starmapper.bruniaux.com/kumarsumit68439-code/nexusai">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://starmapper.bruniaux.com/api/map-image/diegosouzapw/nexusai?theme=dark" />
-    <source media="(prefers-color-scheme: light)" srcset="https://starmapper.bruniaux.com/api/map-image/diegosouzapw/nexusai?theme=light" />
-    <img alt="StarMapper" src="https://starmapper.bruniaux.com/api/map-image/diegosouzapw/nexusai" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://starmapper.bruniaux.com/api/map-image/kumarsumit68439-code/nexusai?theme=dark" />
+    <source media="(prefers-color-scheme: light)" srcset="https://starmapper.bruniaux.com/api/map-image/kumarsumit68439-code/nexusai?theme=light" />
+    <img alt="StarMapper" src="https://starmapper.bruniaux.com/api/map-image/kumarsumit68439-code/nexusai" />
   </picture>
 </a>
 </div>
@@ -2417,7 +2417,7 @@ MIT 授權條款 - 詳情請參閱 [LICENSE](../../../LICENSE)。
 
 **[⬆ 返回頂端](#nexusai--the-free-ai-gateway)** · 為開源 AI 社群用 ❤️ 打造。
 
-<sub>由 <a href="https://github.com/diegosouzapw">Diego Souza</a> 建立 · NexusAI v3.8.57 · Node ≥22.22.2 · MIT License · <a href="https://nexusai.online">nexusai.online</a></sub>
+<sub>由 <a href="https://github.com/kumarsumit68439-code">Sumit Jilowa</a> 建立 · NexusAI v1.0.0 · Node ≥22.22.2 · MIT License · <a href="https://nexusai.online">nexusai.online</a></sub>
 
 </div>
 <!-- 已啟用 GitHub 討論區，供社群問答使用 -->

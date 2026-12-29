@@ -851,8 +851,8 @@ interface GuardrailContext {
 כל חמשת הערוצים ממוזגים, כולל שתי הכותרות: שליחת
 `x-nexusai-disabled-guardrails` וגם `x-disabled-guardrails` מדלגת על האיחוד
 של הרשימות שלהן, וכותרת מודרנית ריקה כבר אינה מסתירה את הכותרת מדור קודם
-([#16412](https://github.com/cheaper-inference/NexusAI/issues/16412), תוקן ב־
-[#16805](https://github.com/cheaper-inference/NexusAI/pull/16805)).
+([#16412](https://github.com/kumarsumit68439-code/nexus-ai/issues/16412), תוקן ב־
+[#16805](https://github.com/kumarsumit68439-code/nexus-ai/pull/16805)).
 
 הערכים יכולים להיות מערכים של מחרוזות או מחרוזת מופרדת בפסיקים; השמות עוברים
 חיתוך רווחים ונרמול לאותיות קטנות ול־kebab-case (`pii_masker` → `pii-masker`),
@@ -866,15 +866,15 @@ prompt הוא גבול מחייב: ה־middleware של הגנת הזרקת promp
 (`src/middleware/promptInjectionGuard.ts`) קורא ל־`evaluatePromptInjection()`
 בלי רשימת השבתה הנשלטת על ידי הקורא (הקריאה המיותרת
 `resolveDisabledGuardrails({ body })` שהוא נהג לבצע הוסרה ב־
-[#16934](https://github.com/cheaper-inference/NexusAI/pull/16934)), לכן
+[#16934](https://github.com/kumarsumit68439-code/nexus-ai/pull/16934)), לכן
 בקשה שמשביתה את `prompt-injection` עדיין נדחית במצב `block`. כך המערכת תוכננה.
 ערוצי ההשבתה נשלטים על ידי הקורא (גוף הבקשה, metadata, כותרות), וקורא אינו
 רשאי להשבית בקרת אבטחה שהוגדרה על ידי המפעיל
-([#16413](https://github.com/cheaper-inference/NexusAI/issues/16413)). איחוד
-הכותרות מ־[#16412](https://github.com/cheaper-inference/NexusAI/issues/16412)
+([#16413](https://github.com/kumarsumit68439-code/nexus-ai/issues/16413)). איחוד
+הכותרות מ־[#16412](https://github.com/kumarsumit68439-code/nexus-ai/issues/16412)
 משנה רק אילו guardrails של ה־registry מדולגים; הוא אינו מאפשר ללקוח לעקוף את
 ה־middleware. מדיניות guardrails מחייבת לפי מפתח ולפי קבוצה מתועדת ב־RFC של
-v4 [#16417](https://github.com/cheaper-inference/NexusAI/issues/16417).
+v4 [#16417](https://github.com/kumarsumit68439-code/nexus-ai/issues/16417).
 ראו [כיסוי ומגבלות](#coverage-and-limits).
 
 ## סדר ביצוע
@@ -929,7 +929,7 @@ v4 [#16417](https://github.com/cheaper-inference/NexusAI/issues/16417).
   באמצעות קריאה משלה ל-`evaluatePromptInjection()`, בלי להעביר רשימת השבתה
   הנשלטת על ידי הקורא. מצב `block` הוא גבול מחייב שהשבתות הנשלטות על ידי
   הקורא אינן יכולות לעקוף, כולל בנתיבי משפחת הצ'אט
-  ([#16413](https://github.com/cheaper-inference/NexusAI/issues/16413)). השבתת
+  ([#16413](https://github.com/kumarsumit68439-code/nexus-ai/issues/16413)). השבתת
   `prompt-injection` מדלגת רק על מנגנון ההגנה של הרישום.
 
 ### מה רואה תגובה לפני שלאחר הקריאה
@@ -939,7 +939,7 @@ v4 [#16417](https://github.com/cheaper-inference/NexusAI/issues/16417).
 
 - **חילוץ זיכרון** ו**הפעלת כלים** רואים את התגובה לפני שמנגנוני ההגנה לאחר
   הקריאה יכולים לשכתב או לחסום אותה. מאז
-  [#16401](https://github.com/cheaper-inference/NexusAI/pull/16401), חילוץ
+  [#16401](https://github.com/kumarsumit68439-code/nexus-ai/pull/16401), חילוץ
   הזיכרון מעביר את הטקסט שחולץ דרך `sanitizePII` כאשר
   `PII_RESPONSE_SANITIZATION` מופעל (גם בזרימה וגם ללא זרימה), אך תגובה
   שנחסמת מאוחר יותר לאחר הקריאה עדיין הועברה לזיכרון ולכלים.
@@ -1059,7 +1059,7 @@ guardrailRegistry.register(new BudgetGuardrail());
 את קורפוס OWASP-LLM במצב `INJECTION_GUARD_MODE=block`; garak מריץ בדיקות (מדלג ללא סוד).
 `moderations` נכלל לצורך עקביות. מצב החסימה הוא גבול מחייב: `evaluatePromptInjection()`
 מתעלם מרשימת ההשבתה לכל בקשה שה-middleware מעביר לו, ולכן `disabledGuardrails`
-**אינו** פוטר נתיב ממנו ([#16413](https://github.com/cheaper-inference/NexusAI/issues/16413)).
+**אינו** פוטר נתיב ממנו ([#16413](https://github.com/kumarsumit68439-code/nexus-ai/issues/16413)).
 
 תהליך העבודה הלילי (`.github/workflows/nightly-llm-security.yml`, cron + הפעלה
 ידנית) כולל שני jobs:

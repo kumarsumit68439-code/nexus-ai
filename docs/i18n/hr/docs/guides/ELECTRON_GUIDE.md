@@ -39,7 +39,7 @@ Potvrđeno od `electron/package.json`:
 | `electron-builder` | `^26.18.0`                                                      |
 | `electron-updater` | `^6.8.11`                                                       |
 | `better-sqlite3`   | root `^13.0.3` (Node-API unaprijed gradi — no Electron rebuild) |
-| Verzija aplikacije | `3.8.56`                                                        |
+| Verzija aplikacije | `1.0.0`                                                        |
 | ID aplikacije      | `online.nexusai.desktop`                                      |
 | Naziv proizvoda    | `NexusAI`                                                     |
 
@@ -208,7 +208,7 @@ Postavite putem `session.defaultSession.webRequest.onHeadersReceived`. Značajne
 
 ## Automatsko ažuriranje
 
-Koristi `electron-updater` s pružateljem GitHub (`cheaper-inference/NexusAI`).
+Koristi `electron-updater` s pružateljem GitHub (`kumarsumit68439-code/nexus-ai`).
 
 - `autoDownload = false`, `autoInstallOnAppQuit = true`
 - Događaji proslijeđeni rendereru putem `update-status` IPC: `checking`, `available`, `not-available`, `downloading` (sa `percent`), `downloaded`, `error`
@@ -327,7 +327,7 @@ Artefakti slijeću u `electron/dist-electron/`:
 - `NexusAI-X.Y.Z-mac.dmg`, `NexusAI-X.Y.Z-arm64-mac.dmg` (macOS)
 - `NexusAI-X.Y.Z.AppImage`, `nexusai-desktop_X.Y.Z_amd64.deb` (Linux)
 
-Izdanja se objavljuju u GitHub izdanjima (`cheaper-inference/NexusAI`), gdje `electron-updater` također provjerava nove verzije.
+Izdanja se objavljuju u GitHub izdanjima (`kumarsumit68439-code/nexus-ai`), gdje `electron-updater` također provjerava nove verzije.
 
 ## Rješavanje problema
 

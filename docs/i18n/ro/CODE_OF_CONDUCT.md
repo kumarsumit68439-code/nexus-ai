@@ -51,8 +51,8 @@ reprezentant desemnat la un eveniment online sau offline.
 ## Executarea
 
 Instanțe de comportament abuziv, hărțuitor sau inacceptabil în alt mod pot fi raportate liderilor comunității responsabili de aplicarea legii prin deschiderea unui aviz de securitate privată la
-<https://github.com/cheaper-inference/NexusAI/security/advisories/new>
-sau prin e-mail întreținătorul la diegosouza.pw@outlook.com. Pentru incidente sensibile la securitate, consultați [`SECURITY.md`](SECURITY.md). Toate plângerile vor fi examinate și investigate prompt și echitabil.
+<https://github.com/kumarsumit68439-code/nexus-ai/security/advisories/new>
+sau prin e-mail întreținătorul la sumitjilowa34@gmail.com. Pentru incidente sensibile la securitate, consultați [`SECURITY.md`](SECURITY.md). Toate plângerile vor fi examinate și investigate prompt și echitabil.
 
 Toți liderii comunității sunt obligați să respecte confidențialitatea și securitatea raportorului oricărui incident.
 

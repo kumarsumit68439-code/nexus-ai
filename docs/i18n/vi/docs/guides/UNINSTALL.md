@@ -71,7 +71,7 @@ Mã Claude sẽ phản hồi bằng cách sử dụng cấu hình được khôi
 
 > Trước tiên, [hãy hoàn nguyên cấu hình máy khách](#revert-client-configuration) trong khi NexusAI vẫn đang chạy.
 
-Cài đặt npm toàn cầu có lệnh `nexusai uninstall` (v3.8.56 +). Nó xóa quy trình `nexusai` PM2, nếu có và xóa gói npm chung. Từ kiểm tra nguồn, trình gỡ cài đặt tương tự sẽ chạy dưới dạng `npm run uninstall` và `npm run uninstall:full`. `npm run uninstall` bỏ qua gói chung, vì vậy hãy xóa gói chung bằng `npm uninstall -g nexusai`.
+Cài đặt npm toàn cầu có lệnh `nexusai uninstall` (v1.0.0 +). Nó xóa quy trình `nexusai` PM2, nếu có và xóa gói npm chung. Từ kiểm tra nguồn, trình gỡ cài đặt tương tự sẽ chạy dưới dạng `npm run uninstall` và `npm run uninstall:full`. `npm run uninstall` bỏ qua gói chung, vì vậy hãy xóa gói chung bằng `npm uninstall -g nexusai`.
 
 ### Giữ dữ liệu của bạn
 
@@ -139,9 +139,9 @@ docker rm nexusai
 docker volume rm nexusai-data
 
 # (Optional) Remove the image
-docker rmi cheaperinference/nexusai:latest
+docker rmi kumarsumit68439-code/nexusai:latest
 # Older installs pulled the legacy name:
-docker rmi diegosouzapw/nexusai:latest
+docker rmi kumarsumit68439-code/nexusai:latest
 ```
 
 ### Docker Soạn

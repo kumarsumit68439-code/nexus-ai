@@ -166,27 +166,27 @@ export default function HomePageClient({ machineId }: HomePageClientProps) {
     if (platform === "darwin") {
       return {
         label: t("downloadDmg"),
-        url: `https://github.com/cheaper-inference/NexusAI/releases/download/v${cleanLatest}/NexusAI-${cleanLatest}.dmg`,
+        url: `https://github.com/kumarsumit68439-code/nexus-ai/releases/download/v${cleanLatest}/NexusAI-${cleanLatest}.dmg`,
         desc: t("downloadDmgDescription", { version: runningVersion }),
       };
     }
     if (platform === "win32") {
       return {
         label: t("downloadExe"),
-        url: `https://github.com/cheaper-inference/NexusAI/releases/download/v${cleanLatest}/NexusAI.Setup.${cleanLatest}.exe`,
+        url: `https://github.com/kumarsumit68439-code/nexus-ai/releases/download/v${cleanLatest}/NexusAI.Setup.${cleanLatest}.exe`,
         desc: t("downloadExeDescription", { version: runningVersion }),
       };
     }
     if (platform === "linux") {
       return {
         label: t("downloadAppImage"),
-        url: `https://github.com/cheaper-inference/NexusAI/releases/download/v${cleanLatest}/NexusAI-${cleanLatest}.AppImage`,
+        url: `https://github.com/kumarsumit68439-code/nexus-ai/releases/download/v${cleanLatest}/NexusAI-${cleanLatest}.AppImage`,
         desc: t("downloadAppImageDescription", { version: runningVersion }),
       };
     }
     return {
       label: t("downloadUpdate"),
-      url: `https://github.com/cheaper-inference/NexusAI/releases/tag/v${cleanLatest}`,
+      url: `https://github.com/kumarsumit68439-code/nexus-ai/releases/tag/v${cleanLatest}`,
       desc: t("downloadUpdateDescription", { version: runningVersion }),
     };
   }, [platform, t, latestVersion, runningVersion]);
@@ -984,7 +984,7 @@ export default function HomePageClient({ machineId }: HomePageClientProps) {
                       variant="secondary"
                       onClick={() =>
                         openExternal(
-                          `https://github.com/cheaper-inference/NexusAI/releases/tag/v${versionInfo.latest}`
+                          `https://github.com/kumarsumit68439-code/nexus-ai/releases/tag/v${versionInfo.latest}`
                         )
                       }
                       className="text-xs py-1"

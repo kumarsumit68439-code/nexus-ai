@@ -162,11 +162,11 @@ Auto-scoring එක් එක් ඉල්ලීම සඳහා හොඳම �
 
 ## සැබෑ Model Id එකකට ගැළපෙන Combo නාම
 
-`name` එක bare model id එකකට (උදාහරණයක් ලෙස, `gpt-5.5`) සම්පූර්ණයෙන්ම සමාන වන combo එකක් **අරමුණු සහිතව සහාය දක්වන රටාවකි**, දෝෂයක් නොවේ: එය [#6940](https://github.com/cheaper-inference/NexusAI/issues/6940) හි ලේඛනගත කර ඇති එක් එක් model id සඳහා provider fallback ක්රියාත්මක කරන යාන්ත්රණයයි. Combo resolution එක bare-model-id resolution එකට පෙර පරීක්ෂා කරන බැවින්
+`name` එක bare model id එකකට (උදාහරණයක් ලෙස, `gpt-5.5`) සම්පූර්ණයෙන්ම සමාන වන combo එකක් **අරමුණු සහිතව සහාය දක්වන රටාවකි**, දෝෂයක් නොවේ: එය [#6940](https://github.com/kumarsumit68439-code/nexus-ai/issues/6940) හි ලේඛනගත කර ඇති එක් එක් model id සඳහා provider fallback ක්රියාත්මක කරන යාන්ත්රණයයි. Combo resolution එක bare-model-id resolution එකට පෙර පරීක්ෂා කරන බැවින්
 (`getComboForModel()` in `src/sse/services/model.ts`), bare id එකක් වන
 `gpt-5.5` සඳහා වන ඉල්ලීමක් සෘජුවම තනි provider එකකට යැවීම වෙනුවට combo එකේ targets හරහා (උදාහරණයක් ලෙස,
 `acme-responses/gpt-5.5`, `backup-responses/gpt-5.5`) යොමු කෙරේ — මෙය
-[#3227/#3233](https://github.com/cheaper-inference/NexusAI/issues/3227) සඳහා
+[#3227/#3233](https://github.com/kumarsumit68439-code/nexus-ai/issues/3227) සඳහා
 නිර්මාණය කළ combo-before-rewrite precedence එක නැවත භාවිත කරන අතර,
 `tests/unit/responses-combo-resolution-3227.test.ts` සහ
 `tests/unit/combo-name-codex-responses-rewrite.test.ts` මඟින් regression-test කර ඇත.
@@ -207,7 +207,7 @@ curl -X POST http://localhost:20128/v1/chat/completions \
 - **`auto` ඔබේ combos භාවිත නොකරයි.** `auto`/`auto/*` තමන්ගේම zero-config candidate pool එක ගොඩනඟන අතර, ස්ථිර කර ඇති combos පරීක්ෂා කරන්නේ combo එකක් වචනාර්ථයෙන් `auto` ලෙස නම් කර ඇති විට පමණි (එය නිර්දේශ නොකරයි). combo එකක් හරහා route කිරීමට, `auto` නොව එහි නිශ්චිත නම යවන්න.
 - **`openrouter/auto` යනු සැබෑවූ ගෙවීම් සහිත OpenRouter නිෂ්පාදනයකි** ("Auto Best Available"), NexusAI alias එකක් නොවේ. එය OpenRouter registry හි (`open-sse/config/providers/registry/openrouter/index.ts`) ඇති එකම ස්ථිතික model entry එක වන අතර, ඒ සඳහා වෙනම ගාස්තු අය කෙරේ. එය `auto` pools වලින් ඉවත් කිරීමට Settings → Routing → Hide paid models භාවිත කරන්න.
 
-මෙහි ලේඛනගත කර ඇති මුල් ව්යාකූලතාව සඳහා [#7992](https://github.com/cheaper-inference/NexusAI/issues/7992) සහ [#7111](https://github.com/cheaper-inference/NexusAI/issues/7111) බලන්න.
+මෙහි ලේඛනගත කර ඇති මුල් ව්යාකූලතාව සඳහා [#7992](https://github.com/kumarsumit68439-code/nexus-ai/issues/7992) සහ [#7111](https://github.com/kumarsumit68439-code/nexus-ai/issues/7111) බලන්න.
 
 <a id="how-it-works-persisted-auto-combos"></a>
 

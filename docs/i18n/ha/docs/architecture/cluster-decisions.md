@@ -4,7 +4,7 @@
 
 ---
 
-**Matsayi:** shawara (yana jiran @diegosouzapw bita)** Kwanan wata:** 2026-06-20** Refs:** [#3932](https://github.com/cheaper-inference/NexusAI/issues/3932), PR #4381
+**Matsayi:** shawara (yana jiran @kumarsumit68439-code bita)** Kwanan wata:** 2026-06-20** Refs:** [#3932](https://github.com/kumarsumit68439-code/nexus-ai/issues/3932), PR #4381
 
 ## TL;DR
 

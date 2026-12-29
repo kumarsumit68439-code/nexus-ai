@@ -37,7 +37,7 @@ npm run test:e2e           # አማራጭ ቢሆንም ይመከራል
 
 `npm-publish.yml` በኩል ያትማል** npm የታመነ ህትመት (OIDC)** በነባሪ፡ የ `stage-npm` ስራ (github-hosted) GitHub's id-tokenን ለአጭር ጊዜ የሚቆይ npm ምስክር ወረቀት ይለውጣል — በማከማቻ ሚስጥሮች ውስጥ ለረጅም ጊዜ የሚቆይ npm የለም፣ የ2FA ጥያቄ የለም፣ የፕሮቬንሽኑ ተያይዟል። አሁን 2FA የሚዘልሉ ቶከኖች ጡረታ እየወጡ በመሆናቸው የማለፊያው npm ማዕቀብ ነው። የ WS1.3 ዋስትናን ሲይዝ ፕሮጀክቱ እስከ v3.8.48 የነበረውን ሙሉ በሙሉ አውቶማቲክ ፍሰት ይመልሳል (የፈሰሰ ማስመሰያ ብቻውን ማተም አይችልም — ምንም ምልክት የለም)።
 
-**የአንድ ጊዜ ማዋቀር (ባለቤት)፦** npmjs.com → ጥቅል `nexusai` → ቅንጅቶች → _የታመነ አታሚ_ → GitHub ባለቤት `diegosouzapw`, repo `NexusAI`, የስራ ፍሰት `npm-publish.yml` (አካባቢ: የለም)። ያ እስኪኖር ድረስ፣ አውቶማቲክ እርምጃው በ `ENEEDAUTH`: እንደገና መላክ በ `publish_mode=staged` (ከታች) ወይም `direct`.
+**የአንድ ጊዜ ማዋቀር (ባለቤት)፦** npmjs.com → ጥቅል `nexusai` → ቅንጅቶች → _የታመነ አታሚ_ → GitHub ባለቤት `kumarsumit68439-code`, repo `NexusAI`, የስራ ፍሰት `npm-publish.yml` (አካባቢ: የለም)። ያ እስኪኖር ድረስ፣ አውቶማቲክ እርምጃው በ `ENEEDAUTH`: እንደገና መላክ በ `publish_mode=staged` (ከታች) ወይም `direct`.
 
 ታርቦሱን ለማረጋገጥ እና ማትሪክስ ሳይታተም ለመጫን በእጩ ተወዳዳሪው ላይ `npm-publish.yml` በ `dry_run=true` ይላኩ። የሩጫው ማጠቃለያ SHA-256 ይመዘግባል።
 
@@ -60,9 +60,9 @@ npm run test:e2e           # አማራጭ ቢሆንም ይመከራል
 
 **Docker Hub `latest` (በእያንዳንዱ የተረጋጋ SemVer ህትመት ያስፈልጋል)** የ `docker-publish` የስራ ፍሰት መለያ መስጠት አለበት።** ሁለቱም** `X.Y.Z` እና፣ `should-promote-latest.sh` ሲስማማ ይህ ከፍተኛው የተረጋጋ SemVer ነው፣ `:latest` ከ** ተመሳሳይ መፍጨት** . ከስራው በኋላ፡ Hub `latest` መፍጨት ከአዲሱ SemVer መፍጨት ጋር እኩል ነው እና `last_updated` ተንቀሳቅሷል። ማስታወሻዎች በሚለቀቁበት ጊዜ በgit ላይ ብቻ ስላሉ ጥገናዎች ሲናገሩ `:latest` በአሮጌው ግንባታ ላይ አይተዉት። ፈጣን አስጀማሪዎችን ያዘጋጁ `:latest`; GitOps መሰካት አለበት `X.Y.Z`. [Docker የሚለቀቁትን ቻናሎች](../guides/DOCKER_GUIDE.md#release-channels) እና #10317 ይመልከቱ።
 
-**Docker Hub ድርጅት ማከማቻ (`cheaperinference/nexusai`):** Docker Hub ማከማቻን በስም ቦታዎች መካከል ማንቀሳቀስ አይችልም፣ስለዚህ `diegosouzapw/nexusai` የመጎተት ታሪኩን እና እያንዳንዱን ልቀት ይይዛል፣ እና `docker-publish` `mirror-org-dockerhub` ስራ እያንዳንዱን የተለቀቀ እትም (እና `:latest` ሲተዋወቅ) ከ `ghcr.io/cheaper-inference/nexusai` ወደ ድርጅቱ ማከማቻ ይቀዳል። የ `DOCKERHUB_ORG_USERNAME` / `DOCKERHUB_ORG_TOKEN` ሚስጥሮችን ያስፈልገዋል; ያለ እነርሱ ስራው አረንጓዴ ሆኖ ይቆያል "Docker Hub org መስታወት ተዘለለ" ማስጠንቀቂያ እና ሌሎች መዝገቦች በመደበኛነት ያትማሉ። የተለቀቀውን ስሪት በኋላ እዚያ ለማተም ያሂዱ** ድርጊቶች → Docker ምስልን ወደ Docker Hub org → አሂድ የስራ ፍሰት** በ `version=X.Y.Z` (እና `promote_latest` ለከፍተኛው የተረጋጋ ስሪት): ያሉትን ምስሎች ይገለብጣል, እንደገና አይገነባም. የዚያ ማከማቻ Docker Hub አጠቃላይ እይታ የተቀናበረው በእጅ ነው፡ ያርትዑት API የድርጅት መዳረሻ ቶከንን ውድቅ ያደርጋል። የ `deploy/dockerhub/README.md` ይዘቶችን ይለጥፉ ፣ ተመሳሳይ ፋይል የማተም የስራ ፍሰት ወደ `diegosouzapw/nexusai` ይልካል።
+**Docker Hub ድርጅት ማከማቻ (`kumarsumit68439-code/nexusai`):** Docker Hub ማከማቻን በስም ቦታዎች መካከል ማንቀሳቀስ አይችልም፣ስለዚህ `kumarsumit68439-code/nexusai` የመጎተት ታሪኩን እና እያንዳንዱን ልቀት ይይዛል፣ እና `docker-publish` `mirror-org-dockerhub` ስራ እያንዳንዱን የተለቀቀ እትም (እና `:latest` ሲተዋወቅ) ከ `ghcr.io/cheaper-inference/nexusai` ወደ ድርጅቱ ማከማቻ ይቀዳል። የ `DOCKERHUB_ORG_USERNAME` / `DOCKERHUB_ORG_TOKEN` ሚስጥሮችን ያስፈልገዋል; ያለ እነርሱ ስራው አረንጓዴ ሆኖ ይቆያል "Docker Hub org መስታወት ተዘለለ" ማስጠንቀቂያ እና ሌሎች መዝገቦች በመደበኛነት ያትማሉ። የተለቀቀውን ስሪት በኋላ እዚያ ለማተም ያሂዱ** ድርጊቶች → Docker ምስልን ወደ Docker Hub org → አሂድ የስራ ፍሰት** በ `version=X.Y.Z` (እና `promote_latest` ለከፍተኛው የተረጋጋ ስሪት): ያሉትን ምስሎች ይገለብጣል, እንደገና አይገነባም. የዚያ ማከማቻ Docker Hub አጠቃላይ እይታ የተቀናበረው በእጅ ነው፡ ያርትዑት API የድርጅት መዳረሻ ቶከንን ውድቅ ያደርጋል። የ `deploy/dockerhub/README.md` ይዘቶችን ይለጥፉ ፣ ተመሳሳይ ፋይል የማተም የስራ ፍሰት ወደ `kumarsumit68439-code/nexusai` ይልካል።
 
-ያው የስራ ሂደት እያንዳንዱን ልቀትን እስከ 2027-06-30 ድረስ ወደ ውርስ GHCR ጥቅል `ghcr.io/diegosouzapw/nexusai` ይገለበጣል፣ ስለዚህ አሁንም በእሱ ላይ የተጫኑ ጭነቶች ማዘመንዎን ይቀጥሉ። የእሱ መረጃ ጠቋሚ "ወደ `ghcr.io/cheaper-inference/nexusai` ተንቀሳቅሷል" መግለጫ ይይዛል። የ `GHCR_LEGACY_TOKEN` ሚስጥር ያስፈልገዋል (የ `diegosouzapw` ከ `write:packages` ጋር የሚታወቅ የግል መዳረሻ ማስመሰያ)። ያለሱ ያ ስራ በ"Legacy GHCR መስታወት ተዘለለ" ማስጠንቀቂያ ይዘላል።
+ያው የስራ ሂደት እያንዳንዱን ልቀትን እስከ 2027-06-30 ድረስ ወደ ውርስ GHCR ጥቅል `ghcr.io/kumarsumit68439-code/nexusai` ይገለበጣል፣ ስለዚህ አሁንም በእሱ ላይ የተጫኑ ጭነቶች ማዘመንዎን ይቀጥሉ። የእሱ መረጃ ጠቋሚ "ወደ `ghcr.io/cheaper-inference/nexusai` ተንቀሳቅሷል" መግለጫ ይይዛል። የ `GHCR_LEGACY_TOKEN` ሚስጥር ያስፈልገዋል (የ `kumarsumit68439-code` ከ `write:packages` ጋር የሚታወቅ የግል መዳረሻ ማስመሰያ)። ያለሱ ያ ስራ በ"Legacy GHCR መስታወት ተዘለለ" ማስጠንቀቂያ ይዘላል።
 
 ### የታሰረ መለቀቅ የእጩ ምስል
 
@@ -72,7 +72,7 @@ npm run test:e2e           # አማራጭ ቢሆንም ይመከራል
 
 አንዴ የስራ ፍሰቱ ነባሪውን ቅርንጫፍ ከደረሰ፣ የ [DigitalOcean የገበያ ቦታ ምስል የስራ ፍሰት](../../.github/workflows/digitalocean-marketplace.yml) በተሳካ ሁኔታ ሊከተል ይችላል።** ወደ Docker Hub ያትሙ** ለተረጋጋ መለያ ሩጡ። የማጠራቀሚያው ተለዋዋጭ `DO_MARKETPLACE_AUTO` ወደ በእጅ መላክ ነባሪው ሲሰናከል ወይም `off` ብቻ ነው። የተሞከረውን ቅጽበታዊ ገጽ እይታ ለግምገማ ለመላክ ለቅጽበተ- `build` እና HTTPS የጭስ ሙከራ ወይም `submit` ይጠቀሙ። በራስ ሰር ይሰራል ስሪቶችን ከነባር ቅጽበታዊ ፎቶ ጋር ዝለል።
 
-መልሶ ለመገንባት ከሚለቀቀው ስሪት ጋር በእጅ ይላኩ። ነባሪው `submit=false` ይገነባል እና ያጨስ - ሙከራዎች; `submit=true` ደግሞ ያቀርባል. ሁለቱም ቀስቅሴዎች ለተለቀቀው መለያ እና ለ `cheaperinference/nexusai:latest` የሚዛመዱ ዳይጀስት ያስፈልጋቸዋል። ለመረጃዎች እና ዝርዝር ማረጋገጫ [የምስል ኪቱን](../../deploy/digitalocean/README.md) ይመልከቱ።
+መልሶ ለመገንባት ከሚለቀቀው ስሪት ጋር በእጅ ይላኩ። ነባሪው `submit=false` ይገነባል እና ያጨስ - ሙከራዎች; `submit=true` ደግሞ ያቀርባል. ሁለቱም ቀስቅሴዎች ለተለቀቀው መለያ እና ለ `kumarsumit68439-code/nexusai:latest` የሚዛመዱ ዳይጀስት ያስፈልጋቸዋል። ለመረጃዎች እና ዝርዝር ማረጋገጫ [የምስል ኪቱን](../../deploy/digitalocean/README.md) ይመልከቱ።
 
 ## የHotfix ፈጣን መስመር (መለያ `hotfix`)
 
@@ -395,19 +395,19 @@ shallow clone `stable/v3`ን መግፋት አይችልም፣ ተቀባዩ ወገ
 
 ```bash
 # 1. በአሁኑ ጫፍ ላይ በልምምድ መለኪያዎች የሙከራ አሂድ
-npm run release:dry-run-lts-cut -- --target-version 3.8.58 --previous-tag v3.8.57 \
+npm run release:dry-run-lts-cut -- --target-version 3.8.58 --previous-tag v1.0.0 \
   --advisory freeze,base-green
 
 # 2. ከ FORK remote ጋር አስፈጽም (origin ወይም URL-ው canonical
 #    repository የሆነ ማንኛውም remote ውድቅ ይደረጋል፤ እያንዳንዱ ደረጃ በ terminal ላይ ማረጋገጫ ይጠይቃል)
 git remote add rehearsal https://github.com/<you>/NexusAI.git
 node scripts/release/dry-run-lts-cut.mjs --execute --remote rehearsal \
-  --target-version 3.8.58 --previous-tag v3.8.57 --advisory freeze,base-green
+  --target-version 3.8.58 --previous-tag v1.0.0 --advisory freeze,base-green
 
 # 3. በfork ውስጥ dormant workflowsን ይሞክሩ (የሙከራ አሂዱ canonical-repository pin እንዳለ በሚያሳይበት
 #    workflow_dispatch)፣ ከዚያ ይመልሱ
 node scripts/release/dry-run-lts-cut.mjs --execute --rollback --remote rehearsal \
-  --target-version 3.8.58 --previous-tag v3.8.57 --advisory freeze,base-green
+  --target-version 3.8.58 --previous-tag v1.0.0 --advisory freeze,base-green
 ```
 
 የdevelop bump commit የሚገነባው በgit plumbing ነው (working tree አይነካም)፣ እና የcycle-open commit እንደሚያደርገው አምስቱን ፋይሎች ያሻሽላል፦ `package.json`፣ `open-sse/package.json`፣ `electron/package.json`፣ `package-lock.json` እና `docs/openapi.yaml`። `[4.0.0]`
@@ -421,7 +421,7 @@ CHANGELOG ክፍል እና የእሱ i18n አስመሳዮች ከዚያ በኋላ
 gh workflow run preview-artifact.yml -f pr_number=<N>   # ወይም `preview-artifact` labelን ይጨምሩ
 gh run download <run-id> --name preview-artifact-pr<N>-<sha7> --dir preview
 cd preview && sha256sum -c SHA256SUMS
-gh attestation verify nexusai-*.tgz --repo cheaper-inference/NexusAI
+gh attestation verify nexusai-*.tgz --repo kumarsumit68439-code/nexus-ai
 npm install -g ./nexusai-*.tgz                          # የቅድመ-እይታ ጭነት
 ```
 

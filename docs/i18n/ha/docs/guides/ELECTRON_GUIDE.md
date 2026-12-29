@@ -39,7 +39,7 @@ An tabbatar daga `electron/package.json`:
 | `electron-builder` | `^26.18.0`                                                  |
 | `electron-updater` | `^6.8.11`                                                   |
 | `better-sqlite3`   | tushen `^13.0.3` (Node-API prebuilds — no Electron rebuild) |
-| Sigar app          | `3.8.56`                                                    |
+| Sigar app          | `1.0.0`                                                    |
 | App id             | `online.nexusai.desktop`                                  |
 | Sunan samfur       | `NexusAI`                                                 |
 
@@ -208,7 +208,7 @@ Saita ta hanyar `session.defaultSession.webRequest.onHeadersReceived`. Sanannen 
 
 ## Sabuntawa ta atomatik
 
-Yana amfani da `electron-updater` tare da mai bada GitHub (`cheaper-inference/NexusAI`).
+Yana amfani da `electron-updater` tare da mai bada GitHub (`kumarsumit68439-code/nexus-ai`).
 
 - `autoDownload = false`, `autoInstallOnAppQuit = true`
 - Abubuwan da aka tura zuwa mai gabatarwa ta hanyar `update-status` IPC: `checking`, `available`, `not-available`, `downloading` (tare da `percent`), `downloaded`, `error`
@@ -327,7 +327,7 @@ Kayan kayan tarihi na ƙasa a cikin `electron/dist-electron/`:
 - `NexusAI-X.Y.Z-mac.dmg`, `NexusAI-X.Y.Z-arm64-mac.dmg` (macOS)
 - `NexusAI-X.Y.Z.AppImage`, `nexusai-desktop_X.Y.Z_amd64.deb` (Linux)
 
-Ana buga fitowar zuwa GitHub Releases (`cheaper-inference/NexusAI`), wanda kuma shine inda `electron-updater` ke bincika sabbin nau'ikan.
+Ana buga fitowar zuwa GitHub Releases (`kumarsumit68439-code/nexus-ai`), wanda kuma shine inda `electron-updater` ke bincika sabbin nau'ikan.
 
 ## Shirya matsala
 

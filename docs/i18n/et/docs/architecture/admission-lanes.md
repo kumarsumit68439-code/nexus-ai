@@ -125,7 +125,7 @@ teisele 503 vastust“) jõustab süsteem 1 tingimusteta ja süsteem 2 pärast v
 
 ## 4. Ühe protsessiga pikk `/v1/responses` (tervislik pearuum)
 
-[#10437](https://github.com/cheaper-inference/NexusAI/pull/10437) lisas `tryAcquireHealthyHeadroom` nii et teine struktuurselt raske taotlus võetakse vastu, kui hunnik on alla `NEXUSAI_CHAT_ADMISSION_HEAP_SHED_RATIO`. `admitChatRequest` kasutatav BYTE tee (kehad ≥ `NEXUSAI_CHAT_LARGE_BODY_BYTES`, vaikimisi 256 KiB, sealhulgas `POST /v1/responses`) kasutab** sama** põgeneda.
+[#10437](https://github.com/kumarsumit68439-code/nexus-ai/pull/10437) lisas `tryAcquireHealthyHeadroom` nii et teine struktuurselt raske taotlus võetakse vastu, kui hunnik on alla `NEXUSAI_CHAT_ADMISSION_HEAP_SHED_RATIO`. `admitChatRequest` kasutatav BYTE tee (kehad ≥ `NEXUSAI_CHAT_LARGE_BODY_BYTES`, vaikimisi 256 KiB, sealhulgas `POST /v1/responses`) kasutab** sama** põgeneda.
 
 See on toetatud** ühe protsessiga** Retsept rohkem kui kahe samaaegse pika SSE `/v1/responses` jaoks: tõstke esmast + tervet pearuumi ainult nii palju, kui kuhja ja kogu protsessi hõlmav lennubaidi eelarve (`NEXUSAI_CHAT_MAX_INFLIGHT_BYTES` / #10110) võimaldavad. Kümned pikad SSE kliendid (40–50) on see mälu-eelarve küsimus, mitte range "max 2" tootelimiit. Survehunnik kaob endiselt uuesti proovitava `503`, nii et #7849 ei naase.
 

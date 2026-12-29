@@ -4,7 +4,7 @@
 
 ---
 
-Dokumen ini merekodkan keputusan pelaksanaan untuk [Isu #7854](https://github.com/cheaper-inference/NexusAI/issues/7854). Produk awam diwakili sebagai empat keluarga penyedia. Rantau ialah data sambungan, bukan produk yang berasingan.
+Dokumen ini merekodkan keputusan pelaksanaan untuk [Isu #7854](https://github.com/kumarsumit68439-code/nexus-ai/issues/7854). Produk awam diwakili sebagai empat keluarga penyedia. Rantau ialah data sambungan, bukan produk yang berasingan.
 
 ## Keputusan
 

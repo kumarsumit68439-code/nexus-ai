@@ -4,7 +4,7 @@
 
 ---
 
-Ovaj dokument bilježi odluku o provedbi za [izdanje #7854](https://github.com/cheaper-inference/NexusAI/issues/7854). Javni proizvodi predstavljeni su kao četiri obitelji pružatelja usluga. Regija je podatkovna veza, a ne zasebni proizvod.
+Ovaj dokument bilježi odluku o provedbi za [izdanje #7854](https://github.com/kumarsumit68439-code/nexus-ai/issues/7854). Javni proizvodi predstavljeni su kao četiri obitelji pružatelja usluga. Regija je podatkovna veza, a ne zasebni proizvod.
 
 ## Odluka
 

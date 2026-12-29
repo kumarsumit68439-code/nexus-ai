@@ -12,7 +12,7 @@ NexusAI solves the problem of managing multiple AI provider subscriptions, quota
 
 **Key value:** One endpoint (`http://localhost:20128/v1`), unlimited models, zero downtime, minimal cost.
 
-**Current version:** 3.8.57
+**Current version:** 1.0.0
 
 ## Tech Stack
 
@@ -28,7 +28,7 @@ NexusAI solves the problem of managing multiple AI provider subscriptions, quota
 - **Proxy engine:** Custom pipeline with format translation, circuit breaker, rate limiting, auto-combo engine
 - **i18n:** next-intl with 67 languages
 - **Desktop:** Electron (cross-platform: Windows, macOS, Linux)
-- **Package:** Published on npm (`nexusai`), Docker Hub (`cheaperinference/nexusai`) and GHCR (`ghcr.io/cheaper-inference/nexusai`)
+- **Package:** Published on npm (`nexusai`), Docker Hub (`kumarsumit68439-code/nexusai`) and GHCR (`ghcr.io/cheaper-inference/nexusai`)
 
 ## Project Structure
 
@@ -278,7 +278,7 @@ NexusAI solves the problem of managing multiple AI provider subscriptions, quota
 └── .env.example                  # Environment variable template
 ```
 
-## Key Features (v3.8.57)
+## Key Features (v1.0.0)
 
 ### Core Proxy
 - **Hundreds of AI providers** with automatic format translation
@@ -489,10 +489,10 @@ diagnostics) plus **memory**, **skill**, **agentSkill**, **githubSkill**, **pool
 
 ## Links
 
-- Repository: https://github.com/cheaper-inference/NexusAI
+- Repository: https://github.com/kumarsumit68439-code/nexus-ai
 - Website: https://nexusai.online
 - npm: https://www.npmjs.com/package/nexusai
-- Docker Hub: https://hub.docker.com/r/cheaperinference/nexusai
+- Docker Hub: https://hub.docker.com/r/kumarsumit68439-code/nexusai
 - Documentation: See `/docs/` directory
 
 ### Documentation Index

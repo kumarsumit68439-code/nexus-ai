@@ -81,7 +81,7 @@ async function renderDoc(slug: string[]) {
 
 const hrefsOf = (html: string) => [...html.matchAll(/href="([^"]*)"/g)].map((m) => m[1]);
 
-const BLOB = "https://github.com/cheaper-inference/NexusAI/blob/main";
+const BLOB = "https://github.com/kumarsumit68439-code/nexus-ai/blob/main";
 
 describe("English /docs page document path (#20642)", () => {
   beforeAll(async () => {

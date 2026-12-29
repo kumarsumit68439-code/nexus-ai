@@ -4,7 +4,7 @@
 
 ---
 
-> **Status:** Zaakceptowano ·** Kontekst:** [#5670](https://github.com/cheaper-inference/NexusAI/issues/5670), [#5603](https://github.com/cheaper-inference/NexusAI/issues/5603) ·** Umowa:** `domain/routing/routerBackends.ts` (wpisany kod rejestru — ląduje na [#5868](https://github.com/cheaper-inference/NexusAI/pull/5868) )
+> **Status:** Zaakceptowano ·** Kontekst:** [#5670](https://github.com/kumarsumit68439-code/nexus-ai/issues/5670), [#5603](https://github.com/kumarsumit68439-code/nexus-ai/issues/5603) ·** Umowa:** `domain/routing/routerBackends.ts` (wpisany kod rejestru — ląduje na [#5868](https://github.com/kumarsumit68439-code/nexus-ai/pull/5868) )
 
 To ADR określa, w jaki sposób silniki `ts` (natywne), `bifrost`, `cliproxy`, `9router` i silniki kompatybilne z VibeProxy odnoszą się do siebie nawzajem, więc współautorzy przestają łączyć dwie rzeczy, które są architektonicznie odrębne. Dokumentuje rejestr maszynowy wprowadzony przez rejestr zaplecza routera jako jedyne źródło prawdy dla tego modelu.
 
@@ -32,7 +32,7 @@ był wyłącznie `external`.
 
 ## Rejestr — jedynym źródłem prawdy
 
-Umowa `domain/routing/routerBackends.ts` (kod ląduje z [#5868](https://github.com/cheaper-inference/NexusAI/pull/5868) ) deklaruje każdy silnik raz, wraz z jego cyklem życia, możliwościami, tożsamością usługi, domyślnym portem, konfiguracją kondycji i obsługą telemetrii. Konsumenci szukają silników za pomocą `getRouterBackend(id)`, `listRouterBackends()` i `listRouterBackendsByCapability(cap)` zamiast umieszczać specjalną obudowę każdego wózka bocznego.
+Umowa `domain/routing/routerBackends.ts` (kod ląduje z [#5868](https://github.com/kumarsumit68439-code/nexus-ai/pull/5868) ) deklaruje każdy silnik raz, wraz z jego cyklem życia, możliwościami, tożsamością usługi, domyślnym portem, konfiguracją kondycji i obsługą telemetrii. Konsumenci szukają silników za pomocą `getRouterBackend(id)`, `listRouterBackends()` i `listRouterBackendsByCapability(cap)` zamiast umieszczać specjalną obudowę każdego wózka bocznego.
 
 | Zaplecze    | Cykl życia   | Serwis (oś A) | Zaplecze przekaźnikowe (oś B) | Zdrowie       | Domyślny port |
 | ----------- | ------------ | ------------- | ----------------------------- | ------------- | ------------- |
@@ -42,7 +42,7 @@ Umowa `domain/routing/routerBackends.ts` (kod ląduje z [#5868](https://github.c
 | `9router`   | `supervised` | `9router`     | — (dostawca)                  | `/api/health` | 20130         |
 | `vibeproxy` | `external`   | —             | — (adapter dostawcy)          | `/v1/models`  | —             |
 
-¹ Awans Bifrost do usługi wbudowanej `supervised` (installable/startable z `/api/services/bifrost/`) jest śledzony w [#5817](https://github.com/cheaper-inference/NexusAI/pull/5817) ; dopóki się nie połączy, Bifrost to `external` -only (dostępny wyłącznie poprzez `BIFROST_BASE_URL`).
+¹ Awans Bifrost do usługi wbudowanej `supervised` (installable/startable z `/api/services/bifrost/`) jest śledzony w [#5817](https://github.com/kumarsumit68439-code/nexus-ai/pull/5817) ; dopóki się nie połączy, Bifrost to `external` -only (dostępny wyłącznie poprzez `BIFROST_BASE_URL`).
 
 `capabilities` (`chat`, `responses`, `streaming`, `tools`, `vision`, `oauth-backed`, `dashboard-embed`, `model-sync`, `native-hot-path`) pozwalają dzwoniącym filtrować według tego, co silnik faktycznie może zrobić, zamiast kodować na stałe gałęzie według identyfikatorów.
 
@@ -100,7 +100,7 @@ Tylko ścieżka proxy przekaźnika `/api/v1/relay/chat/completions` wybiera back
   - `ts` / post-fallback: natywny potok `open-sse` translator/executor.
 - **Czas odnowienia:** per-`baseUrl` czas odnowienia awarii w `bifrostCooldown.ts`.
 
-Wybór jest** Dziś na poziomie sztafety wszystko albo nic** — na `release/v3.8.43` nie ma możliwości zamiany silnika na dostawcę ani na żądanie. Bramka na żądanie jest dodawana przez pracę manifestu bocznego ( [#5869](https://github.com/cheaper-inference/NexusAI/pull/5869) manifest + [#5870](https://github.com/cheaper-inference/NexusAI/pull/5870) `shouldTryBifrostForRequest`), która pozwala `auto` kierować przez Bifrost tylko dostawców kwalifikujących się do manifestu.
+Wybór jest** Dziś na poziomie sztafety wszystko albo nic** — na `release/v3.8.43` nie ma możliwości zamiany silnika na dostawcę ani na żądanie. Bramka na żądanie jest dodawana przez pracę manifestu bocznego ( [#5869](https://github.com/kumarsumit68439-code/nexus-ai/pull/5869) manifest + [#5870](https://github.com/kumarsumit68439-code/nexus-ai/pull/5870) `shouldTryBifrostForRequest`), która pozwala `auto` kierować przez Bifrost tylko dostawców kwalifikujących się do manifestu.
 
 ## Integracja z dashboardem
 

@@ -71,7 +71,7 @@ Codex (`<environment_context><cwd>`) і OpenCode (`x-opencode-session`) розп
 | Заголовок                  | Значення                                                                  |
 | -------------------------- | ------------------------------------------------------------------------- |
 | `x-nexusai-project`      | Назва проекту, наприклад, `nexusai`                                     |
-| `x-nexusai-project-repo` | Нормалізований пульт, наприклад, `github.com/cheaper-inference/NexusAI` |
+| `x-nexusai-project-repo` | Нормалізований пульт, наприклад, `github.com/kumarsumit68439-code/nexus-ai` |
 
 Обидва читаються лише для зазначення авторства; вони ніколи не пересилаються до вищестоящого постачальника.
 

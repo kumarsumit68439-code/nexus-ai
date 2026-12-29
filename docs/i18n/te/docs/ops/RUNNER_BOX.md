@@ -61,7 +61,7 @@ PID ఆధారంగా బిల్డ్ ట్రీని మాత్ర�
 రన్నర్ డిఫాల్ట్ `KillMode=process`, యూనిట్ ఆపబడినప్పుడు లేదా పునఃప్రారంభించబడినప్పుడు `Runner.Worker → npm → next-build`ను
 నడుస్తూనే ఉంచుతుంది — జాబ్ ఏదీ జోడించబడకుండానే అనాథ బిల్డ్ RAM మరియు
 CPUని వినియోగిస్తూనే ఉంటుంది. ప్రతి NexusAI యూనిట్లో
-(`/etc/systemd/system/actions.runner.diegosouzapw-NexusAI.<name>.service.d/10-killmode.conf`)
+(`/etc/systemd/system/actions.runner.kumarsumit68439-code-NexusAI.<name>.service.d/10-killmode.conf`)
 వద్ద `KillMode=mixed`తో ఒక drop-in ఉంటుంది: ముందుగా లిసనర్కు SIGTERM, ఆపై
 `TimeoutStop` వద్ద మొత్తం cgroupకు SIGKILL. యూనిట్ తదుపరి పునఃప్రారంభమైనప్పుడు ఇది అమల్లోకి వస్తుంది — **ఒకేసారి ఒక రన్నర్ను మాత్రమే,
 అది నిష్క్రియంగా ఉన్నప్పుడు మాత్రమే** పునఃప్రారంభించండి; నిష్క్రియ తనిఖీ మరియు పునఃప్రారంభం రెండూ ఒకే కమాండ్లో ఉండాలి.

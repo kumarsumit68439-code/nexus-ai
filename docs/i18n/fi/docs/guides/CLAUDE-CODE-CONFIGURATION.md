@@ -71,7 +71,7 @@ Työhakemisto vaihtelee koneiden välillä, joten sama arkisto voi näkyä eri p
 | Otsikko                    | Arvo                                                                    |
 | -------------------------- | ----------------------------------------------------------------------- |
 | `x-nexusai-project`      | Projektin nimi, esim `nexusai`                                        |
-| `x-nexusai-project-repo` | Normalisoitu kaukosäädin, esim `github.com/cheaper-inference/NexusAI` |
+| `x-nexusai-project-repo` | Normalisoitu kaukosäädin, esim `github.com/kumarsumit68439-code/nexus-ai` |
 
 Molemmat luetaan vain nimeämistä varten; niitä ei koskaan välitetä eteenpäin toimittajalle.
 

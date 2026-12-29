@@ -4,7 +4,7 @@
 
 ---
 
-Dokumen ini mencatat keputusan implementasi untuk [Masalah #7854](https://github.com/cheaper-inference/NexusAI/issues/7854). Produk publik direpresentasikan sebagai empat keluarga penyedia. Wilayah adalah data koneksi, bukan produk terpisah.
+Dokumen ini mencatat keputusan implementasi untuk [Masalah #7854](https://github.com/kumarsumit68439-code/nexus-ai/issues/7854). Produk publik direpresentasikan sebagai empat keluarga penyedia. Wilayah adalah data koneksi, bukan produk terpisah.
 
 ## Keputusan
 

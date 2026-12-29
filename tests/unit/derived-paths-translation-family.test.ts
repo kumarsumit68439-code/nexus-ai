@@ -97,7 +97,7 @@ test("a translation-only PR (with its compact catalogs and a changelog fragment)
 
 test("the writer branches of the release, the waves and the mirror refresh are allowed", () => {
   for (const branch of [
-    "release/v3.8.55",
+    "release/v1.0.0",
     "docs/i18n-wave-1113",
     "docs/i18n-environment-split",
     "chore/i18n-mirror-refresh",

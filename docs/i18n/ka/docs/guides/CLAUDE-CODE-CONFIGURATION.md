@@ -71,7 +71,7 @@ Codex (`<environment_context><cwd>`) და OpenCode (`x-opencode-session`) ა�
 | სათაური                    | ღირებულება                                                               |
 | -------------------------- | ------------------------------------------------------------------------ |
 | `x-nexusai-project`      | პროექტის სახელი, მაგ. `nexusai`                                        |
-| `x-nexusai-project-repo` | ნორმალიზებული დისტანციური, მაგ. `github.com/cheaper-inference/NexusAI` |
+| `x-nexusai-project-repo` | ნორმალიზებული დისტანციური, მაგ. `github.com/kumarsumit68439-code/nexus-ai` |
 
 ორივე იკითხება მხოლოდ მიკუთვნებისთვის; ისინი არასოდეს გადაეგზავნება ზედა დინების პროვაიდერს.
 

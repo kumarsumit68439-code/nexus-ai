@@ -63,7 +63,7 @@ työprosessi ilmoittaa työn peruutetuksi, ja kuuntelija palaa automaattisesti t
 Suoritusagentin oletusarvoinen `KillMode=process` jättää ketjun `Runner.Worker → npm → next-build`
 käyntiin, kun yksikkö pysäytetään tai käynnistetään uudelleen — orvoksi jäänyt koonti kuluttaa edelleen RAM-muistia ja
 suoritinaikaa ilman siihen liitettyä työtä. Jokaisella NexusAI-yksiköllä on lisämääritystiedosto
-(`/etc/systemd/system/actions.runner.diegosouzapw-NexusAI.<name>.service.d/10-killmode.conf`),
+(`/etc/systemd/system/actions.runner.kumarsumit68439-code-NexusAI.<name>.service.d/10-killmode.conf`),
 jossa on `KillMode=mixed`: ensin SIGTERM kuuntelijalle ja sitten SIGKILL koko cgroup-ryhmälle
 `TimeoutStop`-ajan kohdalla. Se tulee voimaan yksikön seuraavan uudelleenkäynnistyksen yhteydessä — käynnistä uudelleen **yksi suoritusagentti
 kerrallaan ja vain sen ollessa käyttämätön** siten, että käyttämättömyystarkistus ja uudelleenkäynnistys ovat samassa komennossa.

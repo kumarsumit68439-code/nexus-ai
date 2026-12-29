@@ -124,7 +124,7 @@ kitam“) besąlygiškai užtikrinamas 1 sistemos, o įjungus pasirenkamąją fu
 
 ## 4. Vieno proceso ilgas `/v1/responses` (sveika galva)
 
-[#10437](https://github.com/cheaper-inference/NexusAI/pull/10437) pridėjo `tryAcquireHealthyHeadroom` todėl antras struktūriškai sunkus prašymas priimamas, kai krūva yra žemiau `NEXUSAI_CHAT_ADMISSION_HEAP_SHED_RATIO`. BYTE kelias, kurį naudoja `admitChatRequest` (kūnai ≥ `NEXUSAI_CHAT_LARGE_BODY_BYTES`, numatytasis 256 KiB, įskaitant `POST /v1/responses`), naudoja** tas pats** pabėgti.
+[#10437](https://github.com/kumarsumit68439-code/nexus-ai/pull/10437) pridėjo `tryAcquireHealthyHeadroom` todėl antras struktūriškai sunkus prašymas priimamas, kai krūva yra žemiau `NEXUSAI_CHAT_ADMISSION_HEAP_SHED_RATIO`. BYTE kelias, kurį naudoja `admitChatRequest` (kūnai ≥ `NEXUSAI_CHAT_LARGE_BODY_BYTES`, numatytasis 256 KiB, įskaitant `POST /v1/responses`), naudoja** tas pats** pabėgti.
 
 Tai palaikoma** vieno proceso** receptas daugiau nei dviem vienu metu vykstantiems ilgiems SSE `/v1/responses`: pakelkite pirminį + sveiką aukštį tik tiek, kiek leidžia krūva ir viso proceso skrydžio baitų biudžetas (`NEXUSAI_CHAT_MAX_INFLIGHT_BYTES` / #10110). Dešimtys ilgų SSE klientų (40–50) yra atminties biudžeto klausimas, o ne griežta „max 2“ produkto riba. Slėgio krūva vis dar išsiskiria su pakartotinai bandomu `503`, todėl #7849 negrįžta.
 

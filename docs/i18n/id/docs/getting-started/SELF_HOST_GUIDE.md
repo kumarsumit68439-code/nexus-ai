@@ -10,7 +10,7 @@
 
 ```bash
 mkdir nexusai && cd nexusai
-BASE=https://raw.githubusercontent.com/cheaper-inference/NexusAI/v3.8.56
+BASE=https://raw.githubusercontent.com/kumarsumit68439-code/nexus-ai/v1.0.0
 curl -fsSLO "$BASE/docker-compose.selfhost.yml"
 curl -fsSLO "$BASE/.env.selfhost.example"
 cp .env.selfhost.example .env      # then edit the 2 lines marked "EDIT ME"
@@ -51,7 +51,7 @@ Unduh dua file self-host ke dalam direktori kosong, sematkan ke tag rilis, dan b
 
 ```bash
 mkdir nexusai && cd nexusai
-BASE=https://raw.githubusercontent.com/cheaper-inference/NexusAI/v3.8.56
+BASE=https://raw.githubusercontent.com/kumarsumit68439-code/nexus-ai/v1.0.0
 curl -fsSLO "$BASE/docker-compose.selfhost.yml"
 curl -fsSLO "$BASE/.env.selfhost.example"
 cp .env.selfhost.example .env
@@ -84,7 +84,7 @@ Variabel lain (`DASHBOARD_PORT`, `API_PORT`, `LIVE_WS_PORT`, `NEXUSAI_MEMORY_MB`
 docker compose -f docker-compose.selfhost.yml up -d
 ```
 
-Menarik `cheaperinference/nexusai:latest` (multi-arch AMD64 + ARM64, ~ 530 MB dikompresi) dan `redis:8.8.5-alpine`, memulai keduanya, dan menunggu Redis berfungsi sebelum aplikasi melakukan booting.
+Menarik `kumarsumit68439-code/nexusai:latest` (multi-arch AMD64 + ARM64, ~ 530 MB dikompresi) dan `redis:8.8.5-alpine`, memulai keduanya, dan menunggu Redis berfungsi sebelum aplikasi melakukan booting.
 
 ### Langkah 3 — Verifikasi (30 detik)
 
@@ -134,7 +134,7 @@ Untuk pilihan penyedia, lihat [Panduan Tingkat Gratis](./FREE-TIERS-GUIDE.md) �
 
 ## Mengukur wadah
 
-Pin gambar `NEXUSAI_MEMORY_MB=1024`. Cukup untuk dashboard dan ngobrol ringan.** Agen pengkodean** (`POST /v1/responses` dari Claude Code, Codex, Grok, …) mempertahankan beberapa grafik konteks besar selama kompresi dan dapat membatalkan V8 di ~ 12 GiB ruang lama di bawah dua konteks panjang yang tumpang tindih ( [#7849](https://github.com/cheaper-inference/NexusAI/issues/7849) ).
+Pin gambar `NEXUSAI_MEMORY_MB=1024`. Cukup untuk dashboard dan ngobrol ringan.** Agen pengkodean** (`POST /v1/responses` dari Claude Code, Codex, Grok, …) mempertahankan beberapa grafik konteks besar selama kompresi dan dapat membatalkan V8 di ~ 12 GiB ruang lama di bawah dua konteks panjang yang tumpang tindih ( [#7849](https://github.com/kumarsumit68439-code/nexus-ai/issues/7849) ).
 
 `.env.selfhost.example` defaultnya adalah `NEXUSAI_MEMORY_MB=2048` — tempat yang aman untuk satu pengguna yang menjalankan agen pengkodean. Naikkan jika Anda menyebarkan banyak model secara paralel (kombinasi fusi) atau tekan `FATAL ERROR: Reached heap limit`:
 
@@ -160,7 +160,7 @@ Ini menjalankan server mandiri Next.js langsung di host Anda, pada port yang sam
 Dari sumber (hanya pengembangan — bukan jalur penerapan):
 
 ```bash
-git clone https://github.com/cheaper-inference/NexusAI.git
+git clone https://github.com/kumarsumit68439-code/nexus-ai.git
 cd NexusAI
 npm install
 npm run build && npm start

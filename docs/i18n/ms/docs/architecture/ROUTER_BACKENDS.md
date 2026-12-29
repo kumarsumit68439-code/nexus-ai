@@ -4,7 +4,7 @@
 
 ---
 
-> **Status:** Diterima ·** Konteks:** [#5670](https://github.com/cheaper-inference/NexusAI/issues/5670), [#5603](https://github.com/cheaper-inference/NexusAI/issues/5603) ·** Kontrak:** `domain/routing/routerBackends.ts` (kod — pendaftaran ditaip mendarat dengan [#5868](https://github.com/cheaper-inference/NexusAI/pull/5868) )
+> **Status:** Diterima ·** Konteks:** [#5670](https://github.com/kumarsumit68439-code/nexus-ai/issues/5670), [#5603](https://github.com/kumarsumit68439-code/nexus-ai/issues/5603) ·** Kontrak:** `domain/routing/routerBackends.ts` (kod — pendaftaran ditaip mendarat dengan [#5868](https://github.com/kumarsumit68439-code/nexus-ai/pull/5868) )
 
 ADR ini menyematkan cara enjin yang serasi `ts` (asli), `bifrost`, `cliproxy`, `9router` dan VibeProxy berkait antara satu sama lain, jadi penyumbang berhenti menggabungkan dua perkara yang berbeza dari segi seni bina. Ia mendokumenkan pendaftaran yang ditaip yang diperkenalkan oleh kerja-kerja pendaftaran penghala-belakang sebagai sumber tunggal kebenaran untuk model itu.
 
@@ -32,7 +32,7 @@ hanya bersifat `external`.
 
 ## Pendaftaran — sumber tunggal kebenaran
 
-Kontrak `domain/routing/routerBackends.ts` (kod mendarat dengan [#5868](https://github.com/cheaper-inference/NexusAI/pull/5868) ) mengisytiharkan setiap enjin sekali, dengan kitaran hayat, keupayaan, identiti perkhidmatan, port lalai, konfigurasi kesihatan dan sokongan telemetrinya. Pengguna melihat enjin melalui `getRouterBackend(id)`, `listRouterBackends()`, dan `listRouterBackendsByCapability(cap)` dan bukannya sarung khas setiap kereta sampingan.
+Kontrak `domain/routing/routerBackends.ts` (kod mendarat dengan [#5868](https://github.com/kumarsumit68439-code/nexus-ai/pull/5868) ) mengisytiharkan setiap enjin sekali, dengan kitaran hayat, keupayaan, identiti perkhidmatan, port lalai, konfigurasi kesihatan dan sokongan telemetrinya. Pengguna melihat enjin melalui `getRouterBackend(id)`, `listRouterBackends()`, dan `listRouterBackendsByCapability(cap)` dan bukannya sarung khas setiap kereta sampingan.
 
 | Bahagian belakang | Kitaran hayat | Perkhidmatan (paksi A) | Bahagian belakang geganti (paksi B) | Kesihatan     | Port lalai |
 | ----------------- | ------------- | ---------------------- | ----------------------------------- | ------------- | ---------- |
@@ -42,7 +42,7 @@ Kontrak `domain/routing/routerBackends.ts` (kod mendarat dengan [#5868](https://
 | `9router`         | `supervised`  | `9router`              | — (penyedia)                        | `/api/health` | 20130      |
 | `vibeproxy`       | `external`    | —                      | — (penyesuai pembekal)              | `/v1/models`  | —          |
 
-¹ Promosi Bifrost kepada perkhidmatan terbenam `supervised` (installable/startable daripada `/api/services/bifrost/`) dijejaki dalam [#5817](https://github.com/cheaper-inference/NexusAI/pull/5817) ; sehingga ia bergabung, Bifrost ialah `external` -only (boleh dicapai semata-mata melalui `BIFROST_BASE_URL`).
+¹ Promosi Bifrost kepada perkhidmatan terbenam `supervised` (installable/startable daripada `/api/services/bifrost/`) dijejaki dalam [#5817](https://github.com/kumarsumit68439-code/nexus-ai/pull/5817) ; sehingga ia bergabung, Bifrost ialah `external` -only (boleh dicapai semata-mata melalui `BIFROST_BASE_URL`).
 
 `capabilities` (`chat`, `responses`, `streaming`, `tools`, `vision`, `oauth-backed`, `dashboard-embed`, `model-sync`, `native-hot-path`) membenarkan pemanggil menapis mengikut perkara yang sebenarnya boleh dilakukan oleh enjin dan bukannya pengekodan keras cawangan per-id.
 
@@ -100,7 +100,7 @@ Hanya laluan proksi geganti `/api/v1/relay/chat/completions` memilih hujung bela
   - `ts` / post-fallback: saluran paip `open-sse` translator/executor.
 - **Cooldown:** per-`baseUrl` kegagalan cooldown dalam `bifrostCooldown.ts`.
 
-Pemilihan adalah** semua-atau-tiada pada tahap relay hari ini** — tiada pertukaran enjin setiap pembekal atau setiap permintaan pada `release/v3.8.43`. Gerbang setiap permintaan sedang ditambah oleh kerja manifes sidecar ( [#5869](https://github.com/cheaper-inference/NexusAI/pull/5869) manifes + [#5870](https://github.com/cheaper-inference/NexusAI/pull/5870) `shouldTryBifrostForRequest`), yang membenarkan `auto` menghalakan hanya pembekal yang layak nyata melalui Bifrost.
+Pemilihan adalah** semua-atau-tiada pada tahap relay hari ini** — tiada pertukaran enjin setiap pembekal atau setiap permintaan pada `release/v3.8.43`. Gerbang setiap permintaan sedang ditambah oleh kerja manifes sidecar ( [#5869](https://github.com/kumarsumit68439-code/nexus-ai/pull/5869) manifes + [#5870](https://github.com/kumarsumit68439-code/nexus-ai/pull/5870) `shouldTryBifrostForRequest`), yang membenarkan `auto` menghalakan hanya pembekal yang layak nyata melalui Bifrost.
 
 ## Integrasi papan pemuka
 

@@ -299,7 +299,7 @@ Kampagner kræver `live` i overskriften og returnerer `wrong_tier` for enhver an
 
 Feedets `GET /health` rapporterer `starGate` med `mode` (`off` eller `enforce`) og `enforceAfter` (et tidsstempel eller `null`). Adgang ændres kun, når feedserveren indstiller `mode` til `enforce`, og ethvert `enforceAfter` tidsstempel er nået. Med `enforceAfter` sat til `null` starter håndhævelsen med det samme.
 
-Når håndhævelsen starter, kræver live katalogopdateringer, kampagner, tilbud og Intel en stjerne på [NexusAI GitHub lageret](https://github.com/cheaper-inference/NexusAI). De offentlige sider, katalogtotaler og -metoder, henvisninger og fodersundhed er åbne uden en stjerne. Udgivelseskataloget forbliver også tilgængeligt. Routing, `/v1/models` og `auto` bruger udgivelseskataloget.
+Når håndhævelsen starter, kræver live katalogopdateringer, kampagner, tilbud og Intel en stjerne på [NexusAI GitHub lageret](https://github.com/kumarsumit68439-code/nexus-ai). De offentlige sider, katalogtotaler og -metoder, henvisninger og fodersundhed er åbne uden en stjerne. Udgivelseskataloget forbliver også tilgængeligt. Routing, `/v1/models` og `auto` bruger udgivelseskataloget.
 
 ### Godkend og bekræft
 
@@ -469,7 +469,7 @@ Alle Radar-endepunkter kræver godkendelse via `isAuthenticated()` (`src/shared/
 
 ### Sådan sender du en salgsfremmende kunde
 
-Brug [kundeemneformularen til Radar-promovering på GitHub](https://github.com/cheaper-inference/NexusAI/issues/new?template=promotion_lead.yml) til at fortælle os om et udbydertilbud. Indtast udbyderens navn, tilbudslinket på sit eget websted, og hvad tilbuddet omfatter. Hvis udbyderen ikke har nogen tilbudsside, skal du linke til dens hjemmeside og forklare, hvor du så tilbuddet i detaljerne.
+Brug [kundeemneformularen til Radar-promovering på GitHub](https://github.com/kumarsumit68439-code/nexus-ai/issues/new?template=promotion_lead.yml) til at fortælle os om et udbydertilbud. Indtast udbyderens navn, tilbudslinket på sit eget websted, og hvad tilbuddet omfatter. Hvis udbyderen ikke har nogen tilbudsside, skal du linke til dens hjemmeside og forklare, hvor du så tilbuddet i detaljerne.
 
 Tilføj slutdatoen, hvis du kender den, hvor du så tilbuddet, og et separat kildelink, hvis du har et. Udfyld begge bekræftelser. Afkrydsningsfeltet for belønning er valgfrit. Felterne for henvisningslink og henvisningsprogramtermer er både valgfrie og offentlige.
 

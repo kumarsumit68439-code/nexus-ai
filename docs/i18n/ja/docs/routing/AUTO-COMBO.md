@@ -140,7 +140,7 @@ Intelligent Auto エディターはオプションで**アカウント設定**�
 
 ## 実際のモデル ID に一致するコンボ名
 
-`name`が裸のモデル ID と同一であるコンボ (たとえば、 `gpt-5.5`という名前のコンボ) は、**意図的でサポートされているパターン**、バグではありません。これは、 [#6940](https://github.com/cheaper-inference/NexusAI/issues/6940)に記載されているモデル ID ごとのプロバイダー フォールバックのメカニズムです。コンボの解決はベアモデル ID の解決 ( `src/sse/services/model.ts`の`getComboForModel()` ) の前にチェックされるため、ベア ID `gpt-5.5`のリクエストは、単一プロバイダー—に直接ではなく、コンボのターゲット (例`acme-responses/gpt-5.5`、 `backup-responses/gpt-5.5`) 経由でルーティングされます。これは、 [#3227/#3233](https://github.com/cheaper-inference/NexusAI/issues/3227)用に構築されたコンボ書き換え前優先順位を再利用し、 `tests/unit/responses-combo-resolution-3227.test.ts`および`tests/unit/combo-name-codex-responses-rewrite.test.ts`によって回帰テストされます。
+`name`が裸のモデル ID と同一であるコンボ (たとえば、 `gpt-5.5`という名前のコンボ) は、**意図的でサポートされているパターン**、バグではありません。これは、 [#6940](https://github.com/kumarsumit68439-code/nexus-ai/issues/6940)に記載されているモデル ID ごとのプロバイダー フォールバックのメカニズムです。コンボの解決はベアモデル ID の解決 ( `src/sse/services/model.ts`の`getComboForModel()` ) の前にチェックされるため、ベア ID `gpt-5.5`のリクエストは、単一プロバイダー—に直接ではなく、コンボのターゲット (例`acme-responses/gpt-5.5`、 `backup-responses/gpt-5.5`) 経由でルーティングされます。これは、 [#3227/#3233](https://github.com/kumarsumit68439-code/nexus-ai/issues/3227)用に構築されたコンボ書き換え前優先順位を再利用し、 `tests/unit/responses-combo-resolution-3227.test.ts`および`tests/unit/combo-name-codex-responses-rewrite.test.ts`によって回帰テストされます。
 
 コンボを作成したり、実際のモデル ID をシャドウする名前に名前変更したりすると、**決して拒否されませんでした**—これを行うと、この文書化されたワークフローが壊れてしまいます。代わりに (#8530)、 `POST /api/combos`および`PUT /api/combos/[id]` (新しい) 名前が実際のモデル ID と衝突する場合に、非ブロッキング`warning`フィールドを応答に付加します。
 
@@ -170,7 +170,7 @@ curl -X POST http://localhost:20128/v1/chat/completions \
 - **`auto`あなたのコンボを使用しません。** `auto`/`auto/*` 、独自のゼロ構成候補プールを構築し、コンボの名前が文字通り`auto`である場合にのみ、永続化されたコンボを参照します (推奨されません)。コンボを介してルーティングするには、 `auto`ではなく、正確な名前—を送信します。
 - **`openrouter/auto`は本物の有料OpenRouter製品です**(「Auto Best Available」)、 NexusAIエイリアスではありません。これは、 OpenRouterレジストリ (`open-sse/config/providers/registry/openrouter/index.ts`) の単一の静的モデル エントリであり、別途請求されます。 `auto`プールから除外するには、設定→ルーティング→有料モデルを非表示にします。
 
-このドキュメントの最初の混乱については、 [#7992](https://github.com/cheaper-inference/NexusAI/issues/7992)と[#7111](https://github.com/cheaper-inference/NexusAI/issues/7111)を参照してください。
+このドキュメントの最初の混乱については、 [#7992](https://github.com/kumarsumit68439-code/nexus-ai/issues/7992)と[#7111](https://github.com/kumarsumit68439-code/nexus-ai/issues/7111)を参照してください。
 
 <a id="how-it-works-persisted-auto-combos"></a>
 

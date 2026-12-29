@@ -553,7 +553,7 @@ export function invalidateQuotaCacheOnStatus(args: {
 export function registerGenericQuotaFetchers(): void {
   for (const provider of USAGE_FETCHER_PROVIDERS) {
     // Cheaper Inference wallet balances are dashboard-only and have no quota window.
-    if (provider === "cheaperinference") continue;
+    if (provider === "kumarsumit68439-code") continue;
     if (getQuotaFetcher(provider)) continue; // bespoke fetcher already registered — leave it alone
     registerQuotaFetcher(provider, fetchGenericQuota);
   }

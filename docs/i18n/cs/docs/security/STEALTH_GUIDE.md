@@ -202,7 +202,7 @@ Dotykové body:
 
 - `open-sse/executors/antigravity.ts` — čte `process.env.ANTIGRAVITY_CREDITS`
 - `src/lib/oauth/providers/antigravity.ts` — pověření instalatérství
-- Původní zpráva o incidentu: Diskuze [#1183](https://github.com/cheaper-inference/NexusAI/discussions/1183)
+- Původní zpráva o incidentu: Diskuze [#1183](https://github.com/kumarsumit68439-code/nexus-ai/discussions/1183)
 
 ### Volitelný postranní vozík Go TLS pro profil `cli`
 

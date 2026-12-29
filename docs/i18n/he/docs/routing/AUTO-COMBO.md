@@ -158,13 +158,13 @@ Auto-scoring selects best provider/model per request
 קומבו שה-`name` שלו זהה למזהה מודל חשוף (לדוגמה, קומבו בשם
 `gpt-5.5`) הוא **תבנית מכוונת ונתמכת**, ולא באג: זהו המנגנון ל-fallback של
 ספקים לפי מזהה מודל, המתועד ב-
-[#6940](https://github.com/cheaper-inference/NexusAI/issues/6940). מכיוון
+[#6940](https://github.com/kumarsumit68439-code/nexus-ai/issues/6940). מכיוון
 שרזולוציית קומבו נבדקת לפני רזולוציית מזהה מודל חשוף
 (`getComboForModel()` ב-`src/sse/services/model.ts`), בקשה למזהה החשוף
 `gpt-5.5` מנותבת דרך היעדים של הקומבו (לדוגמה,
 `acme-responses/gpt-5.5`, `backup-responses/gpt-5.5`) במקום ישירות לספק
 יחיד — כך נעשה שימוש חוזר בסדר הקדימויות של קומבו-לפני-rewrite שנבנה עבור
-[#3227/#3233](https://github.com/cheaper-inference/NexusAI/issues/3227), והוא
+[#3227/#3233](https://github.com/kumarsumit68439-code/nexus-ai/issues/3227), והוא
 נבדק באמצעות רגרסיה על ידי `tests/unit/responses-combo-resolution-3227.test.ts` ו-
 `tests/unit/combo-name-codex-responses-rewrite.test.ts`.
 
@@ -203,7 +203,7 @@ curl -X POST http://localhost:20128/v1/chat/completions \
 - **`auto` אינו משתמש בשילובים שלך.** `auto`/`auto/*` בונה מאגר מועמדים משלו ללא תצורה, ומתייעץ עם שילובים שנשמרו רק אם קיים שילוב בשם המילולי `auto` (לא מומלץ). כדי לנתב דרך שילוב, שלח את שמו המדויק — לא את `auto`.
 - **`openrouter/auto` הוא מוצר אמיתי בתשלום של OpenRouter** ("Auto Best Available"), ולא כינוי של NexusAI. זהו ערך המודל הסטטי היחיד ברישום של OpenRouter (`open-sse/config/providers/registry/openrouter/index.ts`), והוא מחויב בנפרד. השתמש ב־הגדרות → ניתוב → הסתרת מודלים בתשלום כדי להחריג אותו ממאגרי `auto`.
 
-ראו את [#7992](https://github.com/cheaper-inference/NexusAI/issues/7992) ואת [#7111](https://github.com/cheaper-inference/NexusAI/issues/7111) בנוגע לבלבול המקורי שמתועד כאן.
+ראו את [#7992](https://github.com/kumarsumit68439-code/nexus-ai/issues/7992) ואת [#7111](https://github.com/kumarsumit68439-code/nexus-ai/issues/7111) בנוגע לבלבול המקורי שמתועד כאן.
 
 <a id="how-it-works-persisted-auto-combos"></a>
 

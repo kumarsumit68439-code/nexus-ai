@@ -8,13 +8,13 @@
 
 |                             |                                                                                                                         |
 | --------------------------- | ----------------------------------------------------------------------------------------------------------------------- |
-| **Fi sori ẹrọ (koodu VS )** | [Ibi ọja → `diegosouzapw.omnicopilot`](https://marketplace.visualstudio.com/items?itemName=diegosouzapw.omnicopilot)    |
-| **Fi sori ẹrọ (Ṣi VSX)**    | [Ṣii VSX](https://open-vsx.org/extension/diegosouzapw/omnicopilot) — nbeere olupese awoṣe ede-ibaramu ati iwiregbe APIs |
+| **Fi sori ẹrọ (koodu VS )** | [Ibi ọja → `kumarsumit68439-code.omnicopilot`](https://marketplace.visualstudio.com/items?itemName=kumarsumit68439-code.omnicopilot)    |
+| **Fi sori ẹrọ (Ṣi VSX)**    | [Ṣii VSX](https://open-vsx.org/extension/kumarsumit68439-code/omnicopilot) — nbeere olupese awoṣe ede-ibaramu ati iwiregbe APIs |
 | **Orisun / oran**           | [github.com/cheaper-inference/OmniCopilot](https://github.com/cheaper-inference/OmniCopilot) (MIT)                      |
 | **Nbeere**                  | koodu VS 1.104 + (1.122 + lati lo laisi iwọle GitHub tabi ero Copilot )                                                 |
 | **Itusilẹ lọwọlọwọ**        | OmniCopilot v1.5.5 lori awọn ile itaja mejeeji (ti a tu silẹ 2026-12-13)                                                |
 
-Fi aworan pamọ sori** 2026-12-02 (13:25 UTC)** , itusilẹ lọwọlọwọ:** 54.469 Ibi ọja fifi sori ẹrọ** ati** 23.856 Ṣii awọn igbasilẹ VSX** . Iwọnyi jẹ awọn metiriki itaja ti o yatọ, kii ṣe iṣiro olumulo apapọ. Awọn orisun: [Ibi ọja](https://marketplace.visualstudio.com/items?itemName=diegosouzapw.omnicopilot) ati [Ṣii VSX API](https://open-vsx.org/api/diegosouzapw/omnicopilot/latest).
+Fi aworan pamọ sori** 2026-12-02 (13:25 UTC)** , itusilẹ lọwọlọwọ:** 54.469 Ibi ọja fifi sori ẹrọ** ati** 23.856 Ṣii awọn igbasilẹ VSX** . Iwọnyi jẹ awọn metiriki itaja ti o yatọ, kii ṣe iṣiro olumulo apapọ. Awọn orisun: [Ibi ọja](https://marketplace.visualstudio.com/items?itemName=kumarsumit68439-code.omnicopilot) ati [Ṣii VSX API](https://open-vsx.org/api/kumarsumit68439-code/omnicopilot/latest).
 
 Ṣii wiwa VSX ko ṣe funrara rẹ fi idi ibamu pẹlu gbogbo olootu nipa lilo iforukọsilẹ yẹn. Ṣayẹwo iwiregbe olootu ati awoṣe-ede API atilẹyin.
 
@@ -90,7 +90,7 @@ npm start
 | `npm install -g nexusai` | Apopọ ti a tẹjade n gbe lapapo — ti a ti kọ tẹlẹ lati orisun dipo                                                                      |
 | aworan Docker              | `docker build --build-arg DASHBOARD_ALLOW_EMBED=vscode -t nexusai:embed .` — aworan ti a ti kọ tẹlẹ lori Docker Hub ko ṣiṣẹ ni ifibọ |
 
-Laisi ifibọ-ṣiṣẹ kikọ oju-iwe naa kọ lati ṣe fireemu, ifaagun ṣe iwari pe lati awọn akọle idahun ati ṣubu pada si aṣawakiri ita — ko si ohun ti o fọ, ati pe o sọ bẹ lẹẹkan. Wo [`ENVIRONMENT.md`](../reference/ENVIRONMENT.md) ati atejade [#10273](https://github.com/cheaper-inference/NexusAI/issues/10273).
+Laisi ifibọ-ṣiṣẹ kikọ oju-iwe naa kọ lati ṣe fireemu, ifaagun ṣe iwari pe lati awọn akọle idahun ati ṣubu pada si aṣawakiri ita — ko si ohun ti o fọ, ati pe o sọ bẹ lẹẹkan. Wo [`ENVIRONMENT.md`](../reference/ENVIRONMENT.md) ati atejade [#10273](https://github.com/kumarsumit68439-code/nexus-ai/issues/10273).
 
 ---
 

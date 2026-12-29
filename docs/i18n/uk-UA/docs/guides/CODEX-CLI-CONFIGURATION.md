@@ -482,7 +482,7 @@ codex debug models --bundled       # вивести каталог вбудов�
 | Сеанс постійно змінює облікові записи / безперервність кешу підказок втрачається між ходами | Спорідненість сеансу TTL дорівнює `0` (вимкнено)                                   | `sessionAffinityTtlMs`   |
 | З’єднання вимикається на середині міркування без підказки клієнта                           | Через 10 хвилин неактивний сторожовий таймер потоку спрацьовує без вихідного блоку | `STREAM_IDLE_TIMEOUT_MS` |
 
-Пов’язані дискусії: [#7126](https://github.com/cheaper-inference/NexusAI/discussions/7126) (довге завдання видаляється), [#5718](https://github.com/cheaper-inference/NexusAI/discussions/5718) (чому афінність вимкнено за умовчанням). Відстеження: [#7287](https://github.com/cheaper-inference/NexusAI/issues/7287).
+Пов’язані дискусії: [#7126](https://github.com/kumarsumit68439-code/nexus-ai/discussions/7126) (довге завдання видаляється), [#5718](https://github.com/kumarsumit68439-code/nexus-ai/discussions/5718) (чому афінність вимкнено за умовчанням). Відстеження: [#7287](https://github.com/kumarsumit68439-code/nexus-ai/issues/7287).
 
 ### 1. Приналежність до сеансу — прикріпіть одну розмову до одного облікового запису
 

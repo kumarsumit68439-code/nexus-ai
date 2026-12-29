@@ -71,7 +71,7 @@ Codex (`<environment_context><cwd>`) እና OpenCode (`x-opencode-session`) በ�
 | ራስጌ                        | ዋጋ                                                              |
 | -------------------------- | --------------------------------------------------------------- |
 | `x-nexusai-project`      | የፕሮጀክት ስም፣ ለምሳሌ `nexusai`                                     |
-| `x-nexusai-project-repo` | መደበኛ የርቀት መቆጣጠሪያ፣ ለምሳሌ `github.com/cheaper-inference/NexusAI` |
+| `x-nexusai-project-repo` | መደበኛ የርቀት መቆጣጠሪያ፣ ለምሳሌ `github.com/kumarsumit68439-code/nexus-ai` |
 
 ሁለቱም የሚነበቡት ለባለቤትነት ብቻ ነው; ወደ ላይኛው ዥረት አቅራቢ በጭራሽ አይተላለፉም።
 

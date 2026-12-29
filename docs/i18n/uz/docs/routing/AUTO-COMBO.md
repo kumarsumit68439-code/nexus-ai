@@ -172,13 +172,13 @@ Sozlangan afzalliklar hisob qaydnomasidan xabardor avtomatik yo'ldan foydalanadi
 
 `name` qiymati yalangʻoch model identifikatori bilan bir xil boʻlgan combo (masalan, nomi
 `gpt-5.5` boʻlgan combo) **ataylab qoʻllab-quvvatlanadigan pattern**, xato emas: bu
-[#6940](https://github.com/cheaper-inference/NexusAI/issues/6940) da hujjatlashtirilgan har bir model identifikatori uchun provider fallback mexanizmidir. Combo
+[#6940](https://github.com/kumarsumit68439-code/nexus-ai/issues/6940) da hujjatlashtirilgan har bir model identifikatori uchun provider fallback mexanizmidir. Combo
 rezolyutsiyasi yalangʻoch model identifikatori rezolyutsiyasidan oldin tekshirilgani sababli
 (`src/sse/services/model.ts` dagi `getComboForModel()`), yalangʻoch
 `gpt-5.5` identifikatoriga yuborilgan soʻrov toʻgʻridan-toʻgʻri bitta providеrga emas, combo
 targetlari orqali (masalan,
 `acme-responses/gpt-5.5`, `backup-responses/gpt-5.5`) yoʻnaltiriladi — bu
-[#3227/#3233](https://github.com/cheaper-inference/NexusAI/issues/3227) uchun yaratilgan combo-before-rewrite ustuvorligidan qayta foydalanadi va
+[#3227/#3233](https://github.com/kumarsumit68439-code/nexus-ai/issues/3227) uchun yaratilgan combo-before-rewrite ustuvorligidan qayta foydalanadi va
 `tests/unit/responses-combo-resolution-3227.test.ts` hamda
 `tests/unit/combo-name-codex-responses-rewrite.test.ts` orqali regressiya testidan oʻtkaziladi.
 
@@ -213,7 +213,7 @@ Ko‘p uchraydigan ikkita muammo:
 - **`auto` sizning combo'laringizdan foydalanmaydi.** `auto`/`auto/*` o‘zining nol-konfiguratsiyali nomzodlar havzasini yaratadi va saqlangan combo'larni faqat combo so‘zma-so‘z `auto` deb nomlangan bo‘lsa tekshiradi (tavsiya etilmaydi). Combo orqali yo‘naltirish uchun uning aniq nomini yuboring — `auto`ni emas.
 - **`openrouter/auto` haqiqiy pullik OpenRouter mahsulotidir** ("Auto Best Available"), NexusAI taxallusi emas. U OpenRouter registridagi yagona statik model yozuvidir (`open-sse/config/providers/registry/openrouter/index.ts`) va alohida haq undiriladi. Uni `auto` havzalaridan chiqarib tashlash uchun Settings → Routing → Hide paid models sozlamasidan foydalaning.
 
-Ushbu hujjatdagi dastlabki chalkashlik haqida [#7992](https://github.com/cheaper-inference/NexusAI/issues/7992) va [#7111](https://github.com/cheaper-inference/NexusAI/issues/7111) ga qarang.
+Ushbu hujjatdagi dastlabki chalkashlik haqida [#7992](https://github.com/kumarsumit68439-code/nexus-ai/issues/7992) va [#7111](https://github.com/kumarsumit68439-code/nexus-ai/issues/7111) ga qarang.
 
 <a id="how-it-works-persisted-auto-combos"></a>
 

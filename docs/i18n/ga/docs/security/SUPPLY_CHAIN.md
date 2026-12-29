@@ -33,7 +33,7 @@ docker buildx imagetools inspect ghcr.io/cheaper-inference/nexusai:<version> --f
 docker buildx imagetools inspect ghcr.io/cheaper-inference/nexusai:<version> --format '{{ json .Provenance }}'
 ```
 
-Oibríonn na horduithe céanna leis na hiarmhíreanna clib `-web`, `-bun`, agus `-web-bun` agus leis an íomhá `diegosouzapw/nexusai` ar Docker Hub.
+Oibríonn na horduithe céanna leis na hiarmhíreanna clib `-web`, `-bun`, agus `-web-bun` agus leis an íomhá `kumarsumit68439-code/nexusai` ar Docker Hub.
 
 ## ⚠️ Éagsúlacht CVE (geataí osv/Trivy ag cur bac)
 

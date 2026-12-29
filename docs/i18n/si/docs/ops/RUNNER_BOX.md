@@ -64,7 +64,7 @@ PID අනුව build tree එකට පමණක් SIGTERM යවන්න �
 Runner හි පෙරනිමි `KillMode=process` සැකසුම, ඒකකයක් නවත්වන හෝ නැවත ආරම්භ කරන විට
 `Runner.Worker → npm → next-build` සජීවීව තබයි — සම්බන්ධිත job එකක් නොමැති orphan
 build එකක් RAM සහ CPU දිගටම භාවිත කරයි. සෑම NexusAI ඒකකයකම
-(`/etc/systemd/system/actions.runner.diegosouzapw-NexusAI.<name>.service.d/10-killmode.conf`)
+(`/etc/systemd/system/actions.runner.kumarsumit68439-code-NexusAI.<name>.service.d/10-killmode.conf`)
 තුළ `KillMode=mixed` සහිත drop-in එකක් ඇත: පළමුව listener එකට SIGTERM යවන අතර,
 `TimeoutStop` හිදී සම්පූර්ණ cgroup එකට SIGKILL යවයි. එය ඒකකයේ ඊළඟ restart එකේදී
 ක්රියාත්මක වේ — idle පරීක්ෂාව සහ restart කිරීම එකම command එක තුළ තබාගෙන,

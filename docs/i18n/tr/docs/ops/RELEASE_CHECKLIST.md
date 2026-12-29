@@ -36,7 +36,7 @@ npm run test:e2e           # isteğe bağlıdır ancak önerilir
 
 `npm-publish.yml` aracılığıyla yayınlıyor** npm Güvenilir Yayıncılık (OIDC)** varsayılan olarak: `stage-npm` işi (github'da barındırılan), GitHub kimlik belirtecini bu çalıştırma için kısa ömürlü bir npm kimlik bilgisi ile değiştirir. — depo sırlarında uzun ömürlü npm belirteci yok, 2FA istemi yok, kaynak eklenmiş. Bu, 2FA'yı atlayan tokenlerin kullanımdan kaldırılması nedeniyle npm yaptırımlarının atlanmasıdır; WS1.3 garantisini korurken projenin v3.8.48'e kadar sahip olduğu tam otomatik akışı geri yükler (sızdırılmış bir belirteç tek başına yayınlanamaz — belirteç yoktur).
 
-**Tek seferlik kurulum (sahip):** npmjs.com → paketi `nexusai` → Ayarlar → _Güvenilen Yayımcı_ → GitHub: sahip `diegosouzapw`, repo `NexusAI`, iş akışı `npm-publish.yml` (ortam: yok). Bu gerçekleşene kadar otomatik adım `ENEEDAUTH` ile başarısız olur: `publish_mode=staged` (aşağıda) veya `direct` ile yeniden gönderme.
+**Tek seferlik kurulum (sahip):** npmjs.com → paketi `nexusai` → Ayarlar → _Güvenilen Yayımcı_ → GitHub: sahip `kumarsumit68439-code`, repo `NexusAI`, iş akışı `npm-publish.yml` (ortam: yok). Bu gerçekleşene kadar otomatik adım `ENEEDAUTH` ile başarısız olur: `publish_mode=staged` (aşağıda) veya `direct` ile yeniden gönderme.
 
 Tarball'ını doğrulamak ve matrisi yayınlamadan yüklemek için `dry_run=true` ile aday ref'e `npm-publish.yml` gönderin. Çalıştırma özeti SHA-256 kaydeder.
 
@@ -59,9 +59,9 @@ Npm-publish iş akışı artık doğrudan yayınlamıyor: paketlenmiş tarball'�
 
 **Docker Hub `latest` (her kararlı SemVer yayını için gereklidir):** `docker-publish` iş akışı etiketlemelidir** ikisi birden** `X.Y.Z` ve `should-promote-latest.sh` bunun en yüksek kararlı SemVer olduğunu kabul ettiğinde, `:latest` ile** aynı özet** . İşten sonra: Hub `latest` özeti yeni SemVer özetine eşittir ve `last_updated` taşınır. Sürüm notları yalnızca git'te bulunan düzeltmelerden bahsederken `:latest` eski bir yapıda bırakmayın. Hızlı başlangıçlar oluşturmak için `:latest` kullanın; GitOps `X.Y.Z` sabitlemeye devam etmelidir. [Docker sürüm kanallarına](../guides/DOCKER_GUIDE.md#release-channels) ve #10317 bakın.
 
-**Docker Hub organizasyon deposu (`cheaperinference/nexusai`):** Docker Hub, bir depoyu ad alanları arasında taşıyamaz; dolayısıyla `diegosouzapw/nexusai` çekme geçmişini ve her sürümü saklar ve `docker-publish` `mirror-org-dockerhub` işi, yayımlanan her sürümü (ve yükseltildiğinde `:latest` ) `ghcr.io/cheaper-inference/nexusai` kuruluş deposuna kopyalar. `DOCKERHUB_ORG_USERNAME` / `DOCKERHUB_ORG_TOKEN` sırlarına ihtiyacı var; onlar olmadan iş "Docker Hub org aynası atlandı" uyarısıyla yeşil kalır ve diğer kayıtlar normal şekilde yayınlanır. Yayımlanmış bir sürümü daha sonra orada yayınlamak için şunu çalıştırın:** Eylemler → Docker görüntüsünü Docker Hub org → Run iş akışına yansıtın** `version=X.Y.Z` ile (ve en yüksek kararlı sürüm için `promote_latest` ): mevcut görüntüleri kopyalar, yeniden oluşturma gerekmez. Bu havuzun Docker Hub'a genel bakışı elle ayarlanır: onu düzenleyen API, Organizasyon Erişim Belirteçlerini reddeder. `deploy/dockerhub/README.md` içeriğini, yayınlama iş akışının `diegosouzapw/nexusai` gönderdiği dosyanın aynısını yapıştırın.
+**Docker Hub organizasyon deposu (`kumarsumit68439-code/nexusai`):** Docker Hub, bir depoyu ad alanları arasında taşıyamaz; dolayısıyla `kumarsumit68439-code/nexusai` çekme geçmişini ve her sürümü saklar ve `docker-publish` `mirror-org-dockerhub` işi, yayımlanan her sürümü (ve yükseltildiğinde `:latest` ) `ghcr.io/cheaper-inference/nexusai` kuruluş deposuna kopyalar. `DOCKERHUB_ORG_USERNAME` / `DOCKERHUB_ORG_TOKEN` sırlarına ihtiyacı var; onlar olmadan iş "Docker Hub org aynası atlandı" uyarısıyla yeşil kalır ve diğer kayıtlar normal şekilde yayınlanır. Yayımlanmış bir sürümü daha sonra orada yayınlamak için şunu çalıştırın:** Eylemler → Docker görüntüsünü Docker Hub org → Run iş akışına yansıtın** `version=X.Y.Z` ile (ve en yüksek kararlı sürüm için `promote_latest` ): mevcut görüntüleri kopyalar, yeniden oluşturma gerekmez. Bu havuzun Docker Hub'a genel bakışı elle ayarlanır: onu düzenleyen API, Organizasyon Erişim Belirteçlerini reddeder. `deploy/dockerhub/README.md` içeriğini, yayınlama iş akışının `kumarsumit68439-code/nexusai` gönderdiği dosyanın aynısını yapıştırın.
 
-Aynı iş akışı, 30.06.2027 tarihine kadar her sürümü eski GHCR paketi `ghcr.io/diegosouzapw/nexusai` kopyalar, böylece buna sabitlenmiş yüklemeler güncellenmeye devam eder; dizini " `ghcr.io/cheaper-inference/nexusai` taşındı" açıklamasını taşır. `GHCR_LEGACY_TOKEN` sırrına ( `write:packages` ile `diegosouzapw` klasik kişisel erişim belirteci) ihtiyacı vardır; o olmadan bu iş "Eski GHCR aynası atlandı" uyarısıyla atlanır.
+Aynı iş akışı, 30.06.2027 tarihine kadar her sürümü eski GHCR paketi `ghcr.io/kumarsumit68439-code/nexusai` kopyalar, böylece buna sabitlenmiş yüklemeler güncellenmeye devam eder; dizini " `ghcr.io/cheaper-inference/nexusai` taşındı" açıklamasını taşır. `GHCR_LEGACY_TOKEN` sırrına ( `write:packages` ile `kumarsumit68439-code` klasik kişisel erişim belirteci) ihtiyacı vardır; o olmadan bu iş "Eski GHCR aynası atlandı" uyarısıyla atlanır.
 
 ### Dondurulmuş sürüm için aday resmi
 
@@ -71,7 +71,7 @@ Aynı iş akışı, 30.06.2027 tarihine kadar her sürümü eski GHCR paketi `gh
 
 İş akışı varsayılan dala ulaştığında [DigitalOcean Marketplace görüntü iş akışı](../../.github/workflows/digitalocean-marketplace.yml) başarılı bir süreci takip edebilir** Docker Hub'da yayınla** istikrarlı bir etiket için koşun. Depo değişkeni `DO_MARKETPLACE_AUTO` yalnızca unset veya `off` olduğunda manuel göndermeye varsayılan olarak ayarlanır. Anlık görüntü için `build` ve HTTPS duman testini veya ayrıca test edilen anlık görüntüyü incelemeye göndermek için `submit` kullanın. Otomatik çalıştırmalar, mevcut anlık görüntüye sahip sürümleri atlar.
 
-Yeniden oluşturmak için yayın sürümünü manuel olarak gönderin. Varsayılan `submit=false` yapıları ve duman testleri; `submit=true` de sunar. Her iki tetikleyici de sürüm etiketi ve `cheaperinference/nexusai:latest` için eşleşen özetler gerektirir. Kimlik bilgileri ve liste doğrulaması için [resim kitine](../../deploy/digitalocean/README.md) bakın.
+Yeniden oluşturmak için yayın sürümünü manuel olarak gönderin. Varsayılan `submit=false` yapıları ve duman testleri; `submit=true` de sunar. Her iki tetikleyici de sürüm etiketi ve `kumarsumit68439-code/nexusai:latest` için eşleşen özetler gerektirir. Kimlik bilgileri ve liste doğrulaması için [resim kitine](../../deploy/digitalocean/README.md) bakın.
 
 ## Hotfix Hızlı Hattı (`hotfix` etiketi)
 
@@ -385,19 +385,19 @@ npm run release:dry-run-lts-cut -- --from <3.9.0-tip> # pin the source commit
 
 ```bash
 # 1. Dry-run on the current tip with rehearsal parameters
-npm run release:dry-run-lts-cut -- --target-version 3.8.58 --previous-tag v3.8.57 \
+npm run release:dry-run-lts-cut -- --target-version 3.8.58 --previous-tag v1.0.0 \
   --advisory freeze,base-green
 
 # 2. Execute against a FORK remote (origin, or any remote whose URL is the canonical
 #    repository, is refused; every step asks for confirmation on the terminal)
 git remote add rehearsal https://github.com/<you>/NexusAI.git
 node scripts/release/dry-run-lts-cut.mjs --execute --remote rehearsal \
-  --target-version 3.8.58 --previous-tag v3.8.57 --advisory freeze,base-green
+  --target-version 3.8.58 --previous-tag v1.0.0 --advisory freeze,base-green
 
 # 3. Exercise the dormant workflows in the fork (workflow_dispatch where the dry-run
 #    reports a canonical-repository pin), then roll back
 node scripts/release/dry-run-lts-cut.mjs --execute --rollback --remote rehearsal \
-  --target-version 3.8.58 --previous-tag v3.8.57 --advisory freeze,base-green
+  --target-version 3.8.58 --previous-tag v1.0.0 --advisory freeze,base-green
 ```
 
 Geliştirme yükseltme taahhüdü git plumbing ile oluşturulmuştur (hiçbir çalışma ağacına dokunulmaz) ve döngüsel açma taahhüdüyle aynı beş dosyayı çarpar: `package.json`, `open-sse/package.json`, `electron/package.json`, `package-lock.json` ve `docs/openapi.yaml`. `[4.0.0]` CHANGELOG bölümü ve onun i18n aynaları `develop` daha sonra, ilk PR önce açılır. Betik, npm dist-tags — hiçbir zaman değiştirmez, bunları bir karalama paketi üzerinde prova eder.
@@ -410,7 +410,7 @@ Geliştirme yükseltme taahhüdü git plumbing ile oluşturulmuştur (hiçbir ç
 gh workflow run preview-artifact.yml -f pr_number=<N>   # or add the `preview-artifact` label
 gh run download <run-id> --name preview-artifact-pr<N>-<sha7> --dir preview
 cd preview && sha256sum -c SHA256SUMS
-gh attestation verify nexusai-*.tgz --repo cheaper-inference/NexusAI
+gh attestation verify nexusai-*.tgz --repo kumarsumit68439-code/nexus-ai
 npm install -g ./nexusai-*.tgz                          # preview install
 ```
 

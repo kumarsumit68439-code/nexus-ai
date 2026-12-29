@@ -225,7 +225,7 @@ livenessProbe:
 
 **Do not** point kubelet **liveness** at `/api/monitoring/health`. That path does real DB/monitoring work and will false-positive under load.
 
-Related: [#10052](https://github.com/cheaper-inference/NexusAI/issues/10052) (probes while the event loop is busy), [#9685](https://github.com/cheaper-inference/NexusAI/issues/9685) / [#10055](https://github.com/cheaper-inference/NexusAI/pull/10055) (catalog pricing hog), [#10117](https://github.com/cheaper-inference/NexusAI/issues/10117) (compression token-count hog).
+Related: [#10052](https://github.com/kumarsumit68439-code/nexus-ai/issues/10052) (probes while the event loop is busy), [#9685](https://github.com/kumarsumit68439-code/nexus-ai/issues/9685) / [#10055](https://github.com/kumarsumit68439-code/nexus-ai/pull/10055) (catalog pricing hog), [#10117](https://github.com/kumarsumit68439-code/nexus-ai/issues/10117) (compression token-count hog).
 
 ### systemd watchdog (frozen event loop)
 

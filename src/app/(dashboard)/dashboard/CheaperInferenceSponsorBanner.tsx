@@ -14,16 +14,16 @@ import { useBannerDismissal } from "./useBannerDismissal";
 // our own link.nexusai.online shortener for click metrics, but that domain no
 // longer resolves (every slug 404s) after the move to omniskill.online, so the
 // CTA points straight at the destination again.
-const CHEAPER_INFERENCE_URL = "https://cheaperinference.com/?utm_source=nexusai";
+const CHEAPER_INFERENCE_URL = "https://kumarsumit68439-code.com/?utm_source=nexusai";
 
-const DISMISS_STORAGE_KEY = "nexusai-cheaperinference-sponsor-banner-dismissed-v1";
-const DISMISS_EVENT = "nexusai:cheaperinference-sponsor-banner-dismissed";
+const DISMISS_STORAGE_KEY = "nexusai-kumarsumit68439-code-sponsor-banner-dismissed-v1";
+const DISMISS_EVENT = "nexusai:kumarsumit68439-code-sponsor-banner-dismissed";
 
 /**
  * Dismissable banner announcing the Cheaper Inference NexusAI partnership on
  * the dashboard home page — same size/shape as KimiSponsorBanner, no version
  * gate (durable partnership, not a time-boxed offer). The logomark reuses
- * <ProviderIcon providerId="cheaperinference" .../>.
+ * <ProviderIcon providerId="kumarsumit68439-code" .../>.
  */
 export default function CheaperInferenceSponsorBanner() {
   const t = useTranslations("cheaperInferenceSponsorBanner");
@@ -47,7 +47,7 @@ export default function CheaperInferenceSponsorBanner() {
     >
       <div className="flex min-w-0 items-start gap-3">
         <div className="flex size-9 shrink-0 items-center justify-center rounded-lg bg-surface">
-          <ProviderIcon providerId="cheaperinference" size={24} type="color" />
+          <ProviderIcon providerId="kumarsumit68439-code" size={24} type="color" />
         </div>
         <div className="min-w-0">
           <p className="text-sm font-semibold text-text-main">{t("title")}</p>

@@ -244,7 +244,7 @@ Hər iki forma bir 5 dalış yazır** auth profili** , və bu profilə bağlı o
 
 API açarı 5dive-ə verilir** stdin** (`--api-key=-`), buna görə də `ps` çıxışında heç vaxt görünmür.
 
-Profilin NexusAI ya yönəldilməsi** kombi** Donanma provayderinin uğursuzluğunu təmin edən tək bir modeldən daha çox olur: [#11578](https://github.com/cheaper-inference/NexusAI/issues/11578) -də qeydə alınmış əməliyyatda əsas son nöqtə çətin enişin ortasında endikdə, agent ehtiyatda qalan addımlarını tamamladı və heç vaxt kəsilməyə məruz qalmadı.
+Profilin NexusAI ya yönəldilməsi** kombi** Donanma provayderinin uğursuzluğunu təmin edən tək bir modeldən daha çox olur: [#11578](https://github.com/kumarsumit68439-code/nexus-ai/issues/11578) -də qeydə alınmış əməliyyatda əsas son nöqtə çətin enişin ortasında endikdə, agent ehtiyatda qalan addımlarını tamamladı və heç vaxt kəsilməyə məruz qalmadı.
 
 ---
 

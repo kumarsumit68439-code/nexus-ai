@@ -8,13 +8,13 @@
 
 |                           |                                                                                                                               |
 | ------------------------- | ----------------------------------------------------------------------------------------------------------------------------- |
-| **Wụnye (koodu VS )**     | [Ahịa → `diegosouzapw.omnicopilot`](https://marketplace.visualstudio.com/items?itemName=diegosouzapw.omnicopilot)             |
-| **Wụnye (Mepee VSX)**     | [Mepee VSX](https://open-vsx.org/extension/diegosouzapw/omnicopilot) — chọrọ onye na-eweta ụdị asụsụ dakọtara yana APIs nkata |
+| **Wụnye (koodu VS )**     | [Ahịa → `kumarsumit68439-code.omnicopilot`](https://marketplace.visualstudio.com/items?itemName=kumarsumit68439-code.omnicopilot)             |
+| **Wụnye (Mepee VSX)**     | [Mepee VSX](https://open-vsx.org/extension/kumarsumit68439-code/omnicopilot) — chọrọ onye na-eweta ụdị asụsụ dakọtara yana APIs nkata |
 | **Isi mmalite / mbipụta** | [github.com/cheaper-inference/OmniCopilot](https://github.com/cheaper-inference/OmniCopilot) (MIT)                            |
 | **choro**                 | Koodu VS 1.104 + (1.122 + iji ya na-enweghị nbanye GitHub ma ọ bụ atụmatụ Copilot )                                           |
 | **Ntọhapụ dị ugbu a**     | OmniCopilot v1.5.5 na ụlọ ahịa abụọ ahụ (wepụtara 2026-12-13)                                                                 |
 
-Chekwaa nseta ihuenyo** 2026-12-02 (13:25 UTC)** , mwepụta ugbu a:** 54,469 nrụnye ebe ahịa** na** 23,856 Mepee nbudata VSX** . Ndị a bụ metrik ụlọ ahịa dị iche iche, ọ bụghị ọnụ ọgụgụ onye ọrụ jikọtara ọnụ. Isi mmalite: [Ebe ahịa](https://marketplace.visualstudio.com/items?itemName=diegosouzapw.omnicopilot) na [Mepee VSX API](https://open-vsx.org/api/diegosouzapw/omnicopilot/latest).
+Chekwaa nseta ihuenyo** 2026-12-02 (13:25 UTC)** , mwepụta ugbu a:** 54,469 nrụnye ebe ahịa** na** 23,856 Mepee nbudata VSX** . Ndị a bụ metrik ụlọ ahịa dị iche iche, ọ bụghị ọnụ ọgụgụ onye ọrụ jikọtara ọnụ. Isi mmalite: [Ebe ahịa](https://marketplace.visualstudio.com/items?itemName=kumarsumit68439-code.omnicopilot) na [Mepee VSX API](https://open-vsx.org/api/kumarsumit68439-code/omnicopilot/latest).
 
 Mepee VSX adịghị n'onwe ya guzobe ndakọrịta na onye ndezi ọ bụla na-eji ndekọ ahụ. Lelee nkata onye ndezi na nkwado API ụdị asụsụ.
 
@@ -90,7 +90,7 @@ npm start
 | `npm install -g nexusai` | Ngwungwu ebipụtara na-ebuga ngwugwu — arụgoro arụgoro site na isi mmalite kama                                              |
 | Docker foto                | `docker build --build-arg DASHBOARD_ALLOW_EMBED=vscode -t nexusai:embed .` — agbakwunyere ihe oyiyi arụgoro na Docker Hub |
 
-Na-enweghị ihe embed-enyere wulite ibe ahụ jụrụ ịmebe, ndọtị ahụ na-achọpụta nke ahụ site na isi okwu nzaghachi wee daa azụ na ihe nchọgharị mpụga — ọ nweghị ihe na-agbaji, ọ na-ekwu otu oge. Hụ [`ENVIRONMENT.md`](../reference/ENVIRONMENT.md) wee wepụta [#10273](https://github.com/cheaper-inference/NexusAI/issues/10273).
+Na-enweghị ihe embed-enyere wulite ibe ahụ jụrụ ịmebe, ndọtị ahụ na-achọpụta nke ahụ site na isi okwu nzaghachi wee daa azụ na ihe nchọgharị mpụga — ọ nweghị ihe na-agbaji, ọ na-ekwu otu oge. Hụ [`ENVIRONMENT.md`](../reference/ENVIRONMENT.md) wee wepụta [#10273](https://github.com/kumarsumit68439-code/nexus-ai/issues/10273).
 
 ---
 

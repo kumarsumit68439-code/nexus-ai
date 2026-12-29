@@ -10,7 +10,7 @@
 
 ```bash
 mkdir nexusai && cd nexusai
-BASE=https://raw.githubusercontent.com/cheaper-inference/NexusAI/v3.8.56
+BASE=https://raw.githubusercontent.com/kumarsumit68439-code/nexus-ai/v1.0.0
 curl -fsSLO "$BASE/docker-compose.selfhost.yml"
 curl -fsSLO "$BASE/.env.selfhost.example"
 cp .env.selfhost.example .env      # then edit the 2 lines marked "EDIT ME"
@@ -51,7 +51,7 @@ build toolchain မရှိ၊ Node မရှိ၊ git clone မလိုအ�
 
 ```bash
 mkdir nexusai && cd nexusai
-BASE=https://raw.githubusercontent.com/cheaper-inference/NexusAI/v3.8.56
+BASE=https://raw.githubusercontent.com/kumarsumit68439-code/nexus-ai/v1.0.0
 curl -fsSLO "$BASE/docker-compose.selfhost.yml"
 curl -fsSLO "$BASE/.env.selfhost.example"
 cp .env.selfhost.example .env
@@ -84,7 +84,7 @@ docker logs nexusai | grep BOOTSTRAP
 docker compose -f docker-compose.selfhost.yml up -d
 ```
 
-`cheaperinference/nexusai:latest` (multi-arch AMD64 + ARM64, ~ 530 MB ဖိသိပ်ထားသည်) နှင့် `redis:8.8.5-alpine`၊ နှစ်ခုစလုံးကို စတင်လိုက်ပြီး အက်ပ်စတင်မဖွင့်မီ Redis ကျန်းမာနေစေရန် စောင့်ပါ။
+`kumarsumit68439-code/nexusai:latest` (multi-arch AMD64 + ARM64, ~ 530 MB ဖိသိပ်ထားသည်) နှင့် `redis:8.8.5-alpine`၊ နှစ်ခုစလုံးကို စတင်လိုက်ပြီး အက်ပ်စတင်မဖွင့်မီ Redis ကျန်းမာနေစေရန် စောင့်ပါ။
 
 ### အဆင့် 3 — အတည်ပြုပါ (30 စက္ကန့်)
 
@@ -134,7 +134,7 @@ http://127.0.0.1:20128/v1
 
 ## ကွန်တိန်နာအရွယ်အစား
 
-ပုံသည် `NEXUSAI_MEMORY_MB=1024` ကို ချိတ်ထားသည်။ ဒက်ရှ်ဘုတ်နှင့် light chat အတွက် လုံလောက်ပါသည်။** Coding အေးဂျင့်များ** (`POST /v1/responses` မှ Claude ကုဒ်၊ Codex၊ Grok, …) သည် ဖိသိပ်နေစဉ်အတွင်း ကြီးမားသော ဆက်စပ်ဂရပ်များကို ထိန်းသိမ်းထားပြီး V8 ကို ~ 12 GiB တွင် နှစ်ထပ်ထပ်နေသော ရှည်လျားသောအကြောင်းအရာများအောက်တွင် ( [#7849](https://github.com/cheaper-inference/NexusAI/issues/7849) ) တွင် ဖျက်နိုင်သည်။
+ပုံသည် `NEXUSAI_MEMORY_MB=1024` ကို ချိတ်ထားသည်။ ဒက်ရှ်ဘုတ်နှင့် light chat အတွက် လုံလောက်ပါသည်။** Coding အေးဂျင့်များ** (`POST /v1/responses` မှ Claude ကုဒ်၊ Codex၊ Grok, …) သည် ဖိသိပ်နေစဉ်အတွင်း ကြီးမားသော ဆက်စပ်ဂရပ်များကို ထိန်းသိမ်းထားပြီး V8 ကို ~ 12 GiB တွင် နှစ်ထပ်ထပ်နေသော ရှည်လျားသောအကြောင်းအရာများအောက်တွင် ( [#7849](https://github.com/kumarsumit68439-code/nexus-ai/issues/7849) ) တွင် ဖျက်နိုင်သည်။
 
 `.env.selfhost.example` ကုဒ်နံပါတ် အေးဂျင့်များ လုပ်ဆောင်နေသည့် သုံးစွဲသူတစ်ဦးအတွက် ဘေးကင်းသော ကြမ်းပြင်အဖြစ် `NEXUSAI_MEMORY_MB=2048` — သို့ ပုံသေသတ်မှတ်သည်။ မော်ဒယ်များစွာကို အပြိုင် (fusion combos) သို့မဟုတ် `FATAL ERROR: Reached heap limit` ကို နှိပ်ပါက မြှင့်ပါ။
 
@@ -160,7 +160,7 @@ nexusai
 အရင်းအမြစ်မှ (ဖွံ့ဖြိုးတိုးတက်မှု — သာလျှင် ဖြန့်ကျက်လမ်းကြောင်းမဟုတ်ပါ)။
 
 ```bash
-git clone https://github.com/cheaper-inference/NexusAI.git
+git clone https://github.com/kumarsumit68439-code/nexus-ai.git
 cd NexusAI
 npm install
 npm run build && npm start

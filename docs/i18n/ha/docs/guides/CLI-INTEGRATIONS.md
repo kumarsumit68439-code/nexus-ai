@@ -244,7 +244,7 @@ Dukansu nau'ikan suna rubuta guda 5 dive** auth profile** , kuma duk kujerar `cl
 
 Ana mika maɓallin API zuwa 5 nutsewa a kunne** stdin** (`--api-key=-`), don haka baya bayyana a cikin fitarwar `ps`.
 
-Nuna bayanin martaba a NexusAI** haduwa** maimakon nau'i guda ɗaya shine abin da ke samun masu samar da jiragen ruwa: lokacin da farkon ƙarshen ya tafi tsaka-tsakin tsaka-tsaki a cikin gudu da aka rubuta akan [#11578](https://github.com/cheaper-inference/NexusAI/issues/11578), wakilin ya gama ragowar matakansa a kan koma baya kuma bai taba fitowa ba.
+Nuna bayanin martaba a NexusAI** haduwa** maimakon nau'i guda ɗaya shine abin da ke samun masu samar da jiragen ruwa: lokacin da farkon ƙarshen ya tafi tsaka-tsakin tsaka-tsaki a cikin gudu da aka rubuta akan [#11578](https://github.com/kumarsumit68439-code/nexus-ai/issues/11578), wakilin ya gama ragowar matakansa a kan koma baya kuma bai taba fitowa ba.
 
 ---
 

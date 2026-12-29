@@ -89,7 +89,7 @@ flyctl version
 ### 4.1 Kodni klonlash va katalogga kirish
 
 ```powershell
-git clone https://github.com/cheaper-inference/NexusAI.git
+git clone https://github.com/kumarsumit68439-code/nexus-ai.git
 cd NexusAI
 ```
 
@@ -293,7 +293,7 @@ Fly avtomatik ravishda mashinalarning yangilanishini amalga oshiradi.
 
 ### 9.1 Fork `fly.toml` ni saqlab qolgan holda yuqori oqim ombori yangilanishlarini kuzatish
 
-Agar joriy ombor vilka bo'lsa va siz yuqoridagi `https://github.com/cheaper-inference/NexusAI` dan yangilanishlarni sinxronlashni xohlasangiz, quyidagi ish jarayoniga rioya qiling.
+Agar joriy ombor vilka bo'lsa va siz yuqoridagi `https://github.com/kumarsumit68439-code/nexus-ai` dan yangilanishlarni sinxronlashni xohlasangiz, quyidagi ish jarayoniga rioya qiling.
 
 Birinchidan, masofadan boshqarish pultlarini tekshiring:
 
@@ -309,7 +309,7 @@ Hech bo'lmaganda ko'rishingiz kerak:
 Agar `upstream` sozlanmagan bo'lsa, uni qo'shing:
 
 ```powershell
-git remote add upstream https://github.com/cheaper-inference/NexusAI.git
+git remote add upstream https://github.com/kumarsumit68439-code/nexus-ai.git
 ```
 
 Yuqori oqim bilan sinxronlashdan oldin eng so'nggi majburiyatlar va teglarni oling:

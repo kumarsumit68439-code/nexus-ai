@@ -10,7 +10,7 @@
 
 ```bash
 mkdir nexusai && cd nexusai
-BASE=https://raw.githubusercontent.com/cheaper-inference/NexusAI/v3.8.56
+BASE=https://raw.githubusercontent.com/kumarsumit68439-code/nexus-ai/v1.0.0
 curl -fsSLO "$BASE/docker-compose.selfhost.yml"
 curl -fsSLO "$BASE/.env.selfhost.example"
 cp .env.selfhost.example .env      # then edit the 2 lines marked "EDIT ME"
@@ -51,7 +51,7 @@ NexusAI یک `docker-compose.yml` پیچیده را با مشخصات (`base`، 
 
 ```bash
 mkdir nexusai && cd nexusai
-BASE=https://raw.githubusercontent.com/cheaper-inference/NexusAI/v3.8.56
+BASE=https://raw.githubusercontent.com/kumarsumit68439-code/nexus-ai/v1.0.0
 curl -fsSLO "$BASE/docker-compose.selfhost.yml"
 curl -fsSLO "$BASE/.env.selfhost.example"
 cp .env.selfhost.example .env
@@ -84,7 +84,7 @@ docker logs nexusai | grep BOOTSTRAP
 docker compose -f docker-compose.selfhost.yml up -d
 ```
 
-`cheaperinference/nexusai:latest` (چند قوس AMD64 + ARM64، ~ 530 MB فشرده) و `redis:8.8.5-alpine` را میکشد، هر دو را شروع میکند و قبل از بوت شدن برنامه منتظر میماند تا Redis سالم باشد.
+`kumarsumit68439-code/nexusai:latest` (چند قوس AMD64 + ARM64، ~ 530 MB فشرده) و `redis:8.8.5-alpine` را میکشد، هر دو را شروع میکند و قبل از بوت شدن برنامه منتظر میماند تا Redis سالم باشد.
 
 ### مرحله 3 تأیید — (30 ثانیه)
 
@@ -134,7 +134,7 @@ http://127.0.0.1:20128/v1
 
 ## اندازه ظرف
 
-تصویر `NEXUSAI_MEMORY_MB=1024` را پین می کند. این برای داشبورد و چت سبک کافی است.** عوامل کدنویسی** (`POST /v1/responses` از Claude Code، Codex، Grok، …) چندین نمودار زمینه بزرگ را در طول فشردهسازی حفظ میکند و میتواند V8 را در فضای قدیمی ~ 12 GiB تحت دو زمینه طولانی همپوشانی ( [#7849](https://github.com/cheaper-inference/NexusAI/issues/7849) ) لغو کند.
+تصویر `NEXUSAI_MEMORY_MB=1024` را پین می کند. این برای داشبورد و چت سبک کافی است.** عوامل کدنویسی** (`POST /v1/responses` از Claude Code، Codex، Grok، …) چندین نمودار زمینه بزرگ را در طول فشردهسازی حفظ میکند و میتواند V8 را در فضای قدیمی ~ 12 GiB تحت دو زمینه طولانی همپوشانی ( [#7849](https://github.com/kumarsumit68439-code/nexus-ai/issues/7849) ) لغو کند.
 
 `.env.selfhost.example` پیشفرض `NEXUSAI_MEMORY_MB=2048` — یک طبقه امن برای یک کاربر در حال اجرا عوامل کدگذاری است. اگر مدل های زیادی را به صورت موازی طرفدار می کنید (ترکیب های ترکیبی) یا `FATAL ERROR: Reached heap limit` را بزنید، آن را بالا ببرید:
 
@@ -160,7 +160,7 @@ nexusai
 از منبع (توسعه فقط — نه یک مسیر استقرار):
 
 ```bash
-git clone https://github.com/cheaper-inference/NexusAI.git
+git clone https://github.com/kumarsumit68439-code/nexus-ai.git
 cd NexusAI
 npm install
 npm run build && npm start

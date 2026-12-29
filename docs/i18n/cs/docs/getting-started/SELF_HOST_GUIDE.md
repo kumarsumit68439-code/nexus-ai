@@ -10,7 +10,7 @@
 
 ```bash
 mkdir nexusai && cd nexusai
-BASE=https://raw.githubusercontent.com/cheaper-inference/NexusAI/v3.8.56
+BASE=https://raw.githubusercontent.com/kumarsumit68439-code/nexus-ai/v1.0.0
 curl -fsSLO "$BASE/docker-compose.selfhost.yml"
 curl -fsSLO "$BASE/.env.selfhost.example"
 cp .env.selfhost.example .env      # then edit the 2 lines marked "EDIT ME"
@@ -51,7 +51,7 @@ Stáhněte si dva soubory vlastního hostitele do prázdného adresáře, připn
 
 ```bash
 mkdir nexusai && cd nexusai
-BASE=https://raw.githubusercontent.com/cheaper-inference/NexusAI/v3.8.56
+BASE=https://raw.githubusercontent.com/kumarsumit68439-code/nexus-ai/v1.0.0
 curl -fsSLO "$BASE/docker-compose.selfhost.yml"
 curl -fsSLO "$BASE/.env.selfhost.example"
 cp .env.selfhost.example .env
@@ -84,7 +84,7 @@ Ostatní proměnné (`DASHBOARD_PORT`, `API_PORT`, `LIVE_WS_PORT`, `NEXUSAI_MEMO
 docker compose -f docker-compose.selfhost.yml up -d
 ```
 
-Stáhne `cheaperinference/nexusai:latest` (multi-oblouk AMD64 + ARM64, ~ 530 MB komprimovaný) a `redis:8.8.5-alpine`, spustí obě a před spuštěním aplikace čeká, až bude Redis v pořádku.
+Stáhne `kumarsumit68439-code/nexusai:latest` (multi-oblouk AMD64 + ARM64, ~ 530 MB komprimovaný) a `redis:8.8.5-alpine`, spustí obě a před spuštěním aplikace čeká, až bude Redis v pořádku.
 
 ### Krok 3 — ověřit (30 s)
 
@@ -134,7 +134,7 @@ Výběr poskytovatele najdete v průvodci [Free Tiers Guide](./FREE-TIERS-GUIDE.
 
 ## Dimenzování nádoby
 
-Obrázek připíná `NEXUSAI_MEMORY_MB=1024`. To stačí na palubní desku a lehký chat.** Kódovací agenti** (`POST /v1/responses` z kódu Claude, Codex, Grok, …) během komprese uchová několik velkých kontextových grafů a může zrušit V8 při ~ 12 GiB starého prostoru pod dvěma překrývajícími se dlouhými kontexty ( [#7849](https://github.com/cheaper-inference/NexusAI/issues/7849) ).
+Obrázek připíná `NEXUSAI_MEMORY_MB=1024`. To stačí na palubní desku a lehký chat.** Kódovací agenti** (`POST /v1/responses` z kódu Claude, Codex, Grok, …) během komprese uchová několik velkých kontextových grafů a může zrušit V8 při ~ 12 GiB starého prostoru pod dvěma překrývajícími se dlouhými kontexty ( [#7849](https://github.com/kumarsumit68439-code/nexus-ai/issues/7849) ).
 
 `.env.selfhost.example` je výchozí `NEXUSAI_MEMORY_MB=2048` — bezpečné dno pro jednoho uživatele s kódovacími agenty. Zvyšte ji, pokud rozprostřete mnoho modelů paralelně (fúzní komba) nebo stisknete `FATAL ERROR: Reached heap limit`:
 
@@ -160,7 +160,7 @@ Tím spustíte samostatný server Next.js přímo na vašem hostiteli na stejný
 Ze zdroje (pouze vývoj — nikoli cesta nasazení):
 
 ```bash
-git clone https://github.com/cheaper-inference/NexusAI.git
+git clone https://github.com/kumarsumit68439-code/nexus-ai.git
 cd NexusAI
 npm install
 npm run build && npm start

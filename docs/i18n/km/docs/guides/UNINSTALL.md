@@ -71,7 +71,7 @@ Claude កូដគួរតែឆ្លើយតបដោយប្រើកា�
 
 > [ត្រឡប់ការកំណត់រចនាសម្ព័ន្ធម៉ាស៊ីនភ្ញៀវ](#revert-client-configuration) ជាមុន ខណៈដែល NexusAI នៅតែដំណើរការ។
 
-ការដំឡើង npm ជាសកលមានពាក្យបញ្ជា `nexusai uninstall` (v3.8.56 +) ។ វាលុបដំណើរការ `nexusai` PM2 ប្រសិនបើមានមួយ ហើយលុបកញ្ចប់ npm សកល។ ពីការពិនិត្យមើលប្រភព កម្មវិធីលុបដូចគ្នាដំណើរការជា `npm run uninstall` និង `npm run uninstall:full`។ `npm run uninstall` រំលងកញ្ចប់សកល ដូច្នេះយកមួយចេញជាមួយ `npm uninstall -g nexusai`។
+ការដំឡើង npm ជាសកលមានពាក្យបញ្ជា `nexusai uninstall` (v1.0.0 +) ។ វាលុបដំណើរការ `nexusai` PM2 ប្រសិនបើមានមួយ ហើយលុបកញ្ចប់ npm សកល។ ពីការពិនិត្យមើលប្រភព កម្មវិធីលុបដូចគ្នាដំណើរការជា `npm run uninstall` និង `npm run uninstall:full`។ `npm run uninstall` រំលងកញ្ចប់សកល ដូច្នេះយកមួយចេញជាមួយ `npm uninstall -g nexusai`។
 
 ### រក្សាទិន្នន័យរបស់អ្នក។
 
@@ -139,9 +139,9 @@ docker rm nexusai
 docker volume rm nexusai-data
 
 # (Optional) Remove the image
-docker rmi cheaperinference/nexusai:latest
+docker rmi kumarsumit68439-code/nexusai:latest
 # Older installs pulled the legacy name:
-docker rmi diegosouzapw/nexusai:latest
+docker rmi kumarsumit68439-code/nexusai:latest
 ```
 
 ### Docker តែង

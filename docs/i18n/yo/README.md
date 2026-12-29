@@ -10,7 +10,7 @@
 
 # NexusAI — Ẹnubodè AI Ọ̀fẹ́
 
-**Èdá [Diego Souza](https://github.com/diegosouzapw) ló dá a**
+**Èdá [Sumit Jilowa](https://github.com/kumarsumit68439-code) ló dá a**
 
 <img src="../../diagrams/readme-hero.svg" width="100%" alt="NexusAI — Má ṣe dá kóòdù dúró láé. Gbogbo irinṣẹ AI → àwọn olupese 541 — 140+ tí ó ní ìfilọ́ ọ̀fẹ́ — nípasẹ̀ endpoint kan. Claude Code, Codex, Cursor, Cline, Copilot & Antigravity sínú Claude / GPT / Gemini Ọ̀fẹ́ pẹ̀lú auto-fallback. Àkójọpọ̀ RTK + Caveman dín kómpírẹ́ṣọ̀n kù, ó sì ń fi 15–95% àwọn token pamọ́ (~89% ní ìpíndọ́gba) — má ṣe dé ààlà láé. Àwọn olupese AI 541 · 140+ tí ó ní ìfilọ́ ọ̀fẹ́ · àwọn ọgbọ́n routing 22 · $0 láti bẹ̀rẹ̀. ~11.8B token ọ̀fẹ́ lóṣù kan, tí gbogbo ìlà katalogi kọọkan kó jọ, pẹ̀lú àwọn ìfilọ́ tí ó ti parí"/>
 
@@ -31,19 +31,19 @@ NexusAI ń fi àwọn free tier ti ọ̀pọ̀lọpọ̀ olupese AI sílẹ̀ l�
 
 [![ẹ̀dà npm](https://img.shields.io/npm/v/nexusai?logo=npm&color=e5ac82&labelColor=20211c)](https://www.npmjs.com/package/nexusai)
 [![àwọn ìgbà tí a gbà npm lóṣù](https://img.shields.io/npm/dm/nexusai?label=npm%2Fmonth&logo=npm&color=e5ac82&labelColor=20211c)](https://www.npmjs.com/package/nexusai)
-[![Docker Hub](https://img.shields.io/docker/v/cheaperinference/nexusai?label=Docker%20Hub&logo=docker&color=e5ac82&labelColor=20211c)](https://hub.docker.com/r/cheaperinference/nexusai)
-[![àwọn ìfa Docker](https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2Fcheaper-inference%2FNexusAI%2FHEAD%2Fdocs%2Fbadges%2Fdocker-pulls.json&color=e5ac82&labelColor=20211c)](https://hub.docker.com/r/cheaperinference/nexusai)
-[![ìtújáde tuntun](https://img.shields.io/github/v/release/cheaper-inference/NexusAI?label=latest%20release&logo=github&color=e5ac82&labelColor=20211c)](https://github.com/cheaper-inference/NexusAI/releases/latest)
-[![àwọn ìgbàsílẹ̀ dukia ìtújáde](https://img.shields.io/github/downloads/cheaper-inference/NexusAI/total?style=flat&label=release%20asset%20downloads&logo=github&color=e5ac82&labelColor=20211c)](https://github.com/cheaper-inference/NexusAI/releases)
-[![Àwọn ìràwọ̀](https://img.shields.io/github/stars/cheaper-inference/NexusAI?style=flat&logo=github&logoColor=white&label=Stars&color=e5ac82&labelColor=20211c)](https://github.com/cheaper-inference/NexusAI)
+[![Docker Hub](https://img.shields.io/docker/v/kumarsumit68439-code/nexusai?label=Docker%20Hub&logo=docker&color=e5ac82&labelColor=20211c)](https://hub.docker.com/r/kumarsumit68439-code/nexusai)
+[![àwọn ìfa Docker](https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2Fcheaper-inference%2FNexusAI%2FHEAD%2Fdocs%2Fbadges%2Fdocker-pulls.json&color=e5ac82&labelColor=20211c)](https://hub.docker.com/r/kumarsumit68439-code/nexusai)
+[![ìtújáde tuntun](https://img.shields.io/github/v/release/kumarsumit68439-code/nexus-ai?label=latest%20release&logo=github&color=e5ac82&labelColor=20211c)](https://github.com/kumarsumit68439-code/nexus-ai/releases/latest)
+[![àwọn ìgbàsílẹ̀ dukia ìtújáde](https://img.shields.io/github/downloads/kumarsumit68439-code/nexus-ai/total?style=flat&label=release%20asset%20downloads&logo=github&color=e5ac82&labelColor=20211c)](https://github.com/kumarsumit68439-code/nexus-ai/releases)
+[![Àwọn ìràwọ̀](https://img.shields.io/github/stars/kumarsumit68439-code/nexus-ai?style=flat&logo=github&logoColor=white&label=Stars&color=e5ac82&labelColor=20211c)](https://github.com/kumarsumit68439-code/nexus-ai)
 [![Ìwé-àṣẹ: MIT](https://img.shields.io/badge/License-MIT-yellow.svg?style=flat-square&color=e5ac82&labelColor=20211c)](../../../LICENSE)
 
 <p align="center">
   <a href="https://www.npmjs.com/package/nexusai"><img src="../../assets/badges/npm.svg" height="48" alt="Fi NexusAI sílò pẹ̀lú npm"/></a>
-  <a href="https://hub.docker.com/r/cheaperinference/nexusai"><img src="../../assets/badges/docker.svg" height="48" alt="Ṣe NexusAI ṣiṣẹ́ pẹ̀lú Docker"/></a>
-  <a href="https://github.com/cheaper-inference/NexusAI/releases/latest"><img src="../../assets/badges/macos.svg" height="48" alt="Gba NexusAI fún macOS"/></a>
-  <a href="https://github.com/cheaper-inference/NexusAI/releases/latest"><img src="../../assets/badges/windows.svg" height="48" alt="Gba NexusAI fún Windows"/></a>
-  <a href="https://github.com/cheaper-inference/NexusAI/releases/latest"><img src="../../assets/badges/linux.svg" height="48" alt="Gba NexusAI fún Linux"/></a>
+  <a href="https://hub.docker.com/r/kumarsumit68439-code/nexusai"><img src="../../assets/badges/docker.svg" height="48" alt="Ṣe NexusAI ṣiṣẹ́ pẹ̀lú Docker"/></a>
+  <a href="https://github.com/kumarsumit68439-code/nexus-ai/releases/latest"><img src="../../assets/badges/macos.svg" height="48" alt="Gba NexusAI fún macOS"/></a>
+  <a href="https://github.com/kumarsumit68439-code/nexus-ai/releases/latest"><img src="../../assets/badges/windows.svg" height="48" alt="Gba NexusAI fún Windows"/></a>
+  <a href="https://github.com/kumarsumit68439-code/nexus-ai/releases/latest"><img src="../../assets/badges/linux.svg" height="48" alt="Gba NexusAI fún Linux"/></a>
 </p>
 
 <br/>
@@ -151,8 +151,8 @@ NexusAI ń fi àwọn free tier ti ọ̀pọ̀lọpọ̀ olupese AI sílẹ̀ l�
 
 **👋 Tẹ̀lé ẹni tó ń bójú tó iṣẹ́ náà — gba àwọn olupèsè tuntun, àwọn ìtusílẹ̀ àti àwọn ìmọ̀ràn ní kíákíá:**
 
-[![Tẹ̀lé Diego lórí LinkedIn](https://img.shields.io/badge/Follow_Diego_on-LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white&color=e5ac82&labelColor=20211c)](https://www.linkedin.com/in/diegosouzapw/)
-[![Tẹ̀lé @diegosouzapw lórí GitHub](https://img.shields.io/github/followers/diegosouzapw?style=for-the-badge&logo=github&logoColor=white&label=Follow%20on%20GitHub&color=e5ac82&labelColor=20211c)](https://github.com/diegosouzapw)
+[![Tẹ̀lé Diego lórí LinkedIn](https://img.shields.io/badge/Follow_Diego_on-LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white&color=e5ac82&labelColor=20211c)](https://www.linkedin.com/in/kumarsumit68439-code/)
+[![Tẹ̀lé @kumarsumit68439-code lórí GitHub](https://img.shields.io/github/followers/kumarsumit68439-code?style=for-the-badge&logo=github&logoColor=white&label=Follow%20on%20GitHub&color=e5ac82&labelColor=20211c)](https://github.com/kumarsumit68439-code)
 
 [![Discord](https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white&color=e5ac82&labelColor=20211c)](https://discord.gg/U47eFqAXCn)
 [![Telegram](https://img.shields.io/badge/Telegram-26A5E4?style=for-the-badge&logo=telegram&logoColor=white&color=e5ac82&labelColor=20211c)](https://t.me/nexusaiOficial)
@@ -162,10 +162,10 @@ NexusAI ń fi àwọn free tier ti ọ̀pọ̀lọpọ̀ olupese AI sílẹ̀ l�
 
 **Àwọn ìbéèrè, ìmọ̀ràn olupèsè, ètò-ọ̀nà àti ìrànlọ́wọ́ → [Discord](https://discord.gg/U47eFqAXCn) · [Telegram](https://t.me/nexusaiOficial) · WhatsApp [🌍 Agbègbè Gbogbogbò](https://chat.whatsapp.com/FvuCbrpZmQ6I85n2vW5QIC?s=cl&p=a&mlu=4) / [🇧🇷 Brasil](https://chat.whatsapp.com/KWgatljAjmbELQory59Oti?s=cl&p=a&mlu=4) / [📢 Kánálì Àṣẹ](https://whatsapp.com/channel/0029VbDwC7A3wtb5PN6a5t2R) / [Portal](https://portal.sthub.com.br/communities/groups/st-hub/channels/Nexusai-World-8kRjmK)**
 
-[![Àwọn ìràwọ̀](https://img.shields.io/github/stars/cheaper-inference/NexusAI?style=flat&logo=github&logoColor=white&label=Stars&color=e5ac82&labelColor=20211c)](https://github.com/cheaper-inference/NexusAI)
+[![Àwọn ìràwọ̀](https://img.shields.io/github/stars/kumarsumit68439-code/nexus-ai?style=flat&logo=github&logoColor=white&label=Stars&color=e5ac82&labelColor=20211c)](https://github.com/kumarsumit68439-code/nexus-ai)
 <a href="https://trendshift.io/repositories/23589" target="_blank"><img src="https://trendshift.io/api/badge/repositories/23589" alt="cheaper-inference%2FNexusAI | Trendshift" style="width: 250px; height: 55px;" width="250" height="55"/></a>
-[![Ipo Ìtàn Àwọn Ìràwọ̀](https://api.star-history.com/badge?repo=cheaper-inference/NexusAI&theme=dark)](https://www.star-history.com/cheaper-inference/nexusai)
-[![olud.ai](https://olud.ai/badge.php?tool=diegosouzapw-nexusai)](https://olud.ai/project/diegosouzapw-nexusai.html)
+[![Ipo Ìtàn Àwọn Ìràwọ̀](https://api.star-history.com/badge?repo=kumarsumit68439-code/nexus-ai&theme=dark)](https://www.star-history.com/cheaper-inference/nexusai)
+[![olud.ai](https://olud.ai/badge.php?tool=kumarsumit68439-code-nexusai)](https://olud.ai/project/kumarsumit68439-code-nexusai.html)
 [![Ipò GitHub](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fwww.nexusai.online%2Fdata%2Franking-badges.json&query=%24.values.globalRank&label=GitHub%20rank&logo=github&logoColor=white&color=e5ac82&labelColor=20211c)](https://www.nexusai.online/community/#ranking)
 [![Àwọn ẹnu-ọ̀nà LLM orísun-ìmọ̀](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fwww.nexusai.online%2Fdata%2Franking-badges.json&query=%24.values.nichePosition&label=Open-source%20LLM%20gateways&color=e5ac82&labelColor=20211c)](https://www.nexusai.online/community/#ranking)
 
@@ -179,7 +179,7 @@ NexusAI ń fi àwọn free tier ti ọ̀pọ̀lọpọ̀ olupese AI sílẹ̀ l�
 
 ## Ẹnu-ọ̀nà náà ń tẹ̀síwájú láti dàgbà
 
-<img src="../../diagrams/readme-lts-rail.svg" width="100%" alt="Ọ̀nà ìtúsílẹ̀ NexusAI. Àkókò ìmúrasílẹ̀: v3.8.50 sí v3.8.53 (registry, decomposition, headless mode) àti v3.8.54 (infrastructure ìtúsílẹ̀, ìtúsílẹ̀ ìmúrasílẹ̀ tó gbẹ̀yìn). Àkókò ìfọwọ́sí, àwọn àtúnṣe kọ́kọ́ pẹ̀lú àwọn ìmúgbòòrò tí ń bá a lọ: v3.8.55 àwọn ìdánwò characterization àti boundaries, v3.8.56 canary àti performance baseline, v3.8.57 security àti compliance sweep, v3.8.58 dry run ti gige 3.9.0, v3.8.59 final freeze àti GO/NO-GO. Lẹ́yìn náà v3.9.0 LTS: ìlà stable/v3, pẹ̀lú v4 tí ń ṣí sí develop. Kò sí v3.8.60."/>
+<img src="../../diagrams/readme-lts-rail.svg" width="100%" alt="Ọ̀nà ìtúsílẹ̀ NexusAI. Àkókò ìmúrasílẹ̀: v3.8.50 sí v3.8.53 (registry, decomposition, headless mode) àti v3.8.54 (infrastructure ìtúsílẹ̀, ìtúsílẹ̀ ìmúrasílẹ̀ tó gbẹ̀yìn). Àkókò ìfọwọ́sí, àwọn àtúnṣe kọ́kọ́ pẹ̀lú àwọn ìmúgbòòrò tí ń bá a lọ: v1.0.0 àwọn ìdánwò characterization àti boundaries, v1.0.0 canary àti performance baseline, v1.0.0 security àti compliance sweep, v3.8.58 dry run ti gige 3.9.0, v3.8.59 final freeze àti GO/NO-GO. Lẹ́yìn náà v3.9.0 LTS: ìlà stable/v3, pẹ̀lú v4 tí ń ṣí sí develop. Kò sí v3.8.60."/>
 
 <p align="center"><b><a href="../../../ROADMAP.md">Àwòrán ọ̀nà</a></b> · <a href="../../ops/RELEASE_STRATEGY.md">Ọgbọ́n ìtújáde</a> · <a href="../../ops/LTS_GO_NO_GO.md">Àtòjọ àyẹ̀wò LTS GO/NO-GO</a> · <a href="SECURITY.md#lts-support-window-v39x">Àkókò àtìlẹ́yìn LTS</a></p>
 
@@ -386,7 +386,7 @@ A máa ń bójú tó àwọn ìkùnà ní àwọn àgbègbè mẹ́ta, kí àwò
   </a>
 </p>
 
-> **Ṣé o fẹ́ darapọ̀ gẹ́gẹ́ bí Ọ̀rẹ́ Open Source?** Àwọn ilé-iṣẹ́ wọ̀nyí ló ń ṣe àtìlẹ́yìn fún open source tí wọ́n sì ń ràn NexusAI lọ́wọ́ láti máa lọ síwájú — a sì ń sọ ní gbangba ibi tí gbogbo token tí wọ́n fún wa ti ń lọ. Kàn sí wa: [diegosouza.pw@outlook.com](mailto:diegosouza.pw@outlook.com)
+> **Ṣé o fẹ́ darapọ̀ gẹ́gẹ́ bí Ọ̀rẹ́ Open Source?** Àwọn ilé-iṣẹ́ wọ̀nyí ló ń ṣe àtìlẹ́yìn fún open source tí wọ́n sì ń ràn NexusAI lọ́wọ́ láti máa lọ síwájú — a sì ń sọ ní gbangba ibi tí gbogbo token tí wọ́n fún wa ti ń lọ. Kàn sí wa: [sumitjilowa34@gmail.com](mailto:sumitjilowa34@gmail.com)
 
 <table>
   <tr>
@@ -408,16 +408,16 @@ A máa ń bójú tó àwọn ìkùnà ní àwọn àgbègbè mẹ́ta, kí àwò
   </tr>
   <tr>
     <td align="center" width="150">
-      <a href="https://cheaperinference.com/?utm_source=nexusai">
+      <a href="https://kumarsumit68439-code.com/?utm_source=nexusai">
         <img src="../../../public/providers/cli-generic.svg" width="64" alt="Cheaper Inference"/>
       </a>
-      <br/><b>Cheaper Inference</b><br/><sub>cheaperinference.com</sub><br/><br/>
+      <br/><b>Cheaper Inference</b><br/><sub>kumarsumit68439-code.com</sub><br/><br/>
       <img src="https://img.shields.io/badge/Open_Source_Friend-31f889?style=flat-square&labelColor=04170d" alt="Ọ̀rẹ́ Open Source"/>
     </td>
     <td>
       Ẹ ṣeun sí <b>Cheaper Inference</b>, Ọ̀rẹ́ Open Source NexusAI, fún àtìlẹ́yìn fún iṣẹ́ yìí! Cheaper Inference jẹ́ ẹnu-ọ̀nà tí a ṣètò gẹ́gẹ́ bí iye owó tó kéré jù, tó ń tún ta àwọn àwòṣe frontier 42 — Claude, GPT-5.x, Gemini, Kimi K3, GLM, DeepSeek, Grok àti MiniMax — lẹ́yìn endpoint kan tó bá OpenAI mu, tó ń darí ìbéèrè kọ̀ọ̀kan sí olùpèsè tó yẹ tí iye owó rẹ̀ kéré jù láìjẹ́ pé ó gba owó ju iye tí olùṣe àwòṣe náà ṣe àtẹ̀jáde lọ.
       <br/><br/>
-      <b>Àtìlẹ́yìn kíláàsì àkọ́kọ́ nínú NexusAI:</b> Chat Completions, endpoint abinibi <code>/v1/responses</code>, ìran, pípe irinṣẹ́ àti àwọn àwòṣe àwòrán 3 (<code>grok-imagine</code>, <code>nano-banana-pro</code>, <code>nano-banana-2</code>, tí a lè dé bá gẹ́gẹ́ bí <code>cheaperinference/&lt;model&gt;</code>). <a href="https://cheaperinference.com/?utm_source=nexusai"><b>Gba kọ́kọ́rọ́ API →</b></a>
+      <b>Àtìlẹ́yìn kíláàsì àkọ́kọ́ nínú NexusAI:</b> Chat Completions, endpoint abinibi <code>/v1/responses</code>, ìran, pípe irinṣẹ́ àti àwọn àwòṣe àwòrán 3 (<code>grok-imagine</code>, <code>nano-banana-pro</code>, <code>nano-banana-2</code>, tí a lè dé bá gẹ́gẹ́ bí <code>kumarsumit68439-code/&lt;model&gt;</code>). <a href="https://kumarsumit68439-code.com/?utm_source=nexusai"><b>Gba kọ́kọ́rọ́ API →</b></a>
     </td>
   </tr>
 </table>
@@ -464,11 +464,11 @@ NexusAI ní ìwé-aṣẹ MIT, a sì ń tọ́jú rẹ̀ ní gbangba. Tí ó bá
 
 <table>
   <tr><th align="left">Ọ̀nà</th><th align="left">Ó dára jù fún</th><th align="left">Ọ̀nà asopọ̀</th></tr>
-  <tr><td nowrap><b>Fi ìràwọ̀ sí repo</b></td><td>Ọ̀fẹ́, ó sì ń mú kí àwọn ènìyàn rí i</td><td><a href="https://github.com/cheaper-inference/NexusAI">Fi ìràwọ̀ sí NexusAI</a></td></tr>
-  <tr><td nowrap><b>GitHub Sponsors</b></td><td>Ẹ̀ẹ̀kan ṣoṣo tàbí lóṣù. Kò sí owó iṣẹ́ platform lórí àtìlẹ́yìn láti àwọn àkọọ́lẹ̀ ẹni kọọkan</td><td><a href="https://github.com/sponsors/diegosouzapw">github.com/sponsors/diegosouzapw</a></td></tr>
-  <tr><td nowrap><b>Ko-fi</b></td><td>Ìtọ́rẹ̀ kíákíá lẹ́ẹ̀kan ṣoṣo, ẹni tó ń ṣètọrẹ kò nílò ìforúkọsílẹ̀</td><td><a href="https://ko-fi.com/diegosouzapw">ko-fi.com/diegosouzapw</a></td></tr>
-  <tr><td nowrap><b>Buy Me a Coffee</b></td><td>Ìfarahàn kékeré, tí kò ní ìlànà púpọ̀</td><td><a href="https://www.buymeacoffee.com/diegosouzapw">buymeacoffee.com/diegosouzapw</a></td></tr>
-  <tr><td nowrap><b>Liberapay</b></td><td>Tó ń ṣẹlẹ̀ léraléra, tí èrè kì í ṣe àfojúsùn rẹ̀</td><td><a href="https://liberapay.com/diegosouzapw">liberapay.com/diegosouzapw</a></td></tr>
+  <tr><td nowrap><b>Fi ìràwọ̀ sí repo</b></td><td>Ọ̀fẹ́, ó sì ń mú kí àwọn ènìyàn rí i</td><td><a href="https://github.com/kumarsumit68439-code/nexus-ai">Fi ìràwọ̀ sí NexusAI</a></td></tr>
+  <tr><td nowrap><b>GitHub Sponsors</b></td><td>Ẹ̀ẹ̀kan ṣoṣo tàbí lóṣù. Kò sí owó iṣẹ́ platform lórí àtìlẹ́yìn láti àwọn àkọọ́lẹ̀ ẹni kọọkan</td><td><a href="https://github.com/sponsors/kumarsumit68439-code">github.com/sponsors/kumarsumit68439-code</a></td></tr>
+  <tr><td nowrap><b>Ko-fi</b></td><td>Ìtọ́rẹ̀ kíákíá lẹ́ẹ̀kan ṣoṣo, ẹni tó ń ṣètọrẹ kò nílò ìforúkọsílẹ̀</td><td><a href="https://ko-fi.com/kumarsumit68439-code">ko-fi.com/kumarsumit68439-code</a></td></tr>
+  <tr><td nowrap><b>Buy Me a Coffee</b></td><td>Ìfarahàn kékeré, tí kò ní ìlànà púpọ̀</td><td><a href="https://www.buymeacoffee.com/kumarsumit68439-code">buymeacoffee.com/kumarsumit68439-code</a></td></tr>
+  <tr><td nowrap><b>Liberapay</b></td><td>Tó ń ṣẹlẹ̀ léraléra, tí èrè kì í ṣe àfojúsùn rẹ̀</td><td><a href="https://liberapay.com/kumarsumit68439-code">liberapay.com/kumarsumit68439-code</a></td></tr>
   <tr><td nowrap><b>Open Collective</b><br/><sub>àwọn ilé-iṣẹ́, invoices</sub></td><td>Yóò ṣí láìpẹ́: collective náà ń dúró de ìfọwọ́sí fiscal host, kò sì tíì gba àwọn àfikún</td><td><a href="https://opencollective.com/nexusai">opencollective.com/nexusai</a></td></tr>
   <tr><td nowrap><b>PIX</b> (Brazil)</td><td>Lẹ́sẹ̀kẹsẹ̀, kò sí owó iṣẹ́</td><td>Key àti QR wà ní ìsàlẹ̀</td></tr>
   <tr><td nowrap><b>Crypto</b></td><td>BTC, ETH, USDT-TRC20, USDC-Solana (Monero ń bọ̀ láìpẹ́)</td><td>Àwọn àdírẹ́sì wà ní ìsàlẹ̀</td></tr>
@@ -506,7 +506,7 @@ Pix copia-e-cola:
 > [!IMPORTANT]
 > Fì owó kọ̀ọ̀kan ránṣẹ́ pẹ̀lú nẹ́tíwọ̀ọ̀kì tí a fi hàn fún un nìkan. Ìfiránṣẹ́ lórí nẹ́tíwọ̀ọ̀kì tí kò tọ́ lè fa kí owó náà sọnù.
 
-Ṣé o rí àṣìṣe tàbí o ní ìmọ̀ràn? Ṣí [Discussion](https://github.com/cheaper-inference/NexusAI/discussions).
+Ṣé o rí àṣìṣe tàbí o ní ìmọ̀ràn? Ṣí [Discussion](https://github.com/kumarsumit68439-code/nexus-ai/discussions).
 
 <br/>
 
@@ -528,53 +528,53 @@ Radar máa ń jẹ́ kí katalogi tier ọ̀fẹ́ tí a fọwọ́sí wà lọ�
 
 <a id="v3856"></a>
 
-### v3.8.56 (2026-12-24)
+### v1.0.0 (2026-12-24)
 
-Ìtúsílẹ̀ tuntun jùlọ. [Àwọn àkọsílẹ̀ ìtúsílẹ̀](https://github.com/cheaper-inference/NexusAI/releases/tag/v3.8.56).
+Ìtúsílẹ̀ tuntun jùlọ. [Àwọn àkọsílẹ̀ ìtúsílẹ̀](https://github.com/kumarsumit68439-code/nexus-ai/releases/tag/v1.0.0).
 
-- **Àwọn òfin isuna.** Ṣètò ààlà inawo fún ènìyàn kọ̀ọ̀kan lórí àwọn ẹgbẹ́ API-key, pẹ̀lú àwọn adágún tí a pín àti àwọn àtúnṣe ti ara ẹni. Kò sí ohun tó yí padà títí tí o fi ṣẹ̀dá òfin kan. [Àwọn Òfin Isuna](../../guides/BUDGET_RULES.md) · [PR #22334](https://github.com/cheaper-inference/NexusAI/pull/22334)
-- **Àwọn model Claude 5.6.** Claude Opus 5.6 àti Claude Sonnet 5.6 wà lórí Anthropic, Claude Code, Amazon Bedrock àti Vertex AI. Àwọn model àgbékalẹ̀ máa wà bákan náà. [PR #23794](https://github.com/cheaper-inference/NexusAI/pull/23794)
-- **Ìrònú tó wà pẹ́.** Yàn ipo Persistent lórí `/v1/responses` fún Codex app-server àti àwọn ìsopọ̀ kọ́kọ́rọ́ API OpenAI, kí ìbéèrè kan lè máa bá ìrònú lọ títí di wákàtí 24. Lo streaming nínú ẹ̀yà yìí. [PR #23118](https://github.com/cheaper-inference/NexusAI/pull/23118)
-- **Oh My Pi.** Ṣètò kí o sì gbé `omp` kalẹ̀ láti inú CLI, kí o sì yan model kan fún ipa kọ̀ọ̀kan nínú dashboard. [Àwọn Ìṣọ̀kan CLI](docs/guides/CLI-INTEGRATIONS.md) · [PR #12816](https://github.com/cheaper-inference/NexusAI/pull/12816)
-- **Wíwá àti OCR.** Lo DeepSeek Search àti Fetch APIs, tàbí fi àwọn ìwé ránṣẹ́ sí OCR.space, LlamaParse, Datalab, Unstructured àti Nutrient. [Search Tools Studio](docs/frameworks/SEARCH_TOOLS_STUDIO.md#deepseek-search-and-fetch) · [PR #22790](https://github.com/cheaper-inference/NexusAI/pull/22790)
-- **Ohùn àti àwọn model àdúgbò.** Ọ̀rọ̀-sí-ohùn ti ṣàfikún Azure AI Speech, Vercel AI Gateway àti Ollama àdúgbò. Jan, KoboldCpp, GPT4All, SGLang àti TabbyAPI ti darapọ̀ mọ́ àwọn runtime ìfọ̀rọ̀wérọ̀ àdúgbò. [PR #18786](https://github.com/cheaper-inference/NexusAI/pull/18786) · [PR #22465](https://github.com/cheaper-inference/NexusAI/pull/22465)
-- **Ìṣiṣẹ́.** Webhook kan máa ń sọ orúkọ account tí ìfàṣẹsí rẹ̀ kuna. Nígbà tí server kò bá ní àwọn ohun àmúlò tó tó, a máa kọ àwọn request abẹ́lẹ̀ kí àwọn ìbéèrè ìbánisọ̀rọ̀ tó bẹ̀rẹ̀. [Webhooks](docs/frameworks/WEBHOOKS.md#connectionauth_failed) · [PR #22647](https://github.com/cheaper-inference/NexusAI/pull/22647)
+- **Àwọn òfin isuna.** Ṣètò ààlà inawo fún ènìyàn kọ̀ọ̀kan lórí àwọn ẹgbẹ́ API-key, pẹ̀lú àwọn adágún tí a pín àti àwọn àtúnṣe ti ara ẹni. Kò sí ohun tó yí padà títí tí o fi ṣẹ̀dá òfin kan. [Àwọn Òfin Isuna](../../guides/BUDGET_RULES.md) · [PR #22334](https://github.com/kumarsumit68439-code/nexus-ai/pull/22334)
+- **Àwọn model Claude 5.6.** Claude Opus 5.6 àti Claude Sonnet 5.6 wà lórí Anthropic, Claude Code, Amazon Bedrock àti Vertex AI. Àwọn model àgbékalẹ̀ máa wà bákan náà. [PR #23794](https://github.com/kumarsumit68439-code/nexus-ai/pull/23794)
+- **Ìrònú tó wà pẹ́.** Yàn ipo Persistent lórí `/v1/responses` fún Codex app-server àti àwọn ìsopọ̀ kọ́kọ́rọ́ API OpenAI, kí ìbéèrè kan lè máa bá ìrònú lọ títí di wákàtí 24. Lo streaming nínú ẹ̀yà yìí. [PR #23118](https://github.com/kumarsumit68439-code/nexus-ai/pull/23118)
+- **Oh My Pi.** Ṣètò kí o sì gbé `omp` kalẹ̀ láti inú CLI, kí o sì yan model kan fún ipa kọ̀ọ̀kan nínú dashboard. [Àwọn Ìṣọ̀kan CLI](docs/guides/CLI-INTEGRATIONS.md) · [PR #12816](https://github.com/kumarsumit68439-code/nexus-ai/pull/12816)
+- **Wíwá àti OCR.** Lo DeepSeek Search àti Fetch APIs, tàbí fi àwọn ìwé ránṣẹ́ sí OCR.space, LlamaParse, Datalab, Unstructured àti Nutrient. [Search Tools Studio](docs/frameworks/SEARCH_TOOLS_STUDIO.md#deepseek-search-and-fetch) · [PR #22790](https://github.com/kumarsumit68439-code/nexus-ai/pull/22790)
+- **Ohùn àti àwọn model àdúgbò.** Ọ̀rọ̀-sí-ohùn ti ṣàfikún Azure AI Speech, Vercel AI Gateway àti Ollama àdúgbò. Jan, KoboldCpp, GPT4All, SGLang àti TabbyAPI ti darapọ̀ mọ́ àwọn runtime ìfọ̀rọ̀wérọ̀ àdúgbò. [PR #18786](https://github.com/kumarsumit68439-code/nexus-ai/pull/18786) · [PR #22465](https://github.com/kumarsumit68439-code/nexus-ai/pull/22465)
+- **Ìṣiṣẹ́.** Webhook kan máa ń sọ orúkọ account tí ìfàṣẹsí rẹ̀ kuna. Nígbà tí server kò bá ní àwọn ohun àmúlò tó tó, a máa kọ àwọn request abẹ́lẹ̀ kí àwọn ìbéèrè ìbánisọ̀rọ̀ tó bẹ̀rẹ̀. [Webhooks](docs/frameworks/WEBHOOKS.md#connectionauth_failed) · [PR #22647](https://github.com/kumarsumit68439-code/nexus-ai/pull/22647)
 
 <a id="v3855"></a>
 
-### v3.8.55 (2026-12-06)
+### v1.0.0 (2026-12-06)
 
-`nexusai launch` fún àwọn irinṣẹ́ kóòdù, ààlà iye owó àti token fún API key kọ̀ọ̀kan, ìbuwọlé passkey tí ó jẹ́ àṣàyàn, ojúewé quota tí àwọn tó ní key lè yàn láti ṣiṣẹ́, àwọn iṣeto combo tó dá lórí àkókò àti Radar tí kò nílò supporter key mọ́. [Àwọn àkọsílẹ̀ ìtújáde](https://github.com/cheaper-inference/NexusAI/releases/tag/v3.8.55).
+`nexusai launch` fún àwọn irinṣẹ́ kóòdù, ààlà iye owó àti token fún API key kọ̀ọ̀kan, ìbuwọlé passkey tí ó jẹ́ àṣàyàn, ojúewé quota tí àwọn tó ní key lè yàn láti ṣiṣẹ́, àwọn iṣeto combo tó dá lórí àkókò àti Radar tí kò nílò supporter key mọ́. [Àwọn àkọsílẹ̀ ìtújáde](https://github.com/kumarsumit68439-code/nexus-ai/releases/tag/v1.0.0).
 
 <a id="v3854"></a>
 
 ### v3.8.54 (2026-11-17)
 
-Àwọn ààyò account fún Auto combos, àwọn ọ̀nà `expiry-first` àti `jev`, combos nípa endpoint, àwọn ìlànà API key tí a lè tún lò àti ìbuwọlé pẹ̀lú ChatGPT tàbí Microsoft 365 Copilot. [Àwọn àkọsílẹ̀ ìtújáde](https://github.com/cheaper-inference/NexusAI/releases/tag/v3.8.54).
+Àwọn ààyò account fún Auto combos, àwọn ọ̀nà `expiry-first` àti `jev`, combos nípa endpoint, àwọn ìlànà API key tí a lè tún lò àti ìbuwọlé pẹ̀lú ChatGPT tàbí Microsoft 365 Copilot. [Àwọn àkọsílẹ̀ ìtújáde](https://github.com/kumarsumit68439-code/nexus-ai/releases/tag/v3.8.54).
 
 <a id="v3853"></a>
 
 ### v3.8.53 (2026-11-06)
 
-Dashboard tí a tún ṣe, àwọn ilé-iṣẹ́ iye owó ẹgbẹ́, Entra ID fún àǹfààní API, ìwọlé dashboard tó ní ìfọwọ́sí onípò méjì àti àwọn manifest Kubernetes. [Àwọn àkọsílẹ̀ ìtúsílẹ̀](https://github.com/cheaper-inference/NexusAI/releases/tag/v3.8.53).
+Dashboard tí a tún ṣe, àwọn ilé-iṣẹ́ iye owó ẹgbẹ́, Entra ID fún àǹfààní API, ìwọlé dashboard tó ní ìfọwọ́sí onípò méjì àti àwọn manifest Kubernetes. [Àwọn àkọsílẹ̀ ìtúsílẹ̀](https://github.com/kumarsumit68439-code/nexus-ai/releases/tag/v3.8.53).
 
 <a id="v3852"></a>
 
 ### v3.8.52 (2026-10-19)
 
-Ìpo headless, àwọn àlẹ̀mọ́ ìwádìí model, fífi model mọ́ kọ́kọ́rọ́ kọ̀ọ̀kan, Nadir router àti LLMLingua compression sidecar. [Àwọn àkọsílẹ̀ ìtúsílẹ̀](https://github.com/cheaper-inference/NexusAI/releases/tag/v3.8.52).
+Ìpo headless, àwọn àlẹ̀mọ́ ìwádìí model, fífi model mọ́ kọ́kọ́rọ́ kọ̀ọ̀kan, Nadir router àti LLMLingua compression sidecar. [Àwọn àkọsílẹ̀ ìtúsílẹ̀](https://github.com/kumarsumit68439-code/nexus-ai/releases/tag/v3.8.52).
 
 <a id="v3851"></a>
 
 ### v3.8.51 (2026-09-30)
 
-Ìtọ́sọ́nà subscription-first, ọgbọ́n `quota-weighted`, dashboard orchestration, àtìlẹ́yìn èdè tó gbòòrò sí i àti OpenCode v2 plugin. [Àwọn àkọsílẹ̀ ìtúsílẹ̀](https://github.com/cheaper-inference/NexusAI/releases/tag/v3.8.51).
+Ìtọ́sọ́nà subscription-first, ọgbọ́n `quota-weighted`, dashboard orchestration, àtìlẹ́yìn èdè tó gbòòrò sí i àti OpenCode v2 plugin. [Àwọn àkọsílẹ̀ ìtúsílẹ̀](https://github.com/kumarsumit68439-code/nexus-ai/releases/tag/v3.8.51).
 
 <a id="v3850"></a>
 
 ### v3.8.50 (2026-08-26)
 
-Modality Bridge, katalogi Radar tí a lè yàn, aṣojú fleet OmniConductor àti àtìlẹ́yìn fún ìsopọ̀ app desktop sí server tó ń ṣiṣẹ́. [Àwọn àkọsílẹ̀ ìtúsílẹ̀](https://github.com/cheaper-inference/NexusAI/releases/tag/v3.8.50).
+Modality Bridge, katalogi Radar tí a lè yàn, aṣojú fleet OmniConductor àti àtìlẹ́yìn fún ìsopọ̀ app desktop sí server tó ń ṣiṣẹ́. [Àwọn àkọsílẹ̀ ìtúsílẹ̀](https://github.com/kumarsumit68439-code/nexus-ai/releases/tag/v3.8.50).
 
 Wo [CHANGELOG.md](CHANGELOG.md) fún gbogbo àwọn ìyípadà àti [ROADMAP.md](../../../ROADMAP.md) fún iṣẹ́ tí a gbèrò.
 
@@ -825,9 +825,9 @@ Nọ́mbà kọ̀ọ̀kan ń ka ohun ọ̀tọ̀ọ̀tọ̀. Kò sí èyíkéyì
 
 <p align="center">
   <a href="https://www.npmjs.com/package/nexusai"><img src="https://img.shields.io/npm/dm/nexusai?logo=npm&label=npm%20downloads&color=e5ac82&labelColor=20211c" alt="Àwọn ìgbàsílẹ̀ npm lóṣù"/></a>
-  <a href="https://hub.docker.com/r/cheaperinference/nexusai"><img src="https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2Fcheaper-inference%2FNexusAI%2FHEAD%2Fdocs%2Fbadges%2Fdocker-pulls.json&color=e5ac82&labelColor=20211c" alt="Àwọn ìgbékalẹ̀ Docker ti diegosouzapw/nexusai àti cheaperinference/nexusai papọ̀"/></a>
-  <a href="https://github.com/cheaper-inference/NexusAI/releases"><img src="https://img.shields.io/github/downloads/cheaper-inference/NexusAI/total?logo=github&label=release%20asset%20downloads&color=e5ac82&labelColor=20211c" alt="Àwọn ìgbàsílẹ̀ ohun-ìní ìtusílẹ̀ GitHub"/></a>
-  <a href="https://open-vsx.org/extension/diegosouzapw/omnicopilot"><img src="https://img.shields.io/open-vsx/v/diegosouzapw/omnicopilot?label=OmniCopilot%20on%20Open%20VSX&color=e5ac82&labelColor=20211c" alt="Ẹ̀dà OmniCopilot lórí Open VSX"/></a>
+  <a href="https://hub.docker.com/r/kumarsumit68439-code/nexusai"><img src="https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2Fcheaper-inference%2FNexusAI%2FHEAD%2Fdocs%2Fbadges%2Fdocker-pulls.json&color=e5ac82&labelColor=20211c" alt="Àwọn ìgbékalẹ̀ Docker ti kumarsumit68439-code/nexusai àti kumarsumit68439-code/nexusai papọ̀"/></a>
+  <a href="https://github.com/kumarsumit68439-code/nexus-ai/releases"><img src="https://img.shields.io/github/downloads/kumarsumit68439-code/nexus-ai/total?logo=github&label=release%20asset%20downloads&color=e5ac82&labelColor=20211c" alt="Àwọn ìgbàsílẹ̀ ohun-ìní ìtusílẹ̀ GitHub"/></a>
+  <a href="https://open-vsx.org/extension/kumarsumit68439-code/omnicopilot"><img src="https://img.shields.io/open-vsx/v/kumarsumit68439-code/omnicopilot?label=OmniCopilot%20on%20Open%20VSX&color=e5ac82&labelColor=20211c" alt="Ẹ̀dà OmniCopilot lórí Open VSX"/></a>
   <a href="https://github.com/zoispag/nexusai-tray/releases"><img src="https://img.shields.io/github/downloads/zoispag/nexusai-tray/total?logo=apple&label=NexusAITray%20downloads&color=e5ac82&labelColor=20211c" alt="Àwọn ìgbàsílẹ̀ DMG NexusAITray"/></a>
 </p>
 
@@ -836,10 +836,10 @@ Nọ́mbà kọ̀ọ̀kan ń ka ohun ọ̀tọ̀ọ̀tọ̀. Kò sí èyíkéyì
 <table>
   <tr><th align="left">Pẹpẹ</th><th align="left">Fífi sílẹ̀</th><th align="left">Àwọn àkọsílẹ̀</th></tr>
   <tr><td align="left" nowrap><b>npm (Node.js)</b></td><td align="left" nowrap><code>npm install -g --ignore-scripts --include=optional nexusai</code> → <code>nexusai</code></td><td align="left">Windows, macOS àti Linux. Node.js <code>&gt;=22.22.2 &lt;23</code> tàbí <code>&gt;=24 &lt;27</code></td></tr>
-  <tr><td align="left" nowrap><b>Docker</b></td><td align="left"><code>docker run -d -p 20128:20128 -v nexusai-data:/app/data cheaperinference/nexusai:latest</code></td><td align="left"><code>linux/amd64</code> àti <code>linux/arm64</code>. Àwọn àwòrán àtijọ́ àti ikanni <code>next</code> ṣì wà lórí <code>diegosouzapw/nexusai</code></td></tr>
+  <tr><td align="left" nowrap><b>Docker</b></td><td align="left"><code>docker run -d -p 20128:20128 -v nexusai-data:/app/data kumarsumit68439-code/nexusai:latest</code></td><td align="left"><code>linux/amd64</code> àti <code>linux/arm64</code>. Àwọn àwòrán àtijọ́ àti ikanni <code>next</code> ṣì wà lórí <code>kumarsumit68439-code/nexusai</code></td></tr>
   <tr><td align="left" nowrap><b>Podman</b></td><td align="left" nowrap><code>podman compose</code> tàbí Quadlet</td><td align="left">Àwọn ẹ̀ka tí a ti ṣètò sílẹ̀ wà nínú <a href="../../../contrib/podman/README.md"><code>contrib/podman</code></a></td></tr>
   <tr><td align="left" nowrap><b>Olùpèsè aláìní orí / VPS</b></td><td align="left" nowrap><code>nexusai serve --headless</code></td><td align="left">API nìkan, dashboard ti wa ni pípá. Àkójọpọ̀ Compose tí a ti mú lágbára wà nínú <a href="../../../contrib/vps/README.md"><code>contrib/vps</code></a></td></tr>
-  <tr><td align="left" nowrap><b>Ohun èlò kọ̀ǹpútà (Electron)</b></td><td align="left" nowrap><a href="https://github.com/cheaper-inference/NexusAI/releases/latest">Gbà á láti inú Àwọn ìtusílẹ̀</a></td><td align="left">Windows <code>.exe</code>, macOS <code>.dmg</code> (Intel àti Apple Silicon), Linux <code>.AppImage</code> àti <code>.deb</code> (x64 àti arm64)</td></tr>
+  <tr><td align="left" nowrap><b>Ohun èlò kọ̀ǹpútà (Electron)</b></td><td align="left" nowrap><a href="https://github.com/kumarsumit68439-code/nexus-ai/releases/latest">Gbà á láti inú Àwọn ìtusílẹ̀</a></td><td align="left">Windows <code>.exe</code>, macOS <code>.dmg</code> (Intel àti Apple Silicon), Linux <code>.AppImage</code> àti <code>.deb</code> (x64 àti arm64)</td></tr>
   <tr><td align="left" nowrap><b>Àgbègbè ìkéde ètò láti CLI</b></td><td align="left" nowrap><code>nexusai serve --tray</code></td><td align="left">macOS, Windows àti Linux tó ní àwòrán. Àkojọ́ àgbègbè ìkéde ṣí dashboard àti àwọn àkọsílẹ̀, yí ìbẹ̀rẹ̀ aládàáṣiṣẹ́ padà, ó sì dá olùpèsè dúró</td></tr>
   <tr><td align="left" nowrap><b>Ọ̀pá àkóónú macOS (NexusAITray)</b></td><td align="left" nowrap><code>brew install --cask zoispag/tap/nexusai-tray</code></td><td align="left">Ohun èlò àwùjọ. Ó ń bójú tó olùpèsè náà, ó sì ń ṣe ìmúdójúìwọ̀n aládàáṣiṣẹ́. Apple Silicon, macOS 13+. <a href="#nexusaitray">Àlàyé wà ní ìsàlẹ̀</a></td></tr>
   <tr><td align="left" nowrap><b>Atẹ́ Linux (nexusai-tray-linux)</b></td><td align="left" nowrap><a href="https://github.com/Susanthakuri92/nexusai-tray-linux">Fi sílẹ̀ láti ibi ìpamọ́ rẹ̀</a></td><td align="left">Ìṣàfilọ́lẹ̀ àwùjọ. Ẹ̀rọ àfikún KDE Plasma 6, pẹ̀lú atẹ́ Qt fún GNOME, XFCE àti àwọn alákóso fèrèsé tiling. Ó ń bójú tó server náà, ó sì ń ṣàfihàn quotas àti logs. Onkọ̀wé rẹ̀ ti dán an wò lórí KDE Plasma 6</td></tr>
@@ -866,14 +866,14 @@ A kó jọ ní 2026-12-23.
 | Ìwọn                                          |        Iye | Ààlà                                                                                                           |
 | --------------------------------------------- | ---------: | -------------------------------------------------------------------------------------------------------------- |
 | npm downloads, ọjọ́ 30 tó kọjá                 |   249,000+ | `nexusai`, ọjọ́ 30 ṣáájú ọjọ́ ìkójọpọ̀                                                                          |
-| Docker pulls, àwọn àwòrán méjèèjì             | 2,688,000+ | `diegosouzapw/nexusai` àti `cheaperinference/nexusai`, láti Fẹ́rùárì 2026                                   |
+| Docker pulls, àwọn àwòrán méjèèjì             | 2,688,000+ | `kumarsumit68439-code/nexusai` àti `kumarsumit68439-code/nexusai`, láti Fẹ́rùárì 2026                                   |
 | Gbogbo àwọn downloads ohun-ìní ìtúsílẹ̀ GitHub |   775,000+ | Àwọn olùfi sori ẹrọ pẹ̀lú àwọn manifest imudojuiwọn, àwọn àkójọpọ̀ orísun, SBOM àti àwọn pack àfikún             |
 | Àwọn ọmọ Discord                              |      2,578 | Àwọn ọmọ server Discord iṣẹ́ náà                                                                                |
 | Àwọn ọmọ Telegram                             |      2,414 | Àwọn ọmọ ẹgbẹ́ Telegram iṣẹ́ náà                                                                                 |
 | Àwọn olùtẹ̀lé WhatsApp                         |        379 | Àwọn olùtẹ̀lé channel WhatsApp iṣẹ́ náà                                                                          |
 | npm downloads láti ìtẹ̀jáde àkọ́kọ́              | 1,450,000+ | `nexusai`, 14 Fẹ́rùárì – 15 Nọ́vẹ́m̀bà 2026                                                                      |
-| Docker pulls, àwòrán ìtàn                     |  2,167,893 | `diegosouzapw/nexusai`, Fẹ́rùárì – 29 Nọ́vẹ́m̀bà 2026                                                            |
-| Docker pulls, àwòrán àjọ                      |      7,906 | `cheaperinference/nexusai`, àwòrán òṣìṣẹ́, 16 – 29 Nọ́vẹ́m̀bà 2026                                               |
+| Docker pulls, àwòrán ìtàn                     |  2,167,893 | `kumarsumit68439-code/nexusai`, Fẹ́rùárì – 29 Nọ́vẹ́m̀bà 2026                                                            |
+| Docker pulls, àwòrán àjọ                      |      7,906 | `kumarsumit68439-code/nexusai`, àwòrán òṣìṣẹ́, 16 – 29 Nọ́vẹ́m̀bà 2026                                               |
 | Downloads olùfi sori ẹrọ desktop              |   201,000+ | Àwọn ohun-ìní ìtúsílẹ̀ tó parí ní `.exe`, `.dmg`, `.AppImage` tàbí `.deb`, ìtúsílẹ̀ 283, gẹ́gẹ́ bí 16 Nọ́vẹ́m̀bà 2026 |
 | OmniCopilot, Ọjà VS Code                      |    54,400+ | Ìṣirò `install` ọjà, gẹ́gẹ́ bí 2 Dísẹ́ḿbà 2026                                                                    |
 | OmniCopilot, Open VSX                         |    23,800+ | `downloadCount` Open VSX, gẹ́gẹ́ bí 2 Dísẹ́ḿbà 2026                                                               |
@@ -897,8 +897,8 @@ Fi **OmniCopilot** sori ẹrọ, bẹ̀rẹ̀ server NexusAI rẹ (àfikún ná�
 
 <table>
   <tr><th align="left">Ilé ìtajà</th><th align="left">Fí sori ẹrọ</th><th align="left">Àwọn editor</th><th align="right">Àwòrán àkókò, 2 Dísẹ́ḿbà 2026</th></tr>
-  <tr><td align="left" nowrap><b>Ọjà VS Code</b></td><td align="left"><a href="https://marketplace.visualstudio.com/items?itemName=diegosouzapw.omnicopilot">diegosouzapw.omnicopilot</a></td><td align="left">VS Code stable àti Insiders</td><td align="right">54,400+ installs</td></tr>
-  <tr><td align="left" nowrap><b>Open VSX Registry</b></td><td align="left"><a href="https://open-vsx.org/extension/diegosouzapw/omnicopilot">diegosouzapw/omnicopilot</a></td><td align="left">Cursor, Windsurf, VSCodium, Theia, code-server, Gitpod, Antigravity, Kiro</td><td align="right">23,800+ downloads</td></tr>
+  <tr><td align="left" nowrap><b>Ọjà VS Code</b></td><td align="left"><a href="https://marketplace.visualstudio.com/items?itemName=kumarsumit68439-code.omnicopilot">kumarsumit68439-code.omnicopilot</a></td><td align="left">VS Code stable àti Insiders</td><td align="right">54,400+ installs</td></tr>
+  <tr><td align="left" nowrap><b>Open VSX Registry</b></td><td align="left"><a href="https://open-vsx.org/extension/kumarsumit68439-code/omnicopilot">kumarsumit68439-code/omnicopilot</a></td><td align="left">Cursor, Windsurf, VSCodium, Theia, code-server, Gitpod, Antigravity, Kiro</td><td align="right">23,800+ downloads</td></tr>
 </table>
 
 <sub>Ìtúsílẹ̀ tó wà lọ́wọ́lọ́wọ́ ní àwọn store méjèèjì: <b>1.5.5</b> (tí a tẹ̀jáde ní ọjọ́ 13 Oṣù Kejìlá 2026). Marketplace installs àti Open VSX downloads jẹ́ metrics ọ̀tọ̀ọ̀tọ̀, a kì í sì í kó wọn jọ. Fork kan gbọ́dọ̀ ṣe API chat-provider VS Code fún kí àwọn model lè farahàn.</sub>
@@ -1259,7 +1259,7 @@ Lo ìwọ̀nyí fún àwọn oníbàárà tí kò lè so `Authorization: Bearer 
 
 ```bash
 docker run -d --name nexusai --restart unless-stopped --stop-timeout 40 \
-  -p 127.0.0.1:20128:20128 -v nexusai-data:/app/data cheaperinference/nexusai:latest
+  -p 127.0.0.1:20128:20128 -v nexusai-data:/app/data kumarsumit68439-code/nexusai:latest
 ```
 
 `:latest` ń tẹ̀lé SemVer stable **tí a ti tẹ̀jáde** tó ga jù lọ. Kò tọpinpin git `main`. Lo `:X.Y.Z` gẹ́gẹ́ bí pin fún GitOps. Wo [Àwọn ikanni ìtusílẹ̀ Docker](docs/guides/DOCKER_GUIDE.md#release-channels). Àwòrán náà ń pin **`NEXUSAI_MEMORY_MB=1024`**. Ìyẹn tó fún dashboard àti ìfọ̀rọ̀wérọ̀ kékeré. **Àwọn aṣojú coding** (`POST /v1/responses` láti Claude Code, Codex, Grok, …) nílò V8 heap tó tóbi púpọ̀, bí bẹ́ẹ̀ kọ́ process náà máa ṣe `FATAL ERROR`s ní nǹkan bíi 12 GiB lábẹ́ àkókò méjì tó gùn tí wọ́n sì ń bára wọn rékọjá. Ṣètò container náà ju heap lọ (àwọn native buffers wà lóde V8):
@@ -1273,13 +1273,13 @@ docker run -d --name nexusai --restart unless-stopped --stop-timeout 40 \
 ```bash
 docker run -d --name nexusai --restart unless-stopped --stop-timeout 40 \
   -e NEXUSAI_MEMORY_MB=8192 --memory=10g \
-  -p 127.0.0.1:20128:20128 -v nexusai-data:/app/data cheaperinference/nexusai:latest
+  -p 127.0.0.1:20128:20128 -v nexusai-data:/app/data kumarsumit68439-code/nexusai:latest
 ```
 
 Tábìlì kíkún: [Ìtọ́sọ́nà Docker — RAM ìṣiṣẹ́](docs/guides/DOCKER_GUIDE.md#runtime-ram-for-coding-agents).
 
-> **Ikanni Docker ṣáájú ìtusílẹ̀:** `diegosouzapw/nexusai:next` àti
-> `diegosouzapw/nexusai:next-web` ń tẹ̀lé ẹ̀ka `release/v*`
+> **Ikanni Docker ṣáájú ìtusílẹ̀:** `kumarsumit68439-code/nexusai:next` àti
+> `kumarsumit68439-code/nexusai:next-web` ń tẹ̀lé ẹ̀ka `release/v*`
 > àìpẹ́ tí a yàn gẹ́gẹ́ bí àìpẹ́. Àwọn tag tó lè yí padà wọ̀nyí wà fún
 > dídán àwọn àtúnṣe tí a kò tíì tú sílẹ̀ nìkan, wọ́n sì **kò ní àtìlẹ́yìn fún ìṣejádù**. Wo
 > [Àwọn ikanni ìtusílẹ̀ Docker](docs/guides/DOCKER_GUIDE.md#release-channels).
@@ -1437,7 +1437,7 @@ lórí port kan, nítorí náà kò sí package CLI-nìkan lọ́tọ̀ lónìí
 
 ### Tí o bá ṣe fídíò kan
 
-**Ṣé o ṣe fídíò kan nípa NexusAI?** Ṣí [ìṣòro kan](https://github.com/cheaper-inference/NexusAI/issues/new) tàbí [ìjíròrò kan](https://github.com/cheaper-inference/NexusAI/discussions) pẹ̀lú ìjápọ̀ náà, a ó sì fi í kún un níbí.
+**Ṣé o ṣe fídíò kan nípa NexusAI?** Ṣí [ìṣòro kan](https://github.com/kumarsumit68439-code/nexus-ai/issues/new) tàbí [ìjíròrò kan](https://github.com/kumarsumit68439-code/nexus-ai/discussions) pẹ̀lú ìjápọ̀ náà, a ó sì fi í kún un níbí.
 
 <br/>
 
@@ -1453,18 +1453,18 @@ lórí port kan, nítorí náà kò sí package CLI-nìkan lọ́tọ̀ lónìí
 
 | Channel                                          | Níbo / báwo                                                                                                        |
 | ------------------------------------------------ | ------------------------------------------------------------------------------------------------------------------ |
-| 💼 **LinkedIn** — tẹ̀lé olùtọ́jú náà               | [linkedin.com/in/diegosouzapw](https://www.linkedin.com/in/diegosouzapw/)                                          |
-| 🐙 **GitHub** — tẹ̀lé fún àwọn ìtújáde àti ìmọ̀ràn | [@diegosouzapw](https://github.com/diegosouzapw)                                                                   |
+| 💼 **LinkedIn** — tẹ̀lé olùtọ́jú náà               | [linkedin.com/in/kumarsumit68439-code](https://www.linkedin.com/in/kumarsumit68439-code/)                                          |
+| 🐙 **GitHub** — tẹ̀lé fún àwọn ìtújáde àti ìmọ̀ràn | [@kumarsumit68439-code](https://github.com/kumarsumit68439-code)                                                                   |
 | 💬 **Discord**                                   | [discord.gg/U47eFqAXCn](https://discord.gg/U47eFqAXCn)                                                             |
 | ✈️ **Telegram**                                  | [t.me/nexusaiOficial](https://t.me/nexusaiOficial)                                                             |
 | 🟢 **WhatsApp — 🌍 Àgbáyé**                      | [darapọ̀ mọ́ ẹgbẹ́ náà](https://chat.whatsapp.com/FvuCbrpZmQ6I85n2vW5QIC?s=cl&p=a&mlu=4)                              |
 | 🟢 **WhatsApp — 🇧🇷 Brasil**                      | [darapọ̀ mọ́ ẹgbẹ́ náà](https://chat.whatsapp.com/KWgatljAjmbELQory59Oti?s=cl&p=a&mlu=4)                              |
 | 🌍 **Ojúlé wẹ́ẹ̀bù**                               | [nexusai.online](https://nexusai.online)                                                                       |
 | 🌍 **🌍StHub NexusAI Community (ọ̀fẹ́)**         | [portal sthub](https://portal.sthub.com.br/communities/groups/st-hub/channels/Nexusai-World-8kRjmK)              |
-| 📦 **Kóòdù orísun**                              | [github.com/cheaper-inference/NexusAI](https://github.com/cheaper-inference/NexusAI)                           |
-| 🐛 **Jábọ̀ ìṣòro kan**                            | [ṣí ìṣòro kan](https://github.com/cheaper-inference/NexusAI/issues) — so àbájáde `npm run system-info` mọ́        |
+| 📦 **Kóòdù orísun**                              | [github.com/kumarsumit68439-code/nexus-ai](https://github.com/kumarsumit68439-code/nexus-ai)                           |
+| 🐛 **Jábọ̀ ìṣòro kan**                            | [ṣí ìṣòro kan](https://github.com/kumarsumit68439-code/nexus-ai/issues) — so àbájáde `npm run system-info` mọ́        |
 | 🤝 **Kópa**                                      | [CONTRIBUTING.md](CONTRIBUTING.md) · [Àwòṣe Ẹ̀ka àti Ìtújáde](docs/ops/BRANCHING_MODEL.md) · yan `good first issue` |
-| 💚 **Ṣètìlẹ́yìn fún iṣẹ́ náà**                     | [Àwọn ọ̀nà láti ṣètìlẹ́yìn ↑](#-support-nexusai) · [GitHub Sponsors](https://github.com/sponsors/diegosouzapw)     |
+| 💚 **Ṣètìlẹ́yìn fún iṣẹ́ náà**                     | [Àwọn ọ̀nà láti ṣètìlẹ́yìn ↑](#-support-nexusai) · [GitHub Sponsors](https://github.com/sponsors/kumarsumit68439-code)     |
 
 </div>
 
@@ -1477,7 +1477,7 @@ lórí port kan, nítorí náà kò sí package CLI-nìkan lọ́tọ̀ lónìí
 
 ## Akopọ Imọ-ẹrọ
 
-Ohun tí a fi kọ NexusAI, gẹ́gẹ́ bí a ti ṣàlàyé nínú [`package.json`](../../../package.json) lórí `release/v3.8.56`.
+Ohun tí a fi kọ NexusAI, gẹ́gẹ́ bí a ti ṣàlàyé nínú [`package.json`](../../../package.json) lórí `release/v1.0.0`.
 
 <table>
   <tr><th align="left">Àpapọ̀</th><th align="left">Ìmọ̀-ẹ̀rọ</th></tr>
@@ -1497,7 +1497,7 @@ Ohun tí a fi kọ NexusAI, gẹ́gẹ́ bí a ti ṣàlàyé nínú [`package.j
   <tr><td nowrap><b>Ìdánwò</b></td><td>Olùṣeré ìdánwò Node.js + Vitest + Playwright — àwọn fáìlì ìdánwò tó ju 9,500 lọ lábẹ́ <code>tests/</code> (unit, integration, E2E, security, ecosystem)</td></tr>
   <tr><td nowrap><b>Àwọn pẹpẹ̀</b></td><td>npm (Windows / macOS / Linux) · Docker (linux/amd64, linux/arm64) · Kubernetes (Kustomize + Helm) · Desktop (Electron) · Android (Termux) · PWA</td></tr>
   <tr><td nowrap><b>CI/CD</b></td><td>GitHub Actions — títẹ̀jáde npm nípasẹ̀ Trusted Publishing (OIDC) àti àwọn àwòrán Docker Hub nígbà ìtusílẹ̀</td></tr>
-  <tr><td nowrap><b>Àwọn ìjápọ̀</b></td><td><a href="https://nexusai.online">Ojúlé wẹẹbu</a> · <a href="https://www.npmjs.com/package/nexusai">npm</a> · <a href="https://hub.docker.com/r/cheaperinference/nexusai">Docker Hub</a></td></tr>
+  <tr><td nowrap><b>Àwọn ìjápọ̀</b></td><td><a href="https://nexusai.online">Ojúlé wẹẹbu</a> · <a href="https://www.npmjs.com/package/nexusai">npm</a> · <a href="https://hub.docker.com/r/kumarsumit68439-code/nexusai">Docker Hub</a></td></tr>
 </table>
 
 <br/>
@@ -2205,7 +2205,7 @@ Bí iṣẹ́ ṣe ń wọ́lé sínú iṣẹ́ náà àti bí a ṣe ń pín �
 
 <sub>Àwọn àtìlẹ́yìn GitHub Sponsors tí gbogbo ènìyàn lè rí ni a tún fìdí múlẹ̀ ní 2026-11-17 nípasẹ̀ GitHub Sponsors GraphQL API: àwọn àtìlẹ́yìn 13 tí gbogbo ènìyàn lè rí (4 tí ń ṣiṣẹ́, 9 ti kọjá) nínú 17 lápapọ̀. Ìpò <code>isActive</code> ti GitHub ló ń pinnu àwọn àmì ìṣàpẹẹrẹ tí ń ṣiṣẹ́ lókè; a ṣì ń dúpẹ́ lọ́wọ́ àwọn olùrànlọ́wọ́ ẹ̀ẹ̀kan ti gbogbo ènìyàn lè rí tí àkókò wọn ti kọjá, àwọn olùgbọ́wọ́ aláṣírí sì wà láìdánimọ̀. A kò ṣe àkọsílẹ̀ àwọn ẹ̀bùn Ko-fi, Buy Me a Coffee, Liberapay, PIX àti crypto nítorí pé wọn kò ní àkọsílẹ̀ olùgbọ́wọ́ tí gbogbo ènìyàn lè rí.</sub>
 
-<b><a href="https://github.com/sponsors/diegosouzapw">💖 Di olùgbọ́wọ́ →</a></b> — gbogbo dọ́là ń jẹ́ kí NexusAI wà ní ọ̀fẹ́ àti ní òmìnira.
+<b><a href="https://github.com/sponsors/kumarsumit68439-code">💖 Di olùgbọ́wọ́ →</a></b> — gbogbo dọ́là ń jẹ́ kí NexusAI wà ní ọ̀fẹ́ àti ní òmìnira.
 
 </div>
 
@@ -2219,7 +2219,7 @@ Bí iṣẹ́ ṣe ń wọ́lé sínú iṣẹ́ náà àti bí a ṣe ń pín �
 
 </div>
 
-[![Contributors](https://contrib.rocks/image?repo=cheaper-inference/NexusAI&max=1317&columns=20&anon=1)](https://github.com/cheaper-inference/NexusAI/graphs/contributors)
+[![Contributors](https://contrib.rocks/image?repo=kumarsumit68439-code/nexus-ai&max=1317&columns=20&anon=1)](https://github.com/kumarsumit68439-code/nexus-ai/graphs/contributors)
 
 <sub>A ṣe àyẹ̀wò rẹ̀ ní 2026-11-17 ní <code>release/v3.8.54</code> commit <code>a9539085bd</code> (àwọn commit 13,520, ìtàn kíkún): <b>àwọn ìdánimọ̀ Git ènìyàn 1,317 tí a ṣe ìṣọ̀kan</b> — 943 hàn gẹ́gẹ́ bí àwọn òǹkọ̀wé commit (pẹ̀lú olùtọ́jú) àti 374 hàn nìkan nínú àwọn trailer <code>Co-authored-by</code> pàtó. Ìkà yìí máa ń lo <code>.mailmap</code>, ó máa ń fi àwọn àdírẹ́sì e-mail wé ara wọn láìka ọ̀rọ̀ ńlá àti kékeré sí, ó sì máa ń so àwọn àdírẹ́sì GitHub noreply oní nọ́mbà àti aláìní nọ́mbà pọ̀ nìkan nígbà tí wọ́n bá ń ṣàpèjúwe handle kan náà; ó yọ àwọn ìdánimọ̀ bot/agent/service/placeholder 138 àti àwọn iye trailer tí kì í ṣe àdírẹ́sì e-mail kúrò, kò sì máa ń so àwọn àdírẹ́sì e-mail àràádọ́ta pọ̀ nìkan nítorí pé àwọn orúkọ tí wọ́n fi hàn jọra. Nọ́mbà ìṣáájú (1,074 ní <code>1c7135e0fb</code>) ni a díwọ̀n lórí ìtàn kan tí ó ní àwọn commit 7,972 nínú 12,041 commit ti commit yẹn nìkan; fífi ọ̀nà yìí tún ṣiṣẹ́ lórí ìtàn kíkún ti <code>1c7135e0fb</code> fún wa ní 1,235, nítorí náà ìbísí náà láti ìgbà yẹn wá láti ọ̀dọ̀ àwọn olùkópa tuntun, kì í ṣe láti ọ̀dọ̀ ọ̀nà tí ó túbọ̀ rọrùn. Àwòrán tó wà lókè yìí jẹ́ àbájáde GitHub Contributors API (àwọn ìdánimọ̀ 944), ó sì fi ojú díẹ̀ hàn ju ìkànìyàn Git lọ.</sub>
 
@@ -2256,9 +2256,9 @@ gh release create "v${VERSION}" --title "v${VERSION}" --generate-notes
 
 <a href="https://www.star-history.com/?repos=cheaper-inference%2FNexusAI&type=date&legend=top-left">
  <picture>
-   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=cheaper-inference/NexusAI&type=date&theme=dark&legend=top-left" />
-   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=cheaper-inference/NexusAI&type=date&legend=top-left" />
-   <img alt="Àwòrán Ìtàn Ìràwọ̀" src="https://api.star-history.com/chart?repos=cheaper-inference/NexusAI&type=date&legend=top-left" />
+   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=kumarsumit68439-code/nexus-ai&type=date&theme=dark&legend=top-left" />
+   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=kumarsumit68439-code/nexus-ai&type=date&legend=top-left" />
+   <img alt="Àwòrán Ìtàn Ìràwọ̀" src="https://api.star-history.com/chart?repos=kumarsumit68439-code/nexus-ai&type=date&legend=top-left" />
  </picture>
 </a>
 
@@ -2270,11 +2270,11 @@ gh release create "v${VERSION}" --title "v${VERSION}" --generate-notes
 
 ## StarMapper
 
-<a href="https://starmapper.bruniaux.com/diegosouzapw/nexusai">
+<a href="https://starmapper.bruniaux.com/kumarsumit68439-code/nexusai">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://starmapper.bruniaux.com/api/map-image/diegosouzapw/nexusai?theme=dark" />
-    <source media="(prefers-color-scheme: light)" srcset="https://starmapper.bruniaux.com/api/map-image/diegosouzapw/nexusai?theme=light" />
-    <img alt="StarMapper" src="https://starmapper.bruniaux.com/api/map-image/diegosouzapw/nexusai" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://starmapper.bruniaux.com/api/map-image/kumarsumit68439-code/nexusai?theme=dark" />
+    <source media="(prefers-color-scheme: light)" srcset="https://starmapper.bruniaux.com/api/map-image/kumarsumit68439-code/nexusai?theme=light" />
+    <img alt="StarMapper" src="https://starmapper.bruniaux.com/api/map-image/kumarsumit68439-code/nexusai" />
   </picture>
 </a>
 </div>
@@ -2418,7 +2418,7 @@ MIT License - wo [LICENSE](../../../LICENSE) fún àwọn àlàyé.
 
 **[⬆ Padà sí òkè](#nexusai--the-free-ai-gateway)** · A fi ❤️ ṣe é fún àwùjọ AI orísun-ìmọ̀.
 
-<sub>Diego Souza ló dá a sílẹ̀ pẹ̀lú <a href="https://github.com/diegosouzapw">Diego Souza</a> · NexusAI v3.8.57 · Node ≥22.22.2 · Ìwé-aṣẹ MIT · <a href="https://nexusai.online">nexusai.online</a></sub>
+<sub>Sumit Jilowa ló dá a sílẹ̀ pẹ̀lú <a href="https://github.com/kumarsumit68439-code">Sumit Jilowa</a> · NexusAI v1.0.0 · Node ≥22.22.2 · Ìwé-aṣẹ MIT · <a href="https://nexusai.online">nexusai.online</a></sub>
 
 </div>
 <!-- GitHub Discussions ti ṣiṣẹ́ fún Ìbéèrè àti Ìdáhùn àwùjọ -->

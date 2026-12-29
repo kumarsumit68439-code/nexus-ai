@@ -27,7 +27,7 @@ UI/UX、i18n、CLI、数据库和构建/部署更改到其合同、重点测试�
 ### 克隆并安装
 
 ```bash
-git clone https://github.com/cheaper-inference/NexusAI.git
+git clone https://github.com/kumarsumit68439-code/nexus-ai.git
 cd NexusAI
 npm ci --ignore-scripts
 npm run setup:dev
@@ -413,7 +413,7 @@ docs/
 
 6. 打开PR并将`Closes #<issue>`添加到其描述中。
 
-[报告免费计划的变更](https://github.com/cheaper-inference/NexusAI/issues/new?template=free_tier_change.yml)。启用问题写入后，每日检测器会打开任何人都可以拾取的`catalog-drift`问题。
+[报告免费计划的变更](https://github.com/kumarsumit68439-code/nexus-ai/issues/new?template=free_tier_change.yml)。启用问题写入后，每日检测器会打开任何人都可以拾取的`catalog-drift`问题。
 
 ---
 
@@ -451,4 +451,4 @@ docs/
 - **API参考**：参见[`docs/reference/API_REFERENCE.md`](docs/reference/API_REFERENCE.md)
 - **安全文档**: [`docs/security/CLI_TOKEN.md`](docs/security/CLI_TOKEN.md), [`docs/security/ROUTE_GUARD_TIERS.md`](docs/security/ROUTE_GUARD_TIERS.md), [`docs/security/ERROR_SANITIZATION.md`](docs/security/ERROR_SANITIZATION.md), [`docs/security/PUBLIC_CREDS.md`](docs/security/PUBLIC_CREDS.md)
 - **运营文档**： [`docs/ops/SQLITE_RUNTIME.md`](docs/ops/SQLITE_RUNTIME.md)
-- **问题**： [github.com/cheaper-inference/NexusAI/issues](https://github.com/cheaper-inference/NexusAI/issues)
+- **问题**： [github.com/kumarsumit68439-code/nexus-ai/issues](https://github.com/kumarsumit68439-code/nexus-ai/issues)

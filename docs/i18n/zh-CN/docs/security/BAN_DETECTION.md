@@ -36,7 +36,7 @@ this service has been disabled in this account                  (Antigravity)
 
 Google Cloud Code / Antigravity return it as `403 VALIDATION_REQUIRED`.这是**健康、完全配额的帐户上的短暂和火灾**—在实时部署（2026-09-25， `proxy_logs`）上进行了测量：一个Antigravity连接在 10 分钟内返回了 33 个 403 并保持`active`，而在所有 17 个窗口上持有 100% 配额的同级连接被永久禁止**单身的**一。唯一的区别是哪个尝试碰巧得到了满足。
 
-这种区别很重要，因为终端匹配是`permanent: true` （1 年冷却时间，永不自动恢复），而操作员会在浏览器中清除验证提示。将短语保留在禁止列表中还使得`classifyProviderError`中的可恢复云代码 403 分支对于此措辞无法访问，因为`accountDeactivated`首先评估—因此为[#868](https://github.com/cheaper-inference/NexusAI/pull/868)和[#6452](https://github.com/cheaper-inference/NexusAI/pull/6452)中的Gemini Code Assist 添加的项目路由恢复永远无法运行。
+这种区别很重要，因为终端匹配是`permanent: true` （1 年冷却时间，永不自动恢复），而操作员会在浏览器中清除验证提示。将短语保留在禁止列表中还使得`classifyProviderError`中的可恢复云代码 403 分支对于此措辞无法访问，因为`accountDeactivated`首先评估—因此为[#868](https://github.com/kumarsumit68439-code/nexus-ai/pull/868)和[#6452](https://github.com/kumarsumit68439-code/nexus-ai/pull/6452)中的Gemini Code Assist 添加的项目路由恢复永远无法运行。
 
 三个相邻，**分离**信号表不是禁止关键字检测的一部分：
 

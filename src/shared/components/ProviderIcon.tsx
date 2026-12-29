@@ -248,7 +248,7 @@ const GENERIC_PROVIDER_IDS = new Set([
   "brave",
   "byteplus",
   "cartesia",
-  "cheaperinference",
+  "kumarsumit68439-code",
   "clarifai",
   "command-code",
   "digitalocean",

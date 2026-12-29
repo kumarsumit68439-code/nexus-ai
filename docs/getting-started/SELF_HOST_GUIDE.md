@@ -20,7 +20,7 @@ lastUpdated: 2026-11-24
 
 ```bash
 mkdir nexusai && cd nexusai
-BASE=https://raw.githubusercontent.com/cheaper-inference/NexusAI/main
+BASE=https://raw.githubusercontent.com/kumarsumit68439-code/nexus-ai/main
 curl -fsSLO "$BASE/docker-compose.selfhost.yml"
 curl -fsSLO "$BASE/.env.selfhost.example"
 cp .env.selfhost.example .env      # then edit the 2 lines marked "EDIT ME"
@@ -72,7 +72,7 @@ Download the two self-host files into an empty directory and create your
 
 ```bash
 mkdir nexusai && cd nexusai
-BASE=https://raw.githubusercontent.com/cheaper-inference/NexusAI/main
+BASE=https://raw.githubusercontent.com/kumarsumit68439-code/nexus-ai/main
 curl -fsSLO "$BASE/docker-compose.selfhost.yml"
 curl -fsSLO "$BASE/.env.selfhost.example"
 cp .env.selfhost.example .env
@@ -119,7 +119,7 @@ you need to change them.
 docker compose -f docker-compose.selfhost.yml up -d
 ```
 
-Pulls `cheaperinference/nexusai:latest` (multi-arch AMD64 + ARM64, ~530 MB compressed) and
+Pulls `kumarsumit68439-code/nexusai:latest` (multi-arch AMD64 + ARM64, ~530 MB compressed) and
 `redis:8.8.6-alpine`, starts both, and waits for Redis to be healthy before
 the app boots.
 
@@ -182,7 +182,7 @@ The image pins `NEXUSAI_MEMORY_MB=1024`. That is enough for the dashboard
 and light chat. **Coding agents** (`POST /v1/responses` from Claude Code,
 Codex, Grok, …) retain multiple large context graphs during compression and
 can abort V8 at ~12 GiB old-space under two overlapping long contexts
-([#7849](https://github.com/cheaper-inference/NexusAI/issues/7849)).
+([#7849](https://github.com/kumarsumit68439-code/nexus-ai/issues/7849)).
 
 `.env.selfhost.example` defaults to `NEXUSAI_MEMORY_MB=2048` — a safe floor
 for a single user running coding agents. Raise it if you fan out many models
@@ -218,7 +218,7 @@ because it bundles the exact runtime the image was tested with.
 From source (development only — not a deploy path):
 
 ```bash
-git clone https://github.com/cheaper-inference/NexusAI.git
+git clone https://github.com/kumarsumit68439-code/nexus-ai.git
 cd NexusAI
 npm install
 npm run build && npm start

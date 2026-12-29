@@ -10,7 +10,7 @@
 
 # NexusAI — bezmaksas AI vārteja
 
-**Izveidoja [Diego Souza](https://github.com/diegosouzapw)**
+**Izveidoja [Sumit Jilowa](https://github.com/kumarsumit68439-code)**
 
 <img src="../../diagrams/readme-hero.svg" width="100%" alt="NexusAI — Nekad nepārtrauciet programmēšanu. Katrs MI rīks → 541 nodrošinātāji — 140+ ar bezmaksas piedāvājumu — caur vienu galapunktu. Claude Code, Codex, Cursor, Cline, Copilot un Antigravity pārvēršas par BEZMAKSAS Claude / GPT / Gemini ar automātisku atkāpšanos. RTK + Caveman daudzslāņu saspiešana ietaupa 15–95% marķieru (~89% vidēji) — limiti nekad netiek sasniegti. 541 MI nodrošinātājs · 140+ ar bezmaksas piedāvājumu · 22 maršrutēšanas stratēģijas · $0, lai sāktu. ~11,8B bezmaksas marķieru mēnesī, saskaitot katru kataloga rindu, tostarp beigušos piedāvājumus"/>
 
@@ -31,19 +31,19 @@ NexusAI nodrošina desmitiem MI nodrošinātāju bezmaksas līmeņus, izmantojot
 
 [![npm versija](https://img.shields.io/npm/v/nexusai?logo=npm&color=e5ac82&labelColor=20211c)](https://www.npmjs.com/package/nexusai)
 [![npm lejupielādes mēnesī](https://img.shields.io/npm/dm/nexusai?label=npm%2Fmonth&logo=npm&color=e5ac82&labelColor=20211c)](https://www.npmjs.com/package/nexusai)
-[![Docker Hub](https://img.shields.io/docker/v/cheaperinference/nexusai?label=Docker%20Hub&logo=docker&color=e5ac82&labelColor=20211c)](https://hub.docker.com/r/cheaperinference/nexusai)
-[![Docker lejupielādes](https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2Fcheaper-inference%2FNexusAI%2FHEAD%2Fdocs%2Fbadges%2Fdocker-pulls.json&color=e5ac82&labelColor=20211c)](https://hub.docker.com/r/cheaperinference/nexusai)
-[![Jaunākais laidiens](https://img.shields.io/github/v/release/cheaper-inference/NexusAI?label=latest%20release&logo=github&color=e5ac82&labelColor=20211c)](https://github.com/cheaper-inference/NexusAI/releases/latest)
-[![Laidiena resursu lejupielādes](https://img.shields.io/github/downloads/cheaper-inference/NexusAI/total?style=flat&label=release%20asset%20downloads&logo=github&color=e5ac82&labelColor=20211c)](https://github.com/cheaper-inference/NexusAI/releases)
-[![Zvaigznes](https://img.shields.io/github/stars/cheaper-inference/NexusAI?style=flat&logo=github&logoColor=white&label=Stars&color=e5ac82&labelColor=20211c)](https://github.com/cheaper-inference/NexusAI)
+[![Docker Hub](https://img.shields.io/docker/v/kumarsumit68439-code/nexusai?label=Docker%20Hub&logo=docker&color=e5ac82&labelColor=20211c)](https://hub.docker.com/r/kumarsumit68439-code/nexusai)
+[![Docker lejupielādes](https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2Fcheaper-inference%2FNexusAI%2FHEAD%2Fdocs%2Fbadges%2Fdocker-pulls.json&color=e5ac82&labelColor=20211c)](https://hub.docker.com/r/kumarsumit68439-code/nexusai)
+[![Jaunākais laidiens](https://img.shields.io/github/v/release/kumarsumit68439-code/nexus-ai?label=latest%20release&logo=github&color=e5ac82&labelColor=20211c)](https://github.com/kumarsumit68439-code/nexus-ai/releases/latest)
+[![Laidiena resursu lejupielādes](https://img.shields.io/github/downloads/kumarsumit68439-code/nexus-ai/total?style=flat&label=release%20asset%20downloads&logo=github&color=e5ac82&labelColor=20211c)](https://github.com/kumarsumit68439-code/nexus-ai/releases)
+[![Zvaigznes](https://img.shields.io/github/stars/kumarsumit68439-code/nexus-ai?style=flat&logo=github&logoColor=white&label=Stars&color=e5ac82&labelColor=20211c)](https://github.com/kumarsumit68439-code/nexus-ai)
 [![Licence: MIT](https://img.shields.io/badge/License-MIT-yellow.svg?style=flat-square&color=e5ac82&labelColor=20211c)](../../../LICENSE)
 
 <p align="center">
   <a href="https://www.npmjs.com/package/nexusai"><img src="../../assets/badges/npm.svg" height="48" alt="Instalēt NexusAI ar npm"/></a>
-  <a href="https://hub.docker.com/r/cheaperinference/nexusai"><img src="../../assets/badges/docker.svg" height="48" alt="Palaist NexusAI ar Docker"/></a>
-  <a href="https://github.com/cheaper-inference/NexusAI/releases/latest"><img src="../../assets/badges/macos.svg" height="48" alt="Lejupielādēt NexusAI operētājsistēmai macOS"/></a>
-  <a href="https://github.com/cheaper-inference/NexusAI/releases/latest"><img src="../../assets/badges/windows.svg" height="48" alt="Lejupielādēt NexusAI operētājsistēmai Windows"/></a>
-  <a href="https://github.com/cheaper-inference/NexusAI/releases/latest"><img src="../../assets/badges/linux.svg" height="48" alt="Lejupielādēt NexusAI operētājsistēmai Linux"/></a>
+  <a href="https://hub.docker.com/r/kumarsumit68439-code/nexusai"><img src="../../assets/badges/docker.svg" height="48" alt="Palaist NexusAI ar Docker"/></a>
+  <a href="https://github.com/kumarsumit68439-code/nexus-ai/releases/latest"><img src="../../assets/badges/macos.svg" height="48" alt="Lejupielādēt NexusAI operētājsistēmai macOS"/></a>
+  <a href="https://github.com/kumarsumit68439-code/nexus-ai/releases/latest"><img src="../../assets/badges/windows.svg" height="48" alt="Lejupielādēt NexusAI operētājsistēmai Windows"/></a>
+  <a href="https://github.com/kumarsumit68439-code/nexus-ai/releases/latest"><img src="../../assets/badges/linux.svg" height="48" alt="Lejupielādēt NexusAI operētājsistēmai Linux"/></a>
 </p>
 
 <br/>
@@ -151,8 +151,8 @@ NexusAI nodrošina desmitiem MI nodrošinātāju bezmaksas līmeņus, izmantojot
 
 **👋 Sekojiet uzturētājam — pirmie uzziniet par jauniem nodrošinātājiem, laidieniem un padomiem:**
 
-[![Sekot Diego vietnē LinkedIn](https://img.shields.io/badge/Follow_Diego_on-LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white&color=e5ac82&labelColor=20211c)](https://www.linkedin.com/in/diegosouzapw/)
-[![Sekot @diegosouzapw vietnē GitHub](https://img.shields.io/github/followers/diegosouzapw?style=for-the-badge&logo=github&logoColor=white&label=Follow%20on%20GitHub&color=e5ac82&labelColor=20211c)](https://github.com/diegosouzapw)
+[![Sekot Diego vietnē LinkedIn](https://img.shields.io/badge/Follow_Diego_on-LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white&color=e5ac82&labelColor=20211c)](https://www.linkedin.com/in/kumarsumit68439-code/)
+[![Sekot @kumarsumit68439-code vietnē GitHub](https://img.shields.io/github/followers/kumarsumit68439-code?style=for-the-badge&logo=github&logoColor=white&label=Follow%20on%20GitHub&color=e5ac82&labelColor=20211c)](https://github.com/kumarsumit68439-code)
 
 [![Discord](https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white&color=e5ac82&labelColor=20211c)](https://discord.gg/U47eFqAXCn)
 [![Telegram](https://img.shields.io/badge/Telegram-26A5E4?style=for-the-badge&logo=telegram&logoColor=white&color=e5ac82&labelColor=20211c)](https://t.me/nexusaiOficial)
@@ -162,10 +162,10 @@ NexusAI nodrošina desmitiem MI nodrošinātāju bezmaksas līmeņus, izmantojot
 
 **Jautājumi, padomi par nodrošinātājiem, ceļvedis un atbalsts → [Discord](https://discord.gg/U47eFqAXCn) · [Telegram](https://t.me/nexusaiOficial) · WhatsApp [🌍 Global](https://chat.whatsapp.com/FvuCbrpZmQ6I85n2vW5QIC?s=cl&p=a&mlu=4) / [🇧🇷 Brasil](https://chat.whatsapp.com/KWgatljAjmbELQory59Oti?s=cl&p=a&mlu=4) / [📢 Official Channel](https://whatsapp.com/channel/0029VbDwC7A3wtb5PN6a5t2R) / [Portāls](https://portal.sthub.com.br/communities/groups/st-hub/channels/Nexusai-World-8kRjmK)**
 
-[![Zvaigznes](https://img.shields.io/github/stars/cheaper-inference/NexusAI?style=flat&logo=github&logoColor=white&label=Stars&color=e5ac82&labelColor=20211c)](https://github.com/cheaper-inference/NexusAI)
+[![Zvaigznes](https://img.shields.io/github/stars/kumarsumit68439-code/nexus-ai?style=flat&logo=github&logoColor=white&label=Stars&color=e5ac82&labelColor=20211c)](https://github.com/kumarsumit68439-code/nexus-ai)
 <a href="https://trendshift.io/repositories/23589" target="_blank"><img src="https://trendshift.io/api/badge/repositories/23589" alt="cheaper-inference%2FNexusAI | Trendshift" style="width: 250px; height: 55px;" width="250" height="55"/></a>
-[![Zvaigžņu vēstures rangs](https://api.star-history.com/badge?repo=cheaper-inference/NexusAI&theme=dark)](https://www.star-history.com/cheaper-inference/nexusai)
-[![olud.ai](https://olud.ai/badge.php?tool=diegosouzapw-nexusai)](https://olud.ai/project/diegosouzapw-nexusai.html)
+[![Zvaigžņu vēstures rangs](https://api.star-history.com/badge?repo=kumarsumit68439-code/nexus-ai&theme=dark)](https://www.star-history.com/cheaper-inference/nexusai)
+[![olud.ai](https://olud.ai/badge.php?tool=kumarsumit68439-code-nexusai)](https://olud.ai/project/kumarsumit68439-code-nexusai.html)
 [![GitHub rangs](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fwww.nexusai.online%2Fdata%2Franking-badges.json&query=%24.values.globalRank&label=GitHub%20rank&logo=github&logoColor=white&color=e5ac82&labelColor=20211c)](https://www.nexusai.online/community/#ranking)
 [![Atvērtā pirmkoda LLM vārtejas](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fwww.nexusai.online%2Fdata%2Franking-badges.json&query=%24.values.nichePosition&label=Open-source%20LLM%20gateways&color=e5ac82&labelColor=20211c)](https://www.nexusai.online/community/#ranking)
 
@@ -179,7 +179,7 @@ NexusAI nodrošina desmitiem MI nodrošinātāju bezmaksas līmeņus, izmantojot
 
 ## Vārteja turpina augt
 
-<img src="../../diagrams/readme-lts-rail.svg" width="100%" alt="NexusAI laidienu ceļš. Sagatavošanas logs: v3.8.50 līdz v3.8.53 (reģistrs, dekompozīcija, bezgalvas režīms) un v3.8.54 (laidienu infrastruktūra, pēdējais sagatavošanas laidiens). Validācijas logs, vispirms labojumi, bet uzlabojumi joprojām tiek ieviesti: v3.8.55 raksturojošie testi un robežgadījumi, v3.8.56 kanārija un veiktspējas bāzlīnija, v3.8.57 drošības un atbilstības pārbaude, v3.8.58 3.9.0 laidiena izmēģinājums, v3.8.59 galīgā iesaldēšana un GO/NO-GO. Pēc tam v3.9.0 LTS: stable/v3 līnija, bet v4 tiek atvērta develop. v3.8.60 nav."/>
+<img src="../../diagrams/readme-lts-rail.svg" width="100%" alt="NexusAI laidienu ceļš. Sagatavošanas logs: v3.8.50 līdz v3.8.53 (reģistrs, dekompozīcija, bezgalvas režīms) un v3.8.54 (laidienu infrastruktūra, pēdējais sagatavošanas laidiens). Validācijas logs, vispirms labojumi, bet uzlabojumi joprojām tiek ieviesti: v1.0.0 raksturojošie testi un robežgadījumi, v1.0.0 kanārija un veiktspējas bāzlīnija, v1.0.0 drošības un atbilstības pārbaude, v3.8.58 3.9.0 laidiena izmēģinājums, v3.8.59 galīgā iesaldēšana un GO/NO-GO. Pēc tam v3.9.0 LTS: stable/v3 līnija, bet v4 tiek atvērta develop. v3.8.60 nav."/>
 
 <p align="center"><b><a href="../../../ROADMAP.md">Ceļvedis</a></b> · <a href="../../ops/RELEASE_STRATEGY.md">Laidienu stratēģija</a> · <a href="../../ops/LTS_GO_NO_GO.md">LTS GO/NO-GO kontrolsaraksts</a> · <a href="SECURITY.md#lts-support-window-v39x">LTS atbalsta periods</a></p>
 
@@ -386,7 +386,7 @@ Aizliegti, beigušies un kredītus izsmēluši savienojumi ir termināli stāvok
   </a>
 </p>
 
-> **Vēlaties pievienoties kā atvērtā pirmkoda draugs?** Tie ir uzņēmumi, kas atbalsta atvērto pirmkodu un palīdz uzturēt NexusAI darbībā — un mēs publiski norādām, kam tiek izmantots katrs viņu piešķirtais marķieris. Sazinieties ar mums: [diegosouza.pw@outlook.com](mailto:diegosouza.pw@outlook.com)
+> **Vēlaties pievienoties kā atvērtā pirmkoda draugs?** Tie ir uzņēmumi, kas atbalsta atvērto pirmkodu un palīdz uzturēt NexusAI darbībā — un mēs publiski norādām, kam tiek izmantots katrs viņu piešķirtais marķieris. Sazinieties ar mums: [sumitjilowa34@gmail.com](mailto:sumitjilowa34@gmail.com)
 
 <table>
   <tr>
@@ -408,16 +408,16 @@ Aizliegti, beigušies un kredītus izsmēluši savienojumi ir termināli stāvok
   </tr>
   <tr>
     <td align="center" width="150">
-      <a href="https://cheaperinference.com/?utm_source=nexusai">
+      <a href="https://kumarsumit68439-code.com/?utm_source=nexusai">
         <img src="../../../public/providers/cli-generic.svg" width="64" alt="Cheaper Inference"/>
       </a>
-      <br/><b>Cheaper Inference</b><br/><sub>cheaperinference.com</sub><br/><br/>
+      <br/><b>Cheaper Inference</b><br/><sub>kumarsumit68439-code.com</sub><br/><br/>
       <img src="https://img.shields.io/badge/Open_Source_Friend-31f889?style=flat-square&labelColor=04170d" alt="Atvērtā pirmkoda draugs"/>
     </td>
     <td>
       Pateicoties <b>Cheaper Inference</b>, NexusAI atvērtā pirmkoda draugam, par šī projekta atbalstīšanu! Cheaper Inference ir pēc izmaksām sakārtota vārteja, kas pārdod tālāk 42 vadošos modeļus — Claude, GPT-5.x, Gemini, Kimi K3, GLM, DeepSeek, Grok un MiniMax — izmantojot vienu ar OpenAI saderīgu galapunktu un novirzot katru pieprasījumu pie lētākā atbilstošā pakalpojumu sniedzēja, nekad neiekasējot vairāk par modeļa izstrādātāja noteikto cenu.
       <br/><br/>
-      <b>Pilnvērtīgs atbalsts NexusAI:</b> tērzēšanas pabeigšana, vietējais <code>/v1/responses</code> galapunkts, redze, rīku izsaukšana un 3 attēlu modeļi (<code>grok-imagine</code>, <code>nano-banana-pro</code>, <code>nano-banana-2</code>, pieejami kā <code>cheaperinference/&lt;model&gt;</code>). <a href="https://cheaperinference.com/?utm_source=nexusai"><b>Iegūstiet API atslēgu →</b></a>
+      <b>Pilnvērtīgs atbalsts NexusAI:</b> tērzēšanas pabeigšana, vietējais <code>/v1/responses</code> galapunkts, redze, rīku izsaukšana un 3 attēlu modeļi (<code>grok-imagine</code>, <code>nano-banana-pro</code>, <code>nano-banana-2</code>, pieejami kā <code>kumarsumit68439-code/&lt;model&gt;</code>). <a href="https://kumarsumit68439-code.com/?utm_source=nexusai"><b>Iegūstiet API atslēgu →</b></a>
     </td>
   </tr>
 </table>
@@ -464,11 +464,11 @@ NexusAI ir licencēts saskaņā ar MIT licenci un tiek uzturēts atklāti. Ja ta
 
 <table>
   <tr><th align="left">Metode</th><th align="left">Vispiemērotākā</th><th align="left">Saite</th></tr>
-  <tr><td nowrap><b>Atzīmēt repozitoriju ar zvaigznīti</b></td><td>Bezmaksas, un tas palīdz uzlabot redzamību</td><td><a href="https://github.com/cheaper-inference/NexusAI">Atzīmēt NexusAI ar zvaigznīti</a></td></tr>
-  <tr><td nowrap><b>GitHub Sponsors</b></td><td>Vienreizējam vai ikmēneša atbalstam. Sponsorējot no personīgajiem kontiem, platformas komisijas maksas nav</td><td><a href="https://github.com/sponsors/diegosouzapw">github.com/sponsors/diegosouzapw</a></td></tr>
-  <tr><td nowrap><b>Ko-fi</b></td><td>Ātram vienreizējam ziedojumam, ziedotājam nav jāreģistrējas</td><td><a href="https://ko-fi.com/diegosouzapw">ko-fi.com/diegosouzapw</a></td></tr>
-  <tr><td nowrap><b>Buy Me a Coffee</b></td><td>Nelielam, neformālam atbalstam</td><td><a href="https://www.buymeacoffee.com/diegosouzapw">buymeacoffee.com/diegosouzapw</a></td></tr>
-  <tr><td nowrap><b>Liberapay</b></td><td>Regulāram atbalstam, ko nodrošina bezpeļņas organizācija</td><td><a href="https://liberapay.com/diegosouzapw">liberapay.com/diegosouzapw</a></td></tr>
+  <tr><td nowrap><b>Atzīmēt repozitoriju ar zvaigznīti</b></td><td>Bezmaksas, un tas palīdz uzlabot redzamību</td><td><a href="https://github.com/kumarsumit68439-code/nexus-ai">Atzīmēt NexusAI ar zvaigznīti</a></td></tr>
+  <tr><td nowrap><b>GitHub Sponsors</b></td><td>Vienreizējam vai ikmēneša atbalstam. Sponsorējot no personīgajiem kontiem, platformas komisijas maksas nav</td><td><a href="https://github.com/sponsors/kumarsumit68439-code">github.com/sponsors/kumarsumit68439-code</a></td></tr>
+  <tr><td nowrap><b>Ko-fi</b></td><td>Ātram vienreizējam ziedojumam, ziedotājam nav jāreģistrējas</td><td><a href="https://ko-fi.com/kumarsumit68439-code">ko-fi.com/kumarsumit68439-code</a></td></tr>
+  <tr><td nowrap><b>Buy Me a Coffee</b></td><td>Nelielam, neformālam atbalstam</td><td><a href="https://www.buymeacoffee.com/kumarsumit68439-code">buymeacoffee.com/kumarsumit68439-code</a></td></tr>
+  <tr><td nowrap><b>Liberapay</b></td><td>Regulāram atbalstam, ko nodrošina bezpeļņas organizācija</td><td><a href="https://liberapay.com/kumarsumit68439-code">liberapay.com/kumarsumit68439-code</a></td></tr>
   <tr><td nowrap><b>Open Collective</b><br/><sub>uzņēmumiem, rēķiniem</sub></td><td>Drīzumā: kolektīvs gaida fiskālā resursu pārvaldītāja apstiprinājumu un vēl nepieņem iemaksas</td><td><a href="https://opencollective.com/nexusai">opencollective.com/nexusai</a></td></tr>
   <tr><td nowrap><b>PIX</b> (Brazīlija)</td><td>Tūlītējs, bez komisijas maksas</td><td>Atslēga un QR kods zemāk</td></tr>
   <tr><td nowrap><b>Kriptovalūta</b></td><td>BTC, ETH, USDT-TRC20, USDC-Solana (Monero drīzumā)</td><td>Adreses zemāk</td></tr>
@@ -506,7 +506,7 @@ Pix kopēšanai un ielīmēšanai:
 > [!IMPORTANT]
 > Nosūtiet katru monētu tikai pa norādīto tīklu. Pārskaitījuma veikšana pa nepareizu tīklu var izraisīt līdzekļu zaudēšanu.
 
-Atradāt kļūdu vai jums ir atsauksmes? Atveriet [diskusiju](https://github.com/cheaper-inference/NexusAI/discussions).
+Atradāt kļūdu vai jums ir atsauksmes? Atveriet [diskusiju](https://github.com/kumarsumit68439-code/nexus-ai/discussions).
 
 <br/>
 
@@ -528,53 +528,53 @@ Iepriekš minētie skaitļi nāk no kataloga, kas iekļauts šajā laidienā. St
 
 <a id="v3856"></a>
 
-### v3.8.56 (2026-12-24)
+### v1.0.0 (2026-12-24)
 
-Jaunākais laidiens. [Laidiena piezīmes](https://github.com/cheaper-inference/NexusAI/releases/tag/v3.8.56).
+Jaunākais laidiens. [Laidiena piezīmes](https://github.com/kumarsumit68439-code/nexus-ai/releases/tag/v1.0.0).
 
-- **Budžeta noteikumi.** Iestatiet tēriņu ierobežojumus katrai personai API atslēgu grupās, izmantojot koplietojamus fondus un personiskus ignorēšanas iestatījumus. Nekas nemainās, līdz izveidojat noteikumu. [Budžeta noteikumi](../../guides/BUDGET_RULES.md) · [PR #22334](https://github.com/cheaper-inference/NexusAI/pull/22334)
-- **Claude 5.6 modeļi.** Claude Opus 5.6 un Claude Sonnet 5.6 ir pieejami Anthropic, Claude Code, Amazon Bedrock un Vertex AI. Noklusējuma modeļi paliek nemainīgi. [PR #23794](https://github.com/cheaper-inference/NexusAI/pull/23794)
-- **Pastāvīgā spriešana.** Iespējojiet Pastāvīgo režīmu `/v1/responses` Codex lietotnes servera un OpenAI API atslēgas savienojumiem, lai viens pieprasījums varētu turpināt spriešanu līdz 24 stundām. Šajā versijā izmantojiet straumēšanu. [PR #23118](https://github.com/cheaper-inference/NexusAI/pull/23118)
-- **Oh My Pi.** Iestatiet un palaidiet `omp` no CLI, kā arī informācijas panelī izvēlieties modeli katrai tā lomai. [CLI integrācijas](docs/guides/CLI-INTEGRATIONS.md) · [PR #12816](https://github.com/cheaper-inference/NexusAI/pull/12816)
-- **Meklēšana un OCR.** Izmantojiet DeepSeek Search and Fetch API vai nosūtiet dokumentus uz OCR.space, LlamaParse, Datalab, Unstructured un Nutrient. [Meklēšanas rīku studija](docs/frameworks/SEARCH_TOOLS_STUDIO.md#deepseek-search-and-fetch) · [PR #22790](https://github.com/cheaper-inference/NexusAI/pull/22790)
-- **Runa un lokālie modeļi.** Teksta pārveide runā papildina Azure AI Speech, Vercel AI Gateway un lokālo Ollama. Jan, KoboldCpp, GPT4All, SGLang un TabbyAPI pievienojas kā lokāli tērzēšanas izpildlaiki. [PR #18786](https://github.com/cheaper-inference/NexusAI/pull/18786) · [PR #22465](https://github.com/cheaper-inference/NexusAI/pull/22465)
-- **Darbības.** Tīmekļa aizķere nosauc kontu, kuram neizdevās autentifikācija. Kad serverim trūkst resursu, fona pieprasījumi tiek noraidīti pirms interaktīvajiem pieprasījumiem. [Tīmekļa aizķeres](docs/frameworks/WEBHOOKS.md#connectionauth_failed) · [PR #22647](https://github.com/cheaper-inference/NexusAI/pull/22647)
+- **Budžeta noteikumi.** Iestatiet tēriņu ierobežojumus katrai personai API atslēgu grupās, izmantojot koplietojamus fondus un personiskus ignorēšanas iestatījumus. Nekas nemainās, līdz izveidojat noteikumu. [Budžeta noteikumi](../../guides/BUDGET_RULES.md) · [PR #22334](https://github.com/kumarsumit68439-code/nexus-ai/pull/22334)
+- **Claude 5.6 modeļi.** Claude Opus 5.6 un Claude Sonnet 5.6 ir pieejami Anthropic, Claude Code, Amazon Bedrock un Vertex AI. Noklusējuma modeļi paliek nemainīgi. [PR #23794](https://github.com/kumarsumit68439-code/nexus-ai/pull/23794)
+- **Pastāvīgā spriešana.** Iespējojiet Pastāvīgo režīmu `/v1/responses` Codex lietotnes servera un OpenAI API atslēgas savienojumiem, lai viens pieprasījums varētu turpināt spriešanu līdz 24 stundām. Šajā versijā izmantojiet straumēšanu. [PR #23118](https://github.com/kumarsumit68439-code/nexus-ai/pull/23118)
+- **Oh My Pi.** Iestatiet un palaidiet `omp` no CLI, kā arī informācijas panelī izvēlieties modeli katrai tā lomai. [CLI integrācijas](docs/guides/CLI-INTEGRATIONS.md) · [PR #12816](https://github.com/kumarsumit68439-code/nexus-ai/pull/12816)
+- **Meklēšana un OCR.** Izmantojiet DeepSeek Search and Fetch API vai nosūtiet dokumentus uz OCR.space, LlamaParse, Datalab, Unstructured un Nutrient. [Meklēšanas rīku studija](docs/frameworks/SEARCH_TOOLS_STUDIO.md#deepseek-search-and-fetch) · [PR #22790](https://github.com/kumarsumit68439-code/nexus-ai/pull/22790)
+- **Runa un lokālie modeļi.** Teksta pārveide runā papildina Azure AI Speech, Vercel AI Gateway un lokālo Ollama. Jan, KoboldCpp, GPT4All, SGLang un TabbyAPI pievienojas kā lokāli tērzēšanas izpildlaiki. [PR #18786](https://github.com/kumarsumit68439-code/nexus-ai/pull/18786) · [PR #22465](https://github.com/kumarsumit68439-code/nexus-ai/pull/22465)
+- **Darbības.** Tīmekļa aizķere nosauc kontu, kuram neizdevās autentifikācija. Kad serverim trūkst resursu, fona pieprasījumi tiek noraidīti pirms interaktīvajiem pieprasījumiem. [Tīmekļa aizķeres](docs/frameworks/WEBHOOKS.md#connectionauth_failed) · [PR #22647](https://github.com/kumarsumit68439-code/nexus-ai/pull/22647)
 
 <a id="v3855"></a>
 
-### v3.8.55 (2026-12-06)
+### v1.0.0 (2026-12-06)
 
-`nexusai launch` kodēšanas rīkiem, izmaksu un marķieru ierobežojumi katrai API atslēgai, izvēles piekļuve ar passkey, izvēles kvotu lapa atslēgu turētājiem, uz laiku balstīti kombinētie grafiki un Radar, kam vairs nav nepieciešama atbalstītāja atslēga. [Izlaiduma piezīmes](https://github.com/cheaper-inference/NexusAI/releases/tag/v3.8.55).
+`nexusai launch` kodēšanas rīkiem, izmaksu un marķieru ierobežojumi katrai API atslēgai, izvēles piekļuve ar passkey, izvēles kvotu lapa atslēgu turētājiem, uz laiku balstīti kombinētie grafiki un Radar, kam vairs nav nepieciešama atbalstītāja atslēga. [Izlaiduma piezīmes](https://github.com/kumarsumit68439-code/nexus-ai/releases/tag/v1.0.0).
 
 <a id="v3854"></a>
 
 ### v3.8.54 (2026-11-17)
 
-Konta preferences automātiskajiem kombinētajiem režīmiem, `expiry-first` un `jev` stratēģijas, kombinētie režīmi pēc galapunkta, atkārtoti izmantojamas API atslēgu politikas un pierakstīšanās ar ChatGPT vai Microsoft 365 Copilot. [Izlaiduma piezīmes](https://github.com/cheaper-inference/NexusAI/releases/tag/v3.8.54).
+Konta preferences automātiskajiem kombinētajiem režīmiem, `expiry-first` un `jev` stratēģijas, kombinētie režīmi pēc galapunkta, atkārtoti izmantojamas API atslēgu politikas un pierakstīšanās ar ChatGPT vai Microsoft 365 Copilot. [Izlaiduma piezīmes](https://github.com/kumarsumit68439-code/nexus-ai/releases/tag/v3.8.54).
 
 <a id="v3853"></a>
 
 ### v3.8.53 (2026-11-06)
 
-Pārveidots informācijas panelis, komandas izmaksu centri, Entra ID piekļuvei API, divu faktoru informācijas paneļa pierakstīšanās un Kubernetes manifesti. [Laidiena piezīmes](https://github.com/cheaper-inference/NexusAI/releases/tag/v3.8.53).
+Pārveidots informācijas panelis, komandas izmaksu centri, Entra ID piekļuvei API, divu faktoru informācijas paneļa pierakstīšanās un Kubernetes manifesti. [Laidiena piezīmes](https://github.com/kumarsumit68439-code/nexus-ai/releases/tag/v3.8.53).
 
 <a id="v3852"></a>
 
 ### v3.8.52 (2026-10-19)
 
-Bezgala režīms, modeļu atklāšanas filtri, katrai atslēgai piesaistīti modeļi, Nadir maršrutētājs un LLMLingua saspiešanas blakusprocess. [Laidiena piezīmes](https://github.com/cheaper-inference/NexusAI/releases/tag/v3.8.52).
+Bezgala režīms, modeļu atklāšanas filtri, katrai atslēgai piesaistīti modeļi, Nadir maršrutētājs un LLMLingua saspiešanas blakusprocess. [Laidiena piezīmes](https://github.com/kumarsumit68439-code/nexus-ai/releases/tag/v3.8.52).
 
 <a id="v3851"></a>
 
 ### v3.8.51 (2026-09-30)
 
-Uz abonementiem balstīta maršrutēšana, `quota-weighted` stratēģija, orķestrēšanas informācijas panelis, paplašināts valodu atbalsts un OpenCode v2 spraudnis. [Laidiena piezīmes](https://github.com/cheaper-inference/NexusAI/releases/tag/v3.8.51).
+Uz abonementiem balstīta maršrutēšana, `quota-weighted` stratēģija, orķestrēšanas informācijas panelis, paplašināts valodu atbalsts un OpenCode v2 spraudnis. [Laidiena piezīmes](https://github.com/kumarsumit68439-code/nexus-ai/releases/tag/v3.8.51).
 
 <a id="v3850"></a>
 
 ### v3.8.50 (2026-08-26)
 
-Modality Bridge, pēc izvēles izmantojamais Radar katalogs, OmniConductor flotes deleģēšana un atbalsts darbvirsmas lietotnes savienošanai ar darbojošos serveri. [Laidiena piezīmes](https://github.com/cheaper-inference/NexusAI/releases/tag/v3.8.50).
+Modality Bridge, pēc izvēles izmantojamais Radar katalogs, OmniConductor flotes deleģēšana un atbalsts darbvirsmas lietotnes savienošanai ar darbojošos serveri. [Laidiena piezīmes](https://github.com/kumarsumit68439-code/nexus-ai/releases/tag/v3.8.50).
 
 Visas izmaiņas skatiet failā [CHANGELOG.md](CHANGELOG.md), bet plānoto darbu — failā [ROADMAP.md](../../../ROADMAP.md).
 
@@ -825,9 +825,9 @@ Pakalpojumu sniedzēju limiti un atbilstības nosacījumi mainās; pirms paļauj
 
 <p align="center">
   <a href="https://www.npmjs.com/package/nexusai"><img src="https://img.shields.io/npm/dm/nexusai?logo=npm&label=npm%20downloads&color=e5ac82&labelColor=20211c" alt="npm lejupielāžu skaits mēnesī"/></a>
-  <a href="https://hub.docker.com/r/cheaperinference/nexusai"><img src="https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2Fcheaper-inference%2FNexusAI%2FHEAD%2Fdocs%2Fbadges%2Fdocker-pulls.json&color=e5ac82&labelColor=20211c" alt="Kopējais Docker lejupielāžu skaits no diegosouzapw/nexusai un cheaperinference/nexusai"/></a>
-  <a href="https://github.com/cheaper-inference/NexusAI/releases"><img src="https://img.shields.io/github/downloads/cheaper-inference/NexusAI/total?logo=github&label=release%20asset%20downloads&color=e5ac82&labelColor=20211c" alt="GitHub laidienu resursu lejupielāžu skaits"/></a>
-  <a href="https://open-vsx.org/extension/diegosouzapw/omnicopilot"><img src="https://img.shields.io/open-vsx/v/diegosouzapw/omnicopilot?label=OmniCopilot%20on%20Open%20VSX&color=e5ac82&labelColor=20211c" alt="OmniCopilot versija Open VSX"/></a>
+  <a href="https://hub.docker.com/r/kumarsumit68439-code/nexusai"><img src="https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2Fcheaper-inference%2FNexusAI%2FHEAD%2Fdocs%2Fbadges%2Fdocker-pulls.json&color=e5ac82&labelColor=20211c" alt="Kopējais Docker lejupielāžu skaits no kumarsumit68439-code/nexusai un kumarsumit68439-code/nexusai"/></a>
+  <a href="https://github.com/kumarsumit68439-code/nexus-ai/releases"><img src="https://img.shields.io/github/downloads/kumarsumit68439-code/nexus-ai/total?logo=github&label=release%20asset%20downloads&color=e5ac82&labelColor=20211c" alt="GitHub laidienu resursu lejupielāžu skaits"/></a>
+  <a href="https://open-vsx.org/extension/kumarsumit68439-code/omnicopilot"><img src="https://img.shields.io/open-vsx/v/kumarsumit68439-code/omnicopilot?label=OmniCopilot%20on%20Open%20VSX&color=e5ac82&labelColor=20211c" alt="OmniCopilot versija Open VSX"/></a>
   <a href="https://github.com/zoispag/nexusai-tray/releases"><img src="https://img.shields.io/github/downloads/zoispag/nexusai-tray/total?logo=apple&label=NexusAITray%20downloads&color=e5ac82&labelColor=20211c" alt="NexusAITray DMG lejupielādes"/></a>
 </p>
 
@@ -836,10 +836,10 @@ Pakalpojumu sniedzēju limiti un atbilstības nosacījumi mainās; pirms paļauj
 <table>
   <tr><th align="left">Platforma</th><th align="left">Instalēšana</th><th align="left">Piezīmes</th></tr>
   <tr><td align="left" nowrap><b>npm (Node.js)</b></td><td align="left" nowrap><code>npm install -g --ignore-scripts --include=optional nexusai</code> → <code>nexusai</code></td><td align="left">Windows, macOS un Linux. Node.js <code>&gt;=22.22.2 &lt;23</code> vai <code>&gt;=24 &lt;27</code></td></tr>
-  <tr><td align="left" nowrap><b>Docker</b></td><td align="left"><code>docker run -d -p 20128:20128 -v nexusai-data:/app/data cheaperinference/nexusai:latest</code></td><td align="left"><code>linux/amd64</code> un <code>linux/arm64</code>. Iepriekšējie attēli un <code>next</code> kanāls paliek vietnē <code>diegosouzapw/nexusai</code></td></tr>
+  <tr><td align="left" nowrap><b>Docker</b></td><td align="left"><code>docker run -d -p 20128:20128 -v nexusai-data:/app/data kumarsumit68439-code/nexusai:latest</code></td><td align="left"><code>linux/amd64</code> un <code>linux/arm64</code>. Iepriekšējie attēli un <code>next</code> kanāls paliek vietnē <code>kumarsumit68439-code/nexusai</code></td></tr>
   <tr><td align="left" nowrap><b>Podman</b></td><td align="left" nowrap><code>podman compose</code> vai Quadlet</td><td align="left">Gatavās vienības ir pieejamas <a href="../../../contrib/podman/README.md"><code>contrib/podman</code></a></td></tr>
   <tr><td align="left" nowrap><b>Bezgalviņas serveris / VPS</b></td><td align="left" nowrap><code>nexusai serve --headless</code></td><td align="left">Tikai API, informācijas panelis izslēgts. Pastiprināta Compose pakotne pieejama <a href="../../../contrib/vps/README.md"><code>contrib/vps</code></a></td></tr>
-  <tr><td align="left" nowrap><b>Darbvirsmas lietotne (Electron)</b></td><td align="left" nowrap><a href="https://github.com/cheaper-inference/NexusAI/releases/latest">Lejupielādēt no laidieniem</a></td><td align="left">Windows <code>.exe</code>, macOS <code>.dmg</code> (Intel un Apple Silicon), Linux <code>.AppImage</code> un <code>.deb</code> (x64 un arm64)</td></tr>
+  <tr><td align="left" nowrap><b>Darbvirsmas lietotne (Electron)</b></td><td align="left" nowrap><a href="https://github.com/kumarsumit68439-code/nexus-ai/releases/latest">Lejupielādēt no laidieniem</a></td><td align="left">Windows <code>.exe</code>, macOS <code>.dmg</code> (Intel un Apple Silicon), Linux <code>.AppImage</code> un <code>.deb</code> (x64 un arm64)</td></tr>
   <tr><td align="left" nowrap><b>Sistēmas tekne no CLI</b></td><td align="left" nowrap><code>nexusai serve --tray</code></td><td align="left">macOS, Windows un grafiskais Linux. Teknes izvēlne atver informācijas paneli un žurnālus, pārslēdz automātisko palaišanu un aptur serveri</td></tr>
   <tr><td align="left" nowrap><b>macOS izvēļņu josla (NexusAITray)</b></td><td align="left" nowrap><code>brew install --cask zoispag/tap/nexusai-tray</code></td><td align="left">Kopienas lietotne. Uzrauga serveri un automātiski to atjaunina. Apple Silicon, macOS 13+. <a href="#nexusaitray">Sīkāka informācija tālāk</a></td></tr>
   <tr><td align="left" nowrap><b>Linux teknes (nexusai-tray-linux)</b></td><td align="left" nowrap><a href="https://github.com/Susanthakuri92/nexusai-tray-linux">Instalēt no repozitorija</a></td><td align="left">Kopienas lietotne. KDE Plasma 6 logrīks, kā arī Qt teknes lietotne GNOME, XFCE un flīzējošiem logu pārvaldniekiem. Uzrauga serveri un rāda kvotas un žurnālus. Tās autors to ir testējis KDE Plasma 6</td></tr>
@@ -866,14 +866,14 @@ Apkopots 2026-12-23.
 | Metrika                                      |     Skaits | Tvērums                                                                                                             |
 | -------------------------------------------- | ---------: | ------------------------------------------------------------------------------------------------------------------- |
 | npm lejupielādes pēdējās 30 dienās           |   249,000+ | `nexusai`, 30 dienas pirms apkopošanas datuma                                                                     |
-| Docker pull operācijas, abi attēli           | 2,688,000+ | `diegosouzapw/nexusai` un `cheaperinference/nexusai`, kopš 2026. gada februāra                                  |
+| Docker pull operācijas, abi attēli           | 2,688,000+ | `kumarsumit68439-code/nexusai` un `kumarsumit68439-code/nexusai`, kopš 2026. gada februāra                                  |
 | Visu GitHub laidienu artefaktu lejupielādes  |   775,000+ | Instalētāji, kā arī atjauninājumu manifesti, pirmkoda arhīvi, SBOM un izvēles pakotnes                              |
 | Discord dalībnieki                           |      2,578 | Projekta Discord servera dalībnieki                                                                                 |
 | Telegram dalībnieki                          |      2,414 | Projekta Telegram grupas dalībnieki                                                                                 |
 | WhatsApp sekotāji                            |        379 | Projekta WhatsApp kanāla sekotāji                                                                                   |
 | npm lejupielādes kopš pirmās publicēšanas    | 1,450,000+ | `nexusai`, 2026. gada 14. februāris–15. novembris                                                                 |
-| Docker pull operācijas, vēsturiskais attēls  |  2,167,893 | `diegosouzapw/nexusai`, 2026. gada februāris–29. novembris                                                        |
-| Docker pull operācijas, organizācijas attēls |      7,906 | `cheaperinference/nexusai`, oficiālais attēls, 2026. gada 16.–29. novembris                                       |
+| Docker pull operācijas, vēsturiskais attēls  |  2,167,893 | `kumarsumit68439-code/nexusai`, 2026. gada februāris–29. novembris                                                        |
+| Docker pull operācijas, organizācijas attēls |      7,906 | `kumarsumit68439-code/nexusai`, oficiālais attēls, 2026. gada 16.–29. novembris                                       |
 | Datora instalētāja lejupielādes              |   201,000+ | Laidienu artefakti, kas beidzas ar `.exe`, `.dmg`, `.AppImage` vai `.deb`, 283 laidieni, uz 2026. gada 16. novembri |
 | OmniCopilot, VS Code Marketplace             |    54,400+ | Marketplace `install` statistika, uz 2026. gada 2. decembri                                                         |
 | OmniCopilot, Open VSX                        |    23,800+ | Open VSX `downloadCount`, uz 2026. gada 2. decembri                                                                 |
@@ -897,8 +897,8 @@ Instalējiet **OmniCopilot**, palaidiet savu NexusAI serveri (paplašinājums p�
 
 <table>
   <tr><th align="left">Veikals</th><th align="left">Instalācija</th><th align="left">Redaktori</th><th align="right">Momentuzņēmums, 2026. gada 2. decembris</th></tr>
-  <tr><td align="left" nowrap><b>VS Code Marketplace</b></td><td align="left"><a href="https://marketplace.visualstudio.com/items?itemName=diegosouzapw.omnicopilot">diegosouzapw.omnicopilot</a></td><td align="left">VS Code stabilā versija un Insiders</td><td align="right">54,400+ instalācijas</td></tr>
-  <tr><td align="left" nowrap><b>Open VSX Registry</b></td><td align="left"><a href="https://open-vsx.org/extension/diegosouzapw/omnicopilot">diegosouzapw/omnicopilot</a></td><td align="left">Cursor, Windsurf, VSCodium, Theia, code-server, Gitpod, Antigravity, Kiro</td><td align="right">23,800+ lejupielādes</td></tr>
+  <tr><td align="left" nowrap><b>VS Code Marketplace</b></td><td align="left"><a href="https://marketplace.visualstudio.com/items?itemName=kumarsumit68439-code.omnicopilot">kumarsumit68439-code.omnicopilot</a></td><td align="left">VS Code stabilā versija un Insiders</td><td align="right">54,400+ instalācijas</td></tr>
+  <tr><td align="left" nowrap><b>Open VSX Registry</b></td><td align="left"><a href="https://open-vsx.org/extension/kumarsumit68439-code/omnicopilot">kumarsumit68439-code/omnicopilot</a></td><td align="left">Cursor, Windsurf, VSCodium, Theia, code-server, Gitpod, Antigravity, Kiro</td><td align="right">23,800+ lejupielādes</td></tr>
 </table>
 
 <sub>Pašreizējais laidiens abos veikalos: <b>1.5.5</b> (publicēts 2026. gada 13. decembrī). Marketplace instalācijas un Open VSX lejupielādes ir atšķirīgi rādītāji, un tās netiek saskaitītas kopā. Lai modeļi tiktu parādīti, atzarojumam ir jāievieš VS Code tērzēšanas nodrošinātāja API.</sub>
@@ -1259,7 +1259,7 @@ Izmantojiet tos tikai klientiem, kas nevar pievienot `Authorization: Bearer ...`
 
 ```bash
 docker run -d --name nexusai --restart unless-stopped --stop-timeout 40 \
-  -p 127.0.0.1:20128:20128 -v nexusai-data:/app/data cheaperinference/nexusai:latest
+  -p 127.0.0.1:20128:20128 -v nexusai-data:/app/data kumarsumit68439-code/nexusai:latest
 ```
 
 `:latest` seko augstākajai **publicētajai** stabilajai SemVer versijai. Tā neseko git `main`. GitOps vajadzībām izmantojiet `:X.Y.Z`. Skatiet [Docker laidienu kanāli](docs/guides/DOCKER_GUIDE.md#release-channels). Attēls piesaista **`NEXUSAI_MEMORY_MB=1024`**. Ar to pietiek informācijas panelim un vieglai tērzēšanai. **Kodēšanas aģentiem** (`POST /v1/responses` no Claude Code, Codex, Grok, …) nepieciešama daudz lielāka V8 heap atmiņa, pretējā gadījumā process izraisa `FATAL ERROR` aptuveni pie 12 GiB, ja pārklājas divi gari konteksti. Konteinera atmiņas apjomu iestatiet lielāku par heap atmiņu (native buferi atrodas ārpus V8):
@@ -1273,13 +1273,13 @@ docker run -d --name nexusai --restart unless-stopped --stop-timeout 40 \
 ```bash
 docker run -d --name nexusai --restart unless-stopped --stop-timeout 40 \
   -e NEXUSAI_MEMORY_MB=8192 --memory=10g \
-  -p 127.0.0.1:20128:20128 -v nexusai-data:/app/data cheaperinference/nexusai:latest
+  -p 127.0.0.1:20128:20128 -v nexusai-data:/app/data kumarsumit68439-code/nexusai:latest
 ```
 
 Pilna tabula: [Docker rokasgrāmata — izpildlaika RAM](docs/guides/DOCKER_GUIDE.md#runtime-ram-for-coding-agents).
 
-> **Docker pirmsizlaides kanāls:** `diegosouzapw/nexusai:next` un
-> `diegosouzapw/nexusai:next-web` seko pašreizējai noklusējuma `release/v*`
+> **Docker pirmsizlaides kanāls:** `kumarsumit68439-code/nexusai:next` un
+> `kumarsumit68439-code/nexusai:next-web` seko pašreizējai noklusējuma `release/v*`
 > atzarai. Šie maināmie tagi ir paredzēti tikai neizlaistu labojumu testēšanai un
 > **netiek atbalstīti ražošanas vidē**. Skatiet
 > [Docker laidienu kanāli](docs/guides/DOCKER_GUIDE.md#release-channels).
@@ -1437,7 +1437,7 @@ Veidotāju nosaukumi un paraksti ir viņu pašu veidoti. Daži sola vairāk, nek
 
 ### Ja izveidojāt videoklipu
 
-**Izveidojāt videoklipu par NexusAI?** Atveriet [kļūdas ziņojumu](https://github.com/cheaper-inference/NexusAI/issues/new) vai [diskusiju](https://github.com/cheaper-inference/NexusAI/discussions), pievienojot saiti, un mēs to pievienosim šeit.
+**Izveidojāt videoklipu par NexusAI?** Atveriet [kļūdas ziņojumu](https://github.com/kumarsumit68439-code/nexus-ai/issues/new) vai [diskusiju](https://github.com/kumarsumit68439-code/nexus-ai/discussions), pievienojot saiti, un mēs to pievienosim šeit.
 
 <br/>
 
@@ -1453,18 +1453,18 @@ Veidotāju nosaukumi un paraksti ir viņu pašu veidoti. Daži sola vairāk, nek
 
 | Kanāls                                         | Kur / kā                                                                                                                           |
 | ---------------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------- |
-| 💼 **LinkedIn** — sekojiet uzturētājam         | [linkedin.com/in/diegosouzapw](https://www.linkedin.com/in/diegosouzapw/)                                                          |
-| 🐙 **GitHub** — sekojiet jaunumiem un padomiem | [@diegosouzapw](https://github.com/diegosouzapw)                                                                                   |
+| 💼 **LinkedIn** — sekojiet uzturētājam         | [linkedin.com/in/kumarsumit68439-code](https://www.linkedin.com/in/kumarsumit68439-code/)                                                          |
+| 🐙 **GitHub** — sekojiet jaunumiem un padomiem | [@kumarsumit68439-code](https://github.com/kumarsumit68439-code)                                                                                   |
 | 💬 **Discord**                                 | [discord.gg/U47eFqAXCn](https://discord.gg/U47eFqAXCn)                                                                             |
 | ✈️ **Telegram**                                | [t.me/nexusaiOficial](https://t.me/nexusaiOficial)                                                                             |
 | 🟢 **WhatsApp — 🌍 visā pasaulē**              | [pievienoties grupai](https://chat.whatsapp.com/FvuCbrpZmQ6I85n2vW5QIC?s=cl&p=a&mlu=4)                                             |
 | 🟢 **WhatsApp — 🇧🇷 Brazīlija**                 | [pievienoties grupai](https://chat.whatsapp.com/KWgatljAjmbELQory59Oti?s=cl&p=a&mlu=4)                                             |
 | 🌍 **Tīmekļa vietne**                          | [nexusai.online](https://nexusai.online)                                                                                       |
 | 🌍 **🌍StHub NexusAI kopiena (bez maksas)**  | [sth ub portāls](https://portal.sthub.com.br/communities/groups/st-hub/channels/Nexusai-World-8kRjmK)                            |
-| 📦 **Pirmkods**                                | [github.com/cheaper-inference/NexusAI](https://github.com/cheaper-inference/NexusAI)                                           |
-| 🐛 **Ziņot par kļūdu**                         | [atvērt kļūdas ziņojumu](https://github.com/cheaper-inference/NexusAI/issues) — pievienojiet `npm run system-info` izvadi        |
+| 📦 **Pirmkods**                                | [github.com/kumarsumit68439-code/nexus-ai](https://github.com/kumarsumit68439-code/nexus-ai)                                           |
+| 🐛 **Ziņot par kļūdu**                         | [atvērt kļūdas ziņojumu](https://github.com/kumarsumit68439-code/nexus-ai/issues) — pievienojiet `npm run system-info` izvadi        |
 | 🤝 **Piedalīties**                             | [CONTRIBUTING.md](CONTRIBUTING.md) · [Zarošanās un laidienu modelis](docs/ops/BRANCHING_MODEL.md) · izvēlieties `good first issue` |
-| 💚 **Atbalstīt projektu**                      | [Veidi, kā atbalstīt ↑](#-support-nexusai) · [GitHub Sponsors](https://github.com/sponsors/diegosouzapw)                         |
+| 💚 **Atbalstīt projektu**                      | [Veidi, kā atbalstīt ↑](#-support-nexusai) · [GitHub Sponsors](https://github.com/sponsors/kumarsumit68439-code)                         |
 
 </div>
 
@@ -1477,7 +1477,7 @@ Veidotāju nosaukumi un paraksti ir viņu pašu veidoti. Daži sola vairāk, nek
 
 ## Tehnoloģiju steks
 
-Ar kādām tehnoloģijām ir veidots NexusAI, kā norādīts [`package.json`](../../../package.json) failā versijā `release/v3.8.56`.
+Ar kādām tehnoloģijām ir veidots NexusAI, kā norādīts [`package.json`](../../../package.json) failā versijā `release/v1.0.0`.
 
 <table>
   <tr><th align="left">Slānis</th><th align="left">Tehnoloģija</th></tr>
@@ -1497,7 +1497,7 @@ Ar kādām tehnoloģijām ir veidots NexusAI, kā norādīts [`package.json`](..
   <tr><td nowrap><b>Testēšana</b></td><td>Node.js testu palaidējs + Vitest + Playwright — vairāk nekā 9 500 testu faili mapē <code>tests/</code> (vienību, integrācijas, E2E, drošības, ekosistēmas)</td></tr>
   <tr><td nowrap><b>Platformas</b></td><td>npm (Windows / macOS / Linux) · Docker (linux/amd64, linux/arm64) · Kubernetes (Kustomize + Helm) · datora lietotne (Electron) · Android (Termux) · PWA</td></tr>
   <tr><td nowrap><b>CI/CD</b></td><td>GitHub Actions — npm publicēšana, izmantojot Trusted Publishing (OIDC), un Docker Hub attēli laidiena laikā</td></tr>
-  <tr><td nowrap><b>Saites</b></td><td><a href="https://nexusai.online">Tīmekļa vietne</a> · <a href="https://www.npmjs.com/package/nexusai">npm</a> · <a href="https://hub.docker.com/r/cheaperinference/nexusai">Docker Hub</a></td></tr>
+  <tr><td nowrap><b>Saites</b></td><td><a href="https://nexusai.online">Tīmekļa vietne</a> · <a href="https://www.npmjs.com/package/nexusai">npm</a> · <a href="https://hub.docker.com/r/kumarsumit68439-code/nexusai">Docker Hub</a></td></tr>
 </table>
 
 <br/>
@@ -2205,7 +2205,7 @@ Sirsnīgs paldies cilvēkiem, kuri finansē NexusAI no savas kabatas — katrs i
 
 <sub>Publiskie GitHub Sponsors dati atkārtoti pārbaudīti 2026-11-17, izmantojot GitHub Sponsors GraphQL API: kopumā no 17 sponsorējumiem publiski pieejami 13 (4 aktīvi, 9 iepriekšēji). GitHub <code>isActive</code> statuss nosaka iepriekš norādītās aktīvā sponsora atzīmes; publiskie iepriekšējie vienreizējie atbalstītāji joprojām tiek pieminēti ar pateicību, bet privātie sponsori paliek anonīmi. Ko-fi, Buy Me a Coffee, Liberapay, PIX un kriptovalūtu ziedojumi nav uzskaitīti, jo tiem nav publiska sponsora ieraksta.</sub>
 
-<b><a href="https://github.com/sponsors/diegosouzapw">💖 Kļūsti par sponsoru →</a></b> — katrs dolārs palīdz NexusAI palikt bezmaksas un neatkarīgam.
+<b><a href="https://github.com/sponsors/kumarsumit68439-code">💖 Kļūsti par sponsoru →</a></b> — katrs dolārs palīdz NexusAI palikt bezmaksas un neatkarīgam.
 
 </div>
 
@@ -2219,7 +2219,7 @@ Sirsnīgs paldies cilvēkiem, kuri finansē NexusAI no savas kabatas — katrs i
 
 </div>
 
-[![Līdzautori](https://contrib.rocks/image?repo=cheaper-inference/NexusAI&max=1317&columns=20&anon=1)](https://github.com/cheaper-inference/NexusAI/graphs/contributors)
+[![Līdzautori](https://contrib.rocks/image?repo=kumarsumit68439-code/nexus-ai&max=1317&columns=20&anon=1)](https://github.com/kumarsumit68439-code/nexus-ai/graphs/contributors)
 
 <sub>Pārbaudīts 2026-11-17, izmantojot <code>release/v3.8.54</code> revīziju <code>a9539085bd</code> (13 520 revīzijas, pilna vēsture): <b>1 317 normalizētas cilvēku Git identitātes</b> — 943 parādās kā revīziju autori (tostarp uzturētājs), bet 374 — tikai skaidri norādītās <code>Co-authored-by</code> piekabēs. Tautas skaitīšanā tiek lietots <code>.mailmap</code>, e-pasta adreses salīdzinātas, neņemot vērā reģistru, skaitliskās un parastās GitHub noreply adreses apvienotas tikai tad, ja tās kodē vienu un to pašu lietotājvārdu, izslēgtas 138 robotu, aģentu, pakalpojumu un vietturu identitātes, kā arī piekabju vērtības, kas nav e-pasta adreses, un parastās e-pasta adreses netiek apvienotas tikai tāpēc, ka to attēlojamie vārdi sakrīt. Iepriekšējais skaitlis (1 074 pie <code>1c7135e0fb</code>) tika aprēķināts, izmantojot vēsturi, kurā bija tikai 7 972 no šīs revīzijas 12 041 revīzijas; atkārtoti izmantojot šo metodi pilnai <code>1c7135e0fb</code> vēsturei, iegūstami 1 235, tāpēc pieaugumu kopš tā laika radījuši jauni līdzautori, nevis brīvāka metode. Iepriekš redzamais attēls veidots, izmantojot GitHub Contributors API (944 identitātes), un tajā redzams mazāk seju nekā Git tautas skaitīšanā.</sub>
 
@@ -2256,9 +2256,9 @@ gh release create "v${VERSION}" --title "v${VERSION}" --generate-notes
 
 <a href="https://www.star-history.com/?repos=cheaper-inference%2FNexusAI&type=date&legend=top-left">
  <picture>
-   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=cheaper-inference/NexusAI&type=date&theme=dark&legend=top-left" />
-   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=cheaper-inference/NexusAI&type=date&legend=top-left" />
-   <img alt="Zvaigžņu vēstures diagramma" src="https://api.star-history.com/chart?repos=cheaper-inference/NexusAI&type=date&legend=top-left" />
+   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=kumarsumit68439-code/nexus-ai&type=date&theme=dark&legend=top-left" />
+   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=kumarsumit68439-code/nexus-ai&type=date&legend=top-left" />
+   <img alt="Zvaigžņu vēstures diagramma" src="https://api.star-history.com/chart?repos=kumarsumit68439-code/nexus-ai&type=date&legend=top-left" />
  </picture>
 </a>
 
@@ -2270,11 +2270,11 @@ gh release create "v${VERSION}" --title "v${VERSION}" --generate-notes
 
 ## StarMapper
 
-<a href="https://starmapper.bruniaux.com/diegosouzapw/nexusai">
+<a href="https://starmapper.bruniaux.com/kumarsumit68439-code/nexusai">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://starmapper.bruniaux.com/api/map-image/diegosouzapw/nexusai?theme=dark" />
-    <source media="(prefers-color-scheme: light)" srcset="https://starmapper.bruniaux.com/api/map-image/diegosouzapw/nexusai?theme=light" />
-    <img alt="StarMapper" src="https://starmapper.bruniaux.com/api/map-image/diegosouzapw/nexusai" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://starmapper.bruniaux.com/api/map-image/kumarsumit68439-code/nexusai?theme=dark" />
+    <source media="(prefers-color-scheme: light)" srcset="https://starmapper.bruniaux.com/api/map-image/kumarsumit68439-code/nexusai?theme=light" />
+    <img alt="StarMapper" src="https://starmapper.bruniaux.com/api/map-image/kumarsumit68439-code/nexusai" />
   </picture>
 </a>
 </div>
@@ -2418,7 +2418,7 @@ MIT licence — plašāku informāciju skatiet [LICENSE](../../../LICENSE).
 
 **[⬆ Atpakaļ uz sākumu](#nexusai--the-free-ai-gateway)** · Izveidots ar ❤️ atvērtā pirmkoda MI kopienai.
 
-<sub>Izveidoja <a href="https://github.com/diegosouzapw">Diego Souza</a> · NexusAI v3.8.57 · Node ≥22.22.2 · MIT licence · <a href="https://nexusai.online">nexusai.online</a></sub>
+<sub>Izveidoja <a href="https://github.com/kumarsumit68439-code">Sumit Jilowa</a> · NexusAI v1.0.0 · Node ≥22.22.2 · MIT licence · <a href="https://nexusai.online">nexusai.online</a></sub>
 
 </div>
 <!-- GitHub Discussions ir iespējots kopienas jautājumiem un atbildēm -->

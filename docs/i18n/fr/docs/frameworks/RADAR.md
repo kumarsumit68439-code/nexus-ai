@@ -297,7 +297,7 @@ Les promotions nécessitent `live` dans l'en-tête et renvoient `wrong_tier` pou
 
 Le `GET /health` du flux signale `starGate` avec `mode` (`off` ou `enforce`) et `enforceAfter` (un horodatage ou `null`). L'accès change uniquement lorsque le serveur de flux définit `mode` sur `enforce` et que tout horodatage `enforceAfter` a été atteint. Avec `enforceAfter` défini sur `null`, l'application commence immédiatement.
 
-Une fois l'application commencée, les mises à jour en direct du catalogue, les promotions, les offres et Intel nécessitent une étoile sur le [référentiel NexusAI GitHub](https://github.com/cheaper-inference/NexusAI). Les pages publiques, les totaux et la méthodologie du catalogue, les références et la santé des aliments sont ouverts sans étoile. Le catalogue des versions reste également disponible. Routing, `/v1/models` et `auto` utilisent le catalogue de versions.
+Une fois l'application commencée, les mises à jour en direct du catalogue, les promotions, les offres et Intel nécessitent une étoile sur le [référentiel NexusAI GitHub](https://github.com/kumarsumit68439-code/nexus-ai). Les pages publiques, les totaux et la méthodologie du catalogue, les références et la santé des aliments sont ouverts sans étoile. Le catalogue des versions reste également disponible. Routing, `/v1/models` et `auto` utilisent le catalogue de versions.
 
 ### Autoriser et vérifier
 
@@ -477,7 +477,7 @@ Tous les points de terminaison Radar nécessitent une authentification via `isAu
 
 ### Comment envoyer une piste de promotion
 
-Utilisez le [formulaire de prospect de promotion Radar sur GitHub](https://github.com/cheaper-inference/NexusAI/issues/new?template=promotion_lead.yml) pour nous parler d'une offre de fournisseur. Entrez le nom du fournisseur, le lien de l'offre sur son propre site et ce que comprend l'offre. Si le fournisseur n'a pas de page d'offre, créez un lien vers sa page d'accueil et expliquez où vous avez vu l'offre dans les détails.
+Utilisez le [formulaire de prospect de promotion Radar sur GitHub](https://github.com/kumarsumit68439-code/nexus-ai/issues/new?template=promotion_lead.yml) pour nous parler d'une offre de fournisseur. Entrez le nom du fournisseur, le lien de l'offre sur son propre site et ce que comprend l'offre. Si le fournisseur n'a pas de page d'offre, créez un lien vers sa page d'accueil et expliquez où vous avez vu l'offre dans les détails.
 
 Ajoutez la date de fin si vous la connaissez, l'endroit où vous avez vu l'offre et un lien source distinct si vous en avez un. Complétez les deux confirmations. La case à cocher de récompense est facultative. Les champs du lien de parrainage et des conditions du programme de parrainage sont à la fois facultatifs et publics.
 

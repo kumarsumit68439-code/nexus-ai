@@ -8,13 +8,13 @@
 
 |                                      |                                                                                                                              |
 | ------------------------------------ | ---------------------------------------------------------------------------------------------------------------------------- |
-| **ස්ථාපනය කරන්න (VS කේතය)**          | [වෙළඳපොළ → `diegosouzapw.omnicopilot`](https://marketplace.visualstudio.com/items?itemName=diegosouzapw.omnicopilot)         |
-| **ස්ථාපනය කරන්න ( VSX විවෘත කරන්න)** | [විවෘත VSX](https://open-vsx.org/extension/diegosouzapw/omnicopilot) — සඳහා ගැළපෙන භාෂා-ආදර්ශ සපයන්නා සහ චැට් APIs අවශ්‍ය වේ |
+| **ස්ථාපනය කරන්න (VS කේතය)**          | [වෙළඳපොළ → `kumarsumit68439-code.omnicopilot`](https://marketplace.visualstudio.com/items?itemName=kumarsumit68439-code.omnicopilot)         |
+| **ස්ථාපනය කරන්න ( VSX විවෘත කරන්න)** | [විවෘත VSX](https://open-vsx.org/extension/kumarsumit68439-code/omnicopilot) — සඳහා ගැළපෙන භාෂා-ආදර්ශ සපයන්නා සහ චැට් APIs අවශ්‍ය වේ |
 | **මූලාශ්රය / ගැටළු**                 | [github.com/cheaper-inference/OmniCopilot](https://github.com/cheaper-inference/OmniCopilot) (MIT)                           |
 | **අවශ්ය වේ**                         | VS කේතය 1.104 + ( GitHub පුරනය වීමක් හෝ Copilot සැලැස්මක් නොමැතිව එය භාවිතා කිරීමට 1.122 + )                                 |
 | **වත්මන් නිකුතුව**                   | වෙළඳසැල් දෙකෙහිම OmniCopilot v1.5.5 (2026-12-13 නිකුත් කරන ලදී)                                                              |
 
-ස්නැප්ෂොට් ගබඩා කරන්න** 2026-12-02 (13:25 UTC)** , වත්මන් නිකුතුව:** 54,469 Marketplace ස්ථාපනය කරයි** සහ** 23,856 විවෘත VSX බාගැනීම්** . මේවා විවිධ ගබඩා ප්‍රමිතික, ඒකාබද්ධ පරිශීලක සංඛ්‍යාවක් නොවේ. මූලාශ්ර: [වෙළඳපොළ](https://marketplace.visualstudio.com/items?itemName=diegosouzapw.omnicopilot) සහ [විවෘත VSX API](https://open-vsx.org/api/diegosouzapw/omnicopilot/latest).
+ස්නැප්ෂොට් ගබඩා කරන්න** 2026-12-02 (13:25 UTC)** , වත්මන් නිකුතුව:** 54,469 Marketplace ස්ථාපනය කරයි** සහ** 23,856 විවෘත VSX බාගැනීම්** . මේවා විවිධ ගබඩා ප්‍රමිතික, ඒකාබද්ධ පරිශීලක සංඛ්‍යාවක් නොවේ. මූලාශ්ර: [වෙළඳපොළ](https://marketplace.visualstudio.com/items?itemName=kumarsumit68439-code.omnicopilot) සහ [විවෘත VSX API](https://open-vsx.org/api/kumarsumit68439-code/omnicopilot/latest).
 
 විවෘත VSX ලබා ගැනීම එම රෙජිස්ට්‍රිය භාවිතා කරන සෑම සංස්කාරකයක් සමඟම ගැළපීමක් ඇති නොකරයි. සංස්කාරකගේ කතාබස් සහ භාෂා මාදිලියේ API සහාය පරීක්ෂා කරන්න.
 
@@ -90,7 +90,7 @@ npm start
 | `npm install -g nexusai` | ප්‍රකාශිත පැකේජය ඒ වෙනුවට ප්‍රභවයෙන් — ගොඩනඟන ලද පෙරනිමි මිටියක් නැව්ගත කරයි                                                             |
 | Docker රූපය                | `docker build --build-arg DASHBOARD_ALLOW_EMBED=vscode -t nexusai:embed .` — Docker Hub මත පෙර ගොඩනඟන ලද රූපය කාවැද්දීම-සක්‍රීය කර නැත |
 
-කාවැද්දූ-සක්‍රීය ගොඩනැගීමකින් තොරව පිටුව රාමු කිරීම ප්‍රතික්ෂේප කරයි, දිගුව මඟින් ප්‍රතිචාර ශීර්ෂයෙන් නැවත බාහිර බ්‍රවුසරයට වැටෙන බව හඳුනා ගනී — කිසිවක් නොකැඩී, එය වරක් කියයි. [`ENVIRONMENT.md`](../reference/ENVIRONMENT.md) බලන්න සහ [#10273](https://github.com/cheaper-inference/NexusAI/issues/10273) නිකුත් කරන්න.
+කාවැද්දූ-සක්‍රීය ගොඩනැගීමකින් තොරව පිටුව රාමු කිරීම ප්‍රතික්ෂේප කරයි, දිගුව මඟින් ප්‍රතිචාර ශීර්ෂයෙන් නැවත බාහිර බ්‍රවුසරයට වැටෙන බව හඳුනා ගනී — කිසිවක් නොකැඩී, එය වරක් කියයි. [`ENVIRONMENT.md`](../reference/ENVIRONMENT.md) බලන්න සහ [#10273](https://github.com/kumarsumit68439-code/nexus-ai/issues/10273) නිකුත් කරන්න.
 
 ---
 

@@ -71,7 +71,7 @@ Itọsọna iṣẹ naa yatọ laarin awọn ẹrọ, nitorinaa ibi ipamọ kann
 | Akọsori                    | Iye                                                                     |
 | -------------------------- | ----------------------------------------------------------------------- |
 | `x-nexusai-project`      | Orukọ iṣẹ akanṣe, fun apẹẹrẹ `nexusai`                                |
-| `x-nexusai-project-repo` | Latọna jijin deede, fun apẹẹrẹ `github.com/cheaper-inference/NexusAI` |
+| `x-nexusai-project-repo` | Latọna jijin deede, fun apẹẹrẹ `github.com/kumarsumit68439-code/nexus-ai` |
 
 Mejeji ti wa ni nikan ka fun ikalara; wọn ko firanṣẹ siwaju si olupese ti oke.
 

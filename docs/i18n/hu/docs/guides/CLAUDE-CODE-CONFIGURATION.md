@@ -71,7 +71,7 @@ A munkakönyvtár gépenként eltérő, így ugyanaz a lerakat különböző út
 | Fejléc                     | Érték                                                                |
 | -------------------------- | -------------------------------------------------------------------- |
 | `x-nexusai-project`      | Projekt neve, pl `nexusai`                                         |
-| `x-nexusai-project-repo` | Normalizált távirányító, pl `github.com/cheaper-inference/NexusAI` |
+| `x-nexusai-project-repo` | Normalizált távirányító, pl `github.com/kumarsumit68439-code/nexus-ai` |
 
 Mindkettő csak forrásmegjelölés céljából olvasható; soha nem továbbítják az upstream szolgáltatóhoz.
 

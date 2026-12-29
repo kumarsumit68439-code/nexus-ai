@@ -21,15 +21,15 @@ npm install -g nexusai
 ### አማራጭ B Docker
 
 ```bash
-docker run -d --name nexusai -p 20128:20128 cheaperinference/nexusai:latest
+docker run -d --name nexusai -p 20128:20128 kumarsumit68439-code/nexusai:latest
 ```
 
-`:latest` ከፍተኛው ነው።** የታተመ** የተረጋጋ SemVer. ያደርጋል** አይደለም** ትራክ git `main`. ፒን `cheaperinference/nexusai:X.Y.Z` ለ GitOps. [የምስል መለያዎችን ይመልከቱ / የሚለቀቁ ቻናሎችን](../guides/DOCKER_GUIDE.md#release-channels) ይመልከቱ።
+`:latest` ከፍተኛው ነው።** የታተመ** የተረጋጋ SemVer. ያደርጋል** አይደለም** ትራክ git `main`. ፒን `kumarsumit68439-code/nexusai:X.Y.Z` ለ GitOps. [የምስል መለያዎችን ይመልከቱ / የሚለቀቁ ቻናሎችን](../guides/DOCKER_GUIDE.md#release-channels) ይመልከቱ።
 
 ### አማራጭ ሐ፡ ከምንጩ
 
 ```bash
-git clone https://github.com/cheaper-inference/NexusAI.git
+git clone https://github.com/kumarsumit68439-code/nexus-ai.git
 cd NexusAI
 npm install
 npm run dev
@@ -164,4 +164,4 @@ NexusAI ያልተሳኩ አቅራቢዎችን በራስ-ሰር ይዘላቸዋ�
 
 - **[መላ መፈለግ](../guides/TROUBLESHOOTING.md)** — የተለመዱ ጉዳዮች እና ጥገናዎች
 - **[Discord](https://discord.gg/U47eFqAXCn)** — የማህበረሰብ ድጋፍ
-- **[GitHub ጉዳዮች](https://github.com/cheaper-inference/NexusAI/issues)** — ሳንካዎችን ሪፖርት አድርግ
+- **[GitHub ጉዳዮች](https://github.com/kumarsumit68439-code/nexus-ai/issues)** — ሳንካዎችን ሪፖርት አድርግ

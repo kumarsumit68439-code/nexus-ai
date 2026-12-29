@@ -8,13 +8,13 @@
 
 |                     |                                                                                                                  |
 | ------------------- | ---------------------------------------------------------------------------------------------------------------- |
-| **تثبيت (رمز VS )** | [سوق → `diegosouzapw.omnicopilot`](https://marketplace.visualstudio.com/items?itemName=diegosouzapw.omnicopilot) |
-| **تثبيت (فتح VSX)** | يتطلب [فتح VSX](https://open-vsx.org/extension/diegosouzapw/omnicopilot) — موفر نموذج لغة متوافقًا ودردشة APIs   |
+| **تثبيت (رمز VS )** | [سوق → `kumarsumit68439-code.omnicopilot`](https://marketplace.visualstudio.com/items?itemName=kumarsumit68439-code.omnicopilot) |
+| **تثبيت (فتح VSX)** | يتطلب [فتح VSX](https://open-vsx.org/extension/kumarsumit68439-code/omnicopilot) — موفر نموذج لغة متوافقًا ودردشة APIs   |
 | **المصدر/ قضايا**   | [github.com/cheaper-inference/OmniCopilot](https://github.com/cheaper-inference/OmniCopilot) (MIT)               |
 | **يتطلب**           | رمز VS 1.104 + (1.122 + لاستخدامه بدون تسجيل دخول GitHub أو خطة Copilot )                                        |
 | **الإصدار الحالي**  | OmniCopilot v1.5.5 في كلا المتجرين (تم إصداره بتاريخ 13/12/2026)                                                 |
 
-تخزين لقطة على** 2026-12-02 (13:25 UTC)** ، الإصدار الحالي:** 54,469 عملية تثبيت للسوق** و** 23,856 تنزيلات VSX مفتوحة** . هذه مقاييس مختلفة للمتجر، وليست عددًا مشتركًا للمستخدمين. المصادر: [Marketplace](https://marketplace.visualstudio.com/items?itemName=diegosouzapw.omnicopilot) و [Open VSX API](https://open-vsx.org/api/diegosouzapw/omnicopilot/latest).
+تخزين لقطة على** 2026-12-02 (13:25 UTC)** ، الإصدار الحالي:** 54,469 عملية تثبيت للسوق** و** 23,856 تنزيلات VSX مفتوحة** . هذه مقاييس مختلفة للمتجر، وليست عددًا مشتركًا للمستخدمين. المصادر: [Marketplace](https://marketplace.visualstudio.com/items?itemName=kumarsumit68439-code.omnicopilot) و [Open VSX API](https://open-vsx.org/api/kumarsumit68439-code/omnicopilot/latest).
 
 لا يؤدي توفر VSX المفتوح في حد ذاته إلى إنشاء التوافق مع كل محرر يستخدم هذا السجل. تحقق من دعم دردشة المحرر ونموذج اللغة API.
 
@@ -90,7 +90,7 @@ npm start
 | `npm install -g nexusai` | تشحن الحزمة المنشورة حزمة — المعدة مسبقًا من المصدر بدلاً من ذلك                                                                               |
 | صورة Docker                | `docker build --build-arg DASHBOARD_ALLOW_EMBED=vscode -t nexusai:embed .` — لم يتم تمكين تضمين الصورة التي تم إنشاؤها مسبقًا على Docker Hub |
 
-بدون إنشاء ممكّن للتضمين، ترفض الصفحة التأطير، ويكتشف الامتداد ذلك من رؤوس الاستجابة ويعود إلى المتصفح الخارجي، — ينقطع أي شيء، ويذكر ذلك مرة واحدة. راجع [`ENVIRONMENT.md`](../reference/ENVIRONMENT.md) وأصدر [#10273](https://github.com/cheaper-inference/NexusAI/issues/10273).
+بدون إنشاء ممكّن للتضمين، ترفض الصفحة التأطير، ويكتشف الامتداد ذلك من رؤوس الاستجابة ويعود إلى المتصفح الخارجي، — ينقطع أي شيء، ويذكر ذلك مرة واحدة. راجع [`ENVIRONMENT.md`](../reference/ENVIRONMENT.md) وأصدر [#10273](https://github.com/kumarsumit68439-code/nexus-ai/issues/10273).
 
 ---
 

@@ -168,8 +168,8 @@ Veenduge, et `copilot-m365-web` oleks sisse lülitatud** Armatuurlaud → pakkuj
 
 ## Viited
 
-- Probleem: [#12779](https://github.com/cheaper-inference/NexusAI/issues/12779)
-- Arutelu: [#12756](https://github.com/cheaper-inference/NexusAI/discussions/12756)
+- Probleem: [#12779](https://github.com/kumarsumit68439-code/nexus-ai/issues/12779)
+- Arutelu: [#12756](https://github.com/kumarsumit68439-code/nexus-ai/discussions/12756)
 - Allikas: `src/shared/constants/providers/web-cookie.ts` (pakkuja definitsioon)
 - HAR import: `src/shared/utils/m365HarImport.ts`
 - Mandaadiväljad: `src/shared/providers/webSessionCredentials.ts`

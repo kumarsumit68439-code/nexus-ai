@@ -215,7 +215,7 @@ livenessProbe:
 
 **Emela** isi kubelet** ịdị ndụ** na `/api/monitoring/health`. Ụzọ ahụ na-arụ ọrụ n'ezie DB/monitoring na ọ ga-abụ ụgha-ezi n'okpuru ibu.
 
-njikọ: [#10052](https://github.com/cheaper-inference/NexusAI/issues/10052) (nyocha mgbe loop ihe omume na-arụsi ọrụ ike), [#9685](https://github.com/cheaper-inference/NexusAI/issues/9685) / [#10055](https://github.com/cheaper-inference/NexusAI/pull/10055) (katalọgụ ọnụahịa hog), [#10117](https://github.com/cheaper-inference/NexusAI/issues/10117) (mkpakọ mkpakọ-count hog).
+njikọ: [#10052](https://github.com/kumarsumit68439-code/nexus-ai/issues/10052) (nyocha mgbe loop ihe omume na-arụsi ọrụ ike), [#9685](https://github.com/kumarsumit68439-code/nexus-ai/issues/9685) / [#10055](https://github.com/kumarsumit68439-code/nexus-ai/pull/10055) (katalọgụ ọnụahịa hog), [#10117](https://github.com/kumarsumit68439-code/nexus-ai/issues/10117) (mkpakọ mkpakọ-count hog).
 
 ### systemd watchdog (loop mmemme oyi kpọnwụrụ)
 

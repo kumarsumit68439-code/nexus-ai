@@ -89,7 +89,7 @@ flyctl version
 ### 4.1 استنسخ الرمز وأدخل الدليل
 
 ```powershell
-git clone https://github.com/cheaper-inference/NexusAI.git
+git clone https://github.com/kumarsumit68439-code/nexus-ai.git
 cd NexusAI
 ```
 
@@ -293,7 +293,7 @@ flyctl secrets set KEY=value -a nexusai
 
 ### 9.1 تتبع تحديثات مستودع المنبع مع الحفاظ على `fly.toml` الخاص بـ Fork
 
-إذا كان المستودع الحالي عبارة عن شوكة وتريد مزامنة التحديثات من `https://github.com/cheaper-inference/NexusAI` الأولية، فاتبع سير العمل أدناه.
+إذا كان المستودع الحالي عبارة عن شوكة وتريد مزامنة التحديثات من `https://github.com/kumarsumit68439-code/nexus-ai` الأولية، فاتبع سير العمل أدناه.
 
 أولاً، تحقق من أجهزة التحكم عن بعد الخاصة بك:
 
@@ -309,7 +309,7 @@ git remote -v
 إذا لم يتم ضبط `upstream` ، قم بإضافته:
 
 ```powershell
-git remote add upstream https://github.com/cheaper-inference/NexusAI.git
+git remote add upstream https://github.com/kumarsumit68439-code/nexus-ai.git
 ```
 
 قبل المزامنة مع المنبع، قم بإحضار أحدث الالتزامات والعلامات:

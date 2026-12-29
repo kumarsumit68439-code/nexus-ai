@@ -168,8 +168,8 @@ Tiyaking naka-enable `copilot-m365-web`** Mga Provider ng Dashboard →** . Maaa
 
 ## Mga sanggunian
 
-- Isyu: [#12779](https://github.com/cheaper-inference/NexusAI/issues/12779)
-- Pagtalakay: [#12756](https://github.com/cheaper-inference/NexusAI/discussions/12756)
+- Isyu: [#12779](https://github.com/kumarsumit68439-code/nexus-ai/issues/12779)
+- Pagtalakay: [#12756](https://github.com/kumarsumit68439-code/nexus-ai/discussions/12756)
 - Pinagmulan: `src/shared/constants/providers/web-cookie.ts` (kahulugan ng provider)
 - HAR import: `src/shared/utils/m365HarImport.ts`
 - Mga field ng kredensyal: `src/shared/providers/webSessionCredentials.ts`

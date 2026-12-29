@@ -17,7 +17,7 @@
 - א** ID קנונית** (`omni-auth`, `cli-serve` וכו')
 - א**SKILL.md** קובץ ב- `skills/{id}/SKILL.md` עם YAML frontmatter (`name`, `description`) + rich markdown body
 - **נקודות REST** (מיומנויות API ) או** פקודות משנה CLI** (מיומנויות CLI ) שמקורן ב- OpenAPI spec ו- CLI registry
-- א**GitHub raw URL** להבאה חיה: `https://raw.githubusercontent.com/cheaper-inference/NexusAI/refs/heads/main/skills/{id}/SKILL.md`
+- א**GitHub raw URL** להבאה חיה: `https://raw.githubusercontent.com/kumarsumit68439-code/nexus-ai/refs/heads/main/skills/{id}/SKILL.md`
 
 ---
 
@@ -243,7 +243,7 @@ table = resp.json()["result"]["artifacts"][0]["content"]
 ### 4. אחזור גולמי ישיר GitHub (אין צורך בשרת)
 
 ```bash
-BASE="https://raw.githubusercontent.com/cheaper-inference/NexusAI/refs/heads/main/skills"
+BASE="https://raw.githubusercontent.com/kumarsumit68439-code/nexus-ai/refs/heads/main/skills"
 curl "${BASE}/omni-providers/SKILL.md"
 ```
 

@@ -289,7 +289,7 @@ Promocije zahtevajo `live` v glavi in vrnejo `wrong_tier` za katero koli drugo v
 
 `GET /health` vira poroča `starGate` z `mode` (`off` ali `enforce`) in `enforceAfter` (časovni žig ali `null`). Dostop se spremeni le, ko strežnik podajanja nastavi `mode` na `enforce` in je dosežen kateri koli časovni žig `enforceAfter`. Če je `enforceAfter` nastavljen na `null`, se uveljavljanje začne takoj.
 
-Ko se uveljavljanje začne, posodobitve kataloga v živo, promocije, ponudbe in Intel zahtevajo zvezdico na [repozitoriju NexusAI GitHub](https://github.com/cheaper-inference/NexusAI). Javne strani, vsote in metodologija kataloga, priporočila in zdravstveno stanje krme so odprti brez zvezdice. Tudi katalog izdaje ostaja na voljo. Routing, `/v1/models` in `auto` uporabljajo katalog izdaj.
+Ko se uveljavljanje začne, posodobitve kataloga v živo, promocije, ponudbe in Intel zahtevajo zvezdico na [repozitoriju NexusAI GitHub](https://github.com/kumarsumit68439-code/nexus-ai). Javne strani, vsote in metodologija kataloga, priporočila in zdravstveno stanje krme so odprti brez zvezdice. Tudi katalog izdaje ostaja na voljo. Routing, `/v1/models` in `auto` uporabljajo katalog izdaj.
 
 ### Pooblasti in preveri
 
@@ -449,7 +449,7 @@ Vse končne točke Radar zahtevajo avtentikacijo prek `isAuthenticated()` (`src/
 
 ### Kako poslati potencialno stranko za promocijo
 
-Uporabite [obrazec za promocijo Radar na GitHub](https://github.com/cheaper-inference/NexusAI/issues/new?template=promotion_lead.yml), da nam sporočite ponudbo ponudnika. Vnesite ime ponudnika, povezavo do ponudbe na njegovem spletnem mestu in vsebino ponudbe. Če ponudnik nima strani s ponudbo, se povežite z njegovo domačo stranjo in v podrobnostih razložite, kje ste videli ponudbo.
+Uporabite [obrazec za promocijo Radar na GitHub](https://github.com/kumarsumit68439-code/nexus-ai/issues/new?template=promotion_lead.yml), da nam sporočite ponudbo ponudnika. Vnesite ime ponudnika, povezavo do ponudbe na njegovem spletnem mestu in vsebino ponudbe. Če ponudnik nima strani s ponudbo, se povežite z njegovo domačo stranjo in v podrobnostih razložite, kje ste videli ponudbo.
 
 Dodajte končni datum, če ga poznate, kje ste videli ponudbo in ločeno povezavo do vira, če jo imate. Izpolnite obe potrditvi. Potrditveno polje za nagrado ni obvezno. Polji s pogoji napotitvene povezave in napotitvenega programa so neobvezni in javni.
 

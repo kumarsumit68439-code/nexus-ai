@@ -220,7 +220,7 @@ livenessProbe:
 
 **не треба** точка кубелет** жвавість** на `/api/monitoring/health`. Цей шлях виконує реальну роботу DB/monitoring і буде хибно позитивним під час навантаження.
 
-Пов’язані: [#10052](https://github.com/cheaper-inference/NexusAI/issues/10052) (зондує, поки цикл подій зайнятий), [#9685](https://github.com/cheaper-inference/NexusAI/issues/9685) / [#10055](https://github.com/cheaper-inference/NexusAI/pull/10055) (каталожний ціноутворювач), [#10117](https://github.com/cheaper-inference/NexusAI/issues/10117) (компресійний підрахунок маркерів).
+Пов’язані: [#10052](https://github.com/kumarsumit68439-code/nexus-ai/issues/10052) (зондує, поки цикл подій зайнятий), [#9685](https://github.com/kumarsumit68439-code/nexus-ai/issues/9685) / [#10055](https://github.com/kumarsumit68439-code/nexus-ai/pull/10055) (каталожний ціноутворювач), [#10117](https://github.com/kumarsumit68439-code/nexus-ai/issues/10117) (компресійний підрахунок маркерів).
 
 ### systemd watchdog (заморожений цикл подій)
 

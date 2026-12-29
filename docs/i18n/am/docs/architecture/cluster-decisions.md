@@ -4,7 +4,7 @@
 
 ---
 
-**ሁኔታ፡** ፕሮፖዛል (የ @diegosouzapw ግምገማን በመጠባበቅ ላይ)** ቀን፡-** 2026-06-20** ማጣቀሻዎች፡** [#3932](https://github.com/cheaper-inference/NexusAI/issues/3932), PR #4381
+**ሁኔታ፡** ፕሮፖዛል (የ @kumarsumit68439-code ግምገማን በመጠባበቅ ላይ)** ቀን፡-** 2026-06-20** ማጣቀሻዎች፡** [#3932](https://github.com/kumarsumit68439-code/nexus-ai/issues/3932), PR #4381
 
 ## በአጭሩ
 

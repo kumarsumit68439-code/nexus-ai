@@ -9,7 +9,7 @@
 Kung matuklasan mo ang isang kahinaan sa seguridad sa NexusAI, mangyaring iulat ito nang responsable:
 
 1. **DO NOT** magbukas ng pampublikong GitHub na isyu
-2. Gumamit ng [GitHub Security Advisories](https://github.com/cheaper-inference/NexusAI/security/advisories/new)
+2. Gumamit ng [GitHub Security Advisories](https://github.com/kumarsumit68439-code/nexus-ai/security/advisories/new)
 3. Isama ang: paglalarawan, mga hakbang sa pagpaparami, at potensyal na epekto
 
 ## Takdang Panahon ng Pagtugon
@@ -35,7 +35,7 @@ Pagkatapos ng 3.8.59 ang susunod na bersyon ay** 3.9.0** , na nagbubukas ng pang
 
 - **Ano ang natatanggap ng `stable/v3` :** mga pag-aayos ng bug, mga patch ng seguridad at mga update ng provider. Ang mga bagong feature ay napupunta sa v4 channel; ang linya LTS ay stability-first. `npm install nexusai` (ang `latest` dist-tag) ay nananatili sa v3 sa buong v4 cycle.
 - **Tagal ng window:** natatanggap ni `stable/v3`** mga pag-aayos sa seguridad at kritikal na regression sa loob ng 12 buwan pagkatapos ng 3.9.0 cut, o hanggang 90 araw pagkatapos ma-publish ang v4.0.0 bilang `latest` — alinman ang mas huli** . Ang resultang petsa ng pagtatapos ay naitala sa 3.9.0 na mga tala sa paglabas at sa [`ROADMAP.md`](../../../ROADMAP.md) kapag nangyari ang pagputol.
-- **Pag-uulat ng kahinaan sa linya LTS :** parehong channel tulad ng anumang iba pang bersyon — isang pribadong [GitHub Security Advisory](https://github.com/cheaper-inference/NexusAI/security/advisories/new), hindi kailanman isang pampublikong isyu. Sabihin kung aling bersyon ang iyong sinubukan (halimbawa `3.9.2`); inaayos ang lupa sa `stable/v3` at ini-forward-port sa v4.
+- **Pag-uulat ng kahinaan sa linya LTS :** parehong channel tulad ng anumang iba pang bersyon — isang pribadong [GitHub Security Advisory](https://github.com/kumarsumit68439-code/nexus-ai/security/advisories/new), hindi kailanman isang pampublikong isyu. Sabihin kung aling bersyon ang iyong sinubukan (halimbawa `3.9.2`); inaayos ang lupa sa `stable/v3` at ini-forward-port sa v4.
 - **Baseline ng seguridad sa LTS cut:** Ang sinusukat na estado ng scanner, ang mga patunay ng ruta-guard at pampublikong kredensyal ay naitala sa [`docs/security/LTS_SECURITY_BASELINE.md`](../../security/LTS_SECURITY_BASELINE.md).
 
 ---
@@ -200,7 +200,7 @@ docker run -d \
   -e JWT_SECRET="$(openssl rand -base64 48)" \
   -e API_KEY_SECRET="$(openssl rand -hex 32)" \
   -e STORAGE_ENCRYPTION_KEY="$(openssl rand -hex 32)" \
-  cheaperinference/nexusai:latest
+  kumarsumit68439-code/nexusai:latest
 ```
 
 ---

@@ -17,7 +17,7 @@ Kataloget indeholder** 45 Agentfærdigheder** (23 REST API + 21 CLI + 1 konfigur
 - EN** kanoniske ID** (`omni-auth`, `cli-serve`, osv.)
 - EN**SKILL.md** fil i `skills/{id}/SKILL.md` med YAML frontmatter (`name`, `description`) + rich markdown body
 - **REST endepunkter** (API færdigheder) eller**CLI underkommandoer** (CLI skills) afledt af OpenAPI spec og CLI registreringsdatabasen
-- EN**GitHub rå URL** til live hentning: `https://raw.githubusercontent.com/cheaper-inference/NexusAI/refs/heads/main/skills/{id}/SKILL.md`
+- EN**GitHub rå URL** til live hentning: `https://raw.githubusercontent.com/kumarsumit68439-code/nexus-ai/refs/heads/main/skills/{id}/SKILL.md`
 
 ---
 
@@ -243,7 +243,7 @@ table = resp.json()["result"]["artifacts"][0]["content"]
 ### 4. Direkte GitHub -råhentning (ingen server påkrævet)
 
 ```bash
-BASE="https://raw.githubusercontent.com/cheaper-inference/NexusAI/refs/heads/main/skills"
+BASE="https://raw.githubusercontent.com/kumarsumit68439-code/nexus-ai/refs/heads/main/skills"
 curl "${BASE}/omni-providers/SKILL.md"
 ```
 

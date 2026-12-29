@@ -4,7 +4,7 @@
 
 ---
 
-Iwe yii ṣe igbasilẹ ipinnu imuse fun [Oro #7854](https://github.com/cheaper-inference/NexusAI/issues/7854). Awọn ọja ita jẹ aṣoju bi awọn idile olupese mẹrin. Ekun jẹ data asopọ, kii ṣe ọja lọtọ.
+Iwe yii ṣe igbasilẹ ipinnu imuse fun [Oro #7854](https://github.com/kumarsumit68439-code/nexus-ai/issues/7854). Awọn ọja ita jẹ aṣoju bi awọn idile olupese mẹrin. Ekun jẹ data asopọ, kii ṣe ọja lọtọ.
 
 ## Ìpinnu
 

@@ -27,7 +27,7 @@ coverage, र reconciliation चरणहरूसँग नक्साङ्�
 ### क्लोन र स्थापना गर्नुहोस्
 
 ```bash
-git clone https://github.com/cheaper-inference/NexusAI.git
+git clone https://github.com/kumarsumit68439-code/nexus-ai.git
 cd NexusAI
 npm ci --ignore-scripts
 npm run setup:dev
@@ -414,7 +414,7 @@ handlers/executors भित्र, client सम्म पुग्ने error
 
 6. PR खोल्नुहोस् र यसको विवरणमा `Closes #<issue>` थप्नुहोस्।
 
-[नि:शुल्क योजनामा परिवर्तन रिपोर्ट गर्नुहोस्](https://github.com/cheaper-inference/NexusAI/issues/new?template=free_tier_change.yml) । जब मुद्दा लेखन सक्षम हुन्छ, दैनिक डिटेक्टरले `catalog-drift` मुद्दाहरू खोल्छ जुन जो कोहीले उठाउन सक्छ।
+[नि:शुल्क योजनामा परिवर्तन रिपोर्ट गर्नुहोस्](https://github.com/kumarsumit68439-code/nexus-ai/issues/new?template=free_tier_change.yml) । जब मुद्दा लेखन सक्षम हुन्छ, दैनिक डिटेक्टरले `catalog-drift` मुद्दाहरू खोल्छ जुन जो कोहीले उठाउन सक्छ।
 
 ---
 
@@ -453,4 +453,4 @@ VPS डिप्लोयका लागि, `npm run build` होइन, `npm
 - **API सन्दर्भ** : [`docs/reference/API_REFERENCE.md`](docs/reference/API_REFERENCE.md) हेर्नुहोस्
 - **सुरक्षा कागजातहरू** : [`docs/security/CLI_TOKEN.md`](docs/security/CLI_TOKEN.md), [`docs/security/ROUTE_GUARD_TIERS.md`](docs/security/ROUTE_GUARD_TIERS.md), [`docs/security/ERROR_SANITIZATION.md`](docs/security/ERROR_SANITIZATION.md), [`docs/security/PUBLIC_CREDS.md`](docs/security/PUBLIC_CREDS.md)
 - **Ops कागजातहरू** : [`docs/ops/SQLITE_RUNTIME.md`](docs/ops/SQLITE_RUNTIME.md)
-- **मुद्दाहरू** : [github.com/cheaper-inference/NexusAI/issues](https://github.com/cheaper-inference/NexusAI/issues)
+- **मुद्दाहरू** : [github.com/kumarsumit68439-code/nexus-ai/issues](https://github.com/kumarsumit68439-code/nexus-ai/issues)

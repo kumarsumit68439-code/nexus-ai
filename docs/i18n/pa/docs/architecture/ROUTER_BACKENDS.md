@@ -4,7 +4,7 @@
 
 ---
 
-> **ਸਥਿਤੀ:** ਸਵੀਕਾਰ ਕੀਤਾ ·** ਸੰਦਰਭ:** [#5670](https://github.com/cheaper-inference/NexusAI/issues/5670), [#5603](https://github.com/cheaper-inference/NexusAI/issues/5603) ·** ਇਕਰਾਰਨਾਮਾ:** `domain/routing/routerBackends.ts` (ਟਾਈਪ ਕੀਤੀ ਰਜਿਸਟਰੀ — ਕੋਡ [#5868](https://github.com/cheaper-inference/NexusAI/pull/5868) ਨਾਲ ਲੈਂਡ ਕਰਦਾ ਹੈ)
+> **ਸਥਿਤੀ:** ਸਵੀਕਾਰ ਕੀਤਾ ·** ਸੰਦਰਭ:** [#5670](https://github.com/kumarsumit68439-code/nexus-ai/issues/5670), [#5603](https://github.com/kumarsumit68439-code/nexus-ai/issues/5603) ·** ਇਕਰਾਰਨਾਮਾ:** `domain/routing/routerBackends.ts` (ਟਾਈਪ ਕੀਤੀ ਰਜਿਸਟਰੀ — ਕੋਡ [#5868](https://github.com/kumarsumit68439-code/nexus-ai/pull/5868) ਨਾਲ ਲੈਂਡ ਕਰਦਾ ਹੈ)
 
 ਇਹ ADR ਇਹ ਦਰਸਾਉਂਦਾ ਹੈ ਕਿ ਕਿਵੇਂ `ts` (ਮੂਲ), `bifrost`, `cliproxy`, `9router`, ਅਤੇ VibeProxy-ਅਨੁਕੂਲ ਇੰਜਣ ਇੱਕ ਦੂਜੇ ਨਾਲ ਸੰਬੰਧਿਤ ਹਨ, ਇਸਲਈ ਯੋਗਦਾਨਕਰਤਾ ਦੋ ਚੀਜ਼ਾਂ ਨੂੰ ਜੋੜਨਾ ਬੰਦ ਕਰ ਦਿੰਦੇ ਹਨ ਜੋ ਆਰਕੀਟੈਕਚਰਲ ਤੌਰ 'ਤੇ ਵੱਖਰੀਆਂ ਹਨ। ਇਹ ਰਾਊਟਰ-ਬੈਕਐਂਡ-ਰਜਿਸਟ੍ਰੀ ਦੇ ਕੰਮ ਦੁਆਰਾ ਪੇਸ਼ ਕੀਤੀ ਗਈ ਟਾਈਪ ਰਜਿਸਟਰੀ ਨੂੰ ਉਸ ਮਾਡਲ ਲਈ ਸੱਚਾਈ ਦੇ ਇੱਕਲੇ ਸਰੋਤ ਵਜੋਂ ਦਸਤਾਵੇਜ਼ ਦਿੰਦਾ ਹੈ।
 
@@ -33,7 +33,7 @@
 
 ## ਰਜਿਸਟਰੀ — ਸੱਚ ਦਾ ਸਿੰਗਲ ਸਰੋਤ
 
-`domain/routing/routerBackends.ts` ਇਕਰਾਰਨਾਮਾ ( [#5868](https://github.com/cheaper-inference/NexusAI/pull/5868) ਦੇ ਨਾਲ ਕੋਡ ਲੈਂਡਜ਼) ਹਰ ਇੰਜਣ ਨੂੰ ਇੱਕ ਵਾਰ ਘੋਸ਼ਿਤ ਕਰਦਾ ਹੈ, ਇਸਦੇ ਜੀਵਨ ਚੱਕਰ, ਸਮਰੱਥਾਵਾਂ, ਸੇਵਾ ਪਛਾਣ, ਡਿਫਾਲਟ ਪੋਰਟ, ਸਿਹਤ ਸੰਰਚਨਾ, ਅਤੇ ਟੈਲੀਮੈਟਰੀ ਸਹਾਇਤਾ ਦੇ ਨਾਲ। ਖਪਤਕਾਰ ਹਰੇਕ ਸਾਈਡਕਾਰ ਨੂੰ ਵਿਸ਼ੇਸ਼-ਕੇਸ ਕਰਨ ਦੀ ਬਜਾਏ `getRouterBackend(id)`, `listRouterBackends()`, ਅਤੇ `listRouterBackendsByCapability(cap)` ਦੁਆਰਾ ਇੰਜਣਾਂ ਨੂੰ ਦੇਖਦੇ ਹਨ।
+`domain/routing/routerBackends.ts` ਇਕਰਾਰਨਾਮਾ ( [#5868](https://github.com/kumarsumit68439-code/nexus-ai/pull/5868) ਦੇ ਨਾਲ ਕੋਡ ਲੈਂਡਜ਼) ਹਰ ਇੰਜਣ ਨੂੰ ਇੱਕ ਵਾਰ ਘੋਸ਼ਿਤ ਕਰਦਾ ਹੈ, ਇਸਦੇ ਜੀਵਨ ਚੱਕਰ, ਸਮਰੱਥਾਵਾਂ, ਸੇਵਾ ਪਛਾਣ, ਡਿਫਾਲਟ ਪੋਰਟ, ਸਿਹਤ ਸੰਰਚਨਾ, ਅਤੇ ਟੈਲੀਮੈਟਰੀ ਸਹਾਇਤਾ ਦੇ ਨਾਲ। ਖਪਤਕਾਰ ਹਰੇਕ ਸਾਈਡਕਾਰ ਨੂੰ ਵਿਸ਼ੇਸ਼-ਕੇਸ ਕਰਨ ਦੀ ਬਜਾਏ `getRouterBackend(id)`, `listRouterBackends()`, ਅਤੇ `listRouterBackendsByCapability(cap)` ਦੁਆਰਾ ਇੰਜਣਾਂ ਨੂੰ ਦੇਖਦੇ ਹਨ।
 
 | ਬੈਕਐਂਡ      | ਜੀਵਨ ਚੱਕਰ    | ਸੇਵਾ (ਧੁਰਾ A) | ਰੀਲੇਅ ਬੈਕਐਂਡ (ਧੁਰਾ B) | ਸਿਹਤ          | ਪੂਰਵ-ਨਿਰਧਾਰਤ ਪੋਰਟ |
 | ----------- | ------------ | ------------- | --------------------- | ------------- | ----------------- |
@@ -43,7 +43,7 @@
 | `9router`   | `supervised` | `9router`     | — (ਪ੍ਰਦਾਤਾ)           | `/api/health` | 20130             |
 | `vibeproxy` | `external`   | —             | — (ਪ੍ਰਦਾਤਾ ਅਡਾਪਟਰ)    | `/v1/models`  | —                 |
 
-¹ ਇੱਕ `supervised` ਏਮਬੈਡਡ ਸੇਵਾ ( `/api/services/bifrost/` ਤੋਂinstallable/startable ) ਲਈ Bifrost ਦਾ ਪ੍ਰਚਾਰ [#5817](https://github.com/cheaper-inference/NexusAI/pull/5817) ਵਿੱਚ ਟਰੈਕ ਕੀਤਾ ਗਿਆ ਹੈ; ਜਦੋਂ ਤੱਕ ਇਹ ਅਭੇਦ ਨਹੀਂ ਹੋ ਜਾਂਦਾ, Bifrost `external` -only ਹੈ (ਕੇਵਲ `BIFROST_BASE_URL` ਦੁਆਰਾ ਪਹੁੰਚਯੋਗ)।
+¹ ਇੱਕ `supervised` ਏਮਬੈਡਡ ਸੇਵਾ ( `/api/services/bifrost/` ਤੋਂinstallable/startable ) ਲਈ Bifrost ਦਾ ਪ੍ਰਚਾਰ [#5817](https://github.com/kumarsumit68439-code/nexus-ai/pull/5817) ਵਿੱਚ ਟਰੈਕ ਕੀਤਾ ਗਿਆ ਹੈ; ਜਦੋਂ ਤੱਕ ਇਹ ਅਭੇਦ ਨਹੀਂ ਹੋ ਜਾਂਦਾ, Bifrost `external` -only ਹੈ (ਕੇਵਲ `BIFROST_BASE_URL` ਦੁਆਰਾ ਪਹੁੰਚਯੋਗ)।
 
 `capabilities` (`chat`, `responses`, `streaming`, `tools`, `vision`, `oauth-backed`, `dashboard-embed`, `model-sync`, `native-hot-path`) ਕਾਲਰਾਂ ਨੂੰ ਇਸ ਦੁਆਰਾ ਫਿਲਟਰ ਕਰਨ ਦਿਓ ਕਿ ਇੱਕ ਇੰਜਣ ਅਸਲ ਵਿੱਚ ਕੀ ਕਰ ਸਕਦਾ ਹੈ ਨਾ ਕਿ ਹਾਰਡ-ਕੋਡਿੰਗ ਪ੍ਰਤੀ-ਆਈਡੀ ਸ਼ਾਖਾਵਾਂ ਦੀ ਬਜਾਏ।
 
@@ -101,7 +101,7 @@
   - `ts` / ਪੋਸਟ-ਫਾਲਬੈਕ: ਮੂਲ `open-sse` translator/executor ਪਾਈਪਲਾਈਨ।
 - **ਠੰਡਾ ਪੈਣਾ:** `bifrostCooldown.ts` ਵਿੱਚ per-`baseUrl` ਅਸਫਲਤਾ ਠੰਡਾ.
 
-ਚੋਣ ਹੈ** ਅੱਜ ਰੀਲੇਅ ਪੱਧਰ 'ਤੇ ਸਭ-ਜਾਂ ਕੁਝ ਵੀ ਨਹੀਂ** — `release/v3.8.43` ਤੇ ਕੋਈ ਪ੍ਰਤੀ-ਪ੍ਰਦਾਤਾ ਜਾਂ ਪ੍ਰਤੀ-ਬੇਨਤੀ ਇੰਜਨ ਸਵੈਪ ਨਹੀਂ ਹੈ। ਪ੍ਰਤੀ-ਬੇਨਤੀ ਗੇਟ ਨੂੰ ਸਾਈਡਕਾਰ-ਮੈਨੀਫੈਸਟ ਕੰਮ ( [#5869](https://github.com/cheaper-inference/NexusAI/pull/5869) ਮੈਨੀਫੈਸਟ + [#5870](https://github.com/cheaper-inference/NexusAI/pull/5870) `shouldTryBifrostForRequest`) ਦੁਆਰਾ ਜੋੜਿਆ ਜਾ ਰਿਹਾ ਹੈ, ਜੋ `auto` Bifrost ਰਾਹੀਂ ਸਿਰਫ਼ ਮੈਨੀਫੈਸਟ-ਯੋਗ ਪ੍ਰਦਾਤਾਵਾਂ ਨੂੰ ਰੂਟ ਕਰਨ ਦਿੰਦਾ ਹੈ।
+ਚੋਣ ਹੈ** ਅੱਜ ਰੀਲੇਅ ਪੱਧਰ 'ਤੇ ਸਭ-ਜਾਂ ਕੁਝ ਵੀ ਨਹੀਂ** — `release/v3.8.43` ਤੇ ਕੋਈ ਪ੍ਰਤੀ-ਪ੍ਰਦਾਤਾ ਜਾਂ ਪ੍ਰਤੀ-ਬੇਨਤੀ ਇੰਜਨ ਸਵੈਪ ਨਹੀਂ ਹੈ। ਪ੍ਰਤੀ-ਬੇਨਤੀ ਗੇਟ ਨੂੰ ਸਾਈਡਕਾਰ-ਮੈਨੀਫੈਸਟ ਕੰਮ ( [#5869](https://github.com/kumarsumit68439-code/nexus-ai/pull/5869) ਮੈਨੀਫੈਸਟ + [#5870](https://github.com/kumarsumit68439-code/nexus-ai/pull/5870) `shouldTryBifrostForRequest`) ਦੁਆਰਾ ਜੋੜਿਆ ਜਾ ਰਿਹਾ ਹੈ, ਜੋ `auto` Bifrost ਰਾਹੀਂ ਸਿਰਫ਼ ਮੈਨੀਫੈਸਟ-ਯੋਗ ਪ੍ਰਦਾਤਾਵਾਂ ਨੂੰ ਰੂਟ ਕਰਨ ਦਿੰਦਾ ਹੈ।
 
 ## ਡੈਸ਼ਬੋਰਡ ਇੰਟੀਗ੍ਰੇਸ਼ਨ
 

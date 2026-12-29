@@ -1,6 +1,6 @@
 [Unit]
 Description=NexusAI AI gateway
-Documentation=https://github.com/cheaper-inference/NexusAI
+Documentation=https://github.com/kumarsumit68439-code/nexus-ai
 After=docker.service network-online.target
 Requires=docker.service
 Wants=network-online.target

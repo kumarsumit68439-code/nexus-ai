@@ -69,16 +69,16 @@ scrolling with list padding. Normalization remains cached by options across succ
 
 The verified official results below apply to reference head `5196d090`, not a later commit:
 
-- [Docs Sync passed](https://github.com/cheaper-inference/NexusAI/actions/runs/42452304925/job/128652279573)
+- [Docs Sync passed](https://github.com/kumarsumit68439-code/nexus-ai/actions/runs/42452304925/job/128652279573)
   with 80 inherited drift items and zero added. The existing frozen-base workflow makes translation
   mirrors advisory on PRs and refreshes them in a post-merge batch; push/nightly/release/full-dispatch
   strict checks remain in place. This PR does not weaken or alter that policy. The historical strict
   full-dispatch failure is not relabeled as a pass.
-- [Coverage passed](https://github.com/cheaper-inference/NexusAI/actions/runs/42452304925/job/128667978720):
+- [Coverage passed](https://github.com/kumarsumit68439-code/nexus-ai/actions/runs/42452304925/job/128667978720):
   86.54% statements/lines, 90.34% functions, 83.45% branches. Build, eight unit shards, UI/Vitest,
   Security, Lint, i18n, test policy and extended quality also passed. Ordinary PR E2E/integration
   jobs were skipped by the existing policy.
-- [Quality remains blocked](https://github.com/cheaper-inference/NexusAI/actions/runs/42452304925/job/128678781657)
+- [Quality remains blocked](https://github.com/kumarsumit68439-code/nexus-ai/actions/runs/42452304925/job/128678781657)
   on the repository-wide CodeQL count, 10 open alerts versus the frozen ceiling of 6. The numeric
   ratchet itself passed 59 metrics, with 15 improved. The alert counter is not scoped to this PR's
   commit, so this does not establish that this change introduced four vulnerabilities.

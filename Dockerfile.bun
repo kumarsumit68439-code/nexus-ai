@@ -121,7 +121,7 @@ FROM runtime-os AS runner-base
 LABEL org.opencontainers.image.title="nexusai" \
   org.opencontainers.image.description="Unified AI proxy — route any LLM through one endpoint (Bun Native)" \
   org.opencontainers.image.url="https://nexusai.online" \
-  org.opencontainers.image.source="https://github.com/cheaper-inference/NexusAI" \
+  org.opencontainers.image.source="https://github.com/kumarsumit68439-code/nexus-ai" \
   org.opencontainers.image.licenses="MIT"
 
 WORKDIR /app

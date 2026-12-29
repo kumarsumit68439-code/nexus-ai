@@ -1,4 +1,4 @@
-import { isCheaperInferenceBatchVariant } from "@nexusai/open-sse/config/providers/registry/cheaperinference/modelPolicy";
+import { isCheaperInferenceBatchVariant } from "@nexusai/open-sse/config/providers/registry/kumarsumit68439-code/modelPolicy";
 import { getAllSyncedAvailableModels } from "@/lib/db/models";
 import { enrichCursorCatalog, getActiveSyncedCatalog } from "@/lib/db/models/activeSyncedCatalog";
 import { isAuthenticated } from "@/shared/utils/apiAuth";

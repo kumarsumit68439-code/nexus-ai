@@ -71,7 +71,7 @@ Codex (`<environment_context><cwd>`) และ OpenCode (`x-opencode-session`) �
 | ส่วนหัว                    | ค่า                                                                    |
 | -------------------------- | ---------------------------------------------------------------------- |
 | `x-nexusai-project`      | ชื่อโครงการ เช่น `nexusai`                                           |
-| `x-nexusai-project-repo` | รีโมตที่ทำให้เป็นมาตรฐาน เช่น `github.com/cheaper-inference/NexusAI` |
+| `x-nexusai-project-repo` | รีโมตที่ทำให้เป็นมาตรฐาน เช่น `github.com/kumarsumit68439-code/nexus-ai` |
 
 ทั้งสองอ่านเพื่อระบุแหล่งที่มาเท่านั้น พวกเขาจะไม่ถูกส่งต่อไปยังผู้ให้บริการต้นทาง
 

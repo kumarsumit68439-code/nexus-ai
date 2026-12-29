@@ -9,7 +9,7 @@ const auditedNotes = [
   { id: "featherless-ai", fact: /prepaid, with top-ups starting at \$5/, hasFree: false },
   { id: "together", fact: /\$15 first credit purchase and \$5 minimum top-ups/, hasFree: false },
   {
-    id: "cheaperinference",
+    id: "kumarsumit68439-code",
     fact: /Wallet funding starts at \$25\. Selected models are listed at zero cost/,
     hasFree: undefined,
   },

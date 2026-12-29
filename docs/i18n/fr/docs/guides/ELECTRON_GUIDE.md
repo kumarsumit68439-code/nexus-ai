@@ -39,7 +39,7 @@ Confirmé par `electron/package.json`:
 | `electron-builder`           | `^26.18.0`                                                             |
 | `electron-updater`           | `^6.8.11`                                                              |
 | `better-sqlite3`             | root `^13.0.3` (Node-API préconstruit — sans reconstruction Electron ) |
-| Version de l'application     | `3.8.56`                                                               |
+| Version de l'application     | `1.0.0`                                                               |
 | Identifiant de l'application | `online.nexusai.desktop`                                             |
 | Nom du produit               | `NexusAI`                                                            |
 
@@ -208,7 +208,7 @@ Réglé via `session.defaultSession.webRequest.onHeadersReceived`. Directives no
 
 ## Mise à jour automatique
 
-Utilise `electron-updater` avec le fournisseur GitHub (`cheaper-inference/NexusAI`).
+Utilise `electron-updater` avec le fournisseur GitHub (`kumarsumit68439-code/nexus-ai`).
 
 - `autoDownload = false`, `autoInstallOnAppQuit = true`
 - Événements transmis au moteur de rendu via `update-status` IPC: `checking`, `available`, `not-available`, `downloading` (avec `percent`), `downloaded`, `error`
@@ -327,7 +327,7 @@ Terrain d'artefacts à `electron/dist-electron/`:
 - `NexusAI-X.Y.Z-mac.dmg`, `NexusAI-X.Y.Z-arm64-mac.dmg` (macOS)
 - `NexusAI-X.Y.Z.AppImage`, `nexusai-desktop_X.Y.Z_amd64.deb` (Linux)
 
-Les versions sont publiées dans GitHub Releases (`cheaper-inference/NexusAI`), où `electron-updater` vérifie également les nouvelles versions.
+Les versions sont publiées dans GitHub Releases (`kumarsumit68439-code/nexus-ai`), où `electron-updater` vérifie également les nouvelles versions.
 
 ## Dépannage
 

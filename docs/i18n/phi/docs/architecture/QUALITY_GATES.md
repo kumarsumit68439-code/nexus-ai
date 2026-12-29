@@ -524,7 +524,7 @@ Ang mga command sa likod nito:
   at `check:agent-skills-sync`; nilalaktawan sa `--check` at kapag inalis ito ng `--only`;
   ang failure ay exit 2). Ang `changelog` step ay opt-in (`--with-changelog`, release profile lamang). Hindi kailanman hinahawakan ng `--profile=nightly`
   ang isang version claim. Gamit ang `-- --check`, walang isinusulat ang command at nag-e-exit ito sa 1 kapag may file na magbabago o may managed value na nangangailangan ng manu-manong pag-edit (parehong inililista); exit 2 kapag may infrastructure failure. Ini-print ng `--json` ang resulta bilang JSON. Pinagsasama ng `docker-pulls` step ang bilang ng pulls ng
-  `diegosouzapw/nexusai` at `cheaperinference/nexusai` sa Docker Hub at isinusulat ang naka-format na badge sa `docs/badges/docker-pulls.json`. Nilalaktawan ang step sa `--check`, at nagpapatuloy ang refresh nang hindi binabago ang umiiral na badge file kung mabigo ang isang Docker Hub request.
+  `kumarsumit68439-code/nexusai` at `kumarsumit68439-code/nexusai` sa Docker Hub at isinusulat ang naka-format na badge sa `docs/badges/docker-pulls.json`. Nilalaktawan ang step sa `--check`, at nagpapatuloy ang refresh nang hindi binabago ang umiiral na badge file kung mabigo ang isang Docker Hub request.
 - Ang `docs/reference/derived-facts.json` ay snapshot ng facts na ginamit ng huling refresh. Ang refresh lamang ang sumusulat dito. Binabasa ito ng mga README SVG generator, at ikinukumpara ng mga unit test sa oras ng PR ang committed docs at mga generated file dito — hindi kailanman sa live code. Ang nag-iisang live comparison ng suite ay "the release refresh closes the cycle" sa
   `tests/unit/check-docs-counts-sync.test.ts`: gamit ang live facts, ang rewrite plan ng refresh na inilapat sa memory ay walang iniuulat na STRICT drift, at walang binabago ang muling pagpaplano.
 
@@ -825,7 +825,7 @@ measurement. Ang pag-on nito sa `nightly-release-green.yml` ay nangangailangan d
 ng ratchet ang pagsusuri at iuulat ng item na "hindi nasukat".
 
 Binabasa ng release scope ang **estado ng repo, na nire-refresh ayon sa schedule — hindi bawat PR.**
-Iniuulat ng `gh api repos/cheaper-inference/NexusAI/code-scanning/default-setup` ang
+Iniuulat ng `gh api repos/kumarsumit68439-code/nexus-ai/code-scanning/default-setup` ang
 `state: configured`, `schedule: weekly`: default-setup scan ito ng GitHub, hindi analysis sa
 bawat push. Bunga nito: pagkatapos ma-merge ang PR na **nagtatama** ng mga alert, patuloy na
 binabasa ng release scope ang luma at mas mataas na bilang hanggang sa tumakbo ang susunod na

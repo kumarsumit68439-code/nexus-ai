@@ -202,7 +202,7 @@ Dodirne točke:
 
 - `open-sse/executors/antigravity.ts` — čita `process.env.ANTIGRAVITY_CREDITS`
 - `src/lib/oauth/providers/antigravity.ts` — credential vodovod
-- Izvorno izvješće o incidentu: Rasprava [#1183](https://github.com/cheaper-inference/NexusAI/discussions/1183)
+- Izvorno izvješće o incidentu: Rasprava [#1183](https://github.com/kumarsumit68439-code/nexus-ai/discussions/1183)
 
 ### Dodatna Go TLS prikolica za `cli` profil
 

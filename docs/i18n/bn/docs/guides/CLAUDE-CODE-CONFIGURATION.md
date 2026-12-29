@@ -71,7 +71,7 @@ Codex (`<environment_context><cwd>`) এবং OpenCode (`x-opencode-session`) �
 | হেডার                      | মান                                                                |
 | -------------------------- | ------------------------------------------------------------------ |
 | `x-nexusai-project`      | প্রকল্পের নাম, যেমন `nexusai`                                    |
-| `x-nexusai-project-repo` | সাধারণীকৃত দূরবর্তী, যেমন `github.com/cheaper-inference/NexusAI` |
+| `x-nexusai-project-repo` | সাধারণীকৃত দূরবর্তী, যেমন `github.com/kumarsumit68439-code/nexus-ai` |
 
 উভয়ই শুধুমাত্র অ্যাট্রিবিউশনের জন্য পড়া হয়; সেগুলি কখনই আপস্ট্রিম প্রদানকারীর কাছে পাঠানো হয় না।
 

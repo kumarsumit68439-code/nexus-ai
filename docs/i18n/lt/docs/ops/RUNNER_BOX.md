@@ -71,7 +71,7 @@ Numatytasis vykdyklės `KillMode=process` palieka
 paleidžiamas iš naujo — našlaičiu likęs komponavimo procesas toliau naudoja RAM ir
 CPU, nors su juo nesusieta jokia užduotis. Kiekvienas NexusAI vienetas turi
 papildomą konfigūraciją
-(`/etc/systemd/system/actions.runner.diegosouzapw-NexusAI.<name>.service.d/10-killmode.conf`)
+(`/etc/systemd/system/actions.runner.kumarsumit68439-code-NexusAI.<name>.service.d/10-killmode.conf`)
 su `KillMode=mixed`: pirmiausia klausytojui siunčiamas SIGTERM, o pasiekus
 `TimeoutStop` visai cgroup siunčiamas SIGKILL. Ji įsigalioja kitą kartą paleidus
 vienetą iš naujo — iš naujo paleiskite **po vieną vykdyklę, tik kai ji

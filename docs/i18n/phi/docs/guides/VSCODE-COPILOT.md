@@ -8,13 +8,13 @@
 
 |                                |                                                                                                                                                           |
 | ------------------------------ | --------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| **I-install (VS Code)**        | [Marketplace → `diegosouzapw.omnicopilot`](https://marketplace.visualstudio.com/items?itemName=diegosouzapw.omnicopilot)                                  |
-| **I-install (Buksan ang VSX)** | [Ang bukas na VSX](https://open-vsx.org/extension/diegosouzapw/omnicopilot) — ay nangangailangan ng katugmang tagapagbigay ng modelo ng wika at chat APIs |
+| **I-install (VS Code)**        | [Marketplace → `kumarsumit68439-code.omnicopilot`](https://marketplace.visualstudio.com/items?itemName=kumarsumit68439-code.omnicopilot)                                  |
+| **I-install (Buksan ang VSX)** | [Ang bukas na VSX](https://open-vsx.org/extension/kumarsumit68439-code/omnicopilot) — ay nangangailangan ng katugmang tagapagbigay ng modelo ng wika at chat APIs |
 | **Pinagmulan / isyu**          | [github.com/cheaper-inference/OmniCopilot](https://github.com/cheaper-inference/OmniCopilot) (MIT)                                                        |
 | **Nangangailangan**            | VS Code 1.104 + (1.122 + para gamitin ito nang walang GitHub sign-in o Copilot plan)                                                                      |
 | **Kasalukuyang release**       | OmniCopilot v1.5.5 sa parehong mga tindahan (inilabas noong 2026-12-13)                                                                                   |
 
-Naka-on ang snapshot ng tindahan** 2026-12-02 (13:25 UTC)** , kasalukuyang release:** 54,469 Marketplace na pag-install** at** 23,856 Buksan ang VSX download** . Ito ay iba't ibang sukatan ng tindahan, hindi isang pinagsamang bilang ng user. Mga Pinagmulan: [Marketplace](https://marketplace.visualstudio.com/items?itemName=diegosouzapw.omnicopilot) at [Open VSX API](https://open-vsx.org/api/diegosouzapw/omnicopilot/latest).
+Naka-on ang snapshot ng tindahan** 2026-12-02 (13:25 UTC)** , kasalukuyang release:** 54,469 Marketplace na pag-install** at** 23,856 Buksan ang VSX download** . Ito ay iba't ibang sukatan ng tindahan, hindi isang pinagsamang bilang ng user. Mga Pinagmulan: [Marketplace](https://marketplace.visualstudio.com/items?itemName=kumarsumit68439-code.omnicopilot) at [Open VSX API](https://open-vsx.org/api/kumarsumit68439-code/omnicopilot/latest).
 
 Ang pagkakaroon ng bukas na VSX ay hindi mismo nagtatatag ng pagiging tugma sa bawat editor na gumagamit ng pagpapatala na iyon. Suriin ang chat ng editor at suporta API na modelo ng wika.
 
@@ -90,7 +90,7 @@ npm start
 | `npm install -g nexusai` | Ang na-publish na package ay nagpapadala ng prebuilt na bundle — build mula sa pinagmulan                                                       |
 | larawan Docker             | `docker build --build-arg DASHBOARD_ALLOW_EMBED=vscode -t nexusai:embed .` — ang prebuilt na larawan sa Docker Hub ay hindi naka-embed-enable |
 
-Kung walang naka-embed na build, tumangging mag-frame ang page, nade-detect iyon ng extension mula sa mga header ng tugon at bumabalik sa panlabas na browser — walang masisira, at sinabi nito nang isang beses. Tingnan ang [`ENVIRONMENT.md`](../reference/ENVIRONMENT.md) at i-isyu ang [#10273](https://github.com/cheaper-inference/NexusAI/issues/10273).
+Kung walang naka-embed na build, tumangging mag-frame ang page, nade-detect iyon ng extension mula sa mga header ng tugon at bumabalik sa panlabas na browser — walang masisira, at sinabi nito nang isang beses. Tingnan ang [`ENVIRONMENT.md`](../reference/ENVIRONMENT.md) at i-isyu ang [#10273](https://github.com/kumarsumit68439-code/nexus-ai/issues/10273).
 
 ---
 

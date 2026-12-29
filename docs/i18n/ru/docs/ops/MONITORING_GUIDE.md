@@ -221,7 +221,7 @@ livenessProbe:
 
 **Не** точка кубелет** живость** в `/api/monitoring/health`. Этот путь действительно работает DB/monitoring и дает ложное срабатывание под нагрузкой.
 
-Связанные темы: [#10052](https://github.com/cheaper-inference/NexusAI/issues/10052) (проверяет, пока цикл событий занят), [#9685](https://github.com/cheaper-inference/NexusAI/issues/9685) / [#10055](https://github.com/cheaper-inference/NexusAI/pull/10055) (сборщик цен каталога), [#10117](https://github.com/cheaper-inference/NexusAI/issues/10117) (сборщик количества токенов сжатия).
+Связанные темы: [#10052](https://github.com/kumarsumit68439-code/nexus-ai/issues/10052) (проверяет, пока цикл событий занят), [#9685](https://github.com/kumarsumit68439-code/nexus-ai/issues/9685) / [#10055](https://github.com/kumarsumit68439-code/nexus-ai/pull/10055) (сборщик цен каталога), [#10117](https://github.com/kumarsumit68439-code/nexus-ai/issues/10117) (сборщик количества токенов сжатия).
 
 ### сторожевой таймер systemd (замороженный цикл событий)
 

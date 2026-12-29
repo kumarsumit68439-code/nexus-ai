@@ -21,15 +21,15 @@ npm install -g nexusai
 ### Επιλογή Β: Docker
 
 ```bash
-docker run -d --name nexusai -p 20128:20128 cheaperinference/nexusai:latest
+docker run -d --name nexusai -p 20128:20128 kumarsumit68439-code/nexusai:latest
 ```
 
-`:latest` είναι το υψηλότερο** δημοσιευμένο** σταθερό SemVer. Το κάνει** δεν** track git `main`. Καρφιτσώστε `cheaperinference/nexusai:X.Y.Z` για GitOps. Δείτε [Ετικέτες εικόνας / Κανάλια έκδοσης](../guides/DOCKER_GUIDE.md#release-channels).
+`:latest` είναι το υψηλότερο** δημοσιευμένο** σταθερό SemVer. Το κάνει** δεν** track git `main`. Καρφιτσώστε `kumarsumit68439-code/nexusai:X.Y.Z` για GitOps. Δείτε [Ετικέτες εικόνας / Κανάλια έκδοσης](../guides/DOCKER_GUIDE.md#release-channels).
 
 ### Επιλογή Γ: Από την πηγή
 
 ```bash
-git clone https://github.com/cheaper-inference/NexusAI.git
+git clone https://github.com/kumarsumit68439-code/nexus-ai.git
 cd NexusAI
 npm install
 npm run dev
@@ -164,4 +164,4 @@ nexusai launch-codex --model auto
 
 - **[Αντιμετώπιση προβλημάτων](../guides/TROUBLESHOOTING.md)** — Συνήθη προβλήματα και επιδιορθώσεις
 - **[Discord](https://discord.gg/U47eFqAXCn)** — Κοινοτική υποστήριξη
-- **[Ζητήματα GitHub](https://github.com/cheaper-inference/NexusAI/issues)** — Αναφορά σφαλμάτων
+- **[Ζητήματα GitHub](https://github.com/kumarsumit68439-code/nexus-ai/issues)** — Αναφορά σφαλμάτων

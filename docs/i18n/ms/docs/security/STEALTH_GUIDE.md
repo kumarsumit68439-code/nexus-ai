@@ -193,7 +193,7 @@ Titik sentuh:
 
 - `open-sse/executors/antigravity.ts` — membaca `process.env.ANTIGRAVITY_CREDITS`
 - paip kelayakan `src/lib/oauth/providers/antigravity.ts` —
-- Laporan kejadian asal: Perbincangan [#1183](https://github.com/cheaper-inference/NexusAI/discussions/1183)
+- Laporan kejadian asal: Perbincangan [#1183](https://github.com/kumarsumit68439-code/nexus-ai/discussions/1183)
 
 ### Go TLS sidecar pilihan untuk profil `cli`
 

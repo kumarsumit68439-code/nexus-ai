@@ -215,7 +215,7 @@ livenessProbe:
 
 **Non farlo** punto kubelet** vivacità** a `/api/monitoring/health`. Quel percorso funziona davvero DB/monitoring e sarà falso positivo sotto carico.
 
-Correlati: [#10052](https://github.com/cheaper-inference/NexusAI/issues/10052) (sonda mentre il loop degli eventi è occupato), [#9685](https://github.com/cheaper-inference/NexusAI/issues/9685) / [#10055](https://github.com/cheaper-inference/NexusAI/pull/10055) (maiale dei prezzi del catalogo), [#10117](https://github.com/cheaper-inference/NexusAI/issues/10117) (maiale del conteggio dei token di compressione).
+Correlati: [#10052](https://github.com/kumarsumit68439-code/nexus-ai/issues/10052) (sonda mentre il loop degli eventi è occupato), [#9685](https://github.com/kumarsumit68439-code/nexus-ai/issues/9685) / [#10055](https://github.com/kumarsumit68439-code/nexus-ai/pull/10055) (maiale dei prezzi del catalogo), [#10117](https://github.com/kumarsumit68439-code/nexus-ai/issues/10117) (maiale del conteggio dei token di compressione).
 
 ### watchdog systemd (loop di eventi congelato)
 

@@ -1,1 +1,1 @@
-- **fix(v1):** `/v1/search` and `/v1/web/fetch` honor the `x-nexusai-connection` header pin and route the request to the specified single connection ([#24044](https://github.com/cheaper-inference/NexusAI/pull/24044))
+- **fix(v1):** `/v1/search` and `/v1/web/fetch` honor the `x-nexusai-connection` header pin and route the request to the specified single connection ([#24044](https://github.com/kumarsumit68439-code/nexus-ai/pull/24044))

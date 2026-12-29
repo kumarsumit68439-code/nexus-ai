@@ -94,7 +94,7 @@ opt-in.
 
 ## 4. Isang proseso na mahabang `/v1/responses` (healthy-headroom)
 
-idinagdag [#10437](https://github.com/cheaper-inference/NexusAI/pull/10437) `tryAcquireHealthyHeadroom` kaya tinatanggap ang pangalawang structurally-heavy na kahilingan kapag ang heap ay nasa ibaba `NEXUSAI_CHAT_ADMISSION_HEAP_SHED_RATIO`. Ang BYTE path na ginagamit ng `admitChatRequest` (mga katawan ≥ `NEXUSAI_CHAT_LARGE_BODY_BYTES`, default na 256 KiB, kabilang ang `POST /v1/responses`) ay gumagamit ng** pareho** tumakas.
+idinagdag [#10437](https://github.com/kumarsumit68439-code/nexus-ai/pull/10437) `tryAcquireHealthyHeadroom` kaya tinatanggap ang pangalawang structurally-heavy na kahilingan kapag ang heap ay nasa ibaba `NEXUSAI_CHAT_ADMISSION_HEAP_SHED_RATIO`. Ang BYTE path na ginagamit ng `admitChatRequest` (mga katawan ≥ `NEXUSAI_CHAT_LARGE_BODY_BYTES`, default na 256 KiB, kabilang ang `POST /v1/responses`) ay gumagamit ng** pareho** tumakas.
 
 Ito ang suportado** isang proseso** recipe para sa higit sa dalawang magkasabay na mahabang SSE `/v1/responses`: itaas ang pangunahing + healthy-headroom lamang hangga't pinapayagan ang heap at ang buong proseso ng inflight-byte na badyet (`NEXUSAI_CHAT_MAX_INFLIGHT_BYTES` / #10110). Sampu-sampung mahabang SSE na kliyente (40–50) ang tanong na iyon sa badyet ng memorya, hindi isang mahirap na limitasyon ng produkto na "max 2". Ang isang pressured heap ay nahuhulog pa rin na may retryable `503` kaya #7849 ay hindi bumalik.
 

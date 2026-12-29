@@ -242,7 +242,7 @@ nexusai setup-5dive --model failover-demo --auth-profile nexusai --agent worker1
 
 A na-enyefe igodo API 5 tinye na ya** stdin** (`--api-key=-`), ya mere ọ dịghị mgbe ọ na-apụta na `ps` mmepụta.
 
-Na-atụ profaịlụ na NexusAI** ngwakọta** kama otu ihe nlereanya bụ ihe na-eme ka ndị na-eweta ụgbọ mmiri ghara ịdaba: mgbe isi njedebe na-aga n'ihu n'etiti etiti ntụgharị na ọsọ ahụ e dekọrọ na [#11578](https://github.com/cheaper-inference/NexusAI/issues/11578), onye ọrụ ahụ mechara nzọụkwụ ya fọdụrụ na ọdịda ahụ ma ọ dịghị mgbe ọ ga-apụ n'anya.
+Na-atụ profaịlụ na NexusAI** ngwakọta** kama otu ihe nlereanya bụ ihe na-eme ka ndị na-eweta ụgbọ mmiri ghara ịdaba: mgbe isi njedebe na-aga n'ihu n'etiti etiti ntụgharị na ọsọ ahụ e dekọrọ na [#11578](https://github.com/kumarsumit68439-code/nexus-ai/issues/11578), onye ọrụ ahụ mechara nzọụkwụ ya fọdụrụ na ọdịda ahụ ma ọ dịghị mgbe ọ ga-apụ n'anya.
 
 ---
 

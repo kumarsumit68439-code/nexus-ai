@@ -71,7 +71,7 @@ Claude Code, geri yüklenen yapılandırmayı kullanarak yanıt vermelidir. Hala
 
 > NexusAI hâlâ çalışırken önce [istemci yapılandırmasını geri alın](#revert-client-configuration).
 
-Genel bir npm kurulumunda `nexusai uninstall` komutu (v3.8.56 +) bulunur. Varsa `nexusai` PM2 işlemini siler ve global npm paketini kaldırır. Kaynak kontrolünden aynı kaldırıcı `npm run uninstall` ve `npm run uninstall:full` olarak çalışır. `npm run uninstall` genel paketi atlar, bu nedenle `npm uninstall -g nexusai` ile birini kaldırın.
+Genel bir npm kurulumunda `nexusai uninstall` komutu (v1.0.0 +) bulunur. Varsa `nexusai` PM2 işlemini siler ve global npm paketini kaldırır. Kaynak kontrolünden aynı kaldırıcı `npm run uninstall` ve `npm run uninstall:full` olarak çalışır. `npm run uninstall` genel paketi atlar, bu nedenle `npm uninstall -g nexusai` ile birini kaldırın.
 
 ### Verilerinizi Saklayın
 
@@ -139,9 +139,9 @@ docker rm nexusai
 docker volume rm nexusai-data
 
 # (Optional) Remove the image
-docker rmi cheaperinference/nexusai:latest
+docker rmi kumarsumit68439-code/nexusai:latest
 # Older installs pulled the legacy name:
-docker rmi diegosouzapw/nexusai:latest
+docker rmi kumarsumit68439-code/nexusai:latest
 ```
 
 ### Docker Oluştur

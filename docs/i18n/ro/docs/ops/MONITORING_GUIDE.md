@@ -215,7 +215,7 @@ livenessProbe:
 
 **Nu** punctul kubelet** viaţă** `/api/monitoring/health`. Acea cale funcționează real DB/monitoring și va fi fals pozitivă la încărcare.
 
-Înrudit: [#10052](https://github.com/cheaper-inference/NexusAI/issues/10052) (sondează în timp ce bucla de evenimente este ocupată), [#9685](https://github.com/cheaper-inference/NexusAI/issues/9685) / [#10055](https://github.com/cheaper-inference/NexusAI/pull/10055) (preț de catalog), [#10117](https://github.com/cheaper-inference/NexusAI/issues/10117) (compression token-count hog).
+Înrudit: [#10052](https://github.com/kumarsumit68439-code/nexus-ai/issues/10052) (sondează în timp ce bucla de evenimente este ocupată), [#9685](https://github.com/kumarsumit68439-code/nexus-ai/issues/9685) / [#10055](https://github.com/kumarsumit68439-code/nexus-ai/pull/10055) (preț de catalog), [#10117](https://github.com/kumarsumit68439-code/nexus-ai/issues/10117) (compression token-count hog).
 
 ### systemd watchdog (buclă de evenimente înghețată)
 

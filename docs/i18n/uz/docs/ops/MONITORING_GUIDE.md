@@ -215,7 +215,7 @@ livenessProbe:
 
 **Bunday qilma** nuqta kubelet** tiriklik** `/api/monitoring/health`. Bu yo'l haqiqiy DB/monitoring ishlaydi va yuk ostida noto'g'ri ijobiy bo'ladi.
 
-Aloqador: [#10052](https://github.com/cheaper-inference/NexusAI/issues/10052) (hodisalar tsikli band bo'lganda tekshirishlar), [#9685](https://github.com/cheaper-inference/NexusAI/issues/9685) / [#10055](https://github.com/cheaper-inference/NexusAI/pull/10055) (katalog narxlari cho'chqasi), [#10117](https://github.com/cheaper-inference/NexusAI/issues/10117) (siqish tokenini hisoblash cho'chqasi).
+Aloqador: [#10052](https://github.com/kumarsumit68439-code/nexus-ai/issues/10052) (hodisalar tsikli band bo'lganda tekshirishlar), [#9685](https://github.com/kumarsumit68439-code/nexus-ai/issues/9685) / [#10055](https://github.com/kumarsumit68439-code/nexus-ai/pull/10055) (katalog narxlari cho'chqasi), [#10117](https://github.com/kumarsumit68439-code/nexus-ai/issues/10117) (siqish tokenini hisoblash cho'chqasi).
 
 ### systemd watchdog (muzlatilgan hodisalar davri)
 

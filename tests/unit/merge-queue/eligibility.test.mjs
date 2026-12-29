@@ -459,7 +459,7 @@ test("isBaseFrozen matches the exact branch name only", () => {
     ]),
     false
   );
-  assert.equal(isBaseFrozen(BASE, [issue("Release freeze: release/v3.8.55", null)]), false);
+  assert.equal(isBaseFrozen(BASE, [issue("Release freeze: release/v1.0.0", null)]), false);
   // "." in the base is literal, not a regex wildcard
   assert.equal(isBaseFrozen(BASE, [issue("Release freeze: release/v3x8x54")]), false);
   assert.equal(isBaseFrozen(BASE, []), false);

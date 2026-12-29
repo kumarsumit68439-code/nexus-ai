@@ -1,6 +1,6 @@
 ---
 title: "Relay Troubleshooting"
-version: 3.8.56
+version: 1.0.0
 lastUpdated: 2026-12-17
 ---
 

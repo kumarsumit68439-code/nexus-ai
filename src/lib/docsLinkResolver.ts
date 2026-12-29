@@ -1,8 +1,8 @@
 import path from "node:path";
 
-export const GITHUB_REPO_BLOB_URL = "https://github.com/cheaper-inference/NexusAI/blob/main";
+export const GITHUB_REPO_BLOB_URL = "https://github.com/kumarsumit68439-code/nexus-ai/blob/main";
 export const GITHUB_REPO_RAW_URL =
-  "https://raw.githubusercontent.com/cheaper-inference/NexusAI/main";
+  "https://raw.githubusercontent.com/kumarsumit68439-code/nexus-ai/main";
 
 /**
  * Resolves a doc link (e.g. `../routing/AUTO-COMBO.md#14-factors`, `./RESILIENCE_GUIDE.md`,

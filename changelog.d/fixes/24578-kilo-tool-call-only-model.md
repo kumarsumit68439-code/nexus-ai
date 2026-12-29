@@ -1,1 +1,1 @@
-- **fix(combo):** the automatic routes no longer pick `scaledown/toolcall:free` on Kilo Code. That model only returns tool calls and never a text answer. Asking for it by name still works ([#24578](https://github.com/cheaper-inference/NexusAI/pull/24578)).
+- **fix(combo):** the automatic routes no longer pick `scaledown/toolcall:free` on Kilo Code. That model only returns tool calls and never a text answer. Asking for it by name still works ([#24578](https://github.com/kumarsumit68439-code/nexus-ai/pull/24578)).

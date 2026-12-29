@@ -90,7 +90,7 @@ outra receber 503") é imposto incondicionalmente pelo sistema 1 e pelo sistema 
 
 ## 4. `/v1/responses` longo de um processo (headroom saudável)
 
-[#10437](https://github.com/cheaper-inference/NexusAI/pull/10437) adicionou `tryAcquireHealthyHeadroom` para que uma segunda solicitação estruturalmente pesada seja admitida quando o heap estiver abaixo de `NEXUSAI_CHAT_ADMISSION_HEAP_SHED_RATIO`. O caminho BYTE usado por `admitChatRequest` (corpos ≥ `NEXUSAI_CHAT_LARGE_BODY_BYTES`, padrão 256 KiB, incluindo `POST /v1/responses`) usa o** mesmo** escapar.
+[#10437](https://github.com/kumarsumit68439-code/nexus-ai/pull/10437) adicionou `tryAcquireHealthyHeadroom` para que uma segunda solicitação estruturalmente pesada seja admitida quando o heap estiver abaixo de `NEXUSAI_CHAT_ADMISSION_HEAP_SHED_RATIO`. O caminho BYTE usado por `admitChatRequest` (corpos ≥ `NEXUSAI_CHAT_LARGE_BODY_BYTES`, padrão 256 KiB, incluindo `POST /v1/responses`) usa o** mesmo** escapar.
 
 Este é o suportado** processo único** receita para mais de dois SSE longos simultâneos `/v1/responses`: aumente o headroom saudável + primário apenas até onde o heap e o orçamento de bytes em andamento de todo o processo (`NEXUSAI_CHAT_MAX_INFLIGHT_BYTES` / #10110) permitirem. Dezenas de clientes SSE longos (40–50) são essa questão de orçamento de memória, não um limite rígido de produto “máximo de 2”. Um heap pressionado ainda é eliminado com `503` reutilizável, então #7849 não retorna.
 

@@ -672,7 +672,7 @@ export function enrichCatalogModelEntry<T extends JsonRecord>(
     nextEntry.output_modalities = ["text"];
   } else if (
     (!Array.isArray(entry.input_modalities) ||
-      metadata.provider === "cheaperinference" ||
+      metadata.provider === "kumarsumit68439-code" ||
       metadata.provider === "cinf") &&
     metadata.modalities.input.length > 0
   ) {

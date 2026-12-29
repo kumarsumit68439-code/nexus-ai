@@ -548,7 +548,7 @@ test("schedules only hourly upstream runs and supports manual dispatch", () => {
   for (const job of Object.values(workflow.jobs)) {
     assert.ok(
       job.if.includes(
-        "github.event_name != 'schedule' || github.repository == 'cheaper-inference/NexusAI'"
+        "github.event_name != 'schedule' || github.repository == 'kumarsumit68439-code/nexus-ai'"
       )
     );
   }

@@ -64,7 +64,7 @@ const CRYPTO_SECRETS = {
  * Note: STORAGE_ENCRYPTION_KEY is no longer auto-generated in postinstall.
  * It's generated at server startup in bin/nexusai.mjs and persisted to
  * ~/.nexusai/.env to survive across upgrades.
- * @see https://github.com/cheaper-inference/NexusAI/issues/1622
+ * @see https://github.com/kumarsumit68439-code/nexus-ai/issues/1622
  */
 const ENCRYPTION_BOUND_KEYS = new Set([]);
 

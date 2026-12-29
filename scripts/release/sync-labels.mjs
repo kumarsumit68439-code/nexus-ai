@@ -28,7 +28,7 @@ import { realpathSync } from "node:fs";
 
 const execFileAsync = promisify(execFile);
 
-export const DEFAULT_REPO = "cheaper-inference/NexusAI";
+export const DEFAULT_REPO = "kumarsumit68439-code/nexus-ai";
 export const DEFAULT_FILE = ".github/labels.yml";
 const MAX_DESCRIPTION = 100; // GitHub's limit for label descriptions
 const COLOR_RE = /^[0-9a-f]{6}$/;

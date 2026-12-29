@@ -91,7 +91,7 @@ Combo (приоритетно / циклично) и fusion разгъват N �
 
 ## 4. Дълга `/v1/responses` с един процес (здравословен запас)
 
-[#10437](https://github.com/cheaper-inference/NexusAI/pull/10437) добави `tryAcquireHealthyHeadroom` така че втора структурно тежка заявка се допуска, когато купчината е под `NEXUSAI_CHAT_ADMISSION_HEAP_SHED_RATIO`. Пътят BYTE използван от `admitChatRequest` (тела ≥ `NEXUSAI_CHAT_LARGE_BODY_BYTES`, по подразбиране 256 KiB, включително `POST /v1/responses`), използва** същото** бягство.
+[#10437](https://github.com/kumarsumit68439-code/nexus-ai/pull/10437) добави `tryAcquireHealthyHeadroom` така че втора структурно тежка заявка се допуска, когато купчината е под `NEXUSAI_CHAT_ADMISSION_HEAP_SHED_RATIO`. Пътят BYTE използван от `admitChatRequest` (тела ≥ `NEXUSAI_CHAT_LARGE_BODY_BYTES`, по подразбиране 256 KiB, включително `POST /v1/responses`), използва** същото** бягство.
 
 Това е поддържаното** еднопроцесен** рецепта за повече от две едновременни дълги SSE `/v1/responses`: повишаване на основния + прахосмукачка само дотолкова, доколкото позволява купчината и бюджетът на inflight-байтовете за целия процес (`NEXUSAI_CHAT_MAX_INFLIGHT_BYTES` / #10110). Десетки дълги SSE клиенти (40–50) е въпросът за бюджета на паметта, а не твърдото ограничение за „максимум 2“ продукта. Хийп под натиск все още се изхвърля с повторен опит `503` така че #7849 не се връща.
 

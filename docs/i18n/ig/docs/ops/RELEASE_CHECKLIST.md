@@ -37,7 +37,7 @@ npm run test:e2e           # nhọrọ, mana a na-atụ aro ya
 
 `npm-publish.yml` na-ebipụta site na** npm Nkwekọrịta ntụkwasị obi (OIDC)** site na ndabara: ọrụ `stage-npm` (github-hosted) na-agbanwe GitHub's id-token maka nzere npm dị mkpụmkpụ maka nke ahụ na-agba — enweghị ogologo npm token dị na nzuzo nzuzo, enweghị 2FA ozugbo, pronance jikọtara. Nke ahụ bụ ngafe npm npm ugbu a na tokens nke na-awụ 2FA na-ala ezumike nká; ọ na-eweghachite ọsọ ọsọ na-akpaghị aka nke ọrụ ahụ nwere ruo v3.8.48 mgbe ị na-echekwa nkwa WS1.3 (a leaked token enweghị ike ibipụta naanị — enweghị akara ọ bụla).
 
-**Nhazi otu oge (onye nwe):** npmjs.com → ngwugwu `nexusai` → Ntọala → _Trusted Publisher_ → GitHub: onye nwe `diegosouzapw`, repo `NexusAI`, workflow `npm-publish.yml` (gburugburu: ọ dịghị). Ruo mgbe nke ahụ dị, nzọụkwụ akpaka ga-ada na `ENEEDAUTH`: re-zipụ na `publish_mode=staged` (n'okpuru) ma ọ bụ `direct`.
+**Nhazi otu oge (onye nwe):** npmjs.com → ngwugwu `nexusai` → Ntọala → _Trusted Publisher_ → GitHub: onye nwe `kumarsumit68439-code`, repo `NexusAI`, workflow `npm-publish.yml` (gburugburu: ọ dịghị). Ruo mgbe nke ahụ dị, nzọụkwụ akpaka ga-ada na `ENEEDAUTH`: re-zipụ na `publish_mode=staged` (n'okpuru) ma ọ bụ `direct`.
 
 Ziga `npm-publish.yml` na onye ndoro-ndoro ochichi nwere `dry_run=true` iji kwado bọọlụ ya wee wụnye matrix na-ebipụtaghị ya. Nchịkọta ọsọ na-edekọ SHA-256.
 
@@ -60,9 +60,9 @@ Usoro npm-ebipụta anaghị ebipụta ya ozugbo: ọ na-akpụ akpụ tarball (
 
 **Docker Hub `latest` (chọrọ na mbipụta SemVer ọ bụla kwụsiri ike):** usoro ọrụ `docker-publish` kwesịrị ịkpado** ha abụọ** `X.Y.Z` na, mgbe `should-promote-latest.sh` kwetara na nke a bụ SemVer kwụsiri ike, `:latest` na nke** otu mgbari** . Mgbe ọrụ ahụ gasịrị: Hub `latest` digest nhata SemVer digest ọhụrụ na `last_updated` kwagara. Ahapụla `:latest` na ụlọ ochie mgbe ndetu ewepụtara na-ekwu maka ndozi nke dị naanị na git. Dee ngwa ngwa ngwa ngwa jiri `:latest`; GitOps kwesịrị ịnọgide na-atụnye `X.Y.Z`. Hụ [ọwa ntọhapụ Docker](../guides/DOCKER_GUIDE.md#release-channels) na #10317.
 
-**ebe nchekwa ụlọ ọrụ Docker Hub (`cheaperinference/nexusai`):** Docker Hub enweghị ike ibugharị ebe nchekwa n'etiti oghere aha, yabụ `diegosouzapw/nexusai` na-edobe akụkọ ihe mere eme ya na mwepụta ọ bụla, yana ọrụ `mirror-org-dockerhub` nke `docker-publish` mbipụta ọ bụla ewepụtara (na `:latest` mgbe ebuliri ya) site na `ghcr.io/cheaper-inference/nexusai` gaa na ebe nchekwa nzukọ. Ọ chọrọ ihe nzuzo `DOCKERHUB_ORG_USERNAME` / `DOCKERHUB_ORG_TOKEN` ; na-enweghị ha, ọrụ na-anọgide na-acha akwụkwọ ndụ akwụkwọ ndụ na-eji "Docker Hub org mirror wụsara" ịdọ aka ná ntị na ndekọ ndị ọzọ na-ebipụta nke ọma. Iji bipụta ụdị ewepụtara ebe ahụ ma emechaa, gbaa ọsọ** Ihe omume → Mirror Docker oyiyi gaa na Docker Hub org → Gbaa usoro ọrụ** ya na `version=X.Y.Z` (na `promote_latest` maka ụdị kwụsiri ike kachasị elu): ọ na-eṅomi ihe oyiyi ndị dị ugbu a, enweghị iwughachi ya. Eji aka edobere nlebanya Docker Hub nke ebe nchekwa ahụ: API ndị na-edezi ọ jụrụ Tokens Access Organisation. Tapawa ọdịnaya nke `deploy/dockerhub/README.md`, otu faịlụ nke mbipụta ọrụ na-eziga na `diegosouzapw/nexusai`.
+**ebe nchekwa ụlọ ọrụ Docker Hub (`kumarsumit68439-code/nexusai`):** Docker Hub enweghị ike ibugharị ebe nchekwa n'etiti oghere aha, yabụ `kumarsumit68439-code/nexusai` na-edobe akụkọ ihe mere eme ya na mwepụta ọ bụla, yana ọrụ `mirror-org-dockerhub` nke `docker-publish` mbipụta ọ bụla ewepụtara (na `:latest` mgbe ebuliri ya) site na `ghcr.io/cheaper-inference/nexusai` gaa na ebe nchekwa nzukọ. Ọ chọrọ ihe nzuzo `DOCKERHUB_ORG_USERNAME` / `DOCKERHUB_ORG_TOKEN` ; na-enweghị ha, ọrụ na-anọgide na-acha akwụkwọ ndụ akwụkwọ ndụ na-eji "Docker Hub org mirror wụsara" ịdọ aka ná ntị na ndekọ ndị ọzọ na-ebipụta nke ọma. Iji bipụta ụdị ewepụtara ebe ahụ ma emechaa, gbaa ọsọ** Ihe omume → Mirror Docker oyiyi gaa na Docker Hub org → Gbaa usoro ọrụ** ya na `version=X.Y.Z` (na `promote_latest` maka ụdị kwụsiri ike kachasị elu): ọ na-eṅomi ihe oyiyi ndị dị ugbu a, enweghị iwughachi ya. Eji aka edobere nlebanya Docker Hub nke ebe nchekwa ahụ: API ndị na-edezi ọ jụrụ Tokens Access Organisation. Tapawa ọdịnaya nke `deploy/dockerhub/README.md`, otu faịlụ nke mbipụta ọrụ na-eziga na `kumarsumit68439-code/nexusai`.
 
-Otu usoro a na-arụ ọrụ na-edokwa ntọhapụ ọ bụla na ngwugwu GHCR `ghcr.io/diegosouzapw/nexusai` ruo 2027-06-30, yabụ nrụnye ka na-etinye ya na ya na-emelite; ndeksi ya na-ebu nkọwa "akwaga na `ghcr.io/cheaper-inference/nexusai`". Ọ chọrọ ihe nzuzo `GHCR_LEGACY_TOKEN` (ihe nrịbama nweta nkeonwe nke `diegosouzapw` nwere `write:packages`); Na-enweghị ya, ọrụ ahụ na-eji ịdọ aka ná ntị "Legacy GHCR wụsara".
+Otu usoro a na-arụ ọrụ na-edokwa ntọhapụ ọ bụla na ngwugwu GHCR `ghcr.io/kumarsumit68439-code/nexusai` ruo 2027-06-30, yabụ nrụnye ka na-etinye ya na ya na-emelite; ndeksi ya na-ebu nkọwa "akwaga na `ghcr.io/cheaper-inference/nexusai`". Ọ chọrọ ihe nzuzo `GHCR_LEGACY_TOKEN` (ihe nrịbama nweta nkeonwe nke `kumarsumit68439-code` nwere `write:packages`); Na-enweghị ya, ọrụ ahụ na-eji ịdọ aka ná ntị "Legacy GHCR wụsara".
 
 ### Onyonyo nwa akwukwo maka mwepụta oyi kpọnwụrụ
 
@@ -72,7 +72,7 @@ Otu usoro a na-arụ ọrụ na-edokwa ntọhapụ ọ bụla na ngwugwu GHCR `g
 
 Ozugbo usoro ọrụ ruru alaka ụlọ ọrụ ndabara, [usoro ọrụ onyonyo DigitalOcean Marketplace](../../.github/workflows/digitalocean-marketplace.yml) nwere ike soro nke ọma** Bipụta na Docker Hub** na-agba ọsọ maka mkpado kwụsiri ike. Ebe nchekwa `DO_MARKETPLACE_AUTO` na-agbanwe agbanwe na-edobe izipu akwụkwọ ntuziaka naanị mgbe edobere ma ọ bụ `off`. Jiri `build` maka nseta foto na ule anwụrụ ọkụ HTTPS ma ọ bụ `submit` ka izipu foto a nwalere maka nyocha. Na-akpaghị aka na-agba ụdị mwụda na-eji foto dị adị.
 
-Jiri aka tinye ụdị ntọhapụ iji wughachi ya. `submit=false` ndabara na-ewuli ma na-ese anwụrụ; `submit=true` na-erubekwa isi. Ihe abụọ na-akpalite chọrọ mgbaze dakọtara maka mkpado ntọhapụ na `cheaperinference/nexusai:latest`. Hụ [ihe onyonyo](../../deploy/digitalocean/README.md) a maka nzere na nkwenye ndepụta.
+Jiri aka tinye ụdị ntọhapụ iji wughachi ya. `submit=false` ndabara na-ewuli ma na-ese anwụrụ; `submit=true` na-erubekwa isi. Ihe abụọ na-akpalite chọrọ mgbaze dakọtara maka mkpado ntọhapụ na `kumarsumit68439-code/nexusai:latest`. Hụ [ihe onyonyo](../../deploy/digitalocean/README.md) a maka nzere na nkwenye ndepụta.
 
 ## Ụzọ Ọsọ maka Hotfix (label `hotfix`)
 
@@ -395,19 +395,19 @@ Mee dry-run nke mbipụ n’ezie mgbe freeze ntọhapụ 3.9.0 ka meghere — a 
 
 ```bash
 # 1. Mee dry-run n’isi dị ugbu a site na iji paramita nnwale
-npm run release:dry-run-lts-cut -- --target-version 3.8.58 --previous-tag v3.8.57 \
+npm run release:dry-run-lts-cut -- --target-version 3.8.58 --previous-tag v1.0.0 \
   --advisory freeze,base-green
 
 # 2. Mee ya megide remote FORK (origin, ma ọ bụ remote ọ bụla URL ya bụ nke
 #    repository canonical, a ga-ajụ ya; nzọụkwụ ọ bụla na-arịọ nkwenye n’ọnụ terminal)
 git remote add rehearsal https://github.com/<you>/NexusAI.git
 node scripts/release/dry-run-lts-cut.mjs --execute --remote rehearsal \
-  --target-version 3.8.58 --previous-tag v3.8.57 --advisory freeze,base-green
+  --target-version 3.8.58 --previous-tag v1.0.0 --advisory freeze,base-green
 
 # 3. Mee ka workflows ndị zoro ezo rụọ ọrụ na fork (workflow_dispatch ebe dry-run
 #    gosiri ntụtụ repository canonical), wee mee rollback
 node scripts/release/dry-run-lts-cut.mjs --execute --rollback --remote rehearsal \
-  --target-version 3.8.58 --previous-tag v3.8.57 --advisory freeze,base-green
+  --target-version 3.8.58 --previous-tag v1.0.0 --advisory freeze,base-green
 ```
 
 A na-eji git plumbing wuo commit bump nke develop (a naghị emetụ working tree aka), ọ na-ebulikwa otu faịlụ ise ahụ dị ka commit cycle-open: `package.json`, `open-sse/package.json`,
@@ -422,7 +422,7 @@ na enyo i18n ya na `develop` emechaa, tupu PR mbụ ya. Script ahụ anaghị ag
 gh workflow run preview-artifact.yml -f pr_number=<N>   # ma ọ bụ tinye label `preview-artifact`
 gh run download <run-id> --name preview-artifact-pr<N>-<sha7> --dir preview
 cd preview && sha256sum -c SHA256SUMS
-gh attestation verify nexusai-*.tgz --repo cheaper-inference/NexusAI
+gh attestation verify nexusai-*.tgz --repo kumarsumit68439-code/nexus-ai
 npm install -g ./nexusai-*.tgz                          # nrụnye nlele
 ```
 

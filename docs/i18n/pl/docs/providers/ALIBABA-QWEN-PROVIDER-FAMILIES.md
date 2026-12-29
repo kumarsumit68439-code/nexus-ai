@@ -4,7 +4,7 @@
 
 ---
 
-Dokument ten rejestruje decyzję wdrożeniową dotyczącą [wydania #7854](https://github.com/cheaper-inference/NexusAI/issues/7854). Produkty publiczne są reprezentowane przez cztery rodziny dostawców. Region to dane połączenia, a nie oddzielny produkt.
+Dokument ten rejestruje decyzję wdrożeniową dotyczącą [wydania #7854](https://github.com/kumarsumit68439-code/nexus-ai/issues/7854). Produkty publiczne są reprezentowane przez cztery rodziny dostawców. Region to dane połączenia, a nie oddzielny produkt.
 
 ## Decyzja
 

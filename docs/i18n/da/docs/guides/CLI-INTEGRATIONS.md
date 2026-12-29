@@ -244,7 +244,7 @@ Begge former skriver ét 5dyk** auth-profil** , og hvert `claude` sæde, der er 
 
 API nøglen afleveres til 5dive on** stdin** (`--api-key=-`), så det vises aldrig i `ps` -output.
 
-Peger profilen mod en NexusAI** combo** snarere end en enkelt model er det, der får flådeudbyderen failover: da det primære endepunkt gik hårdt ned midt i svinget i løbet optaget på [#11578](https://github.com/cheaper-inference/NexusAI/issues/11578), afsluttede agenten sine resterende trin på fallback og kom aldrig til overfladen af udfaldet.
+Peger profilen mod en NexusAI** combo** snarere end en enkelt model er det, der får flådeudbyderen failover: da det primære endepunkt gik hårdt ned midt i svinget i løbet optaget på [#11578](https://github.com/kumarsumit68439-code/nexus-ai/issues/11578), afsluttede agenten sine resterende trin på fallback og kom aldrig til overfladen af udfaldet.
 
 ---
 

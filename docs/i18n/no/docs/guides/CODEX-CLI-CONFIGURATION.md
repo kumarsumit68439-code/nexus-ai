@@ -480,7 +480,7 @@ To NexusAI standarder kan stille sabotere Codex CLI økter på flere timer. En C
 | Økten fortsetter å bytte konto / prompt-cache-kontinuitet går tapt mellom svingene | Økttilhørighet TTL er `0` (deaktivert)                            | `sessionAffinityTtlMs`   |
 | Tilkoblingen dør midt i grunnen uten noen klientvendt melding                      | Strømtomgangsvakthund avfyrte etter 10 minutter uten oppstrømsdel | `STREAM_IDLE_TIMEOUT_MS` |
 
-Relaterte diskusjoner: [#7126](https://github.com/cheaper-inference/NexusAI/discussions/7126) (lang oppgave faller), [#5718](https://github.com/cheaper-inference/NexusAI/discussions/5718) (hvorfor affinitet er standard av). Sporing: [#7287](https://github.com/cheaper-inference/NexusAI/issues/7287).
+Relaterte diskusjoner: [#7126](https://github.com/kumarsumit68439-code/nexus-ai/discussions/7126) (lang oppgave faller), [#5718](https://github.com/kumarsumit68439-code/nexus-ai/discussions/5718) (hvorfor affinitet er standard av). Sporing: [#7287](https://github.com/kumarsumit68439-code/nexus-ai/issues/7287).
 
 ### 1. Økttilhørighet — fest én samtale til én konto
 

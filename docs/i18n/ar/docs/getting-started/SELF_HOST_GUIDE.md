@@ -10,7 +10,7 @@
 
 ```bash
 mkdir nexusai && cd nexusai
-BASE=https://raw.githubusercontent.com/cheaper-inference/NexusAI/v3.8.56
+BASE=https://raw.githubusercontent.com/kumarsumit68439-code/nexus-ai/v1.0.0
 curl -fsSLO "$BASE/docker-compose.selfhost.yml"
 curl -fsSLO "$BASE/.env.selfhost.example"
 cp .env.selfhost.example .env      # then edit the 2 lines marked "EDIT ME"
@@ -51,7 +51,7 @@ open http://127.0.0.1:20128
 
 ```bash
 mkdir nexusai && cd nexusai
-BASE=https://raw.githubusercontent.com/cheaper-inference/NexusAI/v3.8.56
+BASE=https://raw.githubusercontent.com/kumarsumit68439-code/nexus-ai/v1.0.0
 curl -fsSLO "$BASE/docker-compose.selfhost.yml"
 curl -fsSLO "$BASE/.env.selfhost.example"
 cp .env.selfhost.example .env
@@ -84,7 +84,7 @@ docker logs nexusai | grep BOOTSTRAP
 docker compose -f docker-compose.selfhost.yml up -d
 ```
 
-يسحب `cheaperinference/nexusai:latest` (متعدد الأقواس AMD64 + ARM64 و ~ 530 MB مضغوط) و `redis:8.8.5-alpine`، ويبدأ تشغيل كليهما، وينتظر حتى يصبح Redis سليمًا قبل تشغيل التطبيق.
+يسحب `kumarsumit68439-code/nexusai:latest` (متعدد الأقواس AMD64 + ARM64 و ~ 530 MB مضغوط) و `redis:8.8.5-alpine`، ويبدأ تشغيل كليهما، وينتظر حتى يصبح Redis سليمًا قبل تشغيل التطبيق.
 
 ### الخطوة 3 — (30 ثانية)
 
@@ -134,7 +134,7 @@ http://127.0.0.1:20128/v1
 
 ## تحجيم الحاوية
 
-الصورة دبابيس `NEXUSAI_MEMORY_MB=1024`. هذا يكفي للوحة القيادة والدردشة الخفيفة.** وكلاء الترميز** (`POST /v1/responses` من Claude Code، Codex، Grok، ...) يحتفظ بالعديد من الرسوم البيانية السياقية الكبيرة أثناء الضغط ويمكنه إلغاء V8 عند ~ 12 GiB old-space ضمن سياقين طويلين متداخلين ( [#7849](https://github.com/cheaper-inference/NexusAI/issues/7849) ).
+الصورة دبابيس `NEXUSAI_MEMORY_MB=1024`. هذا يكفي للوحة القيادة والدردشة الخفيفة.** وكلاء الترميز** (`POST /v1/responses` من Claude Code، Codex، Grok، ...) يحتفظ بالعديد من الرسوم البيانية السياقية الكبيرة أثناء الضغط ويمكنه إلغاء V8 عند ~ 12 GiB old-space ضمن سياقين طويلين متداخلين ( [#7849](https://github.com/kumarsumit68439-code/nexus-ai/issues/7849) ).
 
 `.env.selfhost.example` الافتراضي هو `NEXUSAI_MEMORY_MB=2048` — وهو أرضية آمنة لمستخدم واحد يقوم بتشغيل وكلاء الترميز. ارفعها إذا قمت بتوزيع العديد من النماذج بشكل متوازٍ (مجموعات الدمج) أو اضغط على `FATAL ERROR: Reached heap limit`:
 
@@ -160,7 +160,7 @@ nexusai
 من المصدر (التطوير فقط — وليس مسار النشر):
 
 ```bash
-git clone https://github.com/cheaper-inference/NexusAI.git
+git clone https://github.com/kumarsumit68439-code/nexus-ai.git
 cd NexusAI
 npm install
 npm run build && npm start

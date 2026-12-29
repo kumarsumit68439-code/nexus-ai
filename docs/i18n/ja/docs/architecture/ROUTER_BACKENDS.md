@@ -4,9 +4,9 @@
 
 ---
 
-> **ステータス:** 承認済み · **コンテキスト:** [#5670](https://github.com/cheaper-inference/NexusAI/issues/5670)、
-> [#5603](https://github.com/cheaper-inference/NexusAI/issues/5603) · **契約:** `domain/routing/routerBackends.ts`
-> （型付きレジストリ — コードは [#5868](https://github.com/cheaper-inference/NexusAI/pull/5868) で追加）
+> **ステータス:** 承認済み · **コンテキスト:** [#5670](https://github.com/kumarsumit68439-code/nexus-ai/issues/5670)、
+> [#5603](https://github.com/kumarsumit68439-code/nexus-ai/issues/5603) · **契約:** `domain/routing/routerBackends.ts`
+> （型付きレジストリ — コードは [#5868](https://github.com/kumarsumit68439-code/nexus-ai/pull/5868) で追加）
 
 この ADR では、`ts`（ネイティブ）、`bifrost`、`cliproxy`、`9router`、および
 VibeProxy 互換エンジンが互いにどのような関係にあるかを明確に定め、貢献者が
@@ -39,7 +39,7 @@ router-backend-registry の作業で導入された型付きレジストリを�
 ## レジストリ — 唯一の信頼できる情報源
 
 `domain/routing/routerBackends.ts` のコントラクト（コードは
-[#5868](https://github.com/cheaper-inference/NexusAI/pull/5868) とともに追加されます）では、すべてのエンジンをライフサイクル、機能、サービス ID、デフォルトポート、ヘルス設定、テレメトリ対応とともに一度だけ宣言します。利用側は、各サイドカーを個別に特別扱いするのではなく、`getRouterBackend(id)`、`listRouterBackends()`、`listRouterBackendsByCapability(cap)` を使用してエンジンを検索します。
+[#5868](https://github.com/kumarsumit68439-code/nexus-ai/pull/5868) とともに追加されます）では、すべてのエンジンをライフサイクル、機能、サービス ID、デフォルトポート、ヘルス設定、テレメトリ対応とともに一度だけ宣言します。利用側は、各サイドカーを個別に特別扱いするのではなく、`getRouterBackend(id)`、`listRouterBackends()`、`listRouterBackendsByCapability(cap)` を使用してエンジンを検索します。
 
 | Backend     | ライフサイクル | サービス（軸 A） | リレーバックエンド（軸 B）  | ヘルス        | デフォルトポート |
 | ----------- | -------------- | ---------------- | --------------------------- | ------------- | ---------------- |
@@ -50,7 +50,7 @@ router-backend-registry の作業で導入された型付きレジストリを�
 | `vibeproxy` | `external`     | —                | —（プロバイダーアダプター） | `/v1/models`  | —                |
 
 ¹ Bifrost を `supervised` の組み込みサービス（`/api/services/bifrost/` からインストールおよび起動可能）に昇格する作業は
-[#5817](https://github.com/cheaper-inference/NexusAI/pull/5817) で追跡されています。マージされるまでは、
+[#5817](https://github.com/kumarsumit68439-code/nexus-ai/pull/5817) で追跡されています。マージされるまでは、
 Bifrost は `external` のみ（`BIFROST_BASE_URL` 経由でのみ到達可能）です。
 
 `capabilities`（`chat`、`responses`、`streaming`、`tools`、`vision`、
@@ -116,8 +116,8 @@ Bifrost は `external` のみ（`BIFROST_BASE_URL` 経由でのみ到達可能�
 - **クールダウン:** `bifrostCooldown.ts` による `baseUrl` 単位の失敗クールダウン。
 
 現在、選択は**リレーレベルで完全な一括処理**です — `release/v3.8.43` には、プロバイダー単位またはリクエスト単位でエンジンを切り替える機能はありません。サイドカー・マニフェストの作業によって、リクエスト単位のゲートが追加されています
-（[#5869](https://github.com/cheaper-inference/NexusAI/pull/5869) マニフェスト +
-[#5870](https://github.com/cheaper-inference/NexusAI/pull/5870) `shouldTryBifrostForRequest`）。これにより、`auto` はマニフェストで対象となるプロバイダーのみを Bifrost 経由でルーティングできます。
+（[#5869](https://github.com/kumarsumit68439-code/nexus-ai/pull/5869) マニフェスト +
+[#5870](https://github.com/kumarsumit68439-code/nexus-ai/pull/5870) `shouldTryBifrostForRequest`）。これにより、`auto` はマニフェストで対象となるプロバイダーのみを Bifrost 経由でルーティングできます。
 
 ## ダッシュボード統合
 

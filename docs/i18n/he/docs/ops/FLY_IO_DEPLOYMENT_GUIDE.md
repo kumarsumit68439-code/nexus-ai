@@ -89,7 +89,7 @@ flyctl version
 ### 4.1 שכפל את הקוד והיכנס למדריך
 
 ```powershell
-git clone https://github.com/cheaper-inference/NexusAI.git
+git clone https://github.com/kumarsumit68439-code/nexus-ai.git
 cd NexusAI
 ```
 
@@ -293,7 +293,7 @@ Fly יבצע אוטומטית עדכון מתגלגל של מכונות.
 
 ### 9.1 מעקב אחר עדכוני מאגר במעלה הזרם תוך שמירה על `fly.toml` של המזלג שלך
 
-אם המאגר הנוכחי הוא מזלג ואתה רוצה לסנכרן עדכונים מה- `https://github.com/cheaper-inference/NexusAI` במעלה הזרם, עקוב אחר זרימת העבודה שלהלן.
+אם המאגר הנוכחי הוא מזלג ואתה רוצה לסנכרן עדכונים מה- `https://github.com/kumarsumit68439-code/nexus-ai` במעלה הזרם, עקוב אחר זרימת העבודה שלהלן.
 
 ראשית, אמת את השלטים שלך:
 
@@ -309,7 +309,7 @@ git remote -v
 אם `upstream` לא מוגדר, הוסף אותו:
 
 ```powershell
-git remote add upstream https://github.com/cheaper-inference/NexusAI.git
+git remote add upstream https://github.com/kumarsumit68439-code/nexus-ai.git
 ```
 
 לפני הסנכרון עם ה-Upstream, אחזר את ההתחייבויות והתגים העדכניים ביותר:

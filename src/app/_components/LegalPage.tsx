@@ -27,7 +27,7 @@ export default function LegalPage({ title, children }: { title: string; children
           <p>
             {t("questionsVisit")}{" "}
             <a
-              href="https://github.com/cheaper-inference/NexusAI"
+              href="https://github.com/kumarsumit68439-code/nexus-ai"
               className="text-primary underline underline-offset-2"
               target="_blank"
               rel="noopener noreferrer"

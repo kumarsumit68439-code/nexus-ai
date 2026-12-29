@@ -71,7 +71,7 @@ Codex (`<environment_context><cwd>`) ਅਤੇ OpenCode (`x-opencode-session`) �
 | ਸਿਰਲੇਖ                     | ਮੁੱਲ                                                           |
 | -------------------------- | -------------------------------------------------------------- |
 | `x-nexusai-project`      | ਪ੍ਰੋਜੈਕਟ ਦਾ ਨਾਮ, ਜਿਵੇਂ ਕਿ `nexusai`                          |
-| `x-nexusai-project-repo` | ਸਧਾਰਣ ਰਿਮੋਟ, ਜਿਵੇਂ ਕਿ `github.com/cheaper-inference/NexusAI` |
+| `x-nexusai-project-repo` | ਸਧਾਰਣ ਰਿਮੋਟ, ਜਿਵੇਂ ਕਿ `github.com/kumarsumit68439-code/nexus-ai` |
 
 ਦੋਵੇਂ ਸਿਰਫ ਵਿਸ਼ੇਸ਼ਤਾ ਲਈ ਪੜ੍ਹੇ ਜਾਂਦੇ ਹਨ; ਉਹਨਾਂ ਨੂੰ ਕਦੇ ਵੀ ਅੱਪਸਟ੍ਰੀਮ ਪ੍ਰਦਾਤਾ ਨੂੰ ਅੱਗੇ ਨਹੀਂ ਭੇਜਿਆ ਜਾਂਦਾ ਹੈ।
 

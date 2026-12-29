@@ -970,7 +970,7 @@
       "notRequired": "राडारलाई हाल GitHub ताराको आवश्यकता पर्दैन।",
       "forgotten": "राडार तारा प्राधिकरण खाली गरियो।",
       "not_starred": "हामीले तपाईंको तारा अझै फेला पार्न सकेनौं। भण्डार तारा गर्नुहोस्, त्यसपछि फेरि जाँच गर्नुहोस्।",
-      "recheckHint": "https://github.com/cheaper-inference/NexusAI, मा जानुहोस् त्यसपछि nexusai रडार स्टार --recheck चलाउनुहोस्।",
+      "recheckHint": "https://github.com/kumarsumit68439-code/nexus-ai, मा जानुहोस् त्यसपछि nexusai रडार स्टार --recheck चलाउनुहोस्।",
       "expired": "GitHub प्राधिकरणको म्याद सकियो। फेरि आदेश चलाउनुहोस्।",
       "denied": "GitHub प्राधिकरण अस्वीकार गरियो।",
       "tryLater": "राडार तारा प्रमाणिकरण अस्थायी रूपमा अनुपलब्ध छ। पछि फेरि प्रयास गर्नुहोस्।",

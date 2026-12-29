@@ -70,7 +70,7 @@ Codex (`<environment_context><cwd>`) ଏବଂ OpenCode (`x-opencode-session`) �
 | ଶୀର୍ଷଲେଖ                   | ମୂଲ୍ୟ                                                      |
 | -------------------------- | ---------------------------------------------------------- |
 | `x-nexusai-project`      | ପ୍ରକଳ୍ପ ନାମ, ଯଥା `nexusai`                               |
-| `x-nexusai-project-repo` | ସାଧାରଣ ସୁଦୂର, ଯଥା `github.com/cheaper-inference/NexusAI` |
+| `x-nexusai-project-repo` | ସାଧାରଣ ସୁଦୂର, ଯଥା `github.com/kumarsumit68439-code/nexus-ai` |
 
 ଉଭୟ କେବଳ ଗୁଣ ପାଇଁ ପ read ାଯାଏ; ସେଗୁଡିକ ଅପଷ୍ଟ୍ରିମ ପ୍ରଦାନକାରୀଙ୍କୁ କଦାପି ପଠାଯାଏ ନାହିଁ।
 

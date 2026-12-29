@@ -21,15 +21,15 @@ npm install -g nexusai
 ### Možnosť B: Docker
 
 ```bash
-docker run -d --name nexusai -p 20128:20128 cheaperinference/nexusai:latest
+docker run -d --name nexusai -p 20128:20128 kumarsumit68439-code/nexusai:latest
 ```
 
-`:latest` je najvyššia** zverejnené** stabilný SemVer. To robí** nie** sledovať git `main`. Pin `cheaperinference/nexusai:X.Y.Z` pre GitOps. Pozrite si [Značky obrázkov/Kanály vydania](../guides/DOCKER_GUIDE.md#release-channels).
+`:latest` je najvyššia** zverejnené** stabilný SemVer. To robí** nie** sledovať git `main`. Pin `kumarsumit68439-code/nexusai:X.Y.Z` pre GitOps. Pozrite si [Značky obrázkov/Kanály vydania](../guides/DOCKER_GUIDE.md#release-channels).
 
 ### Možnosť C: Zo zdroja
 
 ```bash
-git clone https://github.com/cheaper-inference/NexusAI.git
+git clone https://github.com/kumarsumit68439-code/nexus-ai.git
 cd NexusAI
 npm install
 npm run dev
@@ -164,4 +164,4 @@ NexusAI automaticky preskočí poskytovateľov, ktorí zlyhali, a vyskúša ďal
 
 - **[Riešenie problémov](../guides/TROUBLESHOOTING.md)** — Bežné problémy a opravy
 - **[Discord](https://discord.gg/U47eFqAXCn)** — podpora komunity
-- **[Problémy GitHub](https://github.com/cheaper-inference/NexusAI/issues)** — Hlásiť chyby
+- **[Problémy GitHub](https://github.com/kumarsumit68439-code/nexus-ai/issues)** — Hlásiť chyby

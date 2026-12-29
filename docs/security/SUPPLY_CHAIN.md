@@ -44,7 +44,7 @@ docker buildx imagetools inspect ghcr.io/cheaper-inference/nexusai:<version> --f
 ```
 
 The same commands work with the `-web`, `-bun`, and `-web-bun` tag suffixes and with
-the `diegosouzapw/nexusai` image on Docker Hub.
+the `kumarsumit68439-code/nexusai` image on Docker Hub.
 
 ## ⚠️ CVE Variance (blocking osv/Trivy gates)
 

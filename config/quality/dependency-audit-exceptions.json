@@ -29,7 +29,7 @@
       "devParents": ["node-gyp", "pacote", "cacache", "libxmljs2", "app-builder-lib"],
       "retireWhenLatest": ["node-gyp", "pacote"],
       "expiresAt": "2027-04-01T00:00:00Z",
-      "issue": "https://github.com/cheaper-inference/NexusAI/issues/21921",
+      "issue": "https://github.com/kumarsumit68439-code/nexus-ai/issues/21921",
       "reason": "Owner decision 2026-12-02. tar 8 breaks node-gyp (header extraction) and pacote (tar.x stream API), and their latest releases still need tar ^7. tar is reached only through build and packaging tooling. Review on every new tar advisory. Renewed to 2027-04-01 after a 2026-12-10 check: pacote 22.0.2 (latest) still needs tar ^7.4.3 and app-builder-lib 26.18.0 needs ^7.5.7; node-gyp 13.2.0 moved to tar ^8.0.2, but libxmljs2 0.37.0 still pulls node-gyp ^11. The pin stays at 7.5.21: 7.5.22 and later add GHSA-25mm-r35j-6hgm, GHSA-6wwr-g865-f46r, GHSA-72fp-85cc-g945 and GHSA-98v3-7xjr-fg83."
     }
   ]

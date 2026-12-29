@@ -126,7 +126,7 @@ Combo (ترجیح / راؤنڈ رابن) اور fusion ایک بنیادی در�
 
 ## 4. ایک عمل طویل `/v1/responses` (صحت مند ہیڈ روم)
 
-[#10437](https://github.com/cheaper-inference/NexusAI/pull/10437) نے `tryAcquireHealthyHeadroom` شامل کیا لہذا ساختی لحاظ سے ایک دوسری درخواست قبول کی جاتی ہے جب ہیپ `NEXUSAI_CHAT_ADMISSION_HEAP_SHED_RATIO` سے نیچے ہو۔ `admitChatRequest` کے ذریعے استعمال ہونے والا BYTE راستہ (bodies ≥ `NEXUSAI_CHAT_LARGE_BODY_BYTES`، ڈیفالٹ 256 KiB، بشمول `POST /v1/responses`) استعمال کرتا ہے** ایک ہی** فرار
+[#10437](https://github.com/kumarsumit68439-code/nexus-ai/pull/10437) نے `tryAcquireHealthyHeadroom` شامل کیا لہذا ساختی لحاظ سے ایک دوسری درخواست قبول کی جاتی ہے جب ہیپ `NEXUSAI_CHAT_ADMISSION_HEAP_SHED_RATIO` سے نیچے ہو۔ `admitChatRequest` کے ذریعے استعمال ہونے والا BYTE راستہ (bodies ≥ `NEXUSAI_CHAT_LARGE_BODY_BYTES`، ڈیفالٹ 256 KiB، بشمول `POST /v1/responses`) استعمال کرتا ہے** ایک ہی** فرار
 
 یہ حمایت یافتہ ہے۔** ایک عمل** دو سے زیادہ کنکرنٹ لمبے SSE `/v1/responses` کے لیے نسخہ: پرائمری + صحت مند ہیڈ روم کو صرف اس حد تک بڑھائیں جہاں تک ہیپ ہو اور پروسیس وائیڈ انفلائٹ بائٹ بجٹ (`NEXUSAI_CHAT_MAX_INFLIGHT_BYTES` / #10110) اجازت دیتا ہو۔ دسیوں لمبے SSE کلائنٹس (40–50) وہ میموری بجٹ سوال ہے، نہ کہ سخت "زیادہ سے زیادہ 2" پروڈکٹ کی حد۔ ایک دباؤ والا ڈھیر اب بھی دوبارہ قابل کوشش `503` کے ساتھ بہہ جاتا ہے لہذا #7849 واپس نہیں آتا ہے۔
 

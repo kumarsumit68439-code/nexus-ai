@@ -288,7 +288,7 @@ Mainoskampanjat edellyttävät `live` otsikossa ja palauttavat `wrong_tier` mink
 
 Syötteen `GET /health` raportoi `starGate` kanssa `mode` (`off` tai `enforce`) ja `enforceAfter` (aikaleima tai `null`). Käyttöoikeus muuttuu vain, kun syötepalvelin asettaa `mode` arvoksi `enforce` ja mikä tahansa `enforceAfter` -aikaleima on saavutettu. Kun `enforceAfter` on asetettu arvoon `null`, täytäntöönpano alkaa välittömästi.
 
-Kun täytäntöönpano alkaa, live-luettelopäivitykset, tarjoukset, tarjoukset ja Intel vaativat tähden [NexusAI GitHub -tietovarastoon](https://github.com/cheaper-inference/NexusAI). Julkiset sivut, luetteloiden kokonaismäärät ja menetelmät, viittaukset ja syötteen terveys ovat avoinna ilman tähteä. Julkaisuluettelo on myös saatavilla. Reititys, `/v1/models` ja `auto` käyttävät julkaisuluetteloa.
+Kun täytäntöönpano alkaa, live-luettelopäivitykset, tarjoukset, tarjoukset ja Intel vaativat tähden [NexusAI GitHub -tietovarastoon](https://github.com/kumarsumit68439-code/nexus-ai). Julkiset sivut, luetteloiden kokonaismäärät ja menetelmät, viittaukset ja syötteen terveys ovat avoinna ilman tähteä. Julkaisuluettelo on myös saatavilla. Reititys, `/v1/models` ja `auto` käyttävät julkaisuluetteloa.
 
 ### Valtuuta ja vahvista
 
@@ -434,7 +434,7 @@ All Radar endpoints require authentication via `isAuthenticated()` (`src/shared/
 
 ### Kuinka lähettää promootio
 
-Käytä [GitHub Radar-tarjouksen liidilomaketta](https://github.com/cheaper-inference/NexusAI/issues/new?template=promotion_lead.yml) kertoaksesi meille palveluntarjoajan tarjouksesta. Anna palveluntarjoajan nimi, tarjouslinkki sen omalla sivustolla ja mitä tarjous sisältää. Jos palveluntarjoajalla ei ole tarjoussivua, linkitä sen kotisivulle ja selitä tiedoissa, missä näit tarjouksen.
+Käytä [GitHub Radar-tarjouksen liidilomaketta](https://github.com/kumarsumit68439-code/nexus-ai/issues/new?template=promotion_lead.yml) kertoaksesi meille palveluntarjoajan tarjouksesta. Anna palveluntarjoajan nimi, tarjouslinkki sen omalla sivustolla ja mitä tarjous sisältää. Jos palveluntarjoajalla ei ole tarjoussivua, linkitä sen kotisivulle ja selitä tiedoissa, missä näit tarjouksen.
 
 Lisää lopetuspäivämäärä, jos tiedät sen, missä näit tarjouksen ja erillinen lähdelinkki, jos sinulla on sellainen. Täytä molemmat vahvistukset. Palkinto-valintaruutu on valinnainen. Viittauslinkki- ja suositusohjelman ehdot -kentät ovat sekä valinnaisia että julkisia.
 

@@ -970,7 +970,7 @@
       "notRequired": "Radar v současné době nevyžaduje hvězdu GitHub.",
       "forgotten": "Autorizace radarové hvězdy byla vymazána.",
       "not_starred": "Vaši hvězdu se nám zatím nepodařilo najít. Spusťte úložiště a poté znovu zkontrolujte.",
-      "recheckHint": "Navštivte https://github.com/cheaper-inference/NexusAI, a poté spusťte nexusai radar star --recheck.",
+      "recheckHint": "Navštivte https://github.com/kumarsumit68439-code/nexus-ai, a poté spusťte nexusai radar star --recheck.",
       "expired": "Platnost autorizace GitHub vypršela. Spusťte příkaz znovu.",
       "denied": "autorizace GitHub byla zamítnuta.",
       "tryLater": "Ověření radarovou hvězdičkou je dočasně nedostupné. Zkuste to znovu později.",

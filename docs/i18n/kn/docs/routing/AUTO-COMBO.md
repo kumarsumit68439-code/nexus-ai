@@ -150,12 +150,12 @@ Auto-scoring selects best provider/model per request
 ## ನೈಜ Model Id ಗೆ ಹೊಂದುವ ಕಾಂಬೊ ಹೆಸರುಗಳು
 
 `name` ಒಂದು bare model id ಗೆ (ಉದಾ., `gpt-5.5`) ಒಂದೇ ಆಗಿರುವ ಕಾಂಬೊ ಒಂದು **ಉದ್ದೇಶಿತ, ಬೆಂಬಲಿತ ಮಾದರಿ** ಆಗಿದೆ, ಬಗ್ ಅಲ್ಲ: ಇದು
-[#6940](https://github.com/cheaper-inference/NexusAI/issues/6940) ನಲ್ಲಿ ದಾಖಲಿಸಿರುವ ಪ್ರತಿ-model-id provider fallback ಗೆ ಬಳಸುವ ವಿಧಾನವಾಗಿದೆ. ಕಾಂಬೊ
+[#6940](https://github.com/kumarsumit68439-code/nexus-ai/issues/6940) ನಲ್ಲಿ ದಾಖಲಿಸಿರುವ ಪ್ರತಿ-model-id provider fallback ಗೆ ಬಳಸುವ ವಿಧಾನವಾಗಿದೆ. ಕಾಂಬೊ
 resolution ಅನ್ನು bare-model-id resolution ಗಿಂತ ಮೊದಲು ಪರಿಶೀಲಿಸುವುದರಿಂದ
 (`src/sse/services/model.ts` ನಲ್ಲಿರುವ `getComboForModel()`), bare id
 `gpt-5.5` ಗಾಗಿ ಮಾಡಲಾಗುವ ವಿನಂತಿಯನ್ನು ನೇರವಾಗಿ ಒಂದೇ provider ಗೆ ಕಳುಹಿಸುವ ಬದಲು ಕಾಂಬೊದ targets ಮೂಲಕ (ಉದಾ.,
 `acme-responses/gpt-5.5`, `backup-responses/gpt-5.5`) route ಮಾಡಲಾಗುತ್ತದೆ — ಇದು
-[#3227/#3233](https://github.com/cheaper-inference/NexusAI/issues/3227) ಗಾಗಿ ನಿರ್ಮಿಸಲಾದ ಕಾಂಬೊ-before-rewrite precedence ಅನ್ನು ಮರುಬಳಕೆ ಮಾಡುತ್ತದೆ ಮತ್ತು
+[#3227/#3233](https://github.com/kumarsumit68439-code/nexus-ai/issues/3227) ಗಾಗಿ ನಿರ್ಮಿಸಲಾದ ಕಾಂಬೊ-before-rewrite precedence ಅನ್ನು ಮರುಬಳಕೆ ಮಾಡುತ್ತದೆ ಮತ್ತು
 `tests/unit/responses-combo-resolution-3227.test.ts` ಹಾಗೂ
 `tests/unit/combo-name-codex-responses-rewrite.test.ts` ಮೂಲಕ regression-test ಮಾಡಲಾಗಿದೆ.
 
@@ -192,7 +192,7 @@ curl -X POST http://localhost:20128/v1/chat/completions \
 - **`auto` ನಿಮ್ಮ ಕಾಂಬೊಗಳನ್ನು ಬಳಸುವುದಿಲ್ಲ.** `auto`/`auto/*` ತನ್ನದೇ ಆದ zero-config ಅಭ್ಯರ್ಥಿ ಪೂಲ್ ಅನ್ನು ನಿರ್ಮಿಸುತ್ತದೆ ಮತ್ತು ಕಾಂಬೊಗೆ `auto` ಎಂದು ಅಕ್ಷರಶಃ ಹೆಸರು ನೀಡಿದ್ದರೆ ಮಾತ್ರ ಸಂಗ್ರಹಿತ ಕಾಂಬೊಗಳನ್ನು ಪರಿಶೀಲಿಸುತ್ತದೆ (ಶಿಫಾರಸು ಮಾಡುವುದಿಲ್ಲ). ಕಾಂಬೊ ಮೂಲಕ ರೌಟ್ ಮಾಡಲು, ಅದರ ನಿಖರ ಹೆಸರನ್ನು ಕಳುಹಿಸಿ — `auto` ಅನ್ನು ಅಲ್ಲ.
 - **`openrouter/auto` ನಿಜವಾದ ಪಾವತಿಸಬೇಕಾದ OpenRouter ಉತ್ಪನ್ನವಾಗಿದೆ** ("Auto Best Available"), NexusAI alias ಅಲ್ಲ. ಇದು OpenRouter registry ಯಲ್ಲಿನ ಏಕೈಕ static model entry ಆಗಿದೆ (`open-sse/config/providers/registry/openrouter/index.ts`) ಮತ್ತು ಇದಕ್ಕೆ ಪ್ರತ್ಯೇಕವಾಗಿ ಶುಲ್ಕ ವಿಧಿಸಲಾಗುತ್ತದೆ. ಇದನ್ನು `auto` pools ನಿಂದ ಹೊರಗಿಡಲು Settings → Routing → Hide paid models ಬಳಸಿ.
 
-ಈ ದಾಖಲಿಸುವಿಕೆಗೆ ಕಾರಣವಾದ ಮೂಲ ಗೊಂದಲಕ್ಕಾಗಿ [#7992](https://github.com/cheaper-inference/NexusAI/issues/7992) ಮತ್ತು [#7111](https://github.com/cheaper-inference/NexusAI/issues/7111) ನೋಡಿ.
+ಈ ದಾಖಲಿಸುವಿಕೆಗೆ ಕಾರಣವಾದ ಮೂಲ ಗೊಂದಲಕ್ಕಾಗಿ [#7992](https://github.com/kumarsumit68439-code/nexus-ai/issues/7992) ಮತ್ತು [#7111](https://github.com/kumarsumit68439-code/nexus-ai/issues/7111) ನೋಡಿ.
 
 <a id="how-it-works-persisted-auto-combos"></a>
 

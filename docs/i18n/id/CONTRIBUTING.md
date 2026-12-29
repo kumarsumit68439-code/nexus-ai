@@ -27,7 +27,7 @@ dan langkah-langkah rekonsiliasinya.
 ### Kloning & Instal
 
 ```bash
-git clone https://github.com/cheaper-inference/NexusAI.git
+git clone https://github.com/kumarsumit68439-code/nexus-ai.git
 cd NexusAI
 npm ci --ignore-scripts
 npm run setup:dev
@@ -413,7 +413,7 @@ Tulis pengujian unit di `tests/unit/` yang sekurang-kurangnya mencakup:
 
 6. Buka PR dan tambahkan `Closes #<issue>` ke deskripsinya.
 
-[Laporkan perubahan pada paket gratis](https://github.com/cheaper-inference/NexusAI/issues/new?template=free_tier_change.yml). Saat penulisan masalah diaktifkan, detektor harian membuka masalah `catalog-drift` yang dapat diambil oleh siapa saja.
+[Laporkan perubahan pada paket gratis](https://github.com/kumarsumit68439-code/nexus-ai/issues/new?template=free_tier_change.yml). Saat penulisan masalah diaktifkan, detektor harian membuka masalah `catalog-drift` yang dapat diambil oleh siapa saja.
 
 ---
 
@@ -451,4 +451,4 @@ Kemudian gunakan skill `/deploy-vps-*-cc` yang menyinkronkan `dist/` melalui rsy
 - **Referensi API** : Lihat [`docs/reference/API_REFERENCE.md`](docs/reference/API_REFERENCE.md)
 - **Dokumen keamanan** : [`docs/security/CLI_TOKEN.md`](docs/security/CLI_TOKEN.md), [`docs/security/ROUTE_GUARD_TIERS.md`](docs/security/ROUTE_GUARD_TIERS.md), [`docs/security/ERROR_SANITIZATION.md`](docs/security/ERROR_SANITIZATION.md), [`docs/security/PUBLIC_CREDS.md`](docs/security/PUBLIC_CREDS.md)
 - **Dokumen operasi** : [`docs/ops/SQLITE_RUNTIME.md`](docs/ops/SQLITE_RUNTIME.md)
-- **Masalah** : [github.com/cheaper-inference/NexusAI/issues](https://github.com/cheaper-inference/NexusAI/issues)
+- **Masalah** : [github.com/kumarsumit68439-code/nexus-ai/issues](https://github.com/kumarsumit68439-code/nexus-ai/issues)

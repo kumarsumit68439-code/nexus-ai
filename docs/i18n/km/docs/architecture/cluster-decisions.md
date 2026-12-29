@@ -4,7 +4,7 @@
 
 ---
 
-**ស្ថានភាព៖** សំណើរ (កំពុងរង់ចាំការពិនិត្យឡើងវិញ @diegosouzapw)** កាលបរិច្ឆេទ៖** 2026-06-20** យោង៖** [#3932](https://github.com/cheaper-inference/NexusAI/issues/3932), PR #4381
+**ស្ថានភាព៖** សំណើរ (កំពុងរង់ចាំការពិនិត្យឡើងវិញ @kumarsumit68439-code)** កាលបរិច្ឆេទ៖** 2026-06-20** យោង៖** [#3932](https://github.com/kumarsumit68439-code/nexus-ai/issues/3932), PR #4381
 
 ## TL;DR
 

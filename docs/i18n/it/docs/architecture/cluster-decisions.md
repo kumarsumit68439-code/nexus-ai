@@ -4,7 +4,7 @@
 
 ---
 
-**Stato:** proposta (in attesa di revisione da parte di @diegosouzapw)** Data:** 2026-06-20** Riferimenti:** [#3932](https://github.com/cheaper-inference/NexusAI/issues/3932), PR #4381
+**Stato:** proposta (in attesa di revisione da parte di @kumarsumit68439-code)** Data:** 2026-06-20** Riferimenti:** [#3932](https://github.com/kumarsumit68439-code/nexus-ai/issues/3932), PR #4381
 
 ## In breve
 

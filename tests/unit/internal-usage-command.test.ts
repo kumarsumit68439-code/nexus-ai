@@ -324,7 +324,7 @@ test("handleInternalUsageCommandHttpRequest sanitizes internal errors and never 
     {
       isValidApiKey: async () => {
         throw new Error(
-          `boom at /home/diegosouzapw/dev/proxys/NexusAI/src/lib/usage/internalUsageCommand.ts:1:1`
+          `boom at /home/kumarsumit68439-code/dev/proxys/NexusAI/src/lib/usage/internalUsageCommand.ts:1:1`
         );
       },
       getApiKeyMetadata: async () => {

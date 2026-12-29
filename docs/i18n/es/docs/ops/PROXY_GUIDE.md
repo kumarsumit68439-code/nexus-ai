@@ -276,7 +276,7 @@ Esto sucede una vez en el primer inicio después de la actualización. Utilice `
 
 ## 1proxy Mercado de proxy gratuito
 
-> 🆕** Contribuido por [@oyi77](https://github.com/oyi77)** — PR [#1847](https://github.com/cheaper-inference/NexusAI/pull/1847) (Emitir [#1788](https://github.com/cheaper-inference/NexusAI/issues/1788) )
+> 🆕** Contribuido por [@oyi77](https://github.com/oyi77)** — PR [#1847](https://github.com/kumarsumit68439-code/nexus-ai/pull/1847) (Emitir [#1788](https://github.com/kumarsumit68439-code/nexus-ai/issues/1788) )
 
 NexusAI se integra con el** [1proxy](https://1proxy-api.aitradepulse.com)** plataforma comunitaria para proporcionar acceso a** cientos de servidores proxy validados y gratuitos** de todo el mundo. Esto es perfecto para usuarios que no tienen su propia infraestructura de proxy.
 

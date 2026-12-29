@@ -22,7 +22,7 @@ Sada pravidiel „Vyžadovať zelené brány pri aktívnom vydaní“ vyžaduje 
 2. Otvorte jednu požiadavku na stiahnutie pre vlakovú vetvu. Overte, že PR s jeho vlastným úplným CI na aktuálnom základnom tipe. Pred pristátím znova skontrolujte špičku základne a schválené hlavy členov. Obnovte vlak a jeho CI keď sa overený kandidát zmení.
 3. Pristavte vlak PR pomocou zlučovacieho potvrdenia v príslušnom režime frontu. V živom režime metóda pristátia `merge-ff` vo fronte zachováva odovzdania zlúčenia. Hlavy pôvodných členov budú dosiahnuteľné z uvoľňovacej vetvy. GitHub označí člena PRs ako zlúčeného a commity si ponechajú svojich autorov.
 
-Verejným príkladom je [PR #21071](https://github.com/cheaper-inference/NexusAI/pull/21071). Kombinovalo 18 členov PRs a pristálo so zlúčením 24. 11. 2026.
+Verejným príkladom je [PR #21071](https://github.com/kumarsumit68439-code/nexus-ai/pull/21071). Kombinovalo 18 členov PRs a pristálo so zlúčením 24. 11. 2026.
 
 Spätná synchronizácia zo `main` do ďalšej vetvy vydania sa tiež uskutoční prostredníctvom odovzdania zlúčenia. Pre neskoršie spätné synchronizácie je potrebné zachovať pôvod `main`. Pozrite si [časť Izolácia pracovného stromu](WORKTREE_ISOLATION.md#sync-back-landings-are-merge-commits-never-squash).
 

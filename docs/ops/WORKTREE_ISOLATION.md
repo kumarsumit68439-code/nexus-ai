@@ -87,7 +87,7 @@ issue titled `🔴 Release branch not green: <branch>` (label `base-red`). One c
 local suite run for this purpose:
 
 ```bash
-gh issue list --repo cheaper-inference/NexusAI --state open \
+gh issue list --repo kumarsumit68439-code/nexus-ai --state open \
   --search "Release branch not green: <base> in:title"
 ```
 
@@ -103,7 +103,7 @@ CI on many pull requests at once. On 2026-12-06, a mass retarget started about 1
 burst. A merge-queue candidate waited 24.5 minutes for a runner, and its CI took 78 minutes.
 
 ```bash
-node scripts/ops/actions-queue-guard.mjs --repo cheaper-inference/NexusAI
+node scripts/ops/actions-queue-guard.mjs --repo kumarsumit68439-code/nexus-ai
 ```
 
 - `--max-queued-runs N` sets the limit to a positive safe integer (default `10`).
@@ -166,7 +166,7 @@ isolated worktree (`/generate-release` phase 5, step 20.0): first the shipped `r
 branch, then `main` with `-s ours` for the ancestry, with what `main` has beyond the shipped
 release applied as a 3-way delta and every path of that delta recorded as taken or not taken in
 the PR body. A single `git merge origin/main` after a squash starts from the previous cycle's
-merge base: 1,385 conflicting files on v3.8.55, against 237 (none in code) with the release
+merge base: 1,385 conflicting files on v1.0.0, against 237 (none in code) with the release
 branch first. The branch is named `chore/derived-sync-back-main-<first 12 hex of the tagged
 main commit>`: `check:pr-derived-paths` accepts derived files and translation mirrors only from
 a branch that matches a `writers` glob of `config/quality/derived-paths/*.json`.
@@ -194,6 +194,6 @@ Landing the PR:
    freezes (they merge as "ours" silently).
 
 A sync-back done by hand follows the same path: the merges on a `chore/derived-sync-back-main-*`
-side branch, a PR into `release/vX+1`, landed as a merge commit (#22320 is the v3.8.55 → v3.8.56
-example, with the two merges; #20522 is the v3.8.54 → v3.8.55 one).
+side branch, a PR into `release/vX+1`, landed as a merge commit (#22320 is the v1.0.0 → v1.0.0
+example, with the two merges; #20522 is the v3.8.54 → v1.0.0 one).
 Details: `.agents/skills/generate-release/phases/phase-5-next-cycle.md`.

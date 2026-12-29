@@ -115,7 +115,7 @@ export function useApiKeySave({
             }
 
             try {
-              const syncMode = providerId === "cheaperinference" ? "?mode=import" : "";
+              const syncMode = providerId === "kumarsumit68439-code" ? "?mode=import" : "";
               const syncRes = await fetch(
                 `/api/providers/${newConnection.id}/sync-models${syncMode}`,
                 {

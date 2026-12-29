@@ -38,7 +38,7 @@ npm run test:e2e           # 任意だが推奨
 
 `npm-publish.yml`次を通じて発行します**npm 信頼できる公開 (OIDC)**デフォルト: `stage-npm`ジョブ (github でホストされている) は、 GitHubの id トークンを、 —実行するための短期間の npm 認証情報と交換します。リポジトリのシークレットには長期間の npm トークンはなく、2FA プロンプトも添付されません。これは、2FA をスキップするトークンが廃止されつつある現在、npm 制裁をバイパスすることです。これは、 WS1.3 保証を維持しながら、プロジェクトが v3.8.48 まで持っていた完全自動フローを復元します (漏洩したトークンは、トークンがない—だけで公開することはできません)。
 
-**ワンタイムセットアップ (所有者):** npmjs.com →パッケージ`nexusai` →設定→ _Trusted Publisher_ → GitHub: 所有者`diegosouzapw`、リポジトリ`NexusAI`、ワークフロー`npm-publish.yml` (環境: なし)。それが存在するまで、自動ステップは`ENEEDAUTH`: re-dispatch with `publish_mode=staged` (下記) または`direct`で失敗します。
+**ワンタイムセットアップ (所有者):** npmjs.com →パッケージ`nexusai` →設定→ _Trusted Publisher_ → GitHub: 所有者`kumarsumit68439-code`、リポジトリ`NexusAI`、ワークフロー`npm-publish.yml` (環境: なし)。それが存在するまで、自動ステップは`ENEEDAUTH`: re-dispatch with `publish_mode=staged` (下記) または`direct`で失敗します。
 
 `dry_run=true`を使用して候補 ref に`npm-publish.yml`ディスパッチして、その tarball を検証し、公開せずにマトリックスをインストールします。実行概要にはSHA-256が記録されます。
 
@@ -61,9 +61,9 @@ npm-publish ワークフローは直接公開しなくなりました。パッ�
 
 **Dockerハブ`latest` (すべての安定したSemVerパブリッシュで必要):** `docker-publish`ワークフローにはタグを付ける必要があります**両方**`X.Y.Z`であり、 `should-promote-latest.sh`これに同意すると、これが最も安定したSemVer、 `:latest`となります。**同じダイジェスト**。ジョブ後: ハブ`latest`ダイジェストは新しいSemVerダイジェストと等しく、 `last_updated`移動されました。リリースノートで git にのみ存在する修正について説明している間は、 `:latest`古いビルドに残さないでください。 Compose クイックスタートでは`:latest`を使用します。 GitOps `X.Y.Z`を固定し続ける必要があります。 [Dockerリリース チャネル」](../guides/DOCKER_GUIDE.md#release-channels)および#10317を参照してください。
 
-**Dockerハブ組織リポジトリ (`cheaperinference/nexusai`):** Docker Hub はネームスペース間でリポジトリを移動できないため、 `diegosouzapw/nexusai`そのプル履歴とすべてのリリースを保持し、 `docker-publish`の`mirror-org-dockerhub`ジョブは各リリース バージョン (および昇格時の`:latest` ) を`ghcr.io/cheaper-inference/nexusai`から組織リポジトリにコピーします。 `DOCKERHUB_ORG_USERNAME` / `DOCKERHUB_ORG_TOKEN`シークレットが必要です。これらがないと、ジョブは緑色のままになり、「Docker Hub org Mirror Skiped」という警告が表示され、他のレジストリは正常に公開されます。リリースされたバージョンを後でそこで公開するには、次を実行します**アクション→ DockerイメージをDocker Hub 組織にミラーリングする→ワークフローを実行する**`version=X.Y.Z` (および最も安定したバージョンの場合は`promote_latest` ) を使用すると、既存のイメージがコピーされ、再構築は行われません。そのリポジトリのDockerハブ概要は手動で設定されます。これを編集するAPIは組織アクセス トークンを拒否します。 `deploy/dockerhub/README.md`の内容を貼り付けます。これは、パブリッシュ ワークフローが`diegosouzapw/nexusai`に送信するのと同じファイルです。
+**Dockerハブ組織リポジトリ (`kumarsumit68439-code/nexusai`):** Docker Hub はネームスペース間でリポジトリを移動できないため、 `kumarsumit68439-code/nexusai`そのプル履歴とすべてのリリースを保持し、 `docker-publish`の`mirror-org-dockerhub`ジョブは各リリース バージョン (および昇格時の`:latest` ) を`ghcr.io/cheaper-inference/nexusai`から組織リポジトリにコピーします。 `DOCKERHUB_ORG_USERNAME` / `DOCKERHUB_ORG_TOKEN`シークレットが必要です。これらがないと、ジョブは緑色のままになり、「Docker Hub org Mirror Skiped」という警告が表示され、他のレジストリは正常に公開されます。リリースされたバージョンを後でそこで公開するには、次を実行します**アクション→ DockerイメージをDocker Hub 組織にミラーリングする→ワークフローを実行する**`version=X.Y.Z` (および最も安定したバージョンの場合は`promote_latest` ) を使用すると、既存のイメージがコピーされ、再構築は行われません。そのリポジトリのDockerハブ概要は手動で設定されます。これを編集するAPIは組織アクセス トークンを拒否します。 `deploy/dockerhub/README.md`の内容を貼り付けます。これは、パブリッシュ ワークフローが`kumarsumit68439-code/nexusai`に送信するのと同じファイルです。
 
-また、同じワークフローにより、2027 年 6 月 30 日まで、すべてのリリースが従来のGHCRパッケージ`ghcr.io/diegosouzapw/nexusai`にコピーされるため、そこに固定されたインストールは更新され続けます。そのインデックスには「 `ghcr.io/cheaper-inference/nexusai`に移動」という説明が含まれています。 `GHCR_LEGACY_TOKEN`シークレット ( `write:packages`を使用した`diegosouzapw`の古典的な個人アクセス トークン) が必要です。これがないと、ジョブは「レガシーGHCRミラーがスキップされました」という警告とともにスキップされます。
+また、同じワークフローにより、2027 年 6 月 30 日まで、すべてのリリースが従来のGHCRパッケージ`ghcr.io/kumarsumit68439-code/nexusai`にコピーされるため、そこに固定されたインストールは更新され続けます。そのインデックスには「 `ghcr.io/cheaper-inference/nexusai`に移動」という説明が含まれています。 `GHCR_LEGACY_TOKEN`シークレット ( `write:packages`を使用した`kumarsumit68439-code`の古典的な個人アクセス トークン) が必要です。これがないと、ジョブは「レガシーGHCRミラーがスキップされました」という警告とともにスキップされます。
 
 ### 凍結されたリリースの候補イメージ
 
@@ -73,7 +73,7 @@ npm-publish ワークフローは直接公開しなくなりました。パッ�
 
 ワークフローがデフォルト ブランチに到達すると、 [DigitalOcean Marketplace イメージ ワークフローは](../../.github/workflows/digitalocean-marketplace.yml)成功した後続できます。** Dockerハブに公開する**安定したタグを取得するために実行します。リポジトリ変数`DO_MARKETPLACE_AUTO`未設定または`off`の場合にのみ、デフォルトで手動ディスパッチになります。スナップショットには`build`使用し、テスト済みのスナップショットをレビュー用に送信するにはHTTPSスモーク テストまたは`submit`使用します。自動実行では、既存のスナップショットを持つバージョンがスキップされます。
 
-リリース バージョンを手動でディスパッチして再ビルドします。デフォルトの`submit=false`ビルドとスモークテストを行います。 `submit=true`も投稿します。どちらのトリガーでも、リリース タグと`cheaperinference/nexusai:latest`の一致するダイジェストが必要です。認証情報とリストの検証については、[イメージ キット](../../deploy/digitalocean/README.md)を参照してください。
+リリース バージョンを手動でディスパッチして再ビルドします。デフォルトの`submit=false`ビルドとスモークテストを行います。 `submit=true`も投稿します。どちらのトリガーでも、リリース タグと`kumarsumit68439-code/nexusai:latest`の一致するダイジェストが必要です。認証情報とリストの検証については、[イメージ キット](../../deploy/digitalocean/README.md)を参照してください。
 
 ## ホットフィックス・ファストレーン（ラベル `hotfix`）
 
@@ -395,19 +395,19 @@ npm run release:dry-run-lts-cut -- --from <3.9.0-tip> # ソースコミットを
 
 ```bash
 # 1. リハーサル用パラメーターで現在の先端に対してドライランを実行
-npm run release:dry-run-lts-cut -- --target-version 3.8.58 --previous-tag v3.8.57 \
+npm run release:dry-run-lts-cut -- --target-version 3.8.58 --previous-tag v1.0.0 \
   --advisory freeze,base-green
 
 # 2. FORK のリモートに対して実行（origin、または URL が canonical
 #    リポジトリであるリモートは拒否されます。各手順でターミナル上の確認を求められます）
 git remote add rehearsal https://github.com/<you>/NexusAI.git
 node scripts/release/dry-run-lts-cut.mjs --execute --remote rehearsal \
-  --target-version 3.8.58 --previous-tag v3.8.57 --advisory freeze,base-green
+  --target-version 3.8.58 --previous-tag v1.0.0 --advisory freeze,base-green
 
 # 3. フォーク内の dormant workflow を実行（ドライランで canonical-repository
 #    pin が報告された場合は workflow_dispatch を使用）、その後ロールバック
 node scripts/release/dry-run-lts-cut.mjs --execute --rollback --remote rehearsal \
-  --target-version 3.8.58 --previous-tag v3.8.57 --advisory freeze,base-green
+  --target-version 3.8.58 --previous-tag v1.0.0 --advisory freeze,base-green
 ```
 
 develop のバンプコミットは git plumbing を使用して構築され（working tree には触れません）、サイクル開始コミットと同じ 5 つのファイルを更新します：`package.json`、`open-sse/package.json`、
@@ -423,7 +423,7 @@ CHANGELOG セクションとその i18n ミラーは、最初の PR の前に `d
 gh workflow run preview-artifact.yml -f pr_number=<N>   # または `preview-artifact` ラベルを追加
 gh run download <run-id> --name preview-artifact-pr<N>-<sha7> --dir preview
 cd preview && sha256sum -c SHA256SUMS
-gh attestation verify nexusai-*.tgz --repo cheaper-inference/NexusAI
+gh attestation verify nexusai-*.tgz --repo kumarsumit68439-code/nexus-ai
 npm install -g ./nexusai-*.tgz                          # プレビューをインストール
 ```
 

@@ -220,7 +220,7 @@ Avast र AVG एक heuristic चलाउँछ जसले plain-text/Markdo
      [System.IO.File]::ReadAllBytes("$PWD\NexusAI.Setup.<version>.exe"))
    [Convert]::ToBase64String($b)
    ```
-   आउटपुट `latest.yml` → `sha512` सँग मेल खानुपर्छ। यदि यो छैन भने, फाइल मेटाउनुहोस् र [GitHub रिलीज पृष्ठबाट](https://github.com/cheaper-inference/NexusAI/releases) मात्र पुन: डाउनलोड गर्नुहोस्।
+   आउटपुट `latest.yml` → `sha512` सँग मेल खानुपर्छ। यदि यो छैन भने, फाइल मेटाउनुहोस् र [GitHub रिलीज पृष्ठबाट](https://github.com/kumarsumit68439-code/nexus-ai/releases) मात्र पुन: डाउनलोड गर्नुहोस्।
 2. **+ बहिष्कार पुनर्स्थापित गर्नुहोस्** — क्वारेन्टाइनबाट रोल्ड-ब्याक वस्तुहरू पुनर्स्थापना गर्नुहोस् र `%LOCALAPPDATA%\Programs\NexusAI` (Kaspersky → सेटिङहरू → खतरा र बहिष्कारहरू) को लागि बहिष्कार थप्नुहोस्, त्यसपछि पुन: स्थापना गर्नुहोस्।
 3. **गलत सकारात्मक रिपोर्ट गर्नुहोस्** — <https://opentip.kaspersky.com/> प्रयोगकर्ताले पेस गरेको FP रिपोर्टहरूले अनुमति दिने सूचीलाई वास्तविक रूपमा गति दिन्छ।
 
@@ -404,7 +404,7 @@ v3.8.0 _अघि_ आयात गरिएका कनेक्सनहर�
 2. **स्थायी समाधान:** तपाईंको `docker run` कमान्डमा `-p 127.0.0.1:20128:20128` प्रयोग गरेर स्पष्ट रूपमा IPv4 मा बाइन्ड गर्नुहोस्:
    ```bash
    docker run -d --name nexusai --restart unless-stopped --stop-timeout 40 \
-     -p 127.0.0.1:20128:20128 -v nexusai-data:/app/data cheaperinference/nexusai:latest
+     -p 127.0.0.1:20128:20128 -v nexusai-data:/app/data kumarsumit68439-code/nexusai:latest
    ```
    यसले IPv4 बाइन्ड बाध्यकारी बनाउँछ र सबै होस्ट इन्टरफेसहरूमा प्रोक्सी एक्सपोज हुनबाट पनि रोक्छ।
 
@@ -809,7 +809,7 @@ nexusai serve --ready-timeout 180000
 
 ## अझै अडिग छ?
 
-- **GitHub मुद्दाहरू** : [github.com/cheaper-inference/NexusAI/issues](https://github.com/cheaper-inference/NexusAI/issues)
+- **GitHub मुद्दाहरू** : [github.com/kumarsumit68439-code/nexus-ai/issues](https://github.com/kumarsumit68439-code/nexus-ai/issues)
 - **वास्तुकला** आन्तरिक विवरणहरूको लागि [`docs/architecture/ARCHITECTURE.md`](../architecture/ARCHITECTURE.md) हेर्नुहोस्
 - **API सन्दर्भ** : सबै अन्तिम बिन्दुहरूको लागि [`docs/reference/API_REFERENCE.md`](../reference/API_REFERENCE.md) हेर्नुहोस्
 - **स्वास्थ्य ड्यासबोर्ड** : जाँच गर्नुहोस्** ड्यासबोर्ड → स्वास्थ्य** वास्तविक समय प्रणाली स्थिति को लागी

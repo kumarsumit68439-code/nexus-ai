@@ -168,8 +168,8 @@ NexusAI ស្កេន HAR សម្រាប់ Chathub WebSocket URL ទា�
 
 ## ឯកសារយោង
 
-- បញ្ហា៖ [#12779](https://github.com/cheaper-inference/NexusAI/issues/12779)
-- ការពិភាក្សា៖ [#12756](https://github.com/cheaper-inference/NexusAI/discussions/12756)
+- បញ្ហា៖ [#12779](https://github.com/kumarsumit68439-code/nexus-ai/issues/12779)
+- ការពិភាក្សា៖ [#12756](https://github.com/kumarsumit68439-code/nexus-ai/discussions/12756)
 - ប្រភព៖ `src/shared/constants/providers/web-cookie.ts` (និយមន័យអ្នកផ្តល់សេវា)
 - HAR នាំចូល៖ `src/shared/utils/m365HarImport.ts`
 - វាលព័ត៌មានសម្ងាត់៖ `src/shared/providers/webSessionCredentials.ts`

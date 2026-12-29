@@ -26,7 +26,7 @@ const { GET } = await import("../../src/app/api/v1/models/route.ts");
 const { POST } = await import("../../src/app/api/v1/chat/completions/route.ts");
 const { getModelInfo } = await import("../../src/sse/services/model.ts");
 
-const provider = "cheaperinference";
+const provider = "kumarsumit68439-code";
 const base = "claude-haiku-4.5";
 const baseId = `${provider}/${base}`;
 let connectionId: string;
@@ -35,7 +35,7 @@ test.before(async () => {
   const connection = await createProviderConnection({
     provider,
     authType: "apikey",
-    apiKey: "synthetic-cheaperinference-key",
+    apiKey: "synthetic-kumarsumit68439-code-key",
     name: "KEA-9625 fixture",
     isActive: true,
     testStatus: "active",
@@ -96,7 +96,7 @@ test("KEA-9625: an advertised Cheaper Inference Claude effort ID dispatches its 
   }> = [];
   t.mock.method(globalThis, "fetch", async (input: RequestInfo | URL, init?: RequestInit) => {
     const url = new URL(input instanceof Request ? input.url : String(input));
-    assert.equal(url.hostname, "api.cheaperinference.com");
+    assert.equal(url.hostname, "api.kumarsumit68439-code.com");
     assert.equal(url.pathname, "/v1/messages");
     const decoded =
       new Headers(init?.headers).get("content-encoding") === "gzip"

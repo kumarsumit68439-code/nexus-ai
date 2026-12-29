@@ -66,7 +66,7 @@ worker ahụ na-akọ na a kagbuola job ahụ, listener ahụ wee laghachi onlin
 `Runner.Worker → npm → next-build` ka ha na-agba mgbe a kwụsịrị ma ọ bụ malitegharịa
 unit — build ghọrọ orphan na-aga n'ihu iri RAM na CPU n'enweghị job jikọrọ ya.
 Unit NexusAI ọ bụla nwere drop-in
-(`/etc/systemd/system/actions.runner.diegosouzapw-NexusAI.<name>.service.d/10-killmode.conf`)
+(`/etc/systemd/system/actions.runner.kumarsumit68439-code-NexusAI.<name>.service.d/10-killmode.conf`)
 nwere `KillMode=mixed`: SIGTERM na-aga listener ahụ na mbụ, SIGKILL agakwuru cgroup
 niile na `TimeoutStop`. Ọ na-amalite ịrụ ọrụ mgbe a malitegharịrị unit ahụ ọzọ —
 malitegharịa **otu runner n'otu oge, naanị mgbe ọ naghị arụ ọrụ**, na-etinye

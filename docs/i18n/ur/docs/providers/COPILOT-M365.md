@@ -168,8 +168,8 @@ Microsoft 365 فراہم کنندگان میں** کنکشن شامل کریں۔*
 
 ## حوالہ جات
 
-- مسئلہ: [#12779](https://github.com/cheaper-inference/NexusAI/issues/12779)
-- بحث: [#12756](https://github.com/cheaper-inference/NexusAI/discussions/12756)
+- مسئلہ: [#12779](https://github.com/kumarsumit68439-code/nexus-ai/issues/12779)
+- بحث: [#12756](https://github.com/kumarsumit68439-code/nexus-ai/discussions/12756)
 - ماخذ: `src/shared/constants/providers/web-cookie.ts` (فراہم کنندہ کی تعریف)
 - HAR درآمد: `src/shared/utils/m365HarImport.ts`
 - اسنادی فیلڈز: `src/shared/providers/webSessionCredentials.ts`

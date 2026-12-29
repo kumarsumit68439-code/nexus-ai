@@ -47,7 +47,7 @@ docker run -d --name nexusai \
   -p 20128:20128 \
   -v nexusai-data:/app/data \
   -e ENABLE_CC_COMPATIBLE_PROVIDER=true \
-  cheaperinference/nexusai:latest
+  kumarsumit68439-code/nexusai:latest
 ```
 
 ပြန်လည်စတင်ပြီးနောက် dashboard တွင် ရှိပြီးသား OpenAI-compatible နှင့် Anthropic-compatible flow များအပြင် **Add Claude Code Compatible** ရွေးချယ်စရာကို ဖော်ပြပေးသည်။

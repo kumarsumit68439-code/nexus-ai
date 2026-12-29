@@ -9,7 +9,7 @@
 Agar NexusAI da xavfsizlik zaifligini aniqlasangiz, bu haqda mas'uliyat bilan xabar bering:
 
 1. **DO NOT** ommaviy GitHub sonini oching
-2. [GitHub xavfsizlik maslahatlaridan](https://github.com/cheaper-inference/NexusAI/security/advisories/new) foydalaning
+2. [GitHub xavfsizlik maslahatlaridan](https://github.com/kumarsumit68439-code/nexus-ai/security/advisories/new) foydalaning
 3. O'z ichiga oladi: tavsif, ko'paytirish bosqichlari va potentsial ta'sir
 
 ## Javob berish muddati
@@ -37,7 +37,7 @@ Agar NexusAI da xavfsizlik zaifligini aniqlasangiz, bu haqda mas'uliyat bilan xa
 
 - **`stable/v3` nima oladi:** xatolarni tuzatish, xavfsizlik yamoqlari va provayder yangilanishlari. Yangi funksiyalar v4 kanaliga o'tadi; LTS liniyasi birinchi navbatda barqarorlikdir. `npm install nexusai` ( `latest` dist-teg) butun v4 sikli davomida v3 da qoladi.
 - **Oyna davomiyligi:** `stable/v3` oladi** 3.9.0 kesilganidan keyin 12 oy yoki v4.0.0 `latest` — sifatida nashr etilganidan keyin 90 kungacha, qaysi biri keyinroq boʻlsa, xavfsizlik tuzatishlari va muhim regressiyalar** . Natijada tugash sanasi 3.9.0 nashri yozuvlarida va kesish sodir bo'lganda [`ROADMAP.md`](../../../ROADMAP.md) da qayd etiladi.
-- **LTS liniyasidagi zaiflik haqida xabar berish:** boshqa har qanday versiya kabi bir xil kanal — a private [GitHub Security Advisory](https://github.com/cheaper-inference/NexusAI/security/advisories/new), hech qachon ommaviy muammo emas. Qaysi versiyani sinab ko'rganingizni ayting (masalan, `3.9.2`); `stable/v3` -ga joylashishni tuzatadi va v4-ga oldinga yo'naltiriladi.
+- **LTS liniyasidagi zaiflik haqida xabar berish:** boshqa har qanday versiya kabi bir xil kanal — a private [GitHub Security Advisory](https://github.com/kumarsumit68439-code/nexus-ai/security/advisories/new), hech qachon ommaviy muammo emas. Qaysi versiyani sinab ko'rganingizni ayting (masalan, `3.9.2`); `stable/v3` -ga joylashishni tuzatadi va v4-ga oldinga yo'naltiriladi.
 - **LTS kesimida xavfsizlikning asosiy darajasi:** o'lchangan skaner holati, marshrutni qo'riqlash va ommaviy hisobga olish ma'lumotlari [`docs/security/LTS_SECURITY_BASELINE.md`](../../security/LTS_SECURITY_BASELINE.md) da qayd etiladi.
 
 ---
@@ -202,7 +202,7 @@ docker run -d \
   -e JWT_SECRET="$(openssl rand -base64 48)" \
   -e API_KEY_SECRET="$(openssl rand -hex 32)" \
   -e STORAGE_ENCRYPTION_KEY="$(openssl rand -hex 32)" \
-  cheaperinference/nexusai:latest
+  kumarsumit68439-code/nexusai:latest
 ```
 
 ---

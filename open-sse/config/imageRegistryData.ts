@@ -10,7 +10,7 @@ import { SEGMIND_IMAGE_PROVIDER } from "./providers/registry/segmind/imageModels
 import { KIE_IMAGE_MODELS } from "./providers/registry/kie/imageModels.ts";
 import { MAGNIFIC_IMAGE_PROVIDER } from "./providers/registry/magnific/index.ts";
 import { STABILITY_AI_IMAGE_MODELS } from "./providers/registry/stability-ai/imageModels.ts";
-import { CHEAPERINFERENCE_IMAGE_PROVIDER } from "./providers/registry/cheaperinference/imageModels.ts";
+import { CHEAPERINFERENCE_IMAGE_PROVIDER } from "./providers/registry/kumarsumit68439-code/imageModels.ts";
 import { MARTLLM_IMAGE_PROVIDER } from "./providers/registry/martllm/imageModels.ts";
 import {
   ADOBE_FIREFLY_IMAGE_ROUTING_ALIASES,
@@ -635,7 +635,7 @@ export const IMAGE_PROVIDERS: Record<string, ImageProviderConfig> = {
       { id: "bytedance/dreamina/v3.1/text-to-image", name: "Dreamina V3.1" },
       { id: "ideogram/v3", name: "Ideogram V3" },
       // Prefix-only on purpose: adobe-firefly owns the bare nano-banana ids
-      // (operator decision 2026-07-31, pinned by cheaperinference-image-models
+      // (operator decision 2026-07-31, pinned by kumarsumit68439-code-image-models
       // guard). The dispatch path tolerates the fal-ai/ prefix (fal.ts).
       { id: "fal-ai/nano-banana-pro", name: "Nano Banana Pro" },
       { id: "fal-ai/nano-banana-2", name: "Nano Banana 2" },
@@ -888,7 +888,7 @@ export const IMAGE_PROVIDERS: Record<string, ImageProviderConfig> = {
   // resolves a bare id by first-match over this object's iteration order, so
   // Firefly keeps the bare ids and these are prefix-only. See the module for the
   // full collision note.
-  cheaperinference: CHEAPERINFERENCE_IMAGE_PROVIDER,
+  kumarsumit68439-code: CHEAPERINFERENCE_IMAGE_PROVIDER,
 
   // Keep Bailian Coding Plan after existing duplicate model owners so adding
   // explicit `bailian-coding-plan/` and `bcp/` routes does not change

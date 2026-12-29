@@ -268,7 +268,7 @@ A promóciók fejlécében `live` kell megadni, és bármely más értéknél `w
 
 The feed's `GET /health` reports `starGate` with `mode` (`off` or `enforce`) and `enforceAfter` (a timestamp or `null`). Access changes only when the feed server sets `mode` to `enforce` and any `enforceAfter` timestamp has been reached. With `enforceAfter` set to `null`, enforcement starts immediately.
 
-A betartatás megkezdése után az élő katalógusfrissítések, promóciók, ajánlatok és az Intel csillagot igényel a [NexusAI GitHub adattárán](https://github.com/cheaper-inference/NexusAI). A nyilvános oldalak, a katalógusok összesítése és módszertana, az ajánlások és a takarmány állapota csillag nélkül vannak nyitva. A kiadási katalógus is elérhető marad. Az útválasztás, `/v1/models` és `auto` a kiadási katalógust használják.
+A betartatás megkezdése után az élő katalógusfrissítések, promóciók, ajánlatok és az Intel csillagot igényel a [NexusAI GitHub adattárán](https://github.com/kumarsumit68439-code/nexus-ai). A nyilvános oldalak, a katalógusok összesítése és módszertana, az ajánlások és a takarmány állapota csillag nélkül vannak nyitva. A kiadási katalógus is elérhető marad. Az útválasztás, `/v1/models` és `auto` a kiadási katalógust használják.
 
 ### Engedélyezze és ellenőrizze
 
@@ -443,7 +443,7 @@ Minden Radar-végpont hitelesítést igényel `isAuthenticated()` (`src/shared/u
 
 ### Promóciós lead küldése
 
-Használja a [Radar promóciós lead űrlapját GitHub n,](https://github.com/cheaper-inference/NexusAI/issues/new?template=promotion_lead.yml) hogy közölje velünk a szolgáltatói ajánlatot. Adja meg a szolgáltató nevét, az ajánlat hivatkozását a saját webhelyén, és az ajánlat tartalmát. Ha a szolgáltatónak nincs ajánlati oldala, hivatkozzon a kezdőlapjára, és a részletekben magyarázza el, hol látta az ajánlatot.
+Használja a [Radar promóciós lead űrlapját GitHub n,](https://github.com/kumarsumit68439-code/nexus-ai/issues/new?template=promotion_lead.yml) hogy közölje velünk a szolgáltatói ajánlatot. Adja meg a szolgáltató nevét, az ajánlat hivatkozását a saját webhelyén, és az ajánlat tartalmát. Ha a szolgáltatónak nincs ajánlati oldala, hivatkozzon a kezdőlapjára, és a részletekben magyarázza el, hol látta az ajánlatot.
 
 Adja hozzá a befejezési dátumot, ha tudja, hol látta az ajánlatot, és külön forráshivatkozást, ha van ilyen. Töltse ki mindkét megerősítést. A jutalom jelölőnégyzet nem kötelező. Az ajánlói hivatkozás és az ajánlóprogram feltételeinek mezői opcionálisak és nyilvánosak.
 

@@ -10,7 +10,7 @@
 
 ```bash
 mkdir nexusai && cd nexusai
-BASE=https://raw.githubusercontent.com/cheaper-inference/NexusAI/v3.8.56
+BASE=https://raw.githubusercontent.com/kumarsumit68439-code/nexus-ai/v1.0.0
 curl -fsSLO "$BASE/docker-compose.selfhost.yml"
 curl -fsSLO "$BASE/.env.selfhost.example"
 cp .env.selfhost.example .env      # then edit the 2 lines marked "EDIT ME"
@@ -51,7 +51,7 @@ NexusAI 、プロファイル (`base`、 `web`、 `cli`、 `host`、 `cliproxyap
 
 ```bash
 mkdir nexusai && cd nexusai
-BASE=https://raw.githubusercontent.com/cheaper-inference/NexusAI/v3.8.56
+BASE=https://raw.githubusercontent.com/kumarsumit68439-code/nexus-ai/v1.0.0
 curl -fsSLO "$BASE/docker-compose.selfhost.yml"
 curl -fsSLO "$BASE/.env.selfhost.example"
 cp .env.selfhost.example .env
@@ -84,7 +84,7 @@ docker logs nexusai | grep BOOTSTRAP
 docker compose -f docker-compose.selfhost.yml up -d
 ```
 
-`cheaperinference/nexusai:latest` (マルチアーチAMD64 + ARM64、 ~ 530 MB圧縮) と`redis:8.8.5-alpine`をプルし、両方を開始し、アプリが起動する前にRedis正常になるまで待機します。
+`kumarsumit68439-code/nexusai:latest` (マルチアーチAMD64 + ARM64、 ~ 530 MB圧縮) と`redis:8.8.5-alpine`をプルし、両方を開始し、アプリが起動する前にRedis正常になるまで待機します。
 
 ### ステップ 3 —検証 (30 秒)
 
@@ -134,7 +134,7 @@ http://127.0.0.1:20128/v1
 
 ## コンテナのサイズ調整
 
-画像は`NEXUSAI_MEMORY_MB=1024`をピン留めします。ダッシュボードと軽いチャットにはこれで十分です。**コーディングエージェント**( Claudeコードの`POST /v1/responses` 、 Codex、 Grokなど) は圧縮中に複数の大きなコンテキスト グラフを保持し、2 つのオーバーラップする長いコンテキスト ( [#7849](https://github.com/cheaper-inference/NexusAI/issues/7849) ) の下では~ 12 GiB古いスペースで V8 を中止できます。
+画像は`NEXUSAI_MEMORY_MB=1024`をピン留めします。ダッシュボードと軽いチャットにはこれで十分です。**コーディングエージェント**( Claudeコードの`POST /v1/responses` 、 Codex、 Grokなど) は圧縮中に複数の大きなコンテキスト グラフを保持し、2 つのオーバーラップする長いコンテキスト ( [#7849](https://github.com/kumarsumit68439-code/nexus-ai/issues/7849) ) の下では~ 12 GiB古いスペースで V8 を中止できます。
 
 `.env.selfhost.example`デフォルトは`NEXUSAI_MEMORY_MB=2048` —で、コーディング エージェントを実行する単一ユーザーの安全フロアです。多くのモデルを並行してファンアウトする (フュージョン コンボ) か、 `FATAL ERROR: Reached heap limit`を押す場合は値を上げます。
 
@@ -160,7 +160,7 @@ This runs the Next.js standalone server directly on your host, on the same ports
 ソースから (デプロイ パスではなく開発のみの— ):
 
 ```bash
-git clone https://github.com/cheaper-inference/NexusAI.git
+git clone https://github.com/kumarsumit68439-code/nexus-ai.git
 cd NexusAI
 npm install
 npm run build && npm start

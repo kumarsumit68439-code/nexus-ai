@@ -39,7 +39,7 @@ Confirmat de `electron/package.json`:
 | `electron-builder`   | `^26.18.0`                                                      |
 | `electron-updater`   | `^6.8.11`                                                       |
 | `better-sqlite3`     | rădăcină `^13.0.3` (Node-API prebuilding — no Electron rebuild) |
-| Versiunea aplicației | `3.8.56`                                                        |
+| Versiunea aplicației | `1.0.0`                                                        |
 | ID aplicație         | `online.nexusai.desktop`                                      |
 | Numele produsului    | `NexusAI`                                                     |
 
@@ -208,7 +208,7 @@ Setați prin `session.defaultSession.webRequest.onHeadersReceived`. Directive no
 
 ## Actualizare automată
 
-Utilizează `electron-updater` cu furnizorul GitHub (`cheaper-inference/NexusAI`).
+Utilizează `electron-updater` cu furnizorul GitHub (`kumarsumit68439-code/nexus-ai`).
 
 - `autoDownload = false`, `autoInstallOnAppQuit = true`
 - Evenimente redirecționate către redator prin `update-status` IPC: `checking`, `available`, `not-available`, `downloading` (cu `percent`), `downloaded`, `error`
@@ -327,7 +327,7 @@ Artefacte aterizează în `electron/dist-electron/`:
 - `NexusAI-X.Y.Z-mac.dmg`, `NexusAI-X.Y.Z-arm64-mac.dmg` (macOS)
 - `NexusAI-X.Y.Z.AppImage`, `nexusai-desktop_X.Y.Z_amd64.deb` (Linux)
 
-Lansările sunt publicate în GitHub Releases (`cheaper-inference/NexusAI`), care este și locul în care `electron-updater` verifică pentru versiuni noi.
+Lansările sunt publicate în GitHub Releases (`kumarsumit68439-code/nexus-ai`), care este și locul în care `electron-updater` verifică pentru versiuni noi.
 
 ## Depanare
 

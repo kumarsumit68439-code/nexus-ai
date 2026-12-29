@@ -22,7 +22,7 @@
 2. train 분기에 대해 하나의 풀 요청을 엽니다. 현재 기본 팁에서 자체 전체 CI 로 해당 PR 검증합니다. 착륙하기 전에 베이스 팁과 승인된 멤버 헤드를 다시 확인하십시오. 검증된 후보가 변경되면 열차와 해당 CI 새로 고칩니다.
 3. 적용 가능한 대기열 모드에서 병합 커밋으로 기차 PR 착륙시킵니다. 라이브 모드에서 대기열의 `merge-ff` 랜딩 방법은 병합 커밋을 유지합니다. 원래 멤버 헤드는 릴리스 분기에서 연결할 수 있게 됩니다. GitHub PRs 멤버를 병합된 것으로 표시하고 커밋은 해당 작성자를 유지합니다.
 
-공개 예는 [PR #21071](https://github.com/cheaper-inference/NexusAI/pull/21071) 입니다. 18명의 멤버 PRs 결합하고 2026년 11월 24일에 병합 커밋에 도달했습니다.
+공개 예는 [PR #21071](https://github.com/kumarsumit68439-code/nexus-ai/pull/21071) 입니다. 18명의 멤버 PRs 결합하고 2026년 11월 24일에 병합 커밋에 도달했습니다.
 
 `main` 에서 다음 릴리스 분기로의 동기화도 병합 커밋을 통해 이루어집니다. 나중에 동기화하려면 `main` 조상을 보존해야 합니다. [작업 트리 격리를](WORKTREE_ISOLATION.md#sync-back-landings-are-merge-commits-never-squash) 참조하십시오.
 

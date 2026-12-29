@@ -242,7 +242,7 @@ Ang parehong mga form ay sumulat ng isang 5dive** profile ng auth** , at bawat u
 
 Ang API key ay iniabot sa 5dive on** stdin** (`--api-key=-`), kaya hindi ito lilitaw sa `ps` output.
 
-Itinuro ang profile sa isang NexusAI** combo** sa halip na isang modelo ang nakakakuha ng fleet provider failover: kapag ang pangunahing endpoint ay naging hard-down sa kalagitnaan ng pagtakbo na naitala sa [#11578](https://github.com/cheaper-inference/NexusAI/issues/11578), natapos ng ahente ang mga natitirang hakbang nito sa fallback at hindi na lumabas sa outage.
+Itinuro ang profile sa isang NexusAI** combo** sa halip na isang modelo ang nakakakuha ng fleet provider failover: kapag ang pangunahing endpoint ay naging hard-down sa kalagitnaan ng pagtakbo na naitala sa [#11578](https://github.com/kumarsumit68439-code/nexus-ai/issues/11578), natapos ng ahente ang mga natitirang hakbang nito sa fallback at hindi na lumabas sa outage.
 
 ---
 

@@ -159,13 +159,13 @@ Määritetyt asetukset käyttävät tilitietoista automaattista polkua: sitomato
 Combo, jonka `name` on sama kuin paljas mallin tunniste (esimerkiksi combon nimi
 `gpt-5.5`), on **tarkoituksellinen ja tuettu toimintatapa**, ei virhe: se on
 mallitunnistekohtaisen palveluntarjoajan varajärjestelyn mekanismi, joka on kuvattu
-kohdassa [#6940](https://github.com/cheaper-inference/NexusAI/issues/6940). Koska combon
+kohdassa [#6940](https://github.com/kumarsumit68439-code/nexus-ai/issues/6940). Koska combon
 ratkaisu tarkistetaan ennen paljaan mallin tunnisteen ratkaisua
 (`getComboForModel()` tiedostossa `src/sse/services/model.ts`), paljaan tunnisteen
 `gpt-5.5` pyyntö reititetään combon kohteiden kautta (esimerkiksi
 `acme-responses/gpt-5.5`, `backup-responses/gpt-5.5`) yhden palveluntarjoajan sijaan —
 tämä hyödyntää combon ennen uudelleenkirjoitusta tapahtuvaa etusijaa, joka rakennettiin
-kohteita [#3227/#3233](https://github.com/cheaper-inference/NexusAI/issues/3227) varten, ja
+kohteita [#3227/#3233](https://github.com/kumarsumit68439-code/nexus-ai/issues/3227) varten, ja
 jonka regressiotestit ovat `tests/unit/responses-combo-resolution-3227.test.ts` ja
 `tests/unit/combo-name-codex-responses-rewrite.test.ts`.
 
@@ -205,7 +205,7 @@ Kaksi yleistä ongelmakohtaa:
 - **`auto` ei käytä omia combojasi.** `auto`/`auto/*` muodostaa oman nollamäärityksisen ehdokasjoukkonsa ja käyttää pysyviä comboja vain, jos combon kirjaimellinen nimi on `auto` (ei suositeltavaa). Jos haluat reitittää pyynnön combon kautta, lähetä sen täsmällinen nimi — älä `auto`.
 - **`openrouter/auto` on OpenRouterin todellinen maksullinen tuote** ("Auto Best Available"), ei NexusAIn alias. Se on OpenRouter-rekisterin ainoa staattinen mallimerkintä (`open-sse/config/providers/registry/openrouter/index.ts`), ja siitä veloitetaan erikseen. Käytä kohtaa Settings → Routing → Hide paid models sulkeaksesi sen pois `auto`-joukoista.
 
-Katso [#7992](https://github.com/cheaper-inference/NexusAI/issues/7992) ja [#7111](https://github.com/cheaper-inference/NexusAI/issues/7111), joissa kuvataan tämän dokumentin taustalla oleva alkuperäinen epäselvyys.
+Katso [#7992](https://github.com/kumarsumit68439-code/nexus-ai/issues/7992) ja [#7111](https://github.com/kumarsumit68439-code/nexus-ai/issues/7111), joissa kuvataan tämän dokumentin taustalla oleva alkuperäinen epäselvyys.
 
 <a id="how-it-works-persisted-auto-combos"></a>
 

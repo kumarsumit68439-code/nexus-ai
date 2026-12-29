@@ -219,7 +219,7 @@ Avast와 AVG HTTP 요청으로 보이는 링크가 많이 포함된 plain-text/M
      [System.IO.File]::ReadAllBytes("$PWD\NexusAI.Setup.<version>.exe"))
    [Convert]::ToBase64String($b)
    ```
-   출력은 `latest.yml` → `sha512` 와 일치해야 합니다. 그렇지 않은 경우 파일을 삭제하고 [GitHub 릴리스 페이지](https://github.com/cheaper-inference/NexusAI/releases) 에서만 다시 다운로드하십시오.
+   출력은 `latest.yml` → `sha512` 와 일치해야 합니다. 그렇지 않은 경우 파일을 삭제하고 [GitHub 릴리스 페이지](https://github.com/kumarsumit68439-code/nexus-ai/releases) 에서만 다시 다운로드하십시오.
 2. **+ 제외 복원** — 격리에서 롤백된 항목을 복원하고 `%LOCALAPPDATA%\Programs\NexusAI` (Kaspersky → 설정 → 위협 및 제외)에 대한 제외를 추가한 다음 다시 설치합니다.
 3. **오탐지 신고** — <https://opentip.kaspersky.com/>. 사용자가 제출한 FP 보고서는 실제로 허용 목록 작성 속도를 높입니다.
 
@@ -403,7 +403,7 @@ v3.8.0 _이전_에 가져온 연결에는 연결별 클라이언트
 2. **영구적인 해결 방법:** `docker run` 명령에서 `-p 127.0.0.1:20128:20128`을 사용하여 IPv4에 명시적으로 바인딩합니다:
    ```bash
    docker run -d --name nexusai --restart unless-stopped --stop-timeout 40 \
-     -p 127.0.0.1:20128:20128 -v nexusai-data:/app/data cheaperinference/nexusai:latest
+     -p 127.0.0.1:20128:20128 -v nexusai-data:/app/data kumarsumit68439-code/nexusai:latest
    ```
    이렇게 하면 IPv4 바인딩을 강제하고 모든 호스트 인터페이스에 프록시가 노출되는 것도 방지할 수 있습니다.
 
@@ -809,7 +809,7 @@ nexusai serve --ready-timeout 180000
 
 ## 아직도 막혔나요?
 
-- **GitHub 문제** : [github.com/cheaper-inference/NexusAI/issues](https://github.com/cheaper-inference/NexusAI/issues)
+- **GitHub 문제** : [github.com/kumarsumit68439-code/nexus-ai/issues](https://github.com/kumarsumit68439-code/nexus-ai/issues)
 - **건축학** : 내부 세부정보는 [`docs/architecture/ARCHITECTURE.md`](../architecture/ARCHITECTURE.md) 참조하세요.
 - **API 참조** : 모든 엔드포인트에 대해서는 [`docs/reference/API_REFERENCE.md`](../reference/API_REFERENCE.md) 참조하세요.
 - **건강 대시보드** : 확인하다** 대시보드 → 건강** 실시간 시스템 상태

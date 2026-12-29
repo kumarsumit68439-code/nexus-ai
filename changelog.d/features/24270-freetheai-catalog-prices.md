@@ -1,1 +1,1 @@
-- **feat(providers):** the prices FreeTheAi publishes in its model list are stored with each model sync and used for costs. They rank below your own prices and above models.dev, LiteLLM and the defaults ([#24270](https://github.com/cheaper-inference/NexusAI/pull/24270))
+- **feat(providers):** the prices FreeTheAi publishes in its model list are stored with each model sync and used for costs. They rank below your own prices and above models.dev, LiteLLM and the defaults ([#24270](https://github.com/kumarsumit68439-code/nexus-ai/pull/24270))

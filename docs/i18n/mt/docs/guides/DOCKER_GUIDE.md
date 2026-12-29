@@ -39,7 +39,7 @@ docker run -d \
   --stop-timeout 40 \
   -p 20128:20128 \
   -v nexusai-data:/app/data \
-  cheaperinference/nexusai:latest
+  kumarsumit68439-code/nexusai:latest
 ```
 
 ## Bil-Fajl tal-Ambjent
@@ -55,7 +55,7 @@ docker run -d \
   --env-file .env \
   -p 20128:20128 \
   -v nexusai-data:/app/data \
-  cheaperinference/nexusai:latest
+  kumarsumit68439-code/nexusai:latest
 ```
 
 ## Docker Compose
@@ -322,7 +322,7 @@ Imġieba tal-memorja Docker:
 
 ### Runtime RAM għall-coding agents
 
-Id-default 1 GiB Docker huwa art dashboard/light-chat, mhux daqs tal-produzzjoni. Korpi `POST /v1/responses` twal (mijiet ta 'messaġġi, għexieren ta' għodod) iżommu graffs multipli fil-memorja waqt il-kompressjoni. Żewġ talbiet ~ 3 MiB / ~ 750k-token li jikkoinċidu abortjaw V8 fi żmien** 12 GiB** old-space (`FATAL ERROR: Reached heap limit`) u tolqot ukoll 16 GiB cgroup OOM. Ara [#7849](https://github.com/cheaper-inference/NexusAI/issues/7849).
+Id-default 1 GiB Docker huwa art dashboard/light-chat, mhux daqs tal-produzzjoni. Korpi `POST /v1/responses` twal (mijiet ta 'messaġġi, għexieren ta' għodod) iżommu graffs multipli fil-memorja waqt il-kompressjoni. Żewġ talbiet ~ 3 MiB / ~ 750k-token li jikkoinċidu abortjaw V8 fi żmien** 12 GiB** old-space (`FATAL ERROR: Reached heap limit`) u tolqot ukoll 16 GiB cgroup OOM. Ara [#7849](https://github.com/kumarsumit68439-code/nexus-ai/issues/7849).
 
 Daqs** cgroup `--memory` fuq il-borz** — buffers indiġeni, SQLite, u intermedji tal-kompressjoni joqogħdu barra V8.
 
@@ -338,7 +338,7 @@ Daqs** cgroup `--memory` fuq il-borz** — buffers indiġeni, SQLite, u intermed
 ```bash
 docker run -d --name nexusai --restart unless-stopped --stop-timeout 40 \
   -e NEXUSAI_MEMORY_MB=8192 --memory=10g \
-  -p 127.0.0.1:20128:20128 -v nexusai-data:/app/data cheaperinference/nexusai:latest
+  -p 127.0.0.1:20128:20128 -v nexusai-data:/app/data kumarsumit68439-code/nexusai:latest
 ```
 
 ## Varjabbli Kritiċi tal-Ambjent
@@ -384,12 +384,12 @@ docker compose --profile base up -d --build
 
 ### Immaġini għerq mibnija minn qabel + runtime subpath
 
-Immaġini `cheaperinference/nexusai:*` ppubblikati huma mibnija għall-għerq tad-dominju. Xorta tista' tissettja `NEXUSAI_BASE_PATH` waqt ir-runtime; il-kontenitur irqajja l-qatta darba mal-istartjar. Għaqqadha mal-oriġini pubblika li tqabbel:
+Immaġini `kumarsumit68439-code/nexusai:*` ppubblikati huma mibnija għall-għerq tad-dominju. Xorta tista' tissettja `NEXUSAI_BASE_PATH` waqt ir-runtime; il-kontenitur irqajja l-qatta darba mal-istartjar. Għaqqadha mal-oriġini pubblika li tqabbel:
 
 ```yaml
 services:
   nexusai:
-    image: cheaperinference/nexusai:latest
+    image: kumarsumit68439-code/nexusai:latest
     environment:
       NEXUSAI_BASE_PATH: /nexusai
       NEXT_PUBLIC_BASE_URL: https://myhostname.example.com/nexusai
@@ -416,7 +416,7 @@ NexusAI jista 'jiġi espost b'mod sigur bl-użu ta' forniment awtomatiku ta ' SS
 ```yaml
 services:
   nexusai:
-    image: cheaperinference/nexusai:latest
+    image: kumarsumit68439-code/nexusai:latest
     container_name: nexusai
     restart: unless-stopped
     volumes:
@@ -463,10 +463,10 @@ Il-pannelli tat-tunnels tal-endpoints (Cloudflare, Tailscale, ngrok) jistgħu ji
 
 | Immaġni                      | Tag      | Daqs                | Deskrizzjoni                                              |
 | ---------------------------- | -------- | ------------------- | --------------------------------------------------------- |
-| `cheaperinference/nexusai` | `latest` | ~ 530 MB kompressat | L-ogħla** ippubblikata** SemVer stabbli (mhux git `main`) |
-| `cheaperinference/nexusai` | `3.8.54` | ~ 530 MB kompressat | Pin din il-klassi ta tag gall- GitOps                     |
+| `kumarsumit68439-code/nexusai` | `latest` | ~ 530 MB kompressat | L-ogħla** ippubblikata** SemVer stabbli (mhux git `main`) |
+| `kumarsumit68439-code/nexusai` | `3.8.54` | ~ 530 MB kompressat | Pin din il-klassi ta tag gall- GitOps                     |
 
-L-istess immaġini huma ppubblikati fi tliet repożitorji, bl-istess diġesti għal kull arkitettura: `cheaperinference/nexusai` (Docker Hub, l-organizzazzjoni tal-Inferenza Cheaper, minn 3.8.53 'il quddiem), `ghcr.io/cheaper-inference/nexusai` u l-legacy `diegosouzapw/nexusai`, li żżomm l-istorja tal-ġibda tagħha u għadha tirċievi kull rilaxx. L-iskjeramenti eżistenti `diegosouzapw/nexusai` jibqgħu jaġġornaw; il-bidla tal-isem tal-immaġni hija fakultattiva. Il-kanal ta' qabel ir-rilaxx `:next` / `:next-web` hawn taħt huwa ppubblikat għal `diegosouzapw/nexusai` u GHCR biss.
+L-istess immaġini huma ppubblikati fi tliet repożitorji, bl-istess diġesti għal kull arkitettura: `kumarsumit68439-code/nexusai` (Docker Hub, l-organizzazzjoni tal-Inferenza Cheaper, minn 3.8.53 'il quddiem), `ghcr.io/cheaper-inference/nexusai` u l-legacy `kumarsumit68439-code/nexusai`, li żżomm l-istorja tal-ġibda tagħha u għadha tirċievi kull rilaxx. L-iskjeramenti eżistenti `kumarsumit68439-code/nexusai` jibqgħu jaġġornaw; il-bidla tal-isem tal-immaġni hija fakultattiva. Il-kanal ta' qabel ir-rilaxx `:next` / `:next-web` hawn taħt huwa ppubblikat għal `kumarsumit68439-code/nexusai` u GHCR biss.
 
 Manifest multi-pjattaforma: `linux/amd64` + `linux/arm64` indiġeni (Apple Silicon, AWS Graviton, Raspberry Pi). Docker jagħżel l-arkitettura li tqabbel awtomatikament; jgħaddi `--platform linux/amd64` jekk għandek bżonn sfurza l-emulazzjoni AMD64 fuq hosts ARM.
 
@@ -501,8 +501,8 @@ Jekk tuża dawk il-fornituri, iġbed it-tikketta `-web` tal-kanal li diġà qieg
 Il-kanal `next` jinbena mill-ġdid fuq kull spinta lejn il-fergħa `release/v*` default attwali u huwa ppubblikat kemm għal AMD64 kif ukoll ARM64. Fergħat ta 'manutenzjoni anzjani ma jistgħux jissostitwixxuh. Il-kanal jipprovdi immaġni li tista 'tinġibed għal soluzzjonijiet li ngħaqdu fil-fergħa tar-rilaxx attiva qabel ma tinqata' t-tikketta stabbli li jmiss.
 
 ```bash
-docker pull diegosouzapw/nexusai:next
-docker pull diegosouzapw/nexusai:next-web
+docker pull kumarsumit68439-code/nexusai:next
+docker pull kumarsumit68439-code/nexusai:next-web
 ```
 
 Għal Docker Compose, ibdel it-tikketta tal-immaġini użata mill-profil magħżul, imbagħad iġbed u oħloq mill-ġdid is-servizz:
@@ -510,7 +510,7 @@ Għal Docker Compose, ibdel it-tikketta tal-immaġini użata mill-profil magħż
 ```yaml
 services:
   nexusai:
-    image: diegosouzapw/nexusai:next
+    image: kumarsumit68439-code/nexusai:next
 ```
 
 ```bash
@@ -523,14 +523,14 @@ docker compose up -d
 `next` huwa kanal floating pre-rilaxx. Jista 'jinbidel fuq kwalunkwe push għall-fergħa ta' rilaxx attiv u huwa** mhux appoġġjat għall-użu fil-produzzjoni** . Pin id-diġest tal-immaġni waqt li tevalwa bini speċifiku:
 
 ```bash
-docker pull diegosouzapw/nexusai:next
-docker image inspect diegosouzapw/nexusai:next --format '{{index .RepoDigests 0}}'
+docker pull kumarsumit68439-code/nexusai:next
+docker image inspect kumarsumit68439-code/nexusai:next --format '{{index .RepoDigests 0}}'
 ```
 
 Qabel l-ittestjar, agħmel backup tal-volum tad-dejta NexusAI jew tad-direttorju tad-dejta immuntat fuq il-bind. Biex tirritorna lura, restawra l-verżjoni stabbli użata qabel jew iddiġerixxi u oħloq mill-ġdid il-kontenitur:
 
 ```bash
-docker pull cheaperinference/nexusai:<stable-version>
+docker pull kumarsumit68439-code/nexusai:<stable-version>
 docker compose up -d
 ```
 
@@ -667,7 +667,7 @@ spec:
 
 `preStop` sleep tikri kube qatra l-endpoints tas-Servizz qabel SIGTERM hekk** ġdid** it-traffiku jieqaf jolqot il-proċess tal-mewt. Matul it-titjira `/v1/responses` SSE jitbattal sa `SHUTDOWN_TIMEOUT_MS` (default 30s) permezz ta 'kirjiet ta' ammissjoni heavyweight (#11015). Talbiet ġodda li għadhom jilħqu l-proċess jiksbu `503` + `Retry-After: 5`. Id-diskrepanza tal-punt ta' tmiem vojt mill-ġdid sakemm is-sostituzzjoni tkun Lesta tibqa' qtugħ iebes — li hija t-topoloġija SQLite, mhux konfigurazzjoni ħażina ta' sonda.
 
-Esterni Postgres / multi-writer HA is** le** mogħdija tal-istokk dokumentata. Jekk għandek bżonn HA, żomm replika waħda jew mexxi topoloġija li l-proġett ikun ittestja u ddokumenta separatament. Postgres/MySQL jghix [#8075](https://github.com/cheaper-inference/NexusAI/issues/8075). Sakemm il-vapuri, l-uniku mod appoġġjat biex timmultiplika** kbar** Il-kapaċità `/v1/responses` hija N proċessi indipendenti (sezzjoni li jmiss), mhux `replicas > 1` fuq volum wieħed.
+Esterni Postgres / multi-writer HA is** le** mogħdija tal-istokk dokumentata. Jekk għandek bżonn HA, żomm replika waħda jew mexxi topoloġija li l-proġett ikun ittestja u ddokumenta separatament. Postgres/MySQL jghix [#8075](https://github.com/kumarsumit68439-code/nexus-ai/issues/8075). Sakemm il-vapuri, l-uniku mod appoġġjat biex timmultiplika** kbar** Il-kapaċità `/v1/responses` hija N proċessi indipendenti (sezzjoni li jmiss), mhux `replicas > 1` fuq volum wieħed.
 
 ## Skala-out: N proċessi indipendenti
 
@@ -677,11 +677,11 @@ Kopji ta' kont Codex wieħed m'għandhomx jikkunsmaw b'mod indipendenti t-token 
 
 L-istanza passiva terġa’ taqra l-konnessjoni meta jkun hemm bżonn ta’ aġġornament u tadotta biss token ta’ aċċess differenti u mhux skadut. Inkella, l-aġġornament jiġi diżattivat mingħajr ma tiskadi jew tiġi diżattivata l-konnessjoni jew jingħaddu l-falliment tal-interruttur tal-aġġornament. Fallimenti reali ta 'awtentikazzjoni upstream għadhom jużaw kontabilità ta' falliment normali, cooldown esponenzjali u l-iżball normali tal-klijent; id-diżattivazzjoni tal-kont tibqa' permanenti. Issinkronizza t-tokens imdawra tas-sid qabel ma jiskadu t-tokens tal-aċċess (il-ċomb ta' aġġornar proattiv default huwa ħames minuti), jew erġa' jimporta l-fajl ta' awtentikazzjoni Codex. L-importazzjonijiet passivi jaħżnu t-tokens forniti mingħajr ma jivvalidawhom fil-punt tat-tmiem tat-token. Manwal dashboard/API refresh jirritorna `409 refresh_disabled`; logins ġodda OAuth mhumiex mibdula. Ara [referenza dwar l-ambjent](../reference/ENVIRONMENT.md#passive-codex-token-refresh).
 
-Wieħed proċess Node huwa** borġ wieħed V8** . Żewġ li jikkoinċidu ~ 3 MiB / ~ 750k-token coding-agent `POST /v1/responses` (RTK + Caveman ) abort dak il-borġ ~ 12 Gi (`FATAL ERROR: Reached heap limit`) u jistgħu OOM a 16 Gi cgroup. Ara [#7849](https://github.com/cheaper-inference/NexusAI/issues/7849). Dak il-kejl huwa a** memorja-baġit** twissija, mhux prodott hard-max ta 'żewġ `/v1/responses` twal konkorrenti . Ammissjoni ta 'chat ta' piż tqil hija mqabbda minn baġit ta 'byte ta' inġest awto-derivat (`NEXUSAI_CHAT_MAX_INFLIGHT_BYTES`, `src/shared/middleware/admissionBudget.ts`) imqassam minn dak l-istess V8/cgroup ceiling — li jegħlebha 'l fuq (jew li jistabbilixxi l-limitu ta' għadd ta' talbiet `NEXUSAI_CHAT_MAX_HEAVY_IN_FLIGHT` tal-legat) fuq proċess diġà ta' daqs jerġa' jintroduċi l-abort. Chats żgħar, `/healthz`, `/v1/models`, u MCP huma** le** f'dak il-kap.
+Wieħed proċess Node huwa** borġ wieħed V8** . Żewġ li jikkoinċidu ~ 3 MiB / ~ 750k-token coding-agent `POST /v1/responses` (RTK + Caveman ) abort dak il-borġ ~ 12 Gi (`FATAL ERROR: Reached heap limit`) u jistgħu OOM a 16 Gi cgroup. Ara [#7849](https://github.com/kumarsumit68439-code/nexus-ai/issues/7849). Dak il-kejl huwa a** memorja-baġit** twissija, mhux prodott hard-max ta 'żewġ `/v1/responses` twal konkorrenti . Ammissjoni ta 'chat ta' piż tqil hija mqabbda minn baġit ta 'byte ta' inġest awto-derivat (`NEXUSAI_CHAT_MAX_INFLIGHT_BYTES`, `src/shared/middleware/admissionBudget.ts`) imqassam minn dak l-istess V8/cgroup ceiling — li jegħlebha 'l fuq (jew li jistabbilixxi l-limitu ta' għadd ta' talbiet `NEXUSAI_CHAT_MAX_HEAVY_IN_FLIGHT` tal-legat) fuq proċess diġà ta' daqs jerġa' jintroduċi l-abort. Chats żgħar, `/healthz`, `/v1/models`, u MCP huma** le** f'dak il-kap.
 
 ### Proċess wieħed: aktar minn żewġ `/v1/responses` twal
 
-A** b'saħħithom** proċess (heap taħt `NEXUSAI_CHAT_ADMISSION_HEAP_SHED_RATIO`, default `0.75`)** jista** mexxi aktar minn żewġ `POST /v1/responses` twal konkorrenti meta l-baġit tal-inflight-byte mal-proċess kollu (`NEXUSAI_CHAT_MAX_INFLIGHT_BYTES` / #10110) għad ikollu spazju. Korpi `NEXUSAI_CHAT_LARGE_BODY_BYTES` jew 'il fuq (default 256 KiB) jieħdu l-istess kirja heavyweight bħat-talbiet ta' strutturi tqal u jużaw l-istess [#10437](https://github.com/cheaper-inference/NexusAI/pull/10437) `tryAcquireHealthyHeadroom` escape (`NEXUSAI_CHAT_ADMISSION_HEALTHY_HEADROOM`). Għexieren ta' klijenti SSE twal konkorrenti (l-operaturi ħafna drabi jeħtieġu 40–50) huwa a** memorja-baġit** mistoqsija — size heap + primary/headroom slots + `NEXUSAI_CHAT_MAX_INFLIGHT_BYTES` — mhux limitu iebes tal-prodott "max 2". Borġ taħt pressjoni għadu jitfa' `503` li jista' jerġa' jipprova sabiex #7849 ma jerġax lura.
+A** b'saħħithom** proċess (heap taħt `NEXUSAI_CHAT_ADMISSION_HEAP_SHED_RATIO`, default `0.75`)** jista** mexxi aktar minn żewġ `POST /v1/responses` twal konkorrenti meta l-baġit tal-inflight-byte mal-proċess kollu (`NEXUSAI_CHAT_MAX_INFLIGHT_BYTES` / #10110) għad ikollu spazju. Korpi `NEXUSAI_CHAT_LARGE_BODY_BYTES` jew 'il fuq (default 256 KiB) jieħdu l-istess kirja heavyweight bħat-talbiet ta' strutturi tqal u jużaw l-istess [#10437](https://github.com/kumarsumit68439-code/nexus-ai/pull/10437) `tryAcquireHealthyHeadroom` escape (`NEXUSAI_CHAT_ADMISSION_HEALTHY_HEADROOM`). Għexieren ta' klijenti SSE twal konkorrenti (l-operaturi ħafna drabi jeħtieġu 40–50) huwa a** memorja-baġit** mistoqsija — size heap + primary/headroom slots + `NEXUSAI_CHAT_MAX_INFLIGHT_BYTES` — mhux limitu iebes tal-prodott "max 2". Borġ taħt pressjoni għadu jitfa' `503` li jista' jerġa' jipprova sabiex #7849 ma jerġax lura.
 
 Biex** immoltiplika munzelli** (spazji antiki V8 indipendenti)** illum** :
 
@@ -702,7 +702,7 @@ Ikkomponi skeċċ (żewġ munzelli, żewġ volumi — mhux `deploy.replicas: 2`)
 ```yaml
 services:
   nexusai-a:
-    image: diegosouzapw/nexusai:3.8.49
+    image: kumarsumit68439-code/nexusai:3.8.49
     environment:
       DATA_DIR: /app/data
       NEXUSAI_MEMORY_MB: "12288"
@@ -711,7 +711,7 @@ services:
     volumes: [nexusai-a-data:/app/data]
     ports: ["20128:20128"]
   nexusai-b:
-    image: diegosouzapw/nexusai:3.8.49
+    image: kumarsumit68439-code/nexusai:3.8.49
     environment:
       DATA_DIR: /app/data
       NEXUSAI_MEMORY_MB: "12288"
@@ -724,7 +724,7 @@ volumes:
   nexusai-b-data:
 ```
 
-Id-densità fil-proċess (kompressjoni mill-iżolat HTTP ) hija [#11023](https://github.com/cheaper-inference/NexusAI/issues/11023). Raggruppament loġiku wieħed fuq stat durabbli kondiviż huwa [#8075](https://github.com/cheaper-inference/NexusAI/issues/8075).
+Id-densità fil-proċess (kompressjoni mill-iżolat HTTP ) hija [#11023](https://github.com/kumarsumit68439-code/nexus-ai/issues/11023). Raggruppament loġiku wieħed fuq stat durabbli kondiviż huwa [#8075](https://github.com/kumarsumit68439-code/nexus-ai/issues/8075).
 
 ## Gemini regional errors inside Docker
 
@@ -747,7 +747,7 @@ Ibdel `nexusai` bis-servizz li tmexxi (per eżempju, `nexusai-web`). Dawn il-kma
 
 ### Alternattiva fil-livell tal-ospitant: IPv6 tax-xogħol u politika tas-solvent
 
-Ir-reporter ta ' [#12762](https://github.com/cheaper-inference/NexusAI/issues/12762) reġa' rrestawra l-aċċess fl-ambjent tagħhom billi ppermetta l-kontejner IPv6 u biddel l-għażla tal-indirizz glibc. Ittratta dan bħala alternattiva speċifika għall-ambjent. Ikkonferma r-regoli tal-host tax-xogħol IPv6, tal-kontenitur egress/routing u tal-firewall qabel ma taġġusta l-preferenzi tas-solvent. Indirizz ULA privat waħdu ma jistabbilixxix konnettività IPv6 pubblika.
+Ir-reporter ta ' [#12762](https://github.com/kumarsumit68439-code/nexus-ai/issues/12762) reġa' rrestawra l-aċċess fl-ambjent tagħhom billi ppermetta l-kontejner IPv6 u biddel l-għażla tal-indirizz glibc. Ittratta dan bħala alternattiva speċifika għall-ambjent. Ikkonferma r-regoli tal-host tax-xogħol IPv6, tal-kontenitur egress/routing u tal-firewall qabel ma taġġusta l-preferenzi tas-solvent. Indirizz ULA privat waħdu ma jistabbilixxix konnettività IPv6 pubblika.
 
 Għas-servizzi diġà mehmuża man-netwerk default ta' Compose, dan il-framment jippermetti IPv6 fuq dak in-netwerk; żomm il-bqija tas-servizz tiegħek, portijiet, volumi u konfigurazzjoni:
 

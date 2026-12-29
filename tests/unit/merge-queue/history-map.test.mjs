@@ -21,7 +21,7 @@ const HEAD_B = sha("b");
 const msg = (n, head, title = `feat(x): pr ${n}`, author = "alice") =>
   buildMergeMessage({
     pr: { n, head, title, author, labeledAt: "2026-11-13T00:00:00Z" },
-    base: "release/v3.8.55",
+    base: "release/v1.0.0",
     baseSha: BASE0,
     batchId: "b7",
   });

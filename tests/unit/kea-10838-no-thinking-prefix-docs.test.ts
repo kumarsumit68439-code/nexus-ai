@@ -12,7 +12,7 @@ test("KEA-10838: the documented no-thinking prefix is one the router accepts", (
   const documented = /prefixed with `([^`]+)`/.exec(section)?.[1];
   assert.ok(documented, "the section names a prefix");
   assert.ok(
-    isNoThinkingAlias(`${documented}cheaperinference/claude-haiku-4.5`),
+    isNoThinkingAlias(`${documented}kumarsumit68439-code/claude-haiku-4.5`),
     `documented ${documented} but the code accepts ${NO_THINKING_PREFIX}`
   );
 });

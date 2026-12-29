@@ -478,7 +478,7 @@ Matsalolin NexusAI guda biyu suna iya yin shuru suna lalata CLI Codex sa'o'i da 
 | Zama yana ci gaba da canza asusun / ci gaba da cache ya ɓace tsakanin juyi      | TTL kusancin zama `0` ne (an kashe shi)                                          | `sessionAffinityTtlMs`   |
 | Haɗin kai ya mutu tsakiyar hankali ba tare da saurin fuskantar abokin ciniki ba | An kori mai sa ido mara amfani bayan mintuna 10 ba tare da wani yanki na sama ba | `STREAM_IDLE_TIMEOUT_MS` |
 
-Tattaunawa masu alaƙa: [#7126](https://github.com/cheaper-inference/NexusAI/discussions/7126) (tsawon ɗawainiya ya ragu), [#5718](https://github.com/cheaper-inference/NexusAI/discussions/5718) (me yasa alaƙar ta ƙare). Bibiya: [#7287](https://github.com/cheaper-inference/NexusAI/issues/7287).
+Tattaunawa masu alaƙa: [#7126](https://github.com/kumarsumit68439-code/nexus-ai/discussions/7126) (tsawon ɗawainiya ya ragu), [#5718](https://github.com/kumarsumit68439-code/nexus-ai/discussions/5718) (me yasa alaƙar ta ƙare). Bibiya: [#7287](https://github.com/kumarsumit68439-code/nexus-ai/issues/7287).
 
 ### 1. Zama affinity — saka zance ɗaya zuwa asusu ɗaya
 

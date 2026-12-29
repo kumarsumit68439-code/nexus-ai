@@ -66,7 +66,7 @@ Domyślne ustawienie runnera `KillMode=process` pozostawia procesy
 `Runner.Worker → npm → next-build` uruchomione po zatrzymaniu lub ponownym uruchomieniu
 jednostki — osierocona kompilacja nadal zużywa pamięć RAM i CPU bez przypisanego zadania.
 Każda jednostka NexusAI ma konfigurację uzupełniającą
-(`/etc/systemd/system/actions.runner.diegosouzapw-NexusAI.<name>.service.d/10-killmode.conf`)
+(`/etc/systemd/system/actions.runner.kumarsumit68439-code-NexusAI.<name>.service.d/10-killmode.conf`)
 z ustawieniem `KillMode=mixed`: najpierw SIGTERM do listenera, a po upływie
 `TimeoutStop` SIGKILL do całej grupy cgroup. Ustawienie zacznie obowiązywać przy następnym
 ponownym uruchomieniu jednostki — uruchamiaj ponownie **po jednym runnerze naraz,

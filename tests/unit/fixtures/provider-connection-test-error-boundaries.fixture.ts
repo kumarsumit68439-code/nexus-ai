@@ -16,8 +16,8 @@ fs.mkdirSync(pluginsDir, { recursive: true });
 fs.mkdirSync(testDataDir, { recursive: true });
 process.env.NEXUSAI_PLUGINS_DIR = pluginsDir;
 process.env.DATA_DIR = testDataDir;
-assert.notEqual(fs.realpathSync(testDataDir), "/home/diegosouzapw/.nexusai");
-assert.notEqual(fs.realpathSync(pluginsDir), "/home/diegosouzapw/.nexusai/plugins");
+assert.notEqual(fs.realpathSync(testDataDir), "/home/kumarsumit68439-code/.nexusai");
+assert.notEqual(fs.realpathSync(pluginsDir), "/home/kumarsumit68439-code/.nexusai/plugins");
 
 process.env.API_KEY_SECRET = "provider-error-boundary-test-secret";
 process.env.DISABLE_SQLITE_AUTO_BACKUP = "true";

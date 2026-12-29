@@ -71,7 +71,7 @@ Thư mục làm việc khác nhau giữa các máy, do đó, cùng một kho lư
 | tiêu đề                    | Giá trị                                                                         |
 | -------------------------- | ------------------------------------------------------------------------------- |
 | `x-nexusai-project`      | Tên dự án, ví dụ `nexusai`                                                    |
-| `x-nexusai-project-repo` | Điều khiển từ xa được chuẩn hóa, ví dụ `github.com/cheaper-inference/NexusAI` |
+| `x-nexusai-project-repo` | Điều khiển từ xa được chuẩn hóa, ví dụ `github.com/kumarsumit68439-code/nexus-ai` |
 
 Cả hai đều chỉ được đọc để ghi công; chúng không bao giờ được chuyển tiếp đến nhà cung cấp ngược dòng.
 

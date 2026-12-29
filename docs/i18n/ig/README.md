@@ -10,7 +10,7 @@
 
 # NexusAI — Ọnụ ụzọ AI efu
 
-**Ọ bụ [Diego Souza](https://github.com/diegosouzapw) kere ya**
+**Ọ bụ [Sumit Jilowa](https://github.com/kumarsumit68439-code) kere ya**
 
 <img src="../../diagrams/readme-hero.svg" width="100%" alt="NexusAI — Akwụsịla ide koodu. Ngwaọrụ AI ọ bụla → ndị na-enye ọrụ 541 — 140+ nwere onyinye efu — site n’otu endpoint. Claude Code, Codex, Cursor, Cline, Copilot & Antigravity banye na Claude / GPT / Gemini EFU site na auto-fallback. Mkpakọ jikọtara RTK + Caveman na-echekwa token 15–95% (~89% na nkezi) — agaghị erute oke. Ndị na-enye ọrụ AI 541 · 140+ nwere onyinye efu · atụmatụ routing 22 · $0 iji malite. ~11.8B free tokens kwa ọnwa site n’ịgbakọta ahịrị katalọgụ ọ bụla, tinyere onyinye kwụsịrị"/>
 
@@ -31,19 +31,19 @@ NexusAI na-etinye ọkwa efu nke ọtụtụ ndị na-enye ọrụ AI n’azụ 
 
 [![Ụdị npm](https://img.shields.io/npm/v/nexusai?logo=npm&color=e5ac82&labelColor=20211c)](https://www.npmjs.com/package/nexusai)
 [![Nbudata npm kwa ọnwa](https://img.shields.io/npm/dm/nexusai?label=npm%2Fmonth&logo=npm&color=e5ac82&labelColor=20211c)](https://www.npmjs.com/package/nexusai)
-[![Docker Hub](https://img.shields.io/docker/v/cheaperinference/nexusai?label=Docker%20Hub&logo=docker&color=e5ac82&labelColor=20211c)](https://hub.docker.com/r/cheaperinference/nexusai)
-[![Nbudata Docker](https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2Fcheaper-inference%2FNexusAI%2FHEAD%2Fdocs%2Fbadges%2Fdocker-pulls.json&color=e5ac82&labelColor=20211c)](https://hub.docker.com/r/cheaperinference/nexusai)
-[![Mwepụta kacha ọhụrụ](https://img.shields.io/github/v/release/cheaper-inference/NexusAI?label=latest%20release&logo=github&color=e5ac82&labelColor=20211c)](https://github.com/cheaper-inference/NexusAI/releases/latest)
-[![Nbudata akụ mwepụta](https://img.shields.io/github/downloads/cheaper-inference/NexusAI/total?style=flat&label=release%20asset%20downloads&logo=github&color=e5ac82&labelColor=20211c)](https://github.com/cheaper-inference/NexusAI/releases)
-[![Kpakpando](https://img.shields.io/github/stars/cheaper-inference/NexusAI?style=flat&logo=github&logoColor=white&label=Stars&color=e5ac82&labelColor=20211c)](https://github.com/cheaper-inference/NexusAI)
+[![Docker Hub](https://img.shields.io/docker/v/kumarsumit68439-code/nexusai?label=Docker%20Hub&logo=docker&color=e5ac82&labelColor=20211c)](https://hub.docker.com/r/kumarsumit68439-code/nexusai)
+[![Nbudata Docker](https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2Fcheaper-inference%2FNexusAI%2FHEAD%2Fdocs%2Fbadges%2Fdocker-pulls.json&color=e5ac82&labelColor=20211c)](https://hub.docker.com/r/kumarsumit68439-code/nexusai)
+[![Mwepụta kacha ọhụrụ](https://img.shields.io/github/v/release/kumarsumit68439-code/nexus-ai?label=latest%20release&logo=github&color=e5ac82&labelColor=20211c)](https://github.com/kumarsumit68439-code/nexus-ai/releases/latest)
+[![Nbudata akụ mwepụta](https://img.shields.io/github/downloads/kumarsumit68439-code/nexus-ai/total?style=flat&label=release%20asset%20downloads&logo=github&color=e5ac82&labelColor=20211c)](https://github.com/kumarsumit68439-code/nexus-ai/releases)
+[![Kpakpando](https://img.shields.io/github/stars/kumarsumit68439-code/nexus-ai?style=flat&logo=github&logoColor=white&label=Stars&color=e5ac82&labelColor=20211c)](https://github.com/kumarsumit68439-code/nexus-ai)
 [![Akwụkwọ ikike: MIT](https://img.shields.io/badge/License-MIT-yellow.svg?style=flat-square&color=e5ac82&labelColor=20211c)](../../../LICENSE)
 
 <p align="center">
   <a href="https://www.npmjs.com/package/nexusai"><img src="../../assets/badges/npm.svg" height="48" alt="Wụnye NexusAI site na npm"/></a>
-  <a href="https://hub.docker.com/r/cheaperinference/nexusai"><img src="../../assets/badges/docker.svg" height="48" alt="Jiri NexusAI na Docker"/></a>
-  <a href="https://github.com/cheaper-inference/NexusAI/releases/latest"><img src="../../assets/badges/macos.svg" height="48" alt="Budata NexusAI maka macOS"/></a>
-  <a href="https://github.com/cheaper-inference/NexusAI/releases/latest"><img src="../../assets/badges/windows.svg" height="48" alt="Budata NexusAI maka Windows"/></a>
-  <a href="https://github.com/cheaper-inference/NexusAI/releases/latest"><img src="../../assets/badges/linux.svg" height="48" alt="Budata NexusAI maka Linux"/></a>
+  <a href="https://hub.docker.com/r/kumarsumit68439-code/nexusai"><img src="../../assets/badges/docker.svg" height="48" alt="Jiri NexusAI na Docker"/></a>
+  <a href="https://github.com/kumarsumit68439-code/nexus-ai/releases/latest"><img src="../../assets/badges/macos.svg" height="48" alt="Budata NexusAI maka macOS"/></a>
+  <a href="https://github.com/kumarsumit68439-code/nexus-ai/releases/latest"><img src="../../assets/badges/windows.svg" height="48" alt="Budata NexusAI maka Windows"/></a>
+  <a href="https://github.com/kumarsumit68439-code/nexus-ai/releases/latest"><img src="../../assets/badges/linux.svg" height="48" alt="Budata NexusAI maka Linux"/></a>
 </p>
 
 <br/>
@@ -151,8 +151,8 @@ NexusAI na-etinye ọkwa efu nke ọtụtụ ndị na-enye ọrụ AI n’azụ 
 
 **👋 Soro onye na-elekọta ọrụ a — nweta ndị na-enye ọrụ ọhụrụ, mwepụta & ndụmọdụ tupu ndị ọzọ:**
 
-[![Soro Diego na LinkedIn](https://img.shields.io/badge/Follow_Diego_on-LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white&color=e5ac82&labelColor=20211c)](https://www.linkedin.com/in/diegosouzapw/)
-[![Soro @diegosouzapw na GitHub](https://img.shields.io/github/followers/diegosouzapw?style=for-the-badge&logo=github&logoColor=white&label=Follow%20on%20GitHub&color=e5ac82&labelColor=20211c)](https://github.com/diegosouzapw)
+[![Soro Diego na LinkedIn](https://img.shields.io/badge/Follow_Diego_on-LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white&color=e5ac82&labelColor=20211c)](https://www.linkedin.com/in/kumarsumit68439-code/)
+[![Soro @kumarsumit68439-code na GitHub](https://img.shields.io/github/followers/kumarsumit68439-code?style=for-the-badge&logo=github&logoColor=white&label=Follow%20on%20GitHub&color=e5ac82&labelColor=20211c)](https://github.com/kumarsumit68439-code)
 
 [![Discord](https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white&color=e5ac82&labelColor=20211c)](https://discord.gg/U47eFqAXCn)
 [![Telegram](https://img.shields.io/badge/Telegram-26A5E4?style=for-the-badge&logo=telegram&logoColor=white&color=e5ac82&labelColor=20211c)](https://t.me/nexusaiOficial)
@@ -162,10 +162,10 @@ NexusAI na-etinye ọkwa efu nke ọtụtụ ndị na-enye ọrụ AI n’azụ 
 
 **Ajụjụ, ndụmọdụ ndị na-enye ọrụ, atụmatụ n’ọdịnihu & nkwado → [Discord](https://discord.gg/U47eFqAXCn) · [Telegram](https://t.me/nexusaiOficial) · WhatsApp [🌍 Global](https://chat.whatsapp.com/FvuCbrpZmQ6I85n2vW5QIC?s=cl&p=a&mlu=4) / [🇧🇷 Brasil](https://chat.whatsapp.com/KWgatljAjmbELQory59Oti?s=cl&p=a&mlu=4) / [📢 Ọwa gọọmentị](https://whatsapp.com/channel/0029VbDwC7A3wtb5PN6a5t2R) / [Portal](https://portal.sthub.com.br/communities/groups/st-hub/channels/Nexusai-World-8kRjmK)**
 
-[![Kpakpando](https://img.shields.io/github/stars/cheaper-inference/NexusAI?style=flat&logo=github&logoColor=white&label=Stars&color=e5ac82&labelColor=20211c)](https://github.com/cheaper-inference/NexusAI)
+[![Kpakpando](https://img.shields.io/github/stars/kumarsumit68439-code/nexus-ai?style=flat&logo=github&logoColor=white&label=Stars&color=e5ac82&labelColor=20211c)](https://github.com/kumarsumit68439-code/nexus-ai)
 <a href="https://trendshift.io/repositories/23589" target="_blank"><img src="https://trendshift.io/api/badge/repositories/23589" alt="cheaper-inference%2FNexusAI | Trendshift" style="width: 250px; height: 55px;" width="250" height="55"/></a>
-[![Ọkwa Akụkọ Kpakpando](https://api.star-history.com/badge?repo=cheaper-inference/NexusAI&theme=dark)](https://www.star-history.com/cheaper-inference/nexusai)
-[![olud.ai](https://olud.ai/badge.php?tool=diegosouzapw-nexusai)](https://olud.ai/project/diegosouzapw-nexusai.html)
+[![Ọkwa Akụkọ Kpakpando](https://api.star-history.com/badge?repo=kumarsumit68439-code/nexus-ai&theme=dark)](https://www.star-history.com/cheaper-inference/nexusai)
+[![olud.ai](https://olud.ai/badge.php?tool=kumarsumit68439-code-nexusai)](https://olud.ai/project/kumarsumit68439-code-nexusai.html)
 [![Ọkwa GitHub](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fwww.nexusai.online%2Fdata%2Franking-badges.json&query=%24.values.globalRank&label=GitHub%20rank&logo=github&logoColor=white&color=e5ac82&labelColor=20211c)](https://www.nexusai.online/community/#ranking)
 [![Ọnụ ụzọ ámá LLM mepere emepe](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fwww.nexusai.online%2Fdata%2Franking-badges.json&query=%24.values.nichePosition&label=Open-source%20LLM%20gateways&color=e5ac82&labelColor=20211c)](https://www.nexusai.online/community/#ranking)
 
@@ -179,7 +179,7 @@ NexusAI na-etinye ọkwa efu nke ọtụtụ ndị na-enye ọrụ AI n’azụ 
 
 ## Gateway Na-aga n’Uto
 
-<img src="../../diagrams/readme-lts-rail.svg" width="100%" alt="Ụzọ mwepụta NexusAI. Oge nkwadebe: v3.8.50 ruo v3.8.53 (registry, decomposition, headless mode) na v3.8.54 (akụrụngwa mwepụta, mwepụta nkwadebe ikpeazụ). Oge nkwado, ndozi mbụ ebe mmelite ka na-abata: v3.8.55 ule characterization na ókèala, v3.8.56 canary na ntọala arụmọrụ, v3.8.57 nyocha nchekwa na nnabata, v3.8.58 nnwale akọrọ nke mwepụta 3.9.0, v3.8.59 freeze ikpeazụ na GO/NO-GO. Mgbe ahụ v3.9.0 LTS: ahịrị stable/v3, ebe v4 na-amalite na develop. Enweghị v3.8.60."/>
+<img src="../../diagrams/readme-lts-rail.svg" width="100%" alt="Ụzọ mwepụta NexusAI. Oge nkwadebe: v3.8.50 ruo v3.8.53 (registry, decomposition, headless mode) na v3.8.54 (akụrụngwa mwepụta, mwepụta nkwadebe ikpeazụ). Oge nkwado, ndozi mbụ ebe mmelite ka na-abata: v1.0.0 ule characterization na ókèala, v1.0.0 canary na ntọala arụmọrụ, v1.0.0 nyocha nchekwa na nnabata, v3.8.58 nnwale akọrọ nke mwepụta 3.9.0, v3.8.59 freeze ikpeazụ na GO/NO-GO. Mgbe ahụ v3.9.0 LTS: ahịrị stable/v3, ebe v4 na-amalite na develop. Enweghị v3.8.60."/>
 
 <p align="center"><b><a href="../../../ROADMAP.md">Atụmatụ ụzọ</a></b> · <a href="../../ops/RELEASE_STRATEGY.md">Atụmatụ mwepụta</a> · <a href="../../ops/LTS_GO_NO_GO.md">Ndepụta nyocha LTS GO/NO-GO</a> · <a href="SECURITY.md#lts-support-window-v39x">Oge nkwado LTS</a></p>
 
@@ -386,7 +386,7 @@ Njikọ ndị amachibidoro, kubie ume ma ọ bụ kredit ha agwụla bụ ọn�
   </a>
 </p>
 
-> **Ị chọrọ isonyere dịka Enyi Open Source?** Ndị a bụ ụlọ ọrụ na-akwado open source ma na-enyere aka ime ka NexusAI na-aga n'ihu — anyị na-ekwupụtakwa n'ihu ọha ebe token ọ bụla ha nyere anyị na-aga. Kpọtụrụ: [diegosouza.pw@outlook.com](mailto:diegosouza.pw@outlook.com)
+> **Ị chọrọ isonyere dịka Enyi Open Source?** Ndị a bụ ụlọ ọrụ na-akwado open source ma na-enyere aka ime ka NexusAI na-aga n'ihu — anyị na-ekwupụtakwa n'ihu ọha ebe token ọ bụla ha nyere anyị na-aga. Kpọtụrụ: [sumitjilowa34@gmail.com](mailto:sumitjilowa34@gmail.com)
 
 <table>
   <tr>
@@ -408,16 +408,16 @@ Njikọ ndị amachibidoro, kubie ume ma ọ bụ kredit ha agwụla bụ ọn�
   </tr>
   <tr>
     <td align="center" width="150">
-      <a href="https://cheaperinference.com/?utm_source=nexusai">
+      <a href="https://kumarsumit68439-code.com/?utm_source=nexusai">
         <img src="../../../public/providers/cli-generic.svg" width="64" alt="Cheaper Inference"/>
       </a>
-      <br/><b>Cheaper Inference</b><br/><sub>cheaperinference.com</sub><br/><br/>
+      <br/><b>Cheaper Inference</b><br/><sub>kumarsumit68439-code.com</sub><br/><br/>
       <img src="https://img.shields.io/badge/Open_Source_Friend-31f889?style=flat-square&labelColor=04170d" alt="Enyi Open Source"/>
     </td>
     <td>
       Ekele dịrị <b>Cheaper Inference</b>, Enyi Open Source NexusAI, maka nkwado ha nyere ọrụ a! Cheaper Inference bụ gateway a na-ahazi site n'ọnụ ahịa nke na-eregharị ụdị frontier 42 — Claude, GPT-5.x, Gemini, Kimi K3, GLM, DeepSeek, Grok na MiniMax — n'azụ endpoint OpenAI-compatible nke nwere otu, na-ebuga arịrịọ ọ bụla n'aka onye na-enye ọrụ ruru eru nke kacha ọnụ ala n'enweghị mgbe ọ bụla ọ na-akwụ ụgwọ karịrị ọnụ ahịa e depụtara nke onye mepụtara ụdị ahụ.
       <br/><br/>
-      <b>Nkwado ọkwa mbụ n'ime NexusAI:</b> Chat Completions, endpoint <code>/v1/responses</code> nke ala ya, nghọta onyonyo, ịkpọ ngwaọrụ na ụdị onyonyo 3 (<code>grok-imagine</code>, <code>nano-banana-pro</code>, <code>nano-banana-2</code>, nke enwere ike iru dịka <code>cheaperinference/&lt;model&gt;</code>). <a href="https://cheaperinference.com/?utm_source=nexusai"><b>Nweta igodo API →</b></a>
+      <b>Nkwado ọkwa mbụ n'ime NexusAI:</b> Chat Completions, endpoint <code>/v1/responses</code> nke ala ya, nghọta onyonyo, ịkpọ ngwaọrụ na ụdị onyonyo 3 (<code>grok-imagine</code>, <code>nano-banana-pro</code>, <code>nano-banana-2</code>, nke enwere ike iru dịka <code>kumarsumit68439-code/&lt;model&gt;</code>). <a href="https://kumarsumit68439-code.com/?utm_source=nexusai"><b>Nweta igodo API →</b></a>
     </td>
   </tr>
 </table>
@@ -464,11 +464,11 @@ NexusAI nwere ikikere MIT ma a na-elekọta ya n'ihu ọha. Ọ bụrụ na ọ 
 
 <table>
   <tr><th align="left">Usoro</th><th align="left">Kachasị mma maka</th><th align="left">Njikọ</th></tr>
-  <tr><td nowrap><b>Manye kpakpando na repo</b></td><td>Ọ bụ n'efu, ọ na-enyekwa aka n'ọhụhụ</td><td><a href="https://github.com/cheaper-inference/NexusAI">Manye kpakpando NexusAI</a></td></tr>
-  <tr><td nowrap><b>GitHub Sponsors</b></td><td>Otu ugboro ma ọ bụ kwa ọnwa. Enweghị ụgwọ ikpo okwu maka nkwado sitere na akaụntụ onwe onye</td><td><a href="https://github.com/sponsors/diegosouzapw">github.com/sponsors/diegosouzapw</a></td></tr>
-  <tr><td nowrap><b>Ko-fi</b></td><td>Ndụmọdụ otu ugboro ngwa ngwa, onye na-enye ya anaghị achọ ịdebanye aha</td><td><a href="https://ko-fi.com/diegosouzapw">ko-fi.com/diegosouzapw</a></td></tr>
-  <tr><td nowrap><b>Buy Me a Coffee</b></td><td>Omume nta na-enweghị usoro dị ukwuu</td><td><a href="https://www.buymeacoffee.com/diegosouzapw">buymeacoffee.com/diegosouzapw</a></td></tr>
-  <tr><td nowrap><b>Liberapay</b></td><td>Nkwado na-eme ugboro ugboro, otu na-anaghị achụ uru na-elekọta ya</td><td><a href="https://liberapay.com/diegosouzapw">liberapay.com/diegosouzapw</a></td></tr>
+  <tr><td nowrap><b>Manye kpakpando na repo</b></td><td>Ọ bụ n'efu, ọ na-enyekwa aka n'ọhụhụ</td><td><a href="https://github.com/kumarsumit68439-code/nexus-ai">Manye kpakpando NexusAI</a></td></tr>
+  <tr><td nowrap><b>GitHub Sponsors</b></td><td>Otu ugboro ma ọ bụ kwa ọnwa. Enweghị ụgwọ ikpo okwu maka nkwado sitere na akaụntụ onwe onye</td><td><a href="https://github.com/sponsors/kumarsumit68439-code">github.com/sponsors/kumarsumit68439-code</a></td></tr>
+  <tr><td nowrap><b>Ko-fi</b></td><td>Ndụmọdụ otu ugboro ngwa ngwa, onye na-enye ya anaghị achọ ịdebanye aha</td><td><a href="https://ko-fi.com/kumarsumit68439-code">ko-fi.com/kumarsumit68439-code</a></td></tr>
+  <tr><td nowrap><b>Buy Me a Coffee</b></td><td>Omume nta na-enweghị usoro dị ukwuu</td><td><a href="https://www.buymeacoffee.com/kumarsumit68439-code">buymeacoffee.com/kumarsumit68439-code</a></td></tr>
+  <tr><td nowrap><b>Liberapay</b></td><td>Nkwado na-eme ugboro ugboro, otu na-anaghị achụ uru na-elekọta ya</td><td><a href="https://liberapay.com/kumarsumit68439-code">liberapay.com/kumarsumit68439-code</a></td></tr>
   <tr><td nowrap><b>Open Collective</b><br/><sub>ụlọ ọrụ, akwụkwọ ọnụahịa</sub></td><td>Ọ na-abịa n'oge na-adịghị anya: mkpokọta ahụ na-eche nkwado onye na-elekọta ego maka nkwenye ma ọ naghị anabata onyinye ugbu a</td><td><a href="https://opencollective.com/nexusai">opencollective.com/nexusai</a></td></tr>
   <tr><td nowrap><b>PIX</b> (Brazil)</td><td>Ngwa ngwa, enweghị ụgwọ</td><td>Igodo na QR dị n'okpuru</td></tr>
   <tr><td nowrap><b>Crypto</b></td><td>BTC, ETH, USDT-TRC20, USDC-Solana (Monero na-abịa n'oge na-adịghị anya)</td><td>Adreesị dị n'okpuru</td></tr>
@@ -506,7 +506,7 @@ Pix detuo-ma-tapawa:
 > [!IMPORTANT]
 > Zipu mkpụrụ ego ọ bụla naanị na netwọk egosiri. Nyefee ya na netwọk na-ezighi ezi nwere ike ime ka ego ahụ tufuo.
 
-Ị hụrụ njehie ma ọ bụ nwee nzaghachi? Mepee [Mkparịta ụka](https://github.com/cheaper-inference/NexusAI/discussions).
+Ị hụrụ njehie ma ọ bụ nwee nzaghachi? Mepee [Mkparịta ụka](https://github.com/kumarsumit68439-code/nexus-ai/discussions).
 
 <br/>
 
@@ -528,53 +528,53 @@ Radar na-eme ka katalọgụ free-tier a bịanyere aka na ya dị ọhụrụ n
 
 <a id="v3856"></a>
 
-### v3.8.56 (2026-12-24)
+### v1.0.0 (2026-12-24)
 
-Ntọhapụ kacha ọhụrụ. [Ihe ndekọ ntọhapụ](https://github.com/cheaper-inference/NexusAI/releases/tag/v3.8.56).
+Ntọhapụ kacha ọhụrụ. [Ihe ndekọ ntọhapụ](https://github.com/kumarsumit68439-code/nexus-ai/releases/tag/v1.0.0).
 
-- **Iwu mmefu.** Tọọ oke mmefu maka onye ọ bụla n'ìgwè API-key, jiri ọdọ ego nkekọrịta na mgbanwe nkeonwe. Ọ dịghị ihe ga-agbanwe ruo mgbe ị mepụtara iwu. [Iwu Mmefu](../../guides/BUDGET_RULES.md) · [PR #22334](https://github.com/cheaper-inference/NexusAI/pull/22334)
-- **Ụdị Claude 5.6.** Claude Opus 5.6 na Claude Sonnet 5.6 dị na Anthropic, Claude Code, Amazon Bedrock na Vertex AI. Ụdị ndabara ka bụ otu. [PR #23794](https://github.com/cheaper-inference/NexusAI/pull/23794)
-- **Echiche na-adịgide adịgide.** Họrọ ọnọdụ Persistent na `/v1/responses` maka njikọ Codex app-server na igodo API OpenAI, ka otu arịrịọ wee nwee ike ịga n’ihu n’iche echiche ruo awa 24. Jiri streaming na ụdị a. [PR #23118](https://github.com/cheaper-inference/NexusAI/pull/23118)
-- **Oh My Pi.** Hazie ma malite `omp` site na CLI, họrọkwa model maka ọrụ nke ọ bụla n'ime ya na dashboard. [Njikọ CLI](docs/guides/CLI-INTEGRATIONS.md) · [PR #12816](https://github.com/cheaper-inference/NexusAI/pull/12816)
-- **Ọchụchọ na OCR.** Jiri DeepSeek Search na Fetch APIs, ma ọ bụ ziga akwụkwọ na OCR.space, LlamaParse, Datalab, Unstructured na Nutrient. [Search Tools Studio](docs/frameworks/SEARCH_TOOLS_STUDIO.md#deepseek-search-and-fetch) · [PR #22790](https://github.com/cheaper-inference/NexusAI/pull/22790)
-- **Okwu na ụdị ndị dị na mpaghara.** Text-to-speech na-agbakwunye Azure AI Speech, Vercel AI Gateway na Ollama nke mpaghara. Jan, KoboldCpp, GPT4All, SGLang na TabbyAPI esonyela dị ka runtime nkata mpaghara. [PR #18786](https://github.com/cheaper-inference/NexusAI/pull/18786) · [PR #22465](https://github.com/cheaper-inference/NexusAI/pull/22465)
-- **Ọrụ nlekọta.** Webhook na-akpọ aha akaụntụ nke nyocha ikike ya dara. Mgbe sava enweghị akụrụngwa zuru ezu, a na-ajụ arịrịọ ndị dị n'azụ tupu ndị mmekọrịta. [Webhooks](docs/frameworks/WEBHOOKS.md#connectionauth_failed) · [PR #22647](https://github.com/cheaper-inference/NexusAI/pull/22647)
+- **Iwu mmefu.** Tọọ oke mmefu maka onye ọ bụla n'ìgwè API-key, jiri ọdọ ego nkekọrịta na mgbanwe nkeonwe. Ọ dịghị ihe ga-agbanwe ruo mgbe ị mepụtara iwu. [Iwu Mmefu](../../guides/BUDGET_RULES.md) · [PR #22334](https://github.com/kumarsumit68439-code/nexus-ai/pull/22334)
+- **Ụdị Claude 5.6.** Claude Opus 5.6 na Claude Sonnet 5.6 dị na Anthropic, Claude Code, Amazon Bedrock na Vertex AI. Ụdị ndabara ka bụ otu. [PR #23794](https://github.com/kumarsumit68439-code/nexus-ai/pull/23794)
+- **Echiche na-adịgide adịgide.** Họrọ ọnọdụ Persistent na `/v1/responses` maka njikọ Codex app-server na igodo API OpenAI, ka otu arịrịọ wee nwee ike ịga n’ihu n’iche echiche ruo awa 24. Jiri streaming na ụdị a. [PR #23118](https://github.com/kumarsumit68439-code/nexus-ai/pull/23118)
+- **Oh My Pi.** Hazie ma malite `omp` site na CLI, họrọkwa model maka ọrụ nke ọ bụla n'ime ya na dashboard. [Njikọ CLI](docs/guides/CLI-INTEGRATIONS.md) · [PR #12816](https://github.com/kumarsumit68439-code/nexus-ai/pull/12816)
+- **Ọchụchọ na OCR.** Jiri DeepSeek Search na Fetch APIs, ma ọ bụ ziga akwụkwọ na OCR.space, LlamaParse, Datalab, Unstructured na Nutrient. [Search Tools Studio](docs/frameworks/SEARCH_TOOLS_STUDIO.md#deepseek-search-and-fetch) · [PR #22790](https://github.com/kumarsumit68439-code/nexus-ai/pull/22790)
+- **Okwu na ụdị ndị dị na mpaghara.** Text-to-speech na-agbakwunye Azure AI Speech, Vercel AI Gateway na Ollama nke mpaghara. Jan, KoboldCpp, GPT4All, SGLang na TabbyAPI esonyela dị ka runtime nkata mpaghara. [PR #18786](https://github.com/kumarsumit68439-code/nexus-ai/pull/18786) · [PR #22465](https://github.com/kumarsumit68439-code/nexus-ai/pull/22465)
+- **Ọrụ nlekọta.** Webhook na-akpọ aha akaụntụ nke nyocha ikike ya dara. Mgbe sava enweghị akụrụngwa zuru ezu, a na-ajụ arịrịọ ndị dị n'azụ tupu ndị mmekọrịta. [Webhooks](docs/frameworks/WEBHOOKS.md#connectionauth_failed) · [PR #22647](https://github.com/kumarsumit68439-code/nexus-ai/pull/22647)
 
 <a id="v3855"></a>
 
-### v3.8.55 (2026-12-06)
+### v1.0.0 (2026-12-06)
 
-`nexusai launch` maka ngwaọrụ ide koodu, oke ọnụ ahịa na token maka API key ọ bụla, nbanye passkey nke nhọrọ, ibe quota nke ndị ji key nwere ike ịhọrọ ịbanye na ya, nhazi combo dabere n'oge na Radar nke na-achọkwaghị supporter key. [Ndetu mwepụta](https://github.com/cheaper-inference/NexusAI/releases/tag/v3.8.55).
+`nexusai launch` maka ngwaọrụ ide koodu, oke ọnụ ahịa na token maka API key ọ bụla, nbanye passkey nke nhọrọ, ibe quota nke ndị ji key nwere ike ịhọrọ ịbanye na ya, nhazi combo dabere n'oge na Radar nke na-achọkwaghị supporter key. [Ndetu mwepụta](https://github.com/kumarsumit68439-code/nexus-ai/releases/tag/v1.0.0).
 
 <a id="v3854"></a>
 
 ### v3.8.54 (2026-11-17)
 
-Mmasị akaụntụ maka Auto combos, atụmatụ `expiry-first` na `jev`, combos site na endpoint, iwu API key a pụrụ iji ọzọ na nbanye site na ChatGPT ma ọ bụ Microsoft 365 Copilot. [Ndetu mwepụta](https://github.com/cheaper-inference/NexusAI/releases/tag/v3.8.54).
+Mmasị akaụntụ maka Auto combos, atụmatụ `expiry-first` na `jev`, combos site na endpoint, iwu API key a pụrụ iji ọzọ na nbanye site na ChatGPT ma ọ bụ Microsoft 365 Copilot. [Ndetu mwepụta](https://github.com/kumarsumit68439-code/nexus-ai/releases/tag/v3.8.54).
 
 <a id="v3853"></a>
 
 ### v3.8.53 (2026-11-06)
 
-Dashboard emezigharịrị, ebe ọnụ ahịa otu, Entra ID maka ohere API, nbanye dashboard nwere nkwenye ihe abụọ na manifests Kubernetes. [Ihe ndekọ ntọhapụ](https://github.com/cheaper-inference/NexusAI/releases/tag/v3.8.53).
+Dashboard emezigharịrị, ebe ọnụ ahịa otu, Entra ID maka ohere API, nbanye dashboard nwere nkwenye ihe abụọ na manifests Kubernetes. [Ihe ndekọ ntọhapụ](https://github.com/kumarsumit68439-code/nexus-ai/releases/tag/v3.8.53).
 
 <a id="v3852"></a>
 
 ### v3.8.52 (2026-10-19)
 
-Ụdị headless, nzacha nchọpụta model, ịkpọchi model kwa igodo, Nadir router na LLMLingua compression sidecar. [Ihe ndekọ ntọhapụ](https://github.com/cheaper-inference/NexusAI/releases/tag/v3.8.52).
+Ụdị headless, nzacha nchọpụta model, ịkpọchi model kwa igodo, Nadir router na LLMLingua compression sidecar. [Ihe ndekọ ntọhapụ](https://github.com/kumarsumit68439-code/nexus-ai/releases/tag/v3.8.52).
 
 <a id="v3851"></a>
 
 ### v3.8.51 (2026-09-30)
 
-Ntugharị na-ebute subscription ụzọ, usoro `quota-weighted`, dashboard nhazi, nkwado asụsụ gbasawanyere na ngwa mgbakwunye OpenCode v2. [Ihe ndekọ ntọhapụ](https://github.com/cheaper-inference/NexusAI/releases/tag/v3.8.51).
+Ntugharị na-ebute subscription ụzọ, usoro `quota-weighted`, dashboard nhazi, nkwado asụsụ gbasawanyere na ngwa mgbakwunye OpenCode v2. [Ihe ndekọ ntọhapụ](https://github.com/kumarsumit68439-code/nexus-ai/releases/tag/v3.8.51).
 
 <a id="v3850"></a>
 
 ### v3.8.50 (2026-08-26)
 
-Modality Bridge, katalọgụ Radar nke a na-ahọrọ ịbanye na ya, nnyefe fleet OmniConductor na nkwado maka ijikọ ngwa desktop na sava na-agba ọsọ. [Ihe ndekọ ntọhapụ](https://github.com/cheaper-inference/NexusAI/releases/tag/v3.8.50).
+Modality Bridge, katalọgụ Radar nke a na-ahọrọ ịbanye na ya, nnyefe fleet OmniConductor na nkwado maka ijikọ ngwa desktop na sava na-agba ọsọ. [Ihe ndekọ ntọhapụ](https://github.com/kumarsumit68439-code/nexus-ai/releases/tag/v3.8.50).
 
 Lee [CHANGELOG.md](CHANGELOG.md) maka mgbanwe niile na [ROADMAP.md](../../../ROADMAP.md) maka ọrụ e mere atụmatụ.
 
@@ -825,9 +825,9 @@ Oke na ntozu ndị na-enye ọrụ na-agbanwe; lelee onye na-enye ọrụ tupu �
 
 <p align="center">
   <a href="https://www.npmjs.com/package/nexusai"><img src="https://img.shields.io/npm/dm/nexusai?logo=npm&label=npm%20downloads&color=e5ac82&labelColor=20211c" alt="nbudata npm kwa ọnwa"/></a>
-  <a href="https://hub.docker.com/r/cheaperinference/nexusai"><img src="https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2Fcheaper-inference%2FNexusAI%2FHEAD%2Fdocs%2Fbadges%2Fdocker-pulls.json&color=e5ac82&labelColor=20211c" alt="Nbudata Docker nke diegosouzapw/nexusai na cheaperinference/nexusai jikọtara ọnụ"/></a>
-  <a href="https://github.com/cheaper-inference/NexusAI/releases"><img src="https://img.shields.io/github/downloads/cheaper-inference/NexusAI/total?logo=github&label=release%20asset%20downloads&color=e5ac82&labelColor=20211c" alt="Nbudata akụ mwepụta GitHub"/></a>
-  <a href="https://open-vsx.org/extension/diegosouzapw/omnicopilot"><img src="https://img.shields.io/open-vsx/v/diegosouzapw/omnicopilot?label=OmniCopilot%20on%20Open%20VSX&color=e5ac82&labelColor=20211c" alt="Ụdị OmniCopilot na Open VSX"/></a>
+  <a href="https://hub.docker.com/r/kumarsumit68439-code/nexusai"><img src="https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2Fcheaper-inference%2FNexusAI%2FHEAD%2Fdocs%2Fbadges%2Fdocker-pulls.json&color=e5ac82&labelColor=20211c" alt="Nbudata Docker nke kumarsumit68439-code/nexusai na kumarsumit68439-code/nexusai jikọtara ọnụ"/></a>
+  <a href="https://github.com/kumarsumit68439-code/nexus-ai/releases"><img src="https://img.shields.io/github/downloads/kumarsumit68439-code/nexus-ai/total?logo=github&label=release%20asset%20downloads&color=e5ac82&labelColor=20211c" alt="Nbudata akụ mwepụta GitHub"/></a>
+  <a href="https://open-vsx.org/extension/kumarsumit68439-code/omnicopilot"><img src="https://img.shields.io/open-vsx/v/kumarsumit68439-code/omnicopilot?label=OmniCopilot%20on%20Open%20VSX&color=e5ac82&labelColor=20211c" alt="Ụdị OmniCopilot na Open VSX"/></a>
   <a href="https://github.com/zoispag/nexusai-tray/releases"><img src="https://img.shields.io/github/downloads/zoispag/nexusai-tray/total?logo=apple&label=NexusAITray%20downloads&color=e5ac82&labelColor=20211c" alt="Nbudata DMG NexusAITray"/></a>
 </p>
 
@@ -836,10 +836,10 @@ Oke na ntozu ndị na-enye ọrụ na-agbanwe; lelee onye na-enye ọrụ tupu �
 <table>
   <tr><th align="left">Ụdị ikpo okwu</th><th align="left">Wụnye</th><th align="left">Nkọwa</th></tr>
   <tr><td align="left" nowrap><b>npm (Node.js)</b></td><td align="left" nowrap><code>npm install -g --ignore-scripts --include=optional nexusai</code> → <code>nexusai</code></td><td align="left">Windows, macOS na Linux. Node.js <code>&gt;=22.22.2 &lt;23</code> ma ọ bụ <code>&gt;=24 &lt;27</code></td></tr>
-  <tr><td align="left" nowrap><b>Docker</b></td><td align="left"><code>docker run -d -p 20128:20128 -v nexusai-data:/app/data cheaperinference/nexusai:latest</code></td><td align="left"><code>linux/amd64</code> na <code>linux/arm64</code>. Onyonyo ndị gara aga na ọwa <code>next</code> ka dị na <code>diegosouzapw/nexusai</code></td></tr>
+  <tr><td align="left" nowrap><b>Docker</b></td><td align="left"><code>docker run -d -p 20128:20128 -v nexusai-data:/app/data kumarsumit68439-code/nexusai:latest</code></td><td align="left"><code>linux/amd64</code> na <code>linux/arm64</code>. Onyonyo ndị gara aga na ọwa <code>next</code> ka dị na <code>kumarsumit68439-code/nexusai</code></td></tr>
   <tr><td align="left" nowrap><b>Podman</b></td><td align="left" nowrap><code>podman compose</code> ma ọ bụ Quadlet</td><td align="left">Ngalaba ndị dị njikere na <a href="../../../contrib/podman/README.md"><code>contrib/podman</code></a></td></tr>
   <tr><td align="left" nowrap><b>Sava na-enweghị interface / VPS</b></td><td align="left" nowrap><code>nexusai serve --headless</code></td><td align="left">API naanị, dashboard agbanyụrụ. Ngwugwu Compose e wusiri ike na <a href="../../../contrib/vps/README.md"><code>contrib/vps</code></a></td></tr>
-  <tr><td align="left" nowrap><b>Ngwa desktọpụ (Electron)</b></td><td align="left" nowrap><a href="https://github.com/cheaper-inference/NexusAI/releases/latest">Budata site na Releases</a></td><td align="left">Windows <code>.exe</code>, macOS <code>.dmg</code> (Intel na Apple Silicon), Linux <code>.AppImage</code> na <code>.deb</code> (x64 na arm64)</td></tr>
+  <tr><td align="left" nowrap><b>Ngwa desktọpụ (Electron)</b></td><td align="left" nowrap><a href="https://github.com/kumarsumit68439-code/nexus-ai/releases/latest">Budata site na Releases</a></td><td align="left">Windows <code>.exe</code>, macOS <code>.dmg</code> (Intel na Apple Silicon), Linux <code>.AppImage</code> na <code>.deb</code> (x64 na arm64)</td></tr>
   <tr><td align="left" nowrap><b>Tray sistemụ site na CLI</b></td><td align="left" nowrap><code>nexusai serve --tray</code></td><td align="left">macOS, Windows na Linux nwere eserese. Menu tray na-emepe dashboard na ndekọ, na-agbanwe mbido akpaaka, na-akwụsị sava ahụ</td></tr>
   <tr><td align="left" nowrap><b>Ogwe menu macOS (NexusAITray)</b></td><td align="left" nowrap><code>brew install --cask zoispag/tap/nexusai-tray</code></td><td align="left">Ngwa obodo. Ọ na-ahụ maka sava ahụ ma na-emelite ya na akpaaka. Apple Silicon, macOS 13+. <a href="#nexusaitray">Nkọwa dị n'okpuru</a></td></tr>
   <tr><td align="left" nowrap><b>Linux tray (nexusai-tray-linux)</b></td><td align="left" nowrap><a href="https://github.com/Susanthakuri92/nexusai-tray-linux">Wụnye site na ebe nchekwa ya</a></td><td align="left">Ngwa obodo. Widget KDE Plasma 6, tinyere Qt tray maka GNOME, XFCE na ndị njikwa windo tiling. Ọ na-elekọta sava ahụ ma gosipụta oke ojiji na ndekọ. Onye dere ya nwalere ya na KDE Plasma 6</td></tr>
@@ -866,14 +866,14 @@ Achịkọtara ya na 2026-12-23.
 | Ntụaka                                   |     Ọnụọgụ | Oke                                                                                                        |
 | ---------------------------------------- | ---------: | ---------------------------------------------------------------------------------------------------------- |
 | nbudata npm, ụbọchị 30 gara aga          |   249,000+ | `nexusai`, ụbọchị 30 tupu ụbọchị nchịkọta                                                                |
-| pulls Docker, onyonyo abụọ               | 2,688,000+ | `diegosouzapw/nexusai` na `cheaperinference/nexusai`, kemgbe Febụwarị 2026                             |
+| pulls Docker, onyonyo abụọ               | 2,688,000+ | `kumarsumit68439-code/nexusai` na `kumarsumit68439-code/nexusai`, kemgbe Febụwarị 2026                             |
 | Nbudata akụ niile nke mwepụta GitHub     |   775,000+ | Ndị nrụnye tinyere ihe ngosi mmelite, ebe nchekwa koodu, SBOM na ngwugwu nhọrọ                             |
 | Ndị otu Discord                          |      2,578 | Ndị otu sava Discord nke ọrụ ahụ                                                                           |
 | Ndị otu Telegram                         |      2,414 | Ndị otu group Telegram nke ọrụ ahụ                                                                         |
 | Ndị na-eso WhatsApp                      |        379 | Ndị na-eso channel WhatsApp nke ọrụ ahụ                                                                    |
 | nbudata npm kemgbe mbipụta mbụ           | 1,450,000+ | `nexusai`, 14 Febụwarị – 15 Nọvemba 2026                                                                 |
-| pulls Docker, onyonyo akụkọ ihe mere eme |  2,167,893 | `diegosouzapw/nexusai`, Febụwarị – 29 Nọvemba 2026                                                       |
-| pulls Docker, onyonyo nzukọ              |      7,906 | `cheaperinference/nexusai`, onyonyo gọọmentị, 16 – 29 Nọvemba 2026                                       |
+| pulls Docker, onyonyo akụkọ ihe mere eme |  2,167,893 | `kumarsumit68439-code/nexusai`, Febụwarị – 29 Nọvemba 2026                                                       |
+| pulls Docker, onyonyo nzukọ              |      7,906 | `kumarsumit68439-code/nexusai`, onyonyo gọọmentị, 16 – 29 Nọvemba 2026                                       |
 | Nbudata onye nrụnye desktọpụ             |   201,000+ | Akụ mwepụta ndị na-agwụ na `.exe`, `.dmg`, `.AppImage` ma ọ bụ `.deb`, mwepụta 283, ruo na 16 Nọvemba 2026 |
 | OmniCopilot, Ahịa VS Code                |    54,400+ | Ndekọ `install` nke ahịa, ruo na 2 Disemba 2026                                                            |
 | OmniCopilot, Open VSX                    |    23,800+ | `downloadCount` nke Open VSX, ruo na 2 Disemba 2026                                                        |
@@ -897,8 +897,8 @@ Wụnye **OmniCopilot**, malite sava NexusAI gị (ndọtị ahụ na-eji `http:
 
 <table>
   <tr><th align="left">Ụlọ ahịa</th><th align="left">Wụnye</th><th align="left">Ndị editọ</th><th align="right">Nlele, 2 Disemba 2026</th></tr>
-  <tr><td align="left" nowrap><b>Ahịa VS Code</b></td><td align="left"><a href="https://marketplace.visualstudio.com/items?itemName=diegosouzapw.omnicopilot">diegosouzapw.omnicopilot</a></td><td align="left">VS Code stable na Insiders</td><td align="right">54,400+ nrụnye</td></tr>
-  <tr><td align="left" nowrap><b>Open VSX Registry</b></td><td align="left"><a href="https://open-vsx.org/extension/diegosouzapw/omnicopilot">diegosouzapw/omnicopilot</a></td><td align="left">Cursor, Windsurf, VSCodium, Theia, code-server, Gitpod, Antigravity, Kiro</td><td align="right">23,800+ nbudata</td></tr>
+  <tr><td align="left" nowrap><b>Ahịa VS Code</b></td><td align="left"><a href="https://marketplace.visualstudio.com/items?itemName=kumarsumit68439-code.omnicopilot">kumarsumit68439-code.omnicopilot</a></td><td align="left">VS Code stable na Insiders</td><td align="right">54,400+ nrụnye</td></tr>
+  <tr><td align="left" nowrap><b>Open VSX Registry</b></td><td align="left"><a href="https://open-vsx.org/extension/kumarsumit68439-code/omnicopilot">kumarsumit68439-code/omnicopilot</a></td><td align="left">Cursor, Windsurf, VSCodium, Theia, code-server, Gitpod, Antigravity, Kiro</td><td align="right">23,800+ nbudata</td></tr>
 </table>
 
 <sub>Release dị ugbu a n’ụlọ ahịa abụọ ahụ: <b>1.5.5</b> (e bipụtara ya na 13 Disemba 2026). Marketplace installs na Open VSX downloads bụ metrics dị iche iche, a naghị achịkọta ha ọnụ. Fork ga-etinyerịrị VS Code's chat-provider API ka models wee pụta.</sub>
@@ -1256,7 +1256,7 @@ Jiri ndị a naanị maka ndị ahịa na-enweghị ike itinye `Authorization: B
 
 ```bash
 docker run -d --name nexusai --restart unless-stopped --stop-timeout 40 \
-  -p 127.0.0.1:20128:20128 -v nexusai-data:/app/data cheaperinference/nexusai:latest
+  -p 127.0.0.1:20128:20128 -v nexusai-data:/app/data kumarsumit68439-code/nexusai:latest
 ```
 
 `:latest` na-agbaso SemVer kwụsiri ike kachasị elu e bipụtara. Ọ naghị eso git `main`. Jiri `:X.Y.Z` kpọchie ụdị maka GitOps. Lee [Ọwa Mwepụta Docker](docs/guides/DOCKER_GUIDE.md#release-channels).Image ahụ na-akpọchi **`NEXUSAI_MEMORY_MB=1024`**. Nke ahụ zuru ezu maka dashboard na nkata dị mfe. **Ndị ọrụ nnọchi anya ide koodu** (`POST /v1/responses` sitere na Claude Code, Codex, Grok, …) chọrọ heap V8 ka ukwuu nke ukwuu, ma ọ bụghị ya usoro ahụ ga-eme `FATAL ERROR`s n’ihe dị ka 12 GiB mgbe ogologo context abụọ na-agakọ. Hazie container ahụ ka ọ dị elu karịa heap ahụ (native buffers dị n’èzí V8):
@@ -1270,13 +1270,13 @@ docker run -d --name nexusai --restart unless-stopped --stop-timeout 40 \
 ```bash
 docker run -d --name nexusai --restart unless-stopped --stop-timeout 40 \
   -e NEXUSAI_MEMORY_MB=8192 --memory=10g \
-  -p 127.0.0.1:20128:20128 -v nexusai-data:/app/data cheaperinference/nexusai:latest
+  -p 127.0.0.1:20128:20128 -v nexusai-data:/app/data kumarsumit68439-code/nexusai:latest
 ```
 
 Tebụl zuru ezu: [Ntuziaka Docker — RAM oge ọrụ](docs/guides/DOCKER_GUIDE.md#runtime-ram-for-coding-agents).
 
-> **Ọwa Docker tupu mwepụta:** `diegosouzapw/nexusai:next` na
-> `diegosouzapw/nexusai:next-web` na-agbaso alaka `release/v*`
+> **Ọwa Docker tupu mwepụta:** `kumarsumit68439-code/nexusai:next` na
+> `kumarsumit68439-code/nexusai:next-web` na-agbaso alaka `release/v*`
 > nke ndabara ugbu a. A haziri tags ndị a na-agbanwe agbanwe naanị maka ịnwale mmezi a na-ewepụtabeghị, ha
 > **akwadoroghị maka mmepụta**. Lee
 > [Ọwa Mwepụta Docker](docs/guides/DOCKER_GUIDE.md#release-channels).
@@ -1434,7 +1434,7 @@ Aha na nkọwa ndị kere ya bụ nke ha. Ụfọdụ na-ekwe nkwa karịa ihe N
 
 ### Ọ bụrụ na ị mere vidio
 
-**Ị mere vidio gbasara NexusAI?** Mepee [okwu](https://github.com/cheaper-inference/NexusAI/issues/new) ma ọ bụ [mkparịta ụka](https://github.com/cheaper-inference/NexusAI/discussions) tinyere njikọ ahụ, anyị ga-agbakwunye ya ebe a.
+**Ị mere vidio gbasara NexusAI?** Mepee [okwu](https://github.com/kumarsumit68439-code/nexus-ai/issues/new) ma ọ bụ [mkparịta ụka](https://github.com/kumarsumit68439-code/nexus-ai/discussions) tinyere njikọ ahụ, anyị ga-agbakwunye ya ebe a.
 
 <br/>
 
@@ -1450,18 +1450,18 @@ Aha na nkọwa ndị kere ya bụ nke ha. Ụfọdụ na-ekwe nkwa karịa ihe N
 
 | Ọwa                                          | Ebe / otu esi eme ya                                                                                               |
 | -------------------------------------------- | ------------------------------------------------------------------------------------------------------------------ |
-| 💼 **LinkedIn** — soro onye na-elekọta ọrụ a | [linkedin.com/in/diegosouzapw](https://www.linkedin.com/in/diegosouzapw/)                                          |
-| 🐙 **GitHub** — soro maka mwepụta na ndụmọdụ | [@diegosouzapw](https://github.com/diegosouzapw)                                                                   |
+| 💼 **LinkedIn** — soro onye na-elekọta ọrụ a | [linkedin.com/in/kumarsumit68439-code](https://www.linkedin.com/in/kumarsumit68439-code/)                                          |
+| 🐙 **GitHub** — soro maka mwepụta na ndụmọdụ | [@kumarsumit68439-code](https://github.com/kumarsumit68439-code)                                                                   |
 | 💬 **Discord**                               | [discord.gg/U47eFqAXCn](https://discord.gg/U47eFqAXCn)                                                             |
 | ✈️ **Telegram**                              | [t.me/nexusaiOficial](https://t.me/nexusaiOficial)                                                             |
 | 🟢 **WhatsApp — 🌍 Global**                  | [banye n’otu ahụ](https://chat.whatsapp.com/FvuCbrpZmQ6I85n2vW5QIC?s=cl&p=a&mlu=4)                                 |
 | 🟢 **WhatsApp — 🇧🇷 Brasil**                  | [banye n’otu ahụ](https://chat.whatsapp.com/KWgatljAjmbELQory59Oti?s=cl&p=a&mlu=4)                                 |
 | 🌍 **Ụlọọrụ weebụ**                          | [nexusai.online](https://nexusai.online)                                                                       |
 | 🌍 **🌍StHub NexusAI Community (n’efu)**   | [portal sthub](https://portal.sthub.com.br/communities/groups/st-hub/channels/Nexusai-World-8kRjmK)              |
-| 📦 **Koodu isi mmalite**                     | [github.com/cheaper-inference/NexusAI](https://github.com/cheaper-inference/NexusAI)                           |
-| 🐛 **Kpesa ahụhụ**                           | [mepee okwu](https://github.com/cheaper-inference/NexusAI/issues) — tinye nsonaazụ `npm run system-info`         |
+| 📦 **Koodu isi mmalite**                     | [github.com/kumarsumit68439-code/nexus-ai](https://github.com/kumarsumit68439-code/nexus-ai)                           |
+| 🐛 **Kpesa ahụhụ**                           | [mepee okwu](https://github.com/kumarsumit68439-code/nexus-ai/issues) — tinye nsonaazụ `npm run system-info`         |
 | 🤝 **Tinye aka**                             | [CONTRIBUTING.md](CONTRIBUTING.md) · [Ụdị alaka na mwepụta](docs/ops/BRANCHING_MODEL.md) · họrọ `good first issue` |
-| 💚 **Kwado ọrụ a**                           | [Ụzọ isi kwado ↑](#-support-nexusai) · [GitHub Sponsors](https://github.com/sponsors/diegosouzapw)               |
+| 💚 **Kwado ọrụ a**                           | [Ụzọ isi kwado ↑](#-support-nexusai) · [GitHub Sponsors](https://github.com/sponsors/kumarsumit68439-code)               |
 
 </div>
 
@@ -1474,7 +1474,7 @@ Aha na nkọwa ndị kere ya bụ nke ha. Ụfọdụ na-ekwe nkwa karịa ihe N
 
 ## Ngwá ọrụ teknụzụ
 
-Ihe e ji wuo NexusAI, dịka e kwupụtara ya na [`package.json`](../../../package.json) na `release/v3.8.56`.
+Ihe e ji wuo NexusAI, dịka e kwupụtara ya na [`package.json`](../../../package.json) na `release/v1.0.0`.
 
 <table>
   <tr><th align="left">Oyi akwa</th><th align="left">Teknụzụ</th></tr>
@@ -1494,7 +1494,7 @@ Ihe e ji wuo NexusAI, dịka e kwupụtara ya na [`package.json`](../../../packa
   <tr><td nowrap><b>Nnwale</b></td><td>Node.js test runner + Vitest + Playwright — faịlụ nnwale karịrị 9,500 dị n'okpuru <code>tests/</code> (unit, integration, E2E, security, ecosystem)</td></tr>
   <tr><td nowrap><b>Platforms</b></td><td>npm (Windows / macOS / Linux) · Docker (linux/amd64, linux/arm64) · Kubernetes (Kustomize + Helm) · Desktop (Electron) · Android (Termux) · PWA</td></tr>
   <tr><td nowrap><b>CI/CD</b></td><td>GitHub Actions — npm publish site na Trusted Publishing (OIDC) na Docker Hub images mgbe e wepụtara ya</td></tr>
-  <tr><td nowrap><b>Njikọ</b></td><td><a href="https://nexusai.online">Weebụsaịtị</a> · <a href="https://www.npmjs.com/package/nexusai">npm</a> · <a href="https://hub.docker.com/r/cheaperinference/nexusai">Docker Hub</a></td></tr>
+  <tr><td nowrap><b>Njikọ</b></td><td><a href="https://nexusai.online">Weebụsaịtị</a> · <a href="https://www.npmjs.com/package/nexusai">npm</a> · <a href="https://hub.docker.com/r/kumarsumit68439-code/nexusai">Docker Hub</a></td></tr>
 </table>
 
 <br/>
@@ -2202,7 +2202,7 @@ Ekele sitere n’obi nye ndị na-eji ego nke ha akwado NexusAI — onyinye ọ 
 
 <sub>Enyochaghachiri ndị nkwado GitHub Sponsors ọha na 2026-11-17 site na GitHub Sponsors GraphQL API: nkwado ọha 13 (4 na-arụ ọrụ, 9 gara aga) n’ime 17 niile. Ọnọdụ <code>isActive</code> nke GitHub na-ekpebi akara ndị na-arụ ọrụ dị n’elu; a ka na-ekele ndị nkwado ọha nyere onyinye otu ugboro n’oge gara aga, ebe ndị nkwado nzuzo na-anọgide na-enweghị aha. Edepụtaghị onyinye Ko-fi, Buy Me a Coffee, Liberapay, PIX na crypto n’ihi na ha enweghị ndekọ nkwado ọha.</sub>
 
-<b><a href="https://github.com/sponsors/diegosouzapw">💖 Bụrụ onye nkwado →</a></b> — dollar ọ bụla na-eme ka NexusAI bụrụ nke efu ma nweere onwe ya.
+<b><a href="https://github.com/sponsors/kumarsumit68439-code">💖 Bụrụ onye nkwado →</a></b> — dollar ọ bụla na-eme ka NexusAI bụrụ nke efu ma nweere onwe ya.
 
 </div>
 
@@ -2216,7 +2216,7 @@ Ekele sitere n’obi nye ndị na-eji ego nke ha akwado NexusAI — onyinye ọ 
 
 </div>
 
-[![Ndị nyere aka](https://contrib.rocks/image?repo=cheaper-inference/NexusAI&max=1317&columns=20&anon=1)](https://github.com/cheaper-inference/NexusAI/graphs/contributors)
+[![Ndị nyere aka](https://contrib.rocks/image?repo=kumarsumit68439-code/nexus-ai&max=1317&columns=20&anon=1)](https://github.com/kumarsumit68439-code/nexus-ai/graphs/contributors)
 
 <sub>Enyochara ya na 2026-11-17 na commit <code>release/v3.8.54</code> <code>a9539085bd</code> (commits 13,520, akụkọ zuru ezu): <b>njirimara Git mmadụ 1,317 ahaziri</b> — 943 pụtara dị ka ndị dere commit (gụnyere onye na-elekọta ọrụ ahụ), ebe 374 pụtara naanị na trailers <code>Co-authored-by</code> doro anya. Ọnụọgụ a na-etinye <code>.mailmap</code> n'ọrụ, na-atụnyere adreesị e-mail n'agbanyeghị mkpụrụedemede ukwu ma ọ bụ nta, na-ejikọta adreesị GitHub noreply nwere ọnụọgụ na ndị nkịtị naanị mgbe ha na-edekọ otu handle, na-ewepụ njirimara bot/agent/service/placeholder 138 na ụkpụrụ trailer ndị na-abụghị adreesị e-mail, ma ghara ijikọta adreesị e-mail nkịtị naanị n'ihi na aha ngosi ha dabara. Ọnụọgụ gara aga (1,074 na <code>1c7135e0fb</code>) tụrụ akụkọ nwere naanị commits 7,972 n'ime commits 12,041 nke commit ahụ; mgbe a jiri usoro a nyochaa akụkọ zuru ezu nke <code>1c7135e0fb</code> ọzọ, ọ na-enye 1,235, ya mere mmụba kemgbe ahụ sitere n'aka ndị nyere aka ọhụrụ, ọ bụghị n'ihi usoro na-adịghị sie ike. E sere onyonyo dị n'elu site na GitHub Contributors API (njirimara 944), ọ na-egosikwa ihu ole na ole karịa ngụkọ Git.</sub>
 
@@ -2253,9 +2253,9 @@ gh release create "v${VERSION}" --title "v${VERSION}" --generate-notes
 
 <a href="https://www.star-history.com/?repos=cheaper-inference%2FNexusAI&type=date&legend=top-left">
  <picture>
-   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=cheaper-inference/NexusAI&type=date&theme=dark&legend=top-left" />
-   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=cheaper-inference/NexusAI&type=date&legend=top-left" />
-   <img alt="Chaatị akụkọ kpakpando" src="https://api.star-history.com/chart?repos=cheaper-inference/NexusAI&type=date&legend=top-left" />
+   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=kumarsumit68439-code/nexus-ai&type=date&theme=dark&legend=top-left" />
+   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=kumarsumit68439-code/nexus-ai&type=date&legend=top-left" />
+   <img alt="Chaatị akụkọ kpakpando" src="https://api.star-history.com/chart?repos=kumarsumit68439-code/nexus-ai&type=date&legend=top-left" />
  </picture>
 </a>
 
@@ -2267,11 +2267,11 @@ gh release create "v${VERSION}" --title "v${VERSION}" --generate-notes
 
 ## StarMapper
 
-<a href="https://starmapper.bruniaux.com/diegosouzapw/nexusai">
+<a href="https://starmapper.bruniaux.com/kumarsumit68439-code/nexusai">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://starmapper.bruniaux.com/api/map-image/diegosouzapw/nexusai?theme=dark" />
-    <source media="(prefers-color-scheme: light)" srcset="https://starmapper.bruniaux.com/api/map-image/diegosouzapw/nexusai?theme=light" />
-    <img alt="StarMapper" src="https://starmapper.bruniaux.com/api/map-image/diegosouzapw/nexusai" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://starmapper.bruniaux.com/api/map-image/kumarsumit68439-code/nexusai?theme=dark" />
+    <source media="(prefers-color-scheme: light)" srcset="https://starmapper.bruniaux.com/api/map-image/kumarsumit68439-code/nexusai?theme=light" />
+    <img alt="StarMapper" src="https://starmapper.bruniaux.com/api/map-image/kumarsumit68439-code/nexusai" />
   </picture>
 </a>
 </div>
@@ -2413,7 +2413,7 @@ Akwụkwọ ikike MIT - lee [LICENSE](../../../LICENSE) maka nkọwa.
 
 **[⬆ Laghachi n’elu](#nexusai--the-free-ai-gateway)** · Ejiri ❤️ wuo ya maka obodo AI mepere emepe.
 
-<sub>Diego Souza mepụtara ya site na <a href="https://github.com/diegosouzapw">Diego Souza</a> · NexusAI v3.8.57 · Node ≥22.22.2 · MIT License · <a href="https://nexusai.online">nexusai.online</a></sub>
+<sub>Sumit Jilowa mepụtara ya site na <a href="https://github.com/kumarsumit68439-code">Sumit Jilowa</a> · NexusAI v1.0.0 · Node ≥22.22.2 · MIT License · <a href="https://nexusai.online">nexusai.online</a></sub>
 
 </div>
 <!-- Agbanyere GitHub Discussions maka ajụjụ na azịza obodo -->

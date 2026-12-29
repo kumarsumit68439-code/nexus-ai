@@ -47,7 +47,7 @@ docker run -d --name nexusai \
   -p 20128:20128 \
   -v nexusai-data:/app/data \
   -e ENABLE_CC_COMPATIBLE_PROVIDER=true \
-  cheaperinference/nexusai:latest
+  kumarsumit68439-code/nexusai:latest
 ```
 
 بعد إعادة التشغيل، تعرض لوحة التحكم خيار **إضافة موفّر متوافق مع Claude Code** إلى جانب مسارات الموفّرين الحالية المتوافقة مع OpenAI والمتوافقة مع Anthropic.

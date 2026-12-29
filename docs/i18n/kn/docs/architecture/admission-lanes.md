@@ -92,7 +92,7 @@ NexusAI ವಿಭಿನ್ನ ವ್ಯಾಪ್ತಿಗಳನ್ನು ಹೊ�
 
 ## 4. ಒಂದು ಪ್ರಕ್ರಿಯೆ ದೀರ್ಘ `/v1/responses` (ಆರೋಗ್ಯಕರ ಹೆಡ್ರೂಮ್)
 
-[#10437](https://github.com/cheaper-inference/NexusAI/pull/10437) `tryAcquireHealthyHeadroom` ಸೇರಿಸಿದೆ ಆದ್ದರಿಂದ ರಾಶಿಯು `NEXUSAI_CHAT_ADMISSION_HEAP_SHED_RATIO` ಗಿಂತ ಕೆಳಗಿರುವಾಗ ಎರಡನೇ ರಚನಾತ್ಮಕವಾಗಿ-ಭಾರೀ ವಿನಂತಿಯನ್ನು ಒಪ್ಪಿಕೊಳ್ಳಲಾಗುತ್ತದೆ. `admitChatRequest` ಬಳಸುವ BYTE ಮಾರ್ಗವು (ದೇಹಗಳು ≥ `NEXUSAI_CHAT_LARGE_BODY_BYTES`, ಡೀಫಾಲ್ಟ್ 256 KiB, `POST /v1/responses` ಸೇರಿದಂತೆ) ಬಳಸುತ್ತದೆ** ಅದೇ** ತಪ್ಪಿಸಿಕೊಳ್ಳಲು.
+[#10437](https://github.com/kumarsumit68439-code/nexus-ai/pull/10437) `tryAcquireHealthyHeadroom` ಸೇರಿಸಿದೆ ಆದ್ದರಿಂದ ರಾಶಿಯು `NEXUSAI_CHAT_ADMISSION_HEAP_SHED_RATIO` ಗಿಂತ ಕೆಳಗಿರುವಾಗ ಎರಡನೇ ರಚನಾತ್ಮಕವಾಗಿ-ಭಾರೀ ವಿನಂತಿಯನ್ನು ಒಪ್ಪಿಕೊಳ್ಳಲಾಗುತ್ತದೆ. `admitChatRequest` ಬಳಸುವ BYTE ಮಾರ್ಗವು (ದೇಹಗಳು ≥ `NEXUSAI_CHAT_LARGE_BODY_BYTES`, ಡೀಫಾಲ್ಟ್ 256 KiB, `POST /v1/responses` ಸೇರಿದಂತೆ) ಬಳಸುತ್ತದೆ** ಅದೇ** ತಪ್ಪಿಸಿಕೊಳ್ಳಲು.
 
 ಇದು ಬೆಂಬಲಿತವಾಗಿದೆ** ಒಂದು ಪ್ರಕ್ರಿಯೆ** ಎರಡಕ್ಕಿಂತ ಹೆಚ್ಚು ಏಕಕಾಲೀನ ಉದ್ದದ SSE `/v1/responses` ಗಾಗಿ ಪಾಕವಿಧಾನ: ಪ್ರಾಥಮಿಕ + ಆರೋಗ್ಯಕರ-ಹೆಡ್ರೂಮ್ ಅನ್ನು ರಾಶಿ ಮತ್ತು ಪ್ರಕ್ರಿಯೆ-ವೈಡ್ ಇನ್ಫ್ಲೈಟ್-ಬೈಟ್ ಬಜೆಟ್ (`NEXUSAI_CHAT_MAX_INFLIGHT_BYTES` / #10110) ಅನುಮತಿಸುವವರೆಗೆ ಮಾತ್ರ ಹೆಚ್ಚಿಸಿ. ಹತ್ತಾರು ದೀರ್ಘ SSE ಕ್ಲೈಂಟ್ಗಳು (40–50) ಮೆಮೊರಿ-ಬಜೆಟ್ ಪ್ರಶ್ನೆಯಾಗಿದೆ, ಕಠಿಣ "ಗರಿಷ್ಠ 2" ಉತ್ಪನ್ನ ಮಿತಿಯಲ್ಲ. ಒತ್ತಡದ ರಾಶಿಯು ಮರುಪ್ರಯತ್ನಿಸಬಹುದಾದ `503` ನೊಂದಿಗೆ ಇನ್ನೂ ಚೆಲ್ಲುತ್ತದೆ ಆದ್ದರಿಂದ #7849 ಹಿಂತಿರುಗುವುದಿಲ್ಲ.
 

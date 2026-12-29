@@ -89,7 +89,7 @@ flyctl version
 ### 4.1 Code ကို Clone လုပ်ပြီး Directory ကိုရိုက်ထည့်ပါ။
 
 ```powershell
-git clone https://github.com/cheaper-inference/NexusAI.git
+git clone https://github.com/kumarsumit68439-code/nexus-ai.git
 cd NexusAI
 ```
 
@@ -293,7 +293,7 @@ Fly သည် စက်များ၏ အလှည့်အပြောင်�
 
 ### 9.1 သင်၏ Fork ၏ `fly.toml` ထိန်းသိမ်းထားစဉ် ရေစီးကြောင်း သိုလှောင်မှု အပ်ဒိတ်များကို ခြေရာခံခြင်း။
 
-လက်ရှိသိုလှောင်မှုမှာ လမ်းဆုံတစ်ခုဖြစ်ပြီး အထက်စီးကြောင်း `https://github.com/cheaper-inference/NexusAI` မှ အပ်ဒိတ်များကို ထပ်တူပြုလိုပါက၊ အောက်ဖော်ပြပါ အလုပ်အသွားအလာကို လိုက်နာပါ။
+လက်ရှိသိုလှောင်မှုမှာ လမ်းဆုံတစ်ခုဖြစ်ပြီး အထက်စီးကြောင်း `https://github.com/kumarsumit68439-code/nexus-ai` မှ အပ်ဒိတ်များကို ထပ်တူပြုလိုပါက၊ အောက်ဖော်ပြပါ အလုပ်အသွားအလာကို လိုက်နာပါ။
 
 ပထမဦးစွာ သင့်အဝေးထိန်းများကို စစ်ဆေးပါ-
 
@@ -309,7 +309,7 @@ git remote -v
 `upstream` မသတ်မှတ်ထားပါက၊ ၎င်းကို ထည့်ပါ။
 
 ```powershell
-git remote add upstream https://github.com/cheaper-inference/NexusAI.git
+git remote add upstream https://github.com/kumarsumit68439-code/nexus-ai.git
 ```
 
 အထက်ပိုင်းနှင့် စင့်ခ်လုပ်ခြင်းမပြုမီ၊ နောက်ဆုံးပေါ် ကတိပြုမှုများနှင့် တဂ်များကို ရယူပါ-

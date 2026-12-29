@@ -246,7 +246,7 @@ Abas formas raksta vienu 5 niršanu** autorizācijas profils** , un katrs `claud
 
 API atslēga tiek nodota 5dive on** stdin** (`--api-key=-`), tāpēc tas nekad neparādās `ps` izvadē.
 
-Profila pavēršana uz NexusAI** kombinācija** Flotes nodrošinātāja kļūmjpārlēci nodrošina nevis viens modelis: kad primārais galapunkts [#11578](https://github.com/cheaper-inference/NexusAI/issues/11578) reģistrētās darbības pagrieziena vidū tika nopietni samazināts, aģents pabeidza atlikušās darbības, izmantojot atkāpšanos, un nekad neatklāja pārtraukumu.
+Profila pavēršana uz NexusAI** kombinācija** Flotes nodrošinātāja kļūmjpārlēci nodrošina nevis viens modelis: kad primārais galapunkts [#11578](https://github.com/kumarsumit68439-code/nexus-ai/issues/11578) reģistrētās darbības pagrieziena vidū tika nopietni samazināts, aģents pabeidza atlikušās darbības, izmantojot atkāpšanos, un nekad neatklāja pārtraukumu.
 
 ---
 

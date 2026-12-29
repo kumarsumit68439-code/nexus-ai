@@ -54,7 +54,7 @@ açılır. Bu, **inkişafı dayandırmır**:
 İstədiyiniz qolun birləşdirilə biləcəyini düşünməzdən əvvəl açıq dondurmanın olub-olmadığını yoxlayın:
 
 ```bash
-gh issue list --repo cheaper-inference/NexusAI --label release-freeze --state open
+gh issue list --repo kumarsumit68439-code/nexus-ai --label release-freeze --state open
 ```
 
 Birləşdirmə mexanizmləri (sahibin `queue` etiketi → Mergify) [MERGE_TRAIN.md](./MERGE_TRAIN.md)

@@ -33,7 +33,7 @@ docker buildx imagetools inspect ghcr.io/cheaper-inference/nexusai:<version> --f
 docker buildx imagetools inspect ghcr.io/cheaper-inference/nexusai:<version> --format '{{ json .Provenance }}'
 ```
 
-Awọn aṣẹ kanna n ṣiṣẹ pẹlu `-web`, `-bun`, ati awọn suffixe tag `-web-bun` ati pẹlu aworan `diegosouzapw/nexusai` lori Docker Hub.
+Awọn aṣẹ kanna n ṣiṣẹ pẹlu `-web`, `-bun`, ati awọn suffixe tag `-web-bun` ati pẹlu aworan `kumarsumit68439-code/nexusai` lori Docker Hub.
 
 ## ⚠️ Ìyàtọ̀ CVE (n dènà àwọn ẹnu-ọ̀nà osv/Trivy)
 

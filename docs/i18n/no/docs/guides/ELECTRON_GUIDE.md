@@ -39,7 +39,7 @@ Bekreftet fra `electron/package.json`:
 | `electron-builder` | `^26.18.0`                                                |
 | `electron-updater` | `^6.8.11`                                                 |
 | `better-sqlite3`   | root `^13.0.3` (Node-API prebuilds — no Electron rebuild) |
-| Appversjon         | `3.8.56`                                                  |
+| Appversjon         | `1.0.0`                                                  |
 | App-ID             | `online.nexusai.desktop`                                |
 | Produktnavn        | `NexusAI`                                               |
 
@@ -208,7 +208,7 @@ Sett via `session.defaultSession.webRequest.onHeadersReceived`. Viktige direktiv
 
 ## Automatisk oppdatering
 
-Bruker `electron-updater` med GitHub leverandøren (`cheaper-inference/NexusAI`).
+Bruker `electron-updater` med GitHub leverandøren (`kumarsumit68439-code/nexus-ai`).
 
 - `autoDownload = false`, `autoInstallOnAppQuit = true`
 - Hendelser videresendt til gjengiver via `update-status` IPC: `checking`, `available`, `not-available`, `downloading` (med `percent`), `downloaded`, `error`
@@ -327,7 +327,7 @@ Artefakter lander i `electron/dist-electron/`:
 - `NexusAI-X.Y.Z-mac.dmg`, `NexusAI-X.Y.Z-arm64-mac.dmg` (macOS)
 - `NexusAI-X.Y.Z.AppImage`, `nexusai-desktop_X.Y.Z_amd64.deb` (Linux)
 
-Utgivelser publiseres til GitHub Releases (`cheaper-inference/NexusAI`), som også er der `electron-updater` sjekker for nye versjoner.
+Utgivelser publiseres til GitHub Releases (`kumarsumit68439-code/nexus-ai`), som også er der `electron-updater` sjekker for nye versjoner.
 
 ## Feilsøking
 

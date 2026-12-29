@@ -215,7 +215,7 @@ livenessProbe:
 
 **Älä** piste kubelet** eloisuutta** osoitteessa `/api/monitoring/health`. Tämä polku tekee todellista DB/monitoring -työtä ja antaa virheellisen positiivisen kuormituksen.
 
-Aiheeseen liittyviä: [#10052](https://github.com/cheaper-inference/NexusAI/issues/10052) (tutkii, kun tapahtumasilmukka on varattu), [#9685](https://github.com/cheaper-inference/NexusAI/issues/9685) / [#10055](https://github.com/cheaper-inference/NexusAI/pull/10055) (luettelohinnoittelu hog), [#10117](https://github.com/cheaper-inference/NexusAI/issues/10117) (pakkaustunniste-count hog).
+Aiheeseen liittyviä: [#10052](https://github.com/kumarsumit68439-code/nexus-ai/issues/10052) (tutkii, kun tapahtumasilmukka on varattu), [#9685](https://github.com/kumarsumit68439-code/nexus-ai/issues/9685) / [#10055](https://github.com/kumarsumit68439-code/nexus-ai/pull/10055) (luettelohinnoittelu hog), [#10117](https://github.com/kumarsumit68439-code/nexus-ai/issues/10117) (pakkaustunniste-count hog).
 
 ### systemd watchdog (jäädytetty tapahtumasilmukka)
 

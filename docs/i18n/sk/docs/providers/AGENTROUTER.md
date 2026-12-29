@@ -68,7 +68,7 @@ docker run -d --name nexusai \
   -p 20128:20128 \
   -v nexusai-data:/app/data \
   -e ENABLE_CC_COMPATIBLE_PROVIDER=true \
-  cheaperinference/nexusai:latest
+  kumarsumit68439-code/nexusai:latest
 ```
 
 Po reštartovaní sa na ovládacom paneli okrem existujúcich postupov kompatibilných s OpenAI a Anthropic zobrazí aj možnosť

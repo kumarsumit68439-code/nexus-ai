@@ -55,7 +55,7 @@ export function parseProxyFamily(value: unknown): ProxyFamily {
 
 ## Cén Fáth A Bhfuil Sé ann
 
-Tugadh isteach i PR [#3777](https://github.com/cheaper-inference/NexusAI/pull/3777). Na fadhbanna spreagtha:
+Tugadh isteach i PR [#3777](https://github.com/kumarsumit68439-code/nexus-ai/pull/3777). Na fadhbanna spreagtha:
 
 | Fadhb                                          | Cad a shocraíonn an treoir                                                                                                                                                                                                                                                                                                                                                         |
 | ---------------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |

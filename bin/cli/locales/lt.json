@@ -970,7 +970,7 @@
       "notRequired": "Šiuo metu radarui GitHub žvaigždės nereikia.",
       "forgotten": "Radaro žvaigždės leidimas išvalytas.",
       "not_starred": "Kol kas nepavyko rasti jūsų žvaigždės. Pažymėkite saugyklą žvaigždute, tada patikrinkite dar kartą.",
-      "recheckHint": "Apsilankykite https://github.com/cheaper-inference/NexusAI, tada paleiskite nexusai radar star --recheck.",
+      "recheckHint": "Apsilankykite https://github.com/kumarsumit68439-code/nexus-ai, tada paleiskite nexusai radar star --recheck.",
       "expired": "GitHub įgaliojimas pasibaigė. Paleiskite komandą dar kartą.",
       "denied": "GitHub leidimas buvo atmestas.",
       "tryLater": "Radaro žvaigždės patvirtinimas laikinai nepasiekiamas. Vėliau bandykite dar kartą.",

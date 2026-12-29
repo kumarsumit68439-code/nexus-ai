@@ -10,7 +10,7 @@
 
 ```bash
 mkdir nexusai && cd nexusai
-BASE=https://raw.githubusercontent.com/cheaper-inference/NexusAI/v3.8.56
+BASE=https://raw.githubusercontent.com/kumarsumit68439-code/nexus-ai/v1.0.0
 curl -fsSLO "$BASE/docker-compose.selfhost.yml"
 curl -fsSLO "$BASE/.env.selfhost.example"
 cp .env.selfhost.example .env      # then edit the 2 lines marked "EDIT ME"
@@ -51,7 +51,7 @@ NexusAI提供了一個有設定檔（`base`、 `web`、 `cli`、 `host`、 `clip
 
 ```bash
 mkdir nexusai && cd nexusai
-BASE=https://raw.githubusercontent.com/cheaper-inference/NexusAI/v3.8.56
+BASE=https://raw.githubusercontent.com/kumarsumit68439-code/nexus-ai/v1.0.0
 curl -fsSLO "$BASE/docker-compose.selfhost.yml"
 curl -fsSLO "$BASE/.env.selfhost.example"
 cp .env.selfhost.example .env
@@ -84,7 +84,7 @@ docker logs nexusai | grep BOOTSTRAP
 docker compose -f docker-compose.selfhost.yml up -d
 ```
 
-拉取`cheaperinference/nexusai:latest` （多架構AMD64 + ARM64、 ~ 530 MB壓縮）和`redis:8.8.5-alpine`，啟動兩者，並在應用程式啟動之前等待Redis正常運作。
+拉取`kumarsumit68439-code/nexusai:latest` （多架構AMD64 + ARM64、 ~ 530 MB壓縮）和`redis:8.8.5-alpine`，啟動兩者，並在應用程式啟動之前等待Redis正常運作。
 
 ### 步驟 3 —驗證（30 秒）
 
@@ -134,7 +134,7 @@ http://127.0.0.1:20128/v1
 
 ## 調整容器尺寸
 
-影像固定`NEXUSAI_MEMORY_MB=1024`。這對於儀表板和輕鬆聊天來說已經足夠了。**編碼劑**（來自Claude代碼的`POST /v1/responses` 、 Codex、 Grok等）在壓縮期間保留多個大型上下文圖，並且可以在兩個重疊的長上下文 ( [#7849](https://github.com/cheaper-inference/NexusAI/issues/7849) ) 下在~ 12 GiB舊空間處中止 V8。
+影像固定`NEXUSAI_MEMORY_MB=1024`。這對於儀表板和輕鬆聊天來說已經足夠了。**編碼劑**（來自Claude代碼的`POST /v1/responses` 、 Codex、 Grok等）在壓縮期間保留多個大型上下文圖，並且可以在兩個重疊的長上下文 ( [#7849](https://github.com/kumarsumit68439-code/nexus-ai/issues/7849) ) 下在~ 12 GiB舊空間處中止 V8。
 
 `.env.selfhost.example`預設為`NEXUSAI_MEMORY_MB=2048` —為運行編碼代理程式的單一使用者提供安全底線。如果您並行扇出許多模型（融合組合）或點擊`FATAL ERROR: Reached heap limit`，請提高它：
 
@@ -160,7 +160,7 @@ nexusai
 從原始碼（僅開發—而非部署路徑）：
 
 ```bash
-git clone https://github.com/cheaper-inference/NexusAI.git
+git clone https://github.com/kumarsumit68439-code/nexus-ai.git
 cd NexusAI
 npm install
 npm run build && npm start

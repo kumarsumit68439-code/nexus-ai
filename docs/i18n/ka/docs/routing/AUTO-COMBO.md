@@ -140,7 +140,7 @@ Auto-scoring selects best provider/model per request
 
 ## კომბინირებული სახელები, რომლებიც შეესაბამება რეალური მოდელის ID-ს
 
-კომბინაცია, რომლის `name` იდენტურია შიშველი მოდელის id-ის (მაგ. კომბინაცია სახელად `gpt-5.5`) არის** მიზანმიმართული, მხარდაჭერილი ნიმუში** , არა ხარვეზი: ეს არის [#6940](https://github.com/cheaper-inference/NexusAI/issues/6940) ში დოკუმენტირებული თითო მოდელის ID პროვაიდერის სარეზერვო მექანიზმი. იმის გამო, რომ კომბინირებული გარჩევადობა მოწმდება შიშველი-model-id გარჩევადობამდე (`getComboForModel()` in `src/sse/services/model.ts`), მოთხოვნა bare id `gpt-5.5` გადადის კომბინაციის სამიზნეებში (მაგ. `acme-responses/gpt-5.5`, `backup-responses/gpt-5.5`) და არა პირდაპირ ერთი პროვაიდერის — ზე, ეს ხელახლა იყენებს [#3227/#3233](https://github.com/cheaper-inference/NexusAI/issues/3227) და regressed-ისთვის აგებულ კომბინაციურ პრეცედენტს `tests/unit/responses-combo-resolution-3227.test.ts` / `tests/unit/combo-name-codex-responses-rewrite.test.ts` და.
+კომბინაცია, რომლის `name` იდენტურია შიშველი მოდელის id-ის (მაგ. კომბინაცია სახელად `gpt-5.5`) არის** მიზანმიმართული, მხარდაჭერილი ნიმუში** , არა ხარვეზი: ეს არის [#6940](https://github.com/kumarsumit68439-code/nexus-ai/issues/6940) ში დოკუმენტირებული თითო მოდელის ID პროვაიდერის სარეზერვო მექანიზმი. იმის გამო, რომ კომბინირებული გარჩევადობა მოწმდება შიშველი-model-id გარჩევადობამდე (`getComboForModel()` in `src/sse/services/model.ts`), მოთხოვნა bare id `gpt-5.5` გადადის კომბინაციის სამიზნეებში (მაგ. `acme-responses/gpt-5.5`, `backup-responses/gpt-5.5`) და არა პირდაპირ ერთი პროვაიდერის — ზე, ეს ხელახლა იყენებს [#3227/#3233](https://github.com/kumarsumit68439-code/nexus-ai/issues/3227) და regressed-ისთვის აგებულ კომბინაციურ პრეცედენტს `tests/unit/responses-combo-resolution-3227.test.ts` / `tests/unit/combo-name-codex-responses-rewrite.test.ts` და.
 
 კომბინაციის შექმნა ან სახელის გადარქმევა, რომელიც ჩრდილავს რეალური მოდელის ID-ს** არასოდეს უარყო** — ამის გაკეთება დაარღვევს ამ დოკუმენტურ სამუშაო პროცესს. ამის ნაცვლად (#8530), `POST /api/combos` და `PUT /api/combos/[id]` ანიჭებენ არადაბლოკვის `warning` ველს პასუხს, როდესაც (ახალი) სახელი ეჯახება რეალურ მოდელის id-ს:
 
@@ -170,7 +170,7 @@ curl -X POST http://localhost:20128/v1/chat/completions \
 - **`auto` არ იყენებს თქვენს კომბინაციებს.** `auto`/`auto/*` აშენებს საკუთარ ნულოვანი კონფიგურაციის კანდიდატთა აუზს და მხოლოდ კონსულტაციებს უწევს მუდმივ კომბინაციებს, თუ კომბოს სიტყვასიტყვით ეწოდება `auto` (არ არის რეკომენდებული). კომბინატის მეშვეობით მარშრუტისთვის გაგზავნეთ მისი ზუსტი სახელი — და არა `auto`.
 - **`openrouter/auto` არის რეალური ფასიანი OpenRouter პროდუქტი** ("Auto Best Available"), არ არის NexusAI მეტსახელი. ეს არის OpenRouter რეესტრის (`open-sse/config/providers/registry/openrouter/index.ts`) ერთი სტატიკური მოდელის ჩანაწერი და ანგარიშდება ცალკე. გამოიყენეთ პარამეტრები → მარშრუტი → გადახდილი მოდელების დამალვა `auto` აუზებიდან გამოსარიცხად.
 
-იხილეთ [#7992](https://github.com/cheaper-inference/NexusAI/issues/7992) და [#7111](https://github.com/cheaper-inference/NexusAI/issues/7111) ამ დოკუმენტების ორიგინალური გაუგებრობისთვის.
+იხილეთ [#7992](https://github.com/kumarsumit68439-code/nexus-ai/issues/7992) და [#7111](https://github.com/kumarsumit68439-code/nexus-ai/issues/7111) ამ დოკუმენტების ორიგინალური გაუგებრობისთვის.
 
 <a id="how-it-works-persisted-auto-combos"></a>
 

@@ -526,7 +526,7 @@ Komandas, kas to nodrošina:
   to neiekļauj; kļūme nozīmē iziešanu ar kodu 2). `changelog` solis nav obligāts (`--with-changelog`, tikai izlaiduma profilā). `--profile=nightly`
   nekad neaiztiek versijas apgalvojumu. Izmantojot `-- --check`, nekas netiek ierakstīts, un process iziet ar kodu 1, ja kāds fails
   mainītos vai pārvaldītai vērtībai būtu nepieciešama manuāla rediģēšana (tiek uzskaitīti abi gadījumi); ar kodu 2 — infrastruktūras kļūmes gadījumā. `--json` izdrukā rezultātu JSON formātā. `docker-pulls` solis saskaita
-  `diegosouzapw/nexusai` un `cheaperinference/nexusai` lejupielāžu skaitu Docker Hub un ieraksta
+  `kumarsumit68439-code/nexusai` un `kumarsumit68439-code/nexusai` lejupielāžu skaitu Docker Hub un ieraksta
   formatēto emblēmu failā `docs/badges/docker-pulls.json`. Šis solis tiek izlaists `--check` režīmā, un
   atjaunināšana turpinās ar jebkuru esošo emblēmas failu neskartu, ja Docker Hub pieprasījums neizdodas.
 - `docs/reference/derived-facts.json` ir faktu momentuzņēmums, ko izmantoja pēdējā atjaunināšana. To raksta tikai
@@ -849,7 +849,7 @@ sapludināšanu. Izlaists mērījums paliek DRIFT statusā. Tā ieslēgšanai fa
 `GH_TOKEN`. Bez tām ratchet izlaiž pārbaudi, un vienums ziņo "not measured".
 
 Laidiena tvērums nolasa **repozitorija stāvokli, kas tiek atsvaidzināts pēc grafika — nevis katram PR.**
-`gh api repos/cheaper-inference/NexusAI/code-scanning/default-setup` ziņo
+`gh api repos/kumarsumit68439-code/nexus-ai/code-scanning/default-setup` ziņo
 `state: configured`, `schedule: weekly`: GitHub noklusējuma iestatījumu skenēšanu, nevis analīzi
 pēc katra push. Sekas: pēc PR, kas izlabo brīdinājumus, sapludināšanas laidiena tvērums turpina
 nolasīt veco, lielāko skaitu, līdz tiek palaista nākamā plānotā skenēšana. Atvērtie PR tiek

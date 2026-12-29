@@ -10,7 +10,7 @@
 
 # NexusAI — Den gratis AI-gateway
 
-**Oprettet af [Diego Souza](https://github.com/diegosouzapw)**
+**Oprettet af [Sumit Jilowa](https://github.com/kumarsumit68439-code)**
 
 <img src="../../diagrams/readme-hero.svg" width="100%" alt="NexusAI — Stop aldrig med at kode. Alle AI-værktøjer → 541 udbydere — 140+ med et gratis tilbud — gennem ét endpoint. Claude Code, Codex, Cursor, Cline, Copilot & Antigravity til GRATIS Claude / GPT / Gemini med automatisk fallback. RTK + Caveman-stablet komprimering sparer 15–95 % tokens (~89 % i gennemsnit) — ram aldrig grænserne. 541 AI-udbydere · 140+ med et gratis tilbud · 22 routingstrategier · $0 for at komme i gang. ~11,8 mia. gratis tokens om måneden, summeret fra hver katalogrække, inklusive udløbne tilbud"/>
 
@@ -31,19 +31,19 @@ NexusAI stiller gratisniveauerne hos snesevis af AI-udbydere til rådighed via e
 
 [![npm-version](https://img.shields.io/npm/v/nexusai?logo=npm&color=e5ac82&labelColor=20211c)](https://www.npmjs.com/package/nexusai)
 [![npm-downloads pr. måned](https://img.shields.io/npm/dm/nexusai?label=npm%2Fmonth&logo=npm&color=e5ac82&labelColor=20211c)](https://www.npmjs.com/package/nexusai)
-[![Docker Hub](https://img.shields.io/docker/v/cheaperinference/nexusai?label=Docker%20Hub&logo=docker&color=e5ac82&labelColor=20211c)](https://hub.docker.com/r/cheaperinference/nexusai)
-[![Docker-downloads](https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2Fcheaper-inference%2FNexusAI%2FHEAD%2Fdocs%2Fbadges%2Fdocker-pulls.json&color=e5ac82&labelColor=20211c)](https://hub.docker.com/r/cheaperinference/nexusai)
-[![Seneste udgivelse](https://img.shields.io/github/v/release/cheaper-inference/NexusAI?label=latest%20release&logo=github&color=e5ac82&labelColor=20211c)](https://github.com/cheaper-inference/NexusAI/releases/latest)
-[![Downloads af udgivelsesaktiver](https://img.shields.io/github/downloads/cheaper-inference/NexusAI/total?style=flat&label=release%20asset%20downloads&logo=github&color=e5ac82&labelColor=20211c)](https://github.com/cheaper-inference/NexusAI/releases)
-[![Stjerner](https://img.shields.io/github/stars/cheaper-inference/NexusAI?style=flat&logo=github&logoColor=white&label=Stars&color=e5ac82&labelColor=20211c)](https://github.com/cheaper-inference/NexusAI)
+[![Docker Hub](https://img.shields.io/docker/v/kumarsumit68439-code/nexusai?label=Docker%20Hub&logo=docker&color=e5ac82&labelColor=20211c)](https://hub.docker.com/r/kumarsumit68439-code/nexusai)
+[![Docker-downloads](https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2Fcheaper-inference%2FNexusAI%2FHEAD%2Fdocs%2Fbadges%2Fdocker-pulls.json&color=e5ac82&labelColor=20211c)](https://hub.docker.com/r/kumarsumit68439-code/nexusai)
+[![Seneste udgivelse](https://img.shields.io/github/v/release/kumarsumit68439-code/nexus-ai?label=latest%20release&logo=github&color=e5ac82&labelColor=20211c)](https://github.com/kumarsumit68439-code/nexus-ai/releases/latest)
+[![Downloads af udgivelsesaktiver](https://img.shields.io/github/downloads/kumarsumit68439-code/nexus-ai/total?style=flat&label=release%20asset%20downloads&logo=github&color=e5ac82&labelColor=20211c)](https://github.com/kumarsumit68439-code/nexus-ai/releases)
+[![Stjerner](https://img.shields.io/github/stars/kumarsumit68439-code/nexus-ai?style=flat&logo=github&logoColor=white&label=Stars&color=e5ac82&labelColor=20211c)](https://github.com/kumarsumit68439-code/nexus-ai)
 [![Licens: MIT](https://img.shields.io/badge/License-MIT-yellow.svg?style=flat-square&color=e5ac82&labelColor=20211c)](../../../LICENSE)
 
 <p align="center">
   <a href="https://www.npmjs.com/package/nexusai"><img src="../../assets/badges/npm.svg" height="48" alt="Installer NexusAI med npm"/></a>
-  <a href="https://hub.docker.com/r/cheaperinference/nexusai"><img src="../../assets/badges/docker.svg" height="48" alt="Kør NexusAI med Docker"/></a>
-  <a href="https://github.com/cheaper-inference/NexusAI/releases/latest"><img src="../../assets/badges/macos.svg" height="48" alt="Download NexusAI til macOS"/></a>
-  <a href="https://github.com/cheaper-inference/NexusAI/releases/latest"><img src="../../assets/badges/windows.svg" height="48" alt="Download NexusAI til Windows"/></a>
-  <a href="https://github.com/cheaper-inference/NexusAI/releases/latest"><img src="../../assets/badges/linux.svg" height="48" alt="Download NexusAI til Linux"/></a>
+  <a href="https://hub.docker.com/r/kumarsumit68439-code/nexusai"><img src="../../assets/badges/docker.svg" height="48" alt="Kør NexusAI med Docker"/></a>
+  <a href="https://github.com/kumarsumit68439-code/nexus-ai/releases/latest"><img src="../../assets/badges/macos.svg" height="48" alt="Download NexusAI til macOS"/></a>
+  <a href="https://github.com/kumarsumit68439-code/nexus-ai/releases/latest"><img src="../../assets/badges/windows.svg" height="48" alt="Download NexusAI til Windows"/></a>
+  <a href="https://github.com/kumarsumit68439-code/nexus-ai/releases/latest"><img src="../../assets/badges/linux.svg" height="48" alt="Download NexusAI til Linux"/></a>
 </p>
 
 <br/>
@@ -151,8 +151,8 @@ NexusAI stiller gratisniveauerne hos snesevis af AI-udbydere til rådighed via e
 
 **👋 Følg vedligeholderen — få nye udbydere, udgivelser og tips først:**
 
-[![Følg Diego på LinkedIn](https://img.shields.io/badge/Follow_Diego_on-LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white&color=e5ac82&labelColor=20211c)](https://www.linkedin.com/in/diegosouzapw/)
-[![Følg @diegosouzapw på GitHub](https://img.shields.io/github/followers/diegosouzapw?style=for-the-badge&logo=github&logoColor=white&label=Follow%20on%20GitHub&color=e5ac82&labelColor=20211c)](https://github.com/diegosouzapw)
+[![Følg Diego på LinkedIn](https://img.shields.io/badge/Follow_Diego_on-LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white&color=e5ac82&labelColor=20211c)](https://www.linkedin.com/in/kumarsumit68439-code/)
+[![Følg @kumarsumit68439-code på GitHub](https://img.shields.io/github/followers/kumarsumit68439-code?style=for-the-badge&logo=github&logoColor=white&label=Follow%20on%20GitHub&color=e5ac82&labelColor=20211c)](https://github.com/kumarsumit68439-code)
 
 [![Discord](https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white&color=e5ac82&labelColor=20211c)](https://discord.gg/U47eFqAXCn)
 [![Telegram](https://img.shields.io/badge/Telegram-26A5E4?style=for-the-badge&logo=telegram&logoColor=white&color=e5ac82&labelColor=20211c)](https://t.me/nexusaiOficial)
@@ -162,10 +162,10 @@ NexusAI stiller gratisniveauerne hos snesevis af AI-udbydere til rådighed via e
 
 **Spørgsmål, tips om udbydere, køreplan og support → [Discord](https://discord.gg/U47eFqAXCn) · [Telegram](https://t.me/nexusaiOficial) · WhatsApp [🌍 Global](https://chat.whatsapp.com/FvuCbrpZmQ6I85n2vW5QIC?s=cl&p=a&mlu=4) / [🇧🇷 Brasilien](https://chat.whatsapp.com/KWgatljAjmbELQory59Oti?s=cl&p=a&mlu=4) / [📢 Officiel kanal](https://whatsapp.com/channel/0029VbDwC7A3wtb5PN6a5t2R) / [Portal](https://portal.sthub.com.br/communities/groups/st-hub/channels/Nexusai-World-8kRjmK)**
 
-[![Stjerner](https://img.shields.io/github/stars/cheaper-inference/NexusAI?style=flat&logo=github&logoColor=white&label=Stars&color=e5ac82&labelColor=20211c)](https://github.com/cheaper-inference/NexusAI)
+[![Stjerner](https://img.shields.io/github/stars/kumarsumit68439-code/nexus-ai?style=flat&logo=github&logoColor=white&label=Stars&color=e5ac82&labelColor=20211c)](https://github.com/kumarsumit68439-code/nexus-ai)
 <a href="https://trendshift.io/repositories/23589" target="_blank"><img src="https://trendshift.io/api/badge/repositories/23589" alt="cheaper-inference%2FNexusAI | Trendshift" style="width: 250px; height: 55px;" width="250" height="55"/></a>
-[![Rangering efter stjerner](https://api.star-history.com/badge?repo=cheaper-inference/NexusAI&theme=dark)](https://www.star-history.com/cheaper-inference/nexusai)
-[![olud.ai](https://olud.ai/badge.php?tool=diegosouzapw-nexusai)](https://olud.ai/project/diegosouzapw-nexusai.html)
+[![Rangering efter stjerner](https://api.star-history.com/badge?repo=kumarsumit68439-code/nexus-ai&theme=dark)](https://www.star-history.com/cheaper-inference/nexusai)
+[![olud.ai](https://olud.ai/badge.php?tool=kumarsumit68439-code-nexusai)](https://olud.ai/project/kumarsumit68439-code-nexusai.html)
 [![GitHub-rangering](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fwww.nexusai.online%2Fdata%2Franking-badges.json&query=%24.values.globalRank&label=GitHub%20rank&logo=github&logoColor=white&color=e5ac82&labelColor=20211c)](https://www.nexusai.online/community/#ranking)
 [![Open source-LLM-gateways](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fwww.nexusai.online%2Fdata%2Franking-badges.json&query=%24.values.nichePosition&label=Open-source%20LLM%20gateways&color=e5ac82&labelColor=20211c)](https://www.nexusai.online/community/#ranking)
 
@@ -179,7 +179,7 @@ NexusAI stiller gratisniveauerne hos snesevis af AI-udbydere til rådighed via e
 
 ## Gatewayen bliver ved med at vokse
 
-<img src="../../diagrams/readme-lts-rail.svg" width="100%" alt="NexusAIs releaseforløb. Forberedelsesvindue: v3.8.50 til v3.8.53 (registry, dekomponering, headless-tilstand) og v3.8.54 (releaseinfrastruktur, seneste forberedelsesrelease). Valideringsvindue, rettelser først, mens forbedringer stadig lander: v3.8.55 karakteriseringstests og grænser, v3.8.56 canary og performance-baseline, v3.8.57 sikkerheds- og compliance-gennemgang, v3.8.58 prøvekørsel af udgivelsen af 3.9.0, v3.8.59 endelig frysning og GO/NO-GO. Derefter v3.9.0 LTS: stable/v3-linjen, mens v4 åbnes på develop. Der findes ingen v3.8.60."/>
+<img src="../../diagrams/readme-lts-rail.svg" width="100%" alt="NexusAIs releaseforløb. Forberedelsesvindue: v3.8.50 til v3.8.53 (registry, dekomponering, headless-tilstand) og v3.8.54 (releaseinfrastruktur, seneste forberedelsesrelease). Valideringsvindue, rettelser først, mens forbedringer stadig lander: v1.0.0 karakteriseringstests og grænser, v1.0.0 canary og performance-baseline, v1.0.0 sikkerheds- og compliance-gennemgang, v3.8.58 prøvekørsel af udgivelsen af 3.9.0, v3.8.59 endelig frysning og GO/NO-GO. Derefter v3.9.0 LTS: stable/v3-linjen, mens v4 åbnes på develop. Der findes ingen v3.8.60."/>
 
 <p align="center"><b><a href="../../../ROADMAP.md">Køreplan</a></b> · <a href="../../ops/RELEASE_STRATEGY.md">Udgivelsesstrategi</a> · <a href="../../ops/LTS_GO_NO_GO.md">LTS GO/NO-GO-tjekliste</a> · <a href="SECURITY.md#lts-support-window-v39x">LTS-supportperiode</a></p>
 
@@ -386,7 +386,7 @@ Forbindelser, der er banned, expired eller out-of-credit, er terminaltilstande, 
   </a>
 </p>
 
-> **Vil du være med som Open Source-ven?** Dette er virksomhederne, der støtter open source og hjælper med at holde NexusAI i gang — og vi fortæller offentligt, hvor hver token, de giver os, går hen. Kontakt os: [diegosouza.pw@outlook.com](mailto:diegosouza.pw@outlook.com)
+> **Vil du være med som Open Source-ven?** Dette er virksomhederne, der støtter open source og hjælper med at holde NexusAI i gang — og vi fortæller offentligt, hvor hver token, de giver os, går hen. Kontakt os: [sumitjilowa34@gmail.com](mailto:sumitjilowa34@gmail.com)
 
 <table>
   <tr>
@@ -408,16 +408,16 @@ Forbindelser, der er banned, expired eller out-of-credit, er terminaltilstande, 
   </tr>
   <tr>
     <td align="center" width="150">
-      <a href="https://cheaperinference.com/?utm_source=nexusai">
+      <a href="https://kumarsumit68439-code.com/?utm_source=nexusai">
         <img src="../../../public/providers/cli-generic.svg" width="64" alt="Cheaper Inference"/>
       </a>
-      <br/><b>Cheaper Inference</b><br/><sub>cheaperinference.com</sub><br/><br/>
+      <br/><b>Cheaper Inference</b><br/><sub>kumarsumit68439-code.com</sub><br/><br/>
       <img src="https://img.shields.io/badge/Open_Source_Friend-31f889?style=flat-square&labelColor=04170d" alt="Open Source-ven"/>
     </td>
     <td>
       Tak til <b>Cheaper Inference</b>, en Open Source-ven af NexusAI, for at støtte dette projekt! Cheaper Inference er en omkostningsrangeret gateway, der videresælger 42 frontmodeller — Claude, GPT-5.x, Gemini, Kimi K3, GLM, DeepSeek, Grok og MiniMax — via ét OpenAI-kompatibelt endpoint og dirigerer hver anmodning til den billigste kvalificerede udbyder uden nogensinde at opkræve mere end modelproducentens listepris.
       <br/><br/>
-      <b>Førsteklasses understøttelse i NexusAI:</b> Chat Completions, det native <code>/v1/responses</code>-endpoint, vision, værktøjskald og 3 billedmodeller (<code>grok-imagine</code>, <code>nano-banana-pro</code>, <code>nano-banana-2</code>, tilgængelige som <code>cheaperinference/&lt;model&gt;</code>). <a href="https://cheaperinference.com/?utm_source=nexusai"><b>Få en API-nøgle →</b></a>
+      <b>Førsteklasses understøttelse i NexusAI:</b> Chat Completions, det native <code>/v1/responses</code>-endpoint, vision, værktøjskald og 3 billedmodeller (<code>grok-imagine</code>, <code>nano-banana-pro</code>, <code>nano-banana-2</code>, tilgængelige som <code>kumarsumit68439-code/&lt;model&gt;</code>). <a href="https://kumarsumit68439-code.com/?utm_source=nexusai"><b>Få en API-nøgle →</b></a>
     </td>
   </tr>
 </table>
@@ -464,11 +464,11 @@ NexusAI er MIT-licenseret og vedligeholdes åbent. Hvis det sparer dig tid eller
 
 <table>
   <tr><th align="left">Metode</th><th align="left">Bedst til</th><th align="left">Link</th></tr>
-  <tr><td nowrap><b>Giv repoet en stjerne</b></td><td>Gratis, og det øger synligheden</td><td><a href="https://github.com/cheaper-inference/NexusAI">Giv NexusAI en stjerne</a></td></tr>
-  <tr><td nowrap><b>GitHub Sponsors</b></td><td>Engangsbeløb eller månedligt. Intet platformsgebyr for sponsoreringer fra personlige konti</td><td><a href="https://github.com/sponsors/diegosouzapw">github.com/sponsors/diegosouzapw</a></td></tr>
-  <tr><td nowrap><b>Ko-fi</b></td><td>Hurtigt engangsbeløb, ingen tilmelding for donoren</td><td><a href="https://ko-fi.com/diegosouzapw">ko-fi.com/diegosouzapw</a></td></tr>
-  <tr><td nowrap><b>Buy Me a Coffee</b></td><td>Lille, uformel gestus</td><td><a href="https://www.buymeacoffee.com/diegosouzapw">buymeacoffee.com/diegosouzapw</a></td></tr>
-  <tr><td nowrap><b>Liberapay</b></td><td>Tilbagevendende støtte, drevet af en nonprofitorganisation</td><td><a href="https://liberapay.com/diegosouzapw">liberapay.com/diegosouzapw</a></td></tr>
+  <tr><td nowrap><b>Giv repoet en stjerne</b></td><td>Gratis, og det øger synligheden</td><td><a href="https://github.com/kumarsumit68439-code/nexus-ai">Giv NexusAI en stjerne</a></td></tr>
+  <tr><td nowrap><b>GitHub Sponsors</b></td><td>Engangsbeløb eller månedligt. Intet platformsgebyr for sponsoreringer fra personlige konti</td><td><a href="https://github.com/sponsors/kumarsumit68439-code">github.com/sponsors/kumarsumit68439-code</a></td></tr>
+  <tr><td nowrap><b>Ko-fi</b></td><td>Hurtigt engangsbeløb, ingen tilmelding for donoren</td><td><a href="https://ko-fi.com/kumarsumit68439-code">ko-fi.com/kumarsumit68439-code</a></td></tr>
+  <tr><td nowrap><b>Buy Me a Coffee</b></td><td>Lille, uformel gestus</td><td><a href="https://www.buymeacoffee.com/kumarsumit68439-code">buymeacoffee.com/kumarsumit68439-code</a></td></tr>
+  <tr><td nowrap><b>Liberapay</b></td><td>Tilbagevendende støtte, drevet af en nonprofitorganisation</td><td><a href="https://liberapay.com/kumarsumit68439-code">liberapay.com/kumarsumit68439-code</a></td></tr>
   <tr><td nowrap><b>Open Collective</b><br/><sub>virksomheder, fakturaer</sub></td><td>Åbner snart: fællesskabet afventer godkendelse fra en fiscal host og accepterer endnu ikke bidrag</td><td><a href="https://opencollective.com/nexusai">opencollective.com/nexusai</a></td></tr>
   <tr><td nowrap><b>PIX</b> (Brasilien)</td><td>Øjeblikkelig, uden gebyrer</td><td>Nøgle og QR-kode nedenfor</td></tr>
   <tr><td nowrap><b>Krypto</b></td><td>BTC, ETH, USDT-TRC20, USDC-Solana (Monero kommer snart)</td><td>Adresser nedenfor</td></tr>
@@ -506,7 +506,7 @@ Pix kopiér og indsæt:
 > [!IMPORTANT]
 > Send kun hver mønt via det viste netværk. En overførsel via det forkerte netværk kan medføre, at pengene går tabt.
 
-Har du fundet en fejl eller har du feedback? Opret en [diskussion](https://github.com/cheaper-inference/NexusAI/discussions).
+Har du fundet en fejl eller har du feedback? Opret en [diskussion](https://github.com/kumarsumit68439-code/nexus-ai/discussions).
 
 <br/>
 
@@ -528,53 +528,53 @@ Tallene ovenfor stammer fra kataloget, der blev leveret med denne version. Radar
 
 <a id="v3856"></a>
 
-### v3.8.56 (2026-12-24)
+### v1.0.0 (2026-12-24)
 
-Seneste version. [Versionsnoter](https://github.com/cheaper-inference/NexusAI/releases/tag/v3.8.56).
+Seneste version. [Versionsnoter](https://github.com/kumarsumit68439-code/nexus-ai/releases/tag/v1.0.0).
 
-- **Budgetregler.** Angiv forbrugsgrænser pr. person for API-nøglegrupper med delte puljer og personlige tilsidesættelser. Intet ændres, før du opretter en regel. [Budgetregler](../../guides/BUDGET_RULES.md) · [PR #22334](https://github.com/cheaper-inference/NexusAI/pull/22334)
-- **Claude 5.6-modeller.** Claude Opus 5.6 og Claude Sonnet 5.6 er tilgængelige på Anthropic, Claude Code, Amazon Bedrock og Vertex AI. Standardmodellerne forbliver de samme. [PR #23794](https://github.com/cheaper-inference/NexusAI/pull/23794)
-- **Vedvarende ræsonnering.** Tilvælg vedvarende tilstand på `/v1/responses` for Codex app-server- og OpenAI API-key-forbindelser, så én anmodning kan fortsætte med at ræsonnere i op til 24 timer. Brug streaming i denne version. [PR #23118](https://github.com/cheaper-inference/NexusAI/pull/23118)
-- **Oh My Pi.** Konfigurer og start `omp` fra CLI'en, og vælg en model til hver af dens roller i dashboardet. [CLI-integrationer](docs/guides/CLI-INTEGRATIONS.md) · [PR #12816](https://github.com/cheaper-inference/NexusAI/pull/12816)
-- **Søgning og OCR.** Brug DeepSeek Search- og Fetch-API'erne, eller send dokumenter til OCR.space, LlamaParse, Datalab, Unstructured og Nutrient. [Studio for søgeværktøjer](docs/frameworks/SEARCH_TOOLS_STUDIO.md#deepseek-search-and-fetch) · [PR #22790](https://github.com/cheaper-inference/NexusAI/pull/22790)
-- **Tale og lokale modeller.** Tekst-til-tale tilføjer Azure AI Speech, Vercel AI Gateway og lokal Ollama. Jan, KoboldCpp, GPT4All, SGLang og TabbyAPI tilføjes som lokale chat-runtime-miljøer. [PR #18786](https://github.com/cheaper-inference/NexusAI/pull/18786) · [PR #22465](https://github.com/cheaper-inference/NexusAI/pull/22465)
-- **Drift.** En webhook angiver den konto, hvis godkendelse mislykkedes. Når serveren mangler ressourcer, afvises baggrundsanmodninger, før interaktive anmodninger afvises. [Webhooks](docs/frameworks/WEBHOOKS.md#connectionauth_failed) · [PR #22647](https://github.com/cheaper-inference/NexusAI/pull/22647)
+- **Budgetregler.** Angiv forbrugsgrænser pr. person for API-nøglegrupper med delte puljer og personlige tilsidesættelser. Intet ændres, før du opretter en regel. [Budgetregler](../../guides/BUDGET_RULES.md) · [PR #22334](https://github.com/kumarsumit68439-code/nexus-ai/pull/22334)
+- **Claude 5.6-modeller.** Claude Opus 5.6 og Claude Sonnet 5.6 er tilgængelige på Anthropic, Claude Code, Amazon Bedrock og Vertex AI. Standardmodellerne forbliver de samme. [PR #23794](https://github.com/kumarsumit68439-code/nexus-ai/pull/23794)
+- **Vedvarende ræsonnering.** Tilvælg vedvarende tilstand på `/v1/responses` for Codex app-server- og OpenAI API-key-forbindelser, så én anmodning kan fortsætte med at ræsonnere i op til 24 timer. Brug streaming i denne version. [PR #23118](https://github.com/kumarsumit68439-code/nexus-ai/pull/23118)
+- **Oh My Pi.** Konfigurer og start `omp` fra CLI'en, og vælg en model til hver af dens roller i dashboardet. [CLI-integrationer](docs/guides/CLI-INTEGRATIONS.md) · [PR #12816](https://github.com/kumarsumit68439-code/nexus-ai/pull/12816)
+- **Søgning og OCR.** Brug DeepSeek Search- og Fetch-API'erne, eller send dokumenter til OCR.space, LlamaParse, Datalab, Unstructured og Nutrient. [Studio for søgeværktøjer](docs/frameworks/SEARCH_TOOLS_STUDIO.md#deepseek-search-and-fetch) · [PR #22790](https://github.com/kumarsumit68439-code/nexus-ai/pull/22790)
+- **Tale og lokale modeller.** Tekst-til-tale tilføjer Azure AI Speech, Vercel AI Gateway og lokal Ollama. Jan, KoboldCpp, GPT4All, SGLang og TabbyAPI tilføjes som lokale chat-runtime-miljøer. [PR #18786](https://github.com/kumarsumit68439-code/nexus-ai/pull/18786) · [PR #22465](https://github.com/kumarsumit68439-code/nexus-ai/pull/22465)
+- **Drift.** En webhook angiver den konto, hvis godkendelse mislykkedes. Når serveren mangler ressourcer, afvises baggrundsanmodninger, før interaktive anmodninger afvises. [Webhooks](docs/frameworks/WEBHOOKS.md#connectionauth_failed) · [PR #22647](https://github.com/kumarsumit68439-code/nexus-ai/pull/22647)
 
 <a id="v3855"></a>
 
-### v3.8.55 (2026-12-06)
+### v1.0.0 (2026-12-06)
 
-`nexusai launch` til kodningsværktøjer, omkostnings- og tokenbegrænsninger pr. API-nøgle, valgfrit login med passkey, en opt-in-kvoteside for nøgleindehavere, tidsbaserede kombinationsplaner og en Radar, der ikke længere kræver en supporter-nøgle. [Udgivelsesnoter](https://github.com/cheaper-inference/NexusAI/releases/tag/v3.8.55).
+`nexusai launch` til kodningsværktøjer, omkostnings- og tokenbegrænsninger pr. API-nøgle, valgfrit login med passkey, en opt-in-kvoteside for nøgleindehavere, tidsbaserede kombinationsplaner og en Radar, der ikke længere kræver en supporter-nøgle. [Udgivelsesnoter](https://github.com/kumarsumit68439-code/nexus-ai/releases/tag/v1.0.0).
 
 <a id="v3854"></a>
 
 ### v3.8.54 (2026-11-17)
 
-Kontoindstillinger for Auto-kombinationer, strategierne `expiry-first` og `jev`, kombinationer efter endpoint, genanvendelige API-nøglepolitikker og login med ChatGPT eller Microsoft 365 Copilot. [Udgivelsesnoter](https://github.com/cheaper-inference/NexusAI/releases/tag/v3.8.54).
+Kontoindstillinger for Auto-kombinationer, strategierne `expiry-first` og `jev`, kombinationer efter endpoint, genanvendelige API-nøglepolitikker og login med ChatGPT eller Microsoft 365 Copilot. [Udgivelsesnoter](https://github.com/kumarsumit68439-code/nexus-ai/releases/tag/v3.8.54).
 
 <a id="v3853"></a>
 
 ### v3.8.53 (2026-11-06)
 
-Nyt dashboarddesign, teamomkostningscentre, Entra ID til API-adgang, totrinslogin til dashboardet og Kubernetes-manifester. [Versionsnoter](https://github.com/cheaper-inference/NexusAI/releases/tag/v3.8.53).
+Nyt dashboarddesign, teamomkostningscentre, Entra ID til API-adgang, totrinslogin til dashboardet og Kubernetes-manifester. [Versionsnoter](https://github.com/kumarsumit68439-code/nexus-ai/releases/tag/v3.8.53).
 
 <a id="v3852"></a>
 
 ### v3.8.52 (2026-10-19)
 
-Headless-tilstand, filtre til modelregistrering, modeltilknytning pr. nøgle, Nadir-routeren og LLMLingua-komprimeringssidecar’en. [Versionsnoter](https://github.com/cheaper-inference/NexusAI/releases/tag/v3.8.52).
+Headless-tilstand, filtre til modelregistrering, modeltilknytning pr. nøgle, Nadir-routeren og LLMLingua-komprimeringssidecar’en. [Versionsnoter](https://github.com/kumarsumit68439-code/nexus-ai/releases/tag/v3.8.52).
 
 <a id="v3851"></a>
 
 ### v3.8.51 (2026-09-30)
 
-Routing med abonnement først, strategien `quota-weighted`, orkestreringsdashboardet, udvidet sprogunderstøttelse og OpenCode v2-pluginet. [Versionsnoter](https://github.com/cheaper-inference/NexusAI/releases/tag/v3.8.51).
+Routing med abonnement først, strategien `quota-weighted`, orkestreringsdashboardet, udvidet sprogunderstøttelse og OpenCode v2-pluginet. [Versionsnoter](https://github.com/kumarsumit68439-code/nexus-ai/releases/tag/v3.8.51).
 
 <a id="v3850"></a>
 
 ### v3.8.50 (2026-08-26)
 
-Modality Bridge, det tilvalgsbaserede Radarkatalog, OmniConductor-flådelegering og understøttelse af forbindelse mellem desktopappen og en kørende server. [Versionsnoter](https://github.com/cheaper-inference/NexusAI/releases/tag/v3.8.50).
+Modality Bridge, det tilvalgsbaserede Radarkatalog, OmniConductor-flådelegering og understøttelse af forbindelse mellem desktopappen og en kørende server. [Versionsnoter](https://github.com/kumarsumit68439-code/nexus-ai/releases/tag/v3.8.50).
 
 Se [CHANGELOG.md](CHANGELOG.md) for alle ændringer og [ROADMAP.md](../../../ROADMAP.md) for planlagt arbejde.
 
@@ -825,9 +825,9 @@ Udbydernes grænser og adgangskrav ændrer sig; tjek udbyderen, før du er afhæ
 
 <p align="center">
   <a href="https://www.npmjs.com/package/nexusai"><img src="https://img.shields.io/npm/dm/nexusai?logo=npm&label=npm%20downloads&color=e5ac82&labelColor=20211c" alt="npm-downloads pr. måned"/></a>
-  <a href="https://hub.docker.com/r/cheaperinference/nexusai"><img src="https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2Fcheaper-inference%2FNexusAI%2FHEAD%2Fdocs%2Fbadges%2Fdocker-pulls.json&color=e5ac82&labelColor=20211c" alt="Docker-downloads af diegosouzapw/nexusai og cheaperinference/nexusai samlet"/></a>
-  <a href="https://github.com/cheaper-inference/NexusAI/releases"><img src="https://img.shields.io/github/downloads/cheaper-inference/NexusAI/total?logo=github&label=release%20asset%20downloads&color=e5ac82&labelColor=20211c" alt="Downloads af GitHub-releaseaktiver"/></a>
-  <a href="https://open-vsx.org/extension/diegosouzapw/omnicopilot"><img src="https://img.shields.io/open-vsx/v/diegosouzapw/omnicopilot?label=OmniCopilot%20on%20Open%20VSX&color=e5ac82&labelColor=20211c" alt="OmniCopilot-version på Open VSX"/></a>
+  <a href="https://hub.docker.com/r/kumarsumit68439-code/nexusai"><img src="https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2Fcheaper-inference%2FNexusAI%2FHEAD%2Fdocs%2Fbadges%2Fdocker-pulls.json&color=e5ac82&labelColor=20211c" alt="Docker-downloads af kumarsumit68439-code/nexusai og kumarsumit68439-code/nexusai samlet"/></a>
+  <a href="https://github.com/kumarsumit68439-code/nexus-ai/releases"><img src="https://img.shields.io/github/downloads/kumarsumit68439-code/nexus-ai/total?logo=github&label=release%20asset%20downloads&color=e5ac82&labelColor=20211c" alt="Downloads af GitHub-releaseaktiver"/></a>
+  <a href="https://open-vsx.org/extension/kumarsumit68439-code/omnicopilot"><img src="https://img.shields.io/open-vsx/v/kumarsumit68439-code/omnicopilot?label=OmniCopilot%20on%20Open%20VSX&color=e5ac82&labelColor=20211c" alt="OmniCopilot-version på Open VSX"/></a>
   <a href="https://github.com/zoispag/nexusai-tray/releases"><img src="https://img.shields.io/github/downloads/zoispag/nexusai-tray/total?logo=apple&label=NexusAITray%20downloads&color=e5ac82&labelColor=20211c" alt="NexusAITray DMG-downloads"/></a>
 </p>
 
@@ -836,10 +836,10 @@ Udbydernes grænser og adgangskrav ændrer sig; tjek udbyderen, før du er afhæ
 <table>
   <tr><th align="left">Platform</th><th align="left">Installation</th><th align="left">Bemærkninger</th></tr>
   <tr><td align="left" nowrap><b>npm (Node.js)</b></td><td align="left" nowrap><code>npm install -g --ignore-scripts --include=optional nexusai</code> → <code>nexusai</code></td><td align="left">Windows, macOS og Linux. Node.js <code>&gt;=22.22.2 &lt;23</code> eller <code>&gt;=24 &lt;27</code></td></tr>
-  <tr><td align="left" nowrap><b>Docker</b></td><td align="left"><code>docker run -d -p 20128:20128 -v nexusai-data:/app/data cheaperinference/nexusai:latest</code></td><td align="left"><code>linux/amd64</code> og <code>linux/arm64</code>. Tidligere images og kanalen <code>next</code> forbliver på <code>diegosouzapw/nexusai</code></td></tr>
+  <tr><td align="left" nowrap><b>Docker</b></td><td align="left"><code>docker run -d -p 20128:20128 -v nexusai-data:/app/data kumarsumit68439-code/nexusai:latest</code></td><td align="left"><code>linux/amd64</code> og <code>linux/arm64</code>. Tidligere images og kanalen <code>next</code> forbliver på <code>kumarsumit68439-code/nexusai</code></td></tr>
   <tr><td align="left" nowrap><b>Podman</b></td><td align="left" nowrap><code>podman compose</code> eller Quadlet</td><td align="left">Klar-til-brug-enheder i <a href="../../../contrib/podman/README.md"><code>contrib/podman</code></a></td></tr>
   <tr><td align="left" nowrap><b>Headless-server / VPS</b></td><td align="left" nowrap><code>nexusai serve --headless</code></td><td align="left">Kun API, dashboard deaktiveret. Hærdet Compose-bundt i <a href="../../../contrib/vps/README.md"><code>contrib/vps</code></a></td></tr>
-  <tr><td align="left" nowrap><b>Desktopapp (Electron)</b></td><td align="left" nowrap><a href="https://github.com/cheaper-inference/NexusAI/releases/latest">Download fra Releases</a></td><td align="left">Windows <code>.exe</code>, macOS <code>.dmg</code> (Intel og Apple Silicon), Linux <code>.AppImage</code> og <code>.deb</code> (x64 og arm64)</td></tr>
+  <tr><td align="left" nowrap><b>Desktopapp (Electron)</b></td><td align="left" nowrap><a href="https://github.com/kumarsumit68439-code/nexus-ai/releases/latest">Download fra Releases</a></td><td align="left">Windows <code>.exe</code>, macOS <code>.dmg</code> (Intel og Apple Silicon), Linux <code>.AppImage</code> og <code>.deb</code> (x64 og arm64)</td></tr>
   <tr><td align="left" nowrap><b>Systembakke fra CLI</b></td><td align="left" nowrap><code>nexusai serve --tray</code></td><td align="left">macOS, Windows og grafisk Linux. Bakke-menuen åbner dashboardet og logfilerne, slår automatisk start til og fra og stopper serveren</td></tr>
   <tr><td align="left" nowrap><b>macOS-menulinje (NexusAITray)</b></td><td align="left" nowrap><code>brew install --cask zoispag/tap/nexusai-tray</code></td><td align="left">Community-app. Overvåger og opdaterer serveren automatisk. Apple Silicon, macOS 13+. <a href="#nexusaitray">Detaljer nedenfor</a></td></tr>
   <tr><td align="left" nowrap><b>Linux-systembakke (nexusai-tray-linux)</b></td><td align="left" nowrap><a href="https://github.com/Susanthakuri92/nexusai-tray-linux">Installer fra dets repository</a></td><td align="left">Community-app. KDE Plasma 6-widget samt en Qt-systembakke til GNOME, XFCE og flisevinduesadministratorer. Overvåger serveren og viser kvoter og logfiler. Testet af forfatteren på KDE Plasma 6</td></tr>
@@ -866,14 +866,14 @@ Indsamlet 2026-12-23.
 | Måling                                      |      Antal | Omfang                                                                                                       |
 | ------------------------------------------- | ---------: | ------------------------------------------------------------------------------------------------------------ |
 | npm-downloads, seneste 30 dage              |   249,000+ | `nexusai`, de 30 dage før indsamlingsdatoen                                                                |
-| Docker-pulls, begge images                  | 2,688,000+ | `diegosouzapw/nexusai` og `cheaperinference/nexusai`, siden februar 2026                                 |
+| Docker-pulls, begge images                  | 2,688,000+ | `kumarsumit68439-code/nexusai` og `kumarsumit68439-code/nexusai`, siden februar 2026                                 |
 | Alle downloads af GitHub-releaseaktiver     |   775,000+ | Installationsprogrammer samt opdateringsmanifester, kildearkiver, SBOM'er og valgfrie pakker                 |
 | Discord-medlemmer                           |      2,578 | Medlemmer af projektets Discord-server                                                                       |
 | Telegram-medlemmer                          |      2,414 | Medlemmer af projektets Telegram-gruppe                                                                      |
 | WhatsApp-følgere                            |        379 | Følgere af projektets WhatsApp-kanal                                                                         |
 | npm-downloads siden første udgivelse        | 1,450,000+ | `nexusai`, 14. februar – 15. november 2026                                                                 |
-| Docker-pulls, historisk image               |  2,167,893 | `diegosouzapw/nexusai`, februar – 29. november 2026                                                        |
-| Docker-pulls, organisationsimage            |      7,906 | `cheaperinference/nexusai`, det officielle image, 16. – 29. november 2026                                  |
+| Docker-pulls, historisk image               |  2,167,893 | `kumarsumit68439-code/nexusai`, februar – 29. november 2026                                                        |
+| Docker-pulls, organisationsimage            |      7,906 | `kumarsumit68439-code/nexusai`, det officielle image, 16. – 29. november 2026                                  |
 | Downloads af desktopinstallationsprogrammer |   201,000+ | Releaseaktiver, der slutter på `.exe`, `.dmg`, `.AppImage` eller `.deb`, 283 releases, pr. 16. november 2026 |
 | OmniCopilot, VS Code Marketplace            |    54,400+ | Marketplace-statistikken `install`, pr. 2. december 2026                                                     |
 | OmniCopilot, Open VSX                       |    23,800+ | Open VSX `downloadCount`, pr. 2. december 2026                                                               |
@@ -897,8 +897,8 @@ Installér **OmniCopilot**, start din NexusAI-server (udvidelsen bruger som stan
 
 <table>
   <tr><th align="left">Butik</th><th align="left">Installation</th><th align="left">Editorer</th><th align="right">Status pr. 2. december 2026</th></tr>
-  <tr><td align="left" nowrap><b>VS Code Marketplace</b></td><td align="left"><a href="https://marketplace.visualstudio.com/items?itemName=diegosouzapw.omnicopilot">diegosouzapw.omnicopilot</a></td><td align="left">VS Code stable og Insiders</td><td align="right">54,400+ installationer</td></tr>
-  <tr><td align="left" nowrap><b>Open VSX Registry</b></td><td align="left"><a href="https://open-vsx.org/extension/diegosouzapw/omnicopilot">diegosouzapw/omnicopilot</a></td><td align="left">Cursor, Windsurf, VSCodium, Theia, code-server, Gitpod, Antigravity, Kiro</td><td align="right">23,800+ downloads</td></tr>
+  <tr><td align="left" nowrap><b>VS Code Marketplace</b></td><td align="left"><a href="https://marketplace.visualstudio.com/items?itemName=kumarsumit68439-code.omnicopilot">kumarsumit68439-code.omnicopilot</a></td><td align="left">VS Code stable og Insiders</td><td align="right">54,400+ installationer</td></tr>
+  <tr><td align="left" nowrap><b>Open VSX Registry</b></td><td align="left"><a href="https://open-vsx.org/extension/kumarsumit68439-code/omnicopilot">kumarsumit68439-code/omnicopilot</a></td><td align="left">Cursor, Windsurf, VSCodium, Theia, code-server, Gitpod, Antigravity, Kiro</td><td align="right">23,800+ downloads</td></tr>
 </table>
 
 <sub>Aktuel udgivelse i begge butikker: <b>1.5.5</b> (udgivet den 13. december 2026). Marketplace-installationer og Open VSX-downloads er forskellige målinger og lægges ikke sammen. En fork skal implementere VS Codes chat-provider-API, for at modellerne vises.</sub>
@@ -1259,7 +1259,7 @@ Brug kun disse til klienter, der ikke kan vedhæfte `Authorization: Bearer ...`.
 
 ```bash
 docker run -d --name nexusai --restart unless-stopped --stop-timeout 40 \
-  -p 127.0.0.1:20128:20128 -v nexusai-data:/app/data cheaperinference/nexusai:latest
+  -p 127.0.0.1:20128:20128 -v nexusai-data:/app/data kumarsumit68439-code/nexusai:latest
 ```
 
 `:latest` følger den højeste **udgivne** stabile SemVer. Den følger ikke git `main`. Fastlås til `:X.Y.Z` for GitOps. Se [Docker-udgivelseskanaler](docs/guides/DOCKER_GUIDE.md#release-channels). Imag'et fastlåser **`NEXUSAI_MEMORY_MB=1024`**. Det er tilstrækkeligt til dashboardet og en let chat. **Kodningsagenter** (`POST /v1/responses` fra Claude Code, Codex, Grok, …) har brug for en meget større V8-heap, ellers giver processen `FATAL ERROR` ved ~12 GiB under to overlappende lange kontekster. Dimensionér containeren større end heap'en (native buffere ligger uden for V8):
@@ -1273,13 +1273,13 @@ docker run -d --name nexusai --restart unless-stopped --stop-timeout 40 \
 ```bash
 docker run -d --name nexusai --restart unless-stopped --stop-timeout 40 \
   -e NEXUSAI_MEMORY_MB=8192 --memory=10g \
-  -p 127.0.0.1:20128:20128 -v nexusai-data:/app/data cheaperinference/nexusai:latest
+  -p 127.0.0.1:20128:20128 -v nexusai-data:/app/data kumarsumit68439-code/nexusai:latest
 ```
 
 Fuld tabel: [Docker-guide — runtime-RAM](docs/guides/DOCKER_GUIDE.md#runtime-ram-for-coding-agents).
 
-> **Docker-kanal til forhåndsudgivelser:** `diegosouzapw/nexusai:next` og
-> `diegosouzapw/nexusai:next-web` følger den aktuelle standardgren `release/v*`.
+> **Docker-kanal til forhåndsudgivelser:** `kumarsumit68439-code/nexusai:next` og
+> `kumarsumit68439-code/nexusai:next-web` følger den aktuelle standardgren `release/v*`.
 > Disse mutable tags er kun beregnet til test af uudgivne rettelser og
 > **understøttes ikke til produktion**. Se
 > [Docker-udgivelseskanaler](docs/guides/DOCKER_GUIDE.md#release-channels).
@@ -1437,7 +1437,7 @@ Status pr. 2026-12-23: **4,065 unikke videoer** (YouTube 2,547 · TikTok 838 · 
 
 ### Hvis du har lavet en video
 
-**Har du lavet en video om NexusAI?** Opret en [sag](https://github.com/cheaper-inference/NexusAI/issues/new) eller en [diskussion](https://github.com/cheaper-inference/NexusAI/discussions) med linket, så tilføjer vi den her.
+**Har du lavet en video om NexusAI?** Opret en [sag](https://github.com/kumarsumit68439-code/nexus-ai/issues/new) eller en [diskussion](https://github.com/kumarsumit68439-code/nexus-ai/discussions) med linket, så tilføjer vi den her.
 
 <br/>
 
@@ -1453,18 +1453,18 @@ Status pr. 2026-12-23: **4,065 unikke videoer** (YouTube 2,547 · TikTok 838 · 
 
 | Kanal                                           | Hvor / hvordan                                                                                                                   |
 | ----------------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------- |
-| 💼 **LinkedIn** — følg vedligeholderen          | [linkedin.com/in/diegosouzapw](https://www.linkedin.com/in/diegosouzapw/)                                                        |
-| 🐙 **GitHub** — følg med for udgivelser og tips | [@diegosouzapw](https://github.com/diegosouzapw)                                                                                 |
+| 💼 **LinkedIn** — følg vedligeholderen          | [linkedin.com/in/kumarsumit68439-code](https://www.linkedin.com/in/kumarsumit68439-code/)                                                        |
+| 🐙 **GitHub** — følg med for udgivelser og tips | [@kumarsumit68439-code](https://github.com/kumarsumit68439-code)                                                                                 |
 | 💬 **Discord**                                  | [discord.gg/U47eFqAXCn](https://discord.gg/U47eFqAXCn)                                                                           |
 | ✈️ **Telegram**                                 | [t.me/nexusaiOficial](https://t.me/nexusaiOficial)                                                                           |
 | 🟢 **WhatsApp — 🌍 Globalt**                    | [deltag i gruppen](https://chat.whatsapp.com/FvuCbrpZmQ6I85n2vW5QIC?s=cl&p=a&mlu=4)                                              |
 | 🟢 **WhatsApp — 🇧🇷 Brasilien**                  | [gå ind i gruppen](https://chat.whatsapp.com/KWgatljAjmbELQory59Oti?s=cl&p=a&mlu=4)                                              |
 | 🌍 **Websted**                                  | [nexusai.online](https://nexusai.online)                                                                                     |
 | 🌍 **🌍StHub NexusAI-fællesskab (gratis)**    | [sthub-portal](https://portal.sthub.com.br/communities/groups/st-hub/channels/Nexusai-World-8kRjmK)                            |
-| 📦 **Kildekode**                                | [github.com/cheaper-inference/NexusAI](https://github.com/cheaper-inference/NexusAI)                                         |
-| 🐛 **Rapportér en fejl**                        | [åbn en sag](https://github.com/cheaper-inference/NexusAI/issues) — vedhæft outputtet fra `npm run system-info`                |
+| 📦 **Kildekode**                                | [github.com/kumarsumit68439-code/nexus-ai](https://github.com/kumarsumit68439-code/nexus-ai)                                         |
+| 🐛 **Rapportér en fejl**                        | [åbn en sag](https://github.com/kumarsumit68439-code/nexus-ai/issues) — vedhæft outputtet fra `npm run system-info`                |
 | 🤝 **Bidrag**                                   | [CONTRIBUTING.md](CONTRIBUTING.md) · [Forgrenings- og udgivelsesmodel](docs/ops/BRANCHING_MODEL.md) · vælg en `good first issue` |
-| 💚 **Støt projektet**                           | [Måder at støtte på ↑](#-support-nexusai) · [GitHub Sponsors](https://github.com/sponsors/diegosouzapw)                        |
+| 💚 **Støt projektet**                           | [Måder at støtte på ↑](#-support-nexusai) · [GitHub Sponsors](https://github.com/sponsors/kumarsumit68439-code)                        |
 
 </div>
 
@@ -1477,7 +1477,7 @@ Status pr. 2026-12-23: **4,065 unikke videoer** (YouTube 2,547 · TikTok 838 · 
 
 ## Teknologistak
 
-Hvad NexusAI er bygget med, som angivet i [`package.json`](../../../package.json) på `release/v3.8.56`.
+Hvad NexusAI er bygget med, som angivet i [`package.json`](../../../package.json) på `release/v1.0.0`.
 
 <table>
   <tr><th align="left">Lag</th><th align="left">Teknologi</th></tr>
@@ -1497,7 +1497,7 @@ Hvad NexusAI er bygget med, som angivet i [`package.json`](../../../package.json
   <tr><td nowrap><b>Test</b></td><td>Node.js-testkørsel + Vitest + Playwright — over 9.500 testfiler under <code>tests/</code> (enhedstest, integration, E2E, sikkerhed, økosystem)</td></tr>
   <tr><td nowrap><b>Platforme</b></td><td>npm (Windows / macOS / Linux) · Docker (linux/amd64, linux/arm64) · Kubernetes (Kustomize + Helm) · Desktop (Electron) · Android (Termux) · PWA</td></tr>
   <tr><td nowrap><b>CI/CD</b></td><td>GitHub Actions — npm-udgivelse via Trusted Publishing (OIDC) og Docker Hub-images ved udgivelse</td></tr>
-  <tr><td nowrap><b>Links</b></td><td><a href="https://nexusai.online">Websted</a> · <a href="https://www.npmjs.com/package/nexusai">npm</a> · <a href="https://hub.docker.com/r/cheaperinference/nexusai">Docker Hub</a></td></tr>
+  <tr><td nowrap><b>Links</b></td><td><a href="https://nexusai.online">Websted</a> · <a href="https://www.npmjs.com/package/nexusai">npm</a> · <a href="https://hub.docker.com/r/kumarsumit68439-code/nexusai">Docker Hub</a></td></tr>
 </table>
 
 <br/>
@@ -2205,7 +2205,7 @@ En hjertelig tak til de personer, der finansierer NexusAI af egen lomme — hver
 
 <sub>Offentlige GitHub Sponsors genvalideret den 2026-11-17 via GitHub Sponsors GraphQL API: 13 offentlige sponsorater (4 aktive, 9 tidligere) ud af 17 i alt. GitHubs <code>isActive</code>-status bestemmer de aktive etiketter ovenfor; tidligere offentlige engangsstøtter takkes fortsat, mens private sponsorer forbliver anonyme. Ko-fi, Buy Me a Coffee, Liberapay, PIX og kryptodonationer er ikke angivet, fordi de ikke har nogen offentlig sponsorpost.</sub>
 
-<b><a href="https://github.com/sponsors/diegosouzapw">💖 Bliv sponsor →</a></b> — hver dollar holder NexusAI gratis og uafhængig.
+<b><a href="https://github.com/sponsors/kumarsumit68439-code">💖 Bliv sponsor →</a></b> — hver dollar holder NexusAI gratis og uafhængig.
 
 </div>
 
@@ -2219,7 +2219,7 @@ En hjertelig tak til de personer, der finansierer NexusAI af egen lomme — hver
 
 </div>
 
-[![Contributors](https://contrib.rocks/image?repo=cheaper-inference/NexusAI&max=1317&columns=20&anon=1)](https://github.com/cheaper-inference/NexusAI/graphs/contributors)
+[![Contributors](https://contrib.rocks/image?repo=kumarsumit68439-code/nexus-ai&max=1317&columns=20&anon=1)](https://github.com/kumarsumit68439-code/nexus-ai/graphs/contributors)
 
 <sub>Revideret den 2026-11-17 ved <code>release/v3.8.54</code>-commit <code>a9539085bd</code> (13.520 commits, fuld historik): <b>1.317 normaliserede menneskelige Git-identiteter</b> — 943 optræder som commit-forfattere (inklusive vedligeholderen), og 374 findes kun i eksplicitte <code>Co-authored-by</code>-trailere. Optællingen anvender <code>.mailmap</code>, sammenligner e-mailadresser uden hensyn til store og små bogstaver, sammenkæder numeriske og almindelige GitHub-noreply-adresser kun, når de koder for det samme handle, udelukker 138 bot-/agent-/service-/pladsholderidentiteter samt trailerværdier, der ikke er e-mailadresser, og sammenlægger ikke almindelige e-mailadresser blot fordi deres viste navne matcher. Det tidligere tal (1.074 ved <code>1c7135e0fb</code>) blev målt på en historik, der kun indeholdt 7.972 af de 12.041 commits i den pågældende commit; når denne metode køres igen på den fulde historik for <code>1c7135e0fb</code>, giver den 1.235, så stigningen siden da skyldes nye bidragydere og ikke en mindre stringent metode. Billedet ovenfor er hentet fra GitHub Contributors API (944 identiteter) og viser færre ansigter end Git-optællingen.</sub>
 
@@ -2256,9 +2256,9 @@ gh release create "v${VERSION}" --title "v${VERSION}" --generate-notes
 
 <a href="https://www.star-history.com/?repos=cheaper-inference%2FNexusAI&type=date&legend=top-left">
  <picture>
-   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=cheaper-inference/NexusAI&type=date&theme=dark&legend=top-left" />
-   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=cheaper-inference/NexusAI&type=date&legend=top-left" />
-   <img alt="Diagram over stjernehistorik" src="https://api.star-history.com/chart?repos=cheaper-inference/NexusAI&type=date&legend=top-left" />
+   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=kumarsumit68439-code/nexus-ai&type=date&theme=dark&legend=top-left" />
+   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=kumarsumit68439-code/nexus-ai&type=date&legend=top-left" />
+   <img alt="Diagram over stjernehistorik" src="https://api.star-history.com/chart?repos=kumarsumit68439-code/nexus-ai&type=date&legend=top-left" />
  </picture>
 </a>
 
@@ -2270,11 +2270,11 @@ gh release create "v${VERSION}" --title "v${VERSION}" --generate-notes
 
 ## StarMapper
 
-<a href="https://starmapper.bruniaux.com/diegosouzapw/nexusai">
+<a href="https://starmapper.bruniaux.com/kumarsumit68439-code/nexusai">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://starmapper.bruniaux.com/api/map-image/diegosouzapw/nexusai?theme=dark" />
-    <source media="(prefers-color-scheme: light)" srcset="https://starmapper.bruniaux.com/api/map-image/diegosouzapw/nexusai?theme=light" />
-    <img alt="StarMapper" src="https://starmapper.bruniaux.com/api/map-image/diegosouzapw/nexusai" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://starmapper.bruniaux.com/api/map-image/kumarsumit68439-code/nexusai?theme=dark" />
+    <source media="(prefers-color-scheme: light)" srcset="https://starmapper.bruniaux.com/api/map-image/kumarsumit68439-code/nexusai?theme=light" />
+    <img alt="StarMapper" src="https://starmapper.bruniaux.com/api/map-image/kumarsumit68439-code/nexusai" />
   </picture>
 </a>
 </div>
@@ -2418,7 +2418,7 @@ MIT-licens – se [LICENSE](../../../LICENSE) for detaljer.
 
 **[⬆ Tilbage til toppen](#nexusai--the-free-ai-gateway)** · Bygget med ❤️ til open source-AI-fællesskabet.
 
-<sub>Oprettet af <a href="https://github.com/diegosouzapw">Diego Souza</a> · NexusAI v3.8.57 · Node ≥22.22.2 · MIT-licens · <a href="https://nexusai.online">nexusai.online</a></sub>
+<sub>Oprettet af <a href="https://github.com/kumarsumit68439-code">Sumit Jilowa</a> · NexusAI v1.0.0 · Node ≥22.22.2 · MIT-licens · <a href="https://nexusai.online">nexusai.online</a></sub>
 
 </div>
 <!-- GitHub Discussions er aktiveret til spørgsmål og svar fra fællesskabet -->

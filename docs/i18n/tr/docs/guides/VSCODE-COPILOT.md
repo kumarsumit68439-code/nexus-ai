@@ -8,13 +8,13 @@
 
 |                       |                                                                                                                               |
 | --------------------- | ----------------------------------------------------------------------------------------------------------------------------- |
-| **Yükle (VS Kodu)**   | [Pazaryeri → `diegosouzapw.omnicopilot`](https://marketplace.visualstudio.com/items?itemName=diegosouzapw.omnicopilot)        |
-| **Yükle ( VSX açın)** | [Open VSX](https://open-vsx.org/extension/diegosouzapw/omnicopilot) — uyumlu dil modeli sağlayıcısı ve sohbet APIs gerektirir |
+| **Yükle (VS Kodu)**   | [Pazaryeri → `kumarsumit68439-code.omnicopilot`](https://marketplace.visualstudio.com/items?itemName=kumarsumit68439-code.omnicopilot)        |
+| **Yükle ( VSX açın)** | [Open VSX](https://open-vsx.org/extension/kumarsumit68439-code/omnicopilot) — uyumlu dil modeli sağlayıcısı ve sohbet APIs gerektirir |
 | **Kaynak / sorunlar** | [github.com/cheaper-inference/OmniCopilot](https://github.com/cheaper-inference/OmniCopilot) (MIT)                            |
 | **Gereklilikler**     | VS Kodu 1.104 + ( GitHub oturum açma veya Copilot planı olmadan kullanmak için 1.122 + )                                      |
 | **Güncel sürüm**      | OmniCopilot v1.5.5 her iki mağazada da (13.12.2026'da yayınlandı)                                                             |
 
-Anlık görüntüyü açık olarak sakla** 2026-12-02 ( UTC)** , mevcut sürüm:** 54.469 Marketplace yüklemesi** Ve** 23.856 Açık VSX indirmesi** . Bunlar, birleşik kullanıcı sayısı değil, farklı mağaza metrikleridir. Kaynaklar: [Pazaryeri](https://marketplace.visualstudio.com/items?itemName=diegosouzapw.omnicopilot) ve [Open VSX API](https://open-vsx.org/api/diegosouzapw/omnicopilot/latest).
+Anlık görüntüyü açık olarak sakla** 2026-12-02 ( UTC)** , mevcut sürüm:** 54.469 Marketplace yüklemesi** Ve** 23.856 Açık VSX indirmesi** . Bunlar, birleşik kullanıcı sayısı değil, farklı mağaza metrikleridir. Kaynaklar: [Pazaryeri](https://marketplace.visualstudio.com/items?itemName=kumarsumit68439-code.omnicopilot) ve [Open VSX API](https://open-vsx.org/api/kumarsumit68439-code/omnicopilot/latest).
 
 Open VSX kullanılabilirliği tek başına bu kaydı kullanan her düzenleyiciyle uyumluluk sağlamaz. Editörün sohbetini ve dil modeli API desteğini kontrol edin.
 
@@ -90,7 +90,7 @@ npm start
 | `npm install -g nexusai` | Yayınlanan paket, bunun yerine kaynaktan önceden oluşturulmuş bir paket — yapısı gönderir                                                                       |
 | Docker görseli             | `docker build --build-arg DASHBOARD_ALLOW_EMBED=vscode -t nexusai:embed .` — Docker Hub'daki önceden oluşturulmuş görüntünün yerleştirme özelliği etkin değil |
 
-Gömme özellikli bir yapı olmadan sayfa çerçevelemeyi reddeder, uzantı yanıt başlıklarından bunu algılar ve harici tarayıcı — geri dönerek hiçbir şeyin bozulmadığını söyler ve bunu bir kez söyler. [`ENVIRONMENT.md`](../reference/ENVIRONMENT.md) bakın ve [#10273](https://github.com/cheaper-inference/NexusAI/issues/10273) yayınlayın.
+Gömme özellikli bir yapı olmadan sayfa çerçevelemeyi reddeder, uzantı yanıt başlıklarından bunu algılar ve harici tarayıcı — geri dönerek hiçbir şeyin bozulmadığını söyler ve bunu bir kez söyler. [`ENVIRONMENT.md`](../reference/ENVIRONMENT.md) bakın ve [#10273](https://github.com/kumarsumit68439-code/nexus-ai/issues/10273) yayınlayın.
 
 ---
 

@@ -24,7 +24,7 @@ const file = (path, changeType = "MODIFIED", additions = 5, deletions = 1) => ({
   additions,
   deletions,
 });
-const pull = (files, extra = {}) => ({ author: "diegosouzapw", files, ...extra });
+const pull = (files, extra = {}) => ({ author: "kumarsumit68439-code", files, ...extra });
 const tierOf = (files, extra) => classifyPull(pull(files, extra), config);
 
 test("pathWords splits directories, punctuation and camelCase, without the extension", () => {
@@ -118,14 +118,14 @@ test("L3 wins over L0 and L2, and every L3 reason is listed in order", () => {
 
 const SINCE = "2026-11-25T00:00:00.000Z";
 const T = (h) => new Date(Date.parse(SINCE) + h * 3_600_000).toISOString();
-const labeled = (h, label = "omni-queue", actor = "diegosouzapw") => ({
+const labeled = (h, label = "omni-queue", actor = "kumarsumit68439-code") => ({
   type: "labeled",
   at: T(h),
   label,
   actor,
   actorIsBot: false,
 });
-const unlabeled = (h, actor = "diegosouzapw", actorIsBot = false) => ({
+const unlabeled = (h, actor = "kumarsumit68439-code", actorIsBot = false) => ({
   type: "unlabeled",
   at: T(h),
   label: "omni-queue",
@@ -140,7 +140,7 @@ function fixture() {
     {
       number: 1,
       files: [file("src/a.ts")],
-      author: "diegosouzapw",
+      author: "kumarsumit68439-code",
       headRefName: "fix/a",
       mergedAt: T(5),
       timeline: [labeled(1)],
@@ -153,7 +153,7 @@ function fixture() {
     {
       number: 2,
       files: [file("docs/x.md")],
-      author: "diegosouzapw",
+      author: "kumarsumit68439-code",
       timeline: [labeled(1), unlabeled(4)],
       commits: [{ oid: "c".repeat(40), committedDate: T(0), statuses: [] }],
     },
@@ -161,7 +161,7 @@ function fixture() {
     {
       number: 3,
       files: [file("AGENTS.md")],
-      author: "diegosouzapw",
+      author: "kumarsumit68439-code",
       mergedAt: T(9),
       timeline: [labeled(1), unlabeled(2), labeled(3), labeled(3.1, "protected-approved")],
       commits: [],
@@ -170,7 +170,7 @@ function fixture() {
     {
       number: 4,
       files: [file("src/b.ts")],
-      author: "diegosouzapw",
+      author: "kumarsumit68439-code",
       timeline: [labeled(2), unlabeled(3)],
       commits: [],
     },
@@ -178,7 +178,7 @@ function fixture() {
     {
       number: 5,
       files: [file("src/c.ts")],
-      author: "diegosouzapw",
+      author: "kumarsumit68439-code",
       timeline: [labeled(-30), labeled(6), unlabeled(7, "omni-queue", true)],
       commits: [],
     },
@@ -186,7 +186,7 @@ function fixture() {
     {
       number: 6,
       files: [file("src/d.ts")],
-      author: "diegosouzapw",
+      author: "kumarsumit68439-code",
       timeline: [labeled(1)],
       commits: [],
     },
@@ -319,7 +319,7 @@ test("S1: co-members of a red batch that leave for already-in-base or base-confl
   const pulls = [10, 11, 12].map((n) => ({
     number: n,
     files: [file("src/x" + n + ".ts")],
-    author: "diegosouzapw",
+    author: "kumarsumit68439-code",
     timeline: [labeled(0.5), unlabeledBot(2.4)],
     commits: [],
     mergedAt: n === 11 ? T(2.15) : null,
@@ -338,7 +338,7 @@ test("S2: each entry is classified from the files of the head it approved", () =
   const head2 = "2".repeat(40);
   const pull = {
     number: 20,
-    author: "diegosouzapw",
+    author: "kumarsumit68439-code",
     headSha: head2,
     files: [file("docs/a.md"), file("src/lib/db/core.ts")],
     filesBySha: { [head1]: { files: [file("docs/a.md")], complete: true } },
@@ -366,7 +366,7 @@ test("S3: the approved head is the commit with the earliest approval status in t
   const ok = (h) => ({ context: "omni-queue/approval", state: "SUCCESS", createdAt: T(h) });
   const pull = {
     number: 30,
-    author: "diegosouzapw",
+    author: "kumarsumit68439-code",
     files: [file("src/a.ts")],
     timeline: [labeled(1)],
     mergedAt: null,
@@ -382,7 +382,7 @@ test("S3: the approved head is the commit with the earliest approval status in t
 
 test("S4: under voice owner, a removal the queue made is told apart from the owner's", () => {
   assert.equal(config.voice, "owner");
-  const base = { author: "diegosouzapw", files: [file("docs/a.md")], mergedAt: null, commits: [] };
+  const base = { author: "kumarsumit68439-code", files: [file("docs/a.md")], mergedAt: null, commits: [] };
   const byOwnerLogin = unlabeled(2); // the queue writes with the owner's login
   const viaHistory = { ...base, number: 40, timeline: [labeled(1), byOwnerLogin] };
   const viaComment = {
@@ -506,7 +506,7 @@ function fakeGraphql({ searchPages, details, filesPages = {}, issueCount }) {
 const detail = (number, extra = {}) => ({
   id: "PR_" + number,
   number,
-  author: { __typename: "User", login: "diegosouzapw" },
+  author: { __typename: "User", login: "kumarsumit68439-code" },
   files: { totalCount: 1, pageInfo: { hasNextPage: false }, nodes: [file("src/a.ts")] },
   commits: { nodes: [] },
   timelineItems: {
@@ -516,7 +516,7 @@ const detail = (number, extra = {}) => ({
         __typename: "LabeledEvent",
         createdAt: T(1),
         label: { name: "omni-queue" },
-        actor: { __typename: "User", login: "diegosouzapw" },
+        actor: { __typename: "User", login: "kumarsumit68439-code" },
       },
       { __typename: "MergedEvent", createdAt: T(2) },
     ],
@@ -747,7 +747,7 @@ async function runShadow(argv, fakeOpts) {
 }
 
 test("cli approval-shadow: JSON lines per entry, --summary one object, nothing written", async () => {
-  const base = ["approval-shadow", "--since", "2026-11-25", "--base", "release/v3.8.55"];
+  const base = ["approval-shadow", "--since", "2026-11-25", "--base", "release/v1.0.0"];
   const lines = await runShadow(base);
   assert.equal(lines.code, 0, lines.err.join("\n"));
   assert.equal(lines.out.length, 1);
@@ -762,11 +762,11 @@ test("cli approval-shadow: JSON lines per entry, --summary one object, nothing w
 
 test("cli approval-shadow: usage errors exit 2", async () => {
   for (const argv of [
-    ["approval-shadow", "--base", "release/v3.8.55"],
-    ["approval-shadow", "--since", "2026-13-01", "--base", "release/v3.8.55"],
+    ["approval-shadow", "--base", "release/v1.0.0"],
+    ["approval-shadow", "--since", "2026-13-01", "--base", "release/v1.0.0"],
     ["approval-shadow", "--since", "2026-11-25", "--base", "main"],
-    ["approval-shadow", "7", "--since", "2026-11-25", "--base", "release/v3.8.55"],
-    ["approval-shadow", "--since", "2026-11-25", "--limit", "3", "--base", "release/v3.8.55"],
+    ["approval-shadow", "7", "--since", "2026-11-25", "--base", "release/v1.0.0"],
+    ["approval-shadow", "--since", "2026-11-25", "--limit", "3", "--base", "release/v1.0.0"],
   ]) {
     const { code } = await runShadow(argv);
     assert.equal(code, 2, argv.join(" "));
@@ -777,14 +777,14 @@ test("cli approval-shadow: an older approved head is classified from compare bas
   const old = "1".repeat(40);
   const pull = detail(7, {
     headRefOid: "2".repeat(40),
-    baseRefName: "release/v3.8.55",
+    baseRefName: "release/v1.0.0",
     commits: {
       nodes: [
         { commit: { oid: old, committedDate: T(0), status: { contexts: [approval(1.01)] } } },
       ],
     },
   });
-  const argv = ["approval-shadow", "--since", "2026-11-25", "--base", "release/v3.8.55"];
+  const argv = ["approval-shadow", "--since", "2026-11-25", "--base", "release/v1.0.0"];
   const ahead = await runShadow(argv, {
     pull,
     compare: {
@@ -792,7 +792,7 @@ test("cli approval-shadow: an older approved head is classified from compare bas
       files: [{ filename: "docs/a.md", status: "modified", additions: 1, deletions: 0 }],
     },
   });
-  assert.deepEqual(ahead.compares, ["/repos/o/r/compare/release/v3.8.55..." + old]);
+  assert.deepEqual(ahead.compares, ["/repos/o/r/compare/release/v1.0.0..." + old]);
   const entry = JSON.parse(ahead.out[0]);
   assert.equal(entry.filesAt, "entry-head");
   assert.equal(entry.tier, "L0");
@@ -819,7 +819,7 @@ test("a red batch left after the next label still belongs to the entry that star
   ];
   const pull = {
     number: 50,
-    author: "diegosouzapw",
+    author: "kumarsumit68439-code",
     files: [file("src/a.ts")],
     timeline: [labeled(0.5), labeled(3)],
     commits: [],

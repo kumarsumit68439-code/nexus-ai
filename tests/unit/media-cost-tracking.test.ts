@@ -615,7 +615,7 @@ test("video combos charge the caller key's budget for the successful target", as
 });
 
 test("Cheaper Inference video calls bill each delivered video's effective duration", async () => {
-  const { key } = await seed("cheaperinference", "seedance-2.5", {
+  const { key } = await seed("kumarsumit68439-code", "seedance-2.5", {
     input: 0,
     output: 0,
     output_cost_per_video_per_second: 0.1,
@@ -636,7 +636,7 @@ test("Cheaper Inference video calls bill each delivered video's effective durati
 
   const promptOnly = await videos.POST(
     jsonRequest("videos/generations", key.key, {
-      model: "cheaperinference/seedance-2.5",
+      model: "kumarsumit68439-code/seedance-2.5",
       prompt: "a red cube",
     }),
     {}
@@ -646,7 +646,7 @@ test("Cheaper Inference video calls bill each delivered video's effective durati
 
   const aliased = await videos.POST(
     jsonRequest("videos/generations", key.key, {
-      model: "cheaperinference/seedance-2.5",
+      model: "kumarsumit68439-code/seedance-2.5",
       prompt: "a red cube",
       duration_seconds: 4,
     }),
@@ -657,7 +657,7 @@ test("Cheaper Inference video calls bill each delivered video's effective durati
 
   const multi = await videos.POST(
     jsonRequest("videos/generations", key.key, {
-      model: "cheaperinference/seedance-2.5",
+      model: "kumarsumit68439-code/seedance-2.5",
       prompt: "four red cubes",
       duration: 3,
       n: 4,
@@ -670,7 +670,7 @@ test("Cheaper Inference video calls bill each delivered video's effective durati
 });
 
 test("Cheaper Inference video combos bill every delivered video of the successful target", async () => {
-  const { key } = await seed("cheaperinference", "seedance-2.5", {
+  const { key } = await seed("kumarsumit68439-code", "seedance-2.5", {
     input: 0,
     output: 0,
     output_cost_per_video_per_second: 0.1,
@@ -678,7 +678,7 @@ test("Cheaper Inference video combos bill every delivered video of the successfu
   await createCombo({
     name: "synthetic-ci-video-billing",
     strategy: "priority",
-    models: ["cheaperinference/seedance-2.5"],
+    models: ["kumarsumit68439-code/seedance-2.5"],
   });
   globalThis.fetch = (async () =>
     Response.json({

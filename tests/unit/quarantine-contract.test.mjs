@@ -15,7 +15,7 @@ import { COLLECTORS } from "../../scripts/check/check-test-discovery.mjs";
 const entry = {
   file: "tests/unit/ui/example.test.tsx",
   issue: "#13204",
-  owner: "diegosouzapw",
+  owner: "kumarsumit68439-code",
   measured: "2026-09-10",
   expires: "2026-09-24",
   status: "1 failed",

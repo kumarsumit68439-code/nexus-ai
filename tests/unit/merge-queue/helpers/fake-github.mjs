@@ -3,7 +3,7 @@
 //
 // ── API ────────────────────────────────────────────────────────────────────────────────────────
 //   const fake = await startFakeGitHub({ owner = "acme", repo = "widget", token = "test-token",
-//                                        actor = "diegosouzapw", maxPerPage = 100,
+//                                        actor = "kumarsumit68439-code", maxPerPage = 100,
 //                                        now = () => new Date().toISOString() });
 //   fake.url            "http://127.0.0.1:<port>" — pass as `apiUrl` to createGitHubClient
 //   fake.repository     "acme/widget"
@@ -149,7 +149,7 @@ export async function startFakeGitHub(options = {}) {
     owner = "acme",
     repo = "widget",
     token = "test-token",
-    actor = "diegosouzapw",
+    actor = "kumarsumit68439-code",
     maxPerPage = 100,
     now = () => new Date().toISOString(),
   } = options;

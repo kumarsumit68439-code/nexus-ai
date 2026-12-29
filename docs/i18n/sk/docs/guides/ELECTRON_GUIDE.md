@@ -39,7 +39,7 @@ Potvrdené od `electron/package.json`:
 | `electron-builder` | `^26.18.0`                                                                      |
 | `electron-updater` | `^6.8.11`                                                                       |
 | `better-sqlite3`   | root `^13.0.3` (predbežne zostavuje uzlové rozhranie — bez prestavby Electron ) |
-| Verzia aplikácie   | `3.8.56`                                                                        |
+| Verzia aplikácie   | `1.0.0`                                                                        |
 | ID aplikácie       | `online.nexusai.desktop`                                                      |
 | Názov produktu     | `NexusAI`                                                                     |
 
@@ -208,7 +208,7 @@ Nastaviť cez `session.defaultSession.webRequest.onHeadersReceived`. Pozoruhodn�
 
 ## Automatická aktualizácia
 
-Používa `electron-updater` s poskytovateľom GitHub (`cheaper-inference/NexusAI`).
+Používa `electron-updater` s poskytovateľom GitHub (`kumarsumit68439-code/nexus-ai`).
 
 - `autoDownload = false`, `autoInstallOnAppQuit = true`
 - Udalosti preposlané do vykresľovacieho modulu cez `update-status` IPC: `checking`, `available`, `not-available`, `downloading` (so `percent`), `downloaded`, `error`
@@ -327,7 +327,7 @@ Artefakty pristávajú v `electron/dist-electron/`:
 - `NexusAI-X.Y.Z-mac.dmg`, `NexusAI-X.Y.Z-arm64-mac.dmg` (macOS)
 - `NexusAI-X.Y.Z.AppImage`, `nexusai-desktop_X.Y.Z_amd64.deb` (Linux)
 
-Vydania sú publikované v GitHub Releases (`cheaper-inference/NexusAI`), kde `electron-updater` tiež kontroluje nové verzie.
+Vydania sú publikované v GitHub Releases (`kumarsumit68439-code/nexus-ai`), kde `electron-updater` tiež kontroluje nové verzie.
 
 ## Riešenie problémov
 

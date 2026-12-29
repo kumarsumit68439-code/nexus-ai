@@ -4,7 +4,7 @@
 
 ---
 
-**स्थिती:** प्रस्ताव (@diegosouzapw पुनरावलोकनाच्या प्रतीक्षेत)** तारीख:** 2026-06-20** संदर्भ:** [#3932](https://github.com/cheaper-inference/NexusAI/issues/3932), PR #4381
+**स्थिती:** प्रस्ताव (@kumarsumit68439-code पुनरावलोकनाच्या प्रतीक्षेत)** तारीख:** 2026-06-20** संदर्भ:** [#3932](https://github.com/kumarsumit68439-code/nexus-ai/issues/3932), PR #4381
 
 ## थोडक्यात
 

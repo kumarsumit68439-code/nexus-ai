@@ -295,7 +295,7 @@ Promosi memerlukan `live` dalam pengepala dan mengembalikan `wrong_tier` untuk s
 
 `GET /health` suapan melaporkan `starGate` dengan `mode` (`off` atau `enforce`) dan `enforceAfter` (cap waktu atau `null`). Akses berubah hanya apabila pelayan suapan menetapkan `mode` kepada `enforce` dan sebarang cap masa `enforceAfter` telah dicapai. Dengan `enforceAfter` ditetapkan kepada `null`, penguatkuasaan bermula serta-merta.
 
-Sebaik sahaja penguatkuasaan bermula, kemas kini katalog langsung, promosi, tawaran dan Intel memerlukan bintang pada [repositori NexusAI GitHub](https://github.com/cheaper-inference/NexusAI). Halaman awam, jumlah katalog dan metodologi, rujukan, dan kesihatan suapan dibuka tanpa bintang. Katalog keluaran juga kekal tersedia. Penghalaan, `/v1/models` dan `auto` menggunakan katalog keluaran.
+Sebaik sahaja penguatkuasaan bermula, kemas kini katalog langsung, promosi, tawaran dan Intel memerlukan bintang pada [repositori NexusAI GitHub](https://github.com/kumarsumit68439-code/nexus-ai). Halaman awam, jumlah katalog dan metodologi, rujukan, dan kesihatan suapan dibuka tanpa bintang. Katalog keluaran juga kekal tersedia. Penghalaan, `/v1/models` dan `auto` menggunakan katalog keluaran.
 
 ### Benarkan dan sahkan
 
@@ -467,7 +467,7 @@ Semua titik akhir Radar memerlukan pengesahan melalui `isAuthenticated()` (`src/
 
 ### Cara menghantar petunjuk kenaikan pangkat
 
-Gunakan [borang petunjuk promosi Radar di GitHub](https://github.com/cheaper-inference/NexusAI/issues/new?template=promotion_lead.yml) untuk memberitahu kami tentang tawaran pembekal. Masukkan nama pembekal, pautan tawaran pada tapaknya sendiri dan perkara yang disertakan dalam tawaran itu. Jika pembekal tidak mempunyai halaman tawaran, paut ke halaman utamanya dan terangkan tempat anda melihat tawaran dalam butiran.
+Gunakan [borang petunjuk promosi Radar di GitHub](https://github.com/kumarsumit68439-code/nexus-ai/issues/new?template=promotion_lead.yml) untuk memberitahu kami tentang tawaran pembekal. Masukkan nama pembekal, pautan tawaran pada tapaknya sendiri dan perkara yang disertakan dalam tawaran itu. Jika pembekal tidak mempunyai halaman tawaran, paut ke halaman utamanya dan terangkan tempat anda melihat tawaran dalam butiran.
 
 Tambahkan tarikh tamat jika anda mengetahuinya, tempat anda melihat tawaran itu dan pautan sumber yang berasingan jika anda mempunyainya. Lengkapkan kedua-dua pengesahan. Kotak semak ganjaran adalah pilihan. Medan pautan rujukan dan istilah program rujukan adalah pilihan dan terbuka.
 

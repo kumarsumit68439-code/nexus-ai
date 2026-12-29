@@ -222,7 +222,7 @@ livenessProbe:
 
 **Nie** punkt Kubelet** żywotność** w `/api/monitoring/health`. Ta ścieżka działa naprawdę DB/monitoring i będzie fałszywie dodatnia pod obciążeniem.
 
-Powiązane: [#10052](https://github.com/cheaper-inference/NexusAI/issues/10052) (sonduje, gdy pętla zdarzeń jest zajęta), [#9685](https://github.com/cheaper-inference/NexusAI/issues/9685) / [#10055](https://github.com/cheaper-inference/NexusAI/pull/10055) (wieprz cenowy w katalogu), [#10117](https://github.com/cheaper-inference/NexusAI/issues/10117) (wieprz liczący tokeny kompresji).
+Powiązane: [#10052](https://github.com/kumarsumit68439-code/nexus-ai/issues/10052) (sonduje, gdy pętla zdarzeń jest zajęta), [#9685](https://github.com/kumarsumit68439-code/nexus-ai/issues/9685) / [#10055](https://github.com/kumarsumit68439-code/nexus-ai/pull/10055) (wieprz cenowy w katalogu), [#10117](https://github.com/kumarsumit68439-code/nexus-ai/issues/10117) (wieprz liczący tokeny kompresji).
 
 ### systemd watchdog (zamrożona pętla zdarzeń)
 

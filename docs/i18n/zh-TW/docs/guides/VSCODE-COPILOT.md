@@ -8,13 +8,13 @@
 
 |                     |                                                                                                                  |
 | ------------------- | ---------------------------------------------------------------------------------------------------------------- |
-| **安裝（VS代碼）**  | [市場→ `diegosouzapw.omnicopilot`](https://marketplace.visualstudio.com/items?itemName=diegosouzapw.omnicopilot) |
-| **安裝（開啟VSX）** | [開放VSX](https://open-vsx.org/extension/diegosouzapw/omnicopilot) —需要相容的語言模型提供者和聊天APIs           |
+| **安裝（VS代碼）**  | [市場→ `kumarsumit68439-code.omnicopilot`](https://marketplace.visualstudio.com/items?itemName=kumarsumit68439-code.omnicopilot) |
+| **安裝（開啟VSX）** | [開放VSX](https://open-vsx.org/extension/kumarsumit68439-code/omnicopilot) —需要相容的語言模型提供者和聊天APIs           |
 | **來源/問題**       | [github.com/cheaper-inference/OmniCopilot](https://github.com/cheaper-inference/OmniCopilot) (MIT)               |
 | **需要**            | VS代碼 1.104 + （1.122 +無需GitHub登入或Copilot計劃即可使用）                                                    |
 | **目前版本**        | 兩家商店均發布OmniCopilot v1.5.5（2026-12-13 發布）                                                              |
 
-將快照儲存在**2026-12-02 ( UTC)** ，目前版本：** 54,469 市場安裝**和**23,856 次開放式VSX下載**。這些是不同的商店指標，而不是合併的用戶數量。來源： [Marketplace](https://marketplace.visualstudio.com/items?itemName=diegosouzapw.omnicopilot)和[Open VSX API](https://open-vsx.org/api/diegosouzapw/omnicopilot/latest) 。
+將快照儲存在**2026-12-02 ( UTC)** ，目前版本：** 54,469 市場安裝**和**23,856 次開放式VSX下載**。這些是不同的商店指標，而不是合併的用戶數量。來源： [Marketplace](https://marketplace.visualstudio.com/items?itemName=kumarsumit68439-code.omnicopilot)和[Open VSX API](https://open-vsx.org/api/kumarsumit68439-code/omnicopilot/latest) 。
 
 Open VSX可用性本身並不會與使用該註冊表的每個編輯器建立相容性。檢查編輯器的聊天和語言模型API支援。
 
@@ -90,7 +90,7 @@ npm start
 | `npm install -g nexusai` | 已發布的軟體包提供了一個預先構建的捆綁包—從源代碼構建                                                              |
 | Docker影像                 | `docker build --build-arg DASHBOARD_ALLOW_EMBED=vscode -t nexusai:embed .` — Docker Hub 上的預建置映像未啟用嵌入 |
 
-如果沒有啟用嵌入的構建，頁面將拒絕構建框架，擴展程序會從回應標頭中檢測到這一點，然後回退到外部瀏覽器—不會中斷任何內容，並且它曾經這樣說過。請參閱[`ENVIRONMENT.md`](../reference/ENVIRONMENT.md)和問題[#10273](https://github.com/cheaper-inference/NexusAI/issues/10273) 。
+如果沒有啟用嵌入的構建，頁面將拒絕構建框架，擴展程序會從回應標頭中檢測到這一點，然後回退到外部瀏覽器—不會中斷任何內容，並且它曾經這樣說過。請參閱[`ENVIRONMENT.md`](../reference/ENVIRONMENT.md)和問題[#10273](https://github.com/kumarsumit68439-code/nexus-ai/issues/10273) 。
 
 ---
 

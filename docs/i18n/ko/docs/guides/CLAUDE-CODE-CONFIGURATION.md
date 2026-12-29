@@ -70,7 +70,7 @@ Codex (`<environment_context><cwd>`) 및 OpenCode (`x-opencode-session`)는 동�
 | 헤더                       | 값                                                         |
 | -------------------------- | ---------------------------------------------------------- |
 | `x-nexusai-project`      | 프로젝트 이름(예: `nexusai`                              |
-| `x-nexusai-project-repo` | 정규화된 원격(예: `github.com/cheaper-inference/NexusAI` |
+| `x-nexusai-project-repo` | 정규화된 원격(예: `github.com/kumarsumit68439-code/nexus-ai` |
 
 둘 다 귀속을 위해서만 읽혀집니다. 업스트림 공급자에게 전달되지 않습니다.
 

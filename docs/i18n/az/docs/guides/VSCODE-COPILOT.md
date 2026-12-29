@@ -8,13 +8,13 @@
 
 |                           |                                                                                                                          |
 | ------------------------- | ------------------------------------------------------------------------------------------------------------------------ |
-| **Quraşdırın (VS Kodu)**  | [Marketplace → `diegosouzapw.omnicopilot`](https://marketplace.visualstudio.com/items?itemName=diegosouzapw.omnicopilot) |
-| **Quraşdırın (Açıq VSX)** | [Açıq VSX](https://open-vsx.org/extension/diegosouzapw/omnicopilot) — uyğun dil-model provayderi və APIs chat tələb edir |
+| **Quraşdırın (VS Kodu)**  | [Marketplace → `kumarsumit68439-code.omnicopilot`](https://marketplace.visualstudio.com/items?itemName=kumarsumit68439-code.omnicopilot) |
+| **Quraşdırın (Açıq VSX)** | [Açıq VSX](https://open-vsx.org/extension/kumarsumit68439-code/omnicopilot) — uyğun dil-model provayderi və APIs chat tələb edir |
 | **Mənbə / məsələlər**     | [github.com/cheaper-inference/OmniCopilot](https://github.com/cheaper-inference/OmniCopilot) (MIT)                       |
 | **Tələb edir**            | VS Kodu 1.104 + ( GitHub girişi və ya Copilot planı olmadan istifadə etmək üçün 1.122 + )                                |
 | **Cari buraxılış**        | OmniCopilot v1.5.5 hər iki mağazada (buraxılış tarixi 2026-12-13)                                                        |
 
-Snapshot aktivdir** 2026-12-02 (13:25 UTC)** , cari buraxılış:** 54,469 Marketplace quraşdırması** və** 23,856 açıq VSX yükləmələri** . Bunlar birləşmiş istifadəçi sayı deyil, fərqli mağaza ölçüləridir. Mənbələr: [Marketplace](https://marketplace.visualstudio.com/items?itemName=diegosouzapw.omnicopilot) və [Open VSX API](https://open-vsx.org/api/diegosouzapw/omnicopilot/latest).
+Snapshot aktivdir** 2026-12-02 (13:25 UTC)** , cari buraxılış:** 54,469 Marketplace quraşdırması** və** 23,856 açıq VSX yükləmələri** . Bunlar birləşmiş istifadəçi sayı deyil, fərqli mağaza ölçüləridir. Mənbələr: [Marketplace](https://marketplace.visualstudio.com/items?itemName=kumarsumit68439-code.omnicopilot) və [Open VSX API](https://open-vsx.org/api/kumarsumit68439-code/omnicopilot/latest).
 
 Açıq VSX mövcudluğu öz-özünə həmin reyestrdən istifadə edən hər bir redaktorla uyğunluq yaratmır. Redaktorun söhbətini və dil modeli API dəstəyini yoxlayın.
 
@@ -90,7 +90,7 @@ npm start
 | `npm install -g nexusai` | Dərc edilmiş paket əvəzinə mənbədən əvvəlcədən qurulmuş — paketini göndərir                                                           |
 | Docker şəkli               | `docker build --build-arg DASHBOARD_ALLOW_EMBED=vscode -t nexusai:embed .` —, Docker Hub-da əvvəlcədən qurulmuş şəkil daxil edilmir |
 
-Quraşdırılmış quraşdırma olmadan səhifə çərçivədən imtina edir, genişləndirmə cavab başlıqlarından — xarici brauzerə düşdüyünü aşkar edir və heç bir şey pozulmur və bir dəfə belə deyir. [`ENVIRONMENT.md`](../reference/ENVIRONMENT.md) baxın və [#10273](https://github.com/cheaper-inference/NexusAI/issues/10273) verin.
+Quraşdırılmış quraşdırma olmadan səhifə çərçivədən imtina edir, genişləndirmə cavab başlıqlarından — xarici brauzerə düşdüyünü aşkar edir və heç bir şey pozulmur və bir dəfə belə deyir. [`ENVIRONMENT.md`](../reference/ENVIRONMENT.md) baxın və [#10273](https://github.com/kumarsumit68439-code/nexus-ai/issues/10273) verin.
 
 ---
 

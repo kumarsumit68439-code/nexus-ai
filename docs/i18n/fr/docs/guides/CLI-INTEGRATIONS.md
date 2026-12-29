@@ -244,7 +244,7 @@ Les deux formulaires écrivent un 5dive** profil d'authentification** , et chaqu
 
 La clé API est remise à 5dive** entrée standard** (`--api-key=-`), donc il n'apparaît jamais dans la sortie `ps`.
 
-Pointer le profil vers un NexusAI** combo** plutôt qu'un modèle unique, c'est ce qui permet le basculement du fournisseur de flotte : lorsque le point de terminaison principal est tombé en panne au milieu de l'exécution enregistrée sur [#11578](https://github.com/cheaper-inference/NexusAI/issues/11578), l'agent a terminé ses étapes restantes lors du repli et n'a jamais fait surface de panne.
+Pointer le profil vers un NexusAI** combo** plutôt qu'un modèle unique, c'est ce qui permet le basculement du fournisseur de flotte : lorsque le point de terminaison principal est tombé en panne au milieu de l'exécution enregistrée sur [#11578](https://github.com/kumarsumit68439-code/nexus-ai/issues/11578), l'agent a terminé ses étapes restantes lors du repli et n'a jamais fait surface de panne.
 
 ---
 

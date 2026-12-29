@@ -5,7 +5,7 @@
 ---
 
 - **Stádas:** Éilíonn — atá beartaithe cead ón gcothaitheoir sula gcuirtear tús le hobair ama rite
-- **Saincheist rianaithe:** [#8075](https://github.com/cheaper-inference/NexusAI/issues/8075)
+- **Saincheist rianaithe:** [#8075](https://github.com/kumarsumit68439-code/nexus-ai/issues/8075)
 - **Scóip:** Ailtireacht marthanachta amháin; ní chuireann nó ní roghnaíonn an cinneadh seo bunachar sonraí seachtrach
 
 ## Comhthéacs

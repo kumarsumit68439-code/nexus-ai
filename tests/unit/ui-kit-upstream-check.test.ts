@@ -119,7 +119,7 @@ function runStep(
       PATH: `${bin}:${process.env.PATH}`,
       STATE: opts.state,
       GH_TOKEN: "stub",
-      GITHUB_REPOSITORY: "cheaper-inference/NexusAI",
+      GITHUB_REPOSITORY: "kumarsumit68439-code/nexus-ai",
       GITHUB_SERVER_URL: "https://github.com",
       GITHUB_RUN_ID: "123",
       GITHUB_STEP_SUMMARY: summary,

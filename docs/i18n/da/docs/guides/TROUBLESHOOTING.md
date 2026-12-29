@@ -226,7 +226,7 @@ De filer, den markerer, er lagerdele af erklærede open source-afhængigheder, d
      [System.IO.File]::ReadAllBytes("$PWD\NexusAI.Setup.<version>.exe"))
    [Convert]::ToBase64String($b)
    ```
-   Outputtet skal matche `latest.yml` → `sha512`. Hvis den ikke gør det, skal du slette filen og kun downloade den igen fra [GitHub -udgivelsessiden](https://github.com/cheaper-inference/NexusAI/releases).
+   Outputtet skal matche `latest.yml` → `sha512`. Hvis den ikke gør det, skal du slette filen og kun downloade den igen fra [GitHub -udgivelsessiden](https://github.com/kumarsumit68439-code/nexus-ai/releases).
 2. **Gendan + exclude** — gendan de tilbagerullede elementer fra karantæne og tilføj en ekskludering for `%LOCALAPPDATA%\Programs\NexusAI` (Kaspersky → Settings → Threats and Exclusions), og geninstaller derefter.
 3. **Rapporter den falske positive** — <https://opentip.kaspersky.com/>. Brugerindsendte FP -rapporter fremskynder virkelig tilladelseslisten.
 
@@ -410,7 +410,7 @@ i [`docs/guides/KIRO_SETUP.md`](./KIRO_SETUP.md).
 2. **Permanent løsning:** Bind eksplicit til IPv4 ved at bruge `-p 127.0.0.1:20128:20128` i din `docker run`-kommando:
    ```bash
    docker run -d --name nexusai --restart unless-stopped --stop-timeout 40 \
-     -p 127.0.0.1:20128:20128 -v nexusai-data:/app/data cheaperinference/nexusai:latest
+     -p 127.0.0.1:20128:20128 -v nexusai-data:/app/data kumarsumit68439-code/nexusai:latest
    ```
    Dette gennemtvinger IPv4-bindingen og undgår samtidig at eksponere proxyen på alle værtens netværksgrænseflader.
 
@@ -812,7 +812,7 @@ Flere symptomer:
 
 ## Stadig fast?
 
-- **GitHub problemer** : [github.com/cheaper-inference/NexusAI/issues](https://github.com/cheaper-inference/NexusAI/issues)
+- **GitHub problemer** : [github.com/kumarsumit68439-code/nexus-ai/issues](https://github.com/kumarsumit68439-code/nexus-ai/issues)
 - **Arkitektur** : Se [`docs/architecture/ARCHITECTURE.md`](../architecture/ARCHITECTURE.md) for interne detaljer
 - **API reference** : Se [`docs/reference/API_REFERENCE.md`](../reference/API_REFERENCE.md) for alle endepunkter
 - **Sundhed Dashboard** : Tjek** Dashboard → Health** for systemstatus i realtid

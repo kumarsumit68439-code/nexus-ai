@@ -39,7 +39,7 @@ docker run -d \
   --stop-timeout 40 \
   -p 20128:20128 \
   -v nexusai-data:/app/data \
-  cheaperinference/nexusai:latest
+  kumarsumit68439-code/nexusai:latest
 ```
 
 ## გარემოს ფაილით
@@ -55,7 +55,7 @@ docker run -d \
   --env-file .env \
   -p 20128:20128 \
   -v nexusai-data:/app/data \
-  cheaperinference/nexusai:latest
+  kumarsumit68439-code/nexusai:latest
 ```
 
 ## Docker Compose
@@ -323,7 +323,7 @@ docker build --target runner-base \
 
 ### Runtime RAM კოდირების აგენტებისთვის
 
-1 GiB Docker ნაგულისხმევი არის dashboard/light-chat სართული და არა წარმოების ზომა. გრძელი `POST /v1/responses` სხეულები (ასობით შეტყობინება, ათობით ხელსაწყო) შეკუმშვის დროს ინარჩუნებს მეხსიერების მრავალ გრაფიკს. ორი გადაფარვითი ~ 3 MiB / ~ 750k-token მოთხოვნა შეწყდა V8-ზე** 12 GiB** old-space (`FATAL ERROR: Reached heap limit`) და ასევე მოხვდა 16 GiB cgroup OOM. იხილეთ [#7849](https://github.com/cheaper-inference/NexusAI/issues/7849).
+1 GiB Docker ნაგულისხმევი არის dashboard/light-chat სართული და არა წარმოების ზომა. გრძელი `POST /v1/responses` სხეულები (ასობით შეტყობინება, ათობით ხელსაწყო) შეკუმშვის დროს ინარჩუნებს მეხსიერების მრავალ გრაფიკს. ორი გადაფარვითი ~ 3 MiB / ~ 750k-token მოთხოვნა შეწყდა V8-ზე** 12 GiB** old-space (`FATAL ERROR: Reached heap limit`) და ასევე მოხვდა 16 GiB cgroup OOM. იხილეთ [#7849](https://github.com/kumarsumit68439-code/nexus-ai/issues/7849).
 
 ზომა** cgroup `--memory` გროვის ზემოთ** — მშობლიური ბუფერები, SQLite და შეკუმშვის შუალედური საშუალებები დევს V8-ის გარეთ.
 
@@ -339,7 +339,7 @@ docker build --target runner-base \
 ```bash
 docker run -d --name nexusai --restart unless-stopped --stop-timeout 40 \
   -e NEXUSAI_MEMORY_MB=8192 --memory=10g \
-  -p 127.0.0.1:20128:20128 -v nexusai-data:/app/data cheaperinference/nexusai:latest
+  -p 127.0.0.1:20128:20128 -v nexusai-data:/app/data kumarsumit68439-code/nexusai:latest
 ```
 
 ## კრიტიკული გარემოს ცვლადები
@@ -385,12 +385,12 @@ docker compose --profile base up -d --build
 
 ### წინასწარ ჩაშენებული root გამოსახულება + გაშვების ქვებილიზა
 
-გამოქვეყნებული `cheaperinference/nexusai:*` სურათები აგებულია დომენის root-ისთვის. თქვენ კვლავ შეგიძლიათ დააყენოთ `NEXUSAI_BASE_PATH` გაშვების დროს; კონტეინერი აყენებს პაკეტს ერთხელ გაშვებისას. დააწყვილეთ იგი შესაბამის საჯარო წარმოშობასთან:
+გამოქვეყნებული `kumarsumit68439-code/nexusai:*` სურათები აგებულია დომენის root-ისთვის. თქვენ კვლავ შეგიძლიათ დააყენოთ `NEXUSAI_BASE_PATH` გაშვების დროს; კონტეინერი აყენებს პაკეტს ერთხელ გაშვებისას. დააწყვილეთ იგი შესაბამის საჯარო წარმოშობასთან:
 
 ```yaml
 services:
   nexusai:
-    image: cheaperinference/nexusai:latest
+    image: kumarsumit68439-code/nexusai:latest
     environment:
       NEXUSAI_BASE_PATH: /nexusai
       NEXT_PUBLIC_BASE_URL: https://myhostname.example.com/nexusai
@@ -417,7 +417,7 @@ NexusAI შეიძლება უსაფრთხოდ გამოაშ�
 ```yaml
 services:
   nexusai:
-    image: cheaperinference/nexusai:latest
+    image: kumarsumit68439-code/nexusai:latest
     container_name: nexusai
     restart: unless-stopped
     volumes:
@@ -464,10 +464,10 @@ Docker-ის განთავსებებისთვის მართ�
 
 | გამოსახულება                 | მონიშნეთ | ზომა               | აღწერა                                                     |
 | ---------------------------- | -------- | ------------------ | ---------------------------------------------------------- |
-| `cheaperinference/nexusai` | `latest` | ~ 530 MB შეკუმშული | უმაღლესი** გამოქვეყნდა** სტაბილური SemVer (არა git `main`) |
-| `cheaperinference/nexusai` | `3.8.54` | ~ 530 MB შეკუმშული | ჩამაგრება ამ კლასის ტეგი GitOps სთვის                      |
+| `kumarsumit68439-code/nexusai` | `latest` | ~ 530 MB შეკუმშული | უმაღლესი** გამოქვეყნდა** სტაბილური SemVer (არა git `main`) |
+| `kumarsumit68439-code/nexusai` | `3.8.54` | ~ 530 MB შეკუმშული | ჩამაგრება ამ კლასის ტეგი GitOps სთვის                      |
 
-იგივე სურათები გამოქვეყნებულია სამ საცავში, ერთნაირი არქიტექტურული შეჯამებით: `cheaperinference/nexusai` (Docker Hub, უფრო იაფი დასკვნის ორგანიზაცია, 3.8.53-დან), `ghcr.io/cheaper-inference/nexusai` და მემკვიდრეობითი `diegosouzapw/nexusai`, რომელიც ინარჩუნებს თავის მოზიდვის ისტორიას და კვლავ იღებს ყოველ გამოშვებას. არსებული `diegosouzapw/nexusai` განლაგება განახლდება; სურათის სახელის შეცვლა არჩევითია. `:next` / `:next-web` წინასწარი გამოშვების არხი ქვემოთ გამოქვეყნებულია მხოლოდ `diegosouzapw/nexusai` და GHCR ზე.
+იგივე სურათები გამოქვეყნებულია სამ საცავში, ერთნაირი არქიტექტურული შეჯამებით: `kumarsumit68439-code/nexusai` (Docker Hub, უფრო იაფი დასკვნის ორგანიზაცია, 3.8.53-დან), `ghcr.io/cheaper-inference/nexusai` და მემკვიდრეობითი `kumarsumit68439-code/nexusai`, რომელიც ინარჩუნებს თავის მოზიდვის ისტორიას და კვლავ იღებს ყოველ გამოშვებას. არსებული `kumarsumit68439-code/nexusai` განლაგება განახლდება; სურათის სახელის შეცვლა არჩევითია. `:next` / `:next-web` წინასწარი გამოშვების არხი ქვემოთ გამოქვეყნებულია მხოლოდ `kumarsumit68439-code/nexusai` და GHCR ზე.
 
 მრავალპლატფორმიანი მანიფესტი: `linux/amd64` + `linux/arm64` მშობლიური (Apple Silicon, AWS Graviton, Raspberry Pi). Docker ავტომატურად ირჩევს შესაბამის არქიტექტურას; გაიარეთ `--platform linux/amd64` თუ გჭირდებათ AMD64 ემულაციის იძულება ARM ჰოსტებზე.
 
@@ -502,8 +502,8 @@ NexusAI აქვეყნებს ცალკეულ Docker არხებ
 `next` არხი ხელახლა აშენდება მიმდინარე ნაგულისხმევი `release/v*` ფილიალში ყოველი დაჭერისას და გამოქვეყნებულია როგორც AMD64 ასევე ARM64 სთვის. ძველი ტექნიკური ფილიალებს არ შეუძლიათ მისი გადაწერა. არხი უზრუნველყოფს ამოსაღებ სურათს შესწორებებისთვის, რომლებიც გაერთიანდა აქტიურ გამოშვების ფილიალში შემდეგი სტაბილური ტეგის ამოჭრამდე.
 
 ```bash
-docker pull diegosouzapw/nexusai:next
-docker pull diegosouzapw/nexusai:next-web
+docker pull kumarsumit68439-code/nexusai:next
+docker pull kumarsumit68439-code/nexusai:next-web
 ```
 
 Docker Compose-ისთვის, გადააფარეთ არჩეული პროფილის მიერ გამოყენებული სურათის ტეგი, შემდეგ გაიყვანეთ და ხელახლა შექმენით სერვისი:
@@ -511,7 +511,7 @@ Docker Compose-ისთვის, გადააფარეთ არჩე�
 ```yaml
 services:
   nexusai:
-    image: diegosouzapw/nexusai:next
+    image: kumarsumit68439-code/nexusai:next
 ```
 
 ```bash
@@ -524,14 +524,14 @@ docker compose up -d
 `next` არის მცურავი წინასწარი გამოშვების არხი. ის შეიძლება შეიცვალოს აქტიური გამოშვების ფილიალზე ნებისმიერი ბიძგისას და არის** არ არის მხარდაჭერილი საწარმოო გამოყენებისთვის** . სურათის დაიჯესტის ჩამაგრება კონკრეტული კონსტრუქციის შეფასებისას:
 
 ```bash
-docker pull diegosouzapw/nexusai:next
-docker image inspect diegosouzapw/nexusai:next --format '{{index .RepoDigests 0}}'
+docker pull kumarsumit68439-code/nexusai:next
+docker image inspect kumarsumit68439-code/nexusai:next --format '{{index .RepoDigests 0}}'
 ```
 
 ტესტირებამდე შექმენით NexusAI მონაცემთა მოცულობის სარეზერვო ასლი ან Bind-ზე დამონტაჟებული მონაცემთა დირექტორია. უკან დასაბრუნებლად, აღადგინეთ ადრე გამოყენებული სტაბილური ვერსია ან დაიჯესტი და ხელახლა შექმენით კონტეინერი:
 
 ```bash
-docker pull cheaperinference/nexusai:<stable-version>
+docker pull kumarsumit68439-code/nexusai:<stable-version>
 docker compose up -d
 ```
 
@@ -667,7 +667,7 @@ spec:
 
 `preStop` ძილის საშუალებას აძლევს Kube-ს ჩამოაგდოს სერვისის ბოლო წერტილები SIGTERM მდე** ახალი** მოძრაობა წყვეტს მომაკვდავის პროცესს. ფრენის დროს `/v1/responses` SSE იშლება `SHUTDOWN_TIMEOUT_MS` მდე (ნაგულისხმევი 30 წთ.) მძიმე წონის დაშვების იჯარით (#11015). ახალი მოთხოვნები, რომლებიც კვლავ აღწევს პროცესს, მიიღება `503` + `Retry-After: 5`. ცარიელი ბოლო წერტილის უფსკრული ხელახლა შექმნა, სანამ ჩანაცვლება მზად არ იქნება, რჩება რთულ გამორთვა —, რომელიც არის SQLite ტოპოლოგია და არა ზონდის არასწორი კონფიგურაცია.
 
-გარე Postgres / მრავალ დამწერი HA არის** არა** დოკუმენტირებული მარაგის გზა. თუ გჭირდებათ HA, შეინახეთ ერთი ასლი ან გაუშვით ტოპოლოგია, რომელიც პროექტმა გამოსცადა და დოკუმენტურად ცალკე. Postgres/MySQL სამუშაო ცხოვრობს [#8075](https://github.com/cheaper-inference/NexusAI/issues/8075). მანამ, სანამ გემები, გამრავლების ერთადერთი მხარდაჭერილი გზა** დიდი** `/v1/responses` მოცულობა არის N დამოუკიდებელი პროცესი (შემდეგი განყოფილება), და არა `replicas > 1` ერთ ტომზე.
+გარე Postgres / მრავალ დამწერი HA არის** არა** დოკუმენტირებული მარაგის გზა. თუ გჭირდებათ HA, შეინახეთ ერთი ასლი ან გაუშვით ტოპოლოგია, რომელიც პროექტმა გამოსცადა და დოკუმენტურად ცალკე. Postgres/MySQL სამუშაო ცხოვრობს [#8075](https://github.com/kumarsumit68439-code/nexus-ai/issues/8075). მანამ, სანამ გემები, გამრავლების ერთადერთი მხარდაჭერილი გზა** დიდი** `/v1/responses` მოცულობა არის N დამოუკიდებელი პროცესი (შემდეგი განყოფილება), და არა `replicas > 1` ერთ ტომზე.
 
 ## მასშტაბირება: N დამოუკიდებელი პროცესი
 
@@ -677,11 +677,11 @@ spec:
 
 პასიური ინსტანცია ხელახლა კითხულობს კავშირს, როდესაც საჭიროა განახლება და იღებს მხოლოდ განსხვავებულ, ვადაგადაცილებულ წვდომის ჟეტონს. წინააღმდეგ შემთხვევაში განახლება გამორთულია კავშირის ვადის ამოწურვის ან გამორთვის ან განახლების ამომრთველის წარუმატებლობის დათვლის გარეშე. ავთენტიფიკაციის რეალური წარუმატებლობები კვლავ იყენებენ ნორმალური წარუმატებლობის აღრიცხვას, ექსპონენციალურ გაგრილებას და კლიენტის ნორმალურ შეცდომას; ანგარიშის დეაქტივაცია მუდმივი რჩება. წვდომის ტოკენების ვადის ამოწურვამდე მოახდინე მფლობელის შემობრუნებული ჟეტონების სინქრონიზაცია (ნაგულისხმევი პროაქტიული განახლების ლოდინი არის ხუთი წუთი), ან ხელახლა შემოიტანეთ Codex auth ფაილი. პასიური იმპორტი ინახავს მოწოდებულ ტოკენებს ტოკენის ბოლო წერტილში მათი ვალიდაციის გარეშე. მექანიკური dashboard/API განახლება აბრუნებს `409 refresh_disabled`; ახალი OAuth შესვლა უცვლელია. იხილეთ [გარემოს მითითება](../reference/ENVIRONMENT.md#passive-codex-token-refresh).
 
-ერთი კვანძის პროცესია** ერთი V8 გროვა** . ორი გადახურული ~ 3 MiB / ~ 750k-token კოდირების აგენტი `POST /v1/responses` (RTK + Caveman) შეწყვეტს ამ გროვას ~ 12 Gi (`FATAL ERROR: Reached heap limit`) და შეუძლია OOM a 16 Gi cgroup. იხილეთ [#7849](https://github.com/cheaper-inference/NexusAI/issues/7849). ეს გაზომვა არის ა** მეხსიერება-ბიუჯეტი** გაფრთხილება, არ არის პროდუქტის მყარი მაქსიმუმი ორი ერთდროული გრძელი `/v1/responses`. მძიმე წონის ჩეთის დაშვება შემოიფარგლება ავტომატური შეყვანის ბაიტის ბიუჯეტით (`NEXUSAI_CHAT_MAX_INFLIGHT_BYTES`, `src/shared/middleware/admissionBudget.ts`) ზომით იმავე V8/cgroup ჭერიდან — რომელიც აჭარბებს მას ზემოთ (ან მოძველებული `NEXUSAI_CHAT_MAX_HEAVY_IN_FLIGHT` მოთხოვნის დათვლის ლიმიტის დაყენება) უკვე ზომის პროცესზე ხელახლა შემოაქვს შეწყვეტა. მცირე ჩეთები, `/healthz`, `/v1/models` და MCP არის** არა** იმ ქუდში.
+ერთი კვანძის პროცესია** ერთი V8 გროვა** . ორი გადახურული ~ 3 MiB / ~ 750k-token კოდირების აგენტი `POST /v1/responses` (RTK + Caveman) შეწყვეტს ამ გროვას ~ 12 Gi (`FATAL ERROR: Reached heap limit`) და შეუძლია OOM a 16 Gi cgroup. იხილეთ [#7849](https://github.com/kumarsumit68439-code/nexus-ai/issues/7849). ეს გაზომვა არის ა** მეხსიერება-ბიუჯეტი** გაფრთხილება, არ არის პროდუქტის მყარი მაქსიმუმი ორი ერთდროული გრძელი `/v1/responses`. მძიმე წონის ჩეთის დაშვება შემოიფარგლება ავტომატური შეყვანის ბაიტის ბიუჯეტით (`NEXUSAI_CHAT_MAX_INFLIGHT_BYTES`, `src/shared/middleware/admissionBudget.ts`) ზომით იმავე V8/cgroup ჭერიდან — რომელიც აჭარბებს მას ზემოთ (ან მოძველებული `NEXUSAI_CHAT_MAX_HEAVY_IN_FLIGHT` მოთხოვნის დათვლის ლიმიტის დაყენება) უკვე ზომის პროცესზე ხელახლა შემოაქვს შეწყვეტა. მცირე ჩეთები, `/healthz`, `/v1/models` და MCP არის** არა** იმ ქუდში.
 
 ### ერთი პროცესი: ორზე მეტი გრძელი `/v1/responses`
 
-ა** ჯანსაღი** პროცესი (გროვა `NEXUSAI_CHAT_ADMISSION_HEAP_SHED_RATIO` ქვემოთ, ნაგულისხმევი `0.75`)** მაისი** გაუშვით ორზე მეტი ერთდროული გრძელი `POST /v1/responses` როდესაც პროცესის მასშტაბით ბიუჯეტში (`NEXUSAI_CHAT_MAX_INFLIGHT_BYTES` / #10110) ჯერ კიდევ არის ადგილი. სხეულები `NEXUSAI_CHAT_LARGE_BODY_BYTES` ზე ან ზემოთ (ნაგულისხმევი 256 KiB) იღებენ იგივე მძიმე წონით იჯარას, როგორც სტრუქტურისთვის მძიმე მოთხოვნები და იყენებენ იგივე [#10437](https://github.com/cheaper-inference/NexusAI/pull/10437) `tryAcquireHealthyHeadroom` escape (`NEXUSAI_CHAT_ADMISSION_HEALTHY_HEADROOM`). ათობით ერთდროულად ხანგრძლივი SSE კლიენტი (ოპერატორებს ხშირად სჭირდებათ 40–50) არის a** მეხსიერება-ბიუჯეტი** შეკითხვა — ზომის გროვა + primary/headroom სლოტები + `NEXUSAI_CHAT_MAX_INFLIGHT_BYTES` — არ არის მკაცრი „მაქს 2“ პროდუქტის ლიმიტი. ზეწოლის ქვეშ გროვა კვლავ იშლება ხელახლა საცდელ `503` ით, რათა #7849 არ დაბრუნდეს.
+ა** ჯანსაღი** პროცესი (გროვა `NEXUSAI_CHAT_ADMISSION_HEAP_SHED_RATIO` ქვემოთ, ნაგულისხმევი `0.75`)** მაისი** გაუშვით ორზე მეტი ერთდროული გრძელი `POST /v1/responses` როდესაც პროცესის მასშტაბით ბიუჯეტში (`NEXUSAI_CHAT_MAX_INFLIGHT_BYTES` / #10110) ჯერ კიდევ არის ადგილი. სხეულები `NEXUSAI_CHAT_LARGE_BODY_BYTES` ზე ან ზემოთ (ნაგულისხმევი 256 KiB) იღებენ იგივე მძიმე წონით იჯარას, როგორც სტრუქტურისთვის მძიმე მოთხოვნები და იყენებენ იგივე [#10437](https://github.com/kumarsumit68439-code/nexus-ai/pull/10437) `tryAcquireHealthyHeadroom` escape (`NEXUSAI_CHAT_ADMISSION_HEALTHY_HEADROOM`). ათობით ერთდროულად ხანგრძლივი SSE კლიენტი (ოპერატორებს ხშირად სჭირდებათ 40–50) არის a** მეხსიერება-ბიუჯეტი** შეკითხვა — ზომის გროვა + primary/headroom სლოტები + `NEXUSAI_CHAT_MAX_INFLIGHT_BYTES` — არ არის მკაცრი „მაქს 2“ პროდუქტის ლიმიტი. ზეწოლის ქვეშ გროვა კვლავ იშლება ხელახლა საცდელ `503` ით, რათა #7849 არ დაბრუნდეს.
 
 რომ** გროვის გამრავლება** (დამოუკიდებელი V8 ძველი სივრცეები)** დღეს** :
 
@@ -702,7 +702,7 @@ spec:
 ```yaml
 services:
   nexusai-a:
-    image: diegosouzapw/nexusai:3.8.49
+    image: kumarsumit68439-code/nexusai:3.8.49
     environment:
       DATA_DIR: /app/data
       NEXUSAI_MEMORY_MB: "12288"
@@ -711,7 +711,7 @@ services:
     volumes: [nexusai-a-data:/app/data]
     ports: ["20128:20128"]
   nexusai-b:
-    image: diegosouzapw/nexusai:3.8.49
+    image: kumarsumit68439-code/nexusai:3.8.49
     environment:
       DATA_DIR: /app/data
       NEXUSAI_MEMORY_MB: "12288"
@@ -724,7 +724,7 @@ volumes:
   nexusai-b-data:
 ```
 
-პროცესის სიმკვრივე (შეკუმშვა HTTP იზოლაციიდან) არის [#11023](https://github.com/cheaper-inference/NexusAI/issues/11023). ერთი ლოგიკური კლასტერი საერთო გამძლე მდგომარეობაზე არის [#8075](https://github.com/cheaper-inference/NexusAI/issues/8075).
+პროცესის სიმკვრივე (შეკუმშვა HTTP იზოლაციიდან) არის [#11023](https://github.com/kumarsumit68439-code/nexus-ai/issues/11023). ერთი ლოგიკური კლასტერი საერთო გამძლე მდგომარეობაზე არის [#8075](https://github.com/kumarsumit68439-code/nexus-ai/issues/8075).
 
 ## Gemini რეგიონალური შეცდომები Docker ში
 
@@ -747,7 +747,7 @@ docker compose exec nexusai node -e 'require("node:dns").lookup("generativelangu
 
 ### ჰოსტის დონის ალტერნატივა: სამუშაო IPv6 და გადამწყვეტი პოლიტიკა
 
-[#12762](https://github.com/cheaper-inference/NexusAI/issues/12762) ს მომხსენებელმა აღადგინა წვდომა მათ გარემოში კონტეინერის IPv6 ჩართვით და glibc მისამართის შერჩევის შეცვლით. განიხილეთ ეს, როგორც გარემოს სპეციფიკური ალტერნატივა. დაადასტურეთ სამუშაო ჰოსტის IPv6, კონტეინერის egress/routing და firewall-ის წესები გადამწყვეტის პარამეტრების რეგულირებამდე. კერძო ULA მისამართი თავისთავად არ აყალიბებს საჯარო IPv6 კავშირს.
+[#12762](https://github.com/kumarsumit68439-code/nexus-ai/issues/12762) ს მომხსენებელმა აღადგინა წვდომა მათ გარემოში კონტეინერის IPv6 ჩართვით და glibc მისამართის შერჩევის შეცვლით. განიხილეთ ეს, როგორც გარემოს სპეციფიკური ალტერნატივა. დაადასტურეთ სამუშაო ჰოსტის IPv6, კონტეინერის egress/routing და firewall-ის წესები გადამწყვეტის პარამეტრების რეგულირებამდე. კერძო ULA მისამართი თავისთავად არ აყალიბებს საჯარო IPv6 კავშირს.
 
 Compose-ის ნაგულისხმევ ქსელში უკვე მიმაგრებული სერვისებისთვის, ეს ფრაგმენტი ააქტიურებს IPv6 ამ ქსელში; შეინახეთ დანარჩენი თქვენი სერვისი, პორტები, ტომები და კონფიგურაცია:
 

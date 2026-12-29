@@ -215,7 +215,7 @@ livenessProbe:
 
 **Μη** σημείο kubelet** ζωντάνια** στο `/api/monitoring/health`. Αυτή η διαδρομή κάνει πραγματική δουλειά DB/monitoring και θα είναι ψευδώς θετική υπό φορτίο.
 
-Σχετικά: [#10052](https://github.com/cheaper-inference/NexusAI/issues/10052) (ανιχνευτές ενώ ο βρόχος συμβάντων είναι απασχολημένος), [#9685](https://github.com/cheaper-inference/NexusAI/issues/9685) / [#10055](https://github.com/cheaper-inference/NexusAI/pull/10055) (hog τιμολόγησης καταλόγου), [#10117](https://github.com/cheaper-inference/NexusAI/issues/10117) (συμπίεση κουπονιού-μετρητή).
+Σχετικά: [#10052](https://github.com/kumarsumit68439-code/nexus-ai/issues/10052) (ανιχνευτές ενώ ο βρόχος συμβάντων είναι απασχολημένος), [#9685](https://github.com/kumarsumit68439-code/nexus-ai/issues/9685) / [#10055](https://github.com/kumarsumit68439-code/nexus-ai/pull/10055) (hog τιμολόγησης καταλόγου), [#10117](https://github.com/kumarsumit68439-code/nexus-ai/issues/10117) (συμπίεση κουπονιού-μετρητή).
 
 ### systemd watchdog (παγωμένος βρόχος συμβάντων)
 

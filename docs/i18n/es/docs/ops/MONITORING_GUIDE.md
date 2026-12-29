@@ -215,7 +215,7 @@ livenessProbe:
 
 **No** punto kubelet** vivacidad** en `/api/monitoring/health`. Esa ruta hace un trabajo DB/monitoring real y dará un falso positivo bajo carga.
 
-Relacionado: [#10052](https://github.com/cheaper-inference/NexusAI/issues/10052) (sondas mientras el bucle de eventos está ocupado), [#9685](https://github.com/cheaper-inference/NexusAI/issues/9685) / [#10055](https://github.com/cheaper-inference/NexusAI/pull/10055) (acaparamiento de precios de catálogo), [#10117](https://github.com/cheaper-inference/NexusAI/issues/10117) (acaparamiento de recuento de tokens de compresión).
+Relacionado: [#10052](https://github.com/kumarsumit68439-code/nexus-ai/issues/10052) (sondas mientras el bucle de eventos está ocupado), [#9685](https://github.com/kumarsumit68439-code/nexus-ai/issues/9685) / [#10055](https://github.com/kumarsumit68439-code/nexus-ai/pull/10055) (acaparamiento de precios de catálogo), [#10117](https://github.com/kumarsumit68439-code/nexus-ai/issues/10117) (acaparamiento de recuento de tokens de compresión).
 
 ### perro guardián systemd (bucle de eventos congelado)
 

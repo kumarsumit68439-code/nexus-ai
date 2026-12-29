@@ -478,7 +478,7 @@ Dos valores predeterminados NexusAI pueden sabotear silenciosamente sesiones Cod
 | La sesión sigue cambiando de cuenta/la continuidad del caché de avisos se pierde entre turnos | La afinidad de sesión TTL es `0` (deshabilitada)                                                             | `sessionAffinityTtlMs`   |
 | La conexión muere a mitad del razonamiento sin ningún mensaje de cara al cliente              | El perro guardián de la transmisión inactiva se activa después de 10 minutos sin ningún fragmento ascendente | `STREAM_IDLE_TIMEOUT_MS` |
 
-Discusiones relacionadas: [#7126](https://github.com/cheaper-inference/NexusAI/discussions/7126) (descargos de tareas largas), [#5718](https://github.com/cheaper-inference/NexusAI/discussions/5718) (por qué la afinidad está desactivada por defecto). Seguimiento: [#7287](https://github.com/cheaper-inference/NexusAI/issues/7287).
+Discusiones relacionadas: [#7126](https://github.com/kumarsumit68439-code/nexus-ai/discussions/7126) (descargos de tareas largas), [#5718](https://github.com/kumarsumit68439-code/nexus-ai/discussions/5718) (por qué la afinidad está desactivada por defecto). Seguimiento: [#7287](https://github.com/kumarsumit68439-code/nexus-ai/issues/7287).
 
 ### 1. Afinidad de sesión — fijar una conversación a una cuenta
 

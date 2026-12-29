@@ -39,7 +39,7 @@ docker run -d \
   --stop-timeout 40 \
   -p 20128:20128 \
   -v nexusai-data:/app/data \
-  cheaperinference/nexusai:latest
+  kumarsumit68439-code/nexusai:latest
 ```
 
 ## Keskkonnafailiga
@@ -55,7 +55,7 @@ docker run -d \
   --env-file .env \
   -p 20128:20128 \
   -v nexusai-data:/app/data \
-  cheaperinference/nexusai:latest
+  kumarsumit68439-code/nexusai:latest
 ```
 
 ## Docker Compose
@@ -322,7 +322,7 @@ Mälu käitumine Docker:
 
 ### Kodeerivate ainete käitusaegne RAM
 
-Vaikimisi 1 GiB Docker on dashboard/light-chat põrand, mitte tootmismaht. Pikad `POST /v1/responses` kehad (sadu teateid, kümneid tööriistu) säilitavad tihendamise ajal mitu mälus olevat graafikut. Kaks kattuvat ~ 3 MiB / ~ 750 000 märgi taotlust katkestasid V8** 12 GiB** vana tühik (`FATAL ERROR: Reached heap limit`) ja tabas ka 16 GiB cgruppi OOM. Vaadake [#7849](https://github.com/cheaper-inference/NexusAI/issues/7849).
+Vaikimisi 1 GiB Docker on dashboard/light-chat põrand, mitte tootmismaht. Pikad `POST /v1/responses` kehad (sadu teateid, kümneid tööriistu) säilitavad tihendamise ajal mitu mälus olevat graafikut. Kaks kattuvat ~ 3 MiB / ~ 750 000 märgi taotlust katkestasid V8** 12 GiB** vana tühik (`FATAL ERROR: Reached heap limit`) ja tabas ka 16 GiB cgruppi OOM. Vaadake [#7849](https://github.com/kumarsumit68439-code/nexus-ai/issues/7849).
 
 Suurus** cgroup `--memory` kuhja kohal** — loomulikud puhvrid, SQLite ja tihendamise vaheühendid asuvad väljaspool V8.
 
@@ -338,7 +338,7 @@ Suurus** cgroup `--memory` kuhja kohal** — loomulikud puhvrid, SQLite ja tihen
 ```bash
 docker run -d --name nexusai --restart unless-stopped --stop-timeout 40 \
   -e NEXUSAI_MEMORY_MB=8192 --memory=10g \
-  -p 127.0.0.1:20128:20128 -v nexusai-data:/app/data cheaperinference/nexusai:latest
+  -p 127.0.0.1:20128:20128 -v nexusai-data:/app/data kumarsumit68439-code/nexusai:latest
 ```
 
 ## Kriitilised keskkonnamuutujad
@@ -384,12 +384,12 @@ docker compose --profile base up -d --build
 
 ### Eelehitatud juurkujutis + käitusaja alamtee
 
-Avaldatud `cheaperinference/nexusai:*` kujutised on loodud domeeni juure jaoks. `NEXUSAI_BASE_PATH` saate siiski määrata käitusajal; konteiner paikab komplekti käivitamisel üks kord. Siduge see sobiva avaliku päritoluga:
+Avaldatud `kumarsumit68439-code/nexusai:*` kujutised on loodud domeeni juure jaoks. `NEXUSAI_BASE_PATH` saate siiski määrata käitusajal; konteiner paikab komplekti käivitamisel üks kord. Siduge see sobiva avaliku päritoluga:
 
 ```yaml
 services:
   nexusai:
-    image: cheaperinference/nexusai:latest
+    image: kumarsumit68439-code/nexusai:latest
     environment:
       NEXUSAI_BASE_PATH: /nexusai
       NEXT_PUBLIC_BASE_URL: https://myhostname.example.com/nexusai
@@ -416,7 +416,7 @@ NexusAI saab Caddy automaatse SSL varustamise abil turvaliselt paljastada. Veend
 ```yaml
 services:
   nexusai:
-    image: cheaperinference/nexusai:latest
+    image: kumarsumit68439-code/nexusai:latest
     container_name: nexusai
     restart: unless-stopped
     volumes:
@@ -463,10 +463,10 @@ Lõpp-punktide tunnelipaneele (Cloudflare, Tailscale, ngrok) saab lehel `Setting
 
 | Pilt                         | Tag      | Suurus              | Kirjeldus                                                 |
 | ---------------------------- | -------- | ------------------- | --------------------------------------------------------- |
-| `cheaperinference/nexusai` | `latest` | ~ 530 MB tihendatud | Kõrgeim** avaldatud** stabiilne SemVer (mitte git `main`) |
-| `cheaperinference/nexusai` | `3.8.54` | ~ 530 MB tihendatud | Kinnitage selle klassi silt GitOps jaoks                  |
+| `kumarsumit68439-code/nexusai` | `latest` | ~ 530 MB tihendatud | Kõrgeim** avaldatud** stabiilne SemVer (mitte git `main`) |
+| `kumarsumit68439-code/nexusai` | `3.8.54` | ~ 530 MB tihendatud | Kinnitage selle klassi silt GitOps jaoks                  |
 
-Samad pildid avaldatakse kolmes hoidlas, samade arhitektuuripõhiste kokkuvõtetega: `cheaperinference/nexusai` (Docker Hub, organisatsioon Cheaper Inference, alates 3.8.53), `ghcr.io/cheaper-inference/nexusai` ja pärand `diegosouzapw/nexusai`, mis säilitab oma tõmbeajaloo ja saab endiselt kõik väljalasked. Olemasolevaid `diegosouzapw/nexusai` juurutusi uuendatakse pidevalt; pildi nime vahetamine on valikuline. Allolev `:next` / `:next-web` väljalaskeeelne kanal avaldatakse ainult `diegosouzapw/nexusai` ja GHCR jaoks.
+Samad pildid avaldatakse kolmes hoidlas, samade arhitektuuripõhiste kokkuvõtetega: `kumarsumit68439-code/nexusai` (Docker Hub, organisatsioon Cheaper Inference, alates 3.8.53), `ghcr.io/cheaper-inference/nexusai` ja pärand `kumarsumit68439-code/nexusai`, mis säilitab oma tõmbeajaloo ja saab endiselt kõik väljalasked. Olemasolevaid `kumarsumit68439-code/nexusai` juurutusi uuendatakse pidevalt; pildi nime vahetamine on valikuline. Allolev `:next` / `:next-web` väljalaskeeelne kanal avaldatakse ainult `kumarsumit68439-code/nexusai` ja GHCR jaoks.
 
 Mitme platvormi manifest: `linux/amd64` + `linux/arm64` native (Apple Silicon, AWS Graviton, Raspberry Pi). Docker valib sobiva arhitektuuri automaatselt; edastage `--platform linux/amd64`, kui peate ARM hostidel AMD64 emulatsiooni sundima.
 
@@ -501,8 +501,8 @@ Kui kasutate neid teenusepakkujaid, tõmmake selle kanali `-web` silt, mida olet
 `next` kanal ehitatakse igal tõukel ümber praegusele `release/v*` vaikeharule ja avaldatakse nii AMD64 kui ka ARM64 jaoks. Vanemad hooldusharud ei saa seda üle kirjutada. Kanal pakub tõmbatavat pilti paranduste jaoks, mis on enne järgmise stabiilse sildi lõikamist aktiivse väljalaskeharuga liidetud.
 
 ```bash
-docker pull diegosouzapw/nexusai:next
-docker pull diegosouzapw/nexusai:next-web
+docker pull kumarsumit68439-code/nexusai:next
+docker pull kumarsumit68439-code/nexusai:next-web
 ```
 
 Rakenduse Docker Compose puhul alistage valitud profiilis kasutatav pildimärgend, seejärel tõmmake ja looge teenus uuesti:
@@ -510,7 +510,7 @@ Rakenduse Docker Compose puhul alistage valitud profiilis kasutatav pildimärgen
 ```yaml
 services:
   nexusai:
-    image: diegosouzapw/nexusai:next
+    image: kumarsumit68439-code/nexusai:next
 ```
 
 ```bash
@@ -523,14 +523,14 @@ docker compose up -d
 `next` on ujuv eelväljalaskekanal. See võib muutuda igal vajutamisel aktiivse vabastusharule ja on** tootmist ei toetata** . Kinnitage pildi kokkuvõte konkreetse järgu hindamisel:
 
 ```bash
-docker pull diegosouzapw/nexusai:next
-docker image inspect diegosouzapw/nexusai:next --format '{{index .RepoDigests 0}}'
+docker pull kumarsumit68439-code/nexusai:next
+docker image inspect kumarsumit68439-code/nexusai:next --format '{{index .RepoDigests 0}}'
 ```
 
 Enne testimist varundage NexusAI andmemaht või sideühendusega andmekataloog. Tagasipööramiseks taastage varem kasutatud stabiilne versioon või seedige ja looge konteiner uuesti.
 
 ```bash
-docker pull cheaperinference/nexusai:<stable-version>
+docker pull kumarsumit68439-code/nexusai:<stable-version>
 docker compose up -d
 ```
 
@@ -668,7 +668,7 @@ spec:
 
 `preStop` sleep laseb kube'il loobuda teenuse lõpp-punktidest enne SIGTERM d nii** uus** liiklus lakkab tabamast surevat protsessi. Lennu ajal `/v1/responses` SSE tühjendatakse kuni `SHUTDOWN_TIMEOUT_MS` (vaikimisi 30 s) raskekaalu sissepääsulepingute (#11015) kaudu. Uued taotlused, mis ikka protsessi jõuavad, saavad `503` + `Retry-After: 5`. Tühja lõpp-punkti tühiku taasloomine, kuni asendus on valmis, jääb raskeks katkestuseks — mis on SQLite topoloogia, mitte sondi vale konfiguratsioon.
 
-Väline Postgres / mitmekirjutaja HA on** mitte** dokumenteeritud aktsiatee. Kui vajate HA, säilitage üks koopia või käivitage topoloogia, mida projekt on eraldi testinud ja dokumenteerinud. Postgres/MySQL teos elab [#8075](https://github.com/cheaper-inference/NexusAI/issues/8075). Kuni selle tarnimiseni on ainus toetatud viis paljundamiseks** suur** `/v1/responses` võimsus on N sõltumatut protsessi (järgmine jaotis), mitte `replicas > 1` ühel köitel.
+Väline Postgres / mitmekirjutaja HA on** mitte** dokumenteeritud aktsiatee. Kui vajate HA, säilitage üks koopia või käivitage topoloogia, mida projekt on eraldi testinud ja dokumenteerinud. Postgres/MySQL teos elab [#8075](https://github.com/kumarsumit68439-code/nexus-ai/issues/8075). Kuni selle tarnimiseni on ainus toetatud viis paljundamiseks** suur** `/v1/responses` võimsus on N sõltumatut protsessi (järgmine jaotis), mitte `replicas > 1` ühel köitel.
 
 ## Scale-out: N sõltumatut protsessi
 
@@ -678,11 +678,11 @@ Väline Postgres / mitmekirjutaja HA on** mitte** dokumenteeritud aktsiatee. Kui
 
 Passiivne eksemplar loeb ühenduse uuesti, kui on vaja värskendust, ja võtab kasutusele ainult erineva, aegumata juurdepääsuloa. Vastasel juhul on värskendamine keelatud ilma ühendust aegumata või desaktiveerimata või värskenduslüliti tõrkeid arvestamata. Tõelised ülesvoolu autentimise tõrked kasutavad endiselt tavalist rikete arvestust, eksponentsiaalset jahtumist ja tavalist kliendi viga; konto deaktiveerimine jääb püsivaks. Sünkroonige omaniku pööratud märgid enne juurdepääsulubade aegumist (vaikimisi ennetav värskendusviis on viis minutit) või importige Codex autentimisfail uuesti. Passiivne import salvestab tarnitud märgid ilma neid loa lõpp-punktis kinnitamata. Manuaalne dashboard/API refresh tagastab `409 refresh_disabled`; uued OAuth sisselogimised on muutumatud. Vaata [keskkonnaviiteid](../reference/ENVIRONMENT.md#passive-codex-token-refresh).
 
-One Node protsess on** üks V8 hunnik** . Kaks kattuvat ~ 3 MiB / ~ 750k-märgiga kodeerimisagent `POST /v1/responses` (RTK + Caveman) katkestavad selle kuhja ~ 12 Gi (`FATAL ERROR: Reached heap limit`) juures ja võivad OOM 16 Gi crühma. Vaadake [#7849](https://github.com/cheaper-inference/NexusAI/issues/7849). See mõõtmine on a** mälu-eelarve** hoiatus, mitte toote hard-max kahe samaaegse pika `/v1/responses`. Raskekaalulise vestluse lubamist piirab automaatselt tuletatud sisestusbaitide eelarve (`NEXUSAI_CHAT_MAX_INFLIGHT_BYTES`, `src/shared/middleware/admissionBudget.ts`), mille suurus on sama V8/cgroup ülemmäära järgi. — alistamine seda ülespoole (või pärand `NEXUSAI_CHAT_MAX_HEAVY_IN_FLIGHT` päringute arvu ülemmäära määramine) juba suure protsessi korral taastab katkestamise. Väikesed vestlused, `/healthz`, `/v1/models` ja MCP on** mitte** selles korgis.
+One Node protsess on** üks V8 hunnik** . Kaks kattuvat ~ 3 MiB / ~ 750k-märgiga kodeerimisagent `POST /v1/responses` (RTK + Caveman) katkestavad selle kuhja ~ 12 Gi (`FATAL ERROR: Reached heap limit`) juures ja võivad OOM 16 Gi crühma. Vaadake [#7849](https://github.com/kumarsumit68439-code/nexus-ai/issues/7849). See mõõtmine on a** mälu-eelarve** hoiatus, mitte toote hard-max kahe samaaegse pika `/v1/responses`. Raskekaalulise vestluse lubamist piirab automaatselt tuletatud sisestusbaitide eelarve (`NEXUSAI_CHAT_MAX_INFLIGHT_BYTES`, `src/shared/middleware/admissionBudget.ts`), mille suurus on sama V8/cgroup ülemmäära järgi. — alistamine seda ülespoole (või pärand `NEXUSAI_CHAT_MAX_HEAVY_IN_FLIGHT` päringute arvu ülemmäära määramine) juba suure protsessi korral taastab katkestamise. Väikesed vestlused, `/healthz`, `/v1/models` ja MCP on** mitte** selles korgis.
 
 ### Üks protsess: rohkem kui kaks pikka `/v1/responses`
 
-A** terve** protsess (hunnik allpool `NEXUSAI_CHAT_ADMISSION_HEAP_SHED_RATIO`, vaikimisi `0.75`)** võib** käitage rohkem kui kahte samaaegset pikka `POST /v1/responses` kui kogu protsessi hõlmavas lennubaidieelarves (`NEXUSAI_CHAT_MAX_INFLIGHT_BYTES` / #10110) on veel ruumi. Kehad, mille väärtus on `NEXUSAI_CHAT_LARGE_BODY_BYTES` või kõrgem (vaikeväärtus 256 KiB), võtavad sama raskekaalu rendilepingu kui struktuursed päringud ja kasutavad sama [#10437](https://github.com/cheaper-inference/NexusAI/pull/10437) `tryAcquireHealthyHeadroom` põgenemist (`NEXUSAI_CHAT_ADMISSION_HEALTHY_HEADROOM`). Kümned samaaegsed pikad SSE kliendid (operaatorid vajavad sageli 40–50) on a** mälu-eelarve** küsimus — suurus hunnik + primary/headroom pesad + `NEXUSAI_CHAT_MAX_INFLIGHT_BYTES` — ei ole range "max 2" tootelimiit. Survehunnik kaob endiselt uuesti proovitava `503`, nii et #7849 ei naase.
+A** terve** protsess (hunnik allpool `NEXUSAI_CHAT_ADMISSION_HEAP_SHED_RATIO`, vaikimisi `0.75`)** võib** käitage rohkem kui kahte samaaegset pikka `POST /v1/responses` kui kogu protsessi hõlmavas lennubaidieelarves (`NEXUSAI_CHAT_MAX_INFLIGHT_BYTES` / #10110) on veel ruumi. Kehad, mille väärtus on `NEXUSAI_CHAT_LARGE_BODY_BYTES` või kõrgem (vaikeväärtus 256 KiB), võtavad sama raskekaalu rendilepingu kui struktuursed päringud ja kasutavad sama [#10437](https://github.com/kumarsumit68439-code/nexus-ai/pull/10437) `tryAcquireHealthyHeadroom` põgenemist (`NEXUSAI_CHAT_ADMISSION_HEALTHY_HEADROOM`). Kümned samaaegsed pikad SSE kliendid (operaatorid vajavad sageli 40–50) on a** mälu-eelarve** küsimus — suurus hunnik + primary/headroom pesad + `NEXUSAI_CHAT_MAX_INFLIGHT_BYTES` — ei ole range "max 2" tootelimiit. Survehunnik kaob endiselt uuesti proovitava `503`, nii et #7849 ei naase.
 
 To** hunnikuid korrutada** (iseseisvad V8 vanad ruumid)** täna** :
 
@@ -703,7 +703,7 @@ Koostage visand (kaks hunnikut, kaks köidet — mitte `deploy.replicas: 2`):
 ```yaml
 services:
   nexusai-a:
-    image: diegosouzapw/nexusai:3.8.49
+    image: kumarsumit68439-code/nexusai:3.8.49
     environment:
       DATA_DIR: /app/data
       NEXUSAI_MEMORY_MB: "12288"
@@ -712,7 +712,7 @@ services:
     volumes: [nexusai-a-data:/app/data]
     ports: ["20128:20128"]
   nexusai-b:
-    image: diegosouzapw/nexusai:3.8.49
+    image: kumarsumit68439-code/nexusai:3.8.49
     environment:
       DATA_DIR: /app/data
       NEXUSAI_MEMORY_MB: "12288"
@@ -725,7 +725,7 @@ volumes:
   nexusai-b-data:
 ```
 
-Protsessi tihedus ( HTTP isolaadi kokkusurumine) on [#11023](https://github.com/cheaper-inference/NexusAI/issues/11023). Üks loogiline klaster jagatud püsivas olekus on [#8075](https://github.com/cheaper-inference/NexusAI/issues/8075).
+Protsessi tihedus ( HTTP isolaadi kokkusurumine) on [#11023](https://github.com/kumarsumit68439-code/nexus-ai/issues/11023). Üks loogiline klaster jagatud püsivas olekus on [#8075](https://github.com/kumarsumit68439-code/nexus-ai/issues/8075).
 
 ## Gemini piirkondlikud vead Docker s
 
@@ -748,7 +748,7 @@ Asendage `nexusai` teie käitatava teenusega (näiteks `nexusai-web`). Need käs
 
 ### Hostitaseme alternatiiv: töötav IPv6 ja lahendaja poliitika
 
-[#12762](https://github.com/cheaper-inference/NexusAI/issues/12762) reporter taastas juurdepääsu nende keskkonnale, lubades konteineri IPv6 ja muutes glibc aadressi valikut. Käsitlege seda keskkonnaspetsiifilise alternatiivina. Enne lahendaja eelistuste kohandamist kinnitage töötav host IPv6, konteiner egress/routing ja tulemüürireeglid. Privaatne ULA -aadress iseenesest ei loo avalikku IPv6 ühenduvust.
+[#12762](https://github.com/kumarsumit68439-code/nexus-ai/issues/12762) reporter taastas juurdepääsu nende keskkonnale, lubades konteineri IPv6 ja muutes glibc aadressi valikut. Käsitlege seda keskkonnaspetsiifilise alternatiivina. Enne lahendaja eelistuste kohandamist kinnitage töötav host IPv6, konteiner egress/routing ja tulemüürireeglid. Privaatne ULA -aadress iseenesest ei loo avalikku IPv6 ühenduvust.
 
 Teenuste puhul, mis on juba Compose'i vaikevõrguga ühendatud, lubab see fragment selles võrgus IPv6 ; säilitage ülejäänud teenus, pordid, helitugevused ja konfiguratsioon:
 

@@ -284,7 +284,7 @@ Promosyonlar başlıqda `live` tələb edir və hər hansı digər dəyər üç�
 
 Lentin `GET /health` hesabatı `mode` ilə `starGate` (`off` və ya `enforce`) və `enforceAfter` (zaman damğası və ya `null`). Dəyişikliklərə giriş yalnız lent serveri `mode` `enforce` yə təyin etdikdə və istənilən `enforceAfter` vaxt damğasına çatdıqda. `enforceAfter` `null` olaraq təyin edildikdə, icra dərhal başlayır.
 
-İcra başlandıqdan sonra canlı kataloq yeniləmələri, promosyonlar, təkliflər və Intel [NexusAI GitHub deposunda](https://github.com/cheaper-inference/NexusAI) ulduz tələb edir. İctimai səhifələr, kataloq ümumiləri və metodologiya, müraciətlər və feed sağlamlığı ulduzsuz açıqdır. Buraxılış kataloqu da mövcuddur. Routing, `/v1/models` və `auto` buraxılış kataloqundan istifadə edir.
+İcra başlandıqdan sonra canlı kataloq yeniləmələri, promosyonlar, təkliflər və Intel [NexusAI GitHub deposunda](https://github.com/kumarsumit68439-code/nexus-ai) ulduz tələb edir. İctimai səhifələr, kataloq ümumiləri və metodologiya, müraciətlər və feed sağlamlığı ulduzsuz açıqdır. Buraxılış kataloqu da mövcuddur. Routing, `/v1/models` və `auto` buraxılış kataloqundan istifadə edir.
 
 ### İcazə verin və yoxlayın
 
@@ -419,7 +419,7 @@ Bütün Radar son nöqtələri `isAuthenticated()` (`src/shared/utils/apiAuth.ts
 
 ### Təqdimat rəhbərini necə göndərmək olar
 
-Provayder təklifi haqqında bizə məlumat vermək üçün [GitHub-da Radar təşviqi aparıcı formasından](https://github.com/cheaper-inference/NexusAI/issues/new?template=promotion_lead.yml) istifadə edin. Provayderin adını, öz saytında təklif linkini və təklifə nələrin daxil olduğunu daxil edin. Provayderin heç bir təklif səhifəsi yoxdursa, onun ana səhifəsinə keçid edin və təfərrüatlarda təklifi harada gördüyünüzü izah edin.
+Provayder təklifi haqqında bizə məlumat vermək üçün [GitHub-da Radar təşviqi aparıcı formasından](https://github.com/kumarsumit68439-code/nexus-ai/issues/new?template=promotion_lead.yml) istifadə edin. Provayderin adını, öz saytında təklif linkini və təklifə nələrin daxil olduğunu daxil edin. Provayderin heç bir təklif səhifəsi yoxdursa, onun ana səhifəsinə keçid edin və təfərrüatlarda təklifi harada gördüyünüzü izah edin.
 
 Əgər bilirsinizsə, bitmə tarixini, təklifi harada görmüsünüzsə və əgər varsa, ayrıca mənbə linkini əlavə edin. Hər iki təsdiqi tamamlayın. Mükafat qutusu isteğe bağlıdır. İstinad linki və istinad proqramının şərtləri sahələri həm isteğe bağlıdır, həm də ictimaidir.
 

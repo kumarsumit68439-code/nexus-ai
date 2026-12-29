@@ -39,7 +39,7 @@ Xác nhận từ `electron/package.json`:
 | `electron-builder` | `^26.18.0`                                                            |
 | `electron-updater` | `^6.8.11`                                                             |
 | `better-sqlite3`   | root `^13.0.3` (Bản dựng sẵn Node-API — không xây dựng lại Electron ) |
-| Phiên bản ứng dụng | `3.8.56`                                                              |
+| Phiên bản ứng dụng | `1.0.0`                                                              |
 | Id ứng dụng        | `online.nexusai.desktop`                                            |
 | Tên sản phẩm       | `NexusAI`                                                           |
 
@@ -208,7 +208,7 @@ Môi trường quy trình được ghi lại khi ứng dụng khởi động, do
 
 ## Tự động cập nhật
 
-Sử dụng `electron-updater` với nhà cung cấp GitHub (`cheaper-inference/NexusAI`).
+Sử dụng `electron-updater` với nhà cung cấp GitHub (`kumarsumit68439-code/nexus-ai`).
 
 - `autoDownload = false`, `autoInstallOnAppQuit = true`
 - Các sự kiện được chuyển tiếp tới trình kết xuất thông qua `update-status` IPC: `checking`, `available`, `not-available`, `downloading` (với `percent`), `downloaded`, `error`
@@ -327,7 +327,7 @@ ký AppImage là tùy chọn — đặt `LINUX_GPG_KEY` nếu ký.
 - `NexusAI-X.Y.Z-mac.dmg`, `NexusAI-X.Y.Z-arm64-mac.dmg` (macOS)
 - `NexusAI-X.Y.Z.AppImage`, `nexusai-desktop_X.Y.Z_amd64.deb` (Linux)
 
-Các bản phát hành được xuất bản lên GitHub Releases (`cheaper-inference/NexusAI`), đây cũng là nơi `electron-updater` kiểm tra các phiên bản mới.
+Các bản phát hành được xuất bản lên GitHub Releases (`kumarsumit68439-code/nexus-ai`), đây cũng là nơi `electron-updater` kiểm tra các phiên bản mới.
 
 ## Khắc phục sự cố
 

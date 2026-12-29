@@ -33,7 +33,7 @@ docker buildx imagetools inspect ghcr.io/cheaper-inference/nexusai:<version> --f
 docker buildx imagetools inspect ghcr.io/cheaper-inference/nexusai:<version> --format '{{ json .Provenance }}'
 ```
 
-Iste naredbe rade sa sufiksima oznaka `-web`, `-bun` i `-web-bun` i sa slikom `diegosouzapw/nexusai` na Docker Hubu.
+Iste naredbe rade sa sufiksima oznaka `-web`, `-bun` i `-web-bun` i sa slikom `kumarsumit68439-code/nexusai` na Docker Hubu.
 
 ## ⚠️ CVE Odstupanje (blokirajuće osv/Trivy kontrole)
 

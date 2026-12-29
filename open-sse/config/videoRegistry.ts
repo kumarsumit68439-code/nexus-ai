@@ -9,7 +9,7 @@ import { parseModelFromRegistry } from "./registryUtils.ts";
 import { GROK_BUILD_PROXY_BASE_URL } from "./grokBuild.ts";
 import { RUNWAYML_SUPPORTED_VIDEO_MODELS } from "./runway.ts";
 import { SEGMIND_VIDEO_MODELS } from "./providers/registry/segmind/videoModels.ts";
-import { CHEAPERINFERENCE_VIDEO_PROVIDER } from "./providers/registry/cheaperinference/videoModels.ts";
+import { CHEAPERINFERENCE_VIDEO_PROVIDER } from "./providers/registry/kumarsumit68439-code/videoModels.ts";
 import { toRegistryVideoModels } from "../services/adobeFireflyModels.ts";
 import { toRegistryVideoModels as toSyntxVideoModels } from "../services/syntxMediaCatalog.ts";
 
@@ -633,8 +633,8 @@ export const VIDEO_PROVIDERS: Record<string, VideoProvider> = {
   },
   // Registered LAST so shared bare ids (grok-imagine-video, seedance-2.0,
   // cosmos-predict, veo-3.1-*-generate-001) keep resolving to
-  // the providers above; `cheaperinference/<id>` and `cinf/<id>` reach these.
-  cheaperinference: CHEAPERINFERENCE_VIDEO_PROVIDER,
+  // the providers above; `kumarsumit68439-code/<id>` and `cinf/<id>` reach these.
+  kumarsumit68439-code: CHEAPERINFERENCE_VIDEO_PROVIDER,
 };
 
 /**

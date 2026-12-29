@@ -165,11 +165,11 @@ Auto-scoring ہر درخواست کے لیے بہترین provider/model منت�
 
 ایسا کومبو جس کا `name` کسی عریاں ماڈل آئی ڈی (مثلاً کومبو کا نام
 `gpt-5.5`) سے یکساں ہو، ایک **جان بوجھ کر اختیار کیا گیا، معاونت یافتہ پیٹرن** ہے، بگ نہیں: یہ فی ماڈل آئی ڈی فراہم کنندہ فال بیک کا وہ طریقہ کار ہے جو
-[#6940](https://github.com/cheaper-inference/NexusAI/issues/6940) میں دستاویزی شکل میں موجود ہے۔ چونکہ کومبو ریزولوشن، عریاں ماڈل آئی ڈی کے ریزولوشن سے پہلے چیک کیا جاتا ہے
+[#6940](https://github.com/kumarsumit68439-code/nexus-ai/issues/6940) میں دستاویزی شکل میں موجود ہے۔ چونکہ کومبو ریزولوشن، عریاں ماڈل آئی ڈی کے ریزولوشن سے پہلے چیک کیا جاتا ہے
 (`getComboForModel()` in `src/sse/services/model.ts`)، اس لیے عریاں
 آئی ڈی `gpt-5.5` کی درخواست کومبو کے اہداف (مثلاً
 `acme-responses/gpt-5.5`، `backup-responses/gpt-5.5`) کے ذریعے روٹ کی جاتی ہے، بجائے اس کے کہ براہِ راست کسی ایک فراہم کنندہ کو بھیجی جائے — یہ
-[#3227/#3233](https://github.com/cheaper-inference/NexusAI/issues/3227) کے لیے تیار کردہ کومبو-قبل-از-ری رائٹ ترجیح کو دوبارہ استعمال کرتا ہے اور
+[#3227/#3233](https://github.com/kumarsumit68439-code/nexus-ai/issues/3227) کے لیے تیار کردہ کومبو-قبل-از-ری رائٹ ترجیح کو دوبارہ استعمال کرتا ہے اور
 `tests/unit/responses-combo-resolution-3227.test.ts` اور
 `tests/unit/combo-name-codex-responses-rewrite.test.ts` کے ذریعے ریگریشن ٹیسٹنگ کی جاتی ہے۔
 
@@ -206,7 +206,7 @@ curl -X POST http://localhost:20128/v1/chat/completions \
 - **`auto` آپ کے کومبو استعمال نہیں کرتا۔** `auto`/`auto/*` اپنا زیرو-کنفیگ امیدوار پول بناتا ہے اور محفوظ شدہ کومبو سے صرف اسی صورت میں رجوع کرتا ہے جب کسی کومبو کا لفظی نام `auto` ہو (جس کی سفارش نہیں کی جاتی)۔ کومبو کے ذریعے روٹ کرنے کے لیے اس کا بالکل درست نام بھیجیں — `auto` نہیں۔
 - **`openrouter/auto` ایک حقیقی معاوضہ لینے والی OpenRouter پروڈکٹ ہے** ("Auto Best Available")، NexusAI کا کوئی عرف نہیں۔ یہ OpenRouter رجسٹری (`open-sse/config/providers/registry/openrouter/index.ts`) میں موجود واحد جامد ماڈل اندراج ہے اور اس کی بلنگ الگ سے ہوتی ہے۔ اسے `auto` پولز سے خارج کرنے کے لیے ترتیبات → روٹنگ → معاوضہ لینے والے ماڈلز چھپائیں استعمال کریں۔
 
-اس دستاویز میں بیان کردہ اصل ابہام کے لیے [#7992](https://github.com/cheaper-inference/NexusAI/issues/7992) اور [#7111](https://github.com/cheaper-inference/NexusAI/issues/7111) دیکھیں۔
+اس دستاویز میں بیان کردہ اصل ابہام کے لیے [#7992](https://github.com/kumarsumit68439-code/nexus-ai/issues/7992) اور [#7111](https://github.com/kumarsumit68439-code/nexus-ai/issues/7111) دیکھیں۔
 
 <a id="how-it-works-persisted-auto-combos"></a>
 

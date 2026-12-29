@@ -33,7 +33,7 @@ docker buildx imagetools inspect ghcr.io/cheaper-inference/nexusai:<version> --f
 docker buildx imagetools inspect ghcr.io/cheaper-inference/nexusai:<version> --format '{{ json .Provenance }}'
 ```
 
-அதே கட்டளைகள் `-web`, `-bun`, மற்றும் `-web-bun` டேக் பின்னொட்டுகள் மற்றும் Docker Hub இல் உள்ள `diegosouzapw/nexusai` படத்துடன் வேலை செய்யும்.
+அதே கட்டளைகள் `-web`, `-bun`, மற்றும் `-web-bun` டேக் பின்னொட்டுகள் மற்றும் Docker Hub இல் உள்ள `kumarsumit68439-code/nexusai` படத்துடன் வேலை செய்யும்.
 
 ## ⚠️ CVE மாறுபாடு (osv/Trivy கேட்களைத் தடுப்பது)
 

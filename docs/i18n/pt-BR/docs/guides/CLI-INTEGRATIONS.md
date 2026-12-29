@@ -244,7 +244,7 @@ Ambas as formas escrevem um 5dive** perfil de autenticação** , e cada assento 
 
 A chave API é entregue ao 5dive em** stdin** (`--api-key=-`), portanto nunca aparece na saída `ps`.
 
-Apontando o perfil para um NexusAI** combinação** em vez de um único modelo, é o que causa o failover do provedor de frota: quando o endpoint primário fica inativo no meio da execução registrada em [#11578](https://github.com/cheaper-inference/NexusAI/issues/11578), o agente conclui as etapas restantes no fallback e nunca revela a interrupção.
+Apontando o perfil para um NexusAI** combinação** em vez de um único modelo, é o que causa o failover do provedor de frota: quando o endpoint primário fica inativo no meio da execução registrada em [#11578](https://github.com/kumarsumit68439-code/nexus-ai/issues/11578), o agente conclui as etapas restantes no fallback e nunca revela a interrupção.
 
 ---
 

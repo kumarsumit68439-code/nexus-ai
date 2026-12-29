@@ -476,7 +476,7 @@ Is féidir le dhá mhainneachtain NexusAI seisiúin Codex CLI -uair an chloig a 
 | Coinníonn an seisiún cuntais a aistriú / cailltear leanúnachas taisce pras idir casadh | Cleamhnas an tseisiúin TTL is `0` (míchumas)                                          | `sessionAffinityTtlMs`   |
 | Faigheann nasc bás ar bhonn lár na réasúnaíochta gan aon leid ar fáil don chliaint     | Sruthán faire díomhaoin fired tar éis 10 nóiméad gan aon smután in aghaidh an tsrutha | `STREAM_IDLE_TIMEOUT_MS` |
 
-Pléanna gaolmhara: [#7126](https://github.com/cheaper-inference/NexusAI/discussions/7126) (titeann tasc fada), [#5718](https://github.com/cheaper-inference/NexusAI/discussions/5718) (cén fáth a mainneachtainí cleamhnas). Rianú: [#7287](https://github.com/cheaper-inference/NexusAI/issues/7287).
+Pléanna gaolmhara: [#7126](https://github.com/kumarsumit68439-code/nexus-ai/discussions/7126) (titeann tasc fada), [#5718](https://github.com/kumarsumit68439-code/nexus-ai/discussions/5718) (cén fáth a mainneachtainí cleamhnas). Rianú: [#7287](https://github.com/kumarsumit68439-code/nexus-ai/issues/7287).
 
 ### 1. Cleamhnas seisiúin — pin comhrá amháin le cuntas amháin
 

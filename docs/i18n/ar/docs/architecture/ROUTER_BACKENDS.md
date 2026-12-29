@@ -4,7 +4,7 @@
 
 ---
 
-> **حالة:** مقبولة ·** سياق:** [#5670](https://github.com/cheaper-inference/NexusAI/issues/5670) ، [#5603](https://github.com/cheaper-inference/NexusAI/issues/5603) ·** عقد:** `domain/routing/routerBackends.ts` (رمز — للتسجيل المكتوب يصل إلى [#5868](https://github.com/cheaper-inference/NexusAI/pull/5868) )
+> **حالة:** مقبولة ·** سياق:** [#5670](https://github.com/kumarsumit68439-code/nexus-ai/issues/5670) ، [#5603](https://github.com/kumarsumit68439-code/nexus-ai/issues/5603) ·** عقد:** `domain/routing/routerBackends.ts` (رمز — للتسجيل المكتوب يصل إلى [#5868](https://github.com/kumarsumit68439-code/nexus-ai/pull/5868) )
 
 يوضح هذا ADR كيفية ارتباط المحركات المتوافقة مع `ts` (الأصلي)، `bifrost`، `cliproxy`، و `9router`، وVibeProxy ببعضها البعض، لذلك يتوقف المساهمون عن الخلط بين شيئين مختلفين معماريًا. وهو يوثق السجل المكتوب الذي قدمه عمل تسجيل الواجهة الخلفية لجهاز التوجيه باعتباره المصدر الوحيد للحقيقة لهذا النموذج.
 
@@ -25,7 +25,7 @@
 
 ## التسجيل — مصدر واحد للحقيقة
 
-يعلن عقد `domain/routing/routerBackends.ts` (يصل الرمز مع [#5868](https://github.com/cheaper-inference/NexusAI/pull/5868) ) عن كل محرك مرة واحدة، مع دورة حياته وإمكانياته وهوية الخدمة والمنفذ الافتراضي والتكوين الصحي ودعم القياس عن بعد. يبحث المستهلكون عن المحركات عبر `getRouterBackend(id)` و `listRouterBackends()` و `listRouterBackendsByCapability(cap)` بدلاً من الغلاف الخاص لكل عربة جانبية.
+يعلن عقد `domain/routing/routerBackends.ts` (يصل الرمز مع [#5868](https://github.com/kumarsumit68439-code/nexus-ai/pull/5868) ) عن كل محرك مرة واحدة، مع دورة حياته وإمكانياته وهوية الخدمة والمنفذ الافتراضي والتكوين الصحي ودعم القياس عن بعد. يبحث المستهلكون عن المحركات عبر `getRouterBackend(id)` و `listRouterBackends()` و `listRouterBackendsByCapability(cap)` بدلاً من الغلاف الخاص لكل عربة جانبية.
 
 | الخلفية     | دورة الحياة  | الخدمة (المحور أ) | تتابع الخلفية (المحور ب) | صحة           | المنفذ الافتراضي |
 | ----------- | ------------ | ----------------- | ------------------------ | ------------- | ---------------- |
@@ -35,7 +35,7 @@
 | `9router`   | `supervised` | `9router`         | — (مزود)                 | `/api/health` | 20130            |
 | `vibeproxy` | `external`   | —                 | — (محول الموفر)          | `/v1/models`  | —                |
 
-¹ يتم تتبع ترقية Bifrost إلى خدمة `supervised` المضمنة (installable/startable من `/api/services/bifrost/`) في [#5817](https://github.com/cheaper-inference/NexusAI/pull/5817) ؛ حتى يتم دمجها، يصبح Bifrost `external` -only (يمكن الوصول إليه فقط عبر `BIFROST_BASE_URL`).
+¹ يتم تتبع ترقية Bifrost إلى خدمة `supervised` المضمنة (installable/startable من `/api/services/bifrost/`) في [#5817](https://github.com/kumarsumit68439-code/nexus-ai/pull/5817) ؛ حتى يتم دمجها، يصبح Bifrost `external` -only (يمكن الوصول إليه فقط عبر `BIFROST_BASE_URL`).
 
 `capabilities` (`chat`, `responses`, `streaming`, `tools`, `vision`, `oauth-backed`, `dashboard-embed`, `model-sync`, `native-hot-path`) تسمح للمتصلين بالتصفية حسب ما يمكن أن يفعله المحرك فعليًا بدلاً من الترميز الثابت لكل فرع من المعرفات.
 
@@ -76,7 +76,7 @@
   - `ts` / ما بعد الاحتياطي: خط أنابيب `open-sse` translator/executor الأصلي.
 - **ترطيب:** فشل per-`baseUrl` في `bifrostCooldown.ts`.
 
-الاختيار هو** كل شيء أو لا شيء على مستوى التتابع اليوم** — لا يوجد تبديل محرك لكل مزود أو لكل طلب على `release/v3.8.43`. تتم إضافة بوابة لكل طلب من خلال عمل البيان الجانبي ( [#5869](https://github.com/cheaper-inference/NexusAI/pull/5869) Manifest + [#5870](https://github.com/cheaper-inference/NexusAI/pull/5870) `shouldTryBifrostForRequest`)، والذي يسمح لـ `auto` بتوجيه مقدمي الخدمات المؤهلين للبيان فقط من خلال Bifrost.
+الاختيار هو** كل شيء أو لا شيء على مستوى التتابع اليوم** — لا يوجد تبديل محرك لكل مزود أو لكل طلب على `release/v3.8.43`. تتم إضافة بوابة لكل طلب من خلال عمل البيان الجانبي ( [#5869](https://github.com/kumarsumit68439-code/nexus-ai/pull/5869) Manifest + [#5870](https://github.com/kumarsumit68439-code/nexus-ai/pull/5870) `shouldTryBifrostForRequest`)، والذي يسمح لـ `auto` بتوجيه مقدمي الخدمات المؤهلين للبيان فقط من خلال Bifrost.
 
 ## تكامل لوحة المعلومات
 

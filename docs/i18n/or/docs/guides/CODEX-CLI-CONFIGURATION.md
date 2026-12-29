@@ -478,7 +478,7 @@ codex debug models --bundled       # ବଣ୍ଡଲ୍ ହୋଇଥିବା �
 | ଅଧିବେଶନ ସୁଇଚ୍ ଆକାଉଣ୍ଟ୍ / ପ୍ରମ୍ପ୍ଟ-କ୍ୟାଚ୍ କ୍ରମାଗତତା ଟର୍ନ ମଧ୍ୟରେ ହଜିଯାଏ।       | ଅଧିବେଶନ ସମ୍ବନ୍ଧୀୟ TTL ହେଉଛି `0` (ଅକ୍ଷମ)                                            | `sessionAffinityTtlMs`   |
 | କ client ଣସି ଗ୍ରାହକ-ମୁହାଁ ପ୍ରମ୍ପ୍ଟ ସହିତ ସଂଯୋଗ ମଧ୍ୟ-ଯୁକ୍ତିଯୁକ୍ତ ଭାବରେ ମରିଯାଏ। | ଷ୍ଟ୍ରିମ୍ ନିଷ୍କ୍ରିୟ ୱାଚଡଗ୍ 10 ମିନିଟ୍ ପରେ କ up ଣସି ଅପଷ୍ଟ୍ରିମ୍ ଖଣ୍ଡ ସହିତ ଗୁଳି ଚଳାଇଲା। | `STREAM_IDLE_TIMEOUT_MS` |
 
-ସମ୍ବନ୍ଧିତ ଆଲୋଚନା: [#7126](https://github.com/cheaper-inference/NexusAI/discussions/7126) (ଲମ୍ବା ଟାସ୍କ ଡ୍ରପ୍), [#5718](https://github.com/cheaper-inference/NexusAI/discussions/5718) (କାହିଁକି ସମ୍ପର୍କ ଡିଫଲ୍ଟ ହୁଏ)। ଟ୍ରାକିଂ: [#7287](https://github.com/cheaper-inference/NexusAI/issues/7287)
+ସମ୍ବନ୍ଧିତ ଆଲୋଚନା: [#7126](https://github.com/kumarsumit68439-code/nexus-ai/discussions/7126) (ଲମ୍ବା ଟାସ୍କ ଡ୍ରପ୍), [#5718](https://github.com/kumarsumit68439-code/nexus-ai/discussions/5718) (କାହିଁକି ସମ୍ପର୍କ ଡିଫଲ୍ଟ ହୁଏ)। ଟ୍ରାକିଂ: [#7287](https://github.com/kumarsumit68439-code/nexus-ai/issues/7287)
 
 ### 1। ଅଧିବେଶନ ଆଫିନିଟି — ଗୋଟିଏ ଖାତାକୁ ଗୋଟିଏ ବାର୍ତ୍ତାଳାପ।
 

@@ -168,8 +168,8 @@ Tabbatar an kunna `copilot-m365-web` a ciki** Dashboard → Masu bayarwa** . Ana
 
 ## Nassoshi
 
-- Maudu'i: [#12779](https://github.com/cheaper-inference/NexusAI/issues/12779)
-- Tattaunawa: [#12756](https://github.com/cheaper-inference/NexusAI/discussions/12756)
+- Maudu'i: [#12779](https://github.com/kumarsumit68439-code/nexus-ai/issues/12779)
+- Tattaunawa: [#12756](https://github.com/kumarsumit68439-code/nexus-ai/discussions/12756)
 - Source: `src/shared/constants/providers/web-cookie.ts` (ma'anar mai bayarwa)
 - HAR da: `src/shared/utils/m365HarImport.ts`
 - Filayen shaida: `src/shared/providers/webSessionCredentials.ts`

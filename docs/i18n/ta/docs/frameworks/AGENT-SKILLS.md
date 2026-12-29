@@ -17,7 +17,7 @@
 - ஏ** நியமன ID** (`omni-auth`, `cli-serve`, முதலியன)
 - ஏ**SKILL.md** YAML ஃப்ரண்ட்மேட்டர் (`name`, `description`) + ரிச் மார்க் டவுன் பாடியுடன் `skills/{id}/SKILL.md` இல் கோப்பு
 - **REST இறுதிப்புள்ளிகள்** (API திறன்கள்) அல்லது**CLI துணைக் கட்டளைகள்** (CLI திறன்கள்) OpenAPI ஸ்பெக் மற்றும் CLI பதிவேட்டில் இருந்து பெறப்பட்டது
-- ஏ**GitHub மூல URL** நேரடி பெறுவதற்கு: `https://raw.githubusercontent.com/cheaper-inference/NexusAI/refs/heads/main/skills/{id}/SKILL.md`
+- ஏ**GitHub மூல URL** நேரடி பெறுவதற்கு: `https://raw.githubusercontent.com/kumarsumit68439-code/nexus-ai/refs/heads/main/skills/{id}/SKILL.md`
 
 ---
 
@@ -243,7 +243,7 @@ table = resp.json()["result"]["artifacts"][0]["content"]
 ### 4. நேரடி GitHub மூல பெறுதல் (சர்வர் தேவையில்லை)
 
 ```bash
-BASE="https://raw.githubusercontent.com/cheaper-inference/NexusAI/refs/heads/main/skills"
+BASE="https://raw.githubusercontent.com/kumarsumit68439-code/nexus-ai/refs/heads/main/skills"
 curl "${BASE}/omni-providers/SKILL.md"
 ```
 

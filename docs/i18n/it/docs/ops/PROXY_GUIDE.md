@@ -276,7 +276,7 @@ Ciò accade una volta al primo avvio dopo l'aggiornamento. Usa `migrateLegacyPro
 
 ## 1proxyMercato proxy gratuito
 
-> 🆕** Contributo di [@oyi77](https://github.com/oyi77)** — PR [#1847](https://github.com/cheaper-inference/NexusAI/pull/1847) (Problema [#1788](https://github.com/cheaper-inference/NexusAI/issues/1788) )
+> 🆕** Contributo di [@oyi77](https://github.com/oyi77)** — PR [#1847](https://github.com/kumarsumit68439-code/nexus-ai/pull/1847) (Problema [#1788](https://github.com/kumarsumit68439-code/nexus-ai/issues/1788) )
 
 NexusAI si integra con il** [1 procura](https://1proxy-api.aitradepulse.com)** piattaforma comunitaria a cui fornire l'accesso** centinaia di proxy gratuiti e convalidati** da tutto il mondo. Questo è perfetto per gli utenti che non dispongono di una propria infrastruttura proxy.
 

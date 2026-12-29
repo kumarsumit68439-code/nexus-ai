@@ -22,7 +22,7 @@ Thank you for your interest in contributing! This guide covers everything you ne
 ### I-clone at I-install
 
 ```bash
-git clone https://github.com/cheaper-inference/NexusAI.git
+git clone https://github.com/kumarsumit68439-code/nexus-ai.git
 cd NexusAI
 npm ci --ignore-scripts
 npm run setup:dev
@@ -408,7 +408,7 @@ Sumulat ng mga unit test sa `tests/unit/` na sumasaklaw, bilang minimum, sa:
 
 6. Buksan ang PR at idagdag `Closes #<issue>` sa paglalarawan nito.
 
-[Mag-ulat ng pagbabago sa isang libreng plano](https://github.com/cheaper-inference/NexusAI/issues/new?template=free_tier_change.yml). Kapag naka-enable ang pagsusulat ng isyu, magbubukas ang pang-araw-araw na detector ng mga `catalog-drift` na isyu na maaaring makuha ng sinuman.
+[Mag-ulat ng pagbabago sa isang libreng plano](https://github.com/kumarsumit68439-code/nexus-ai/issues/new?template=free_tier_change.yml). Kapag naka-enable ang pagsusulat ng isyu, magbubukas ang pang-araw-araw na detector ng mga `catalog-drift` na isyu na maaaring makuha ng sinuman.
 
 ---
 
@@ -447,4 +447,4 @@ Pagkatapos, gamitin ang mga skill na `/deploy-vps-*-cc`, na gumagamit ng rsync u
 - **API Sanggunian** : Tingnan [`docs/reference/API_REFERENCE.md`](docs/reference/API_REFERENCE.md)
 - **Mga doc ng seguridad** : [`docs/security/CLI_TOKEN.md`](docs/security/CLI_TOKEN.md), [`docs/security/ROUTE_GUARD_TIERS.md`](docs/security/ROUTE_GUARD_TIERS.md), [`docs/security/ERROR_SANITIZATION.md`](docs/security/ERROR_SANITIZATION.md), [`docs/security/PUBLIC_CREDS.md`](docs/security/PUBLIC_CREDS.md)
 - **Ops docs** : [`docs/ops/SQLITE_RUNTIME.md`](docs/ops/SQLITE_RUNTIME.md)
-- **Mga isyu** : [github.com/cheaper-inference/NexusAI/issues](https://github.com/cheaper-inference/NexusAI/issues)
+- **Mga isyu** : [github.com/kumarsumit68439-code/nexus-ai/issues](https://github.com/kumarsumit68439-code/nexus-ai/issues)

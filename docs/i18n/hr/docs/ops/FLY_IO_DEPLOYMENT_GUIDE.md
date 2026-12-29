@@ -89,7 +89,7 @@ flyctl version
 ### 4.1 Klonirajte kod i unesite imenik
 
 ```powershell
-git clone https://github.com/cheaper-inference/NexusAI.git
+git clone https://github.com/kumarsumit68439-code/nexus-ai.git
 cd NexusAI
 ```
 
@@ -293,7 +293,7 @@ Fly će automatski izvršiti tekuće ažuriranje strojeva.
 
 ### 9.1 Praćenje ažuriranja uzvodnog repozitorija uz očuvanje `fly.toml` vaše vilice
 
-Ako je trenutno spremište fork i želite sinkronizirati ažuriranja iz uzvodnog `https://github.com/cheaper-inference/NexusAI`, slijedite tijek rada u nastavku.
+Ako je trenutno spremište fork i želite sinkronizirati ažuriranja iz uzvodnog `https://github.com/kumarsumit68439-code/nexus-ai`, slijedite tijek rada u nastavku.
 
 Prvo provjerite svoje daljinske upravljače:
 
@@ -309,7 +309,7 @@ Trebali biste vidjeti barem:
 Ako `upstream` nije konfiguriran, dodajte ga:
 
 ```powershell
-git remote add upstream https://github.com/cheaper-inference/NexusAI.git
+git remote add upstream https://github.com/kumarsumit68439-code/nexus-ai.git
 ```
 
 Prije sinkronizacije s upstreamom, dohvatite najnovije obveze i oznake:

@@ -1,6 +1,6 @@
 // tests/unit/security-remediation-20998.test.mjs
 //
-// Regression guards for the four remediations of issue #20998 (release/v3.8.55
+// Regression guards for the four remediations of issue #20998 (release/v1.0.0
 // security gate, base commit 5ffa68e835442a12ed1204a2eebf4076c298aecb):
 //
 //   1. P1 — undici 8.12.3 / 7.30.1 are affected by CVE-2026-116592

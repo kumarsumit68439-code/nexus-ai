@@ -226,7 +226,7 @@ Avast and AVG run a heuristic that flags plain-text/Markdown files containing ma
      [System.IO.File]::ReadAllBytes("$PWD\NexusAI.Setup.<version>.exe"))
    [Convert]::ToBase64String($b)
    ```
-   આઉટપુટ `latest.yml` → `sha512` સાથે મેળ ખાતું હોવું જોઈએ. જો તે ન થાય, તો ફાઇલને કાઢી નાખો અને ફક્ત [GitHub પ્રકાશન પૃષ્ઠ](https://github.com/cheaper-inference/NexusAI/releases) પરથી જ ફરીથી ડાઉનલોડ કરો.
+   આઉટપુટ `latest.yml` → `sha512` સાથે મેળ ખાતું હોવું જોઈએ. જો તે ન થાય, તો ફાઇલને કાઢી નાખો અને ફક્ત [GitHub પ્રકાશન પૃષ્ઠ](https://github.com/kumarsumit68439-code/nexus-ai/releases) પરથી જ ફરીથી ડાઉનલોડ કરો.
 2. **પુનઃસ્થાપિત + બાકાત** — ક્વોરેન્ટાઇનમાંથી રોલ્ડ-બેક વસ્તુઓને પુનઃસ્થાપિત કરો અને `%LOCALAPPDATA%\Programs\NexusAI` (કેસ્પરસ્કી → સેટિંગ્સ → થ્રેટ્સ અને એક્સક્લુઝન) માટે એક બાકાત ઉમેરો, પછી ફરીથી ઇન્સ્ટોલ કરો.
 3. **ખોટા પોઝિટિવની જાણ કરો** — <https://opentip.kaspersky.com/>. વપરાશકર્તા દ્વારા સબમિટ કરાયેલા FP અહેવાલો વાસ્તવમાં મંજૂર સૂચિને ઝડપી બનાવે છે.
 
@@ -409,7 +409,7 @@ v3.8.0 _પહેલાં_ ઇમ્પોર્ટ કરાયેલા ક�
 2. **કાયમી ઉકેલ:** તમારા `docker run` કમાન્ડમાં `-p 127.0.0.1:20128:20128` વાપરીને સ્પષ્ટપણે IPv4 સાથે બાઇન્ડ કરો:
    ```bash
    docker run -d --name nexusai --restart unless-stopped --stop-timeout 40 \
-     -p 127.0.0.1:20128:20128 -v nexusai-data:/app/data cheaperinference/nexusai:latest
+     -p 127.0.0.1:20128:20128 -v nexusai-data:/app/data kumarsumit68439-code/nexusai:latest
    ```
    આ IPv4 બાઇન્ડને ફરજિયાત બનાવે છે અને પ્રૉક્સીને હોસ્ટનાં તમામ ઇન્ટરફેસ પર ખુલ્લું મૂકવાનું પણ ટાળે છે.
 
@@ -808,7 +808,7 @@ nexusai serve --ready-timeout 180000
 
 ## હજુ અટવાયું છે?
 
-- **GitHub મુદ્દાઓ** : [github.com/cheaper-inference/NexusAI/issues](https://github.com/cheaper-inference/NexusAI/issues)
+- **GitHub મુદ્દાઓ** : [github.com/kumarsumit68439-code/nexus-ai/issues](https://github.com/kumarsumit68439-code/nexus-ai/issues)
 - **આર્કિટેક્ચર** : આંતરિક વિગતો માટે [`docs/architecture/ARCHITECTURE.md`](../architecture/ARCHITECTURE.md) જુઓ
 - **API સંદર્ભ** : બધા અંતિમ બિંદુઓ માટે [`docs/reference/API_REFERENCE.md`](../reference/API_REFERENCE.md) જુઓ
 - **આરોગ્ય ડેશબોર્ડ** : તપાસો** ડેશબોર્ડ → આરોગ્ય** રીઅલ-ટાઇમ સિસ્ટમ સ્થિતિ માટે

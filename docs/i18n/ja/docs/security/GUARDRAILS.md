@@ -726,7 +726,7 @@ interface GuardrailContext {
 5つの入力元はすべて統合され、2つのヘッダーも含まれます。`x-nexusai-disabled-guardrails` と
 `x-disabled-guardrails` の両方を送信すると、それぞれのリストの和集合に含まれるガードレールが
 スキップされます。また、空のモダンヘッダーによって従来のヘッダーが隠されることもなくなりました
-（[#16412](https://github.com/cheaper-inference/NexusAI/issues/16412)、[#16805](https://github.com/cheaper-inference/NexusAI/pull/16805) で修正）。
+（[#16412](https://github.com/kumarsumit68439-code/nexus-ai/issues/16412)、[#16805](https://github.com/kumarsumit68439-code/nexus-ai/pull/16805) で修正）。
 
 値には文字列の配列またはカンマ区切りの文字列を指定できます。名前はトリミングされ、
 小文字の kebab-case に正規化されます（`pii_masker` → `pii-masker`）。空の要素は削除されます。
@@ -740,15 +740,15 @@ interface GuardrailContext {
 （`src/middleware/promptInjectionGuard.ts`）は、呼び出し元が制御する無効化リストを一切指定せずに
 `evaluatePromptInjection()` を呼び出します（以前使用されていた不要な
 `resolveDisabledGuardrails({ body })` 呼び出しは
-[#16934](https://github.com/cheaper-inference/NexusAI/pull/16934) で削除されました）。
+[#16934](https://github.com/kumarsumit68439-code/nexus-ai/pull/16934) で削除されました）。
 そのため、`prompt-injection` を無効化するリクエストも `block` モードでは拒否されます。これは意図された動作です。
 無効化チャネルは呼び出し元が制御できます（リクエストボディ、メタデータ、ヘッダー）。
 そのため、呼び出し元がオペレーターによって設定されたセキュリティ制御を無効化できてはなりません
-（[#16413](https://github.com/cheaper-inference/NexusAI/issues/16413)）。
-[#16412](https://github.com/cheaper-inference/NexusAI/issues/16412) によるヘッダーの和集合化は、
+（[#16413](https://github.com/kumarsumit68439-code/nexus-ai/issues/16413)）。
+[#16412](https://github.com/kumarsumit68439-code/nexus-ai/issues/16412) によるヘッダーの和集合化は、
 スキップされるレジストリのガードレールを変更するだけであり、クライアントがミドルウェアを
 バイパスできるようにするものではありません。キー単位およびグループ単位で必須となる
-ガードレールポリシーは、v4 RFC の[#16417](https://github.com/cheaper-inference/NexusAI/issues/16417)で追跡されています。
+ガードレールポリシーは、v4 RFC の[#16417](https://github.com/kumarsumit68439-code/nexus-ai/issues/16417)で追跡されています。
 [適用範囲と制限](#coverage-and-limits)を参照してください。
 
 ## 実行順序
@@ -789,14 +789,14 @@ interface GuardrailContext {
   `/v1/audio/*`、`/v1/videos/generations`、`/v1/music/generations`、
   `/v1/rerank`、`/v1/search`、`/v1/moderations`）は、レジストリに到達することがありません。PII マスキング、認証情報マスキング、モダリティブリッジはそこで実行されません。実行されるチェックは、レガシーのインジェクションガードミドルウェアのみです。
 - **ストリーミングレスポンス**には post-call ガードレールが適用されません。`pii-masker` や `credential-masker` による post-call 処理も、post-call ブロックもありません。適用されるのはストリーミング PII 変換のみです（`PII_RESPONSE_SANITIZATION` が有効な場合）。ストリーミングレスポンスでエコーバックされた認証情報は、マスキングされません。
-- **無効化チャンネルとミドルウェアの関係（意図された設計）:** ミドルウェアは、呼び出し元が制御する無効化リストを渡さず、独自に `evaluatePromptInjection()` を呼び出してプロンプトインジェクションを評価します。`block` モードは必須の境界であり、チャットファミリーのルートを含め、呼び出し元が制御する無効化によって回避することはできません（[#16413](https://github.com/cheaper-inference/NexusAI/issues/16413)）。`prompt-injection` を無効にすると、レジストリのガードレールのみがスキップされます。
+- **無効化チャンネルとミドルウェアの関係（意図された設計）:** ミドルウェアは、呼び出し元が制御する無効化リストを渡さず、独自に `evaluatePromptInjection()` を呼び出してプロンプトインジェクションを評価します。`block` モードは必須の境界であり、チャットファミリーのルートを含め、呼び出し元が制御する無効化によって回避することはできません（[#16413](https://github.com/kumarsumit68439-code/nexus-ai/issues/16413)）。`prompt-injection` を無効にすると、レジストリのガードレールのみがスキップされます。
 
 ### post-call の前にレスポンスを参照する処理
 
 非ストリーミング経路の順序は、メモリ抽出 → 組み込みツールの実行 → post-call ガードレール → post-call ブロック終了 → セマンティックキャッシュへの保存です。
 
 - **メモリ抽出**と**ツール実行**は、post-call ガードレールによって書き換えまたはブロックされる前のレスポンスを参照します。
-  [#16401](https://github.com/cheaper-inference/NexusAI/pull/16401) 以降、`PII_RESPONSE_SANITIZATION` が有効な場合、メモリ抽出では抽出したテキストを `sanitizePII` に通します（ストリーミングと非ストリーミングの両方）。ただし、post-call で後からブロックされるレスポンスも、すでにメモリとツールに渡されています。
+  [#16401](https://github.com/kumarsumit68439-code/nexus-ai/pull/16401) 以降、`PII_RESPONSE_SANITIZATION` が有効な場合、メモリ抽出では抽出したテキストを `sanitizePII` に通します（ストリーミングと非ストリーミングの両方）。ただし、post-call で後からブロックされるレスポンスも、すでにメモリとツールに渡されています。
 - **セマンティックキャッシュ**は post-call の後にレスポンスを保存するため、書き換え後のレスポンスが保存され、ブロックされたレスポンスがキャッシュされることはありません。キャッシュエントリは API キーごとにキー付けされます。
 
 ## 構成
@@ -909,7 +909,7 @@ Injection-guard（`createInjectionGuard` / `withInjectionGuard`）は、ユー�
 
 テキスト抽出 (`extractMessageContents`) は、 `messages`/`input`/`prompt`/`query` + `documents`/`instructions`/`system`をカバーします。ツールの結果は、チャット`role: "tool"`メッセージ、 Claude `tool_result`ブロック、および応答アイテム ( `*_output`アイテムの`output`フィールド、 `mcp_call`、 `file_search_call`、 `code_interpreter_call`。 `src/shared/utils/responsesToolOutput.ts`を参照) の 3 つのリクエスト形式で読み取られます。
 
-**レッドチームテスト（毎晩、`nightly-llm-security.yml`）：** promptfoo は、`INJECTION_GUARD_MODE=block` において各ルートが OWASP-LLM コーパスをブロックすることを検証します。garak はプローブを実行します（シークレットがない場合はスキップ）。`moderations` は一貫性のために含まれています。ブロックモードは必須の境界です。`evaluatePromptInjection()` はミドルウェアが渡すリクエスト単位の無効化リストを無視するため、`disabledGuardrails` によってルートがこの検査の対象外になることはありません（[#16413](https://github.com/cheaper-inference/NexusAI/issues/16413)）。
+**レッドチームテスト（毎晩、`nightly-llm-security.yml`）：** promptfoo は、`INJECTION_GUARD_MODE=block` において各ルートが OWASP-LLM コーパスをブロックすることを検証します。garak はプローブを実行します（シークレットがない場合はスキップ）。`moderations` は一貫性のために含まれています。ブロックモードは必須の境界です。`evaluatePromptInjection()` はミドルウェアが渡すリクエスト単位の無効化リストを無視するため、`disabledGuardrails` によってルートがこの検査の対象外になることはありません（[#16413](https://github.com/kumarsumit68439-code/nexus-ai/issues/16413)）。
 
 毎晩のワークフロー（`.github/workflows/nightly-llm-security.yml`、cron + 手動ディスパッチ）には、次の 2 つのジョブがあります。
 

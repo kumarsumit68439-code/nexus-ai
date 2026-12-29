@@ -121,7 +121,7 @@
 
 ## 4. `/v1/responses` طويلة ذات عملية واحدة (إرتفاع صحي)
 
-أضاف [#10437](https://github.com/cheaper-inference/NexusAI/pull/10437) `tryAcquireHealthyHeadroom` لذلك يتم قبول طلب ثانٍ ثقيل هيكليًا عندما تكون الكومة أقل من `NEXUSAI_CHAT_ADMISSION_HEAP_SHED_RATIO`. يستخدم مسار BYTE الذي يستخدمه `admitChatRequest` (الأجسام ≥ `NEXUSAI_CHAT_LARGE_BODY_BYTES`، الافتراضي 256 KiB، بما في ذلك `POST /v1/responses`) المسار** نفس** يهرب.
+أضاف [#10437](https://github.com/kumarsumit68439-code/nexus-ai/pull/10437) `tryAcquireHealthyHeadroom` لذلك يتم قبول طلب ثانٍ ثقيل هيكليًا عندما تكون الكومة أقل من `NEXUSAI_CHAT_ADMISSION_HEAP_SHED_RATIO`. يستخدم مسار BYTE الذي يستخدمه `admitChatRequest` (الأجسام ≥ `NEXUSAI_CHAT_LARGE_BODY_BYTES`، الافتراضي 256 KiB، بما في ذلك `POST /v1/responses`) المسار** نفس** يهرب.
 
 هذا هو المدعوم** عملية واحدة** وصفة لأكثر من اثنين من SSE `/v1/responses` طويلين متزامنين: رفع الإرتفاع الصحي الأساسي + فقط بقدر ما تسمح به الكومة وميزانية البايت على متن الطائرة (`NEXUSAI_CHAT_MAX_INFLIGHT_BYTES` / #10110) على مستوى العملية. العشرات من عملاء SSE الطويلين (40-50) هو سؤال يتعلق بميزانية الذاكرة، وليس الحد الأقصى للمنتج "الحد الأقصى 2". لا تزال الكومة المضغوطة تتساقط مع `503` القابل لإعادة المحاولة، لذا لا يعود #7849.
 

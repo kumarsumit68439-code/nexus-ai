@@ -290,7 +290,7 @@ Promocije zahtijevaju `live` u zaglavlju i vraćaju `wrong_tier` za bilo koju dr
 
 `GET /health` feed-a prijavljuje `starGate` sa `mode` (`off` ili `enforce`) i `enforceAfter` (vremenska oznaka ili `null`). Pristup se mijenja samo kada server feeda postavi `mode` na `enforce` i bilo koja `enforceAfter` vremenska oznaka je dostignuta. Sa `enforceAfter` postavljenim na `null`, primjena počinje odmah.
 
-Kada provedba počne, ažuriranja kataloga uživo, promocije, ponude i Intel zahtijevaju zvjezdicu na [NexusAI GitHub spremištu](https://github.com/cheaper-inference/NexusAI). Javne stranice, ukupni katalozi i metodologija, preporuke i zdravlje hrane su otvoreni bez zvjezdice. Katalog izdanja također ostaje dostupan. Usmjeravanje, `/v1/models` i `auto` koriste katalog izdanja.
+Kada provedba počne, ažuriranja kataloga uživo, promocije, ponude i Intel zahtijevaju zvjezdicu na [NexusAI GitHub spremištu](https://github.com/kumarsumit68439-code/nexus-ai). Javne stranice, ukupni katalozi i metodologija, preporuke i zdravlje hrane su otvoreni bez zvjezdice. Katalog izdanja također ostaje dostupan. Usmjeravanje, `/v1/models` i `auto` koriste katalog izdanja.
 
 ### Ovlastiti i provjeriti
 
@@ -439,7 +439,7 @@ Sve Radar krajnje tačke zahtijevaju autentifikaciju putem `isAuthenticated()` (
 
 ### Kako poslati potencijalnog klijenta za promociju
 
-Upotrijebite [Radar promotivni obrazac na GitHub](https://github.com/cheaper-inference/NexusAI/issues/new?template=promotion_lead.yml) da nam kažete o ponudi provajdera. Unesite naziv provajdera, link ponude na vlastitoj web stranici i šta ponuda uključuje. Ako provajder nema stranicu ponude, povežite se na njegovu početnu stranicu i u detaljima objasnite gdje ste vidjeli ponudu.
+Upotrijebite [Radar promotivni obrazac na GitHub](https://github.com/kumarsumit68439-code/nexus-ai/issues/new?template=promotion_lead.yml) da nam kažete o ponudi provajdera. Unesite naziv provajdera, link ponude na vlastitoj web stranici i šta ponuda uključuje. Ako provajder nema stranicu ponude, povežite se na njegovu početnu stranicu i u detaljima objasnite gdje ste vidjeli ponudu.
 
 Dodajte krajnji datum ako ga znate, gdje ste vidjeli ponudu i zaseban izvorni link ako ga imate. Ispunite obje potvrde. Polje za potvrdu nagrade nije obavezno. Polja vezana za preporuke i termini programa preporuke su opciona i javna.
 

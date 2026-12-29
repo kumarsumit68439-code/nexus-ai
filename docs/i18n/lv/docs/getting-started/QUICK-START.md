@@ -21,15 +21,15 @@ npm install -g nexusai
 ### B variants: Docker
 
 ```bash
-docker run -d --name nexusai -p 20128:20128 cheaperinference/nexusai:latest
+docker run -d --name nexusai -p 20128:20128 kumarsumit68439-code/nexusai:latest
 ```
 
-`:latest` ir visaugstākais** publicēts** stabils SemVer. Tā dara** nē** izsekot git `main`. Piespraust `cheaperinference/nexusai:X.Y.Z` GitOps. Skatiet [sadaļu Attēlu atzīmes/izlaiduma kanāli](../guides/DOCKER_GUIDE.md#release-channels).
+`:latest` ir visaugstākais** publicēts** stabils SemVer. Tā dara** nē** izsekot git `main`. Piespraust `kumarsumit68439-code/nexusai:X.Y.Z` GitOps. Skatiet [sadaļu Attēlu atzīmes/izlaiduma kanāli](../guides/DOCKER_GUIDE.md#release-channels).
 
 ### C iespēja: no avota
 
 ```bash
-git clone https://github.com/cheaper-inference/NexusAI.git
+git clone https://github.com/kumarsumit68439-code/nexus-ai.git
 cd NexusAI
 npm install
 npm run dev
@@ -164,4 +164,4 @@ NexusAI automātiski izlaiž pakalpojumu sniedzējus, kuru darbība neizdodas, u
 
 - **[Problēmu novēršana](../guides/TROUBLESHOOTING.md)** — Biežākās problēmas un to labojumi
 - **[Discord](https://discord.gg/U47eFqAXCn)** — Kopienas atbalsts
-- **[GitHub problēmas](https://github.com/cheaper-inference/NexusAI/issues)** — Ziņot par kļūdām
+- **[GitHub problēmas](https://github.com/kumarsumit68439-code/nexus-ai/issues)** — Ziņot par kļūdām

@@ -192,7 +192,7 @@ Puncte de atingere:
 
 - `open-sse/executors/antigravity.ts` — citește `process.env.ANTIGRAVITY_CREDITS`
 - `src/lib/oauth/providers/antigravity.ts` — acreditare instalatii sanitare
-- Raportul original al incidentului: Discuție [#1183](https://github.com/cheaper-inference/NexusAI/discussions/1183)
+- Raportul original al incidentului: Discuție [#1183](https://github.com/kumarsumit68439-code/nexus-ai/discussions/1183)
 
 ### Opțional Go TLS sidecar pentru profilul `cli`
 

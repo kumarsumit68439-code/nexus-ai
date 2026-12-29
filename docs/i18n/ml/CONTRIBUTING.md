@@ -27,7 +27,7 @@ UI/UX, i18n, CLI, ഡാറ്റാബേസ്, ബിൽഡ്/ഡിപ്�
 ### ക്ലോൺ & ഇൻസ്റ്റാൾ ചെയ്യുക
 
 ```bash
-git clone https://github.com/cheaper-inference/NexusAI.git
+git clone https://github.com/kumarsumit68439-code/nexus-ai.git
 cd NexusAI
 npm ci --ignore-scripts
 npm run setup:dev
@@ -410,7 +410,7 @@ Handler/executor-കൾക്കുള്ളിൽ, ക്ലയന്റില�
 
 6. PR തുറന്ന് അതിൻ്റെ വിവരണത്തിലേക്ക് `Closes #<issue>` ചേർക്കുക.
 
-[ഒരു സൗജന്യ പ്ലാനിലേക്കുള്ള മാറ്റം റിപ്പോർട്ട് ചെയ്യുക](https://github.com/cheaper-inference/NexusAI/issues/new?template=free_tier_change.yml). ഇഷ്യൂ റൈറ്റിംഗ് പ്രവർത്തനക്ഷമമാക്കുമ്പോൾ, ഡെയ്ലി ഡിറ്റക്ടർ ആർക്കും എടുക്കാവുന്ന `catalog-drift` പ്രശ്നങ്ങൾ തുറക്കുന്നു.
+[ഒരു സൗജന്യ പ്ലാനിലേക്കുള്ള മാറ്റം റിപ്പോർട്ട് ചെയ്യുക](https://github.com/kumarsumit68439-code/nexus-ai/issues/new?template=free_tier_change.yml). ഇഷ്യൂ റൈറ്റിംഗ് പ്രവർത്തനക്ഷമമാക്കുമ്പോൾ, ഡെയ്ലി ഡിറ്റക്ടർ ആർക്കും എടുക്കാവുന്ന `catalog-drift` പ്രശ്നങ്ങൾ തുറക്കുന്നു.
 
 ---
 
@@ -449,4 +449,4 @@ VPS വിന്യാസങ്ങൾക്കായി, `npm run build` എന�
 - **API റഫറൻസ്** : [`docs/reference/API_REFERENCE.md`](docs/reference/API_REFERENCE.md) കാണുക
 - **സുരക്ഷാ ഡോക്സ്** : [`docs/security/CLI_TOKEN.md`](docs/security/CLI_TOKEN.md), [`docs/security/ROUTE_GUARD_TIERS.md`](docs/security/ROUTE_GUARD_TIERS.md), [`docs/security/ERROR_SANITIZATION.md`](docs/security/ERROR_SANITIZATION.md), [`docs/security/PUBLIC_CREDS.md`](docs/security/PUBLIC_CREDS.md)
 - **Ops ഡോക്സ്** : [`docs/ops/SQLITE_RUNTIME.md`](docs/ops/SQLITE_RUNTIME.md)
-- **പ്രശ്നങ്ങൾ** : [github.com/cheaper-inference/NexusAI/issues](https://github.com/cheaper-inference/NexusAI/issues)
+- **പ്രശ്നങ്ങൾ** : [github.com/kumarsumit68439-code/nexus-ai/issues](https://github.com/kumarsumit68439-code/nexus-ai/issues)

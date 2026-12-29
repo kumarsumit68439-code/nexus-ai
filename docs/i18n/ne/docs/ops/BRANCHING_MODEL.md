@@ -52,7 +52,7 @@ flowchart LR
 तपाईले चाहानु भएको शाखा मर्जयोग्य छ भनी मान्नु अघि खुला फ्रिजको लागि जाँच गर्नुहोस्:
 
 ```bash
-gh issue list --repo cheaper-inference/NexusAI --label release-freeze --state open
+gh issue list --repo kumarsumit68439-code/nexus-ai --label release-freeze --state open
 ```
 
 मर्ज मेकानिक्स (मालिक `queue` लेबल → Mergify) लाई [MERGE_TRAIN.md](./MERGE_TRAIN.md) मा दस्तावेज गरिएको छ।

@@ -26,8 +26,8 @@ it("formats pull counts and promotes rounded values to the next unit", () => {
 
 it("sums the public pull counts from both Docker Hub repositories", async () => {
   const urls = new Map([
-    ["https://hub.docker.com/v2/repositories/diegosouzapw/nexusai/", 2_114_144],
-    ["https://hub.docker.com/v2/repositories/cheaperinference/nexusai/", 5_568],
+    ["https://hub.docker.com/v2/repositories/kumarsumit68439-code/nexusai/", 2_114_144],
+    ["https://hub.docker.com/v2/repositories/kumarsumit68439-code/nexusai/", 5_568],
   ]);
   const called: string[] = [];
   const result = await fetchDockerPullCounts({
@@ -40,7 +40,7 @@ it("sums the public pull counts from both Docker Hub repositories", async () => 
   assert.deepEqual(called.sort(), [...urls.keys()].sort());
   assert.deepEqual(result, {
     total: 2_119_712,
-    counts: { "diegosouzapw/nexusai": 2_114_144, "cheaperinference/nexusai": 5_568 },
+    counts: { "kumarsumit68439-code/nexusai": 2_114_144, "kumarsumit68439-code/nexusai": 5_568 },
   });
 });
 

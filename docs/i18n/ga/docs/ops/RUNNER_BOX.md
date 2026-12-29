@@ -63,7 +63,7 @@ próiseas oibre go bhfuil an jab curtha ar ceal agus téann an t-éisteoir ar l�
 Fágann `KillMode=process` réamhshocraithe an reathaí `Runner.Worker → npm → next-build`
 beo nuair a stoptar nó a atosaítear aonad — leanann tógáil dhílleachta uirthi ag ídiú RAM agus
 CPU gan aon jab ceangailte léi. Tá forlíontán ag gach aonad NexusAI
-(`/etc/systemd/system/actions.runner.diegosouzapw-NexusAI.<name>.service.d/10-killmode.conf`)
+(`/etc/systemd/system/actions.runner.kumarsumit68439-code-NexusAI.<name>.service.d/10-killmode.conf`)
 ina bhfuil `KillMode=mixed`: SIGTERM chuig an éisteoir ar dtús, SIGKILL chuig an cgroup iomlán ag
 `TimeoutStop`. Tagann sé i bhfeidhm an chéad uair eile a atosaítear an t-aonad — atosaigh **reathaí amháin ag
 an am, agus é díomhaoin amháin**, agus an tseiceáil díomhaointis agus an t-atosú san ordú céanna.

@@ -39,7 +39,7 @@ NexusAI tarnib platvormideülese töölauarakenduse (Windows / macOS / Linux), m
 | `electron-builder` | `^26.18.0`                                                           |
 | `electron-updater` | `^6.8.11`                                                            |
 | `better-sqlite3`   | juur `^13.0.3` (Node-API eelehitab — ilma Electron ümberehitamiseta) |
-| Rakenduse versioon | `3.8.56`                                                             |
+| Rakenduse versioon | `1.0.0`                                                             |
 | Rakenduse ID       | `online.nexusai.desktop`                                           |
 | Toote nimi         | `NexusAI`                                                          |
 
@@ -208,7 +208,7 @@ Seadista `session.defaultSession.webRequest.onHeadersReceived` kaudu. Märkimisv
 
 ## Automaatne värskendus
 
-Kasutab `electron-updater` koos GitHub pakkujaga (`cheaper-inference/NexusAI`).
+Kasutab `electron-updater` koos GitHub pakkujaga (`kumarsumit68439-code/nexus-ai`).
 
 - `autoDownload = false`, `autoInstallOnAppQuit = true`
 - `update-status` IPC kaudu renderdajale edastatud sündmused: `checking`, `available`, `not-available`, `downloading` (koos `percent`), `downloaded`, `error`
@@ -327,7 +327,7 @@ Artefaktid maanduvad `electron/dist-electron/`:
 - `NexusAI-X.Y.Z-mac.dmg`, `NexusAI-X.Y.Z-arm64-mac.dmg` (macOS)
 - `NexusAI-X.Y.Z.AppImage`, `nexusai-desktop_X.Y.Z_amd64.deb` (Linux)
 
-Väljalasked avaldatakse GitHub Releases (`cheaper-inference/NexusAI`), kus `electron-updater` kontrollib ka uusi versioone.
+Väljalasked avaldatakse GitHub Releases (`kumarsumit68439-code/nexus-ai`), kus `electron-updater` kontrollib ka uusi versioone.
 
 ## Veaotsing
 

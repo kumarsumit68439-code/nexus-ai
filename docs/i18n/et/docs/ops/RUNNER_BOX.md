@@ -67,7 +67,7 @@ Runner'i vaikimisi `KillMode=process` jätab üksuse peatamisel või taaskäivit
 `Runner.Worker → npm → next-build` tööle — orvuks jäänud build jätkab RAM-i ja CPU
 tarbimist, ilma et sellega oleks seotud ühtegi tööd. Igal NexusAI'i üksusel on
 lisakonfiguratsioon
-(`/etc/systemd/system/actions.runner.diegosouzapw-NexusAI.<name>.service.d/10-killmode.conf`)
+(`/etc/systemd/system/actions.runner.kumarsumit68439-code-NexusAI.<name>.service.d/10-killmode.conf`)
 väärtusega `KillMode=mixed`: esmalt saadetakse kuulajale SIGTERM ja `TimeoutStop`
 saabumisel kogu cgroup'ile SIGKILL. See rakendub üksuse järgmisel taaskäivitamisel —
 taaskäivita **üks runner korraga ja ainult siis, kui see on jõude**, käivitades

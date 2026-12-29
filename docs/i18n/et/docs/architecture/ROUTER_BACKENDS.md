@@ -4,7 +4,7 @@
 
 ---
 
-> **Olek:** Vastu võetud ·** Kontekst:** [#5670](https://github.com/cheaper-inference/NexusAI/issues/5670), [#5603](https://github.com/cheaper-inference/NexusAI/issues/5603) ·** Leping:** `domain/routing/routerBackends.ts` (sisestatud registri — -kood maandub koos [#5868](https://github.com/cheaper-inference/NexusAI/pull/5868) )
+> **Olek:** Vastu võetud ·** Kontekst:** [#5670](https://github.com/kumarsumit68439-code/nexus-ai/issues/5670), [#5603](https://github.com/kumarsumit68439-code/nexus-ai/issues/5603) ·** Leping:** `domain/routing/routerBackends.ts` (sisestatud registri — -kood maandub koos [#5868](https://github.com/kumarsumit68439-code/nexus-ai/pull/5868) )
 
 See ADR määrab kindlaks, kuidas `ts` (native), `bifrost`, `cliproxy`, `9router` ja VibeProxy-ühilduvad mootorid on üksteisega seotud, nii et kaastöötajad ei sega enam kahte arhitektuuriliselt erinevat asja. See dokumenteerib ruuter-taustaprogrammi registri poolt kasutusele võetud trükitud registri selle mudeli ainsa tõeallikana.
 
@@ -32,7 +32,7 @@ suunamise taustaprogramm, mis oli (ajalooliselt) ainult `external`.
 
 ## Register — ainus tõeallikas
 
-`domain/routing/routerBackends.ts` leping (kood saabub [#5868](https://github.com/cheaper-inference/NexusAI/pull/5868) ) deklareerib iga mootori üks kord koos selle elutsükli, võimete, teenuse identiteedi, vaikepordi, tervisekonfiguratsiooni ja telemeetria toega. Tarbijad otsivad mootoreid `getRouterBackend(id)`, `listRouterBackends()` ja `listRouterBackendsByCapability(cap)` kaudu, mitte iga külgkorvi erikorpusega.
+`domain/routing/routerBackends.ts` leping (kood saabub [#5868](https://github.com/kumarsumit68439-code/nexus-ai/pull/5868) ) deklareerib iga mootori üks kord koos selle elutsükli, võimete, teenuse identiteedi, vaikepordi, tervisekonfiguratsiooni ja telemeetria toega. Tarbijad otsivad mootoreid `getRouterBackend(id)`, `listRouterBackends()` ja `listRouterBackendsByCapability(cap)` kaudu, mitte iga külgkorvi erikorpusega.
 
 | Taustaprogramm | Elutsükkel   | Teenindus (A-telg) | Relee taustaprogramm (B-telg) | Tervis        | Vaikimisi port |
 | -------------- | ------------ | ------------------ | ----------------------------- | ------------- | -------------- |
@@ -42,7 +42,7 @@ suunamise taustaprogramm, mis oli (ajalooliselt) ainult `external`.
 | `9router`      | `supervised` | `9router`          | — (pakkuja)                   | `/api/health` | 20130          |
 | `vibeproxy`    | `external`   | —                  | — (pakkuja adapter)           | `/v1/models`  | —              |
 
-¹ Bifrosti üleviimist `supervised` manustatud teenuseks (installable/startable alates `/api/services/bifrost/`) jälgitakse [#5817](https://github.com/cheaper-inference/NexusAI/pull/5817) ; kuni sulandumiseni on Bifrost `external` -only (juurdepääsetav ainult `BIFROST_BASE_URL` kaudu).
+¹ Bifrosti üleviimist `supervised` manustatud teenuseks (installable/startable alates `/api/services/bifrost/`) jälgitakse [#5817](https://github.com/kumarsumit68439-code/nexus-ai/pull/5817) ; kuni sulandumiseni on Bifrost `external` -only (juurdepääsetav ainult `BIFROST_BASE_URL` kaudu).
 
 `capabilities` (`chat`, `responses`, `streaming`, `tools`, `vision`, `oauth-backed`, `dashboard-embed`, `model-sync`, `native-hot-path`) laseb helistajatel filtreerida selle järgi, mida mootor tegelikult suudab, selle asemel, et ID-põhiseid harusid kodeerida.
 
@@ -83,7 +83,7 @@ Ainult relee puhverserveri tee `/api/v1/relay/chat/completions` valib väljasaat
   - `ts` / tagavarajärgne: algne `open-sse` translator/executor konveier.
 - **Jahutus:** per-`baseUrl` rikke jahtumine `bifrostCooldown.ts`.
 
-Valik on** kõik või mitte midagi täna relee tasemel** — `release/v3.8.43` ei vahetata mootorit teenusepakkuja või taotluse alusel. Päringupõhise värava lisab külgkorvi manifesti töö ( [#5869](https://github.com/cheaper-inference/NexusAI/pull/5869) manifest + [#5870](https://github.com/cheaper-inference/NexusAI/pull/5870) `shouldTryBifrostForRequest`), mis võimaldab `auto` suunata Bifrosti kaudu ainult manifesti nõuetele vastavaid pakkujaid.
+Valik on** kõik või mitte midagi täna relee tasemel** — `release/v3.8.43` ei vahetata mootorit teenusepakkuja või taotluse alusel. Päringupõhise värava lisab külgkorvi manifesti töö ( [#5869](https://github.com/kumarsumit68439-code/nexus-ai/pull/5869) manifest + [#5870](https://github.com/kumarsumit68439-code/nexus-ai/pull/5870) `shouldTryBifrostForRequest`), mis võimaldab `auto` suunata Bifrosti kaudu ainult manifesti nõuetele vastavaid pakkujaid.
 
 ## Töölaua integratsioon
 

@@ -4,7 +4,7 @@
 
 ---
 
-> **Status:** Prihvaćeno ·** Kontekst:** [#5670](https://github.com/cheaper-inference/NexusAI/issues/5670), [#5603](https://github.com/cheaper-inference/NexusAI/issues/5603) ·** Ugovor:** `domain/routing/routerBackends.ts` (ukucani — kod registra dolazi sa [#5868](https://github.com/cheaper-inference/NexusAI/pull/5868) )
+> **Status:** Prihvaćeno ·** Kontekst:** [#5670](https://github.com/kumarsumit68439-code/nexus-ai/issues/5670), [#5603](https://github.com/kumarsumit68439-code/nexus-ai/issues/5603) ·** Ugovor:** `domain/routing/routerBackends.ts` (ukucani — kod registra dolazi sa [#5868](https://github.com/kumarsumit68439-code/nexus-ai/pull/5868) )
 
 Ovaj ADR precizira kako su `ts` (nativni), `bifrost`, `cliproxy`, `9router` i VibeProxy kompatibilni motori povezani jedni s drugima, tako da saradnici prestaju spajati dvije stvari koje su arhitektonski različite. Dokumentira otkucani registar uveden radom ruter-backend-registry kao jedini izvor istine za taj model.
 
@@ -25,7 +25,7 @@ Greška koju treba izbjegavati: tretiranje "ugrađene usluge" (embedded service)
 
 ## Registar — jedini izvor istine
 
-`domain/routing/routerBackends.ts` ugovor (kod dolazi sa [#5868](https://github.com/cheaper-inference/NexusAI/pull/5868) ) deklarira svaki motor jednom, sa njegovim životnim ciklusom, mogućnostima, identitetom usluge, zadanim portom, konfiguracijom zdravlja i podrškom za telemetriju. Potrošači traže motore preko `getRouterBackend(id)`, `listRouterBackends()` i `listRouterBackendsByCapability(cap)` umjesto posebnim kućištem svake prikolice.
+`domain/routing/routerBackends.ts` ugovor (kod dolazi sa [#5868](https://github.com/kumarsumit68439-code/nexus-ai/pull/5868) ) deklarira svaki motor jednom, sa njegovim životnim ciklusom, mogućnostima, identitetom usluge, zadanim portom, konfiguracijom zdravlja i podrškom za telemetriju. Potrošači traže motore preko `getRouterBackend(id)`, `listRouterBackends()` i `listRouterBackendsByCapability(cap)` umjesto posebnim kućištem svake prikolice.
 
 | Backend     | Životni ciklus | Usluga (os A) | Pozadina releja (os B) | Zdravlje      | Zadani port |
 | ----------- | -------------- | ------------- | ---------------------- | ------------- | ----------- |
@@ -35,7 +35,7 @@ Greška koju treba izbjegavati: tretiranje "ugrađene usluge" (embedded service)
 | `9router`   | `supervised`   | `9router`     | — (provajder)          | `/api/health` | 20130       |
 | `vibeproxy` | `external`     | —             | — (adapter dobavljača) | `/v1/models`  | —           |
 
-¹ Bifrostova promocija u `supervised` ugrađenu uslugu (installable/startable iz `/api/services/bifrost/`) prati se u [#5817](https://github.com/cheaper-inference/NexusAI/pull/5817) ; dok se ne spoji, Bifrost je `external` -only (dostupan isključivo preko `BIFROST_BASE_URL`).
+¹ Bifrostova promocija u `supervised` ugrađenu uslugu (installable/startable iz `/api/services/bifrost/`) prati se u [#5817](https://github.com/kumarsumit68439-code/nexus-ai/pull/5817) ; dok se ne spoji, Bifrost je `external` -only (dostupan isključivo preko `BIFROST_BASE_URL`).
 
 `capabilities` (`chat`, `responses`, `streaming`, `tools`, `vision`, `oauth-backed`, `dashboard-embed`, `model-sync`, `native-hot-path`) dozvoljava pozivaocima da filtriraju prema onome što mašina zapravo može da uradi, a ne po tvrdom kodiranju grana po ID-u.
 
@@ -83,7 +83,7 @@ Samo relejna proxy staza `/api/v1/relay/chat/completions` bira pozadinu za otpre
   - `ts` / post-fallback: izvorni `open-sse` translator/executor cjevovod.
 - **Hlađenje:** per-`baseUrl` hlađenje kvara u `bifrostCooldown.ts`.
 
-Odabir je** sve ili ništa na nivou štafete danas** — ne postoji zamjena motora po dobavljaču ili zahtjevu na `release/v3.8.43`. Otvor po zahtjevu se dodaje radom manifesta sidecar-a ( [#5869](https://github.com/cheaper-inference/NexusAI/pull/5869) manifest + [#5870](https://github.com/cheaper-inference/NexusAI/pull/5870) `shouldTryBifrostForRequest`), koji omogućava da `auto` usmjerava samo provajdere koji ispunjavaju uslove za manifest kroz Bifrost.
+Odabir je** sve ili ništa na nivou štafete danas** — ne postoji zamjena motora po dobavljaču ili zahtjevu na `release/v3.8.43`. Otvor po zahtjevu se dodaje radom manifesta sidecar-a ( [#5869](https://github.com/kumarsumit68439-code/nexus-ai/pull/5869) manifest + [#5870](https://github.com/kumarsumit68439-code/nexus-ai/pull/5870) `shouldTryBifrostForRequest`), koji omogućava da `auto` usmjerava samo provajdere koji ispunjavaju uslove za manifest kroz Bifrost.
 
 ## Integracija dashboarda
 

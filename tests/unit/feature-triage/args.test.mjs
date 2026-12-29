@@ -9,7 +9,7 @@ describe("parseArgs", () => {
   });
 
   it("applies defaults when args/env missing", () => {
-    const args = parseArgs(["--owner", "diegosouzapw", "--repo", "NexusAI"], {});
+    const args = parseArgs(["--owner", "kumarsumit68439-code", "--repo", "NexusAI"], {});
     assert.equal(args.quarantineDays, 14);
     assert.equal(args.overrideThumbs, 5);
     assert.equal(args.overrideCommenters, 3);

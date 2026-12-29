@@ -133,7 +133,7 @@ Lori ibeere ti kii ṣe ṣiṣanwọle, kini o ṣẹlẹ lẹhin awọn ipe aw
 - **Pa asia (aiyipada).** NexusAI nṣiṣẹ awọn olorijori ati afikun awọn esi si esi, bi apejuwe ninu [Ọpa Ipe Interception](#tool-call-interception), sugbon o ko ni pe awọn awoṣe lẹẹkansi, ki awọn awoṣe kò ri esi. Lori Iwiregbe Ipari idahun naa tun pari pẹlu ipe ohun elo awoṣe (`finish_reason: "tool_calls"`) o si gbejade ni `tool_results`. Lati tẹsiwaju, alabara ni lati fi abajade ranṣẹ pada funrararẹ.
 - **Flag lori.** Fun Awọn Iwiregbe Iwiregbe (`/v1/chat/completions`) ati Awọn ifiranṣẹ Anthropic (`/v1/messages`), NexusAI firanṣẹ awọn esi olorijori pada si awoṣe ki o da idahun atẹle awoṣe pada (`src/lib/skills/serverOwnedToolLoop.ts`). O ṣe ni pupọ julọ awọn ipe atẹle 3 (`MAX_FOLLOW_UPS`) laarin isuna 120-aaya (`LOOP_BUDGET_MS`). Lupu naa duro ni kutukutu, ati idahun gbejade awọn abajade oye ti a pejọ titi di isisiyi, nigbati awoṣe tun pe ohun elo kan ti alabara kede, nigbati iṣelọpọ ohun elo ba de opin iwọn rẹ, tabi nigbati kika atẹle tabi isuna akoko ba jade.
 
-Loop naa nṣiṣẹ fun APIs meji yẹn nikan. Ko ṣiṣẹ fun awọn ibeere ṣiṣanwọle tabi fun Awọn idahun API (`/v1/responses`), ohunkohun ti asia sọ (`open-sse/handlers/chatCore/serverOwnedToolLoopGate.ts`). Ṣiṣe rẹ lori awọn ibeere ṣiṣanwọle jẹ tọpinpin ni [#22478](https://github.com/cheaper-inference/NexusAI/issues/22478).
+Loop naa nṣiṣẹ fun APIs meji yẹn nikan. Ko ṣiṣẹ fun awọn ibeere ṣiṣanwọle tabi fun Awọn idahun API (`/v1/responses`), ohunkohun ti asia sọ (`open-sse/handlers/chatCore/serverOwnedToolLoopGate.ts`). Ṣiṣe rẹ lori awọn ibeere ṣiṣanwọle jẹ tọpinpin ni [#22478](https://github.com/kumarsumit68439-code/nexus-ai/issues/22478).
 
 ---
 

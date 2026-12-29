@@ -4,7 +4,7 @@
 
 ---
 
-> **Vəziyyət:** Qəbul edilib ·** Kontekst:** [#5670](https://github.com/cheaper-inference/NexusAI/issues/5670), [#5603](https://github.com/cheaper-inference/NexusAI/issues/5603) ·** Müqavilə:** `domain/routing/routerBackends.ts` (yazılan reyestr — kodu [#5868](https://github.com/cheaper-inference/NexusAI/pull/5868) ilə yerləşir)
+> **Vəziyyət:** Qəbul edilib ·** Kontekst:** [#5670](https://github.com/kumarsumit68439-code/nexus-ai/issues/5670), [#5603](https://github.com/kumarsumit68439-code/nexus-ai/issues/5603) ·** Müqavilə:** `domain/routing/routerBackends.ts` (yazılan reyestr — kodu [#5868](https://github.com/kumarsumit68439-code/nexus-ai/pull/5868) ilə yerləşir)
 
 Bu ADR `ts` (doğma), `bifrost`, `cliproxy`, `9router` və VibeProxy uyğun mühərriklərin bir-biri ilə necə əlaqəli olduğunu müəyyənləşdirir, buna görə də ianəçilər memarlıq baxımından fərqli olan iki şeyi birləşdirməyi dayandırırlar. O, marşrutlaşdırıcı-backend-reyestr işinin təqdim etdiyi tipli reyestri həmin model üçün yeganə həqiqət mənbəyi kimi sənədləşdirir.
 
@@ -25,7 +25,7 @@ Yol verilməməli səhv: «daxili xidmət» və «marşrutlaşdırma backend-i»
 
 ## Reyestr — tək həqiqət mənbəyidir
 
-`domain/routing/routerBackends.ts` müqaviləsi (kod [#5868](https://github.com/cheaper-inference/NexusAI/pull/5868) ilə) hər bir mühərriki onun həyat dövrü, imkanları, xidmət identifikasiyası, defolt portu, sağlamlıq konfiqurasiyası və telemetriya dəstəyi ilə bir dəfə elan edir. İstehlakçılar mühərrikləri `getRouterBackend(id)`, `listRouterBackends()` və `listRouterBackendsByCapability(cap)` vasitəsilə axtarırlar.
+`domain/routing/routerBackends.ts` müqaviləsi (kod [#5868](https://github.com/kumarsumit68439-code/nexus-ai/pull/5868) ilə) hər bir mühərriki onun həyat dövrü, imkanları, xidmət identifikasiyası, defolt portu, sağlamlıq konfiqurasiyası və telemetriya dəstəyi ilə bir dəfə elan edir. İstehlakçılar mühərrikləri `getRouterBackend(id)`, `listRouterBackends()` və `listRouterBackendsByCapability(cap)` vasitəsilə axtarırlar.
 
 | Backend     | Həyat dövrü  | Xidmət (ox A) | Relay arxa tərəfi (ox B) | Sağlamlıq     | Defolt port |
 | ----------- | ------------ | ------------- | ------------------------ | ------------- | ----------- |
@@ -35,7 +35,7 @@ Yol verilməməli səhv: «daxili xidmət» və «marşrutlaşdırma backend-i»
 | `9router`   | `supervised` | `9router`     | — (provayder)            | `/api/health` | 20130       |
 | `vibeproxy` | `external`   | —             | — (provayder adapteri)   | `/v1/models`  | —           |
 
-¹ Bifrost-un `supervised` daxili xidmətinə ( `/api/services/bifrost/`-dən installable/startable ) irəliləməsi [#5817](https://github.com/cheaper-inference/NexusAI/pull/5817) -də izlənilir; birləşənə qədər Bifrost `external` -only (yalnız `BIFROST_BASE_URL` vasitəsilə əldə edilə bilər).
+¹ Bifrost-un `supervised` daxili xidmətinə ( `/api/services/bifrost/`-dən installable/startable ) irəliləməsi [#5817](https://github.com/kumarsumit68439-code/nexus-ai/pull/5817) -də izlənilir; birləşənə qədər Bifrost `external` -only (yalnız `BIFROST_BASE_URL` vasitəsilə əldə edilə bilər).
 
 `capabilities` (`chat`, `responses`, `streaming`, `tools`, `vision`, `oauth-backed`, `dashboard-embed`, `model-sync`, `native-hot-path`) zəng edənlərə hər identifikator filialının sərt kodlaşdırılmasındansa mühərrikin əslində nə edə biləcəyinə görə süzgəcdən keçirsin.
 
@@ -93,7 +93,7 @@ Yalnız relay proksi yolu `/api/v1/relay/chat/completions` göndərmə arxa ucun
   - `ts` / post-fallback: yerli `open-sse` translator/executor boru kəməri.
 - **İstiləşmə müddəti:** `bifrostCooldown.ts`-də per-`baseUrl` uğursuzluğunun soyudulması.
 
-Seçimdir** ya hər şey ya heç nə bu gün relay səviyyəsində** — `release/v3.8.43`-də provayder və ya hər sorğu üzrə mühərrik dəyişdirmə yoxdur. Hər sorğu qapısı yan vaqon-manifest işi ( [#5869](https://github.com/cheaper-inference/NexusAI/pull/5869) manifest + [#5870](https://github.com/cheaper-inference/NexusAI/pull/5870) `shouldTryBifrostForRequest`) tərəfindən əlavə edilir ki, bu da `auto` Bifrost vasitəsilə yalnız manifest-uyğun provayderlərə istiqamətləndirməyə imkan verir.
+Seçimdir** ya hər şey ya heç nə bu gün relay səviyyəsində** — `release/v3.8.43`-də provayder və ya hər sorğu üzrə mühərrik dəyişdirmə yoxdur. Hər sorğu qapısı yan vaqon-manifest işi ( [#5869](https://github.com/kumarsumit68439-code/nexus-ai/pull/5869) manifest + [#5870](https://github.com/kumarsumit68439-code/nexus-ai/pull/5870) `shouldTryBifrostForRequest`) tərəfindən əlavə edilir ki, bu da `auto` Bifrost vasitəsilə yalnız manifest-uyğun provayderlərə istiqamətləndirməyə imkan verir.
 
 ## İdarəetmə panelinə inteqrasiya
 

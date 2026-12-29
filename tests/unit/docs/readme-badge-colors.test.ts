@@ -5,7 +5,7 @@ import { recolorMarkdown } from "../../../scripts/docs/apply-readme-badge-colors
 
 test("root badge recoloring preserves Markdown, HTML, static badge paths, and URL encoding", () => {
   const before = [
-    "[![Docker](https://img.shields.io/docker/v/cheaperinference/nexusai?label=Docker%20Hub&logo=docker&color=2496ED)](https://hub.docker.com/r/cheaperinference/nexusai)",
+    "[![Docker](https://img.shields.io/docker/v/kumarsumit68439-code/nexusai?label=Docker%20Hub&logo=docker&color=2496ED)](https://hub.docker.com/r/kumarsumit68439-code/nexusai)",
     '<img src="https://img.shields.io/badge/License-MIT-yellow.svg?style=flat-square&labelColor=black" alt="License: MIT"/>',
     "![Other](https://example.com/badge.svg?color=blue)",
   ].join("\n");
@@ -20,7 +20,7 @@ test("root badge recoloring preserves Markdown, HTML, static badge paths, and UR
 });
 
 test("mirror recoloring recognizes the legacy star counter and targets only header badges", () => {
-  const starsPath = "github/stars/diegosouzapw/NexusAI";
+  const starsPath = "github/stars/kumarsumit68439-code/NexusAI";
   const stars = `![Estrelas](https://img.shields.io/${starsPath}?style=social)`;
   const npm = "![Versão](https://img.shields.io/npm/v/nexusai?color=cb3837&logo=npm)";
   const result = recolorMarkdown(`${stars}\n${npm}`);

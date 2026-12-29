@@ -134,14 +134,14 @@ for (const [name, provider, userAgent, model, fields, mode] of [
   ["Anthropic API key", "anthropic", "unit-test", haiku, { output_format: format }],
   [
     "Cheaper Inference on Haiku 4.5",
-    "cheaperinference",
+    "kumarsumit68439-code",
     "unit-test",
     "claude-haiku-4.5",
     { output_config: { format } },
   ],
   [
     "Cheaper Inference with the legacy output_format",
-    "cheaperinference",
+    "kumarsumit68439-code",
     "unit-test",
     "claude-haiku-4.5",
     { output_format: format },

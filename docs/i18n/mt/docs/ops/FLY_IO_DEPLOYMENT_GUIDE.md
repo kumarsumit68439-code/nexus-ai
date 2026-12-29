@@ -89,7 +89,7 @@ flyctl version
 ### 4.1 Ikklonja l-Kodiċi u Daħħal id-Direttorju
 
 ```powershell
-git clone https://github.com/cheaper-inference/NexusAI.git
+git clone https://github.com/kumarsumit68439-code/nexus-ai.git
 cd NexusAI
 ```
 
@@ -293,7 +293,7 @@ Fly awtomatikament iwettaq aġġornament rolling tal-magni.
 
 ### 9.1 It-traċċar ta' l-Aġġornamenti tar-Repożitorju Upstream Waqt li Preserva `fly.toml` tal-furketta tiegħek
 
-Jekk ir-repożitorju attwali huwa furketta u trid tissinkronizza aġġornamenti mill-upstream `https://github.com/cheaper-inference/NexusAI`, segwi l-fluss tax-xogħol hawn taħt.
+Jekk ir-repożitorju attwali huwa furketta u trid tissinkronizza aġġornamenti mill-upstream `https://github.com/kumarsumit68439-code/nexus-ai`, segwi l-fluss tax-xogħol hawn taħt.
 
 L-ewwel, ivverifika l-remoti tiegħek:
 
@@ -309,7 +309,7 @@ Għandek tara mill-inqas:
 Jekk `upstream` mhux ikkonfigurat, żidha:
 
 ```powershell
-git remote add upstream https://github.com/cheaper-inference/NexusAI.git
+git remote add upstream https://github.com/kumarsumit68439-code/nexus-ai.git
 ```
 
 Qabel ma tissinkronizza ma' upstream, ġib l-aħħar impenji u tags:

@@ -21,15 +21,15 @@ npm install -g nexusai
 ### Opção B: Docker
 
 ```bash
-docker run -d --name nexusai -p 20128:20128 cheaperinference/nexusai:latest
+docker run -d --name nexusai -p 20128:20128 kumarsumit68439-code/nexusai:latest
 ```
 
-`:latest` é o mais elevado** publicado** estável SemVer. Isso acontece** não** rastrear git `main`. Fixe `cheaperinference/nexusai:X.Y.Z` para GitOps. Consulte [Etiquetas de imagem/canais de lançamento](../guides/DOCKER_GUIDE.md#release-channels).
+`:latest` é o mais elevado** publicado** estável SemVer. Isso acontece** não** rastrear git `main`. Fixe `kumarsumit68439-code/nexusai:X.Y.Z` para GitOps. Consulte [Etiquetas de imagem/canais de lançamento](../guides/DOCKER_GUIDE.md#release-channels).
 
 ### Opção C: Da Fonte
 
 ```bash
-git clone https://github.com/cheaper-inference/NexusAI.git
+git clone https://github.com/kumarsumit68439-code/nexus-ai.git
 cd NexusAI
 npm install
 npm run dev
@@ -164,4 +164,4 @@ O NexusAI ignora automaticamente os fornecedores com falhas e tenta o seguinte. 
 
 - **[Solução de problemas](../guides/TROUBLESHOOTING.md)** Problemas comuns e correções —
 - **[Discord](https://discord.gg/U47eFqAXCn)** Suporte da comunidade —
-- **[Problemas GitHub](https://github.com/cheaper-inference/NexusAI/issues)** — Reportar erros
+- **[Problemas GitHub](https://github.com/kumarsumit68439-code/nexus-ai/issues)** — Reportar erros

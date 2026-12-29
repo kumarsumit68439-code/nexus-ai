@@ -22,7 +22,7 @@ Nabor pravil »Zahtevaj zelena vrata pri aktivni izdaji« zahteva zelena `Gate /
 2. Odprite eno zahtevo za vleko za vejo vlaka. Potrdite ta PR z lastnim polnim CI na trenutni osnovni konici. Pred pristankom ponovno preverite osnovno konico in odobrene glave elementov. Osvežite vlak in njegov CI, ko se spremeni potrjeni kandidat.
 3. Prizemljite vlak PR s potrditvijo spajanja v ustreznem načinu čakalne vrste. V načinu v živo metoda pristanka `merge-ff` čakalne vrste ohrani potrditve spajanja. Izvirne glave članov postanejo dosegljive iz izdajne veje. GitHub označi člana PRs kot združenega in objave obdržijo svoje avtorje.
 
-Javni primer je [PR #21071](https://github.com/cheaper-inference/NexusAI/pull/21071). Združil je 18 članov PRs in pristal z združitvijo 24. 11. 2026.
+Javni primer je [PR #21071](https://github.com/kumarsumit68439-code/nexus-ai/pull/21071). Združil je 18 članov PRs in pristal z združitvijo 24. 11. 2026.
 
 Povratna sinhronizacija z `main` na naslednjo vejo izdaje prav tako pristane prek potrditve spajanja. Ohranitev prednikov `main` je potrebna za poznejše sinhronizacije. Glejte [Izolacija delovnega drevesa](WORKTREE_ISOLATION.md#sync-back-landings-are-merge-commits-never-squash).
 

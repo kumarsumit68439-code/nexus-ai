@@ -1002,8 +1002,8 @@ Ambele funcții de execuție returnează `{ blocked, payload|response, results, 
 
 Toate cele cinci canale sunt îmbinate, inclusiv cele două headere: trimiterea atât a
 `x-nexusai-disabled-guardrails`, cât și a `x-disabled-guardrails` omite reuniunea listelor lor, iar un header modern gol nu îl mai ascunde pe cel legacy
-([#16412](https://github.com/cheaper-inference/NexusAI/issues/16412), remediat în
-[#16805](https://github.com/cheaper-inference/NexusAI/pull/16805)).
+([#16412](https://github.com/kumarsumit68439-code/nexus-ai/issues/16412), remediat în
+[#16805](https://github.com/kumarsumit68439-code/nexus-ai/pull/16805)).
 
 Valorile pot fi array-uri de șiruri sau un șir separat prin virgule; numele sunt eliminate
 spațiile inutile și normalizate la lowercase kebab-case (`pii_masker` → `pii-masker`), iar
@@ -1017,11 +1017,11 @@ o limită obligatorie: middleware-ul de protecție împotriva injecției
 (`src/middleware/promptInjectionGuard.ts`) apelează `evaluatePromptInjection()`
 fără nicio listă de dezactivare controlată de apelant (apelul inutil
 `resolveDisabledGuardrails({ body })` pe care îl efectua anterior a fost eliminat în
-[#16934](https://github.com/cheaper-inference/NexusAI/pull/16934)), astfel încât o solicitare care
+[#16934](https://github.com/kumarsumit68439-code/nexus-ai/pull/16934)), astfel încât o solicitare care
 dezactivează `prompt-injection` este în continuare respinsă în modul `block`. Acesta este comportamentul intenționat. Canalele de dezactivare sunt controlate de apelant (corpul solicitării,
 metadatele, headerele), iar un apelant nu trebuie să poată dezactiva un control de securitate configurat de operator
-([#16413](https://github.com/cheaper-inference/NexusAI/issues/16413)). Reuniunea headerelor din [#16412](https://github.com/cheaper-inference/NexusAI/issues/16412)
-modifică doar guardrail-urile din registry care sunt omise; nu permite unui client să ocolească middleware-ul. Politicile obligatorii pentru guardrail-uri per cheie și per grup sunt urmărite în RFC-ul v4 [#16417](https://github.com/cheaper-inference/NexusAI/issues/16417).
+([#16413](https://github.com/kumarsumit68439-code/nexus-ai/issues/16413)). Reuniunea headerelor din [#16412](https://github.com/kumarsumit68439-code/nexus-ai/issues/16412)
+modifică doar guardrail-urile din registry care sunt omise; nu permite unui client să ocolească middleware-ul. Politicile obligatorii pentru guardrail-uri per cheie și per grup sunt urmărite în RFC-ul v4 [#16417](https://github.com/kumarsumit68439-code/nexus-ai/issues/16417).
 Consultați [Acoperire și limite](#coverage-and-limits).
 
 ## Ordinea execuției
@@ -1073,7 +1073,7 @@ fixate de `tests/unit/guardrail-pipeline-wiring-characterization.test.ts` și
   este activat). O acreditare transmisă înapoi într-un răspuns transmis în flux nu
   este redactată.
 - **Canalele de dezactivare în raport cu middleware-ul (intenționat):** middleware-ul evaluează injecția de prompt prin propriul apel către `evaluatePromptInjection()`, fără a transmite vreo listă de dezactivare controlată de apelant. Modul `block` este o limită obligatorie pe care dezactivările controlate de apelant nu o pot ocoli, inclusiv pe rutele din familia chat
-  ([#16413](https://github.com/cheaper-inference/NexusAI/issues/16413)). Dezactivarea
+  ([#16413](https://github.com/kumarsumit68439-code/nexus-ai/issues/16413)). Dezactivarea
   `prompt-injection` omite doar guardrail-ul din registru.
 
 ### Ce vede un răspuns înainte de etapa post-call
@@ -1084,7 +1084,7 @@ cache-ul semantic.
 
 - **Extragerea memoriei** și **executarea instrumentelor** văd răspunsul înainte ca
   guardrail-urile post-call să îl poată rescrie sau bloca. Începând cu
-  [#16401](https://github.com/cheaper-inference/NexusAI/pull/16401), extragerea
+  [#16401](https://github.com/kumarsumit68439-code/nexus-ai/pull/16401), extragerea
   memoriei trece textul extras prin `sanitizePII` atunci când
   `PII_RESPONSE_SANITIZATION` este activat (atât pentru streaming, cât și fără
   streaming), însă un răspuns blocat ulterior în etapa post-call a fost deja oferit
@@ -1209,7 +1209,7 @@ Extragerea textului (`extractMessageContents`) acoperă `messages`/`input`/`prom
 corpusul OWASP-LLM cu `INJECTION_GUARD_MODE=block`; garak rulează sonde (omite rularea fără secret).
 `moderations` este inclusă pentru consecvență. Modul block este o limită obligatorie: `evaluatePromptInjection()`
 ignoră lista de dezactivare per solicitare pe care middleware-ul i-o transmite, astfel încât `disabledGuardrails`
-**nu** scutește o rută de aceasta ([#16413](https://github.com/cheaper-inference/NexusAI/issues/16413)).
+**nu** scutește o rută de aceasta ([#16413](https://github.com/kumarsumit68439-code/nexus-ai/issues/16413)).
 
 Fluxul de lucru nocturn (`.github/workflows/nightly-llm-security.yml`, cron + declanșare
 manuală) are două joburi:

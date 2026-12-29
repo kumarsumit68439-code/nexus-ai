@@ -276,7 +276,7 @@ Ini terjadi sekali pada permulaan pertama setelah pemutakhiran. Gunakan `migrate
 
 ## 1proxy Pasar Proxy Gratis
 
-> 🆕** Dikontribusikan oleh [@ oyi77](https://github.com/oyi77)** — PR [#1847](https://github.com/cheaper-inference/NexusAI/pull/1847) (Masalah [#1788](https://github.com/cheaper-inference/NexusAI/issues/1788) )
+> 🆕** Dikontribusikan oleh [@ oyi77](https://github.com/oyi77)** — PR [#1847](https://github.com/kumarsumit68439-code/nexus-ai/pull/1847) (Masalah [#1788](https://github.com/kumarsumit68439-code/nexus-ai/issues/1788) )
 
 NexusAI terintegrasi dengan** [1proksi](https://1proxy-api.aitradepulse.com)** platform komunitas untuk menyediakan akses** ratusan proxy gratis dan tervalidasi** dari seluruh dunia. Ini sempurna untuk pengguna yang tidak memiliki infrastruktur proxy sendiri.
 

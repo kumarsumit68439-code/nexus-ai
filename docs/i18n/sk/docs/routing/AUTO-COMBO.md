@@ -140,7 +140,7 @@ Nakonfigurované preferencie používajú automatickú cestu s ohľadom na úče
 
 ## Kombinované mená, ktoré zodpovedajú skutočnému ID modelu
 
-Kombinácia, ktorej `name` je identická s holým ID modelu (napr. combo s názvom `gpt-5.5`), je** zámerný, podporovaný vzor** , nie je to chyba: je to mechanizmus pre záložné riešenie poskytovateľa na model-id zdokumentovaný v [#6940](https://github.com/cheaper-inference/NexusAI/issues/6940). Pretože rozlíšenie komba sa kontroluje pred rozlíšením identického modelu holého modelu (`getComboForModel()` v `src/sse/services/model.ts`), požiadavka na holé id `gpt-5.5` je smerovaná cez ciele komba (napr. `acme-responses/gpt-5.5`, `backup-responses/gpt-5.5`) namiesto priamo jedinému poskytovateľovi — čím sa opätovne používa prednosť pred prepísaním komba vytvorená pre [#3227/#3233](https://github.com/cheaper-inference/NexusAI/issues/3227) a je regresne testovaná `tests/unit/responses-combo-resolution-3227.test.ts` `tests/unit/combo-name-codex-responses-rewrite.test.ts`
+Kombinácia, ktorej `name` je identická s holým ID modelu (napr. combo s názvom `gpt-5.5`), je** zámerný, podporovaný vzor** , nie je to chyba: je to mechanizmus pre záložné riešenie poskytovateľa na model-id zdokumentovaný v [#6940](https://github.com/kumarsumit68439-code/nexus-ai/issues/6940). Pretože rozlíšenie komba sa kontroluje pred rozlíšením identického modelu holého modelu (`getComboForModel()` v `src/sse/services/model.ts`), požiadavka na holé id `gpt-5.5` je smerovaná cez ciele komba (napr. `acme-responses/gpt-5.5`, `backup-responses/gpt-5.5`) namiesto priamo jedinému poskytovateľovi — čím sa opätovne používa prednosť pred prepísaním komba vytvorená pre [#3227/#3233](https://github.com/kumarsumit68439-code/nexus-ai/issues/3227) a je regresne testovaná `tests/unit/responses-combo-resolution-3227.test.ts` `tests/unit/combo-name-codex-responses-rewrite.test.ts`
 
 Vytvorenie alebo premenovanie komba na názov, ktorý zatieňuje skutočné ID modelu** nikdy odmietnutý** — by to narušilo tento zdokumentovaný pracovný postup. Namiesto toho (#8530), `POST /api/combos` a `PUT /api/combos/[id]` pripájajú k odpovedi neblokujúce pole `warning` keď sa (nový) názov zrazí so skutočným ID modelu:
 
@@ -170,7 +170,7 @@ Dve bežné úskalia:
 - **`auto` nepoužíva vaše kombá.** `auto`/`auto/*` vytvára svoj vlastný fond kandidátov s nulovou konfiguráciou a konzultuje trvalé kombá iba vtedy, ak je kombo doslova pomenované `auto` (neodporúča sa). Ak chcete smerovať cez kombináciu, pošlite jej presný názov — nie `auto`.
 - **`openrouter/auto` je skutočný platený produkt OpenRouter** ("Auto Best Available"), nie alias NexusAI. Je to jediná položka statického modelu registra OpenRouter (`open-sse/config/providers/registry/openrouter/index.ts`) a účtuje sa samostatne. Použite Nastavenia → Smerovanie → Skryť platené modely, aby ste ich vylúčili z fondov `auto`.
 
-Pôvodný zmätok v týchto dokumentoch nájdete [#7992](https://github.com/cheaper-inference/NexusAI/issues/7992) a [#7111](https://github.com/cheaper-inference/NexusAI/issues/7111).
+Pôvodný zmätok v týchto dokumentoch nájdete [#7992](https://github.com/kumarsumit68439-code/nexus-ai/issues/7992) a [#7111](https://github.com/kumarsumit68439-code/nexus-ai/issues/7111).
 
 <a id="how-it-works-persisted-auto-combos"></a>
 

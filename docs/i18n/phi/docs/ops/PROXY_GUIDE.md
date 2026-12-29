@@ -277,7 +277,7 @@ This happens once on first startup after upgrade. Gamitin `migrateLegacyProxyCon
 
 ## 1proxy Libreng Proxy Marketplace
 
-> 🆕** Iniambag ni [@oyi77](https://github.com/oyi77)** — PR [#1847](https://github.com/cheaper-inference/NexusAI/pull/1847) (Isyu [#1788](https://github.com/cheaper-inference/NexusAI/issues/1788) )
+> 🆕** Iniambag ni [@oyi77](https://github.com/oyi77)** — PR [#1847](https://github.com/kumarsumit68439-code/nexus-ai/pull/1847) (Isyu [#1788](https://github.com/kumarsumit68439-code/nexus-ai/issues/1788) )
 
 NexusAI integrates sa** [1proxy](https://1proxy-api.aitradepulse.com)** platform ng komunidad upang magbigay ng access sa** daan-daang libre, napatunayang proxy** mula sa buong mundo. Ito ay perpekto para sa mga user na walang sariling proxy infrastructure.
 

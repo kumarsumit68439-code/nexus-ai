@@ -208,7 +208,7 @@ Kosketuspisteet:
 
 - `open-sse/executors/antigravity.ts` — `process.env.ANTIGRAVITY_CREDITS`
 - `src/lib/oauth/providers/antigravity.ts` — valtuutettu putkisto
-- Alkuperäinen tapausraportti: Discussion [#1183](https://github.com/cheaper-inference/NexusAI/discussions/1183)
+- Alkuperäinen tapausraportti: Discussion [#1183](https://github.com/kumarsumit68439-code/nexus-ai/discussions/1183)
 
 ### Valinnainen Go TLS -sivuvaunu `cli` -profiilille
 

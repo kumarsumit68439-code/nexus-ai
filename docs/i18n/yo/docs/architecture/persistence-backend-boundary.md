@@ -5,7 +5,7 @@
 ---
 
 - **Ipo:** — ti a dabaa nilo ifọwọsi olutọju ṣaaju iṣẹ ṣiṣe asiko to bẹrẹ
-- **Ọrọ itopase:** [#8075](https://github.com/cheaper-inference/NexusAI/issues/8075)
+- **Ọrọ itopase:** [#8075](https://github.com/kumarsumit68439-code/nexus-ai/issues/8075)
 - **Ààlà:** faaji itẹramọṣẹ nikan; ipinnu yii ko ṣafikun tabi yan ibi ipamọ data ita
 
 ## Àyíká

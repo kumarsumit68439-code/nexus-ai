@@ -21,7 +21,7 @@ for (const [Page, title] of [
     expect(view.getByRole("main").textContent).toContain(legal.policyLastUpdatedDate);
     expect(view.getByRole("link", { name: legal.backToHome }).getAttribute("href")).toBe("/");
     const repo = view.getByRole("link", { name: legal.githubRepository });
-    expect(repo.getAttribute("href")).toBe("https://github.com/cheaper-inference/NexusAI");
+    expect(repo.getAttribute("href")).toBe("https://github.com/kumarsumit68439-code/nexus-ai");
     expect(repo.getAttribute("rel")).toBe("noopener noreferrer");
   });
 }

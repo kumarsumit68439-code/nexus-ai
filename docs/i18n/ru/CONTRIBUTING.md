@@ -22,7 +22,7 @@ Thank you for your interest in contributing! This guide covers everything you ne
 ### Клонировать и установить
 
 ```bash
-git clone https://github.com/cheaper-inference/NexusAI.git
+git clone https://github.com/kumarsumit68439-code/nexus-ai.git
 cd NexusAI
 npm ci --ignore-scripts
 npm run setup:dev
@@ -408,7 +408,7 @@ docs/
 
 6. Откройте PR и добавьте `Closes #<issue>` в его описание.
 
-[Сообщите об изменении бесплатного плана](https://github.com/cheaper-inference/NexusAI/issues/new?template=free_tier_change.yml). Если запись проблем включена, ежедневный детектор открывает проблемы `catalog-drift`, которые может найти каждый.
+[Сообщите об изменении бесплатного плана](https://github.com/kumarsumit68439-code/nexus-ai/issues/new?template=free_tier_change.yml). Если запись проблем включена, ежедневный детектор открывает проблемы `catalog-drift`, которые может найти каждый.
 
 ---
 
@@ -447,4 +447,4 @@ docs/
 - **Ссылка API** : см [`docs/reference/API_REFERENCE.md`](docs/reference/API_REFERENCE.md)
 - **Документы по безопасности** : [`docs/security/CLI_TOKEN.md`](docs/security/CLI_TOKEN.md), [`docs/security/ROUTE_GUARD_TIERS.md`](docs/security/ROUTE_GUARD_TIERS.md), [`docs/security/ERROR_SANITIZATION.md`](docs/security/ERROR_SANITIZATION.md), [`docs/security/PUBLIC_CREDS.md`](docs/security/PUBLIC_CREDS.md)
 - **Операционная документация** : [`docs/ops/SQLITE_RUNTIME.md`](docs/ops/SQLITE_RUNTIME.md)
-- **Проблемы** : [github.com/cheaper-inference/NexusAI/issues](https://github.com/cheaper-inference/NexusAI/issues)
+- **Проблемы** : [github.com/kumarsumit68439-code/nexus-ai/issues](https://github.com/kumarsumit68439-code/nexus-ai/issues)

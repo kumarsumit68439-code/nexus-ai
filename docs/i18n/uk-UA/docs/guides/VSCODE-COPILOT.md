@@ -8,13 +8,13 @@
 
 |                               |                                                                                                                                         |
 | ----------------------------- | --------------------------------------------------------------------------------------------------------------------------------------- |
-| **Встановити (код VS )**      | [Ринок → `diegosouzapw.omnicopilot`](https://marketplace.visualstudio.com/items?itemName=diegosouzapw.omnicopilot)                      |
-| **Встановити (Відкрити VSX)** | [Для відкриття VSX](https://open-vsx.org/extension/diegosouzapw/omnicopilot) — потрібен сумісний постачальник мовної моделі та чат APIs |
+| **Встановити (код VS )**      | [Ринок → `kumarsumit68439-code.omnicopilot`](https://marketplace.visualstudio.com/items?itemName=kumarsumit68439-code.omnicopilot)                      |
+| **Встановити (Відкрити VSX)** | [Для відкриття VSX](https://open-vsx.org/extension/kumarsumit68439-code/omnicopilot) — потрібен сумісний постачальник мовної моделі та чат APIs |
 | **Джерело / проблеми**        | [github.com/cheaper-inference/OmniCopilot](https://github.com/cheaper-inference/OmniCopilot) (MIT)                                      |
 | **Вимагає**                   | Код VS 1.104 + (1.122 + для використання без входу в систему GitHub або плану Copilot )                                                 |
 | **Поточний випуск**           | OmniCopilot v1.5.5 в обох магазинах (випущено 2026-12-13)                                                                               |
 
-Зберігати знімок на** 2026-12-02 (13:25 UTC)** , поточний випуск:** 54 469 встановлень Marketplace** і** 23 856 завантажень Open VSX** . Це різні показники магазину, а не сукупна кількість користувачів. Джерела: [Marketplace](https://marketplace.visualstudio.com/items?itemName=diegosouzapw.omnicopilot) і [Open VSX API](https://open-vsx.org/api/diegosouzapw/omnicopilot/latest).
+Зберігати знімок на** 2026-12-02 (13:25 UTC)** , поточний випуск:** 54 469 встановлень Marketplace** і** 23 856 завантажень Open VSX** . Це різні показники магазину, а не сукупна кількість користувачів. Джерела: [Marketplace](https://marketplace.visualstudio.com/items?itemName=kumarsumit68439-code.omnicopilot) і [Open VSX API](https://open-vsx.org/api/kumarsumit68439-code/omnicopilot/latest).
 
 Доступність відкритого VSX сама по собі не забезпечує сумісності з кожним редактором, який використовує цей реєстр. Перевірте чат редактора та підтримку мовної моделі API.
 
@@ -90,7 +90,7 @@ npm start
 | `npm install -g nexusai` | Натомість опублікований пакунок постачає попередньо зібрану збірку — з джерела                                                                   |
 | зображення Docker          | `docker build --build-arg DASHBOARD_ALLOW_EMBED=vscode -t nexusai:embed .` — попередньо зібраний образ на Docker Hub не підтримує вбудовування |
 
-Без збірки з підтримкою вбудовування сторінка відмовляється фреймувати, розширення виявляє це з заголовків відповіді та повертається до зовнішнього браузера — нічого не порушується, і воно повідомляє про це один раз. Перегляньте [`ENVIRONMENT.md`](../reference/ENVIRONMENT.md) і видайте [#10273](https://github.com/cheaper-inference/NexusAI/issues/10273).
+Без збірки з підтримкою вбудовування сторінка відмовляється фреймувати, розширення виявляє це з заголовків відповіді та повертається до зовнішнього браузера — нічого не порушується, і воно повідомляє про це один раз. Перегляньте [`ENVIRONMENT.md`](../reference/ENVIRONMENT.md) і видайте [#10273](https://github.com/kumarsumit68439-code/nexus-ai/issues/10273).
 
 ---
 

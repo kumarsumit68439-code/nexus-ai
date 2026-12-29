@@ -21,15 +21,15 @@ npm install -g nexusai
 ### 옵션 B: Docker
 
 ```bash
-docker run -d --name nexusai -p 20128:20128 cheaperinference/nexusai:latest
+docker run -d --name nexusai -p 20128:20128 kumarsumit68439-code/nexusai:latest
 ```
 
-`:latest` 가장 높네요** 출판됨** 안정적인 SemVer. 그렇습니다** ~ 아니다** git `main` 추적하세요. GitOps 에 `cheaperinference/nexusai:X.Y.Z` 고정하세요. [이미지 태그/릴리스 채널을](../guides/DOCKER_GUIDE.md#release-channels) 참조하세요.
+`:latest` 가장 높네요** 출판됨** 안정적인 SemVer. 그렇습니다** ~ 아니다** git `main` 추적하세요. GitOps 에 `kumarsumit68439-code/nexusai:X.Y.Z` 고정하세요. [이미지 태그/릴리스 채널을](../guides/DOCKER_GUIDE.md#release-channels) 참조하세요.
 
 ### 옵션 C: 소스에서
 
 ```bash
-git clone https://github.com/cheaper-inference/NexusAI.git
+git clone https://github.com/kumarsumit68439-code/nexus-ai.git
 cd NexusAI
 npm install
 npm run dev
@@ -164,4 +164,4 @@ NexusAI는 장애가 발생한 제공업체를 자동으로 건너뛰고 다음 
 
 - **[문제 해결](../guides/TROUBLESHOOTING.md)** — 일반적인 문제 및 수정 사항
 - **[Discord](https://discord.gg/U47eFqAXCn)** — 커뮤니티 지원
-- **[GitHub 문제](https://github.com/cheaper-inference/NexusAI/issues)** — 버그 신고
+- **[GitHub 문제](https://github.com/kumarsumit68439-code/nexus-ai/issues)** — 버그 신고

@@ -4,7 +4,7 @@
 
 ---
 
-Akwụkwọ a dekọtara mkpebi mmejuputa iwu maka [Issue #7854](https://github.com/cheaper-inference/NexusAI/issues/7854). A na-anọchi anya ngwaahịa ọha dị ka ezinụlọ anọ na-eweta. Mpaghara bụ data njikọ, ọ bụghị ngwaahịa dị iche.
+Akwụkwọ a dekọtara mkpebi mmejuputa iwu maka [Issue #7854](https://github.com/kumarsumit68439-code/nexus-ai/issues/7854). A na-anọchi anya ngwaahịa ọha dị ka ezinụlọ anọ na-eweta. Mpaghara bụ data njikọ, ọ bụghị ngwaahịa dị iche.
 
 ## Mkpebi
 

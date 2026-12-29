@@ -17,7 +17,7 @@ Il-katalgu fih **45 Ħila tal-Aġent** (23 REST API + 21 CLI + 1 fluss tax-xogħ
 - **ID kanoniku** (`omni-auth`, `cli-serve`, eċċ.)
 - Fajl **SKILL.md** f’`skills/{id}/SKILL.md` b’YAML frontmatter (`name`, `description`) + korp rikk ta’ Markdown
 - **Endpoints REST** (ħiliet tal-API) jew **subkmandi CLI** (ħiliet CLI) derivati mill-ispeċifikazzjoni OpenAPI u r-reġistru CLI
-- **URL mhux maħdum ta’ GitHub** għall-fetch dirett: `https://raw.githubusercontent.com/cheaper-inference/NexusAI/refs/heads/main/skills/{id}/SKILL.md`
+- **URL mhux maħdum ta’ GitHub** għall-fetch dirett: `https://raw.githubusercontent.com/kumarsumit68439-code/nexus-ai/refs/heads/main/skills/{id}/SKILL.md`
 
 ## Arkitettura
 
@@ -241,7 +241,7 @@ table = resp.json()["result"]["artifacts"][0]["content"]
 ### 4. Ġib direttament minn GitHub raw (mingħajr server meħtieġ)
 
 ```bash
-BASE="https://raw.githubusercontent.com/cheaper-inference/NexusAI/refs/heads/main/skills"
+BASE="https://raw.githubusercontent.com/kumarsumit68439-code/nexus-ai/refs/heads/main/skills"
 curl "${BASE}/omni-providers/SKILL.md"
 ```
 

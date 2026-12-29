@@ -4,7 +4,7 @@
 
 ---
 
-**Olek:** ettepanek (ootab @diegosouzapw arvustust)** Kuupäev:** 2026-06-20** Viited:** [#3932](https://github.com/cheaper-inference/NexusAI/issues/3932), PR #4381
+**Olek:** ettepanek (ootab @kumarsumit68439-code arvustust)** Kuupäev:** 2026-06-20** Viited:** [#3932](https://github.com/kumarsumit68439-code/nexus-ai/issues/3932), PR #4381
 
 ## Lühidalt
 

@@ -10,7 +10,7 @@
 
 # NexusAI — Cổng AI Miễn phí
 
-**Được tạo bởi [Diego Souza](https://github.com/diegosouzapw)**
+**Được tạo bởi [Sumit Jilowa](https://github.com/kumarsumit68439-code)**
 
 <img src="../../diagrams/readme-hero.svg" width="100%" alt="NexusAI — Không bao giờ ngừng viết mã. Mọi công cụ AI → 541 nhà cung cấp — hơn 140 nhà cung cấp có ưu đãi miễn phí — thông qua một endpoint duy nhất. Claude Code, Codex, Cursor, Cline, Copilot & Antigravity kết nối với Claude / GPT / Gemini MIỄN PHÍ cùng cơ chế tự động chuyển dự phòng. Nén chồng RTK + Caveman tiết kiệm 15–95% token (~89% trung bình) — không bao giờ chạm giới hạn. 541 nhà cung cấp AI · hơn 140 nhà cung cấp có ưu đãi miễn phí · 22 chiến lược định tuyến · bắt đầu từ $0. ~11,8B token miễn phí mỗi tháng, cộng dồn từ mọi dòng trong danh mục, bao gồm cả các ưu đãi đã kết thúc"/>
 
@@ -31,19 +31,19 @@ NexusAI đưa các gói miễn phí của hàng chục nhà cung cấp AI vào p
 
 [![phiên bản npm](https://img.shields.io/npm/v/nexusai?logo=npm&color=e5ac82&labelColor=20211c)](https://www.npmjs.com/package/nexusai)
 [![lượt tải npm mỗi tháng](https://img.shields.io/npm/dm/nexusai?label=npm%2Fmonth&logo=npm&color=e5ac82&labelColor=20211c)](https://www.npmjs.com/package/nexusai)
-[![Docker Hub](https://img.shields.io/docker/v/cheaperinference/nexusai?label=Docker%20Hub&logo=docker&color=e5ac82&labelColor=20211c)](https://hub.docker.com/r/cheaperinference/nexusai)
-[![lượt kéo Docker](https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2Fcheaper-inference%2FNexusAI%2FHEAD%2Fdocs%2Fbadges%2Fdocker-pulls.json&color=e5ac82&labelColor=20211c)](https://hub.docker.com/r/cheaperinference/nexusai)
-[![bản phát hành mới nhất](https://img.shields.io/github/v/release/cheaper-inference/NexusAI?label=latest%20release&logo=github&color=e5ac82&labelColor=20211c)](https://github.com/cheaper-inference/NexusAI/releases/latest)
-[![lượt tải tài sản phát hành](https://img.shields.io/github/downloads/cheaper-inference/NexusAI/total?style=flat&label=release%20asset%20downloads&logo=github&color=e5ac82&labelColor=20211c)](https://github.com/cheaper-inference/NexusAI/releases)
-[![Ngôi sao](https://img.shields.io/github/stars/cheaper-inference/NexusAI?style=flat&logo=github&logoColor=white&label=Stars&color=e5ac82&labelColor=20211c)](https://github.com/cheaper-inference/NexusAI)
+[![Docker Hub](https://img.shields.io/docker/v/kumarsumit68439-code/nexusai?label=Docker%20Hub&logo=docker&color=e5ac82&labelColor=20211c)](https://hub.docker.com/r/kumarsumit68439-code/nexusai)
+[![lượt kéo Docker](https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2Fcheaper-inference%2FNexusAI%2FHEAD%2Fdocs%2Fbadges%2Fdocker-pulls.json&color=e5ac82&labelColor=20211c)](https://hub.docker.com/r/kumarsumit68439-code/nexusai)
+[![bản phát hành mới nhất](https://img.shields.io/github/v/release/kumarsumit68439-code/nexus-ai?label=latest%20release&logo=github&color=e5ac82&labelColor=20211c)](https://github.com/kumarsumit68439-code/nexus-ai/releases/latest)
+[![lượt tải tài sản phát hành](https://img.shields.io/github/downloads/kumarsumit68439-code/nexus-ai/total?style=flat&label=release%20asset%20downloads&logo=github&color=e5ac82&labelColor=20211c)](https://github.com/kumarsumit68439-code/nexus-ai/releases)
+[![Ngôi sao](https://img.shields.io/github/stars/kumarsumit68439-code/nexus-ai?style=flat&logo=github&logoColor=white&label=Stars&color=e5ac82&labelColor=20211c)](https://github.com/kumarsumit68439-code/nexus-ai)
 [![Giấy phép: MIT](https://img.shields.io/badge/License-MIT-yellow.svg?style=flat-square&color=e5ac82&labelColor=20211c)](../../../LICENSE)
 
 <p align="center">
   <a href="https://www.npmjs.com/package/nexusai"><img src="../../assets/badges/npm.svg" height="48" alt="Cài đặt NexusAI bằng npm"/></a>
-  <a href="https://hub.docker.com/r/cheaperinference/nexusai"><img src="../../assets/badges/docker.svg" height="48" alt="Chạy NexusAI bằng Docker"/></a>
-  <a href="https://github.com/cheaper-inference/NexusAI/releases/latest"><img src="../../assets/badges/macos.svg" height="48" alt="Tải NexusAI cho macOS"/></a>
-  <a href="https://github.com/cheaper-inference/NexusAI/releases/latest"><img src="../../assets/badges/windows.svg" height="48" alt="Tải NexusAI cho Windows"/></a>
-  <a href="https://github.com/cheaper-inference/NexusAI/releases/latest"><img src="../../assets/badges/linux.svg" height="48" alt="Tải NexusAI cho Linux"/></a>
+  <a href="https://hub.docker.com/r/kumarsumit68439-code/nexusai"><img src="../../assets/badges/docker.svg" height="48" alt="Chạy NexusAI bằng Docker"/></a>
+  <a href="https://github.com/kumarsumit68439-code/nexus-ai/releases/latest"><img src="../../assets/badges/macos.svg" height="48" alt="Tải NexusAI cho macOS"/></a>
+  <a href="https://github.com/kumarsumit68439-code/nexus-ai/releases/latest"><img src="../../assets/badges/windows.svg" height="48" alt="Tải NexusAI cho Windows"/></a>
+  <a href="https://github.com/kumarsumit68439-code/nexus-ai/releases/latest"><img src="../../assets/badges/linux.svg" height="48" alt="Tải NexusAI cho Linux"/></a>
 </p>
 
 <br/>
@@ -151,8 +151,8 @@ NexusAI đưa các gói miễn phí của hàng chục nhà cung cấp AI vào p
 
 **👋 Theo dõi người duy trì dự án — nhận thông tin về nhà cung cấp mới, bản phát hành & mẹo sớm nhất:**
 
-[![Theo dõi Diego trên LinkedIn](https://img.shields.io/badge/Follow_Diego_on-LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white&color=e5ac82&labelColor=20211c)](https://www.linkedin.com/in/diegosouzapw/)
-[![Theo dõi @diegosouzapw trên GitHub](https://img.shields.io/github/followers/diegosouzapw?style=for-the-badge&logo=github&logoColor=white&label=Follow%20on%20GitHub&color=e5ac82&labelColor=20211c)](https://github.com/diegosouzapw)
+[![Theo dõi Diego trên LinkedIn](https://img.shields.io/badge/Follow_Diego_on-LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white&color=e5ac82&labelColor=20211c)](https://www.linkedin.com/in/kumarsumit68439-code/)
+[![Theo dõi @kumarsumit68439-code trên GitHub](https://img.shields.io/github/followers/kumarsumit68439-code?style=for-the-badge&logo=github&logoColor=white&label=Follow%20on%20GitHub&color=e5ac82&labelColor=20211c)](https://github.com/kumarsumit68439-code)
 
 [![Discord](https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white&color=e5ac82&labelColor=20211c)](https://discord.gg/U47eFqAXCn)
 [![Telegram](https://img.shields.io/badge/Telegram-26A5E4?style=for-the-badge&logo=telegram&logoColor=white&color=e5ac82&labelColor=20211c)](https://t.me/nexusaiOficial)
@@ -162,10 +162,10 @@ NexusAI đưa các gói miễn phí của hàng chục nhà cung cấp AI vào p
 
 **Câu hỏi, mẹo về nhà cung cấp, lộ trình & hỗ trợ → [Discord](https://discord.gg/U47eFqAXCn) · [Telegram](https://t.me/nexusaiOficial) · WhatsApp [🌍 Toàn cầu](https://chat.whatsapp.com/FvuCbrpZmQ6I85n2vW5QIC?s=cl&p=a&mlu=4) / [🇧🇷 Brasil](https://chat.whatsapp.com/KWgatljAjmbELQory59Oti?s=cl&p=a&mlu=4) / [📢 Kênh chính thức](https://whatsapp.com/channel/0029VbDwC7A3wtb5PN6a5t2R) / [Cổng thông tin](https://portal.sthub.com.br/communities/groups/st-hub/channels/Nexusai-World-8kRjmK)**
 
-[![Ngôi sao](https://img.shields.io/github/stars/cheaper-inference/NexusAI?style=flat&logo=github&logoColor=white&label=Stars&color=e5ac82&labelColor=20211c)](https://github.com/cheaper-inference/NexusAI)
+[![Ngôi sao](https://img.shields.io/github/stars/kumarsumit68439-code/nexus-ai?style=flat&logo=github&logoColor=white&label=Stars&color=e5ac82&labelColor=20211c)](https://github.com/kumarsumit68439-code/nexus-ai)
 <a href="https://trendshift.io/repositories/23589" target="_blank"><img src="https://trendshift.io/api/badge/repositories/23589" alt="cheaper-inference%2FNexusAI | Trendshift" style="width: 250px; height: 55px;" width="250" height="55"/></a>
-[![Xếp hạng lịch sử ngôi sao](https://api.star-history.com/badge?repo=cheaper-inference/NexusAI&theme=dark)](https://www.star-history.com/cheaper-inference/nexusai)
-[![olud.ai](https://olud.ai/badge.php?tool=diegosouzapw-nexusai)](https://olud.ai/project/diegosouzapw-nexusai.html)
+[![Xếp hạng lịch sử ngôi sao](https://api.star-history.com/badge?repo=kumarsumit68439-code/nexus-ai&theme=dark)](https://www.star-history.com/cheaper-inference/nexusai)
+[![olud.ai](https://olud.ai/badge.php?tool=kumarsumit68439-code-nexusai)](https://olud.ai/project/kumarsumit68439-code-nexusai.html)
 [![Xếp hạng GitHub](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fwww.nexusai.online%2Fdata%2Franking-badges.json&query=%24.values.globalRank&label=GitHub%20rank&logo=github&logoColor=white&color=e5ac82&labelColor=20211c)](https://www.nexusai.online/community/#ranking)
 [![Cổng LLM mã nguồn mở](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fwww.nexusai.online%2Fdata%2Franking-badges.json&query=%24.values.nichePosition&label=Open-source%20LLM%20gateways&color=e5ac82&labelColor=20211c)](https://www.nexusai.online/community/#ranking)
 
@@ -179,7 +179,7 @@ NexusAI đưa các gói miễn phí của hàng chục nhà cung cấp AI vào p
 
 ## Gateway Không Ngừng Phát Triển
 
-<img src="../../diagrams/readme-lts-rail.svg" width="100%" alt="Lộ trình phát hành NexusAI. Cửa sổ chuẩn bị: v3.8.50 đến v3.8.53 (registry, phân rã, chế độ không giao diện) và v3.8.54 (hạ tầng phát hành, bản phát hành chuẩn bị cuối cùng). Cửa sổ xác thực, ưu tiên các bản sửa lỗi trong khi vẫn tiếp tục bổ sung cải tiến: v3.8.55 kiểm thử đặc tả và ranh giới, v3.8.56 canary và đường cơ sở hiệu năng, v3.8.57 rà soát bảo mật và tuân thủ, v3.8.58 chạy thử việc phát hành 3.9.0, v3.8.59 đóng băng cuối cùng và GO/NO-GO. Sau đó là v3.9.0 LTS: dòng stable/v3, với v4 mở trên develop. Không có v3.8.60."/>
+<img src="../../diagrams/readme-lts-rail.svg" width="100%" alt="Lộ trình phát hành NexusAI. Cửa sổ chuẩn bị: v3.8.50 đến v3.8.53 (registry, phân rã, chế độ không giao diện) và v3.8.54 (hạ tầng phát hành, bản phát hành chuẩn bị cuối cùng). Cửa sổ xác thực, ưu tiên các bản sửa lỗi trong khi vẫn tiếp tục bổ sung cải tiến: v1.0.0 kiểm thử đặc tả và ranh giới, v1.0.0 canary và đường cơ sở hiệu năng, v1.0.0 rà soát bảo mật và tuân thủ, v3.8.58 chạy thử việc phát hành 3.9.0, v3.8.59 đóng băng cuối cùng và GO/NO-GO. Sau đó là v3.9.0 LTS: dòng stable/v3, với v4 mở trên develop. Không có v3.8.60."/>
 
 <p align="center"><b><a href="../../../ROADMAP.md">Lộ trình</a></b> · <a href="../../ops/RELEASE_STRATEGY.md">Chiến lược phát hành</a> · <a href="../../ops/LTS_GO_NO_GO.md">Danh sách kiểm tra GO/NO-GO của LTS</a> · <a href="SECURITY.md#lts-support-window-v39x">Cửa sổ hỗ trợ LTS</a></p>
 
@@ -386,7 +386,7 @@ Các kết nối bị cấm, hết hạn và hết tín dụng là trạng thái
   </a>
 </p>
 
-> **Bạn muốn tham gia với tư cách Người bạn Mã nguồn mở?** Đây là những công ty ủng hộ mã nguồn mở và giúp NexusAI tiếp tục phát triển — và chúng tôi công khai cách sử dụng từng token mà họ hỗ trợ. Hãy liên hệ: [diegosouza.pw@outlook.com](mailto:diegosouza.pw@outlook.com)
+> **Bạn muốn tham gia với tư cách Người bạn Mã nguồn mở?** Đây là những công ty ủng hộ mã nguồn mở và giúp NexusAI tiếp tục phát triển — và chúng tôi công khai cách sử dụng từng token mà họ hỗ trợ. Hãy liên hệ: [sumitjilowa34@gmail.com](mailto:sumitjilowa34@gmail.com)
 
 <table>
   <tr>
@@ -408,16 +408,16 @@ Các kết nối bị cấm, hết hạn và hết tín dụng là trạng thái
   </tr>
   <tr>
     <td align="center" width="150">
-      <a href="https://cheaperinference.com/?utm_source=nexusai">
+      <a href="https://kumarsumit68439-code.com/?utm_source=nexusai">
         <img src="../../../public/providers/cli-generic.svg" width="64" alt="Cheaper Inference"/>
       </a>
-      <br/><b>Cheaper Inference</b><br/><sub>cheaperinference.com</sub><br/><br/>
+      <br/><b>Cheaper Inference</b><br/><sub>kumarsumit68439-code.com</sub><br/><br/>
       <img src="https://img.shields.io/badge/Open_Source_Friend-31f889?style=flat-square&labelColor=04170d" alt="Người bạn Mã nguồn mở"/>
     </td>
     <td>
       Xin cảm ơn <b>Cheaper Inference</b>, một Người bạn Mã nguồn mở của NexusAI, vì đã ủng hộ dự án này! Cheaper Inference là một cổng kết nối được xếp hạng theo chi phí, bán lại 42 mô hình tiên phong — Claude, GPT-5.x, Gemini, Kimi K3, GLM, DeepSeek, Grok và MiniMax — thông qua một endpoint tương thích với OpenAI, định tuyến mỗi yêu cầu đến nhà cung cấp đủ điều kiện có chi phí thấp nhất mà không bao giờ tính phí cao hơn giá niêm yết của nhà phát triển mô hình.
       <br/><br/>
-      <b>Hỗ trợ chính thức trong NexusAI:</b> Chat Completions, endpoint <code>/v1/responses</code> gốc, khả năng nhìn ảnh, gọi công cụ và 3 mô hình tạo ảnh (<code>grok-imagine</code>, <code>nano-banana-pro</code>, <code>nano-banana-2</code>, có thể truy cập dưới dạng <code>cheaperinference/&lt;model&gt;</code>). <a href="https://cheaperinference.com/?utm_source=nexusai"><b>Nhận API key →</b></a>
+      <b>Hỗ trợ chính thức trong NexusAI:</b> Chat Completions, endpoint <code>/v1/responses</code> gốc, khả năng nhìn ảnh, gọi công cụ và 3 mô hình tạo ảnh (<code>grok-imagine</code>, <code>nano-banana-pro</code>, <code>nano-banana-2</code>, có thể truy cập dưới dạng <code>kumarsumit68439-code/&lt;model&gt;</code>). <a href="https://kumarsumit68439-code.com/?utm_source=nexusai"><b>Nhận API key →</b></a>
     </td>
   </tr>
 </table>
@@ -464,11 +464,11 @@ NexusAI được cấp phép MIT và được duy trì công khai. Nếu dự á
 
 <table>
   <tr><th align="left">Phương thức</th><th align="left">Phù hợp nhất cho</th><th align="left">Liên kết</th></tr>
-  <tr><td nowrap><b>Đánh dấu sao cho repo</b></td><td>Miễn phí và giúp tăng khả năng hiển thị</td><td><a href="https://github.com/cheaper-inference/NexusAI">Đánh dấu sao cho NexusAI</a></td></tr>
-  <tr><td nowrap><b>GitHub Sponsors</b></td><td>Một lần hoặc hàng tháng. Không mất phí nền tảng khi tài trợ từ tài khoản cá nhân</td><td><a href="https://github.com/sponsors/diegosouzapw">github.com/sponsors/diegosouzapw</a></td></tr>
-  <tr><td nowrap><b>Ko-fi</b></td><td>Tiền boa một lần nhanh chóng, người tặng không cần đăng ký</td><td><a href="https://ko-fi.com/diegosouzapw">ko-fi.com/diegosouzapw</a></td></tr>
-  <tr><td nowrap><b>Buy Me a Coffee</b></td><td>Một cử chỉ nhỏ, không trang trọng</td><td><a href="https://www.buymeacoffee.com/diegosouzapw">buymeacoffee.com/diegosouzapw</a></td></tr>
-  <tr><td nowrap><b>Liberapay</b></td><td>Định kỳ, do một tổ chức phi lợi nhuận vận hành</td><td><a href="https://liberapay.com/diegosouzapw">liberapay.com/diegosouzapw</a></td></tr>
+  <tr><td nowrap><b>Đánh dấu sao cho repo</b></td><td>Miễn phí và giúp tăng khả năng hiển thị</td><td><a href="https://github.com/kumarsumit68439-code/nexus-ai">Đánh dấu sao cho NexusAI</a></td></tr>
+  <tr><td nowrap><b>GitHub Sponsors</b></td><td>Một lần hoặc hàng tháng. Không mất phí nền tảng khi tài trợ từ tài khoản cá nhân</td><td><a href="https://github.com/sponsors/kumarsumit68439-code">github.com/sponsors/kumarsumit68439-code</a></td></tr>
+  <tr><td nowrap><b>Ko-fi</b></td><td>Tiền boa một lần nhanh chóng, người tặng không cần đăng ký</td><td><a href="https://ko-fi.com/kumarsumit68439-code">ko-fi.com/kumarsumit68439-code</a></td></tr>
+  <tr><td nowrap><b>Buy Me a Coffee</b></td><td>Một cử chỉ nhỏ, không trang trọng</td><td><a href="https://www.buymeacoffee.com/kumarsumit68439-code">buymeacoffee.com/kumarsumit68439-code</a></td></tr>
+  <tr><td nowrap><b>Liberapay</b></td><td>Định kỳ, do một tổ chức phi lợi nhuận vận hành</td><td><a href="https://liberapay.com/kumarsumit68439-code">liberapay.com/kumarsumit68439-code</a></td></tr>
   <tr><td nowrap><b>Open Collective</b><br/><sub>công ty, hóa đơn</sub></td><td>Sắp mở: nền tảng tập thể đang chờ đơn vị quản lý tài chính phê duyệt và hiện chưa tiếp nhận đóng góp</td><td><a href="https://opencollective.com/nexusai">opencollective.com/nexusai</a></td></tr>
   <tr><td nowrap><b>PIX</b> (Brazil)</td><td>Ngay lập tức, không phí</td><td>Mã khóa và mã QR bên dưới</td></tr>
   <tr><td nowrap><b>Crypto</b></td><td>BTC, ETH, USDT-TRC20, USDC-Solana (Monero sắp có)</td><td>Các địa chỉ bên dưới</td></tr>
@@ -506,7 +506,7 @@ Pix sao chép và dán:
 > [!IMPORTANT]
 > Chỉ gửi mỗi loại coin trên đúng mạng được hiển thị. Chuyển tiền trên sai mạng có thể khiến mất tiền.
 
-Bạn phát hiện lỗi hoặc có phản hồi? Hãy mở một [Thảo luận](https://github.com/cheaper-inference/NexusAI/discussions).
+Bạn phát hiện lỗi hoặc có phản hồi? Hãy mở một [Thảo luận](https://github.com/kumarsumit68439-code/nexus-ai/discussions).
 
 <br/>
 
@@ -528,53 +528,53 @@ Các con số ở trên lấy từ danh mục đi kèm với bản phát hành n
 
 <a id="v3856"></a>
 
-### v3.8.56 (2026-12-24)
+### v1.0.0 (2026-12-24)
 
-Bản phát hành mới nhất. [Ghi chú phát hành](https://github.com/cheaper-inference/NexusAI/releases/tag/v3.8.56).
+Bản phát hành mới nhất. [Ghi chú phát hành](https://github.com/kumarsumit68439-code/nexus-ai/releases/tag/v1.0.0).
 
-- **Quy tắc ngân sách.** Đặt giới hạn chi tiêu cho từng người trên các nhóm API key, với các pool dùng chung và tùy chỉnh cá nhân. Không có gì thay đổi cho đến khi bạn tạo một quy tắc. [Quy tắc ngân sách](../../guides/BUDGET_RULES.md) · [PR #22334](https://github.com/cheaper-inference/NexusAI/pull/22334)
-- **Các model Claude 5.6.** Claude Opus 5.6 và Claude Sonnet 5.6 hiện có trên Anthropic, Claude Code, Amazon Bedrock và Vertex AI. Các model mặc định vẫn giữ nguyên. [PR #23794](https://github.com/cheaper-inference/NexusAI/pull/23794)
-- **Suy luận bền vững.** Chọn chế độ Persistent trên `/v1/responses` cho Codex app-server và các kết nối bằng khóa API OpenAI, để một yêu cầu có thể duy trì việc suy luận trong tối đa 24 giờ. Sử dụng tính năng truyền phát trong phiên bản này. [PR #23118](https://github.com/cheaper-inference/NexusAI/pull/23118)
-- **Oh My Pi.** Thiết lập và khởi chạy `omp` từ CLI, đồng thời chọn model cho từng vai trò của nó trong dashboard. [Tích hợp CLI](docs/guides/CLI-INTEGRATIONS.md) · [PR #12816](https://github.com/cheaper-inference/NexusAI/pull/12816)
-- **Tìm kiếm và OCR.** Sử dụng các API DeepSeek Search và Fetch, hoặc gửi tài liệu đến OCR.space, LlamaParse, Datalab, Unstructured và Nutrient. [Search Tools Studio](docs/frameworks/SEARCH_TOOLS_STUDIO.md#deepseek-search-and-fetch) · [PR #22790](https://github.com/cheaper-inference/NexusAI/pull/22790)
-- **Giọng nói và model cục bộ.** Tính năng chuyển văn bản thành giọng nói bổ sung Azure AI Speech, Vercel AI Gateway và Ollama cục bộ. Jan, KoboldCpp, GPT4All, SGLang và TabbyAPI tham gia với vai trò các runtime chat cục bộ. [PR #18786](https://github.com/cheaper-inference/NexusAI/pull/18786) · [PR #22465](https://github.com/cheaper-inference/NexusAI/pull/22465)
-- **Vận hành.** Một webhook nêu tên tài khoản không vượt qua được bước xác thực. Khi máy chủ thiếu tài nguyên, các request nền sẽ bị từ chối trước các request tương tác. [Webhooks](docs/frameworks/WEBHOOKS.md#connectionauth_failed) · [PR #22647](https://github.com/cheaper-inference/NexusAI/pull/22647)
+- **Quy tắc ngân sách.** Đặt giới hạn chi tiêu cho từng người trên các nhóm API key, với các pool dùng chung và tùy chỉnh cá nhân. Không có gì thay đổi cho đến khi bạn tạo một quy tắc. [Quy tắc ngân sách](../../guides/BUDGET_RULES.md) · [PR #22334](https://github.com/kumarsumit68439-code/nexus-ai/pull/22334)
+- **Các model Claude 5.6.** Claude Opus 5.6 và Claude Sonnet 5.6 hiện có trên Anthropic, Claude Code, Amazon Bedrock và Vertex AI. Các model mặc định vẫn giữ nguyên. [PR #23794](https://github.com/kumarsumit68439-code/nexus-ai/pull/23794)
+- **Suy luận bền vững.** Chọn chế độ Persistent trên `/v1/responses` cho Codex app-server và các kết nối bằng khóa API OpenAI, để một yêu cầu có thể duy trì việc suy luận trong tối đa 24 giờ. Sử dụng tính năng truyền phát trong phiên bản này. [PR #23118](https://github.com/kumarsumit68439-code/nexus-ai/pull/23118)
+- **Oh My Pi.** Thiết lập và khởi chạy `omp` từ CLI, đồng thời chọn model cho từng vai trò của nó trong dashboard. [Tích hợp CLI](docs/guides/CLI-INTEGRATIONS.md) · [PR #12816](https://github.com/kumarsumit68439-code/nexus-ai/pull/12816)
+- **Tìm kiếm và OCR.** Sử dụng các API DeepSeek Search và Fetch, hoặc gửi tài liệu đến OCR.space, LlamaParse, Datalab, Unstructured và Nutrient. [Search Tools Studio](docs/frameworks/SEARCH_TOOLS_STUDIO.md#deepseek-search-and-fetch) · [PR #22790](https://github.com/kumarsumit68439-code/nexus-ai/pull/22790)
+- **Giọng nói và model cục bộ.** Tính năng chuyển văn bản thành giọng nói bổ sung Azure AI Speech, Vercel AI Gateway và Ollama cục bộ. Jan, KoboldCpp, GPT4All, SGLang và TabbyAPI tham gia với vai trò các runtime chat cục bộ. [PR #18786](https://github.com/kumarsumit68439-code/nexus-ai/pull/18786) · [PR #22465](https://github.com/kumarsumit68439-code/nexus-ai/pull/22465)
+- **Vận hành.** Một webhook nêu tên tài khoản không vượt qua được bước xác thực. Khi máy chủ thiếu tài nguyên, các request nền sẽ bị từ chối trước các request tương tác. [Webhooks](docs/frameworks/WEBHOOKS.md#connectionauth_failed) · [PR #22647](https://github.com/kumarsumit68439-code/nexus-ai/pull/22647)
 
 <a id="v3855"></a>
 
-### v3.8.55 (2026-12-06)
+### v1.0.0 (2026-12-06)
 
-`nexusai launch` cho các công cụ lập trình, giới hạn chi phí và token theo từng API key, tùy chọn đăng nhập bằng passkey, trang quota tùy chọn dành cho chủ sở hữu key, lịch kết hợp theo thời gian và Radar không còn yêu cầu supporter key. [Ghi chú phát hành](https://github.com/cheaper-inference/NexusAI/releases/tag/v3.8.55).
+`nexusai launch` cho các công cụ lập trình, giới hạn chi phí và token theo từng API key, tùy chọn đăng nhập bằng passkey, trang quota tùy chọn dành cho chủ sở hữu key, lịch kết hợp theo thời gian và Radar không còn yêu cầu supporter key. [Ghi chú phát hành](https://github.com/kumarsumit68439-code/nexus-ai/releases/tag/v1.0.0).
 
 <a id="v3854"></a>
 
 ### v3.8.54 (2026-11-17)
 
-Tùy chọn tài khoản cho các combo Auto, các chiến lược `expiry-first` và `jev`, combo theo endpoint, chính sách API key có thể tái sử dụng và đăng nhập bằng ChatGPT hoặc Microsoft 365 Copilot. [Ghi chú phát hành](https://github.com/cheaper-inference/NexusAI/releases/tag/v3.8.54).
+Tùy chọn tài khoản cho các combo Auto, các chiến lược `expiry-first` và `jev`, combo theo endpoint, chính sách API key có thể tái sử dụng và đăng nhập bằng ChatGPT hoặc Microsoft 365 Copilot. [Ghi chú phát hành](https://github.com/kumarsumit68439-code/nexus-ai/releases/tag/v3.8.54).
 
 <a id="v3853"></a>
 
 ### v3.8.53 (2026-11-06)
 
-Bảng điều khiển được thiết kế lại, trung tâm chi phí nhóm, Entra ID cho quyền truy cập API, đăng nhập bảng điều khiển bằng xác thực hai yếu tố và các manifest Kubernetes. [Ghi chú phát hành](https://github.com/cheaper-inference/NexusAI/releases/tag/v3.8.53).
+Bảng điều khiển được thiết kế lại, trung tâm chi phí nhóm, Entra ID cho quyền truy cập API, đăng nhập bảng điều khiển bằng xác thực hai yếu tố và các manifest Kubernetes. [Ghi chú phát hành](https://github.com/kumarsumit68439-code/nexus-ai/releases/tag/v3.8.53).
 
 <a id="v3852"></a>
 
 ### v3.8.52 (2026-10-19)
 
-Chế độ headless, bộ lọc khám phá model, ghim model theo từng khóa, bộ định tuyến Nadir và sidecar nén LLMLingua. [Ghi chú phát hành](https://github.com/cheaper-inference/NexusAI/releases/tag/v3.8.52).
+Chế độ headless, bộ lọc khám phá model, ghim model theo từng khóa, bộ định tuyến Nadir và sidecar nén LLMLingua. [Ghi chú phát hành](https://github.com/kumarsumit68439-code/nexus-ai/releases/tag/v3.8.52).
 
 <a id="v3851"></a>
 
 ### v3.8.51 (2026-09-30)
 
-Định tuyến ưu tiên gói đăng ký, chiến lược `quota-weighted`, bảng điều khiển điều phối, hỗ trợ ngôn ngữ mở rộng và plugin OpenCode v2. [Ghi chú phát hành](https://github.com/cheaper-inference/NexusAI/releases/tag/v3.8.51).
+Định tuyến ưu tiên gói đăng ký, chiến lược `quota-weighted`, bảng điều khiển điều phối, hỗ trợ ngôn ngữ mở rộng và plugin OpenCode v2. [Ghi chú phát hành](https://github.com/kumarsumit68439-code/nexus-ai/releases/tag/v3.8.51).
 
 <a id="v3850"></a>
 
 ### v3.8.50 (2026-08-26)
 
-Modality Bridge, danh mục Radar tự nguyện, ủy quyền đội máy OmniConductor và hỗ trợ kết nối ứng dụng máy tính với một máy chủ đang chạy. [Ghi chú phát hành](https://github.com/cheaper-inference/NexusAI/releases/tag/v3.8.50).
+Modality Bridge, danh mục Radar tự nguyện, ủy quyền đội máy OmniConductor và hỗ trợ kết nối ứng dụng máy tính với một máy chủ đang chạy. [Ghi chú phát hành](https://github.com/kumarsumit68439-code/nexus-ai/releases/tag/v3.8.50).
 
 Xem [CHANGELOG.md](CHANGELOG.md) để biết tất cả thay đổi và [ROADMAP.md](../../../ROADMAP.md) để biết các công việc đã lên kế hoạch.
 
@@ -825,9 +825,9 @@ Giới hạn và điều kiện đủ điều kiện của nhà cung cấp có t
 
 <p align="center">
   <a href="https://www.npmjs.com/package/nexusai"><img src="https://img.shields.io/npm/dm/nexusai?logo=npm&label=npm%20downloads&color=e5ac82&labelColor=20211c" alt="lượt tải npm mỗi tháng"/></a>
-  <a href="https://hub.docker.com/r/cheaperinference/nexusai"><img src="https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2Fcheaper-inference%2FNexusAI%2FHEAD%2Fdocs%2Fbadges%2Fdocker-pulls.json&color=e5ac82&labelColor=20211c" alt="lượt tải Docker tổng hợp của diegosouzapw/nexusai và cheaperinference/nexusai"/></a>
-  <a href="https://github.com/cheaper-inference/NexusAI/releases"><img src="https://img.shields.io/github/downloads/cheaper-inference/NexusAI/total?logo=github&label=release%20asset%20downloads&color=e5ac82&labelColor=20211c" alt="lượt tải nội dung phát hành GitHub"/></a>
-  <a href="https://open-vsx.org/extension/diegosouzapw/omnicopilot"><img src="https://img.shields.io/open-vsx/v/diegosouzapw/omnicopilot?label=OmniCopilot%20on%20Open%20VSX&color=e5ac82&labelColor=20211c" alt="phiên bản OmniCopilot trên Open VSX"/></a>
+  <a href="https://hub.docker.com/r/kumarsumit68439-code/nexusai"><img src="https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2Fcheaper-inference%2FNexusAI%2FHEAD%2Fdocs%2Fbadges%2Fdocker-pulls.json&color=e5ac82&labelColor=20211c" alt="lượt tải Docker tổng hợp của kumarsumit68439-code/nexusai và kumarsumit68439-code/nexusai"/></a>
+  <a href="https://github.com/kumarsumit68439-code/nexus-ai/releases"><img src="https://img.shields.io/github/downloads/kumarsumit68439-code/nexus-ai/total?logo=github&label=release%20asset%20downloads&color=e5ac82&labelColor=20211c" alt="lượt tải nội dung phát hành GitHub"/></a>
+  <a href="https://open-vsx.org/extension/kumarsumit68439-code/omnicopilot"><img src="https://img.shields.io/open-vsx/v/kumarsumit68439-code/omnicopilot?label=OmniCopilot%20on%20Open%20VSX&color=e5ac82&labelColor=20211c" alt="phiên bản OmniCopilot trên Open VSX"/></a>
   <a href="https://github.com/zoispag/nexusai-tray/releases"><img src="https://img.shields.io/github/downloads/zoispag/nexusai-tray/total?logo=apple&label=NexusAITray%20downloads&color=e5ac82&labelColor=20211c" alt="lượt tải DMG của NexusAITray"/></a>
 </p>
 
@@ -836,10 +836,10 @@ Giới hạn và điều kiện đủ điều kiện của nhà cung cấp có t
 <table>
   <tr><th align="left">Nền tảng</th><th align="left">Cài đặt</th><th align="left">Ghi chú</th></tr>
   <tr><td align="left" nowrap><b>npm (Node.js)</b></td><td align="left" nowrap><code>npm install -g --ignore-scripts --include=optional nexusai</code> → <code>nexusai</code></td><td align="left">Windows, macOS và Linux. Node.js <code>&gt;=22.22.2 &lt;23</code> hoặc <code>&gt;=24 &lt;27</code></td></tr>
-  <tr><td align="left" nowrap><b>Docker</b></td><td align="left"><code>docker run -d -p 20128:20128 -v nexusai-data:/app/data cheaperinference/nexusai:latest</code></td><td align="left"><code>linux/amd64</code> và <code>linux/arm64</code>. Các image trước đó và kênh <code>next</code> vẫn dùng <code>diegosouzapw/nexusai</code></td></tr>
+  <tr><td align="left" nowrap><b>Docker</b></td><td align="left"><code>docker run -d -p 20128:20128 -v nexusai-data:/app/data kumarsumit68439-code/nexusai:latest</code></td><td align="left"><code>linux/amd64</code> và <code>linux/arm64</code>. Các image trước đó và kênh <code>next</code> vẫn dùng <code>kumarsumit68439-code/nexusai</code></td></tr>
   <tr><td align="left" nowrap><b>Podman</b></td><td align="left" nowrap><code>podman compose</code> hoặc Quadlet</td><td align="left">Các unit dựng sẵn trong <a href="../../../contrib/podman/README.md"><code>contrib/podman</code></a></td></tr>
   <tr><td align="left" nowrap><b>Máy chủ không giao diện / VPS</b></td><td align="left" nowrap><code>nexusai serve --headless</code></td><td align="left">Chỉ API, tắt dashboard. Gói Compose được tăng cường bảo mật trong <a href="../../../contrib/vps/README.md"><code>contrib/vps</code></a></td></tr>
-  <tr><td align="left" nowrap><b>Ứng dụng desktop (Electron)</b></td><td align="left" nowrap><a href="https://github.com/cheaper-inference/NexusAI/releases/latest">Tải xuống từ Releases</a></td><td align="left">Windows <code>.exe</code>, macOS <code>.dmg</code> (Intel và Apple Silicon), Linux <code>.AppImage</code> và <code>.deb</code> (x64 và arm64)</td></tr>
+  <tr><td align="left" nowrap><b>Ứng dụng desktop (Electron)</b></td><td align="left" nowrap><a href="https://github.com/kumarsumit68439-code/nexus-ai/releases/latest">Tải xuống từ Releases</a></td><td align="left">Windows <code>.exe</code>, macOS <code>.dmg</code> (Intel và Apple Silicon), Linux <code>.AppImage</code> và <code>.deb</code> (x64 và arm64)</td></tr>
   <tr><td align="left" nowrap><b>Khay hệ thống từ CLI</b></td><td align="left" nowrap><code>nexusai serve --tray</code></td><td align="left">macOS, Windows và Linux có giao diện đồ họa. Menu khay mở dashboard và nhật ký, bật/tắt tự khởi động, dừng máy chủ</td></tr>
   <tr><td align="left" nowrap><b>Thanh menu macOS (NexusAITray)</b></td><td align="left" nowrap><code>brew install --cask zoispag/tap/nexusai-tray</code></td><td align="left">Ứng dụng do cộng đồng phát triển. Giám sát và tự động cập nhật máy chủ. Apple Silicon, macOS 13+. <a href="#nexusaitray">Chi tiết bên dưới</a></td></tr>
   <tr><td align="left" nowrap><b>Linux tray (nexusai-tray-linux)</b></td><td align="left" nowrap><a href="https://github.com/Susanthakuri92/nexusai-tray-linux">Cài đặt từ repository của ứng dụng</a></td><td align="left">Ứng dụng cộng đồng. Widget KDE Plasma 6, cùng với khay Qt cho GNOME, XFCE và các trình quản lý cửa sổ dạng xếp lớp. Giám sát server và hiển thị quota cùng nhật ký. Được tác giả kiểm thử trên KDE Plasma 6</td></tr>
@@ -866,14 +866,14 @@ Thu thập vào 2026-12-23.
 | Số liệu                                       |   Số lượng | Phạm vi                                                                                                                          |
 | --------------------------------------------- | ---------: | -------------------------------------------------------------------------------------------------------------------------------- |
 | lượt tải npm trong 30 ngày qua                |   249,000+ | `nexusai`, 30 ngày trước ngày thu thập                                                                                         |
-| Lượt pull Docker, cả hai image                | 2,688,000+ | `diegosouzapw/nexusai` và `cheaperinference/nexusai`, kể từ tháng 2 năm 2026                                                 |
+| Lượt pull Docker, cả hai image                | 2,688,000+ | `kumarsumit68439-code/nexusai` và `kumarsumit68439-code/nexusai`, kể từ tháng 2 năm 2026                                                 |
 | Tổng lượt tải các asset phát hành trên GitHub |   775,000+ | Trình cài đặt cùng manifest cập nhật, kho lưu trữ mã nguồn, SBOM và các gói tùy chọn                                             |
 | Thành viên Discord                            |      2,578 | Thành viên máy chủ Discord của dự án                                                                                             |
 | Thành viên Telegram                           |      2,414 | Thành viên nhóm Telegram của dự án                                                                                               |
 | Người theo dõi WhatsApp                       |        379 | Người theo dõi kênh WhatsApp của dự án                                                                                           |
 | lượt tải npm kể từ lần phát hành đầu tiên     | 1,450,000+ | `nexusai`, 14 tháng 2 – 15 tháng 11 năm 2026                                                                                   |
-| lượt kéo Docker, image lịch sử                |  2,167,893 | `diegosouzapw/nexusai`, tháng 2 – 29 tháng 11 năm 2026                                                                         |
-| lượt kéo Docker, image của tổ chức            |      7,906 | `cheaperinference/nexusai`, image chính thức, 16 – 29 tháng 11 năm 2026                                                        |
+| lượt kéo Docker, image lịch sử                |  2,167,893 | `kumarsumit68439-code/nexusai`, tháng 2 – 29 tháng 11 năm 2026                                                                         |
+| lượt kéo Docker, image của tổ chức            |      7,906 | `kumarsumit68439-code/nexusai`, image chính thức, 16 – 29 tháng 11 năm 2026                                                        |
 | lượt tải trình cài đặt cho máy tính để bàn    |   201,000+ | Các asset phát hành kết thúc bằng `.exe`, `.dmg`, `.AppImage` hoặc `.deb`, 283 bản phát hành, tính đến ngày 16 tháng 11 năm 2026 |
 | OmniCopilot, VS Code Marketplace              |    54,400+ | Số liệu `install` trên Marketplace, tính đến ngày 2 tháng 12 năm 2026                                                            |
 | OmniCopilot, Open VSX                         |    23,800+ | `downloadCount` trên Open VSX, tính đến ngày 2 tháng 12 năm 2026                                                                 |
@@ -897,8 +897,8 @@ Cài đặt **OmniCopilot**, khởi động máy chủ NexusAI (tiện ích mở
 
 <table>
   <tr><th align="left">Kho</th><th align="left">Cài đặt</th><th align="left">Trình chỉnh sửa</th><th align="right">Ảnh chụp, 2 tháng 12 năm 2026</th></tr>
-  <tr><td align="left" nowrap><b>VS Code Marketplace</b></td><td align="left"><a href="https://marketplace.visualstudio.com/items?itemName=diegosouzapw.omnicopilot">diegosouzapw.omnicopilot</a></td><td align="left">VS Code bản ổn định và Insiders</td><td align="right">54,400+ lượt cài đặt</td></tr>
-  <tr><td align="left" nowrap><b>Open VSX Registry</b></td><td align="left"><a href="https://open-vsx.org/extension/diegosouzapw/omnicopilot">diegosouzapw/omnicopilot</a></td><td align="left">Cursor, Windsurf, VSCodium, Theia, code-server, Gitpod, Antigravity, Kiro</td><td align="right">23,800+ lượt tải xuống</td></tr>
+  <tr><td align="left" nowrap><b>VS Code Marketplace</b></td><td align="left"><a href="https://marketplace.visualstudio.com/items?itemName=kumarsumit68439-code.omnicopilot">kumarsumit68439-code.omnicopilot</a></td><td align="left">VS Code bản ổn định và Insiders</td><td align="right">54,400+ lượt cài đặt</td></tr>
+  <tr><td align="left" nowrap><b>Open VSX Registry</b></td><td align="left"><a href="https://open-vsx.org/extension/kumarsumit68439-code/omnicopilot">kumarsumit68439-code/omnicopilot</a></td><td align="left">Cursor, Windsurf, VSCodium, Theia, code-server, Gitpod, Antigravity, Kiro</td><td align="right">23,800+ lượt tải xuống</td></tr>
 </table>
 
 <sub>Bản phát hành hiện tại trên cả hai store: <b>1.5.5</b> (phát hành ngày 13 tháng 12 năm 2026). Lượt cài đặt trên Marketplace và lượt tải xuống Open VSX là các chỉ số khác nhau và không được cộng dồn. Một fork phải triển khai API chat-provider của VS Code để các model xuất hiện.</sub>
@@ -1259,7 +1259,7 @@ Chỉ sử dụng các bí danh này cho những ứng dụng không thể đín
 
 ```bash
 docker run -d --name nexusai --restart unless-stopped --stop-timeout 40 \
-  -p 127.0.0.1:20128:20128 -v nexusai-data:/app/data cheaperinference/nexusai:latest
+  -p 127.0.0.1:20128:20128 -v nexusai-data:/app/data kumarsumit68439-code/nexusai:latest
 ```
 
 `:latest` theo dõi SemVer ổn định **đã phát hành** cao nhất. Nó không theo dõi git `main`. Ghim `:X.Y.Z` cho GitOps. Xem [Các kênh phát hành Docker](docs/guides/DOCKER_GUIDE.md#release-channels). Image cố định **`NEXUSAI_MEMORY_MB=1024`**. Mức này đủ cho dashboard và một phiên trò chuyện nhẹ. Các **tác nhân lập trình** (`POST /v1/responses` từ Claude Code, Codex, Grok, …) cần heap V8 lớn hơn nhiều, nếu không tiến trình sẽ gặp `FATAL ERROR` ở khoảng ~12 GiB khi có hai ngữ cảnh dài chồng lấn. Đặt kích thước container lớn hơn heap (các bộ đệm native nằm ngoài V8):
@@ -1273,13 +1273,13 @@ docker run -d --name nexusai --restart unless-stopped --stop-timeout 40 \
 ```bash
 docker run -d --name nexusai --restart unless-stopped --stop-timeout 40 \
   -e NEXUSAI_MEMORY_MB=8192 --memory=10g \
-  -p 127.0.0.1:20128:20128 -v nexusai-data:/app/data cheaperinference/nexusai:latest
+  -p 127.0.0.1:20128:20128 -v nexusai-data:/app/data kumarsumit68439-code/nexusai:latest
 ```
 
 Bảng đầy đủ: [Hướng dẫn Docker — RAM thời gian chạy](docs/guides/DOCKER_GUIDE.md#runtime-ram-for-coding-agents).
 
-> **Kênh Docker tiền phát hành:** `diegosouzapw/nexusai:next` và
-> `diegosouzapw/nexusai:next-web` theo dõi nhánh `release/v*`
+> **Kênh Docker tiền phát hành:** `kumarsumit68439-code/nexusai:next` và
+> `kumarsumit68439-code/nexusai:next-web` theo dõi nhánh `release/v*`
 > mặc định hiện tại. Các tag có thể thay đổi này chỉ dành cho việc kiểm thử các bản sửa
 > chưa phát hành và **không được hỗ trợ cho môi trường production**. Xem
 > [Các kênh phát hành Docker](docs/guides/DOCKER_GUIDE.md#release-channels).
@@ -1437,7 +1437,7 @@ Tiêu đề và chú thích của người sáng tạo là nội dung riêng c�
 
 ### Nếu bạn đã tạo một video
 
-**Bạn đã tạo video về NexusAI?** Hãy mở một [issue](https://github.com/cheaper-inference/NexusAI/issues/new) hoặc một [discussion](https://github.com/cheaper-inference/NexusAI/discussions) kèm liên kết và chúng tôi sẽ thêm video đó vào đây.
+**Bạn đã tạo video về NexusAI?** Hãy mở một [issue](https://github.com/kumarsumit68439-code/nexus-ai/issues/new) hoặc một [discussion](https://github.com/kumarsumit68439-code/nexus-ai/discussions) kèm liên kết và chúng tôi sẽ thêm video đó vào đây.
 
 <br/>
 
@@ -1453,18 +1453,18 @@ Tiêu đề và chú thích của người sáng tạo là nội dung riêng c�
 
 | Kênh                                                  | Ở đâu / bằng cách nào                                                                                                            |
 | ----------------------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------- |
-| 💼 **LinkedIn** — theo dõi người bảo trì              | [linkedin.com/in/diegosouzapw](https://www.linkedin.com/in/diegosouzapw/)                                                        |
-| 🐙 **GitHub** — theo dõi để nhận bản phát hành và mẹo | [@diegosouzapw](https://github.com/diegosouzapw)                                                                                 |
+| 💼 **LinkedIn** — theo dõi người bảo trì              | [linkedin.com/in/kumarsumit68439-code](https://www.linkedin.com/in/kumarsumit68439-code/)                                                        |
+| 🐙 **GitHub** — theo dõi để nhận bản phát hành và mẹo | [@kumarsumit68439-code](https://github.com/kumarsumit68439-code)                                                                                 |
 | 💬 **Discord**                                        | [discord.gg/U47eFqAXCn](https://discord.gg/U47eFqAXCn)                                                                           |
 | ✈️ **Telegram**                                       | [t.me/nexusaiOficial](https://t.me/nexusaiOficial)                                                                           |
 | 🟢 **WhatsApp — 🌍 Toàn cầu**                         | [tham gia nhóm](https://chat.whatsapp.com/FvuCbrpZmQ6I85n2vW5QIC?s=cl&p=a&mlu=4)                                                 |
 | 🟢 **WhatsApp — 🇧🇷 Brazil**                           | [tham gia nhóm](https://chat.whatsapp.com/KWgatljAjmbELQory59Oti?s=cl&p=a&mlu=4)                                                 |
 | 🌍 **Trang web**                                      | [nexusai.online](https://nexusai.online)                                                                                     |
 | 🌍 **🌍Cộng đồng StHub NexusAI (miễn phí)**         | [cổng StHub](https://portal.sthub.com.br/communities/groups/st-hub/channels/Nexusai-World-8kRjmK)                              |
-| 📦 **Mã nguồn**                                       | [github.com/cheaper-inference/NexusAI](https://github.com/cheaper-inference/NexusAI)                                         |
-| 🐛 **Báo cáo lỗi**                                    | [mở một issue](https://github.com/cheaper-inference/NexusAI/issues) — đính kèm đầu ra của `npm run system-info`                |
+| 📦 **Mã nguồn**                                       | [github.com/kumarsumit68439-code/nexus-ai](https://github.com/kumarsumit68439-code/nexus-ai)                                         |
+| 🐛 **Báo cáo lỗi**                                    | [mở một issue](https://github.com/kumarsumit68439-code/nexus-ai/issues) — đính kèm đầu ra của `npm run system-info`                |
 | 🤝 **Đóng góp**                                       | [CONTRIBUTING.md](CONTRIBUTING.md) · [Mô hình phân nhánh & phát hành](docs/ops/BRANCHING_MODEL.md) · chọn một `good first issue` |
-| 💚 **Hỗ trợ dự án**                                   | [Các cách hỗ trợ ↑](#-support-nexusai) · [GitHub Sponsors](https://github.com/sponsors/diegosouzapw)                           |
+| 💚 **Hỗ trợ dự án**                                   | [Các cách hỗ trợ ↑](#-support-nexusai) · [GitHub Sponsors](https://github.com/sponsors/kumarsumit68439-code)                           |
 
 </div>
 
@@ -1477,7 +1477,7 @@ Tiêu đề và chú thích của người sáng tạo là nội dung riêng c�
 
 ## Ngăn xếp công nghệ
 
-NexusAI được xây dựng bằng những công nghệ sau, như được khai báo trong [`package.json`](../../../package.json) trên `release/v3.8.56`.
+NexusAI được xây dựng bằng những công nghệ sau, như được khai báo trong [`package.json`](../../../package.json) trên `release/v1.0.0`.
 
 <table>
   <tr><th align="left">Lớp</th><th align="left">Công nghệ</th></tr>
@@ -1497,7 +1497,7 @@ NexusAI được xây dựng bằng những công nghệ sau, như được khai
   <tr><td nowrap><b>Kiểm thử</b></td><td>Trình chạy kiểm thử Node.js + Vitest + Playwright — hơn 9.500 tệp kiểm thử trong <code>tests/</code> (unit, integration, E2E, bảo mật, hệ sinh thái)</td></tr>
   <tr><td nowrap><b>Nền tảng</b></td><td>npm (Windows / macOS / Linux) · Docker (linux/amd64, linux/arm64) · Kubernetes (Kustomize + Helm) · Desktop (Electron) · Android (Termux) · PWA</td></tr>
   <tr><td nowrap><b>CI/CD</b></td><td>GitHub Actions — phát hành npm thông qua Trusted Publishing (OIDC) và image Docker Hub khi phát hành</td></tr>
-  <tr><td nowrap><b>Liên kết</b></td><td><a href="https://nexusai.online">Trang web</a> · <a href="https://www.npmjs.com/package/nexusai">npm</a> · <a href="https://hub.docker.com/r/cheaperinference/nexusai">Docker Hub</a></td></tr>
+  <tr><td nowrap><b>Liên kết</b></td><td><a href="https://nexusai.online">Trang web</a> · <a href="https://www.npmjs.com/package/nexusai">npm</a> · <a href="https://hub.docker.com/r/kumarsumit68439-code/nexusai">Docker Hub</a></td></tr>
 </table>
 
 <br/>
@@ -2205,7 +2205,7 @@ Xin chân thành cảm ơn những người đã tự bỏ tiền túi để tà
 
 <sub>Thông tin các nhà tài trợ công khai trên GitHub được xác thực lại vào 2026-11-17 thông qua GitHub Sponsors GraphQL API: có 13 lượt tài trợ công khai (4 đang hoạt động, 9 trước đây) trong tổng số 17 lượt. Trạng thái <code>isActive</code> của GitHub quyết định các nhãn đang hoạt động ở trên; những người ủng hộ công khai một lần trước đây vẫn được cảm ơn, còn các nhà tài trợ riêng tư vẫn được ẩn danh. Các khoản quyên góp qua Ko-fi, Buy Me a Coffee, Liberapay, PIX và tiền mã hóa không được liệt kê vì không có hồ sơ nhà tài trợ công khai.</sub>
 
-<b><a href="https://github.com/sponsors/diegosouzapw">💖 Trở thành nhà tài trợ →</a></b> — mỗi đô la đều giúp NexusAI duy trì miễn phí và độc lập.
+<b><a href="https://github.com/sponsors/kumarsumit68439-code">💖 Trở thành nhà tài trợ →</a></b> — mỗi đô la đều giúp NexusAI duy trì miễn phí và độc lập.
 
 </div>
 
@@ -2219,7 +2219,7 @@ Xin chân thành cảm ơn những người đã tự bỏ tiền túi để tà
 
 </div>
 
-[![Người đóng góp](https://contrib.rocks/image?repo=cheaper-inference/NexusAI&max=1317&columns=20&anon=1)](https://github.com/cheaper-inference/NexusAI/graphs/contributors)
+[![Người đóng góp](https://contrib.rocks/image?repo=kumarsumit68439-code/nexus-ai&max=1317&columns=20&anon=1)](https://github.com/kumarsumit68439-code/nexus-ai/graphs/contributors)
 
 <sub>Được kiểm tra vào ngày 2026-11-17 tại commit <code>release/v3.8.54</code> <code>a9539085bd</code> (13.520 commit, toàn bộ lịch sử): <b>1.317 danh tính Git của con người đã được chuẩn hóa</b> — 943 xuất hiện với vai trò tác giả commit (bao gồm cả người duy trì) và 374 chỉ xuất hiện trong các trailer <code>Co-authored-by</code> rõ ràng. Việc thống kê áp dụng <code>.mailmap</code>, so sánh địa chỉ email không phân biệt chữ hoa chữ thường, chỉ liên kết các địa chỉ GitHub noreply dạng số và dạng thuần túy khi chúng mã hóa cùng một tên tài khoản, loại trừ 138 danh tính bot/agent/dịch vụ/placeholder và các giá trị trailer không phải địa chỉ email, đồng thời không gộp các địa chỉ email thông thường chỉ vì tên hiển thị của chúng trùng nhau. Con số trước đó (1.074 tại <code>1c7135e0fb</code>) được đo trên một lịch sử chỉ chứa 7.972 trong số 12.041 commit của commit đó; khi chạy lại phương pháp này trên toàn bộ lịch sử của <code>1c7135e0fb</code>, kết quả là 1.235, vì vậy mức tăng kể từ đó đến từ những người đóng góp mới, không phải do phương pháp lỏng lẻo hơn. Hình ảnh trên được tạo từ GitHub Contributors API (944 danh tính) và hiển thị ít khuôn mặt hơn so với thống kê Git.</sub>
 
@@ -2256,9 +2256,9 @@ gh release create "v${VERSION}" --title "v${VERSION}" --generate-notes
 
 <a href="https://www.star-history.com/?repos=cheaper-inference%2FNexusAI&type=date&legend=top-left">
  <picture>
-   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=cheaper-inference/NexusAI&type=date&theme=dark&legend=top-left" />
-   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=cheaper-inference/NexusAI&type=date&legend=top-left" />
-   <img alt="Biểu đồ lịch sử lượt đánh dấu sao" src="https://api.star-history.com/chart?repos=cheaper-inference/NexusAI&type=date&legend=top-left" />
+   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=kumarsumit68439-code/nexus-ai&type=date&theme=dark&legend=top-left" />
+   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=kumarsumit68439-code/nexus-ai&type=date&legend=top-left" />
+   <img alt="Biểu đồ lịch sử lượt đánh dấu sao" src="https://api.star-history.com/chart?repos=kumarsumit68439-code/nexus-ai&type=date&legend=top-left" />
  </picture>
 </a>
 
@@ -2270,11 +2270,11 @@ gh release create "v${VERSION}" --title "v${VERSION}" --generate-notes
 
 ## StarMapper
 
-<a href="https://starmapper.bruniaux.com/diegosouzapw/nexusai">
+<a href="https://starmapper.bruniaux.com/kumarsumit68439-code/nexusai">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://starmapper.bruniaux.com/api/map-image/diegosouzapw/nexusai?theme=dark" />
-    <source media="(prefers-color-scheme: light)" srcset="https://starmapper.bruniaux.com/api/map-image/diegosouzapw/nexusai?theme=light" />
-    <img alt="StarMapper" src="https://starmapper.bruniaux.com/api/map-image/diegosouzapw/nexusai" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://starmapper.bruniaux.com/api/map-image/kumarsumit68439-code/nexusai?theme=dark" />
+    <source media="(prefers-color-scheme: light)" srcset="https://starmapper.bruniaux.com/api/map-image/kumarsumit68439-code/nexusai?theme=light" />
+    <img alt="StarMapper" src="https://starmapper.bruniaux.com/api/map-image/kumarsumit68439-code/nexusai" />
   </picture>
 </a>
 </div>
@@ -2418,7 +2418,7 @@ Giấy phép MIT - xem [LICENSE](../../../LICENSE) để biết chi tiết.
 
 **[⬆ Quay lại đầu trang](#nexusai--the-free-ai-gateway)** · Được xây dựng ❤️ dành cho cộng đồng AI mã nguồn mở.
 
-<sub>Được tạo bởi <a href="https://github.com/diegosouzapw">Diego Souza</a> · NexusAI v3.8.57 · Node ≥22.22.2 · Giấy phép MIT · <a href="https://nexusai.online">nexusai.online</a></sub>
+<sub>Được tạo bởi <a href="https://github.com/kumarsumit68439-code">Sumit Jilowa</a> · NexusAI v1.0.0 · Node ≥22.22.2 · Giấy phép MIT · <a href="https://nexusai.online">nexusai.online</a></sub>
 
 </div>
 <!-- GitHub Discussions đã được bật để cộng đồng hỏi đáp -->

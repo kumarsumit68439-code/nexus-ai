@@ -277,7 +277,7 @@ To se zgodi enkrat ob prvem zagonu po nadgradnji. Za ponovni zagon uporabite `mi
 
 ## 1proxy Free Proxy Marketplace
 
-> 🆕** Prispeval [@oyi77](https://github.com/oyi77)** — PR [#1847](https://github.com/cheaper-inference/NexusAI/pull/1847) (Izdaja [#1788](https://github.com/cheaper-inference/NexusAI/issues/1788) )
+> 🆕** Prispeval [@oyi77](https://github.com/oyi77)** — PR [#1847](https://github.com/kumarsumit68439-code/nexus-ai/pull/1847) (Izdaja [#1788](https://github.com/kumarsumit68439-code/nexus-ai/issues/1788) )
 
 NexusAI se integrira z** [1proxy](https://1proxy-api.aitradepulse.com)** platforma skupnosti za zagotavljanje dostopa** na stotine brezplačnih potrjenih posrednikov** z vsega sveta. To je kot nalašč za uporabnike, ki nimajo lastne infrastrukture proxy.
 

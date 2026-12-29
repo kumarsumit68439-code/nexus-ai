@@ -37,7 +37,7 @@ npm run test:e2e           # roghnach ach moltar é
 
 Foilsíonn `npm-publish.yml` tríd** Foilsitheoireacht Iontaofa npm (OIDC)** de réir réamhshocraithe: malartaíonn an post `stage-npm` (github-hosted) id-token GitHub le haghaidh dintiúr npm gearrshaolach don rith sin — níl aon chomhartha npm fadchónaitheach i rúin an taisc, níl aon leid 2FA, foinse ceangailte. Sin é an seachbhóthar smachtbhannaí npm anois go bhfuil comharthaí a théann thar 2FA á scor; déanann sé an sreabhadh iomlán uathoibríoch a bhí ag an tionscadal a athchóiriú suas go dtí v3.8.48 agus an ráthaíocht WS1.3 á choinneáil (ní féidir le comhartha sceite a fhoilsiú leis féin — níl aon chomhartha ann).
 
-**Socrú aonuaire (úinéir):** npmjs.com pacáiste → `nexusai` → Socruithe → _Trusted Publisher_ → GitHub: úinéir `diegosouzapw`, repo `NexusAI`, sreabhadh oibre `npm-publish.yml` (timpeallacht: none). Go dtí go mbeidh sé sin ann, teipeann ar an gcéim uathoibríoch le `ENEEDAUTH`: athsheoladh le `publish_mode=staged` (thíos) nó `direct`.
+**Socrú aonuaire (úinéir):** npmjs.com pacáiste → `nexusai` → Socruithe → _Trusted Publisher_ → GitHub: úinéir `kumarsumit68439-code`, repo `NexusAI`, sreabhadh oibre `npm-publish.yml` (timpeallacht: none). Go dtí go mbeidh sé sin ann, teipeann ar an gcéim uathoibríoch le `ENEEDAUTH`: athsheoladh le `publish_mode=staged` (thíos) nó `direct`.
 
 Seol `npm-publish.yml` ar an tag iarrthóra le `dry_run=true` chun a tharaball a bhailíochtú agus an mhaitrís a shuiteáil gan foilsiú. Taifeadann an achoimre rith an SHA-256.
 
@@ -60,9 +60,9 @@ Ní fhoilsíonn sreabhadh oibre npm-publish go díreach a thuilleadh: buaileann 
 
 **Docker Hub `latest` (riachtanach ar gach foilsiú SemVer cobhsaí):** ní mór an sreabhadh oibre `docker-publish` clib** araon** `X.Y.Z` agus, nuair a aontaíonn `should-promote-latest.sh` gurb é seo an SemVer cobhsaí is airde , `:latest` leis an** achoimre céanna** . Tar éis an phoist: Is ionann Hub `latest` digest agus an díolama SemVer nua agus bhog `last_updated`. Ná fág `:latest` ar thógáil níos sine agus nótaí scaoilte ag caint faoi réitigh nach bhfuil ann ach ar git. Cum mearthosaithe úsáid `:latest`; ba chóir go gcoimeádfadh GitOps feannadh `X.Y.Z`. Féach [cainéil scaoilte Docker](../guides/DOCKER_GUIDE.md#release-channels) agus #10317.
 
-**stór eagraíochta Docker Hub (`cheaperinference/nexusai`):** Ní féidir le Docker Hub stór a aistriú idir spásanna ainmneacha, mar sin coinníonn `diegosouzapw/nexusai` a stair tarraingthe agus gach eisiúint, agus déanann an `mirror-org-dockerhub` jab de `docker-publish` gach leagan a scaoiltear a chóipeáil (agus `:latest` nuair a chuirtear chun cinn é) ó `ghcr.io/cheaper-inference/nexusai` go stór na heagraíochta. Caithfidh sé an rúin `DOCKERHUB_ORG_USERNAME` / `DOCKERHUB_ORG_TOKEN` ; gan iad fanann an post glas le rabhadh "Docker Hub org mirror skipped" agus foilsíonn na clárlanna eile de ghnáth. Chun leagan eisithe a fhoilsiú ansin níos déanaí, rith** Gníomhartha → Scáthán Docker íomhá chuig an Docker Hub org → Rith sreabhadh oibre** le `version=X.Y.Z` (agus `promote_latest` don leagan cobhsaí is airde): cóipeann sé na híomhánna atá ann cheana féin, gan aon atógáil. Tá forbhreathnú Docker Hub an stór sin socraithe de láimh: diúltaíonn na API a chuireann in eagar é Comharthaí Rochtana Eagraíochta. Greamaigh inneachar `deploy/dockerhub/README.md`, an comhad céanna a sheolann an sreabhadh oibre foilsithe chuig `diegosouzapw/nexusai`.
+**stór eagraíochta Docker Hub (`kumarsumit68439-code/nexusai`):** Ní féidir le Docker Hub stór a aistriú idir spásanna ainmneacha, mar sin coinníonn `kumarsumit68439-code/nexusai` a stair tarraingthe agus gach eisiúint, agus déanann an `mirror-org-dockerhub` jab de `docker-publish` gach leagan a scaoiltear a chóipeáil (agus `:latest` nuair a chuirtear chun cinn é) ó `ghcr.io/cheaper-inference/nexusai` go stór na heagraíochta. Caithfidh sé an rúin `DOCKERHUB_ORG_USERNAME` / `DOCKERHUB_ORG_TOKEN` ; gan iad fanann an post glas le rabhadh "Docker Hub org mirror skipped" agus foilsíonn na clárlanna eile de ghnáth. Chun leagan eisithe a fhoilsiú ansin níos déanaí, rith** Gníomhartha → Scáthán Docker íomhá chuig an Docker Hub org → Rith sreabhadh oibre** le `version=X.Y.Z` (agus `promote_latest` don leagan cobhsaí is airde): cóipeann sé na híomhánna atá ann cheana féin, gan aon atógáil. Tá forbhreathnú Docker Hub an stór sin socraithe de láimh: diúltaíonn na API a chuireann in eagar é Comharthaí Rochtana Eagraíochta. Greamaigh inneachar `deploy/dockerhub/README.md`, an comhad céanna a sheolann an sreabhadh oibre foilsithe chuig `kumarsumit68439-code/nexusai`.
 
-Déanann an sreabhadh oibre céanna gach eisiúint a chóipeáil chuig an oidhreacht pacáiste GHCR `ghcr.io/diegosouzapw/nexusai` go dtí 2027-06-30, agus mar sin tá installs fós pinned chun é a nuashonrú; tá cur síos "bogtha go `ghcr.io/cheaper-inference/nexusai`" ar a innéacs. Tá an rún `GHCR_LEGACY_TOKEN` ag teastáil uaidh (comhartha rochtana pearsanta clasaiceach `diegosouzapw` le `write:packages`); gan é go scipeann an post le rabhadh "Legacy GHCR scáthán skipped".
+Déanann an sreabhadh oibre céanna gach eisiúint a chóipeáil chuig an oidhreacht pacáiste GHCR `ghcr.io/kumarsumit68439-code/nexusai` go dtí 2027-06-30, agus mar sin tá installs fós pinned chun é a nuashonrú; tá cur síos "bogtha go `ghcr.io/cheaper-inference/nexusai`" ar a innéacs. Tá an rún `GHCR_LEGACY_TOKEN` ag teastáil uaidh (comhartha rochtana pearsanta clasaiceach `kumarsumit68439-code` le `write:packages`); gan é go scipeann an post le rabhadh "Legacy GHCR scáthán skipped".
 
 ### Íomhá iarrthóra le haghaidh scaoileadh reoite
 
@@ -72,7 +72,7 @@ Déanann an sreabhadh oibre céanna gach eisiúint a chóipeáil chuig an oidhre
 
 Chomh luath agus a shroicheann an sreabhadh oibre an brainse réamhshocraithe, is féidir le [sreabhadh oibre íomhá DigitalOcean Marketplace](../../.github/workflows/digitalocean-marketplace.yml) rathúil a leanúint** Foilsigh chuig Docker Hub** rith le haghaidh tag cobhsaí. Ní réamhshocraithe an athróg stórtha `DO_MARKETPLACE_AUTO` í a sheoladh de láimh ach amháin nuair a bhíonn sé díshuiteáilte nó `off`. Bain úsáid as `build` don ghrianghraf agus don tástáil deataigh HTTPS nó `submit` chun an pictiúr tástálaithe a sheoladh freisin le haghaidh athbhreithnithe. Ritheann uathoibríoch leaganacha scipeála le pictiúr reatha.
 
-Seol de láimh leis an leagan scaoileadh chun atógáil. Tógann agus tástálacha deataigh an `submit=false` réamhshocraithe; cuireann `submit=true` isteach freisin. Teastaíonn achoimrí meaitseála ón dá thruicear don chlib scaoilte agus `cheaperinference/nexusai:latest`. Féach ar an [trealamh íomhá](../../deploy/digitalocean/README.md) le haghaidh dintiúir agus fíorú liostaí.
+Seol de láimh leis an leagan scaoileadh chun atógáil. Tógann agus tástálacha deataigh an `submit=false` réamhshocraithe; cuireann `submit=true` isteach freisin. Teastaíonn achoimrí meaitseála ón dá thruicear don chlib scaoilte agus `kumarsumit68439-code/nexusai:latest`. Féach ar an [trealamh íomhá](../../deploy/digitalocean/README.md) le haghaidh dintiúir agus fíorú liostaí.
 
 ## Mear-Lána Hotfix (lipéad `hotfix`)
 
@@ -408,19 +408,19 @@ na clibe agus sula n-ardaíonn Céim 12c an reo.
 
 ```bash
 # 1. Rith thirim ar an mbarr reatha le paraiméadair chleachtaidh
-npm run release:dry-run-lts-cut -- --target-version 3.8.58 --previous-tag v3.8.57 \
+npm run release:dry-run-lts-cut -- --target-version 3.8.58 --previous-tag v1.0.0 \
   --advisory freeze,base-green
 
 # 2. Déan é a fhorghníomhú i gcoinne cianda FORC (diúltaítear do origin, nó d'aon chianda arb é URL a
 #    stórtha an stór canónach; iarrann gach céim deimhniú sa teirminéal)
 git remote add rehearsal https://github.com/<you>/NexusAI.git
 node scripts/release/dry-run-lts-cut.mjs --execute --remote rehearsal \
-  --target-version 3.8.58 --previous-tag v3.8.57 --advisory freeze,base-green
+  --target-version 3.8.58 --previous-tag v1.0.0 --advisory freeze,base-green
 
 # 3. Cleachtaigh na sreafaí oibre díomhaoin san fhorc (workflow_dispatch sa chás go dtuairiscíonn an
 #    rith tirim pionnadh chuig an stór canónach), ansin rollaigh siar
 node scripts/release/dry-run-lts-cut.mjs --execute --rollback --remote rehearsal \
-  --target-version 3.8.58 --previous-tag v3.8.57 --advisory freeze,base-green
+  --target-version 3.8.58 --previous-tag v1.0.0 --advisory freeze,base-green
 ```
 
 Tógtar coimit an ardaithe `develop` le plumbing git (ní dhéantar teagmháil leis an gcrann oibre) agus
@@ -438,7 +438,7 @@ an tógáil bheacht sin (slisne (a) de #8084). PRanna den stór céanna amháin;
 gh workflow run preview-artifact.yml -f pr_number=<N>   # nó cuir an lipéad `preview-artifact` leis
 gh run download <run-id> --name preview-artifact-pr<N>-<sha7> --dir preview
 cd preview && sha256sum -c SHA256SUMS
-gh attestation verify nexusai-*.tgz --repo cheaper-inference/NexusAI
+gh attestation verify nexusai-*.tgz --repo kumarsumit68439-code/nexus-ai
 npm install -g ./nexusai-*.tgz                          # suiteáil réamhamhairc
 ```
 

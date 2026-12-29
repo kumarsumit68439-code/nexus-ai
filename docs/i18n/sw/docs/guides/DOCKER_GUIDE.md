@@ -39,7 +39,7 @@ docker run -d \
   --stop-timeout 40 \
   -p 20128:20128 \
   -v nexusai-data:/app/data \
-  cheaperinference/nexusai:latest
+  kumarsumit68439-code/nexusai:latest
 ```
 
 ## Na Faili ya Mazingira
@@ -55,7 +55,7 @@ docker run -d \
   --env-file .env \
   -p 20128:20128 \
   -v nexusai-data:/app/data \
-  cheaperinference/nexusai:latest
+  kumarsumit68439-code/nexusai:latest
 ```
 
 ## Docker Compose
@@ -322,7 +322,7 @@ Tabia ya kumbukumbu katika Docker:
 
 ### Runtime RAM kwa mawakala wa usimbaji
 
-Chaguo-msingi la Docker GiB ni sakafu dashboard/light-chat, si saizi ya uzalishaji. Miili mirefu `POST /v1/responses` (mamia ya ujumbe, makumi ya zana) huhifadhi grafu nyingi za kumbukumbu wakati wa mbano. Maombi mawili yanayopishana ya ~ 3 MiB / ~ 750k-tokeni yamebatilisha V8 kwenye** 12 GiB** old-space (`FATAL ERROR: Reached heap limit`) na pia kugonga kikundi cha GiB 16 OOM. Angalia [#7849](https://github.com/cheaper-inference/NexusAI/issues/7849).
+Chaguo-msingi la Docker GiB ni sakafu dashboard/light-chat, si saizi ya uzalishaji. Miili mirefu `POST /v1/responses` (mamia ya ujumbe, makumi ya zana) huhifadhi grafu nyingi za kumbukumbu wakati wa mbano. Maombi mawili yanayopishana ya ~ 3 MiB / ~ 750k-tokeni yamebatilisha V8 kwenye** 12 GiB** old-space (`FATAL ERROR: Reached heap limit`) na pia kugonga kikundi cha GiB 16 OOM. Angalia [#7849](https://github.com/kumarsumit68439-code/nexus-ai/issues/7849).
 
 Ukubwa** cgroup `--memory` juu ya lundo** — bafa asili, SQLite, na vipatanishi vya mbano hukaa nje ya V8.
 
@@ -338,7 +338,7 @@ Ukubwa** cgroup `--memory` juu ya lundo** — bafa asili, SQLite, na vipatanishi
 ```bash
 docker run -d --name nexusai --restart unless-stopped --stop-timeout 40 \
   -e NEXUSAI_MEMORY_MB=8192 --memory=10g \
-  -p 127.0.0.1:20128:20128 -v nexusai-data:/app/data cheaperinference/nexusai:latest
+  -p 127.0.0.1:20128:20128 -v nexusai-data:/app/data kumarsumit68439-code/nexusai:latest
 ```
 
 ## Vigezo Muhimu vya Mazingira
@@ -384,12 +384,12 @@ docker compose --profile base up -d --build
 
 ### Picha ya mzizi iliyojengwa awali + njia ndogo ya wakati wa utekelezaji
 
-Picha `cheaperinference/nexusai:*` zilizochapishwa zimeundwa kwa mzizi wa kikoa. Bado unaweza kuweka `NEXUSAI_BASE_PATH` wakati wa kukimbia; chombo huweka viraka mara moja wakati wa kuanza. Oanisha na asili ya umma inayolingana:
+Picha `kumarsumit68439-code/nexusai:*` zilizochapishwa zimeundwa kwa mzizi wa kikoa. Bado unaweza kuweka `NEXUSAI_BASE_PATH` wakati wa kukimbia; chombo huweka viraka mara moja wakati wa kuanza. Oanisha na asili ya umma inayolingana:
 
 ```yaml
 services:
   nexusai:
-    image: cheaperinference/nexusai:latest
+    image: kumarsumit68439-code/nexusai:latest
     environment:
       NEXUSAI_BASE_PATH: /nexusai
       NEXT_PUBLIC_BASE_URL: https://myhostname.example.com/nexusai
@@ -416,7 +416,7 @@ NexusAI inaweza kufichuliwa kwa usalama kwa kutumia utoaji otomatiki wa SSL wa C
 ```yaml
 services:
   nexusai:
-    image: cheaperinference/nexusai:latest
+    image: kumarsumit68439-code/nexusai:latest
     container_name: nexusai
     restart: unless-stopped
     volumes:
@@ -463,10 +463,10 @@ Paneli za tunnel za endpoint (Cloudflare, Tailscale, ngrok) zinaweza kuonyeshwa 
 
 | Picha                        | Lebo     | Ukubwa              | Maelezo                                                      |
 | ---------------------------- | -------- | ------------------- | ------------------------------------------------------------ |
-| `cheaperinference/nexusai` | `latest` | ~ 530 MB iliyobanwa | Juu zaidi** iliyochapishwa** SemVer thabiti (sio git `main`) |
-| `cheaperinference/nexusai` | `3.8.54` | ~ 530 MB iliyobanwa | Bandika darasa hili la lebo kwa GitOps                       |
+| `kumarsumit68439-code/nexusai` | `latest` | ~ 530 MB iliyobanwa | Juu zaidi** iliyochapishwa** SemVer thabiti (sio git `main`) |
+| `kumarsumit68439-code/nexusai` | `3.8.54` | ~ 530 MB iliyobanwa | Bandika darasa hili la lebo kwa GitOps                       |
 
-Picha zile zile huchapishwa kwenye hazina tatu, zenye michanganyiko sawa ya kila usanifu: `cheaperinference/nexusai` (Docker Hub, shirika la Maelekezo ya bei nafuu, kuanzia 3.8.53 kuendelea), `ghcr.io/cheaper-inference/nexusai` na legacy `diegosouzapw/nexusai`, ambayo huhifadhi historia yake ya kuvuta na bado inapokea kila toleo. Utekelezaji wa `diegosouzapw/nexusai` uliopo unaendelea kusasishwa; kubadilisha jina la picha ni hiari. Kituo cha awali `:next` / `:next-web` hapa chini kimechapishwa kwa `diegosouzapw/nexusai` na GHCR pekee.
+Picha zile zile huchapishwa kwenye hazina tatu, zenye michanganyiko sawa ya kila usanifu: `kumarsumit68439-code/nexusai` (Docker Hub, shirika la Maelekezo ya bei nafuu, kuanzia 3.8.53 kuendelea), `ghcr.io/cheaper-inference/nexusai` na legacy `kumarsumit68439-code/nexusai`, ambayo huhifadhi historia yake ya kuvuta na bado inapokea kila toleo. Utekelezaji wa `kumarsumit68439-code/nexusai` uliopo unaendelea kusasishwa; kubadilisha jina la picha ni hiari. Kituo cha awali `:next` / `:next-web` hapa chini kimechapishwa kwa `kumarsumit68439-code/nexusai` na GHCR pekee.
 
 Faili ya maelezo ya majukwaa mengi: `linux/amd64` + `linux/arm64` asili (Apple Silicon, AWS Graviton, Raspberry Pi). Docker huchagua usanifu unaofanana moja kwa moja; pitisha `--platform linux/amd64` ikiwa unahitaji kulazimisha uigaji wa AMD64 kwenye majeshi ARM.
 
@@ -501,8 +501,8 @@ Ukitumia watoa huduma hao, vuta tagi `-web` ya kituo ambacho tayari uko kwenye �
 Chaneli `next` inajengwa upya kwa kila kisukuma hadi tawi chaguo-msingi `release/v*` na huchapishwa kwa AMD64 na ARM64. Matawi ya matengenezo ya zamani hayawezi kuifuta. Kituo hutoa picha inayoweza kuvuta kwa marekebisho ambayo yameunganishwa kwenye tawi la toleo linalotumika kabla ya lebo iliyofuata kukatwa.
 
 ```bash
-docker pull diegosouzapw/nexusai:next
-docker pull diegosouzapw/nexusai:next-web
+docker pull kumarsumit68439-code/nexusai:next
+docker pull kumarsumit68439-code/nexusai:next-web
 ```
 
 Kwa Docker Tunga, futa tagi ya picha inayotumiwa na wasifu uliochaguliwa, kisha uvute na uunda upya huduma:
@@ -510,7 +510,7 @@ Kwa Docker Tunga, futa tagi ya picha inayotumiwa na wasifu uliochaguliwa, kisha 
 ```yaml
 services:
   nexusai:
-    image: diegosouzapw/nexusai:next
+    image: kumarsumit68439-code/nexusai:next
 ```
 
 ```bash
@@ -523,14 +523,14 @@ docker compose up -d
 `next` ni chaneli inayoelea ya kutolewa kabla. Inaweza kubadilika kwa msukumo wowote hadi kwa tawi linalotumika la kutolewa na iko** haitumiki kwa matumizi ya uzalishaji** . Bandika muhtasari wa picha wakati wa kutathmini muundo maalum:
 
 ```bash
-docker pull diegosouzapw/nexusai:next
-docker image inspect diegosouzapw/nexusai:next --format '{{index .RepoDigests 0}}'
+docker pull kumarsumit68439-code/nexusai:next
+docker image inspect kumarsumit68439-code/nexusai:next --format '{{index .RepoDigests 0}}'
 ```
 
 Kabla ya kujaribu, weka nakala ya kiasi cha data NexusAI au saraka ya data iliyowekwa kwenye mtandao. Ili kurudisha nyuma, rejesha toleo thabiti lililotumika hapo awali au uchanganye na uunda upya chombo:
 
 ```bash
-docker pull cheaperinference/nexusai:<stable-version>
+docker pull kumarsumit68439-code/nexusai:<stable-version>
 docker compose up -d
 ```
 
@@ -667,7 +667,7 @@ spec:
 
 `preStop` kulala huruhusu kube kuacha Vituo vya huduma kabla ya SIGTERM hivyo** mpya** trafiki huacha kupiga mchakato wa kufa. `/v1/responses` SSE ndani ya ndege hutolewa hadi `SHUTDOWN_TIMEOUT_MS` (chaguo-msingi ya 30s) kupitia ukodishaji wa uandikishaji wa uzani mzito (#11015). Maombi mapya ambayo bado yanafikia mchakato huo pata `503` + `Retry-After: 5`. Tengeneza upya pengo la mwisho-tupu hadi uingizwaji uwe Tayari unasalia kuwa — ambayo ni SQLite topolojia, si usanidi usiofaa wa uchunguzi.
 
-Postgres ya nje / waandishi wengi HA ni** sivyo** njia ya hisa iliyoandikwa. Ikiwa unahitaji HA, weka nakala moja au endesha topolojia ambayo mradi umejaribu na kurekodi tofauti. Kazi ya Postgres/MySQL inaishi [#8075](https://github.com/cheaper-inference/NexusAI/issues/8075). Hadi meli hizo, njia pekee inayotumika ya kuzidisha** kubwa** `/v1/responses` uwezo ni michakato N inayojitegemea (sehemu inayofuata), sio `replicas > 1` kwenye juzuu moja.
+Postgres ya nje / waandishi wengi HA ni** sivyo** njia ya hisa iliyoandikwa. Ikiwa unahitaji HA, weka nakala moja au endesha topolojia ambayo mradi umejaribu na kurekodi tofauti. Kazi ya Postgres/MySQL inaishi [#8075](https://github.com/kumarsumit68439-code/nexus-ai/issues/8075). Hadi meli hizo, njia pekee inayotumika ya kuzidisha** kubwa** `/v1/responses` uwezo ni michakato N inayojitegemea (sehemu inayofuata), sio `replicas > 1` kwenye juzuu moja.
 
 ## Scale-out: N michakato huru
 
@@ -677,11 +677,11 @@ Nakala za akaunti moja Codex lazima zisitumie tokeni yake ya kuonyesha upya ya m
 
 Tukio la tuli husoma tena muunganisho wakati uonyeshaji upya unahitajika na huchukua tokeni tofauti ya ufikiaji ambayo muda wake haujaisha. Vinginevyo kuonyesha upya kunazimwa bila kuisha muda wa matumizi au kulemaza muunganisho au kuhesabu kutofaulu kwa kivunja onyesha. Hitilafu halisi za uthibitishaji wa mkondo wa juu bado zinatumia uhasibu wa kawaida wa kutofaulu, upunguzaji wa hali ya juu na hitilafu ya kawaida ya mteja; uzima wa akaunti unasalia kuwa wa kudumu. Sawazisha tokeni zilizozungushwa za mmiliki kabla ya tokeni za ufikiaji kuisha (kiongozi chaguo-msingi cha kuonyesha upya upya ni dakika tano), au leta tena faili ya Codex auth. Uagizaji wa kupita kiasi huhifadhi tokeni zilizotolewa bila kuzithibitisha kwenye sehemu ya mwisho ya tokeni. Uboreshaji wa dashboard/API kwa mwongozo unarudisha `409 refresh_disabled`; logi mpya OAuth hazijabadilishwa. Tazama [kumbukumbu ya mazingira](../reference/ENVIRONMENT.md#passive-codex-token-refresh).
 
-Mchakato wa Node moja ni** lundo moja la V8** . ~ 3 MiB / ~ 750k-tokeni ya wakala wa kuweka msimbo `POST /v1/responses` (RTK + Caveman) zinazopishana huondoa rundo hilo kwa ~ 12 Gi (`FATAL ERROR: Reached heap limit`) na inaweza OOM a 16 Gi cgroup. Angalia [#7849](https://github.com/cheaper-inference/NexusAI/issues/7849). Kipimo hicho ni a** kumbukumbu - bajeti** onyo, si bidhaa ngumu-max ya mbili kwa muda mrefu `/v1/responses`. Uandikishaji wa gumzo la uzani mzito unatokana na bajeti ya baiti inayotokana na kiotomatiki (`NEXUSAI_CHAT_MAX_INFLIGHT_BYTES`, `src/shared/middleware/admissionBudget.ts`) yenye ukubwa kutoka V8/cgroup hiyo hiyo ya dari — kuipitisha kwenda juu (au kuweka kikomo cha hesabu ya ombi `NEXUSAI_CHAT_MAX_HEAVY_IN_FLIGHT` ) kwenye mchakato wa ukubwa ambao tayari huleta uondoaji mimba. Soga ndogo, `/healthz`, `/v1/models`, na MCP ni** sivyo** katika kofia hiyo.
+Mchakato wa Node moja ni** lundo moja la V8** . ~ 3 MiB / ~ 750k-tokeni ya wakala wa kuweka msimbo `POST /v1/responses` (RTK + Caveman) zinazopishana huondoa rundo hilo kwa ~ 12 Gi (`FATAL ERROR: Reached heap limit`) na inaweza OOM a 16 Gi cgroup. Angalia [#7849](https://github.com/kumarsumit68439-code/nexus-ai/issues/7849). Kipimo hicho ni a** kumbukumbu - bajeti** onyo, si bidhaa ngumu-max ya mbili kwa muda mrefu `/v1/responses`. Uandikishaji wa gumzo la uzani mzito unatokana na bajeti ya baiti inayotokana na kiotomatiki (`NEXUSAI_CHAT_MAX_INFLIGHT_BYTES`, `src/shared/middleware/admissionBudget.ts`) yenye ukubwa kutoka V8/cgroup hiyo hiyo ya dari — kuipitisha kwenda juu (au kuweka kikomo cha hesabu ya ombi `NEXUSAI_CHAT_MAX_HEAVY_IN_FLIGHT` ) kwenye mchakato wa ukubwa ambao tayari huleta uondoaji mimba. Soga ndogo, `/healthz`, `/v1/models`, na MCP ni** sivyo** katika kofia hiyo.
 
 ### Mchakato mmoja: zaidi ya `/v1/responses` mbili ndefu
 
-A **healthy** process (heap below `NEXUSAI_CHAT_ADMISSION_HEAP_SHED_RATIO`, default `0.75`) **may** run more than two concurrent long `POST /v1/responses` when the process-wide inflight-byte budget (`NEXUSAI_CHAT_MAX_INFLIGHT_BYTES` / #10110) still has room. Bodies at or above `NEXUSAI_CHAT_LARGE_BODY_BYTES` (default 256 KiB) take the same heavyweight lease as structure-heavy requests and use the same [#10437](https://github.com/cheaper-inference/NexusAI/pull/10437) `tryAcquireHealthyHeadroom` escape (`NEXUSAI_CHAT_ADMISSION_HEALTHY_HEADROOM`). Tens of concurrent long SSE clients (operators often need 40–50) is a **memory-budget** question — size heap + primary/headroom slots + `NEXUSAI_CHAT_MAX_INFLIGHT_BYTES` — not a hard “max 2” product limit. A pressured heap still sheds with retryable `503` so #7849 does not return.
+A **healthy** process (heap below `NEXUSAI_CHAT_ADMISSION_HEAP_SHED_RATIO`, default `0.75`) **may** run more than two concurrent long `POST /v1/responses` when the process-wide inflight-byte budget (`NEXUSAI_CHAT_MAX_INFLIGHT_BYTES` / #10110) still has room. Bodies at or above `NEXUSAI_CHAT_LARGE_BODY_BYTES` (default 256 KiB) take the same heavyweight lease as structure-heavy requests and use the same [#10437](https://github.com/kumarsumit68439-code/nexus-ai/pull/10437) `tryAcquireHealthyHeadroom` escape (`NEXUSAI_CHAT_ADMISSION_HEALTHY_HEADROOM`). Tens of concurrent long SSE clients (operators often need 40–50) is a **memory-budget** question — size heap + primary/headroom slots + `NEXUSAI_CHAT_MAX_INFLIGHT_BYTES` — not a hard “max 2” product limit. A pressured heap still sheds with retryable `503` so #7849 does not return.
 
 Kwa** kuzidisha chungu** (nafasi huru za V8)** leo** :
 
@@ -702,7 +702,7 @@ Tunga mchoro (rundo mbili, juzuu mbili — si `deploy.replicas: 2`):
 ```yaml
 services:
   nexusai-a:
-    image: diegosouzapw/nexusai:3.8.49
+    image: kumarsumit68439-code/nexusai:3.8.49
     environment:
       DATA_DIR: /app/data
       NEXUSAI_MEMORY_MB: "12288"
@@ -711,7 +711,7 @@ services:
     volumes: [nexusai-a-data:/app/data]
     ports: ["20128:20128"]
   nexusai-b:
-    image: diegosouzapw/nexusai:3.8.49
+    image: kumarsumit68439-code/nexusai:3.8.49
     environment:
       DATA_DIR: /app/data
       NEXUSAI_MEMORY_MB: "12288"
@@ -724,7 +724,7 @@ volumes:
   nexusai-b-data:
 ```
 
-Msongamano wa mchakato (mgandamizo kutoka kwa kutenganisha HTTP ) ni [#11023](https://github.com/cheaper-inference/NexusAI/issues/11023). Kundi moja la kimantiki kwenye hali ya kudumu inayoshirikiwa ni [#8075](https://github.com/cheaper-inference/NexusAI/issues/8075).
+Msongamano wa mchakato (mgandamizo kutoka kwa kutenganisha HTTP ) ni [#11023](https://github.com/kumarsumit68439-code/nexus-ai/issues/11023). Kundi moja la kimantiki kwenye hali ya kudumu inayoshirikiwa ni [#8075](https://github.com/kumarsumit68439-code/nexus-ai/issues/8075).
 
 ## Gemini makosa ya kikanda ndani ya Docker
 
@@ -747,7 +747,7 @@ Badilisha `nexusai` na huduma unayoendesha (kwa mfano, `nexusai-web`). Amri hizi
 
 ### Mbadala wa kiwango cha mwenyeji: IPv6 ya kufanya kazi na sera ya kisuluhishi
 
-Ripota wa [#12762](https://github.com/cheaper-inference/NexusAI/issues/12762) alirejesha ufikiaji katika mazingira yao kwa kuwezesha IPv6 ya kontena na kubadilisha uteuzi wa anwani ya glibc. Ichukulie hii kama mbadala wa mazingira mahususi. Thibitisha mpangishi anayefanya kazi IPv6, egress/routing ya kontena na sheria za ngome kabla ya kurekebisha mapendeleo ya kisuluhishi. Anwani ya ULA ya kibinafsi yenyewe haianzishi muunganisho IPv6 wa umma.
+Ripota wa [#12762](https://github.com/kumarsumit68439-code/nexus-ai/issues/12762) alirejesha ufikiaji katika mazingira yao kwa kuwezesha IPv6 ya kontena na kubadilisha uteuzi wa anwani ya glibc. Ichukulie hii kama mbadala wa mazingira mahususi. Thibitisha mpangishi anayefanya kazi IPv6, egress/routing ya kontena na sheria za ngome kabla ya kurekebisha mapendeleo ya kisuluhishi. Anwani ya ULA ya kibinafsi yenyewe haianzishi muunganisho IPv6 wa umma.
 
 Kwa huduma ambazo tayari zimeambatishwa kwa mtandao chaguo-msingi wa Tunga, kipande hiki huwezesha IPv6 kwenye mtandao huo; hifadhi huduma yako, bandari, kiasi na usanidi wako uliosalia:
 

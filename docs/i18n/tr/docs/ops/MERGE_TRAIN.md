@@ -22,7 +22,7 @@ Her iniş, sahibinin iznini ve gerekli kontrollerin yapılmasını gerektirir. `
 2. Tren şubesi için bir çekme talebi açın. Bu PR mevcut temel uçta kendi tam CI ile doğrulayın. İnmeden önce taban ucunu ve onaylı üye kafalarını tekrar kontrol edin. Doğrulanan aday değiştiğinde treni ve CI yenileyin.
 3. Geçerli kuyruk modunda birleştirme taahhüdüyle tren PR indirin. Canlı modda kuyruğun `merge-ff` açılış yöntemi birleştirme taahhütlerini korur. Orijinal üye kafalarına serbest bırakma dalından ulaşılabilir hale gelir. GitHub PRs üyesini birleştirilmiş olarak işaretler ve taahhütler yazarlarını korur.
 
-Genel bir örnek [PR #21071](https://github.com/cheaper-inference/NexusAI/pull/21071). 18 üyeli PRs birleştirdi ve 2026-11-24 tarihinde birleştirme taahhüdüyle indi.
+Genel bir örnek [PR #21071](https://github.com/kumarsumit68439-code/nexus-ai/pull/21071). 18 üyeli PRs birleştirdi ve 2026-11-24 tarihinde birleştirme taahhüdüyle indi.
 
 `main` bir sonraki sürüm şubesine geri senkronizasyon da birleştirme taahhüdü yoluyla gerçekleşir. Daha sonraki geri senkronizasyonlar için `main` soyunun korunması gerekir. Bkz. [Çalışma Ağacı Yalıtımı](WORKTREE_ISOLATION.md#sync-back-landings-are-merge-commits-never-squash).
 

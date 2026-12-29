@@ -168,8 +168,8 @@ Microsoft 365 प्रदायकको मा** जडान थप्नु�
 
 ## सन्दर्भहरू
 
-- मुद्दा: [#12779](https://github.com/cheaper-inference/NexusAI/issues/12779)
-- छलफल: [#12756](https://github.com/cheaper-inference/NexusAI/discussions/12756)
+- मुद्दा: [#12779](https://github.com/kumarsumit68439-code/nexus-ai/issues/12779)
+- छलफल: [#12756](https://github.com/kumarsumit68439-code/nexus-ai/discussions/12756)
 - स्रोत: `src/shared/constants/providers/web-cookie.ts` (प्रदायक परिभाषा)
 - HAR आयात: `src/shared/utils/m365HarImport.ts`
 - प्रमाण क्षेत्रहरू: `src/shared/providers/webSessionCredentials.ts`

@@ -1,1 +1,1 @@
-- **chore(lint):** Reconcile the stale explicit-any suppression count for CLI usage tests after the budget CLI fix ([#24296](https://github.com/cheaper-inference/NexusAI/pull/24296)) — thanks @fabioKoruja00
+- **chore(lint):** Reconcile the stale explicit-any suppression count for CLI usage tests after the budget CLI fix ([#24296](https://github.com/kumarsumit68439-code/nexus-ai/pull/24296)) — thanks @fabioKoruja00

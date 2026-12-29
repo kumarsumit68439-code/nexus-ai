@@ -5,7 +5,7 @@
 ---
 
 - **地位：**提议的—在运行时工作开始之前需要维护者批准
-- **追踪问题：** [#8075](https://github.com/cheaper-inference/NexusAI/issues/8075)
+- **追踪问题：** [#8075](https://github.com/kumarsumit68439-code/nexus-ai/issues/8075)
 - **范围：**仅持久化架构；此决定不会添加或选择外部数据库
 
 ## 背景

@@ -2,7 +2,7 @@ import test from "node:test";
 import assert from "node:assert/strict";
 import { normalizeCIMixedMedia } from "../../open-sse/utils/ciMixedMedia.ts";
 import { detectMediaParts } from "../../open-sse/utils/mediaParts.ts";
-import { CheaperInferenceExecutor } from "../../open-sse/executors/cheaperinference.ts";
+import { CheaperInferenceExecutor } from "../../open-sse/executors/kumarsumit68439-code.ts";
 
 const parts = [
   {

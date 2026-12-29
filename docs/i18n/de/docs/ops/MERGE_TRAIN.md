@@ -22,7 +22,7 @@ Der Regelsatz „Erfordern grüne Tore für die aktive Version“ erfordert grü
 2. Öffnen Sie eine Pull-Anfrage für den Zugzweig. Validieren Sie diesen PR mit seinem eigenen vollständigen CI auf der aktuellen Basisspitze. Überprüfen Sie vor der Landung erneut die Basisspitze und die zugelassenen Mitgliedsköpfe. Aktualisieren Sie den Zug und seinen CI wenn sich der validierte Kandidat ändert.
 3. Landen Sie den Zug PR mit einem Merge-Commit im entsprechenden Warteschlangenmodus. Im Live-Modus behält die `merge-ff` Landemethode der Warteschlange die Merge-Commits bei. Die ursprünglichen Mitgliedsköpfe werden vom Release-Zweig aus erreichbar. GitHub markiert das Mitglied PRs als zusammengeführt und die Commits behalten ihre Autoren.
 
-Ein öffentliches Beispiel ist [PR #21071](https://github.com/cheaper-inference/NexusAI/pull/21071). Es kombinierte 18 Mitglieds PRs und landete mit einem Merge-Commit am 24.11.2026.
+Ein öffentliches Beispiel ist [PR #21071](https://github.com/kumarsumit68439-code/nexus-ai/pull/21071). Es kombinierte 18 Mitglieds PRs und landete mit einem Merge-Commit am 24.11.2026.
 
 Eine Rücksynchronisierung von `main` zum nächsten Release-Zweig erfolgt ebenfalls über einen Merge-Commit. Für spätere Synchronisierungen ist die Beibehaltung `main` Abstammung erforderlich. Siehe [Worktree-Isolation](WORKTREE_ISOLATION.md#sync-back-landings-are-merge-commits-never-squash).
 

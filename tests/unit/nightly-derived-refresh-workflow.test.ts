@@ -263,7 +263,7 @@ function runBash(args: string[], cwd: string, dir: string, env: Record<string, s
       PATH: `${path.join(dir, "bin")}:${process.env.PATH}`,
       HOME: dir,
       GIT_CONFIG_NOSYSTEM: "1",
-      GITHUB_REPOSITORY: "cheaper-inference/NexusAI",
+      GITHUB_REPOSITORY: "kumarsumit68439-code/nexus-ai",
       RUNNER_TEMP: dir,
       ...files,
       ...env,
@@ -612,11 +612,11 @@ for (const { name, options } of [
     assert.equal(result.status, 0, result.stderr);
     assert.equal(result.pushed, true);
     assert.equal(result.parent, result.baseSha);
-    assert.ok(result.gh.includes(`pr edit 7 --repo cheaper-inference/NexusAI --base ${BASE} `));
+    assert.ok(result.gh.includes(`pr edit 7 --repo kumarsumit68439-code/nexus-ai --base ${BASE} `));
     if ("prBase" in options) {
       assert.ok(
         result.gh.includes(
-          "pr view 7 --repo cheaper-inference/NexusAI --json baseRefName --jq .baseRefName\n"
+          "pr view 7 --repo kumarsumit68439-code/nexus-ai --json baseRefName --jq .baseRefName\n"
         )
       );
     }
@@ -640,7 +640,7 @@ test("nightly refresh: closes a queued PR when there are no refreshed files", ()
   assert.equal(result.pushed, false);
   assert.ok(
     result.gh.includes(
-      "pr view 7 --repo cheaper-inference/NexusAI --json headRefOid --jq .headRefOid\npr close 7 "
+      "pr view 7 --repo kumarsumit68439-code/nexus-ai --json headRefOid --jq .headRefOid\npr close 7 "
     )
   );
   assert.doesNotMatch(result.gh, /^pr (edit|create)\b/m);
@@ -698,10 +698,10 @@ test("nightly refresh: the split publishes only the assigned files to each robot
         .map((line) => line.split(" --json ")[0].split(" --title ")[0]),
       [
         "auth setup-git",
-        `pr list --repo cheaper-inference/NexusAI --head ${REFRESH_BRANCH} --state open`,
-        `pr create --repo cheaper-inference/NexusAI --base ${BASE} --head ${REFRESH_BRANCH}`,
-        `pr list --repo cheaper-inference/NexusAI --head ${PROTECTED_BRANCH} --state open`,
-        `pr create --repo cheaper-inference/NexusAI --base ${BASE} --head ${PROTECTED_BRANCH}`,
+        `pr list --repo kumarsumit68439-code/nexus-ai --head ${REFRESH_BRANCH} --state open`,
+        `pr create --repo kumarsumit68439-code/nexus-ai --base ${BASE} --head ${REFRESH_BRANCH}`,
+        `pr list --repo kumarsumit68439-code/nexus-ai --head ${PROTECTED_BRANCH} --state open`,
+        `pr create --repo kumarsumit68439-code/nexus-ai --base ${BASE} --head ${PROTECTED_BRANCH}`,
       ]
     );
   } finally {

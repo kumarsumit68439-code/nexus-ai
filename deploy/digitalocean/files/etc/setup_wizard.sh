@@ -50,7 +50,7 @@ Password:  ${PASSWORD:-"(see /opt/nexusai/.env INITIAL_PASSWORD)"}
 Sign in, then open Providers / Endpoints in the dashboard.
 API base URL for clients: https://${myip}/v1
 
-Docs: https://github.com/cheaper-inference/NexusAI
+Docs: https://github.com/kumarsumit68439-code/nexus-ai
 EOF
 
 if [ -f "$SETUP_MARKER" ] && [ "${1:-}" != "--force" ]; then

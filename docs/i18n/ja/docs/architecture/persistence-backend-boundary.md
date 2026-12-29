@@ -5,7 +5,7 @@
 ---
 
 - **状態：**提案された—実行時作業を開始する前にメンテナーの承認が必要です
-- **追跡の問題:** [#8075](https://github.com/cheaper-inference/NexusAI/issues/8075)
+- **追跡の問題:** [#8075](https://github.com/kumarsumit68439-code/nexus-ai/issues/8075)
 - **範囲：**永続アーキテクチャのみ。この決定では、外部データベースが追加または選択されません。
 
 ## コンテキスト

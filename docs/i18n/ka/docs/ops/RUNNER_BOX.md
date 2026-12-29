@@ -67,7 +67,7 @@ build-ის ხეს — `next-build`, `npm run build`, `build-next-isolated.m
 Runner-ის ნაგულისხმევი `KillMode=process` unit-ის შეჩერების ან გადატვირთვისას
 `Runner.Worker → npm → next-build`-ს ცოცხალს ტოვებს — ობოლი build მიბმული დავალების
 გარეშე აგრძელებს RAM-ისა და CPU-ის მოხმარებას. NexusAI-ის ყველა unit-ს აქვს drop-in
-(`/etc/systemd/system/actions.runner.diegosouzapw-NexusAI.<name>.service.d/10-killmode.conf`)
+(`/etc/systemd/system/actions.runner.kumarsumit68439-code-NexusAI.<name>.service.d/10-killmode.conf`)
 `KillMode=mixed`-ით: ჯერ listener-ს ეგზავნება SIGTERM, ხოლო `TimeoutStop`-ისას
 მთელ cgroup-ს — SIGKILL. ის ძალაში unit-ის მომდევნო გადატვირთვისას შევა — ერთ ჯერზე
 გადატვირთეთ **მხოლოდ ერთი runner და მხოლოდ მაშინ, როცა ის უმოქმედოა**, ამასთან,

@@ -226,7 +226,7 @@ Sen merkitsemät tiedostot ovat osia ilmoitetuista avoimen lähdekoodin riippuvu
      [System.IO.File]::ReadAllBytes("$PWD\NexusAI.Setup.<version>.exe"))
    [Convert]::ToBase64String($b)
    ```
-   Tulosteen on vastattava `latest.yml` → `sha512`. Jos ei, poista tiedosto ja lataa se uudelleen vain [GitHub -julkaisusivulta](https://github.com/cheaper-inference/NexusAI/releases).
+   Tulosteen on vastattava `latest.yml` → `sha512`. Jos ei, poista tiedosto ja lataa se uudelleen vain [GitHub -julkaisusivulta](https://github.com/kumarsumit68439-code/nexus-ai/releases).
 2. **Palauta + -sulkeminen** — palauta palautetut kohteet karanteenista ja lisää `%LOCALAPPDATA%\Programs\NexusAI` n poissulkeminen (Kaspersky → Settings → Threats and Exclusions), asenna sitten uudelleen.
 3. **Ilmoita väärästä positiivisesta** — <https://opentip.kaspersky.com/>. Käyttäjien lähettämät FP -raportit nopeuttavat todellakin sallittujen luetteloon lisäämistä.
 
@@ -410,7 +410,7 @@ ovat tiedostossa [`docs/guides/KIRO_SETUP.md`](./KIRO_SETUP.md).
 2. **Pysyvä korjaus:** Sido nimenomaisesti IPv4-osoitteeseen käyttämällä `docker run` -komennossa asetusta `-p 127.0.0.1:20128:20128`:
    ```bash
    docker run -d --name nexusai --restart unless-stopped --stop-timeout 40 \
-     -p 127.0.0.1:20128:20128 -v nexusai-data:/app/data cheaperinference/nexusai:latest
+     -p 127.0.0.1:20128:20128 -v nexusai-data:/app/data kumarsumit68439-code/nexusai:latest
    ```
    Tämä pakottaa IPv4-sidonnan ja estää samalla välityspalvelimen paljastamisen kaikissa isännän verkkoliitännöissä.
 
@@ -815,7 +815,7 @@ Lisää oireita:
 
 ## edelleen jumissa?
 
-- **GitHub ongelmat** : [github.com/cheaper-inference/NexusAI/issues](https://github.com/cheaper-inference/NexusAI/issues)
+- **GitHub ongelmat** : [github.com/kumarsumit68439-code/nexus-ai/issues](https://github.com/kumarsumit68439-code/nexus-ai/issues)
 - **Arkkitehtuuri** : Katso [`docs/architecture/ARCHITECTURE.md`](../architecture/ARCHITECTURE.md) sisäiset tiedot
 - **API Viite** : Katso [`docs/reference/API_REFERENCE.md`](../reference/API_REFERENCE.md) kaikista päätepisteistä
 - **Terveyden hallintapaneeli** : Tarkista** Kojelauta → Health** reaaliaikainen järjestelmän tila

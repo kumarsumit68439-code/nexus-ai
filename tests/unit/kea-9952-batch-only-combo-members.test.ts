@@ -47,7 +47,7 @@ test("combo list and detail flag unverified Cheaper Inference batch steps", asyn
     name: "batch-mix",
     models: [
       { kind: "model", id: "alias-batch", model: "cinf/fixture-batch" },
-      { kind: "model", id: "provider-batch", model: "cheaperinference/fixture-batch" },
+      { kind: "model", id: "provider-batch", model: "kumarsumit68439-code/fixture-batch" },
       { kind: "model", id: "chat", model: "cinf/fixture-chat" },
       { kind: "model", id: "other-provider", model: "openai/foo-batch" },
     ],
@@ -62,7 +62,7 @@ test("combo list and detail flag unverified Cheaper Inference batch steps", asyn
   const listed = await getListedCombo(saved.id);
   const expected = [
     { stepId: "alias-batch", model: "cinf/fixture-batch", endpoint: "chat" },
-    { stepId: "provider-batch", model: "cheaperinference/fixture-batch", endpoint: "chat" },
+    { stepId: "provider-batch", model: "kumarsumit68439-code/fixture-batch", endpoint: "chat" },
   ];
   assert.deepEqual(listed.batchOnlyMembers, expected);
 
@@ -80,12 +80,12 @@ test("synced chat support clears the batch mark for both provider names", async 
   const modelId = "fixture-batch";
   const saved = await combosDb.createCombo({
     name: "verified-batch",
-    models: [`cheaperinference/${modelId}`, `cinf/${modelId}`],
+    models: [`kumarsumit68439-code/${modelId}`, `cinf/${modelId}`],
   });
   assert.equal((await getListedCombo(saved.id)).batchOnlyMembers?.length, 2);
 
   const connection = await providersDb.createProviderConnection({
-    provider: "cheaperinference",
+    provider: "kumarsumit68439-code",
     name: "Cheaper Inference fixture",
     authType: "apikey",
     apiKey: "fixture-key",
@@ -93,7 +93,7 @@ test("synced chat support clears the batch mark for both provider names", async 
     testStatus: "active",
   });
   assert.ok(typeof connection?.id === "string");
-  await modelsDb.replaceSyncedAvailableModelsForConnection("cheaperinference", connection.id, [
+  await modelsDb.replaceSyncedAvailableModelsForConnection("kumarsumit68439-code", connection.id, [
     { id: modelId, name: modelId, supportedInApi: true },
   ]);
 

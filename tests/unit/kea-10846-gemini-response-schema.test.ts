@@ -20,7 +20,7 @@ test("KEA-10846: responseMimeType application/json + responseSchema become a jso
         maxOutputTokens: 40,
       },
     },
-    "cheaperinference/gpt-5.4-nano",
+    "kumarsumit68439-code/gpt-5.4-nano",
     false
   ) as { response_format?: { type?: string; json_schema?: { schema?: Record<string, unknown> } } };
   assert.equal(out.response_format?.type, "json_schema");
@@ -33,7 +33,7 @@ test("KEA-10846: responseMimeType application/json alone becomes json_object", (
       contents: [{ role: "user", parts: [{ text: "Reply in JSON." }] }],
       generationConfig: { responseMimeType: "application/json" },
     },
-    "cheaperinference/gpt-5.4-nano",
+    "kumarsumit68439-code/gpt-5.4-nano",
     false
   ) as { response_format?: { type?: string } };
   assert.equal(out.response_format?.type, "json_object");
@@ -62,7 +62,7 @@ test("KEA-10846: validated Gemini schemas preserve nested constraints and nullab
     },
   });
 
-  const out = convertGeminiToInternal(body, "cheaperinference/gpt-5.4-nano", false);
+  const out = convertGeminiToInternal(body, "kumarsumit68439-code/gpt-5.4-nano", false);
   assert.deepEqual(out.response_format, {
     type: "json_schema",
     json_schema: {
@@ -99,7 +99,7 @@ test("KEA-10846: the Gemini-only propertyOrdering keyword is not sent in the JSO
         },
       },
     },
-    "cheaperinference/gpt-5.4-nano",
+    "kumarsumit68439-code/gpt-5.4-nano",
     false
   ) as { response_format?: { json_schema?: { schema?: Record<string, unknown> } } };
   const schema = out.response_format?.json_schema?.schema;

@@ -756,4 +756,4 @@ open-sse/mcp-server/
 
 ## License
 
-Part of [NexusAI](https://github.com/cheaper-inference/NexusAI) — MIT License.
+Part of [NexusAI](https://github.com/kumarsumit68439-code/nexus-ai) — MIT License.

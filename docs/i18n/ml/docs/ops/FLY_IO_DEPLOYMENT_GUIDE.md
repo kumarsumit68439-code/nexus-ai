@@ -89,7 +89,7 @@ flyctl version
 ### 4.1 കോഡ് ക്ലോൺ ചെയ്ത് ഡയറക്ടറി നൽകുക
 
 ```powershell
-git clone https://github.com/cheaper-inference/NexusAI.git
+git clone https://github.com/kumarsumit68439-code/nexus-ai.git
 cd NexusAI
 ```
 
@@ -293,7 +293,7 @@ flyctl secrets set KEY=value -a nexusai
 
 ### 9.1 നിങ്ങളുടെ ഫോർക്കിൻ്റെ `fly.toml` സംരക്ഷിക്കുമ്പോൾ അപ്സ്ട്രീം റിപ്പോസിറ്ററി അപ്ഡേറ്റുകൾ ട്രാക്കുചെയ്യുന്നു
 
-നിലവിലെ റിപ്പോസിറ്ററി ഒരു ഫോർക്ക് ആണെങ്കിൽ അപ്സ്ട്രീം `https://github.com/cheaper-inference/NexusAI` യിൽ നിന്നുള്ള അപ്ഡേറ്റുകൾ സമന്വയിപ്പിക്കാൻ നിങ്ങൾ ആഗ്രഹിക്കുന്നുവെങ്കിൽ, ചുവടെയുള്ള വർക്ക്ഫ്ലോ പിന്തുടരുക.
+നിലവിലെ റിപ്പോസിറ്ററി ഒരു ഫോർക്ക് ആണെങ്കിൽ അപ്സ്ട്രീം `https://github.com/kumarsumit68439-code/nexus-ai` യിൽ നിന്നുള്ള അപ്ഡേറ്റുകൾ സമന്വയിപ്പിക്കാൻ നിങ്ങൾ ആഗ്രഹിക്കുന്നുവെങ്കിൽ, ചുവടെയുള്ള വർക്ക്ഫ്ലോ പിന്തുടരുക.
 
 ആദ്യം, നിങ്ങളുടെ റിമോട്ടുകൾ പരിശോധിക്കുക:
 
@@ -309,7 +309,7 @@ git remote -v
 `upstream` ക്രമീകരിച്ചിട്ടില്ലെങ്കിൽ, ഇത് ചേർക്കുക:
 
 ```powershell
-git remote add upstream https://github.com/cheaper-inference/NexusAI.git
+git remote add upstream https://github.com/kumarsumit68439-code/nexus-ai.git
 ```
 
 അപ്സ്ട്രീമുമായി സമന്വയിപ്പിക്കുന്നതിന് മുമ്പ്, ഏറ്റവും പുതിയ കമ്മിറ്റുകളും ടാഗുകളും ലഭ്യമാക്കുക:

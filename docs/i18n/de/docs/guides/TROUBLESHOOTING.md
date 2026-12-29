@@ -226,7 +226,7 @@ Die markierten Dateien sind Standardbestandteile deklarierter Open-Source-Abhän
      [System.IO.File]::ReadAllBytes("$PWD\NexusAI.Setup.<version>.exe"))
    [Convert]::ToBase64String($b)
    ```
-   Die Ausgabe muss `latest.yml` → `sha512` übereinstimmen. Wenn dies nicht der Fall ist, löschen Sie die Datei und laden Sie sie erneut herunter, nur von der [GitHub -Releases-Seite](https://github.com/cheaper-inference/NexusAI/releases).
+   Die Ausgabe muss `latest.yml` → `sha512` übereinstimmen. Wenn dies nicht der Fall ist, löschen Sie die Datei und laden Sie sie erneut herunter, nur von der [GitHub -Releases-Seite](https://github.com/kumarsumit68439-code/nexus-ai/releases).
 2. **+ Ausschluss wiederherstellen** — stellt die zurückgesetzten Elemente aus der Quarantäne wieder her und fügt einen Ausschluss für `%LOCALAPPDATA%\Programs\NexusAI` hinzu (Kaspersky → Settings → Threats and Exclusions), dann neu installieren.
 3. **Melden Sie das falsch positive Ergebnis** — <https://opentip.kaspersky.com/>. Von Benutzern eingereichte FP -Berichte beschleunigen die Zulassungsliste erheblich.
 
@@ -410,7 +410,7 @@ finden Sie unter [`docs/guides/KIRO_SETUP.md`](./KIRO_SETUP.md).
 2. **Dauerhafte Behebung:** Binden Sie explizit an IPv4, indem Sie `-p 127.0.0.1:20128:20128` in Ihrem `docker run`-Befehl verwenden:
    ```bash
    docker run -d --name nexusai --restart unless-stopped --stop-timeout 40 \
-     -p 127.0.0.1:20128:20128 -v nexusai-data:/app/data cheaperinference/nexusai:latest
+     -p 127.0.0.1:20128:20128 -v nexusai-data:/app/data kumarsumit68439-code/nexusai:latest
    ```
    Dadurch wird die IPv4-Bindung erzwungen und zugleich vermieden, dass der Proxy auf allen Host-Schnittstellen erreichbar ist.
 
@@ -811,7 +811,7 @@ Weitere Symptome:
 
 ## Stecken Sie immer noch fest?
 
-- **GitHub Probleme** : [github.com/cheaper-inference/NexusAI/issues](https://github.com/cheaper-inference/NexusAI/issues)
+- **GitHub Probleme** : [github.com/kumarsumit68439-code/nexus-ai/issues](https://github.com/kumarsumit68439-code/nexus-ai/issues)
 - **Architektur** : Interne Details finden Sie unter [`docs/architecture/ARCHITECTURE.md`](../architecture/ARCHITECTURE.md)
 - **API Referenz** : Siehe [`docs/reference/API_REFERENCE.md`](../reference/API_REFERENCE.md) für alle Endpunkte
 - **Gesundheits-Dashboard** : Überprüfen** Dashboard → Gesundheit** für Echtzeit-Systemstatus

@@ -191,7 +191,7 @@ Please submit an appeal to continue using this product.
 
 - `open-sse/executors/antigravity.ts` —讀取`process.env.ANTIGRAVITY_CREDITS`
 - `src/lib/oauth/providers/antigravity.ts` —憑證管道
-- 原始事件報告：討論[#1183](https://github.com/cheaper-inference/NexusAI/discussions/1183)
+- 原始事件報告：討論[#1183](https://github.com/kumarsumit68439-code/nexus-ai/discussions/1183)
 
 ### `cli`設定檔的可選 Go TLS sidecar
 

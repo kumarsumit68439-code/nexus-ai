@@ -215,7 +215,7 @@ livenessProbe:
 
 **لا** نقطة كوبيليت** حيوية** في `/api/monitoring/health`. يعمل هذا المسار بشكل حقيقي DB/monitoring وسيكون إيجابيًا كاذبًا تحت الحمل.
 
-ذات صلة: [#10052](https://github.com/cheaper-inference/NexusAI/issues/10052) (تحقيقات أثناء انشغال حلقة الحدث)، [#9685](https://github.com/cheaper-inference/NexusAI/issues/9685) / [#10055](https://github.com/cheaper-inference/NexusAI/pull/10055) (خنزير تسعير الكتالوج)، [#10117](https://github.com/cheaper-inference/NexusAI/issues/10117) (خنزير عدد الرموز المميزة للضغط).
+ذات صلة: [#10052](https://github.com/kumarsumit68439-code/nexus-ai/issues/10052) (تحقيقات أثناء انشغال حلقة الحدث)، [#9685](https://github.com/kumarsumit68439-code/nexus-ai/issues/9685) / [#10055](https://github.com/kumarsumit68439-code/nexus-ai/pull/10055) (خنزير تسعير الكتالوج)، [#10117](https://github.com/kumarsumit68439-code/nexus-ai/issues/10117) (خنزير عدد الرموز المميزة للضغط).
 
 ### مراقب systemd (حلقة الأحداث المجمدة)
 

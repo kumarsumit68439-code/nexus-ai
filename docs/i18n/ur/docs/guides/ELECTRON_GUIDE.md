@@ -39,7 +39,7 @@ NexusAI ایک کراس پلیٹ فارم ڈیسک ٹاپ ایپ (Windows / macO
 | `electron-builder` | `^26.18.0`                                                                   |
 | `electron-updater` | `^6.8.11`                                                                    |
 | `better-sqlite3`   | روٹ `^13.0.3` (Node-API پہلے سے بناتا ہے — no Electron دوبارہ تعمیر کرتا ہے) |
-| ایپ ورژن           | `3.8.56`                                                                     |
+| ایپ ورژن           | `1.0.0`                                                                     |
 | ایپ آئی ڈی         | `online.nexusai.desktop`                                                   |
 | پروڈکٹ کا نام      | `NexusAI`                                                                  |
 
@@ -208,7 +208,7 @@ spawn(process.execPath, [serverScript], {
 
 ## خودکار اپ ڈیٹ
 
-`electron-updater` GitHub فراہم کنندہ (`cheaper-inference/NexusAI`) کے ساتھ استعمال کرتا ہے۔
+`electron-updater` GitHub فراہم کنندہ (`kumarsumit68439-code/nexus-ai`) کے ساتھ استعمال کرتا ہے۔
 
 - `autoDownload = false`, `autoInstallOnAppQuit = true`
 - واقعات `update-status` IPC کے ذریعے پیش کنندہ کو بھیجے گئے: `checking`, `available`, `not-available`, `downloading` ( `percent` کے ساتھ), `downloaded`, `error`
@@ -327,7 +327,7 @@ AppImage دستخط اختیاری ہے — سیٹ `LINUX_GPG_KEY` اگر دست
 - `NexusAI-X.Y.Z-mac.dmg`, `NexusAI-X.Y.Z-arm64-mac.dmg` (macOS)
 - `NexusAI-X.Y.Z.AppImage`, `nexusai-desktop_X.Y.Z_amd64.deb` (Linux)
 
-ریلیزز GitHub ریلیزز (`cheaper-inference/NexusAI`) پر شائع کی جاتی ہیں، یہ وہ جگہ ہے جہاں `electron-updater` نئے ورژن کی جانچ کرتا ہے۔
+ریلیزز GitHub ریلیزز (`kumarsumit68439-code/nexus-ai`) پر شائع کی جاتی ہیں، یہ وہ جگہ ہے جہاں `electron-updater` نئے ورژن کی جانچ کرتا ہے۔
 
 ## خرابی کا سراغ لگانا
 

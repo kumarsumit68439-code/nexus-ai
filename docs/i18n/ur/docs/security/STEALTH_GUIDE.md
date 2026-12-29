@@ -202,7 +202,7 @@ Please submit an appeal to continue using this product.
 
 - `open-sse/executors/antigravity.ts` — `process.env.ANTIGRAVITY_CREDITS` پڑھتا ہے۔
 - `src/lib/oauth/providers/antigravity.ts` — سندی پلمبنگ
-- اصل واقعہ رپورٹ: بحث [#1183](https://github.com/cheaper-inference/NexusAI/discussions/1183)
+- اصل واقعہ رپورٹ: بحث [#1183](https://github.com/kumarsumit68439-code/nexus-ai/discussions/1183)
 
 ### `cli` پروفائل کے لیے اختیاری Go TLS سائڈ کار
 

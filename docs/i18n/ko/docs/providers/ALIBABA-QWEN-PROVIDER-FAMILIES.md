@@ -4,7 +4,7 @@
 
 ---
 
-이 문서는 [Issue #7854](https://github.com/cheaper-inference/NexusAI/issues/7854) 에 대한 구현 결정을 기록합니다. 공용 제품은 4개의 공급자 제품군으로 표시됩니다. 지역은 별도의 상품이 아닌 연결 데이터입니다.
+이 문서는 [Issue #7854](https://github.com/kumarsumit68439-code/nexus-ai/issues/7854) 에 대한 구현 결정을 기록합니다. 공용 제품은 4개의 공급자 제품군으로 표시됩니다. 지역은 별도의 상품이 아닌 연결 데이터입니다.
 
 ## 결정
 

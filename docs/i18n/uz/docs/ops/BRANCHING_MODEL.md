@@ -48,7 +48,7 @@ Chiqarish moslashtirilayotganda, `release-freeze` deb nomlangan marker muammosi 
 Siz xohlagan filialni birlashtirish mumkin deb hisoblashdan oldin ochiq muzlatish mavjudligini tekshiring:
 
 ```bash
-gh issue list --repo cheaper-inference/NexusAI --label release-freeze --state open
+gh issue list --repo kumarsumit68439-code/nexus-ai --label release-freeze --state open
 ```
 
 Birlashtirish mexanikasi (egasi `queue` label → Mergify) [MERGE_TRAIN.md](./MERGE_TRAIN.md) da hujjatlashtirilgan.

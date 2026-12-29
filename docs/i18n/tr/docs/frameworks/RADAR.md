@@ -289,7 +289,7 @@ Promosyonlar başlıkta `live` gerektirir ve diğer herhangi bir değer için `w
 
 Akışın `GET /health` `starGate` `mode` (`off` veya `enforce`) ve `enforceAfter` (zaman damgası veya `null`) ile bildirir. Erişim yalnızca besleme sunucusu `mode` `enforce` olarak ayarladığında ve herhangi bir `enforceAfter` zaman damgasına ulaşıldığında değişir. `enforceAfter` `null` olarak ayarlandığında uygulama hemen başlar.
 
-Uygulama başladıktan sonra canlı katalog güncellemeleri, promosyonlar, teklifler ve Intel [NexusAI GitHub deposunda](https://github.com/cheaper-inference/NexusAI) bir yıldıza ihtiyaç duyar. Genel sayfalar, katalog toplamları ve metodoloji, yönlendirmeler ve yayın sağlığı yıldız olmadan açıktır. Sürüm kataloğu da kullanılabilir durumda kalır. Yönlendirme, `/v1/models` ve `auto` sürüm kataloğunu kullanır.
+Uygulama başladıktan sonra canlı katalog güncellemeleri, promosyonlar, teklifler ve Intel [NexusAI GitHub deposunda](https://github.com/kumarsumit68439-code/nexus-ai) bir yıldıza ihtiyaç duyar. Genel sayfalar, katalog toplamları ve metodoloji, yönlendirmeler ve yayın sağlığı yıldız olmadan açıktır. Sürüm kataloğu da kullanılabilir durumda kalır. Yönlendirme, `/v1/models` ve `auto` sürüm kataloğunu kullanır.
 
 ### Yetkilendirin ve doğrulayın
 
@@ -443,7 +443,7 @@ Tüm Radar uç noktaları, `/api/settings/*` geri kalanını koruyan aynı kapı
 
 ### Promosyon potansiyel müşterisi nasıl gönderilir?
 
-Bize bir sağlayıcı teklifi hakkında bilgi vermek için [GitHub Radar promosyon potansiyel müşteri formunu](https://github.com/cheaper-inference/NexusAI/issues/new?template=promotion_lead.yml) kullanın. Sağlayıcının adını, kendi sitesindeki teklif bağlantısını ve teklifin neler içerdiğini girin. Sağlayıcının teklif sayfası yoksa ana sayfasına bağlantı verin ve teklifi nerede gördüğünüzü ayrıntılı olarak açıklayın.
+Bize bir sağlayıcı teklifi hakkında bilgi vermek için [GitHub Radar promosyon potansiyel müşteri formunu](https://github.com/kumarsumit68439-code/nexus-ai/issues/new?template=promotion_lead.yml) kullanın. Sağlayıcının adını, kendi sitesindeki teklif bağlantısını ve teklifin neler içerdiğini girin. Sağlayıcının teklif sayfası yoksa ana sayfasına bağlantı verin ve teklifi nerede gördüğünüzü ayrıntılı olarak açıklayın.
 
 Biliyorsanız bitiş tarihini, teklifi gördüğünüz yeri ve varsa ayrı bir kaynak bağlantısını ekleyin. Her iki onayı da tamamlayın. Ödül onay kutusu isteğe bağlıdır. Yönlendirme bağlantısı ve yönlendirme programı şartları alanları hem isteğe bağlıdır hem de herkese açıktır.
 

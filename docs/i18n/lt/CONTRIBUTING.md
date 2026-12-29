@@ -27,7 +27,7 @@ aprėptimi ir suderinimo veiksmais.
 ### Klonuoti ir įdiegti
 
 ```bash
-git clone https://github.com/cheaper-inference/NexusAI.git
+git clone https://github.com/kumarsumit68439-code/nexus-ai.git
 cd NexusAI
 npm ci --ignore-scripts
 npm run setup:dev
@@ -413,7 +413,7 @@ Parašykite vienetinius testus kataloge `tests/unit/`, kurie apimtų bent:
 
 6. Atidarykite PR ir pridėkite `Closes #<issue>` prie jo aprašymo.
 
-[Praneškite apie nemokamo plano pakeitimą](https://github.com/cheaper-inference/NexusAI/issues/new?template=free_tier_change.yml). Kai įjungtas problemų rašymas, kasdienis detektorius atveria `catalog-drift` problemas, kurias gali pastebėti bet kas.
+[Praneškite apie nemokamo plano pakeitimą](https://github.com/kumarsumit68439-code/nexus-ai/issues/new?template=free_tier_change.yml). Kai įjungtas problemų rašymas, kasdienis detektorius atveria `catalog-drift` problemas, kurias gali pastebėti bet kas.
 
 ---
 
@@ -452,4 +452,4 @@ Tada naudokite `/deploy-vps-*-cc` įgūdžius, kurie per rsync nukopijuoja `dist
 - **API nuoroda** : Žr. [`docs/reference/API_REFERENCE.md`](docs/reference/API_REFERENCE.md)
 - **Saugumo dokumentai** : [`docs/security/CLI_TOKEN.md`](docs/security/CLI_TOKEN.md), [`docs/security/ROUTE_GUARD_TIERS.md`](docs/security/ROUTE_GUARD_TIERS.md), [`docs/security/ERROR_SANITIZATION.md`](docs/security/ERROR_SANITIZATION.md), [`docs/security/PUBLIC_CREDS.md`](docs/security/PUBLIC_CREDS.md)
 - **Operacijų dokumentai** : [`docs/ops/SQLITE_RUNTIME.md`](docs/ops/SQLITE_RUNTIME.md)
-- **Problemos** : [github.com/cheaper-inference/NexusAI/issues](https://github.com/cheaper-inference/NexusAI/issues)
+- **Problemos** : [github.com/kumarsumit68439-code/nexus-ai/issues](https://github.com/kumarsumit68439-code/nexus-ai/issues)

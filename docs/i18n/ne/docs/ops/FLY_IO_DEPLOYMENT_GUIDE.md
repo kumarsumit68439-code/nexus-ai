@@ -89,7 +89,7 @@ flyctl version
 ### 4.1 कोड क्लोन गर्नुहोस् र डाइरेक्टरी प्रविष्ट गर्नुहोस्
 
 ```powershell
-git clone https://github.com/cheaper-inference/NexusAI.git
+git clone https://github.com/kumarsumit68439-code/nexus-ai.git
 cd NexusAI
 ```
 
@@ -293,7 +293,7 @@ flyctl secrets set KEY=value -a nexusai
 
 ### 9.1 तपाईंको फोर्कको `fly.toml` संरक्षण गर्दा अपस्ट्रिम रिपोजिटरी अपडेटहरू ट्र्याक गर्दै
 
-यदि हालको भण्डार फोर्क हो र तपाइँ अपस्ट्रीम `https://github.com/cheaper-inference/NexusAI` बाट अद्यावधिकहरू सिङ्क गर्न चाहनुहुन्छ भने, तलको कार्यप्रवाह पछ्याउनुहोस्।
+यदि हालको भण्डार फोर्क हो र तपाइँ अपस्ट्रीम `https://github.com/kumarsumit68439-code/nexus-ai` बाट अद्यावधिकहरू सिङ्क गर्न चाहनुहुन्छ भने, तलको कार्यप्रवाह पछ्याउनुहोस्।
 
 पहिले, तपाईंको रिमोटहरू प्रमाणित गर्नुहोस्:
 
@@ -309,7 +309,7 @@ git remote -v
 यदि `upstream` कन्फिगर गरिएको छैन भने, यसलाई थप्नुहोस्:
 
 ```powershell
-git remote add upstream https://github.com/cheaper-inference/NexusAI.git
+git remote add upstream https://github.com/kumarsumit68439-code/nexus-ai.git
 ```
 
 अपस्ट्रीमसँग सिंक गर्नु अघि, नवीनतम कमिटहरू र ट्यागहरू ल्याउनुहोस्:

@@ -168,8 +168,8 @@ access_token=<jwt>; chathubPath=<oid>@<tenant>
 
 ## مراجع
 
-- العدد: [#12779](https://github.com/cheaper-inference/NexusAI/issues/12779)
-- المناقشة: [#12756](https://github.com/cheaper-inference/NexusAI/discussions/12756)
+- العدد: [#12779](https://github.com/kumarsumit68439-code/nexus-ai/issues/12779)
+- المناقشة: [#12756](https://github.com/kumarsumit68439-code/nexus-ai/discussions/12756)
 - المصدر: `src/shared/constants/providers/web-cookie.ts` (تعريف الموفر)
 - استيراد HAR : `src/shared/utils/m365HarImport.ts`
 - حقول الاعتماد: `src/shared/providers/webSessionCredentials.ts`

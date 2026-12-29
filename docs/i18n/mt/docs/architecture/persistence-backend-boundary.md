@@ -5,7 +5,7 @@
 ---
 
 - **Status:** — proposta teħtieġ l-approvazzjoni tal-mantenitur qabel ma jibda x-xogħol tar-runtime
-- **Kwistjoni ta' traċċar:** [#8075](https://github.com/cheaper-inference/NexusAI/issues/8075)
+- **Kwistjoni ta' traċċar:** [#8075](https://github.com/kumarsumit68439-code/nexus-ai/issues/8075)
 - **Skop:** Arkitettura ta' persistenza biss; din id-deċiżjoni ma żżidx jew tagħżel database esterna
 
 ## Kuntest

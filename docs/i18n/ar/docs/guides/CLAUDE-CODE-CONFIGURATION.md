@@ -71,7 +71,7 @@ nexusai launch --profile glm52  # استخدام Claude Code للنموذج glm/
 | رأس                        | قيمة                                                                   |
 | -------------------------- | ---------------------------------------------------------------------- |
 | `x-nexusai-project`      | اسم المشروع، على سبيل المثال `nexusai`                               |
-| `x-nexusai-project-repo` | تطبيع البعيد، على سبيل المثال `github.com/cheaper-inference/NexusAI` |
+| `x-nexusai-project-repo` | تطبيع البعيد، على سبيل المثال `github.com/kumarsumit68439-code/nexus-ai` |
 
 كلاهما يُقرأ من أجل الإسناد فقط؛ ولا يتم إعادة توجيهها مطلقًا إلى الموفر الرئيسي.
 

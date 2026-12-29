@@ -39,7 +39,7 @@ docker run -d \
   --stop-timeout 40 \
   -p 20128:20128 \
   -v nexusai-data:/app/data \
-  cheaperinference/nexusai:latest
+  kumarsumit68439-code/nexusai:latest
 ```
 
 ## Site na faịlụ gburugburu
@@ -55,7 +55,7 @@ docker run -d \
   --env-file .env \
   -p 20128:20128 \
   -v nexusai-data:/app/data \
-  cheaperinference/nexusai:latest
+  kumarsumit68439-code/nexusai:latest
 ```
 
 ## Docker Compose
@@ -322,7 +322,7 @@ Omume ebe nchekwa na Docker:
 
 ### Oge ojiri gaa RAM maka ndị nnọchite koodu
 
-Ihe ndabara 1 GiB Docker bụ ala dashboard/light-chat, ọ bụghị nha mmepụta. Ogologo `POST /v1/responses` (ọtụtụ narị ozi, iri ngwaọrụ) na-ejigide ọtụtụ eserese ebe nchekwa n'oge mkpakọ. Arịrịọ abụọ jikọtara ~ 3 MiB / ~ 750k akwụsịla V8 na a.** 12 GiB** Oghere ochie (`FATAL ERROR: Reached heap limit`) ma kụọkwa otu 16 GiB cgroup OOM. Lee [#7849](https://github.com/cheaper-inference/NexusAI/issues/7849).
+Ihe ndabara 1 GiB Docker bụ ala dashboard/light-chat, ọ bụghị nha mmepụta. Ogologo `POST /v1/responses` (ọtụtụ narị ozi, iri ngwaọrụ) na-ejigide ọtụtụ eserese ebe nchekwa n'oge mkpakọ. Arịrịọ abụọ jikọtara ~ 3 MiB / ~ 750k akwụsịla V8 na a.** 12 GiB** Oghere ochie (`FATAL ERROR: Reached heap limit`) ma kụọkwa otu 16 GiB cgroup OOM. Lee [#7849](https://github.com/kumarsumit68439-code/nexus-ai/issues/7849).
 
 Nha** otu `--memory` n'elu ikpo** — nwa afọ buffers, SQLite, na mkpakọ etiti na-anọdụ na mpụga V8.
 
@@ -338,7 +338,7 @@ Nha** otu `--memory` n'elu ikpo** — nwa afọ buffers, SQLite, na mkpakọ eti
 ```bash
 docker run -d --name nexusai --restart unless-stopped --stop-timeout 40 \
   -e NEXUSAI_MEMORY_MB=8192 --memory=10g \
-  -p 127.0.0.1:20128:20128 -v nexusai-data:/app/data cheaperinference/nexusai:latest
+  -p 127.0.0.1:20128:20128 -v nexusai-data:/app/data kumarsumit68439-code/nexusai:latest
 ```
 
 ## Mgbanwe Gburugburụ Dị Oke Mkpa
@@ -384,12 +384,12 @@ docker compose --profile base up -d --build
 
 ### Oyiyi mgbọrọgwụ arụgoro nke ọma + oge osote ụzọ
 
-A na-ewu onyonyo `cheaperinference/nexusai:*` ebipụtara maka mgbọrọgwụ ngalaba. Ị ka nwere ike ịtọ `NEXUSAI_BASE_PATH` n'oge ọ na-agba ọsọ; akpa ahụ na-akwachi ùkwù otu ugboro na mmalite. Jikọọ ya na mmalite ọha dabara adaba:
+A na-ewu onyonyo `kumarsumit68439-code/nexusai:*` ebipụtara maka mgbọrọgwụ ngalaba. Ị ka nwere ike ịtọ `NEXUSAI_BASE_PATH` n'oge ọ na-agba ọsọ; akpa ahụ na-akwachi ùkwù otu ugboro na mmalite. Jikọọ ya na mmalite ọha dabara adaba:
 
 ```yaml
 services:
   nexusai:
-    image: cheaperinference/nexusai:latest
+    image: kumarsumit68439-code/nexusai:latest
     environment:
       NEXUSAI_BASE_PATH: /nexusai
       NEXT_PUBLIC_BASE_URL: https://myhostname.example.com/nexusai
@@ -416,7 +416,7 @@ Enwere ike kpughee NexusAI nke ọma site na iji ntinye SSL akpaaka nke Caddy. G
 ```yaml
 services:
   nexusai:
-    image: cheaperinference/nexusai:latest
+    image: kumarsumit68439-code/nexusai:latest
     container_name: nexusai
     restart: unless-stopped
     volumes:
@@ -463,10 +463,10 @@ Enwere ike igosi ma ọ bụ zoo ogwe ọwara endpoint (Cloudflare, Tailscale, n
 
 | Onyonyo                      | Mkpado   | Nha               | Nkọwa                                                            |
 | ---------------------------- | -------- | ----------------- | ---------------------------------------------------------------- |
-| `cheaperinference/nexusai` | `latest` | ~ 530 MB abịakọrọ | Kachasị elu** bipụtara** SemVer kwụsiri ike (ọ bụghị git `main`) |
-| `cheaperinference/nexusai` | `3.8.54` | ~ 530 MB abịakọrọ | Tinye klaasị mkpado maka GitOps                                  |
+| `kumarsumit68439-code/nexusai` | `latest` | ~ 530 MB abịakọrọ | Kachasị elu** bipụtara** SemVer kwụsiri ike (ọ bụghị git `main`) |
+| `kumarsumit68439-code/nexusai` | `3.8.54` | ~ 530 MB abịakọrọ | Tinye klaasị mkpado maka GitOps                                  |
 
-A na-ebipụta otu ihe oyiyi ahụ na ebe nchekwa atọ, na-eji otu ihe nrụpụta ihe ọ bụla: `cheaperinference/nexusai` (Docker Hub, Ụlọ Ọrụ Na-ahụ Maka Ọnụ ego, site na 3.8.53 na), `ghcr.io/cheaper-inference/nexusai` na ihe nketa `diegosouzapw/nexusai`, nke na-edebe akụkọ ihe mere eme ya ma ka na-enweta ntọhapụ ọ bụla. Nkwanye `diegosouzapw/nexusai` dị adị na-emelite; ịgbanwee aha onyonyo bụ nhọrọ. Ọwa ewepụtara `:next` / `:next-web` dị n'okpuru ka ebipụtara naanị `diegosouzapw/nexusai` na GHCR.
+A na-ebipụta otu ihe oyiyi ahụ na ebe nchekwa atọ, na-eji otu ihe nrụpụta ihe ọ bụla: `kumarsumit68439-code/nexusai` (Docker Hub, Ụlọ Ọrụ Na-ahụ Maka Ọnụ ego, site na 3.8.53 na), `ghcr.io/cheaper-inference/nexusai` na ihe nketa `kumarsumit68439-code/nexusai`, nke na-edebe akụkọ ihe mere eme ya ma ka na-enweta ntọhapụ ọ bụla. Nkwanye `kumarsumit68439-code/nexusai` dị adị na-emelite; ịgbanwee aha onyonyo bụ nhọrọ. Ọwa ewepụtara `:next` / `:next-web` dị n'okpuru ka ebipụtara naanị `kumarsumit68439-code/nexusai` na GHCR.
 
 Ngosipụta ọtụtụ nyiwe: `linux/amd64` + `linux/arm64` nwa afọ (Apple Silicon, AWS Graviton, Raspberry Pi). Docker na-ahọrọ ụkpụrụ ụlọ dabara adaba na-akpaghị aka; gafere `--platform linux/amd64` ma ọ bụrụ na ịchọrọ ịmanye nṅomi AMD64 na ndị ọbịa ARM.
 
@@ -501,8 +501,8 @@ Akwụsịla ọdịda ahụ, ọ bụghị oge mmalite: ndị na-eweta ya dep�
 A na-ewughachi ọwa `next` na ntinye ọ bụla gaa na ngalaba `release/v*` dị ugbu a ma ebipụtara ya maka AMD64 na ARM64. Alaka nlekọta ochie enweghị ike idegharị ya. Ọwa ahụ na-enye onyonyo nwere ike ịdọrọ maka ndozi jikọtara n'ime ngalaba ntọhapụ na-arụ ọrụ tupu ebipụ mkpado kwụsiri ike na-esote.
 
 ```bash
-docker pull diegosouzapw/nexusai:next
-docker pull diegosouzapw/nexusai:next-web
+docker pull kumarsumit68439-code/nexusai:next
+docker pull kumarsumit68439-code/nexusai:next-web
 ```
 
 Maka Docker Compose, kagbuo mkpado onyonyo nke profaịlụ ahọpụtara na-eji, wee dọpụta ma megharịa ọrụ ahụ:
@@ -510,7 +510,7 @@ Maka Docker Compose, kagbuo mkpado onyonyo nke profaịlụ ahọpụtara na-eji
 ```yaml
 services:
   nexusai:
-    image: diegosouzapw/nexusai:next
+    image: kumarsumit68439-code/nexusai:next
 ```
 
 ```bash
@@ -523,14 +523,14 @@ docker compose up -d
 `next` bụ ọwa ntọhapụ na-ese n'elu mmiri. Ọ nwere ike ịgbanwe na ntinye ọ bụla na ngalaba ntọhapụ na-arụ ọrụ ma bụrụ** akwadoghị maka mmepụta ihe** . Tinye ihe onyonyo a ka ị na-enyocha ihe nrụpụta akọwapụtara:
 
 ```bash
-docker pull diegosouzapw/nexusai:next
-docker image inspect diegosouzapw/nexusai:next --format '{{index .RepoDigests 0}}'
+docker pull kumarsumit68439-code/nexusai:next
+docker image inspect kumarsumit68439-code/nexusai:next --format '{{index .RepoDigests 0}}'
 ```
 
 Tupu ịnwale, kwadoo olu data NexusAI ma ọ bụ ndekọ data agbakwunyere. Iji tụgharịa, weghachi ụdịdị kwụsiri ike ejiribu ma ọ bụ gbarie wee megharịa akpa ahụ:
 
 ```bash
-docker pull cheaperinference/nexusai:<stable-version>
+docker pull kumarsumit68439-code/nexusai:<stable-version>
 docker compose up -d
 ```
 
@@ -667,7 +667,7 @@ spec:
 
 ụra `preStop` na-ahapụ kube dobe njedebe ọrụ tupu SIGTERM so** ọhụrụ** okporo ụzọ na-akwụsị ịkụ usoro ịnwụ anwụ. N'ime ụgbọ elu `/v1/responses` SSE na-agbapụta ruo `SHUTDOWN_TIMEOUT_MS` (30s ndabara) site na mgbazinye nnabata arọ (#11015). Arịrịọ ọhụrụ ka ruru usoro a ga-enweta `503` + `Retry-After: 5`. Megharịa oghere ngwụcha ngwụcha ruo mgbe nnọchi dị njikere na-anọgide na-apụ apụ — nke bụ SQLite topology, ọ bụghị nyocha misconfig.
 
-Mpụga Postgres / ọtụtụ odee HA bụ** ọ bụghị** ụzọ ngwaahịa edepụtara. Ọ bụrụ na ịchọrọ HA, debe otu oyiri ma ọ bụ mee topology ihe oru ngo nwalere wee detuo ya iche. Ọrụ Postgres/MySQL bi na [#8075](https://github.com/cheaper-inference/NexusAI/issues/8075). Ruo mgbe ụgbọ mmiri ahụ, naanị ụzọ akwadoro iji mụbaa** nnukwu** ikike `/v1/responses` bụ N usoro nnwere onwe (ngalaba na-esote), ọ bụghị `replicas > 1` n'otu olu.
+Mpụga Postgres / ọtụtụ odee HA bụ** ọ bụghị** ụzọ ngwaahịa edepụtara. Ọ bụrụ na ịchọrọ HA, debe otu oyiri ma ọ bụ mee topology ihe oru ngo nwalere wee detuo ya iche. Ọrụ Postgres/MySQL bi na [#8075](https://github.com/kumarsumit68439-code/nexus-ai/issues/8075). Ruo mgbe ụgbọ mmiri ahụ, naanị ụzọ akwadoro iji mụbaa** nnukwu** ikike `/v1/responses` bụ N usoro nnwere onwe (ngalaba na-esote), ọ bụghị `replicas > 1` n'otu olu.
 
 ## Ọnụ ọgụgụ: N usoro nke onwe
 
@@ -677,11 +677,11 @@ Mpempe akwụkwọ nke otu akaụntụ Codex agaghị eripịa ihe ngosi ume ọ
 
 Ihe atụ na-agafe agafe na-agụghachi njikọ ahụ mgbe ọ dị mkpa ume ọhụrụ wee nabata naanị ihe dị iche, akara ohere agwụbeghị. Ma ọ bụghị ya, a ga-enwe nkwarụ na-eku ume ma ọ bụ mebie njikọ ahụ ma ọ bụ na-agụta ọdịda na-emebi ume ọhụrụ. Ezi upstream nyocha ọdịda ka na-eji nkịtị ndekọ ọdịda, exponential cooldown na nkịtị ahịa njehie; nkwụsị akaụntụ na-adịgide adịgide. Mekọrịta akara ntugharị nke onye nwe tupu ohere akara agwụ (nduzi ume ọhụrụ na-arụ ọrụ bụ nkeji ise), ma ọ bụ bubata faịlụ Codex auth ọzọ. Mbubata na-agafe agafe na-echekwa akara ngosi enyere na-akwadoghị ha na njedebe akara. Akwụkwọ ntuziaka dashboard/API ume eweghachi `409 refresh_disabled`; nbanye OAuth ọhụrụ agbanwebeghị. Hụ [ntụnye aka gburugburu](../reference/ENVIRONMENT.md#passive-codex-token-refresh).
 
-One Node process is **one V8 heap**. Two overlapping ~3 MiB / ~750k-token coding-agent `POST /v1/responses` (RTK + Caveman) abort that heap at ~12 Gi (`FATAL ERROR: Reached heap limit`) and can OOM a 16 Gi cgroup. See [#7849](https://github.com/cheaper-inference/NexusAI/issues/7849). That measurement is a **memory-budget** warning, not a product hard-max of two concurrent long `/v1/responses`. Heavyweight chat admission is gated by an auto-derived ingest byte budget (`NEXUSAI_CHAT_MAX_INFLIGHT_BYTES`, `src/shared/middleware/admissionBudget.ts`) sized from that same V8/cgroup ceiling — overriding it upward (or setting the legacy `NEXUSAI_CHAT_MAX_HEAVY_IN_FLIGHT` request-count cap) on an already-sized process reintroduces the abort. Small chats, `/healthz`, `/v1/models`, and MCP are **not** in that cap.
+One Node process is **one V8 heap**. Two overlapping ~3 MiB / ~750k-token coding-agent `POST /v1/responses` (RTK + Caveman) abort that heap at ~12 Gi (`FATAL ERROR: Reached heap limit`) and can OOM a 16 Gi cgroup. See [#7849](https://github.com/kumarsumit68439-code/nexus-ai/issues/7849). That measurement is a **memory-budget** warning, not a product hard-max of two concurrent long `/v1/responses`. Heavyweight chat admission is gated by an auto-derived ingest byte budget (`NEXUSAI_CHAT_MAX_INFLIGHT_BYTES`, `src/shared/middleware/admissionBudget.ts`) sized from that same V8/cgroup ceiling — overriding it upward (or setting the legacy `NEXUSAI_CHAT_MAX_HEAVY_IN_FLIGHT` request-count cap) on an already-sized process reintroduces the abort. Small chats, `/healthz`, `/v1/models`, and MCP are **not** in that cap.
 
 ### Otu usoro: ihe karịrị `/v1/responses` ogologo abụọ
 
-A** ahụike** usoro (kpobo n'okpuru `NEXUSAI_CHAT_ADMISSION_HEAP_SHED_RATIO`, ndabara `0.75`)** nwere ike** na-agba ọsọ karịa `POST /v1/responses` abụọ na-emekọ ihe ọnụ mgbe usoro mmefu ego inflight-byte (`NEXUSAI_CHAT_MAX_INFLIGHT_BYTES` / #10110) ka nwere ohere. Ahụ dị na ma ọ bụ karịa `NEXUSAI_CHAT_LARGE_BODY_BYTES` (ndabara 256 KiB) na-ewere otu mgbazinye arọ dị arọ dị ka arịrịọ nhazi-dị arọ ma jiri otu mgbapụ [#10437](https://github.com/cheaper-inference/NexusAI/pull/10437) `tryAcquireHealthyHeadroom` (`NEXUSAI_CHAT_ADMISSION_HEALTHY_HEADROOM`). Ọtụtụ iri ndị ahịa SSE ogologo oge (ndị ọrụ na-achọkarị 40-50) bụ a** ebe nchekwa-mmefu ego** ajụjụ — nha obo + primary/headroom oghere + `NEXUSAI_CHAT_MAX_INFLIGHT_BYTES` — abụghị oke ngwaahịa “max 2” siri ike. Obo nwere nrụgide ka na-awụfu na `503` enwere ike ịnwale ka #7849 ghara ịlaghachi.
+A** ahụike** usoro (kpobo n'okpuru `NEXUSAI_CHAT_ADMISSION_HEAP_SHED_RATIO`, ndabara `0.75`)** nwere ike** na-agba ọsọ karịa `POST /v1/responses` abụọ na-emekọ ihe ọnụ mgbe usoro mmefu ego inflight-byte (`NEXUSAI_CHAT_MAX_INFLIGHT_BYTES` / #10110) ka nwere ohere. Ahụ dị na ma ọ bụ karịa `NEXUSAI_CHAT_LARGE_BODY_BYTES` (ndabara 256 KiB) na-ewere otu mgbazinye arọ dị arọ dị ka arịrịọ nhazi-dị arọ ma jiri otu mgbapụ [#10437](https://github.com/kumarsumit68439-code/nexus-ai/pull/10437) `tryAcquireHealthyHeadroom` (`NEXUSAI_CHAT_ADMISSION_HEALTHY_HEADROOM`). Ọtụtụ iri ndị ahịa SSE ogologo oge (ndị ọrụ na-achọkarị 40-50) bụ a** ebe nchekwa-mmefu ego** ajụjụ — nha obo + primary/headroom oghere + `NEXUSAI_CHAT_MAX_INFLIGHT_BYTES` — abụghị oke ngwaahịa “max 2” siri ike. Obo nwere nrụgide ka na-awụfu na `503` enwere ike ịnwale ka #7849 ghara ịlaghachi.
 
 Iji** mụbaa ikpo** (oghere ochie V8 nọọrọ onwe ya)** taa** :
 
@@ -702,7 +702,7 @@ Dee sketch (obo abụọ, mpịakọta abụọ — abụghị `deploy.replicas:
 ```yaml
 services:
   nexusai-a:
-    image: diegosouzapw/nexusai:3.8.49
+    image: kumarsumit68439-code/nexusai:3.8.49
     environment:
       DATA_DIR: /app/data
       NEXUSAI_MEMORY_MB: "12288"
@@ -711,7 +711,7 @@ services:
     volumes: [nexusai-a-data:/app/data]
     ports: ["20128:20128"]
   nexusai-b:
-    image: diegosouzapw/nexusai:3.8.49
+    image: kumarsumit68439-code/nexusai:3.8.49
     environment:
       DATA_DIR: /app/data
       NEXUSAI_MEMORY_MB: "12288"
@@ -724,7 +724,7 @@ volumes:
   nexusai-b-data:
 ```
 
-Njupụta n'ime usoro (mkpakọ pụọ iche HTTP ) bụ [#11023](https://github.com/cheaper-inference/NexusAI/issues/11023). Otu ụyọkọ ezi uche dị na steeti na-adịgide adịgide bụ [#8075](https://github.com/cheaper-inference/NexusAI/issues/8075).
+Njupụta n'ime usoro (mkpakọ pụọ iche HTTP ) bụ [#11023](https://github.com/kumarsumit68439-code/nexus-ai/issues/11023). Otu ụyọkọ ezi uche dị na steeti na-adịgide adịgide bụ [#8075](https://github.com/kumarsumit68439-code/nexus-ai/issues/8075).
 
 ## Gemini njehie mpaghara n'ime Docker
 
@@ -747,7 +747,7 @@ Dochie `nexusai` na ọrụ ị na-agba (dịka ọmụmaatụ, `nexusai-web`). 
 
 ### Nhọrọ-ọkwa onye ọbịa: IPv6 na-arụ ọrụ na amụma mkpebi
 
-Onye nta akụkọ nke [#12762](https://github.com/cheaper-inference/NexusAI/issues/12762) weghachite ohere na gburugburu ha site n'ịkwado akpa IPv6 na ịgbanwe adreesị glibc. Were nke a dị ka ihe ọzọ metụtara gburugburu ebe obibi. Kwenye onye na-arụ ọrụ IPv6, akpa egress/routing na firewall iwu tupu ịhazigharị mmasị ndị na-edozi ihe. Adreesị ULA nkeonwe n'onwe ya anaghị ewepụta njikọ IPv6 ọha.
+Onye nta akụkọ nke [#12762](https://github.com/kumarsumit68439-code/nexus-ai/issues/12762) weghachite ohere na gburugburu ha site n'ịkwado akpa IPv6 na ịgbanwe adreesị glibc. Were nke a dị ka ihe ọzọ metụtara gburugburu ebe obibi. Kwenye onye na-arụ ọrụ IPv6, akpa egress/routing na firewall iwu tupu ịhazigharị mmasị ndị na-edozi ihe. Adreesị ULA nkeonwe n'onwe ya anaghị ewepụta njikọ IPv6 ọha.
 
 Maka ọrụ agbakwunyere na netwọk ndabara nke Compose, iberibe a na-enyere IPv6 na netwọk ahụ; Jido ọrụ ndị ọzọ, ọdụ ụgbọ mmiri, mpịakọta na nhazi gị:
 

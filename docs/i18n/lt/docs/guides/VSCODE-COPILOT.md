@@ -8,13 +8,13 @@
 
 |                             |                                                                                                                                      |
 | --------------------------- | ------------------------------------------------------------------------------------------------------------------------------------ |
-| **Įdiegti (VS kodas)**      | [Prekyvietė → `diegosouzapw.omnicopilot`](https://marketplace.visualstudio.com/items?itemName=diegosouzapw.omnicopilot)              |
-| **Įdiegti (atidaryti VSX)** | [Atidaryti VSX](https://open-vsx.org/extension/diegosouzapw/omnicopilot) — reikia suderinamo kalbos modelio teikėjo ir pokalbių APIs |
+| **Įdiegti (VS kodas)**      | [Prekyvietė → `kumarsumit68439-code.omnicopilot`](https://marketplace.visualstudio.com/items?itemName=kumarsumit68439-code.omnicopilot)              |
+| **Įdiegti (atidaryti VSX)** | [Atidaryti VSX](https://open-vsx.org/extension/kumarsumit68439-code/omnicopilot) — reikia suderinamo kalbos modelio teikėjo ir pokalbių APIs |
 | **Šaltinis / problemos**    | [github.com/cheaper-inference/OmniCopilot](https://github.com/cheaper-inference/OmniCopilot) (MIT)                                   |
 | **Reikalauja**              | VS kodas 1.104 + (1.122 + jei norite jį naudoti be GitHub prisijungimo ar Copilot plano)                                             |
 | **Dabartinis leidimas**     | OmniCopilot v1.5.5 abiejose parduotuvėse (išleista 2026-12-13)                                                                       |
 
-Išsaugoti momentinę nuotrauką** 2026-12-02 (13:25 UTC)** , dabartinis leidimas:** 54 469 Marketplace diegimai** ir** 23 856 Open VSX atsisiuntimai** . Tai skirtinga parduotuvių metrika, o ne bendras vartotojų skaičius. Šaltiniai: [Marketplace](https://marketplace.visualstudio.com/items?itemName=diegosouzapw.omnicopilot) ir [Open VSX API](https://open-vsx.org/api/diegosouzapw/omnicopilot/latest).
+Išsaugoti momentinę nuotrauką** 2026-12-02 (13:25 UTC)** , dabartinis leidimas:** 54 469 Marketplace diegimai** ir** 23 856 Open VSX atsisiuntimai** . Tai skirtinga parduotuvių metrika, o ne bendras vartotojų skaičius. Šaltiniai: [Marketplace](https://marketplace.visualstudio.com/items?itemName=kumarsumit68439-code.omnicopilot) ir [Open VSX API](https://open-vsx.org/api/kumarsumit68439-code/omnicopilot/latest).
 
 Atviras VSX prieinamumas pats savaime nenustato suderinamumo su kiekvienu tą registrą naudojančiu redaktoriumi. Patikrinkite redaktoriaus pokalbių ir kalbos modelio API palaikymą.
 
@@ -90,7 +90,7 @@ npm start
 | `npm install -g nexusai` | Paskelbtame pakete vietoj jo pateikiamas iš anksto sukurtas paketas — build“ iš šaltinio                                        |
 | Docker vaizdas             | `docker build --build-arg DASHBOARD_ALLOW_EMBED=vscode -t nexusai:embed .` — Docker Hub iš anksto sukurtas vaizdas neįjungtas |
 
-Be įgalintos versijos puslapis atsisako įrėminti, plėtinys aptinka, kad iš atsako antraščių ir grįžta į išorinę naršyklę — niekas nenutrūksta, ir tai sako vieną kartą. Žr. [`ENVIRONMENT.md`](../reference/ENVIRONMENT.md) ir išduokite [#10273](https://github.com/cheaper-inference/NexusAI/issues/10273).
+Be įgalintos versijos puslapis atsisako įrėminti, plėtinys aptinka, kad iš atsako antraščių ir grįžta į išorinę naršyklę — niekas nenutrūksta, ir tai sako vieną kartą. Žr. [`ENVIRONMENT.md`](../reference/ENVIRONMENT.md) ir išduokite [#10273](https://github.com/kumarsumit68439-code/nexus-ai/issues/10273).
 
 ---
 

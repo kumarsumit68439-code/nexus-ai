@@ -168,8 +168,8 @@ A chinntiú go bhfuil `copilot-m365-web` cumasaithe i** Soláthraithe Deais →*
 
 ## Tagairtí
 
-- Saincheist: [#12779](https://github.com/cheaper-inference/NexusAI/issues/12779)
-- Plé: [#12756](https://github.com/cheaper-inference/NexusAI/discussions/12756)
+- Saincheist: [#12779](https://github.com/kumarsumit68439-code/nexus-ai/issues/12779)
+- Plé: [#12756](https://github.com/kumarsumit68439-code/nexus-ai/discussions/12756)
 - Foinse: `src/shared/constants/providers/web-cookie.ts` (sainmhíniú soláthraí)
 - allmhairiú HAR : `src/shared/utils/m365HarImport.ts`
 - Réimsí creidiúna: `src/shared/providers/webSessionCredentials.ts`

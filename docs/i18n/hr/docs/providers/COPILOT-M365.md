@@ -168,8 +168,8 @@ Provjerite je li `copilot-m365-web` omogućen** Nadzorna ploča → pružatelji 
 
 ## Reference
 
-- Problem: [#12779](https://github.com/cheaper-inference/NexusAI/issues/12779)
-- Rasprava: [#12756](https://github.com/cheaper-inference/NexusAI/discussions/12756)
+- Problem: [#12779](https://github.com/kumarsumit68439-code/nexus-ai/issues/12779)
+- Rasprava: [#12756](https://github.com/kumarsumit68439-code/nexus-ai/discussions/12756)
 - Izvor: `src/shared/constants/providers/web-cookie.ts` (definicija pružatelja)
 - HAR uvoz: `src/shared/utils/m365HarImport.ts`
 - Polja vjerodajnica: `src/shared/providers/webSessionCredentials.ts`

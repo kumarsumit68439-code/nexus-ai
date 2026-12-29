@@ -5,7 +5,7 @@
 ---
 
 - **Status:** Föreslagen — kräver underhållarens godkännande innan körningsarbetet börjar
-- **Spårningsproblem:** [#8075](https://github.com/cheaper-inference/NexusAI/issues/8075)
+- **Spårningsproblem:** [#8075](https://github.com/kumarsumit68439-code/nexus-ai/issues/8075)
 - **Omfattning:** Endast uthållighetsarkitektur; detta beslut lägger inte till eller väljer en extern databas
 
 ## Kontext

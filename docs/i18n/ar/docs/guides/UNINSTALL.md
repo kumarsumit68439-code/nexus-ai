@@ -71,7 +71,7 @@ claude -p "say hello"
 
 > [قم بإرجاع تكوين العميل](#revert-client-configuration) أولاً، بينما لا يزال NexusAI قيد التشغيل.
 
-يحتوي تثبيت npm العالمي على الأمر `nexusai uninstall` (v3.8.56 +). فهو يحذف عملية `nexusai` PM2 ، إذا كانت موجودة، ويزيل حزمة npm العامة. من خلال الخروج من المصدر، يتم تشغيل نفس برنامج إلغاء التثبيت كـ `npm run uninstall` و `npm run uninstall:full`. يتخطى `npm run uninstall` الحزمة العامة، لذا قم بإزالة إحداها باستخدام `npm uninstall -g nexusai`.
+يحتوي تثبيت npm العالمي على الأمر `nexusai uninstall` (v1.0.0 +). فهو يحذف عملية `nexusai` PM2 ، إذا كانت موجودة، ويزيل حزمة npm العامة. من خلال الخروج من المصدر، يتم تشغيل نفس برنامج إلغاء التثبيت كـ `npm run uninstall` و `npm run uninstall:full`. يتخطى `npm run uninstall` الحزمة العامة، لذا قم بإزالة إحداها باستخدام `npm uninstall -g nexusai`.
 
 ### احتفظ ببياناتك
 
@@ -139,9 +139,9 @@ docker rm nexusai
 docker volume rm nexusai-data
 
 # (Optional) Remove the image
-docker rmi cheaperinference/nexusai:latest
+docker rmi kumarsumit68439-code/nexusai:latest
 # Older installs pulled the legacy name:
-docker rmi diegosouzapw/nexusai:latest
+docker rmi kumarsumit68439-code/nexusai:latest
 ```
 
 ### Docker يؤلف

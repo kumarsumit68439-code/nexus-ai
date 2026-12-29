@@ -10,7 +10,7 @@
  *
  * Usage:
  *   node scripts/features/feature-triage.mjs \
- *     --owner diegosouzapw --repo NexusAI \
+ *     --owner kumarsumit68439-code --repo NexusAI \
  *     --output _ideia/_triage.json
  *
  * Exit codes:

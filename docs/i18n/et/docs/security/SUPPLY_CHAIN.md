@@ -33,7 +33,7 @@ docker buildx imagetools inspect ghcr.io/cheaper-inference/nexusai:<version> --f
 docker buildx imagetools inspect ghcr.io/cheaper-inference/nexusai:<version> --format '{{ json .Provenance }}'
 ```
 
-Samad käsud töötavad `-web`, `-bun` ja `-web-bun` sildi järelliidete ning `diegosouzapw/nexusai` kujutisega Docker Hubis.
+Samad käsud töötavad `-web`, `-bun` ja `-web-bun` sildi järelliidete ning `kumarsumit68439-code/nexusai` kujutisega Docker Hubis.
 
 ## ⚠️ CVE varieeruvus (blokeerivad osv/Trivy väravad)
 

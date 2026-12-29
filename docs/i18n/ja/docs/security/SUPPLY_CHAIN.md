@@ -33,7 +33,7 @@ docker buildx imagetools inspect ghcr.io/cheaper-inference/nexusai:<version> --f
 docker buildx imagetools inspect ghcr.io/cheaper-inference/nexusai:<version> --format '{{ json .Provenance }}'
 ```
 
-同じコマンドは`-web`、 `-bun`、および`-web-bun`タグ接尾辞とDocker Hub 上の`diegosouzapw/nexusai`イメージで機能します。
+同じコマンドは`-web`、 `-bun`、および`-web-bun`タグ接尾辞とDocker Hub 上の`kumarsumit68439-code/nexusai`イメージで機能します。
 
 ## ⚠️ CVEの変動 (osv/Trivyゲートのブロック)
 

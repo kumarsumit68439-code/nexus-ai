@@ -470,7 +470,7 @@ Due impostazioni predefinite NexusAI possono sabotare silenziosamente sessioni C
 | La sessione continua a cambiare account/la continuità della cache dei prompt viene persa tra un turno e l'altro | L'affinità di sessione TTL è `0` (disabilitato)                                           | `sessionAffinityTtlMs`   |
 | La connessione si interrompe a metà del ragionamento senza alcuna richiesta rivolta al cliente                  | Il watchdog del flusso inattivo viene attivato dopo 10 minuti senza alcun blocco upstream | `STREAM_IDLE_TIMEOUT_MS` |
 
-Discussioni correlate: [#7126](https://github.com/cheaper-inference/NexusAI/discussions/7126) (eliminazione di attività lunghe), [#5718](https://github.com/cheaper-inference/NexusAI/discussions/5718) (perché l'affinità è disattivata per impostazione predefinita). Tracciamento: [#7287](https://github.com/cheaper-inference/NexusAI/issues/7287).
+Discussioni correlate: [#7126](https://github.com/kumarsumit68439-code/nexus-ai/discussions/7126) (eliminazione di attività lunghe), [#5718](https://github.com/kumarsumit68439-code/nexus-ai/discussions/5718) (perché l'affinità è disattivata per impostazione predefinita). Tracciamento: [#7287](https://github.com/kumarsumit68439-code/nexus-ai/issues/7287).
 
 ### 1. Affinità di sessione — blocca una conversazione su un account
 

@@ -69,7 +69,7 @@ ref-ውን ያረጋግጡ፣ ከዚያ የbuild tree-ውን ብቻ በPID SIGTE
 `Runner.Worker → npm → next-build`ን እንደተነሳ ይተዋል — ወላጅ አልባ build ምንም
 job ሳይያያዝበት RAM እና CPU መጠቀሙን ይቀጥላል። እያንዳንዱ NexusAI unit
 `KillMode=mixed` ያለው drop-in
-(`/etc/systemd/system/actions.runner.diegosouzapw-NexusAI.<name>.service.d/10-killmode.conf`)
+(`/etc/systemd/system/actions.runner.kumarsumit68439-code-NexusAI.<name>.service.d/10-killmode.conf`)
 ይዟል፦ መጀመሪያ SIGTERM ወደ listener-ው፣ ከዚያ `TimeoutStop` ላይ SIGKILL ወደ
 ጠቅላላው cgroup ይላካል። ይህ በunit-ው ቀጣይ restart ላይ ተግባራዊ ይሆናል —
 **አንድ runner በአንድ ጊዜ፣ ስራ ፈት ሲሆን ብቻ**፣ የስራ ፈትነት ማረጋገጫውን

@@ -21,15 +21,15 @@ npm install -g nexusai
 ### Pilihan B: Docker
 
 ```bash
-docker run -d --name nexusai -p 20128:20128 cheaperinference/nexusai:latest
+docker run -d --name nexusai -p 20128:20128 kumarsumit68439-code/nexusai:latest
 ```
 
-`:latest` paling tinggi** diterbitkan** SemVer yang stabil. Ia berlaku** bukan** jejak git `main`. Sematkan `cheaperinference/nexusai:X.Y.Z` untuk GitOps. Lihat [Teg Imej / Saluran Keluaran](../guides/DOCKER_GUIDE.md#release-channels).
+`:latest` paling tinggi** diterbitkan** SemVer yang stabil. Ia berlaku** bukan** jejak git `main`. Sematkan `kumarsumit68439-code/nexusai:X.Y.Z` untuk GitOps. Lihat [Teg Imej / Saluran Keluaran](../guides/DOCKER_GUIDE.md#release-channels).
 
 ### Pilihan C: Daripada Sumber
 
 ```bash
-git clone https://github.com/cheaper-inference/NexusAI.git
+git clone https://github.com/kumarsumit68439-code/nexus-ai.git
 cd NexusAI
 npm install
 npm run dev
@@ -164,4 +164,4 @@ NexusAI secara automatik melangkau penyedia yang gagal dan mencuba penyedia sete
 
 - **[Menyelesaikan masalah](../guides/TROUBLESHOOTING.md)** — Isu dan pembetulan biasa
 - **[Discord](https://discord.gg/U47eFqAXCn)** — Sokongan komuniti
-- **[GitHub Isu](https://github.com/cheaper-inference/NexusAI/issues)** — Laporkan pepijat
+- **[GitHub Isu](https://github.com/kumarsumit68439-code/nexus-ai/issues)** — Laporkan pepijat

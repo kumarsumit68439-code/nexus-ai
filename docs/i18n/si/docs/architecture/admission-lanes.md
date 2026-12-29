@@ -125,7 +125,7 @@ byte-මට්ටමේ මංතීරු මතකය අධික ලෙස �
 
 ## 4. එක්-ක්‍රියාවලි දිගු `/v1/responses` (සෞඛ්‍ය සම්පන්න හිස් කාමරය)
 
-[#10437](https://github.com/cheaper-inference/NexusAI/pull/10437) `tryAcquireHealthyHeadroom` එකතු කළ නිසා ගොඩ `NEXUSAI_CHAT_ADMISSION_HEAP_SHED_RATIO` වඩා අඩු වූ විට දෙවන ව්‍යුහාත්මක-බර ඉල්ලීමක් පිළිගනු ලැබේ. `admitChatRequest` විසින් භාවිතා කරන BYTE මාර්ගය (ශරීර ≥ `NEXUSAI_CHAT_LARGE_BODY_BYTES`, පෙරනිමි 256 KiB, `POST /v1/responses` ඇතුළුව) භාවිතා කරයි** එකම** ගැලවී යාම.
+[#10437](https://github.com/kumarsumit68439-code/nexus-ai/pull/10437) `tryAcquireHealthyHeadroom` එකතු කළ නිසා ගොඩ `NEXUSAI_CHAT_ADMISSION_HEAP_SHED_RATIO` වඩා අඩු වූ විට දෙවන ව්‍යුහාත්මක-බර ඉල්ලීමක් පිළිගනු ලැබේ. `admitChatRequest` විසින් භාවිතා කරන BYTE මාර්ගය (ශරීර ≥ `NEXUSAI_CHAT_LARGE_BODY_BYTES`, පෙරනිමි 256 KiB, `POST /v1/responses` ඇතුළුව) භාවිතා කරයි** එකම** ගැලවී යාම.
 
 මෙය සහාය දක්වයි** එක්-ක්‍රියාවලියක්** සමගාමී දිගු SSE `/v1/responses` දෙකකට වඩා වැඩි වට්ටෝරුවක්: ප්‍රාථමික + සෞඛ්‍ය සම්පන්න හිස් කාමරය ඉහළ නැංවීම සහ ක්‍රියාවලිය-පුළුල් ගුවන් ගමන්-බයිට් අයවැය (`NEXUSAI_CHAT_MAX_INFLIGHT_BYTES` / #10110) ඉඩ ප්‍රමාණය දක්වා පමණි. දිගු SSE සේවාලාභීන් දස (40-50) යනු මතක-අයවැය ප්‍රශ්නය, දැඩි "උපරිම 2" නිෂ්පාදන සීමාවක් නොවේ. නැවත උත්සාහ කළ හැකි `503` සමඟ පීඩන ගොඩක් තවමත් වැගිරෙන නිසා #7849 නැවත පැමිණෙන්නේ නැත.
 

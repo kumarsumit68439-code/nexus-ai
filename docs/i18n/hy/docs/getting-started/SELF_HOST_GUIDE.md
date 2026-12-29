@@ -10,7 +10,7 @@
 
 ```bash
 mkdir nexusai && cd nexusai
-BASE=https://raw.githubusercontent.com/cheaper-inference/NexusAI/v3.8.56
+BASE=https://raw.githubusercontent.com/kumarsumit68439-code/nexus-ai/v1.0.0
 curl -fsSLO "$BASE/docker-compose.selfhost.yml"
 curl -fsSLO "$BASE/.env.selfhost.example"
 cp .env.selfhost.example .env      # then edit the 2 lines marked "EDIT ME"
@@ -51,7 +51,7 @@ NexusAI առաքում է պրոֆիլներով բարդ `docker-compose.yml` (
 
 ```bash
 mkdir nexusai && cd nexusai
-BASE=https://raw.githubusercontent.com/cheaper-inference/NexusAI/v3.8.56
+BASE=https://raw.githubusercontent.com/kumarsumit68439-code/nexus-ai/v1.0.0
 curl -fsSLO "$BASE/docker-compose.selfhost.yml"
 curl -fsSLO "$BASE/.env.selfhost.example"
 cp .env.selfhost.example .env
@@ -84,7 +84,7 @@ docker logs nexusai | grep BOOTSTRAP
 docker compose -f docker-compose.selfhost.yml up -d
 ```
 
-Ձգում է `cheaperinference/nexusai:latest` (բազմաթոռ AMD64 + ARM64, ~ 530 MB սեղմված) և `redis:8.8.5-alpine`, մեկնարկում է երկուսն էլ և սպասում, որ Redis առողջ լինի, նախքան հավելվածը կգործարկվի:
+Ձգում է `kumarsumit68439-code/nexusai:latest` (բազմաթոռ AMD64 + ARM64, ~ 530 MB սեղմված) և `redis:8.8.5-alpine`, մեկնարկում է երկուսն էլ և սպասում, որ Redis առողջ լինի, նախքան հավելվածը կգործարկվի:
 
 ### Քայլ 3 — Ստուգեք (30 վրկ)
 
@@ -134,7 +134,7 @@ http://127.0.0.1:20128/v1
 
 ## Տարայի չափսերը
 
-Պատկերը ամրացնում է `NEXUSAI_MEMORY_MB=1024`: Դա բավական է վահանակի և թեթև զրույցի համար։** Կոդավորման գործակալներ** (`POST /v1/responses` Claude Code-ից, Codex, Grok, …) սեղմման ընթացքում պահպանում են բազմաթիվ խոշոր համատեքստային գրաֆիկներ և կարող են ընդհատել V8-ը ~ 12 GiB հին տարածության տակ երկու համընկնող երկար համատեքստերի ներքո ( [#7849](https://github.com/cheaper-inference/NexusAI/issues/7849) ):
+Պատկերը ամրացնում է `NEXUSAI_MEMORY_MB=1024`: Դա բավական է վահանակի և թեթև զրույցի համար։** Կոդավորման գործակալներ** (`POST /v1/responses` Claude Code-ից, Codex, Grok, …) սեղմման ընթացքում պահպանում են բազմաթիվ խոշոր համատեքստային գրաֆիկներ և կարող են ընդհատել V8-ը ~ 12 GiB հին տարածության տակ երկու համընկնող երկար համատեքստերի ներքո ( [#7849](https://github.com/kumarsumit68439-code/nexus-ai/issues/7849) ):
 
 `.env.selfhost.example` կանխադրված է `NEXUSAI_MEMORY_MB=2048` — անվտանգ հատակ մեկ օգտագործողի համար, որն աշխատում է կոդավորման գործակալներ: Բարձրացրեք այն, եթե զուգահեռաբար շատ մոդելներ եք երկրպագում (fusion combos) կամ սեղմեք `FATAL ERROR: Reached heap limit`:
 
@@ -160,7 +160,7 @@ nexusai
 Աղբյուրից (զարգացումը միայն — չէ տեղակայման ուղի).
 
 ```bash
-git clone https://github.com/cheaper-inference/NexusAI.git
+git clone https://github.com/kumarsumit68439-code/nexus-ai.git
 cd NexusAI
 npm install
 npm run build && npm start

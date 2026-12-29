@@ -124,7 +124,7 @@ Combo (პრიორიტეტული / round-robin) და fusion ერ�
 
 ## 4. ერთი პროცესის გრძელი `/v1/responses` (ჯანმრთელი თავსაბურავი)
 
-[#10437](https://github.com/cheaper-inference/NexusAI/pull/10437) დაამატა `tryAcquireHealthyHeadroom` ასე რომ, მეორე სტრუქტურულად მძიმე მოთხოვნა დაშვებულია, როდესაც გროვა `NEXUSAI_CHAT_ADMISSION_HEAP_SHED_RATIO` ზე დაბალია. `admitChatRequest` მიერ გამოყენებული BYTE გზა (სხეულები ≥ `NEXUSAI_CHAT_LARGE_BODY_BYTES`, ნაგულისხმევი 256 KiB, `POST /v1/responses` ჩათვლით) იყენებს** იგივე** გაქცევა.
+[#10437](https://github.com/kumarsumit68439-code/nexus-ai/pull/10437) დაამატა `tryAcquireHealthyHeadroom` ასე რომ, მეორე სტრუქტურულად მძიმე მოთხოვნა დაშვებულია, როდესაც გროვა `NEXUSAI_CHAT_ADMISSION_HEAP_SHED_RATIO` ზე დაბალია. `admitChatRequest` მიერ გამოყენებული BYTE გზა (სხეულები ≥ `NEXUSAI_CHAT_LARGE_BODY_BYTES`, ნაგულისხმევი 256 KiB, `POST /v1/responses` ჩათვლით) იყენებს** იგივე** გაქცევა.
 
 ეს არის მხარდაჭერილი** ერთი პროცესი** რეცეპტი ორზე მეტი თანმხლები გრძელი SSE `/v1/responses`: გაზარდეთ პირველადი + ჯანსაღი თავსაბურავი მხოლოდ იმდენად, რამდენადაც გროვა და პროცესის მასშტაბით ფრენის ბაიტის ბიუჯეტი (`NEXUSAI_CHAT_MAX_INFLIGHT_BYTES` / #10110) იძლევა საშუალებას. ათობით გრძელი SSE კლიენტი (40–50) არის მეხსიერების ბიუჯეტის კითხვა და არა მკაცრი „მაქს 2“ პროდუქტის ლიმიტი. ზეწოლის გროვა კვლავ იშლება ხელახლა საცდელი `503` ით, რათა #7849 არ დაბრუნდეს.
 

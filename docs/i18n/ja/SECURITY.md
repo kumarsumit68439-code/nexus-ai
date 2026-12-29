@@ -9,7 +9,7 @@
 NexusAIのセキュリティ脆弱性を発見した場合は、責任を持って報告してください。
 
 1. **DO NOT**公開GitHub問題を開く
-2. [GitHubセキュリティ アドバイザリ](https://github.com/cheaper-inference/NexusAI/security/advisories/new)を使用する
+2. [GitHubセキュリティ アドバイザリ](https://github.com/kumarsumit68439-code/nexus-ai/security/advisories/new)を使用する
 3. 内容: 説明、再現手順、潜在的な影響
 
 ## 対応タイムライン
@@ -37,7 +37,7 @@ NexusAIのセキュリティ脆弱性を発見した場合は、責任を持っ�
 
 - **`stable/v3`が受け取るもの:**バグ修正、セキュリティパッチ、プロバイダーのアップデート。新機能は v4 チャネルに移行します。 LTSラインは安定性を第一に考えています。 `npm install nexusai` ( `latest` dist-tag) は、v4 サイクル全体を通じて v3 に残ります。
 - **ウィンドウ期間:** `stable/v3`が受け取ります**セキュリティ修正と重大なリグレッションは、3.9.0 カット後 12 か月間、または v4.0.0 が`latest` —として公開されてから 90 日後のいずれか遅い方まで有効です。** 。結果の終了日は、3.9.0 リリース ノートと、カットが行われたときに[`ROADMAP.md`](../../../ROADMAP.md)に記録されます。
-- **LTS行の脆弱性を報告します。**他のバージョンと同じチャネル—非公開の[GitHubセキュリティ アドバイザリ](https://github.com/cheaper-inference/NexusAI/security/advisories/new)であり、決して公開される問題ではありません。どのバージョンをテストしたかを述べてください (たとえば、 `3.9.2`)。修正は`stable/v3`に導入され、v4 に前方移植されます。
+- **LTS行の脆弱性を報告します。**他のバージョンと同じチャネル—非公開の[GitHubセキュリティ アドバイザリ](https://github.com/kumarsumit68439-code/nexus-ai/security/advisories/new)であり、決して公開される問題ではありません。どのバージョンをテストしたかを述べてください (たとえば、 `3.9.2`)。修正は`stable/v3`に導入され、v4 に前方移植されます。
 - **LTSカットでのセキュリティ ベースライン:**測定されたスキャナーの状態、ルートガード、および公開資格証明の証明は[`docs/security/LTS_SECURITY_BASELINE.md`](../../security/LTS_SECURITY_BASELINE.md)に記録されます。
 
 ---
@@ -202,7 +202,7 @@ docker run -d \
   -e JWT_SECRET="$(openssl rand -base64 48)" \
   -e API_KEY_SECRET="$(openssl rand -hex 32)" \
   -e STORAGE_ENCRYPTION_KEY="$(openssl rand -hex 32)" \
-  cheaperinference/nexusai:latest
+  kumarsumit68439-code/nexusai:latest
 ```
 
 ---

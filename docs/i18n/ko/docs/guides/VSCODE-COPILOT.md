@@ -8,13 +8,13 @@
 
 |                     |                                                                                                                                       |
 | ------------------- | ------------------------------------------------------------------------------------------------------------------------------------- |
-| **설치(VS 코드)**   | [마켓플레이스 → `diegosouzapw.omnicopilot`](https://marketplace.visualstudio.com/items?itemName=diegosouzapw.omnicopilot)             |
-| **설치( VSX 열기)** | [Open VSX](https://open-vsx.org/extension/diegosouzapw/omnicopilot) — 호환 가능한 언어 모델 공급자가 필요하며 APIs 채팅이 필요합니다. |
+| **설치(VS 코드)**   | [마켓플레이스 → `kumarsumit68439-code.omnicopilot`](https://marketplace.visualstudio.com/items?itemName=kumarsumit68439-code.omnicopilot)             |
+| **설치( VSX 열기)** | [Open VSX](https://open-vsx.org/extension/kumarsumit68439-code/omnicopilot) — 호환 가능한 언어 모델 공급자가 필요하며 APIs 채팅이 필요합니다. |
 | **출처/문제**       | [github.com/cheaper-inference/OmniCopilot](https://github.com/cheaper-inference/OmniCopilot) (MIT)                                    |
 | **필요하다**        | VS 코드 1.104 + ( GitHub 로그인 또는 Copilot 계획 없이 사용하려면 1.122 + )                                                           |
 | **현재 릴리스**     | 두 매장 모두에서 OmniCopilot v1.5.5(2026년 12월 13일 출시)                                                                            |
 
-스냅샷 저장 위치** 2026-12-02 (13:25 UTC)** , 현재 릴리스:** 54,469 마켓플레이스 설치** 그리고** 23,856 오픈 VSX 다운로드** . 이는 결합된 사용자 수가 아닌 다양한 매장 측정항목입니다. 출처: [Marketplace](https://marketplace.visualstudio.com/items?itemName=diegosouzapw.omnicopilot) 및 [Open VSX API](https://open-vsx.org/api/diegosouzapw/omnicopilot/latest).
+스냅샷 저장 위치** 2026-12-02 (13:25 UTC)** , 현재 릴리스:** 54,469 마켓플레이스 설치** 그리고** 23,856 오픈 VSX 다운로드** . 이는 결합된 사용자 수가 아닌 다양한 매장 측정항목입니다. 출처: [Marketplace](https://marketplace.visualstudio.com/items?itemName=kumarsumit68439-code.omnicopilot) 및 [Open VSX API](https://open-vsx.org/api/kumarsumit68439-code/omnicopilot/latest).
 
 Open VSX 가용성 자체가 해당 레지스트리를 사용하는 모든 편집기와 호환성을 설정하는 것은 아닙니다. 편집자의 채팅 및 언어 모델 API 지원을 확인하세요.
 
@@ -90,7 +90,7 @@ npm start
 | `npm install -g nexusai` | 게시된 패키지는 대신 소스에서 사전 빌드된 번들 — 빌드를 제공합니다.                                                                      |
 | Docker 이미지              | `docker build --build-arg DASHBOARD_ALLOW_EMBED=vscode -t nexusai:embed .` — Docker Hub에 사전 빌드된 이미지가 포함되어 있지 않습니다. |
 
-포함 가능 빌드가 없으면 페이지 프레임을 거부하고 확장 프로그램은 응답 헤더에서 이를 감지하고 외부 브라우저 — 로 대체하여 아무 것도 깨지지 않으며 한 번만 그렇게 말합니다. [`ENVIRONMENT.md`](../reference/ENVIRONMENT.md) 참조하고 [#10273](https://github.com/cheaper-inference/NexusAI/issues/10273) 발행하세요.
+포함 가능 빌드가 없으면 페이지 프레임을 거부하고 확장 프로그램은 응답 헤더에서 이를 감지하고 외부 브라우저 — 로 대체하여 아무 것도 깨지지 않으며 한 번만 그렇게 말합니다. [`ENVIRONMENT.md`](../reference/ENVIRONMENT.md) 참조하고 [#10273](https://github.com/kumarsumit68439-code/nexus-ai/issues/10273) 발행하세요.
 
 ---
 

@@ -64,8 +64,8 @@ aṣojú tí a yàn ní ìṣẹ̀lẹ̀ orí ayélujára tàbí níbi tí kì �
 ## Imudaniloju
 
 Awọn apẹẹrẹ ti ilokulo, ikọlu, tabi bibẹẹkọ ihuwasi itẹwẹgba le jẹ ijabọ si awọn oludari agbegbe ti o ni iduro fun imuse nipa ṣiṣi imọran aabo ikọkọ ni
-<https://github.com/cheaper-inference/NexusAI/security/advisories/new>
-tabi nipa fifi imeeli ranṣẹ si olutọju ni diegosouza.pw@outlook.com. Fun awọn iṣẹlẹ ti o ni aabo, wo [`SECURITY.md`](SECURITY.md). Gbogbo awọn ẹdun ọkan yoo ṣe atunyẹwo ati ṣewadii ni kiakia ati deede.
+<https://github.com/kumarsumit68439-code/nexus-ai/security/advisories/new>
+tabi nipa fifi imeeli ranṣẹ si olutọju ni sumitjilowa34@gmail.com. Fun awọn iṣẹlẹ ti o ni aabo, wo [`SECURITY.md`](SECURITY.md). Gbogbo awọn ẹdun ọkan yoo ṣe atunyẹwo ati ṣewadii ni kiakia ati deede.
 
 Gbogbo awọn oludari agbegbe jẹ ọranyan lati bọwọ fun asiri ati aabo ti onirohin iṣẹlẹ eyikeyi.
 

@@ -70,7 +70,7 @@ A futtató alapértelmezett `KillMode=process` beállítása életben hagyja a
 `Runner.Worker → npm → next-build` folyamatláncot az egység leállításakor vagy
 újraindításakor — egy árva build hozzárendelt feladat nélkül tovább fogyasztja a
 RAM-ot és a CPU-t. Minden NexusAI-egységhez tartozik egy felülbíráló konfiguráció
-(`/etc/systemd/system/actions.runner.diegosouzapw-NexusAI.<name>.service.d/10-killmode.conf`)
+(`/etc/systemd/system/actions.runner.kumarsumit68439-code-NexusAI.<name>.service.d/10-killmode.conf`)
 `KillMode=mixed` beállítással: először SIGTERM jelzést küld a listenernek, majd a
 `TimeoutStop` elérésekor SIGKILL jelzést küld a teljes cgroupnak. A beállítás az
 egység következő újraindításakor lép életbe — egyszerre **csak egy futtatót indíts

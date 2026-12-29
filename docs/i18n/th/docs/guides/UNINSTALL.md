@@ -71,7 +71,7 @@ claude -p "say hello"
 
 > [คืนค่าการกำหนดค่าไคลเอ็นต์](#revert-client-configuration) ก่อน ขณะที่ NexusAI ยังคงทำงานอยู่
 
-การติดตั้ง npm แบบโกลบอลมีคำสั่ง `nexusai uninstall` (v3.8.56 +) มันจะลบกระบวนการ `nexusai` PM2 หากมี และลบแพ็คเกจ npm แบบโกลบอล จากการชำระเงินต้นทาง โปรแกรมถอนการติดตั้งเดียวกันจะทำงานเป็น `npm run uninstall` และ `npm run uninstall:full` `npm run uninstall` ข้ามแพ็กเกจส่วนกลาง ดังนั้นให้ลบแพ็กเกจที่มี `npm uninstall -g nexusai` ออก
+การติดตั้ง npm แบบโกลบอลมีคำสั่ง `nexusai uninstall` (v1.0.0 +) มันจะลบกระบวนการ `nexusai` PM2 หากมี และลบแพ็คเกจ npm แบบโกลบอล จากการชำระเงินต้นทาง โปรแกรมถอนการติดตั้งเดียวกันจะทำงานเป็น `npm run uninstall` และ `npm run uninstall:full` `npm run uninstall` ข้ามแพ็กเกจส่วนกลาง ดังนั้นให้ลบแพ็กเกจที่มี `npm uninstall -g nexusai` ออก
 
 ### เก็บข้อมูลของคุณ
 
@@ -139,9 +139,9 @@ docker rm nexusai
 docker volume rm nexusai-data
 
 # (Optional) Remove the image
-docker rmi cheaperinference/nexusai:latest
+docker rmi kumarsumit68439-code/nexusai:latest
 # Older installs pulled the legacy name:
-docker rmi diegosouzapw/nexusai:latest
+docker rmi kumarsumit68439-code/nexusai:latest
 ```
 
 ### Docker เขียน

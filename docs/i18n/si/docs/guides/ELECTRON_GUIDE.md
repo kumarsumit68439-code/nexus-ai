@@ -39,7 +39,7 @@ NexusAI විසින් ගොඩනගා ඇති හරස් වේද�
 | `electron-builder` | `^26.18.0`                                                |
 | `electron-updater` | `^6.8.11`                                                 |
 | `better-sqlite3`   | root `^13.0.3` (Node-API prebuilds — no Electron rebuild) |
-| යෙදුම් අනුවාදය     | `3.8.56`                                                  |
+| යෙදුම් අනුවාදය     | `1.0.0`                                                  |
 | යෙදුම් id          | `online.nexusai.desktop`                                |
 | නිෂ්පාදන නම        | `NexusAI`                                               |
 
@@ -208,7 +208,7 @@ spawn(process.execPath, [serverScript], {
 
 ## ස්වයංක්‍රීය යාවත්කාලීන කිරීම
 
-GitHub සපයන්නා (`cheaper-inference/NexusAI`) සමඟ `electron-updater` භාවිතා කරයි.
+GitHub සපයන්නා (`kumarsumit68439-code/nexus-ai`) සමඟ `electron-updater` භාවිතා කරයි.
 
 - `autoDownload = false`, `autoInstallOnAppQuit = true`
 - සිදුවීම් `update-status` IPC හරහා විදැහුම්කරු වෙත යොමු කරන ලදී: `checking`, `available`, `not-available`, `downloading` ( `percent` සමඟ ), `downloaded`, `error`
@@ -327,7 +327,7 @@ AppImage අත්සන් කිරීම වෛකල්පිත — සක�
 - `NexusAI-X.Y.Z-mac.dmg`, `NexusAI-X.Y.Z-arm64-mac.dmg` (macOS)
 - `NexusAI-X.Y.Z.AppImage`, `nexusai-desktop_X.Y.Z_amd64.deb` (Linux)
 
-නිකුතු GitHub Releases (`cheaper-inference/NexusAI`) වෙත ප්‍රකාශයට පත් කරනු ලැබේ, එය `electron-updater` නව අනුවාද සඳහා පරීක්ෂා කරයි.
+නිකුතු GitHub Releases (`kumarsumit68439-code/nexus-ai`) වෙත ප්‍රකාශයට පත් කරනු ලැබේ, එය `electron-updater` නව අනුවාද සඳහා පරීක්ෂා කරයි.
 
 ## දෝෂගවේෂණය
 

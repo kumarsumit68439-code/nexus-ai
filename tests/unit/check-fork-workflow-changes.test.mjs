@@ -18,7 +18,7 @@ import {
 } from "../../scripts/check/check-fork-workflow-changes.mjs";
 
 const CI_YML = fileURLToPath(new URL("../../.github/workflows/ci.yml", import.meta.url));
-const BASE_REPO = "cheaper-inference/NexusAI";
+const BASE_REPO = "kumarsumit68439-code/nexus-ai";
 const FORK_REPO = "someone/NexusAI";
 
 function capture() {

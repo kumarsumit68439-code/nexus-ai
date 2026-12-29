@@ -10,7 +10,7 @@
 
 # NexusAI — Pulsuz AI Gateway
 
-**[Diego Souza](https://github.com/diegosouzapw) tərəfindən yaradılıb**
+**[Sumit Jilowa](https://github.com/kumarsumit68439-code) tərəfindən yaradılıb**
 
 <img src="../../diagrams/readme-hero.svg" width="100%" alt="NexusAI — Kod yazmağı heç vaxt dayandırmayın. Hər AI aləti → 541 provayder — 140+-u pulsuz təkliflə — bir endpoint vasitəsilə. Claude Code, Codex, Cursor, Cline, Copilot və Antigravity-ni avtomatik ehtiyat keçidi ilə PULSUZ Claude / GPT / Gemini-yə qoşun. RTK + Caveman üst-üstə sıxılması 15–95% tokenə (~89% orta hesabla) qənaət edir — limitlərə heç vaxt çatmayın. 541 AI provayderi · 140+-u pulsuz təkliflə · 22 marşrutlaşdırma strategiyası · Başlamaq üçün $0. Hər kataloq sətri, başa çatmış təkliflər də daxil olmaqla, ayda ~11,8B pulsuz tokenə əlavə olunur"/>
 
@@ -31,19 +31,19 @@ NexusAI onlarla AI provayderinin pulsuz tariflərini, ödənişli açarlarınız
 
 [![npm versiyası](https://img.shields.io/npm/v/nexusai?logo=npm&color=e5ac82&labelColor=20211c)](https://www.npmjs.com/package/nexusai)
 [![aylıq npm yükləmələri](https://img.shields.io/npm/dm/nexusai?label=npm%2Fmonth&logo=npm&color=e5ac82&labelColor=20211c)](https://www.npmjs.com/package/nexusai)
-[![Docker Hub](https://img.shields.io/docker/v/cheaperinference/nexusai?label=Docker%20Hub&logo=docker&color=e5ac82&labelColor=20211c)](https://hub.docker.com/r/cheaperinference/nexusai)
-[![Docker yükləmələri](https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2Fcheaper-inference%2FNexusAI%2FHEAD%2Fdocs%2Fbadges%2Fdocker-pulls.json&color=e5ac82&labelColor=20211c)](https://hub.docker.com/r/cheaperinference/nexusai)
-[![Ən son buraxılış](https://img.shields.io/github/v/release/cheaper-inference/NexusAI?label=latest%20release&logo=github&color=e5ac82&labelColor=20211c)](https://github.com/cheaper-inference/NexusAI/releases/latest)
-[![Buraxılış aktivinin yüklənməsi](https://img.shields.io/github/downloads/cheaper-inference/NexusAI/total?style=flat&label=release%20asset%20downloads&logo=github&color=e5ac82&labelColor=20211c)](https://github.com/cheaper-inference/NexusAI/releases)
-[![Ulduzlar](https://img.shields.io/github/stars/cheaper-inference/NexusAI?style=flat&logo=github&logoColor=white&label=Stars&color=e5ac82&labelColor=20211c)](https://github.com/cheaper-inference/NexusAI)
+[![Docker Hub](https://img.shields.io/docker/v/kumarsumit68439-code/nexusai?label=Docker%20Hub&logo=docker&color=e5ac82&labelColor=20211c)](https://hub.docker.com/r/kumarsumit68439-code/nexusai)
+[![Docker yükləmələri](https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2Fcheaper-inference%2FNexusAI%2FHEAD%2Fdocs%2Fbadges%2Fdocker-pulls.json&color=e5ac82&labelColor=20211c)](https://hub.docker.com/r/kumarsumit68439-code/nexusai)
+[![Ən son buraxılış](https://img.shields.io/github/v/release/kumarsumit68439-code/nexus-ai?label=latest%20release&logo=github&color=e5ac82&labelColor=20211c)](https://github.com/kumarsumit68439-code/nexus-ai/releases/latest)
+[![Buraxılış aktivinin yüklənməsi](https://img.shields.io/github/downloads/kumarsumit68439-code/nexus-ai/total?style=flat&label=release%20asset%20downloads&logo=github&color=e5ac82&labelColor=20211c)](https://github.com/kumarsumit68439-code/nexus-ai/releases)
+[![Ulduzlar](https://img.shields.io/github/stars/kumarsumit68439-code/nexus-ai?style=flat&logo=github&logoColor=white&label=Stars&color=e5ac82&labelColor=20211c)](https://github.com/kumarsumit68439-code/nexus-ai)
 [![Lisenziya: MIT](https://img.shields.io/badge/License-MIT-yellow.svg?style=flat-square&color=e5ac82&labelColor=20211c)](../../../LICENSE)
 
 <p align="center">
   <a href="https://www.npmjs.com/package/nexusai"><img src="../../assets/badges/npm.svg" height="48" alt="NexusAI-u npm ilə quraşdırın"/></a>
-  <a href="https://hub.docker.com/r/cheaperinference/nexusai"><img src="../../assets/badges/docker.svg" height="48" alt="NexusAI-u Docker ilə işə salın"/></a>
-  <a href="https://github.com/cheaper-inference/NexusAI/releases/latest"><img src="../../assets/badges/macos.svg" height="48" alt="NexusAI-u macOS üçün endirin"/></a>
-  <a href="https://github.com/cheaper-inference/NexusAI/releases/latest"><img src="../../assets/badges/windows.svg" height="48" alt="NexusAI-u Windows üçün endirin"/></a>
-  <a href="https://github.com/cheaper-inference/NexusAI/releases/latest"><img src="../../assets/badges/linux.svg" height="48" alt="NexusAI-u Linux üçün endirin"/></a>
+  <a href="https://hub.docker.com/r/kumarsumit68439-code/nexusai"><img src="../../assets/badges/docker.svg" height="48" alt="NexusAI-u Docker ilə işə salın"/></a>
+  <a href="https://github.com/kumarsumit68439-code/nexus-ai/releases/latest"><img src="../../assets/badges/macos.svg" height="48" alt="NexusAI-u macOS üçün endirin"/></a>
+  <a href="https://github.com/kumarsumit68439-code/nexus-ai/releases/latest"><img src="../../assets/badges/windows.svg" height="48" alt="NexusAI-u Windows üçün endirin"/></a>
+  <a href="https://github.com/kumarsumit68439-code/nexus-ai/releases/latest"><img src="../../assets/badges/linux.svg" height="48" alt="NexusAI-u Linux üçün endirin"/></a>
 </p>
 
 <br/>
@@ -151,8 +151,8 @@ NexusAI onlarla AI provayderinin pulsuz tariflərini, ödənişli açarlarınız
 
 **👋 Layihə rəhbərini izləyin — yeni provayderlər, buraxılışlar və məsləhətlərdən ilk siz xəbərdar olun:**
 
-[![Diego-nu LinkedIn-də izləyin](https://img.shields.io/badge/Follow_Diego_on-LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white&color=e5ac82&labelColor=20211c)](https://www.linkedin.com/in/diegosouzapw/)
-[![@diegosouzapw istifadəçisini GitHub-da izləyin](https://img.shields.io/github/followers/diegosouzapw?style=for-the-badge&logo=github&logoColor=white&label=Follow%20on%20GitHub&color=e5ac82&labelColor=20211c)](https://github.com/diegosouzapw)
+[![Diego-nu LinkedIn-də izləyin](https://img.shields.io/badge/Follow_Diego_on-LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white&color=e5ac82&labelColor=20211c)](https://www.linkedin.com/in/kumarsumit68439-code/)
+[![@kumarsumit68439-code istifadəçisini GitHub-da izləyin](https://img.shields.io/github/followers/kumarsumit68439-code?style=for-the-badge&logo=github&logoColor=white&label=Follow%20on%20GitHub&color=e5ac82&labelColor=20211c)](https://github.com/kumarsumit68439-code)
 
 [![Discord](https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white&color=e5ac82&labelColor=20211c)](https://discord.gg/U47eFqAXCn)
 [![Telegram](https://img.shields.io/badge/Telegram-26A5E4?style=for-the-badge&logo=telegram&logoColor=white&color=e5ac82&labelColor=20211c)](https://t.me/nexusaiOficial)
@@ -162,10 +162,10 @@ NexusAI onlarla AI provayderinin pulsuz tariflərini, ödənişli açarlarınız
 
 **Suallar, provayder məsləhətləri, yol xəritəsi və dəstək → [Discord](https://discord.gg/U47eFqAXCn) · [Telegram](https://t.me/nexusaiOficial) · WhatsApp [🌍 Qlobal](https://chat.whatsapp.com/FvuCbrpZmQ6I85n2vW5QIC?s=cl&p=a&mlu=4) / [🇧🇷 Braziliya](https://chat.whatsapp.com/KWgatljAjmbELQory59Oti?s=cl&p=a&mlu=4) / [📢 Rəsmi kanal](https://whatsapp.com/channel/0029VbDwC7A3wtb5PN6a5t2R) / [Portal](https://portal.sthub.com.br/communities/groups/st-hub/channels/Nexusai-World-8kRjmK)**
 
-[![Ulduzlar](https://img.shields.io/github/stars/cheaper-inference/NexusAI?style=flat&logo=github&logoColor=white&label=Stars&color=e5ac82&labelColor=20211c)](https://github.com/cheaper-inference/NexusAI)
+[![Ulduzlar](https://img.shields.io/github/stars/kumarsumit68439-code/nexus-ai?style=flat&logo=github&logoColor=white&label=Stars&color=e5ac82&labelColor=20211c)](https://github.com/kumarsumit68439-code/nexus-ai)
 <a href="https://trendshift.io/repositories/23589" target="_blank"><img src="https://trendshift.io/api/badge/repositories/23589" alt="cheaper-inference%2FNexusAI | Trendshift" style="width: 250px; height: 55px;" width="250" height="55"/></a>
-[![Ulduz tarixçəsi reytinqi](https://api.star-history.com/badge?repo=cheaper-inference/NexusAI&theme=dark)](https://www.star-history.com/cheaper-inference/nexusai)
-[![olud.ai](https://olud.ai/badge.php?tool=diegosouzapw-nexusai)](https://olud.ai/project/diegosouzapw-nexusai.html)
+[![Ulduz tarixçəsi reytinqi](https://api.star-history.com/badge?repo=kumarsumit68439-code/nexus-ai&theme=dark)](https://www.star-history.com/cheaper-inference/nexusai)
+[![olud.ai](https://olud.ai/badge.php?tool=kumarsumit68439-code-nexusai)](https://olud.ai/project/kumarsumit68439-code-nexusai.html)
 [![GitHub reytinqi](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fwww.nexusai.online%2Fdata%2Franking-badges.json&query=%24.values.globalRank&label=GitHub%20rank&logo=github&logoColor=white&color=e5ac82&labelColor=20211c)](https://www.nexusai.online/community/#ranking)
 [![Açıq mənbəli LLM şlüzləri](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fwww.nexusai.online%2Fdata%2Franking-badges.json&query=%24.values.nichePosition&label=Open-source%20LLM%20gateways&color=e5ac82&labelColor=20211c)](https://www.nexusai.online/community/#ranking)
 
@@ -179,7 +179,7 @@ NexusAI onlarla AI provayderinin pulsuz tariflərini, ödənişli açarlarınız
 
 ## Gateway böyüməyə davam edir
 
-<img src="../../diagrams/readme-lts-rail.svg" width="100%" alt="NexusAI buraxılış xətti. Hazırlıq pəncərəsi: v3.8.50-dən v3.8.53-ə qədər (reyestr, dekompozisiya, başsız rejim) və v3.8.54 (buraxılış infrastrukturu, son hazırlıq buraxılışı). Validasiya pəncərəsi, təkmilləşdirmələr hələ də əlavə olunarkən əvvəlcə düzəlişlər: v3.8.55 xarakterizasiya testləri və sərhədlər, v3.8.56 canary və performans bazası, v3.8.57 təhlükəsizlik və uyğunluğun hərtərəfli yoxlanışı, v3.8.58 3.9.0 buraxılışının sınaq icrası, v3.8.59 son dondurma və GO/NO-GO. Sonra v3.9.0 LTS: stable/v3 xətti; v4 isə develop üzərində açılır. v3.8.60 yoxdur."/>
+<img src="../../diagrams/readme-lts-rail.svg" width="100%" alt="NexusAI buraxılış xətti. Hazırlıq pəncərəsi: v3.8.50-dən v3.8.53-ə qədər (reyestr, dekompozisiya, başsız rejim) və v3.8.54 (buraxılış infrastrukturu, son hazırlıq buraxılışı). Validasiya pəncərəsi, təkmilləşdirmələr hələ də əlavə olunarkən əvvəlcə düzəlişlər: v1.0.0 xarakterizasiya testləri və sərhədlər, v1.0.0 canary və performans bazası, v1.0.0 təhlükəsizlik və uyğunluğun hərtərəfli yoxlanışı, v3.8.58 3.9.0 buraxılışının sınaq icrası, v3.8.59 son dondurma və GO/NO-GO. Sonra v3.9.0 LTS: stable/v3 xətti; v4 isə develop üzərində açılır. v3.8.60 yoxdur."/>
 
 <p align="center"><b><a href="../../../ROADMAP.md">Yol xəritəsi</a></b> · <a href="../../ops/RELEASE_STRATEGY.md">Buraxılış strategiyası</a> · <a href="../../ops/LTS_GO_NO_GO.md">LTS GO/NO-GO yoxlama siyahısı</a> · <a href="SECURITY.md#lts-support-window-v39x">LTS dəstək pəncərəsi</a></p>
 
@@ -386,7 +386,7 @@ Banlanmış, müddəti bitmiş və krediti tükənmiş bağlantılar cooldown de
   </a>
 </p>
 
-> **Açıq Mənbə Dostu kimi qoşulmaq istəyirsiniz?** Bunlar açıq mənbəni dəstəkləyən və NexusAI-un fəaliyyətini davam etdirməsinə kömək edən şirkətlərdir — onların bizə verdiyi hər tokenin hara xərcləndiyini açıq şəkildə bildiririk. Bizimlə əlaqə saxlayın: [diegosouza.pw@outlook.com](mailto:diegosouza.pw@outlook.com)
+> **Açıq Mənbə Dostu kimi qoşulmaq istəyirsiniz?** Bunlar açıq mənbəni dəstəkləyən və NexusAI-un fəaliyyətini davam etdirməsinə kömək edən şirkətlərdir — onların bizə verdiyi hər tokenin hara xərcləndiyini açıq şəkildə bildiririk. Bizimlə əlaqə saxlayın: [sumitjilowa34@gmail.com](mailto:sumitjilowa34@gmail.com)
 
 <table>
   <tr>
@@ -408,16 +408,16 @@ Banlanmış, müddəti bitmiş və krediti tükənmiş bağlantılar cooldown de
   </tr>
   <tr>
     <td align="center" width="150">
-      <a href="https://cheaperinference.com/?utm_source=nexusai">
+      <a href="https://kumarsumit68439-code.com/?utm_source=nexusai">
         <img src="../../../public/providers/cli-generic.svg" width="64" alt="Cheaper Inference"/>
       </a>
-      <br/><b>Cheaper Inference</b><br/><sub>cheaperinference.com</sub><br/><br/>
+      <br/><b>Cheaper Inference</b><br/><sub>kumarsumit68439-code.com</sub><br/><br/>
       <img src="https://img.shields.io/badge/Open_Source_Friend-31f889?style=flat-square&labelColor=04170d" alt="Açıq Mənbə Dostu"/>
     </td>
     <td>
       Bu layihəni dəstəklədiyi üçün NexusAI-un Açıq Mənbə Dostu olan <b>Cheaper Inference</b>-ə təşəkkür edirik! Cheaper Inference 42 qabaqcıl modeli — Claude, GPT-5.x, Gemini, Kimi K3, GLM, DeepSeek, Grok və MiniMax — bir OpenAI-uyğun endpoint arxasında yenidən satan, qiymətə görə sıralanan keçiddir. O, hər sorğunu heç vaxt model istehsalçısının siyahı qiymətindən baha olmadan, uyğun provayderlər arasında ən ucuzuna yönləndirir.
       <br/><br/>
-      <b>NexusAI-da tam dəstək:</b> Chat Completions, yerli <code>/v1/responses</code> endpoint-i, görüntü dəstəyi, alət çağırışı və 3 görüntü modeli (<code>grok-imagine</code>, <code>nano-banana-pro</code>, <code>nano-banana-2</code>, <code>cheaperinference/&lt;model&gt;</code> kimi əlçatandır). <a href="https://cheaperinference.com/?utm_source=nexusai"><b>API açarı əldə edin →</b></a>
+      <b>NexusAI-da tam dəstək:</b> Chat Completions, yerli <code>/v1/responses</code> endpoint-i, görüntü dəstəyi, alət çağırışı və 3 görüntü modeli (<code>grok-imagine</code>, <code>nano-banana-pro</code>, <code>nano-banana-2</code>, <code>kumarsumit68439-code/&lt;model&gt;</code> kimi əlçatandır). <a href="https://kumarsumit68439-code.com/?utm_source=nexusai"><b>API açarı əldə edin →</b></a>
     </td>
   </tr>
 </table>
@@ -464,11 +464,11 @@ NexusAI MIT lisenziyalıdır və açıq şəkildə saxlanılır. Vaxtınıza və
 
 <table>
   <tr><th align="left">Metod</th><th align="left">Ən uyğun olduğu hal</th><th align="left">Keçid</th></tr>
-  <tr><td nowrap><b>Repozitoriyaya ulduz verin</b></td><td>Pulsuzdur və görünürlüğə kömək edir</td><td><a href="https://github.com/cheaper-inference/NexusAI">NexusAI-a ulduz verin</a></td></tr>
-  <tr><td nowrap><b>GitHub Sponsors</b></td><td>Birdəfəlik və ya aylıq. Şəxsi hesablardan edilən sponsorluqlarda platforma haqqı yoxdur</td><td><a href="https://github.com/sponsors/diegosouzapw">github.com/sponsors/diegosouzapw</a></td></tr>
-  <tr><td nowrap><b>Ko-fi</b></td><td>Tez bir birdəfəlik ianə, ianə edən üçün qeydiyyat tələb olunmur</td><td><a href="https://ko-fi.com/diegosouzapw">ko-fi.com/diegosouzapw</a></td></tr>
-  <tr><td nowrap><b>Buy Me a Coffee</b></td><td>Kiçik, qeyri-rəsmi jest</td><td><a href="https://www.buymeacoffee.com/diegosouzapw">buymeacoffee.com/diegosouzapw</a></td></tr>
-  <tr><td nowrap><b>Liberapay</b></td><td>Qeyri-kommersiya təşkilatı tərəfindən idarə olunan təkrarlanan ödəniş</td><td><a href="https://liberapay.com/diegosouzapw">liberapay.com/diegosouzapw</a></td></tr>
+  <tr><td nowrap><b>Repozitoriyaya ulduz verin</b></td><td>Pulsuzdur və görünürlüğə kömək edir</td><td><a href="https://github.com/kumarsumit68439-code/nexus-ai">NexusAI-a ulduz verin</a></td></tr>
+  <tr><td nowrap><b>GitHub Sponsors</b></td><td>Birdəfəlik və ya aylıq. Şəxsi hesablardan edilən sponsorluqlarda platforma haqqı yoxdur</td><td><a href="https://github.com/sponsors/kumarsumit68439-code">github.com/sponsors/kumarsumit68439-code</a></td></tr>
+  <tr><td nowrap><b>Ko-fi</b></td><td>Tez bir birdəfəlik ianə, ianə edən üçün qeydiyyat tələb olunmur</td><td><a href="https://ko-fi.com/kumarsumit68439-code">ko-fi.com/kumarsumit68439-code</a></td></tr>
+  <tr><td nowrap><b>Buy Me a Coffee</b></td><td>Kiçik, qeyri-rəsmi jest</td><td><a href="https://www.buymeacoffee.com/kumarsumit68439-code">buymeacoffee.com/kumarsumit68439-code</a></td></tr>
+  <tr><td nowrap><b>Liberapay</b></td><td>Qeyri-kommersiya təşkilatı tərəfindən idarə olunan təkrarlanan ödəniş</td><td><a href="https://liberapay.com/kumarsumit68439-code">liberapay.com/kumarsumit68439-code</a></td></tr>
   <tr><td nowrap><b>Open Collective</b><br/><sub>şirkətlər, hesab-fakturalar</sub></td><td>Tezliklə açılacaq: kollektiv fiskal hostun təsdiqini gözləyir və hələlik töhfələri qəbul etmir</td><td><a href="https://opencollective.com/nexusai">opencollective.com/nexusai</a></td></tr>
   <tr><td nowrap><b>PIX</b> (Braziliya)</td><td>Ani, komissiyasız</td><td>Açar və QR aşağıdadır</td></tr>
   <tr><td nowrap><b>Kriptovalyuta</b></td><td>BTC, ETH, USDT-TRC20, USDC-Solana (Monero tezliklə əlavə olunacaq)</td><td>Ünvanlar aşağıdadır</td></tr>
@@ -506,7 +506,7 @@ Pix copia-e-cola:
 > [!IMPORTANT]
 > Hər sikkəni yalnız göstərilən şəbəkə üzərindən göndərin. Yanlış şəbəkə üzərindən edilən köçürmə vəsaitin itirilməsinə səbəb ola bilər.
 
-Xəta tapmısınız və ya rəyiniz var? [Discussion](https://github.com/cheaper-inference/NexusAI/discussions) açın.
+Xəta tapmısınız və ya rəyiniz var? [Discussion](https://github.com/kumarsumit68439-code/nexus-ai/discussions) açın.
 
 <br/>
 
@@ -528,53 +528,53 @@ Yuxarıdakı rəqəmlər bu buraxılışla göndərilən kataloqdan götürülü
 
 <a id="v3856"></a>
 
-### v3.8.56 (2026-12-24)
+### v1.0.0 (2026-12-24)
 
-Son buraxılış. [Buraxılış qeydləri](https://github.com/cheaper-inference/NexusAI/releases/tag/v3.8.56).
+Son buraxılış. [Buraxılış qeydləri](https://github.com/kumarsumit68439-code/nexus-ai/releases/tag/v1.0.0).
 
-- **Büdcə qaydaları.** API açarı qruplarında hər bir şəxs üçün xərcləmə limitləri təyin edin, ortaq hovuzlardan və şəxsi istisnalardan istifadə edin. Qayda yaratmayana qədər heç nə dəyişmir. [Büdcə qaydaları](../../guides/BUDGET_RULES.md) · [PR #22334](https://github.com/cheaper-inference/NexusAI/pull/22334)
-- **Claude 5.6 modelləri.** Claude Opus 5.6 və Claude Sonnet 5.6 Anthropic, Claude Code, Amazon Bedrock və Vertex AI-də əlçatandır. Standart modellər dəyişməz olaraq qalır. [PR #23794](https://github.com/cheaper-inference/NexusAI/pull/23794)
-- **Davamlı düşünmə.** Codex app-server və OpenAI API açarı bağlantıları üçün `/v1/responses` üzərindən Persistent rejimini aktivləşdirin ki, bir sorğu 24 saata qədər mühakiməni davam etdirə bilsin. Bu versiyada axın rejimindən istifadə edin. [PR #23118](https://github.com/cheaper-inference/NexusAI/pull/23118)
-- **Oh My Pi.** CLI-dan `omp` qurub başladın və paneldə onun hər rolu üçün model seçin. [CLI inteqrasiyaları](docs/guides/CLI-INTEGRATIONS.md) · [PR #12816](https://github.com/cheaper-inference/NexusAI/pull/12816)
-- **Axtarış və OCR.** DeepSeek Search və Fetch API-lərindən istifadə edin və ya sənədləri OCR.space, LlamaParse, Datalab, Unstructured və Nutrient-ə göndərin. [Axtarış alətləri studiyası](docs/frameworks/SEARCH_TOOLS_STUDIO.md#deepseek-search-and-fetch) · [PR #22790](https://github.com/cheaper-inference/NexusAI/pull/22790)
-- **Nitq və lokal modellər.** Mətndən nitqə çevirmə Azure AI Speech, Vercel AI Gateway və lokal Ollama dəstəyini əlavə edir. Jan, KoboldCpp, GPT4All, SGLang və TabbyAPI lokal söhbət icra mühitlərinə qoşulur. [PR #18786](https://github.com/cheaper-inference/NexusAI/pull/18786) · [PR #22465](https://github.com/cheaper-inference/NexusAI/pull/22465)
-- **Əməliyyatlar.** Vebhook autentifikasiyası uğursuz olan hesabı göstərir. Server resurs çatışmazlığı yaşadıqda, arxa plan sorğuları interaktiv sorğulardan əvvəl rədd edilir. [Vebhook-lar](docs/frameworks/WEBHOOKS.md#connectionauth_failed) · [PR #22647](https://github.com/cheaper-inference/NexusAI/pull/22647)
+- **Büdcə qaydaları.** API açarı qruplarında hər bir şəxs üçün xərcləmə limitləri təyin edin, ortaq hovuzlardan və şəxsi istisnalardan istifadə edin. Qayda yaratmayana qədər heç nə dəyişmir. [Büdcə qaydaları](../../guides/BUDGET_RULES.md) · [PR #22334](https://github.com/kumarsumit68439-code/nexus-ai/pull/22334)
+- **Claude 5.6 modelləri.** Claude Opus 5.6 və Claude Sonnet 5.6 Anthropic, Claude Code, Amazon Bedrock və Vertex AI-də əlçatandır. Standart modellər dəyişməz olaraq qalır. [PR #23794](https://github.com/kumarsumit68439-code/nexus-ai/pull/23794)
+- **Davamlı düşünmə.** Codex app-server və OpenAI API açarı bağlantıları üçün `/v1/responses` üzərindən Persistent rejimini aktivləşdirin ki, bir sorğu 24 saata qədər mühakiməni davam etdirə bilsin. Bu versiyada axın rejimindən istifadə edin. [PR #23118](https://github.com/kumarsumit68439-code/nexus-ai/pull/23118)
+- **Oh My Pi.** CLI-dan `omp` qurub başladın və paneldə onun hər rolu üçün model seçin. [CLI inteqrasiyaları](docs/guides/CLI-INTEGRATIONS.md) · [PR #12816](https://github.com/kumarsumit68439-code/nexus-ai/pull/12816)
+- **Axtarış və OCR.** DeepSeek Search və Fetch API-lərindən istifadə edin və ya sənədləri OCR.space, LlamaParse, Datalab, Unstructured və Nutrient-ə göndərin. [Axtarış alətləri studiyası](docs/frameworks/SEARCH_TOOLS_STUDIO.md#deepseek-search-and-fetch) · [PR #22790](https://github.com/kumarsumit68439-code/nexus-ai/pull/22790)
+- **Nitq və lokal modellər.** Mətndən nitqə çevirmə Azure AI Speech, Vercel AI Gateway və lokal Ollama dəstəyini əlavə edir. Jan, KoboldCpp, GPT4All, SGLang və TabbyAPI lokal söhbət icra mühitlərinə qoşulur. [PR #18786](https://github.com/kumarsumit68439-code/nexus-ai/pull/18786) · [PR #22465](https://github.com/kumarsumit68439-code/nexus-ai/pull/22465)
+- **Əməliyyatlar.** Vebhook autentifikasiyası uğursuz olan hesabı göstərir. Server resurs çatışmazlığı yaşadıqda, arxa plan sorğuları interaktiv sorğulardan əvvəl rədd edilir. [Vebhook-lar](docs/frameworks/WEBHOOKS.md#connectionauth_failed) · [PR #22647](https://github.com/kumarsumit68439-code/nexus-ai/pull/22647)
 
 <a id="v3855"></a>
 
-### v3.8.55 (2026-12-06)
+### v1.0.0 (2026-12-06)
 
-Kodlaşdırma alətləri üçün `nexusai launch`, hər API açarı üzrə xərc və token limitləri, əlavə seçim kimi passkey ilə giriş, açar sahibləri üçün qoşulmaqla istifadə edilən kvota səhifəsi, vaxta əsaslanan combo cədvəlləri və artıq supporter açarı tələb etməyən Radar. [Buraxılış qeydləri](https://github.com/cheaper-inference/NexusAI/releases/tag/v3.8.55).
+Kodlaşdırma alətləri üçün `nexusai launch`, hər API açarı üzrə xərc və token limitləri, əlavə seçim kimi passkey ilə giriş, açar sahibləri üçün qoşulmaqla istifadə edilən kvota səhifəsi, vaxta əsaslanan combo cədvəlləri və artıq supporter açarı tələb etməyən Radar. [Buraxılış qeydləri](https://github.com/kumarsumit68439-code/nexus-ai/releases/tag/v1.0.0).
 
 <a id="v3854"></a>
 
 ### v3.8.54 (2026-11-17)
 
-Auto combo-lar üçün hesab tərcihləri, `expiry-first` və `jev` strategiyaları, endpoint üzrə combo-lar, təkrar istifadə edilə bilən API açarı siyasətləri və ChatGPT və ya Microsoft 365 Copilot ilə giriş. [Buraxılış qeydləri](https://github.com/cheaper-inference/NexusAI/releases/tag/v3.8.54).
+Auto combo-lar üçün hesab tərcihləri, `expiry-first` və `jev` strategiyaları, endpoint üzrə combo-lar, təkrar istifadə edilə bilən API açarı siyasətləri və ChatGPT və ya Microsoft 365 Copilot ilə giriş. [Buraxılış qeydləri](https://github.com/kumarsumit68439-code/nexus-ai/releases/tag/v3.8.54).
 
 <a id="v3853"></a>
 
 ### v3.8.53 (2026-11-06)
 
-Yenilənmiş idarə paneli, komanda xərc mərkəzləri, API girişləri üçün Entra ID, iki faktorlu idarə paneli girişi və Kubernetes manifestləri. [Buraxılış qeydləri](https://github.com/cheaper-inference/NexusAI/releases/tag/v3.8.53).
+Yenilənmiş idarə paneli, komanda xərc mərkəzləri, API girişləri üçün Entra ID, iki faktorlu idarə paneli girişi və Kubernetes manifestləri. [Buraxılış qeydləri](https://github.com/kumarsumit68439-code/nexus-ai/releases/tag/v3.8.53).
 
 <a id="v3852"></a>
 
 ### v3.8.52 (2026-10-19)
 
-Başsız rejim, model aşkarlama filtrləri, açar üzrə model sabitlənməsi, Nadir marşrutlaşdırıcısı və LLMLingua sıxışdırma sidecar-ı. [Buraxılış qeydləri](https://github.com/cheaper-inference/NexusAI/releases/tag/v3.8.52).
+Başsız rejim, model aşkarlama filtrləri, açar üzrə model sabitlənməsi, Nadir marşrutlaşdırıcısı və LLMLingua sıxışdırma sidecar-ı. [Buraxılış qeydləri](https://github.com/kumarsumit68439-code/nexus-ai/releases/tag/v3.8.52).
 
 <a id="v3851"></a>
 
 ### v3.8.51 (2026-09-30)
 
-Abunəliyə üstünlük verən marşrutlaşdırma, `quota-weighted` strategiyası, orkestrasiya idarə paneli, genişləndirilmiş dil dəstəyi və OpenCode v2 plaqini. [Buraxılış qeydləri](https://github.com/cheaper-inference/NexusAI/releases/tag/v3.8.51).
+Abunəliyə üstünlük verən marşrutlaşdırma, `quota-weighted` strategiyası, orkestrasiya idarə paneli, genişləndirilmiş dil dəstəyi və OpenCode v2 plaqini. [Buraxılış qeydləri](https://github.com/kumarsumit68439-code/nexus-ai/releases/tag/v3.8.51).
 
 <a id="v3850"></a>
 
 ### v3.8.50 (2026-08-26)
 
-Modality Bridge, könüllü Radar kataloqu, OmniConductor park delegasiyası və masaüstü tətbiqini işlək serverə qoşmaq dəstəyi. [Buraxılış qeydləri](https://github.com/cheaper-inference/NexusAI/releases/tag/v3.8.50).
+Modality Bridge, könüllü Radar kataloqu, OmniConductor park delegasiyası və masaüstü tətbiqini işlək serverə qoşmaq dəstəyi. [Buraxılış qeydləri](https://github.com/kumarsumit68439-code/nexus-ai/releases/tag/v3.8.50).
 
 Bütün dəyişikliklər üçün [CHANGELOG.md](CHANGELOG.md), planlaşdırılan işlər üçün isə [ROADMAP.md](../../../ROADMAP.md) faylına baxın.
 
@@ -825,9 +825,9 @@ Provayder limitləri və uyğunluq şərtləri dəyişə bilər; kvotaya əsasla
 
 <p align="center">
   <a href="https://www.npmjs.com/package/nexusai"><img src="https://img.shields.io/npm/dm/nexusai?logo=npm&label=npm%20downloads&color=e5ac82&labelColor=20211c" alt="aylıq npm yükləmələri"/></a>
-  <a href="https://hub.docker.com/r/cheaperinference/nexusai"><img src="https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2Fcheaper-inference%2FNexusAI%2FHEAD%2Fdocs%2Fbadges%2Fdocker-pulls.json&color=e5ac82&labelColor=20211c" alt="diegosouzapw/nexusai və cheaperinference/nexusai üçün birlikdə Docker yükləmələri"/></a>
-  <a href="https://github.com/cheaper-inference/NexusAI/releases"><img src="https://img.shields.io/github/downloads/cheaper-inference/NexusAI/total?logo=github&label=release%20asset%20downloads&color=e5ac82&labelColor=20211c" alt="GitHub buraxılış fayllarının yükləmələri"/></a>
-  <a href="https://open-vsx.org/extension/diegosouzapw/omnicopilot"><img src="https://img.shields.io/open-vsx/v/diegosouzapw/omnicopilot?label=OmniCopilot%20on%20Open%20VSX&color=e5ac82&labelColor=20211c" alt="Open VSX-də OmniCopilot versiyası"/></a>
+  <a href="https://hub.docker.com/r/kumarsumit68439-code/nexusai"><img src="https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2Fcheaper-inference%2FNexusAI%2FHEAD%2Fdocs%2Fbadges%2Fdocker-pulls.json&color=e5ac82&labelColor=20211c" alt="kumarsumit68439-code/nexusai və kumarsumit68439-code/nexusai üçün birlikdə Docker yükləmələri"/></a>
+  <a href="https://github.com/kumarsumit68439-code/nexus-ai/releases"><img src="https://img.shields.io/github/downloads/kumarsumit68439-code/nexus-ai/total?logo=github&label=release%20asset%20downloads&color=e5ac82&labelColor=20211c" alt="GitHub buraxılış fayllarının yükləmələri"/></a>
+  <a href="https://open-vsx.org/extension/kumarsumit68439-code/omnicopilot"><img src="https://img.shields.io/open-vsx/v/kumarsumit68439-code/omnicopilot?label=OmniCopilot%20on%20Open%20VSX&color=e5ac82&labelColor=20211c" alt="Open VSX-də OmniCopilot versiyası"/></a>
   <a href="https://github.com/zoispag/nexusai-tray/releases"><img src="https://img.shields.io/github/downloads/zoispag/nexusai-tray/total?logo=apple&label=NexusAITray%20downloads&color=e5ac82&labelColor=20211c" alt="NexusAITray DMG yükləmələri"/></a>
 </p>
 
@@ -836,10 +836,10 @@ Provayder limitləri və uyğunluq şərtləri dəyişə bilər; kvotaya əsasla
 <table>
   <tr><th align="left">Platforma</th><th align="left">Quraşdırma</th><th align="left">Qeydlər</th></tr>
   <tr><td align="left" nowrap><b>npm (Node.js)</b></td><td align="left" nowrap><code>npm install -g --ignore-scripts --include=optional nexusai</code> → <code>nexusai</code></td><td align="left">Windows, macOS və Linux. Node.js <code>&gt;=22.22.2 &lt;23</code> və ya <code>&gt;=24 &lt;27</code></td></tr>
-  <tr><td align="left" nowrap><b>Docker</b></td><td align="left"><code>docker run -d -p 20128:20128 -v nexusai-data:/app/data cheaperinference/nexusai:latest</code></td><td align="left"><code>linux/amd64</code> və <code>linux/arm64</code>. Əvvəlki imiclər və <code>next</code> kanalı <code>diegosouzapw/nexusai</code> üzərində qalır</td></tr>
+  <tr><td align="left" nowrap><b>Docker</b></td><td align="left"><code>docker run -d -p 20128:20128 -v nexusai-data:/app/data kumarsumit68439-code/nexusai:latest</code></td><td align="left"><code>linux/amd64</code> və <code>linux/arm64</code>. Əvvəlki imiclər və <code>next</code> kanalı <code>kumarsumit68439-code/nexusai</code> üzərində qalır</td></tr>
   <tr><td align="left" nowrap><b>Podman</b></td><td align="left" nowrap><code>podman compose</code> və ya Quadlet</td><td align="left">Hazır vahidlər: <a href="../../../contrib/podman/README.md"><code>contrib/podman</code></a></td></tr>
   <tr><td align="left" nowrap><b>Başsız server / VPS</b></td><td align="left" nowrap><code>nexusai serve --headless</code></td><td align="left">Yalnız API, idarə paneli deaktivdir. Təhlükəsizliyi gücləndirilmiş Compose paketi: <a href="../../../contrib/vps/README.md"><code>contrib/vps</code></a></td></tr>
-  <tr><td align="left" nowrap><b>Masaüstü tətbiqi (Electron)</b></td><td align="left" nowrap><a href="https://github.com/cheaper-inference/NexusAI/releases/latest">Buraxılışlardan yükləyin</a></td><td align="left">Windows <code>.exe</code>, macOS <code>.dmg</code> (Intel və Apple Silicon), Linux <code>.AppImage</code> və <code>.deb</code> (x64 və arm64)</td></tr>
+  <tr><td align="left" nowrap><b>Masaüstü tətbiqi (Electron)</b></td><td align="left" nowrap><a href="https://github.com/kumarsumit68439-code/nexus-ai/releases/latest">Buraxılışlardan yükləyin</a></td><td align="left">Windows <code>.exe</code>, macOS <code>.dmg</code> (Intel və Apple Silicon), Linux <code>.AppImage</code> və <code>.deb</code> (x64 və arm64)</td></tr>
   <tr><td align="left" nowrap><b>CLI-dan sistem tepsisi</b></td><td align="left" nowrap><code>nexusai serve --tray</code></td><td align="left">macOS, Windows və qrafik interfeysli Linux. Tepsi menyusu idarə panelini və jurnalları açır, avtomatik başlanmanı aktivləşdirib-deaktiv edir, serveri dayandırır</td></tr>
   <tr><td align="left" nowrap><b>macOS menyu sətri (NexusAITray)</b></td><td align="left" nowrap><code>brew install --cask zoispag/tap/nexusai-tray</code></td><td align="left">İcma tətbiqidir. Serverə nəzarət edir və onu avtomatik yeniləyir. Apple Silicon, macOS 13+. <a href="#nexusaitray">Ətraflı məlumat aşağıdadır</a></td></tr>
   <tr><td align="left" nowrap><b>Linux tray (nexusai-tray-linux)</b></td><td align="left" nowrap><a href="https://github.com/Susanthakuri92/nexusai-tray-linux">Onun repozitoriyasından quraşdırın</a></td><td align="left">İcma tətbiqi. KDE Plasma 6 vidceti, həmçinin GNOME, XFCE və mozaik pəncərə menecerləri üçün Qt tray. Serverə nəzarət edir və kvotaları və jurnalları göstərir. Müəllifi tərəfindən KDE Plasma 6-da sınaqdan keçirilib</td></tr>
@@ -866,14 +866,14 @@ Provayder limitləri və uyğunluq şərtləri dəyişə bilər; kvotaya əsasla
 | Ölçü                                            |        Say | Əhatə dairəsi                                                                                                  |
 | ----------------------------------------------- | ---------: | -------------------------------------------------------------------------------------------------------------- |
 | Son 30 gündə npm yükləmələri                    |   249,000+ | `nexusai`, toplama tarixindən əvvəlki 30 gün                                                                 |
-| Hər iki Docker imicinin çəkilməsi               | 2,688,000+ | `diegosouzapw/nexusai` və `cheaperinference/nexusai`, 2026-cı ilin fevralından                             |
+| Hər iki Docker imicinin çəkilməsi               | 2,688,000+ | `kumarsumit68439-code/nexusai` və `kumarsumit68439-code/nexusai`, 2026-cı ilin fevralından                             |
 | GitHub buraxılış aktivlərinin bütün yükləmələri |   775,000+ | Quraşdırıcılar, yeniləmə manifestləri, mənbə arxivləri, SBOM-lar və əlavə paketlər                             |
 | Discord üzvləri                                 |      2,578 | Layihənin Discord serverinin üzvləri                                                                           |
 | Telegram üzvləri                                |      2,414 | Layihənin Telegram qrupunun üzvləri                                                                            |
 | WhatsApp izləyiciləri                           |        379 | Layihənin WhatsApp kanalının izləyiciləri                                                                      |
 | İlk yayımdan bəri npm yükləmələri               | 1,450,000+ | `nexusai`, 14 fevral – 15 noyabr 2026                                                                        |
-| Tarixi Docker imicinin çəkilməsi                |  2,167,893 | `diegosouzapw/nexusai`, fevral – 29 noyabr 2026                                                              |
-| Təşkilat imicinin Docker çəkilməsi              |      7,906 | `cheaperinference/nexusai`, rəsmi imic, 16 – 29 noyabr 2026                                                  |
+| Tarixi Docker imicinin çəkilməsi                |  2,167,893 | `kumarsumit68439-code/nexusai`, fevral – 29 noyabr 2026                                                              |
+| Təşkilat imicinin Docker çəkilməsi              |      7,906 | `kumarsumit68439-code/nexusai`, rəsmi imic, 16 – 29 noyabr 2026                                                  |
 | Masaüstü quraşdırıcısının yükləmələri           |   201,000+ | `.exe`, `.dmg`, `.AppImage` və ya `.deb` ilə bitən buraxılış aktivləri, 283 buraxılış, 16 noyabr 2026 tarixinə |
 | OmniCopilot, VS Code Marketplace                |    54,400+ | Marketplace `install` statistikası, 2 dekabr 2026 tarixinə                                                     |
 | OmniCopilot, Open VSX                           |    23,800+ | Open VSX `downloadCount`, 2 dekabr 2026 tarixinə                                                               |
@@ -897,8 +897,8 @@ Provayder limitləri və uyğunluq şərtləri dəyişə bilər; kvotaya əsasla
 
 <table>
   <tr><th align="left">Mağaza</th><th align="left">Quraşdırma</th><th align="left">Redaktorlar</th><th align="right">Anlıq görüntü, 2 dekabr 2026</th></tr>
-  <tr><td align="left" nowrap><b>VS Code Marketplace</b></td><td align="left"><a href="https://marketplace.visualstudio.com/items?itemName=diegosouzapw.omnicopilot">diegosouzapw.omnicopilot</a></td><td align="left">VS Code stabil və Insiders</td><td align="right">54,400+ quraşdırma</td></tr>
-  <tr><td align="left" nowrap><b>Open VSX Registry</b></td><td align="left"><a href="https://open-vsx.org/extension/diegosouzapw/omnicopilot">diegosouzapw/omnicopilot</a></td><td align="left">Cursor, Windsurf, VSCodium, Theia, code-server, Gitpod, Antigravity, Kiro</td><td align="right">23,800+ yükləmə</td></tr>
+  <tr><td align="left" nowrap><b>VS Code Marketplace</b></td><td align="left"><a href="https://marketplace.visualstudio.com/items?itemName=kumarsumit68439-code.omnicopilot">kumarsumit68439-code.omnicopilot</a></td><td align="left">VS Code stabil və Insiders</td><td align="right">54,400+ quraşdırma</td></tr>
+  <tr><td align="left" nowrap><b>Open VSX Registry</b></td><td align="left"><a href="https://open-vsx.org/extension/kumarsumit68439-code/omnicopilot">kumarsumit68439-code/omnicopilot</a></td><td align="left">Cursor, Windsurf, VSCodium, Theia, code-server, Gitpod, Antigravity, Kiro</td><td align="right">23,800+ yükləmə</td></tr>
 </table>
 
 <sub>Hər iki mağazada cari buraxılış: <b>1.5.5</b> (13 dekabr 2026-cı ildə dərc edilib). Marketplace quraşdırmaları və Open VSX yükləmələri fərqli metriklərdir və birlikdə hesablanmır. Modellərin görünməsi üçün fork VS Code-un chat-provider API-sini tətbiq etməlidir.</sub>
@@ -1261,7 +1261,7 @@ Bunlardan yalnız `Authorization: Bearer ...` əlavə edə bilməyən klientlər
 
 ```bash
 docker run -d --name nexusai --restart unless-stopped --stop-timeout 40 \
-  -p 127.0.0.1:20128:20128 -v nexusai-data:/app/data cheaperinference/nexusai:latest
+  -p 127.0.0.1:20128:20128 -v nexusai-data:/app/data kumarsumit68439-code/nexusai:latest
 ```
 
 `:latest` ən yüksək **published** stabil SemVer versiyasını izləyir. O, git `main` budağını izləmir. GitOps üçün `:X.Y.Z` versiyasını sabitləyin. [Docker Release Channels](docs/guides/DOCKER_GUIDE.md#release-channels) bölməsinə baxın. Təsvir **`NEXUSAI_MEMORY_MB=1024`** dəyərini sabit təyin edir. Bu, idarə paneli və yüngül söhbət üçün kifayətdir. **Kodlaşdırma agentləri** (Claude Code, Codex, Grok və s. tərəfindən `POST /v1/responses`) daha böyük V8 heap tələb edir; əks halda iki üst-üstə düşən uzun kontekst zamanı proses təxminən 12 GiB-də `FATAL ERROR` verir. Konteyneri heap ölçüsündən böyük təyin edin (native buferlər V8-dən kənarda yerləşir):
@@ -1275,13 +1275,13 @@ docker run -d --name nexusai --restart unless-stopped --stop-timeout 40 \
 ```bash
 docker run -d --name nexusai --restart unless-stopped --stop-timeout 40 \
   -e NEXUSAI_MEMORY_MB=8192 --memory=10g \
-  -p 127.0.0.1:20128:20128 -v nexusai-data:/app/data cheaperinference/nexusai:latest
+  -p 127.0.0.1:20128:20128 -v nexusai-data:/app/data kumarsumit68439-code/nexusai:latest
 ```
 
 Tam cədvəl: [Docker Guide — runtime RAM](docs/guides/DOCKER_GUIDE.md#runtime-ram-for-coding-agents).
 
-> **Docker-un ilkin buraxılış kanalı:** `diegosouzapw/nexusai:next` və
-> `diegosouzapw/nexusai:next-web` cari standart `release/v*`
+> **Docker-un ilkin buraxılış kanalı:** `kumarsumit68439-code/nexusai:next` və
+> `kumarsumit68439-code/nexusai:next-web` cari standart `release/v*`
 > budağını izləyir. Bu dəyişkən teqlər yalnız buraxılmamış düzəlişləri sınaqdan keçirmək
 > üçün nəzərdə tutulub və **production üçün dəstəklənmir**. [Docker Release Channels](docs/guides/DOCKER_GUIDE.md#release-channels) bölməsinə baxın.
 
@@ -1435,7 +1435,7 @@ Yaradıcı adları və başlıqları onlara məxsusdur. Bəziləri NexusAI-un z�
 
 ### Video hazırlamısınızsa
 
-**NexusAI haqqında video hazırlamısınız?** Linklə birlikdə [issue](https://github.com/cheaper-inference/NexusAI/issues/new) və ya [müzakirə](https://github.com/cheaper-inference/NexusAI/discussions) açın, biz də onu buraya əlavə edək.
+**NexusAI haqqında video hazırlamısınız?** Linklə birlikdə [issue](https://github.com/kumarsumit68439-code/nexus-ai/issues/new) və ya [müzakirə](https://github.com/kumarsumit68439-code/nexus-ai/discussions) açın, biz də onu buraya əlavə edək.
 
 <br/>
 
@@ -1451,18 +1451,18 @@ Yaradıcı adları və başlıqları onlara məxsusdur. Bəziləri NexusAI-un z�
 
 | Kanal                                                    | Harada / necə                                                                                                                 |
 | -------------------------------------------------------- | ----------------------------------------------------------------------------------------------------------------------------- |
-| 💼 **LinkedIn** — texniki xidmət göstərən şəxsi izləyin  | [linkedin.com/in/diegosouzapw](https://www.linkedin.com/in/diegosouzapw/)                                                     |
-| 🐙 **GitHub** — buraxılışlar və məsləhətlər üçün izləyin | [@diegosouzapw](https://github.com/diegosouzapw)                                                                              |
+| 💼 **LinkedIn** — texniki xidmət göstərən şəxsi izləyin  | [linkedin.com/in/kumarsumit68439-code](https://www.linkedin.com/in/kumarsumit68439-code/)                                                     |
+| 🐙 **GitHub** — buraxılışlar və məsləhətlər üçün izləyin | [@kumarsumit68439-code](https://github.com/kumarsumit68439-code)                                                                              |
 | 💬 **Discord**                                           | [discord.gg/U47eFqAXCn](https://discord.gg/U47eFqAXCn)                                                                        |
 | ✈️ **Telegram**                                          | [t.me/nexusaiOficial](https://t.me/nexusaiOficial)                                                                        |
 | 🟢 **WhatsApp — 🌍 Qlobal**                              | [qrupa qoşulun](https://chat.whatsapp.com/FvuCbrpZmQ6I85n2vW5QIC?s=cl&p=a&mlu=4)                                              |
 | 🟢 **WhatsApp — 🇧🇷 Braziliya**                           | [qrupa daxil olun](https://chat.whatsapp.com/KWgatljAjmbELQory59Oti?s=cl&p=a&mlu=4)                                           |
 | 🌍 **Veb-sayt**                                          | [nexusai.online](https://nexusai.online)                                                                                  |
 | 🌍 **🌍StHub NexusAI icması (pulsuz)**                 | [portal sthub](https://portal.sthub.com.br/communities/groups/st-hub/channels/Nexusai-World-8kRjmK)                         |
-| 📦 **Mənbə kodu**                                        | [github.com/cheaper-inference/NexusAI](https://github.com/cheaper-inference/NexusAI)                                      |
-| 🐛 **Xəta bildirin**                                     | [issue açın](https://github.com/cheaper-inference/NexusAI/issues) — `npm run system-info` çıxışını əlavə edin               |
+| 📦 **Mənbə kodu**                                        | [github.com/kumarsumit68439-code/nexus-ai](https://github.com/kumarsumit68439-code/nexus-ai)                                      |
+| 🐛 **Xəta bildirin**                                     | [issue açın](https://github.com/kumarsumit68439-code/nexus-ai/issues) — `npm run system-info` çıxışını əlavə edin               |
 | 🤝 **Töhfə verin**                                       | [CONTRIBUTING.md](CONTRIBUTING.md) · [Budaqlanma və buraxılış modeli](docs/ops/BRANCHING_MODEL.md) · `good first issue` seçin |
-| 💚 **Layihəni dəstəkləyin**                              | [Dəstək yolları ↑](#-support-nexusai) · [GitHub Sponsors](https://github.com/sponsors/diegosouzapw)                         |
+| 💚 **Layihəni dəstəkləyin**                              | [Dəstək yolları ↑](#-support-nexusai) · [GitHub Sponsors](https://github.com/sponsors/kumarsumit68439-code)                         |
 
 </div>
 
@@ -1475,7 +1475,7 @@ Yaradıcı adları və başlıqları onlara məxsusdur. Bəziləri NexusAI-un z�
 
 ## Texnoloji yığını
 
-`release/v3.8.56` versiyasında [`package.json`](../../../package.json) faylında bəyan edildiyi kimi, NexusAI-un qurulduğu texnologiyalar.
+`release/v1.0.0` versiyasında [`package.json`](../../../package.json) faylında bəyan edildiyi kimi, NexusAI-un qurulduğu texnologiyalar.
 
 <table>
   <tr><th align="left">Təbəqə</th><th align="left">Texnologiya</th></tr>
@@ -1495,7 +1495,7 @@ Yaradıcı adları və başlıqları onlara məxsusdur. Bəziləri NexusAI-un z�
   <tr><td nowrap><b>Test</b></td><td>Node.js test işə salıcısı + Vitest + Playwright — <code>tests/</code> altında 9,500-dən çox test faylı (vahid, inteqrasiya, E2E, təhlükəsizlik, ekosistem)</td></tr>
   <tr><td nowrap><b>Platformalar</b></td><td>npm (Windows / macOS / Linux) · Docker (linux/amd64, linux/arm64) · Kubernetes (Kustomize + Helm) · Masaüstü (Electron) · Android (Termux) · PWA</td></tr>
   <tr><td nowrap><b>CI/CD</b></td><td>GitHub Actions — Trusted Publishing (OIDC) vasitəsilə npm nəşri və buraxılış zamanı Docker Hub imiclərinin yayımlanması</td></tr>
-  <tr><td nowrap><b>Bağlantılar</b></td><td><a href="https://nexusai.online">Veb-sayt</a> · <a href="https://www.npmjs.com/package/nexusai">npm</a> · <a href="https://hub.docker.com/r/cheaperinference/nexusai">Docker Hub</a></td></tr>
+  <tr><td nowrap><b>Bağlantılar</b></td><td><a href="https://nexusai.online">Veb-sayt</a> · <a href="https://www.npmjs.com/package/nexusai">npm</a> · <a href="https://hub.docker.com/r/kumarsumit68439-code/nexusai">Docker Hub</a></td></tr>
 </table>
 
 <br/>
@@ -2203,7 +2203,7 @@ NexusAI-u öz cibindən maliyyələşdirən insanlara səmimi təşəkkürümüz
 
 <sub>İctimai GitHub Sponsors məlumatları GitHub Sponsors GraphQL API vasitəsilə 2026-11-17 tarixində yenidən yoxlanılıb: ümumilikdə 17 sponsorluqdan 13-ü ictimaidir (4 aktiv, 9 keçmiş). Yuxarıdakı aktiv etiketləri GitHub-un <code>isActive</code> statusu müəyyən edir; keçmiş ictimai birdəfəlik dəstəkçilərə təşəkkür edilməyə davam olunur, məxfi sponsorlar isə anonim qalır. Ko-fi, Buy Me a Coffee, Liberapay, PIX və kriptovalyuta ianələri ictimai sponsor qeydləri olmadığı üçün siyahıya daxil edilməyib.</sub>
 
-<b><a href="https://github.com/sponsors/diegosouzapw">💖 Sponsor olun →</a></b> — hər dollar NexusAI-un pulsuz və müstəqil qalmasına kömək edir.
+<b><a href="https://github.com/sponsors/kumarsumit68439-code">💖 Sponsor olun →</a></b> — hər dollar NexusAI-un pulsuz və müstəqil qalmasına kömək edir.
 
 </div>
 
@@ -2217,7 +2217,7 @@ NexusAI-u öz cibindən maliyyələşdirən insanlara səmimi təşəkkürümüz
 
 </div>
 
-[![Töhfəçilər](https://contrib.rocks/image?repo=cheaper-inference/NexusAI&max=1317&columns=20&anon=1)](https://github.com/cheaper-inference/NexusAI/graphs/contributors)
+[![Töhfəçilər](https://contrib.rocks/image?repo=kumarsumit68439-code/nexus-ai&max=1317&columns=20&anon=1)](https://github.com/kumarsumit68439-code/nexus-ai/graphs/contributors)
 
 <sub>2026-11-17 tarixində <code>release/v3.8.54</code> commit-i <code>a9539085bd</code> üzrə audit edilib (13,520 commit, tam tarixçə): <b>1,317 normallaşdırılmış real Git identikliyi</b> — 943-ü commit müəllifi kimi (maintainer daxil olmaqla) görünür, 374-ü isə yalnız açıq <code>Co-authored-by</code> treylerlərində qeyd olunub. Siyahıyaalma <code>.mailmap</code>-i tətbiq edir, e-poçt ünvanlarını registrə həssas olmadan müqayisə edir, rəqəmli və adi GitHub noreply ünvanlarını yalnız eyni istifadəçi adını kodlaşdırdıqları halda birləşdirir, 138 bot/agent/xidmət/yer tutucu identikliyini və e-poçt ünvanı olmayan treyler dəyərlərini istisna edir, həmçinin adi e-poçt ünvanlarını yalnız göstərilən adları uyğun gəldiyinə görə birləşdirmir. Əvvəlki rəqəm (<code>1c7135e0fb</code> üzrə 1,074) həmin commit-in 12,041 commit-indən yalnız 7,972-ni ehtiva edən tarixçədə ölçülmüşdü; <code>1c7135e0fb</code>-nin tam tarixçəsində bu metodun yenidən tətbiqi 1,235 nəticəsini verir. Buna görə də həmin vaxtdan artım daha yumşaq metoddan deyil, yeni töhfəçilərdən qaynaqlanır. Yuxarıdakı şəkil GitHub Contributors API-dən (944 identiklik) götürülüb və Git siyahılamasından daha az üz göstərir.</sub>
 
@@ -2254,9 +2254,9 @@ gh release create "v${VERSION}" --title "v${VERSION}" --generate-notes
 
 <a href="https://www.star-history.com/?repos=cheaper-inference%2FNexusAI&type=date&legend=top-left">
  <picture>
-   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=cheaper-inference/NexusAI&type=date&theme=dark&legend=top-left" />
-   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=cheaper-inference/NexusAI&type=date&legend=top-left" />
-   <img alt="Ulduz tarixçəsi qrafiki" src="https://api.star-history.com/chart?repos=cheaper-inference/NexusAI&type=date&legend=top-left" />
+   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=kumarsumit68439-code/nexus-ai&type=date&theme=dark&legend=top-left" />
+   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=kumarsumit68439-code/nexus-ai&type=date&legend=top-left" />
+   <img alt="Ulduz tarixçəsi qrafiki" src="https://api.star-history.com/chart?repos=kumarsumit68439-code/nexus-ai&type=date&legend=top-left" />
  </picture>
 </a>
 
@@ -2268,11 +2268,11 @@ gh release create "v${VERSION}" --title "v${VERSION}" --generate-notes
 
 ## StarMapper
 
-<a href="https://starmapper.bruniaux.com/diegosouzapw/nexusai">
+<a href="https://starmapper.bruniaux.com/kumarsumit68439-code/nexusai">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://starmapper.bruniaux.com/api/map-image/diegosouzapw/nexusai?theme=dark" />
-    <source media="(prefers-color-scheme: light)" srcset="https://starmapper.bruniaux.com/api/map-image/diegosouzapw/nexusai?theme=light" />
-    <img alt="StarMapper" src="https://starmapper.bruniaux.com/api/map-image/diegosouzapw/nexusai" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://starmapper.bruniaux.com/api/map-image/kumarsumit68439-code/nexusai?theme=dark" />
+    <source media="(prefers-color-scheme: light)" srcset="https://starmapper.bruniaux.com/api/map-image/kumarsumit68439-code/nexusai?theme=light" />
+    <img alt="StarMapper" src="https://starmapper.bruniaux.com/api/map-image/kumarsumit68439-code/nexusai" />
   </picture>
 </a>
 </div>
@@ -2416,7 +2416,7 @@ MIT lisenziyası — ətraflı məlumat üçün [LICENSE](../../../LICENSE) fayl
 
 **[⬆ Yuxarı qayıt](#nexusai--the-free-ai-gateway)** · Açıq mənbəli süni intellekt icması üçün ❤️ ilə hazırlanıb.
 
-<sub><a href="https://github.com/diegosouzapw">Diego Souza</a> tərəfindən yaradılıb · NexusAI v3.8.57 · Node ≥22.22.2 · MIT lisenziyası · <a href="https://nexusai.online">nexusai.online</a></sub>
+<sub><a href="https://github.com/kumarsumit68439-code">Sumit Jilowa</a> tərəfindən yaradılıb · NexusAI v1.0.0 · Node ≥22.22.2 · MIT lisenziyası · <a href="https://nexusai.online">nexusai.online</a></sub>
 
 </div>
 <!-- İcma sual-cavabları üçün GitHub Discussions aktivləşdirilib -->

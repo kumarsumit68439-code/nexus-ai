@@ -226,7 +226,7 @@ De bestanden die het markeert, zijn standaardonderdelen van gedeclareerde, open-
      [System.IO.File]::ReadAllBytes("$PWD\NexusAI.Setup.<version>.exe"))
    [Convert]::ToBase64String($b)
    ```
-   De uitvoer moet overeenkomen met `latest.yml` → `sha512`. Als dit niet het geval is, verwijdert u het bestand en downloadt u het alleen opnieuw vanaf de [GitHub releases-pagina](https://github.com/cheaper-inference/NexusAI/releases).
+   De uitvoer moet overeenkomen met `latest.yml` → `sha512`. Als dit niet het geval is, verwijdert u het bestand en downloadt u het alleen opnieuw vanaf de [GitHub releases-pagina](https://github.com/kumarsumit68439-code/nexus-ai/releases).
 2. **Herstel + uitsluiten** — herstelt de teruggedraaide items uit quarantaine en voegt een uitsluiting toe voor `%LOCALAPPDATA%\Programs\NexusAI` (Kaspersky → Instellingen → Bedreigingen en uitsluitingen), en installeer vervolgens opnieuw.
 3. **Rapporteer het vals-positieve resultaat** — <https://opentip.kaspersky.com/>. Door gebruikers ingediende FP -rapporten versnellen de toelatingslijst aanzienlijk.
 
@@ -410,7 +410,7 @@ Raadpleeg voor volledige details en stapsgewijze instructies voor het naast elka
 2. **Permanente oplossing:** Bind expliciet aan IPv4 door `-p 127.0.0.1:20128:20128` te gebruiken in uw `docker run`-opdracht:
    ```bash
    docker run -d --name nexusai --restart unless-stopped --stop-timeout 40 \
-     -p 127.0.0.1:20128:20128 -v nexusai-data:/app/data cheaperinference/nexusai:latest
+     -p 127.0.0.1:20128:20128 -v nexusai-data:/app/data kumarsumit68439-code/nexusai:latest
    ```
    Dit dwingt de IPv4-binding af en voorkomt ook dat de proxy op alle hostinterfaces wordt blootgesteld.
 
@@ -816,7 +816,7 @@ Meer symptomen:
 
 ## Zit je nog steeds vast?
 
-- **GitHub problemen** : [github.com/cheaper-inference/NexusAI/issues](https://github.com/cheaper-inference/NexusAI/issues)
+- **GitHub problemen** : [github.com/kumarsumit68439-code/nexus-ai/issues](https://github.com/kumarsumit68439-code/nexus-ai/issues)
 - **Architectuur** : Zie [`docs/architecture/ARCHITECTURE.md`](../architecture/ARCHITECTURE.md) voor interne details
 - **API Referentie** : Zie [`docs/reference/API_REFERENCE.md`](../reference/API_REFERENCE.md) voor alle eindpunten
 - **Gezondheidsdashboard** : Rekening** Dashboard → Gezondheid** voor realtime systeemstatus

@@ -192,7 +192,7 @@ nexusai test-provider test [provider] [model]
 
 # NexusAI — CLI Providers & Keys
 
-Requires the `nexusai` CLI. See [CLI entry-point skill](https://raw.githubusercontent.com/cheaper-inference/NexusAI/main/skills/cli-serve/SKILL.md) for install + global flags.
+Requires the `nexusai` CLI. See [CLI entry-point skill](https://raw.githubusercontent.com/kumarsumit68439-code/nexus-ai/main/skills/cli-serve/SKILL.md) for install + global flags.
 
 ## Provider catalog (available providers)
 
@@ -297,7 +297,7 @@ nexusai combo delete <name>                        # Delete a combo
 nexusai combo suggest --task review                # Ask NexusAI to recommend a combo
 ```
 
-For the full REST API for combos see [omni-combos-routing skill](https://raw.githubusercontent.com/cheaper-inference/NexusAI/main/skills/omni-combos-routing/SKILL.md).
+For the full REST API for combos see [omni-combos-routing skill](https://raw.githubusercontent.com/kumarsumit68439-code/nexus-ai/main/skills/omni-combos-routing/SKILL.md).
 
 ## Quota & usage
 

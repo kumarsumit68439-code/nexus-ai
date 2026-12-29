@@ -24,7 +24,7 @@ test("discovery respects an explicit empty list even when features suggest media
 
 test("discovery interprets file-input as PDF only for CheaperInference and its alias", () => {
   const record = { id: "vision-video", features: ["file-input", "file-input", "unrecognized"] };
-  for (const provider of ["cheaperinference", "cinf"]) {
+  for (const provider of ["kumarsumit68439-code", "cinf"]) {
     assert.deepEqual(declaredInputModalities(record, provider), ["text", "pdf"]);
   }
   assert.equal(declaredInputModalities(record, "other"), undefined);

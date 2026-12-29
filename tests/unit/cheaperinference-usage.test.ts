@@ -4,7 +4,7 @@ import { getCheaperInferenceUsage } from "../../open-sse/services/usage/cheaperI
 
 test("Cheaper Inference maps the spendable and reserved amounts to USD credits", async (t) => {
   t.mock.method(globalThis, "fetch", async (url: RequestInfo | URL, options?: RequestInit) => {
-    assert.equal(url, "https://api.cheaperinference.com/v1/account/balance");
+    assert.equal(url, "https://api.kumarsumit68439-code.com/v1/account/balance");
     assert.equal(new Headers(options?.headers).get("authorization"), "Bearer test-reporting-key");
     assert.equal(options?.redirect, "error");
     return Response.json({

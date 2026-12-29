@@ -17,7 +17,7 @@
 - あ**正規ID** (`omni-auth`、 `cli-serve`など)
 - あ**SKILL.md** YAMLフロントマッター (`name`、 `description`) +リッチ マークダウン ボディを使用した`skills/{id}/SKILL.md`内のファイル
 - **RESTエンドポイント**(APIスキル) または**CLIサブコマンド**(CLIスキル) OpenAPI仕様およびCLIレジストリから派生
-- あ**GitHub生URL**ライブフェッチの場合: `https://raw.githubusercontent.com/cheaper-inference/NexusAI/refs/heads/main/skills/{id}/SKILL.md`
+- あ**GitHub生URL**ライブフェッチの場合: `https://raw.githubusercontent.com/kumarsumit68439-code/nexus-ai/refs/heads/main/skills/{id}/SKILL.md`
 
 ---
 
@@ -243,7 +243,7 @@ table = resp.json()["result"]["artifacts"][0]["content"]
 ### 4. GitHub直接フェッチ (サーバーは不要)
 
 ```bash
-BASE="https://raw.githubusercontent.com/cheaper-inference/NexusAI/refs/heads/main/skills"
+BASE="https://raw.githubusercontent.com/kumarsumit68439-code/nexus-ai/refs/heads/main/skills"
 curl "${BASE}/omni-providers/SKILL.md"
 ```
 

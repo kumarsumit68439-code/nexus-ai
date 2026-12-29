@@ -71,7 +71,7 @@ Darba direktorijs dažādās mašīnās atšķiras, tāpēc viena un tā pati kr
 | Virsraksts                 | Vērtība                                                                         |
 | -------------------------- | ------------------------------------------------------------------------------- |
 | `x-nexusai-project`      | Projekta nosaukums, piemēram `nexusai`                                        |
-| `x-nexusai-project-repo` | Normalizēta tālvadības pults, piemēram `github.com/cheaper-inference/NexusAI` |
+| `x-nexusai-project-repo` | Normalizēta tālvadības pults, piemēram `github.com/kumarsumit68439-code/nexus-ai` |
 
 Abi tiek lasīti tikai attiecinājumam; tie nekad netiek pārsūtīti augšupējam pakalpojumu sniedzējam.
 

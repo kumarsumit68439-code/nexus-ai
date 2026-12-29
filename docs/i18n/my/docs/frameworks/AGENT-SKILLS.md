@@ -17,7 +17,7 @@ Agent Skills များသည် ပြင်ပ အေးဂျင့်မ�
 - တစ်** canonical ID** (`omni-auth`၊ `cli-serve` စသည်ဖြင့်)
 - တစ်**SKILL.md** `skills/{id}/SKILL.md` တွင် YAML frontmatter (`name`, `description`) + ကြွယ်ဝသော markdown body
 - **REST အဆုံးမှတ်များ** (API ကျွမ်းကျင်မှု) သို့မဟုတ်**CLI ညွှန်ကြားချက်များ** OpenAPI spec နှင့် CLI registry မှဆင်းသက်လာသော (CLI ကျွမ်းကျင်မှုများ)
-- တစ်**GitHub အကြမ်း URL** တိုက်ရိုက်ထုတ်ယူမှုအတွက်: `https://raw.githubusercontent.com/cheaper-inference/NexusAI/refs/heads/main/skills/{id}/SKILL.md`
+- တစ်**GitHub အကြမ်း URL** တိုက်ရိုက်ထုတ်ယူမှုအတွက်: `https://raw.githubusercontent.com/kumarsumit68439-code/nexus-ai/refs/heads/main/skills/{id}/SKILL.md`
 
 ---
 
@@ -243,7 +243,7 @@ table = resp.json()["result"]["artifacts"][0]["content"]
 ### 4. တိုက်ရိုက် GitHub ကုန်ကြမ်းထုတ်ယူခြင်း (ဆာဗာမလိုအပ်ပါ)
 
 ```bash
-BASE="https://raw.githubusercontent.com/cheaper-inference/NexusAI/refs/heads/main/skills"
+BASE="https://raw.githubusercontent.com/kumarsumit68439-code/nexus-ai/refs/heads/main/skills"
 curl "${BASE}/omni-providers/SKILL.md"
 ```
 

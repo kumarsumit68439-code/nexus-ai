@@ -27,7 +27,7 @@ UI/UX፣ i18n፣ CLI፣ database እና build/deploy ለውጦችን ከውሎ�
 ### ክሎን እና ጫን
 
 ```bash
-git clone https://github.com/cheaper-inference/NexusAI.git
+git clone https://github.com/kumarsumit68439-code/nexus-ai.git
 cd NexusAI
 npm ci --ignore-scripts
 npm run setup:dev
@@ -412,7 +412,7 @@ docs/
 
 6. PR ይክፈቱ እና `Closes #<issue>` ወደ መግለጫው ያክሉ።
 
-[ለውጡን ወደ ነጻ እቅድ ሪፖርት ያድርጉ](https://github.com/cheaper-inference/NexusAI/issues/new?template=free_tier_change.yml) ። ጉዳይ መፃፍ ሲነቃ ዕለታዊ ፈላጊው ማንኛውም ሰው ሊያነሳቸው የሚችላቸውን `catalog-drift` ጉዳዮችን ይከፍታል።
+[ለውጡን ወደ ነጻ እቅድ ሪፖርት ያድርጉ](https://github.com/kumarsumit68439-code/nexus-ai/issues/new?template=free_tier_change.yml) ። ጉዳይ መፃፍ ሲነቃ ዕለታዊ ፈላጊው ማንኛውም ሰው ሊያነሳቸው የሚችላቸውን `catalog-drift` ጉዳዮችን ይከፍታል።
 
 ---
 
@@ -451,4 +451,4 @@ docs/
 - **API ማጣቀሻ** ፦ [`docs/reference/API_REFERENCE.md`](docs/reference/API_REFERENCE.md) ተመልከት
 - **የደህንነት ሰነዶች** [`docs/security/CLI_TOKEN.md`](docs/security/CLI_TOKEN.md), [`docs/security/ROUTE_GUARD_TIERS.md`](docs/security/ROUTE_GUARD_TIERS.md), [`docs/security/ERROR_SANITIZATION.md`](docs/security/ERROR_SANITIZATION.md), [`docs/security/PUBLIC_CREDS.md`](docs/security/PUBLIC_CREDS.md)
 - **ኦፕ ሰነዶች** : [`docs/ops/SQLITE_RUNTIME.md`](docs/ops/SQLITE_RUNTIME.md)
-- **ጉዳዮች** : [github.com/cheaper-inference/NexusAI/issues](https://github.com/cheaper-inference/NexusAI/issues)
+- **ጉዳዮች** : [github.com/kumarsumit68439-code/nexus-ai/issues](https://github.com/kumarsumit68439-code/nexus-ai/issues)

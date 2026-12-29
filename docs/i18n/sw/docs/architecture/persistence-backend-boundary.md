@@ -5,7 +5,7 @@
 ---
 
 - **Hali:** — iliyopendekezwa inahitaji idhini ya mtunza huduma kabla ya kazi ya wakati wa kutekelezwa kuanza
-- **Suala la ufuatiliaji:** [#8075](https://github.com/cheaper-inference/NexusAI/issues/8075)
+- **Suala la ufuatiliaji:** [#8075](https://github.com/kumarsumit68439-code/nexus-ai/issues/8075)
 - **Upeo:** Usanifu wa kudumu tu; uamuzi huu hauongezi au kuchagua hifadhidata ya nje
 
 ## Muktadha

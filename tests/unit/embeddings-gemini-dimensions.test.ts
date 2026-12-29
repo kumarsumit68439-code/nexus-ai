@@ -8,7 +8,7 @@ process.env.DATA_DIR = mkdtempSync(join(tmpdir(), "nexusai-embeddings-gemini-dim
 
 const { handleEmbedding } = await import("../../open-sse/handlers/embeddings.ts");
 
-// Regression guard for diegosouzapw/NexusAI#17158.
+// Regression guard for kumarsumit68439-code/NexusAI#17158.
 //
 // Gemini embedding models return 3072 dimensions by default. OpenAI-compatible clients
 // may request a smaller vector (e.g. 768 for pgvector's 2000-dim HNSW limit) via the

@@ -481,7 +481,7 @@ Dvě výchozí hodnoty NexusAI mohou tiše sabotovat vícehodinové relace Codex
 | Session neustále přepíná účty / mezi tahy se ztrácí kontinuita rychlé mezipaměti | Afinita relace TTL je `0` (vypnuto)                                           | `sessionAffinityTtlMs`   |
 | Připojení zanikne uprostřed důvodu bez výzvy na straně klienta                   | Sledování nečinnosti streamu se spustilo po 10 minutách bez žádného upstreamu | `STREAM_IDLE_TIMEOUT_MS` |
 
-Související diskuse: [#7126](https://github.com/cheaper-inference/NexusAI/discussions/7126) (dlouhá úloha klesá), [#5718](https://github.com/cheaper-inference/NexusAI/discussions/5718) (proč je afinita ve výchozím nastavení vypnuta). Sledování: [#7287](https://github.com/cheaper-inference/NexusAI/issues/7287).
+Související diskuse: [#7126](https://github.com/kumarsumit68439-code/nexus-ai/discussions/7126) (dlouhá úloha klesá), [#5718](https://github.com/kumarsumit68439-code/nexus-ai/discussions/5718) (proč je afinita ve výchozím nastavení vypnuta). Sledování: [#7287](https://github.com/kumarsumit68439-code/nexus-ai/issues/7287).
 
 ### 1. Session affinity — připnout jednu konverzaci k jednomu účtu
 

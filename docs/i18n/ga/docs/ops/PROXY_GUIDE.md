@@ -276,7 +276,7 @@ Tarlaíonn sé seo uair amháin ar an gcéad tosaithe tar éis uasghrádú. Bain
 
 ## Margadh seachfhreastalaí 1 seachfhreastalaí
 
-> 🆕** Arna chur suas ag [@oyi77](https://github.com/oyi77)** — PR [#1847](https://github.com/cheaper-inference/NexusAI/pull/1847) ( Issue [#1788](https://github.com/cheaper-inference/NexusAI/issues/1788) )
+> 🆕** Arna chur suas ag [@oyi77](https://github.com/oyi77)** — PR [#1847](https://github.com/kumarsumit68439-code/nexus-ai/pull/1847) ( Issue [#1788](https://github.com/kumarsumit68439-code/nexus-ai/issues/1788) )
 
 chomhtháthaíonn NexusAI leis an** [1seachfhreastalaí](https://1proxy-api.aitradepulse.com)** ardán pobail chun rochtain a sholáthar ar** na céadta seachvótálaithe saor in aisce, deimhnithe** ó ar fud an domhain. Tá sé seo foirfe d'úsáideoirí nach bhfuil a mbonneagar seachfhreastalaí féin acu.
 

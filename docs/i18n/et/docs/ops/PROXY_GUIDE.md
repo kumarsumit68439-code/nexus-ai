@@ -276,7 +276,7 @@ See juhtub üks kord esimesel käivitamisel pärast täiendamist. Kasutage uuest
 
 ## 1 puhverserveri tasuta puhverserveri turg
 
-> 🆕** Panustas [@oyi77](https://github.com/oyi77)** — PR [#1847](https://github.com/cheaper-inference/NexusAI/pull/1847) (probleem [#1788](https://github.com/cheaper-inference/NexusAI/issues/1788) )
+> 🆕** Panustas [@oyi77](https://github.com/oyi77)** — PR [#1847](https://github.com/kumarsumit68439-code/nexus-ai/pull/1847) (probleem [#1788](https://github.com/kumarsumit68439-code/nexus-ai/issues/1788) )
 
 NexusAI integreerub** [1 puhverserver](https://1proxy-api.aitradepulse.com)** kogukonna platvorm, millele juurdepääsu pakkuda** sadu tasuta kinnitatud puhverservereid** kogu maailmast. See sobib suurepäraselt kasutajatele, kellel pole oma puhverserveri infrastruktuuri.
 

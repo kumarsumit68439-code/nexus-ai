@@ -36,7 +36,7 @@ npm run test:e2e           # fakultattiv iżda rakkomandat
 
 `npm-publish.yml` tippubblika permezz** npm Trusted Publishing (OIDC)** awtomatikament: ix-xogħol `stage-npm` (ospitat minn github) jiskambja l-id-token ta ' GitHub għal kredenzjali npm ta' ħajja qasira għal dik il-ġirja — ebda token npm ta 'ħajja twila fis-sigrieti tar-repożitorju, l-ebda pront 2FA, provenjenza mehmuża. Dan huwa l-bypass npm sanzjonijiet issa li tokens li skip 2FA qed jiġu rtirati; jirrestawra l-fluss kompletament awtomatiku li l-proġett kellu sa v3.8.48 filwaqt li jżomm il-garanzija WS1.3 (token leaked ma jistax jippubblika waħdu — m'hemm l-ebda token).
 
-**Setup ta' darba (sid):** npmjs.com → package `nexusai` → Settings → _Trusted Publisher_ → GitHub: sid `diegosouzapw`, repo `NexusAI`, workflow `npm-publish.yml` (ambjent: xejn). Sakemm dan jeżisti, il-pass awtomatiku jfalli `ENEEDAUTH`: dispaċċ mill-ġdid `publish_mode=staged` (hawn taħt) jew `direct`.
+**Setup ta' darba (sid):** npmjs.com → package `nexusai` → Settings → _Trusted Publisher_ → GitHub: sid `kumarsumit68439-code`, repo `NexusAI`, workflow `npm-publish.yml` (ambjent: xejn). Sakemm dan jeżisti, il-pass awtomatiku jfalli `ENEEDAUTH`: dispaċċ mill-ġdid `publish_mode=staged` (hawn taħt) jew `direct`.
 
 Dispatch `npm-publish.yml` fuq il-kandidat ref ma `dry_run=true` biex tivvalida t-tarball tagħha u tinstalla matrix mingħajr pubblikazzjoni. Is-sommarju tal-ġirja jirreġistra l- SHA-256.
 
@@ -59,9 +59,9 @@ Il-fluss tax-xogħol npm-publish m'għadux jippubblika direttament: ibott it-tar
 
 **Docker Hub `latest` (meħtieġa fuq kull pubblikazzjoni stabbli SemVer ):** il-fluss tax-xogħol `docker-publish` għandu jittikketta** it-tnejn** `X.Y.Z` u, meta `should-promote-latest.sh` jaqbel dan huwa l-ogħla SemVer stabbli, `:latest` mal-** istess diġestiva** . Wara l-impjieg: Hub `latest` digest huwa ugwali għall-ġdid SemVer digest u `last_updated` imċaqlaq. Tħallix `:latest` fuq build eqdem filwaqt li n-noti tar-rilaxx jitkellmu dwar soluzzjonijiet li jeżistu biss fuq git. Compose quickstarts uża `:latest`; GitOps ghandek ikomplu pinning `X.Y.Z`. Ara [Docker release channels](../guides/DOCKER_GUIDE.md#release-channels) u #10317.
 
-**Repożitorju tal-organizzazzjoni Docker Hub (`cheaperinference/nexusai`):** Docker Hub ma jistax imexxi repożitorju bejn namespaces, għalhekk `diegosouzapw/nexusai` iżomm l-istorja tal-ġibda tiegħu u kull rilaxx, u l-biċċa xogħol `mirror-org-dockerhub` ta ' `docker-publish` tikkopja kull verżjoni rilaxxata (u `:latest` meta promossa) minn `ghcr.io/cheaper-inference/nexusai` għar-repożitorju tal-organizzazzjoni. Jeħtieġ is-sigrieti `DOCKERHUB_ORG_USERNAME` / `DOCKERHUB_ORG_TOKEN` ; mingħajrhom ix-xogħol jibqa' aħdar bi twissija "Docker Hub org mirror skipped" u r-reġistri l-oħra jippubblikaw b'mod normali. Biex tippubblika verżjoni rilaxxata hemm aktar tard, run** Azzjonijiet → Mirror Docker image lill- Docker Hub org → Run workflow** `version=X.Y.Z` (u `promote_latest` għall-ogħla verżjoni stabbli): tikkopja l-immaġini eżistenti, l-ebda rebuild. Il-ħarsa ġenerali Docker Hub ta' dak ir-repożitorju hija stabbilita bl-idejn: iż- API li jeditjaha tirrifjuta t-Tokens tal-Aċċess tal-Organizzazzjoni. Paste l-kontenut ta' `deploy/dockerhub/README.md`, l-istess fajl li l-fluss tax-xogħol tal-pubblikazzjoni jibgħat lil `diegosouzapw/nexusai`.
+**Repożitorju tal-organizzazzjoni Docker Hub (`kumarsumit68439-code/nexusai`):** Docker Hub ma jistax imexxi repożitorju bejn namespaces, għalhekk `kumarsumit68439-code/nexusai` iżomm l-istorja tal-ġibda tiegħu u kull rilaxx, u l-biċċa xogħol `mirror-org-dockerhub` ta ' `docker-publish` tikkopja kull verżjoni rilaxxata (u `:latest` meta promossa) minn `ghcr.io/cheaper-inference/nexusai` għar-repożitorju tal-organizzazzjoni. Jeħtieġ is-sigrieti `DOCKERHUB_ORG_USERNAME` / `DOCKERHUB_ORG_TOKEN` ; mingħajrhom ix-xogħol jibqa' aħdar bi twissija "Docker Hub org mirror skipped" u r-reġistri l-oħra jippubblikaw b'mod normali. Biex tippubblika verżjoni rilaxxata hemm aktar tard, run** Azzjonijiet → Mirror Docker image lill- Docker Hub org → Run workflow** `version=X.Y.Z` (u `promote_latest` għall-ogħla verżjoni stabbli): tikkopja l-immaġini eżistenti, l-ebda rebuild. Il-ħarsa ġenerali Docker Hub ta' dak ir-repożitorju hija stabbilita bl-idejn: iż- API li jeditjaha tirrifjuta t-Tokens tal-Aċċess tal-Organizzazzjoni. Paste l-kontenut ta' `deploy/dockerhub/README.md`, l-istess fajl li l-fluss tax-xogħol tal-pubblikazzjoni jibgħat lil `kumarsumit68439-code/nexusai`.
 
-L-istess fluss tax-xogħol tikkopja wkoll kull rilaxx fil-pakkett GHCR `ghcr.io/diegosouzapw/nexusai` -legat sal-2027-06-30, għalhekk l-installazzjonijiet għadhom ippinjati miegħu jibqgħu jaġġornaw; l-indiċi tiegħu jġorr deskrizzjoni "mċaqlaq għal `ghcr.io/cheaper-inference/nexusai`". Jeħtieġ is-sigriet `GHCR_LEGACY_TOKEN` (token ta 'aċċess personali klassiku ta' `diegosouzapw` `write:packages`); mingħajrha dak ix-xogħol skips bi twissija "Legacy GHCR mirror skipped".
+L-istess fluss tax-xogħol tikkopja wkoll kull rilaxx fil-pakkett GHCR `ghcr.io/kumarsumit68439-code/nexusai` -legat sal-2027-06-30, għalhekk l-installazzjonijiet għadhom ippinjati miegħu jibqgħu jaġġornaw; l-indiċi tiegħu jġorr deskrizzjoni "mċaqlaq għal `ghcr.io/cheaper-inference/nexusai`". Jeħtieġ is-sigriet `GHCR_LEGACY_TOKEN` (token ta 'aċċess personali klassiku ta' `kumarsumit68439-code` `write:packages`); mingħajrha dak ix-xogħol skips bi twissija "Legacy GHCR mirror skipped".
 
 ### Immaġini kandidat għal rilaxx iffriżat
 
@@ -71,7 +71,7 @@ L-istess fluss tax-xogħol tikkopja wkoll kull rilaxx fil-pakkett GHCR `ghcr.io/
 
 Ladarba l-fluss tax-xogħol jilħaq il-fergħa default, il [-fluss tax-xogħol tal-immaġni DigitalOcean Marketplace](../../.github/workflows/digitalocean-marketplace.yml) jista 'jsegwi suċċess** Ippubblika fuq Docker Hub** run għal tag stabbli. Il-varjabbli tar-repożitorju `DO_MARKETPLACE_AUTO` tiddepatta manwali biss meta ma tkunx issettjata jew `off`. Uża `build` għall-istampa u t-test tad-duħħan HTTPS jew `submit` biex tibgħat ukoll l-istampa ttestjata għal reviżjoni. Il-ġirjiet awtomatiċi skip verżjonijiet b'istampa eżistenti.
 
-Ibgħat manwalment bil-verżjoni tar-rilaxx biex tibni mill-ġdid. Il `submit=false` default builds u smoke-tests; `submit=true` jissottometti wkoll. Iż-żewġ triggers jeħtieġu diġesti tqabbil għat-tikketta tar-rilaxx u `cheaperinference/nexusai:latest`. Ara l- [kit tal-immaġni](../../deploy/digitalocean/README.md) għall-kredenzjali u l-verifika tal-elenkar.
+Ibgħat manwalment bil-verżjoni tar-rilaxx biex tibni mill-ġdid. Il `submit=false` default builds u smoke-tests; `submit=true` jissottometti wkoll. Iż-żewġ triggers jeħtieġu diġesti tqabbil għat-tikketta tar-rilaxx u `kumarsumit68439-code/nexusai:latest`. Ara l- [kit tal-immaġni](../../deploy/digitalocean/README.md) għall-kredenzjali u l-verifika tal-elenkar.
 
 ## Korsija Rapida għall-Hotfix (tikketta `hotfix`)
 
@@ -385,19 +385,19 @@ Mexxi l-dry-run tal-qatgħa reali waqt li l-iffriżar tar-rilaxx 3.9.0 għadu mi
 
 ```bash
 # 1. Dry-run on the current tip with rehearsal parameters
-npm run release:dry-run-lts-cut -- --target-version 3.8.58 --previous-tag v3.8.57 \
+npm run release:dry-run-lts-cut -- --target-version 3.8.58 --previous-tag v1.0.0 \
   --advisory freeze,base-green
 
 # 2. Execute against a FORK remote (origin, or any remote whose URL is the canonical
 #    repository, is refused; every step asks for confirmation on the terminal)
 git remote add rehearsal https://github.com/<you>/NexusAI.git
 node scripts/release/dry-run-lts-cut.mjs --execute --remote rehearsal \
-  --target-version 3.8.58 --previous-tag v3.8.57 --advisory freeze,base-green
+  --target-version 3.8.58 --previous-tag v1.0.0 --advisory freeze,base-green
 
 # 3. Exercise the dormant workflows in the fork (workflow_dispatch where the dry-run
 #    reports a canonical-repository pin), then roll back
 node scripts/release/dry-run-lts-cut.mjs --execute --rollback --remote rehearsal \
-  --target-version 3.8.58 --previous-tag v3.8.57 --advisory freeze,base-green
+  --target-version 3.8.58 --previous-tag v1.0.0 --advisory freeze,base-green
 ```
 
 Il-bump commit tal-iżvilupp huwa mibni bil-plumbing git (l-ebda siġra tax-xogħol ma tintmiss) u jgħolli l-istess ħames fajls bħala ċiklu-open commit: `package.json`, `open-sse/package.json`, `electron/package.json`, `package-lock.json` u `docs/openapi.yaml`. Is-sezzjoni `[4.0.0]` CHANGELOG l-mirja i18n tagħha jinfetħu fuq `develop` wara, qabel l-ewwel PR tagħha. L-iscript qatt ma jinbidel npm dist-tags — rehease dawk fuq scratch package.
@@ -410,7 +410,7 @@ Il-bump commit tal-iżvilupp huwa mibni bil-plumbing git (l-ebda siġra tax-xog�
 gh workflow run preview-artifact.yml -f pr_number=<N>   # or add the `preview-artifact` label
 gh run download <run-id> --name preview-artifact-pr<N>-<sha7> --dir preview
 cd preview && sha256sum -c SHA256SUMS
-gh attestation verify nexusai-*.tgz --repo cheaper-inference/NexusAI
+gh attestation verify nexusai-*.tgz --repo kumarsumit68439-code/nexus-ai
 npm install -g ./nexusai-*.tgz                          # preview install
 ```
 

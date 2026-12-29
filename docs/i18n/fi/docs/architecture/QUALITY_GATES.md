@@ -598,7 +598,7 @@ Sen taustalla olevat komennot:
   ei koskaan muuta versioväittämää. Asetuksella `-- --check` se ei kirjoita mitään ja palauttaa koodin 1,
   kun jokin tiedosto muuttuisi tai hallinnoitu arvo vaatisi manuaalisen muokkauksen (molemmat luetellaan);
   infrastruktuurivirhe palauttaa koodin 2. `--json` tulostaa tuloksen JSON-muodossa. `docker-pulls`-vaihe laskee
-  `diegosouzapw/nexusai`- ja `cheaperinference/nexusai`-kuvien latausmäärät Docker Hubissa ja kirjoittaa
+  `kumarsumit68439-code/nexusai`- ja `kumarsumit68439-code/nexusai`-kuvien latausmäärät Docker Hubissa ja kirjoittaa
   muotoillun tunnuksen tiedostoon `docs/badges/docker-pulls.json`. Vaihe ohitetaan asetuksella `--check`, ja
   päivitys jatkuu olemassa oleva tunnistetiedosto ennallaan, jos Docker Hub -pyyntö epäonnistuu.
 - `docs/reference/derived-facts.json` on viimeisimmän päivityksen käyttämien tietojen tilannevedos. Vain
@@ -939,7 +939,7 @@ käyttöönotto tiedostossa `nightly-release-green.yml` edellyttää lisäksi oi
 mittauksen ja kohteen ilmoituksena on "not measured".
 
 Julkaisulaajuus lukee **säilön tilan, joka päivitetään aikataulun mukaan — ei PR-kohtaisesti.**
-`gh api repos/cheaper-inference/NexusAI/code-scanning/default-setup` ilmoittaa
+`gh api repos/kumarsumit68439-code/nexus-ai/code-scanning/default-setup` ilmoittaa
 `state: configured`, `schedule: weekly`: kyseessä on GitHubin oletusasetusten mukainen
 skannaus, ei joka push-tapahtumassa tehtävä analyysi. Seurauksena on, että alertteja
 KORJAAVAN PR:n yhdistämisen jälkeen julkaisulaajuus lukee edelleen vanhaa, suurempaa määrää,

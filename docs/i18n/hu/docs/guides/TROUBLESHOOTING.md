@@ -226,7 +226,7 @@ Az általa megjelölt fájlok deklarált, nyílt forráskódú függőségek tö
      [System.IO.File]::ReadAllBytes("$PWD\NexusAI.Setup.<version>.exe"))
    [Convert]::ToBase64String($b)
    ```
-   A kimenetnek meg kell egyeznie `latest.yml` → `sha512`. Ha nem, törölje a fájlt, és csak a [GitHub kiadások oldaláról](https://github.com/cheaper-inference/NexusAI/releases) töltse le újra.
+   A kimenetnek meg kell egyeznie `latest.yml` → `sha512`. Ha nem, törölje a fájlt, és csak a [GitHub kiadások oldaláról](https://github.com/kumarsumit68439-code/nexus-ai/releases) töltse le újra.
 2. **+ kizárásának visszaállítása** — állítsa vissza a visszavont elemeket a karanténból, és adjon hozzá egy kizárást `%LOCALAPPDATA%\Programs\NexusAI` (Kaspersky → Settings → Threats and Exclusions), majd telepítse újra.
 3. **Jelentse a hamis pozitívat** — <https://opentip.kaspersky.com/>. A felhasználók által benyújtott FP jelentések valóban felgyorsítják az engedélyezési listát.
 
@@ -410,7 +410,7 @@ a [`docs/guides/KIRO_SETUP.md`](./KIRO_SETUP.md) dokumentumban találja.
 2. **Végleges javítás:** Kösse kifejezetten IPv4-hez a portot úgy, hogy a `docker run` parancsban a `-p 127.0.0.1:20128:20128` beállítást használja:
    ```bash
    docker run -d --name nexusai --restart unless-stopped --stop-timeout 40 \
-     -p 127.0.0.1:20128:20128 -v nexusai-data:/app/data cheaperinference/nexusai:latest
+     -p 127.0.0.1:20128:20128 -v nexusai-data:/app/data kumarsumit68439-code/nexusai:latest
    ```
    Ez kikényszeríti az IPv4-kötést, és azt is megakadályozza, hogy a proxy a gazdagép összes hálózati interfészén elérhető legyen.
 
@@ -819,7 +819,7 @@ További tünetek:
 
 ## Még mindig elakadt?
 
-- **GitHub problémák** : [github.com/cheaper-inference/NexusAI/issues](https://github.com/cheaper-inference/NexusAI/issues)
+- **GitHub problémák** : [github.com/kumarsumit68439-code/nexus-ai/issues](https://github.com/kumarsumit68439-code/nexus-ai/issues)
 - **Építészet** : Lásd [`docs/architecture/ARCHITECTURE.md`](../architecture/ARCHITECTURE.md) a belső részletekért
 - **API Referencia** : Lásd [`docs/reference/API_REFERENCE.md`](../reference/API_REFERENCE.md) az összes végpontot
 - **Egészségügyi irányítópult** : Ellenőrizze** Irányítópult → Health** valós idejű rendszerállapotért

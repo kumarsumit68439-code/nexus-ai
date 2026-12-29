@@ -284,7 +284,7 @@ Aktsiyalar sarlavhada `live` talab qiladi va boshqa har qanday qiymat uchun `wro
 
 Tasmaning `GET /health` xabarlari `starGate` bilan `mode` (`off` yoki `enforce`) va `enforceAfter` (vaqt tamg‘asi yoki `null`). Kirish faqat tasma serveri `mode` `enforce` ga o‘rnatganda va istalgan `enforceAfter` vaqt tamg‘asiga erishilganda o‘zgaradi. `enforceAfter` `null` ga o'rnatilgan bo'lsa, majburlash darhol boshlanadi.
 
-Amalga oshirish boshlanganda, jonli katalog yangilanishlari, aksiyalar, takliflar va Intel [NexusAI GitHub omborida](https://github.com/cheaper-inference/NexusAI) yulduzni talab qiladi. Ommaviy sahifalar, katalog jami va metodologiyasi, tavsiyanomalari va tasma salomatligi yulduzchasiz ochiq. Chiqarish katalogi ham mavjud bo'lib qoladi. Routing, `/v1/models` va `auto` nashrlar katalogidan foydalanadi.
+Amalga oshirish boshlanganda, jonli katalog yangilanishlari, aksiyalar, takliflar va Intel [NexusAI GitHub omborida](https://github.com/kumarsumit68439-code/nexus-ai) yulduzni talab qiladi. Ommaviy sahifalar, katalog jami va metodologiyasi, tavsiyanomalari va tasma salomatligi yulduzchasiz ochiq. Chiqarish katalogi ham mavjud bo'lib qoladi. Routing, `/v1/models` va `auto` nashrlar katalogidan foydalanadi.
 
 ### Ruxsat bering va tasdiqlang
 
@@ -426,7 +426,7 @@ Radarning barcha so‘nggi nuqtalari `isAuthenticated()` (`src/shared/utils/apiA
 
 ### Rag'batlantirishni qanday yuborish kerak
 
-Provayder taklifi haqida bizga xabar berish uchun [GitHub-dagi Radar reklama yetakchisi shaklidan](https://github.com/cheaper-inference/NexusAI/issues/new?template=promotion_lead.yml) foydalaning. Provayder nomini, o'z saytidagi taklif havolasini va taklif nimani o'z ichiga oladi. Agar provayderda taklif sahifasi bo'lmasa, uning bosh sahifasiga havola qiling va tafsilotlarda taklifni qaerda ko'rganingizni tushuntiring.
+Provayder taklifi haqida bizga xabar berish uchun [GitHub-dagi Radar reklama yetakchisi shaklidan](https://github.com/kumarsumit68439-code/nexus-ai/issues/new?template=promotion_lead.yml) foydalaning. Provayder nomini, o'z saytidagi taklif havolasini va taklif nimani o'z ichiga oladi. Agar provayderda taklif sahifasi bo'lmasa, uning bosh sahifasiga havola qiling va tafsilotlarda taklifni qaerda ko'rganingizni tushuntiring.
 
 Agar bilsangiz, tugash sanasini, taklifni qaerda ko'rganingizni va agar mavjud bo'lsa, alohida manba havolasini qo'shing. Ikkala tasdiqlovni ham bajaring. Mukofot belgilash katakchasi ixtiyoriy. Yo'naltiruvchi havola va yo'naltiruvchi dastur shartlari maydonlari ixtiyoriy va ommaviydir.
 

@@ -736,15 +736,15 @@ Runner နှစ်ခုစလုံးသည် `{ blocked, payload|response, 
 5. Legacy header `x-disabled-guardrails`
 
 Channel ငါးခုစလုံးကို header နှစ်ခုအပါအဝင် ပေါင်းစပ်သည်။ `x-nexusai-disabled-guardrails` နှင့် `x-disabled-guardrails` နှစ်ခုစလုံးကို ပေးပို့ပါက ၎င်းတို့၏ list နှစ်ခုလုံးမှ ပေါင်းစပ်ထားသော guardrail များကို ကျော်သွားမည်ဖြစ်သည်။ ထို့အပြင် modern header အလွတ်ဖြစ်နေခြင်းကြောင့် legacy header ကို မဖုံးကွယ်တော့ပါ
-([#16412](https://github.com/cheaper-inference/NexusAI/issues/16412)၊
-[#16805](https://github.com/cheaper-inference/NexusAI/pull/16805) တွင် ပြင်ဆင်ခဲ့သည်)။
+([#16412](https://github.com/kumarsumit68439-code/nexus-ai/issues/16412)၊
+[#16805](https://github.com/kumarsumit68439-code/nexus-ai/pull/16805) တွင် ပြင်ဆင်ခဲ့သည်)။
 
 တန်ဖိုးများသည် strings များပါဝင်သော arrays သို့မဟုတ် comma-separated string ဖြစ်နိုင်သည်။ အမည်များကို trim လုပ်ပြီး lowercase kebab-case သို့ normalize လုပ်သည် (`pii_masker` → `pii-masker`)။ အလွတ် entries များကို ဖယ်ရှားသည်။ ရလဒ်ကို `context.disabledGuardrails` မှတစ်ဆင့် registry သို့ ပေးပို့ပြီး ကိုက်ညီသော guardrail များကို ကျော်သွားသည် (`results` တွင် `skipped: true` ဖြစ်သည်)။
 
 `block` မုဒ်တွင် အော်ပရေတာ၏ရွေးချယ်မှုက အနိုင်ရသည်- `prompt-injection` ချန်နယ် 2 မှ 5 အထိ ကျဆင်းသွားသည်၊ တောင်းဆိုသည့်အရာများကို ဖြည့်စွက်နိုင်သည်။ ယနေ့ ချန်နယ် 1 ကို မည်သည့်အရာမှ သိမ်းဆည်းထားခြင်းမရှိသဖြင့် API သော့တစ်ခုအတွက် ခြွင်းချက်မရှိပါ- တစ်ခုလိုအပ်သော ဆာဗာတစ်ခုသည် `warn` သို့မဟုတ် `log` မုဒ်ကို အသုံးပြုသည်။ ထိုမုဒ်များနှင့် အခြားသော ကာရံမှုတိုင်းအတွက်၊ ချန်နယ်များသည် အထက်တွင်ဖော်ပြထားသည့်အတိုင်း အလုပ်လုပ်ပါသည်။
 
-ပိတ်ထားသည့် list သည် **registry** ကိုသာ သက်ရောက်သည်။ Prompt-injection `block` mode သည် မဖြစ်မနေလိုက်နာရသော boundary တစ်ခုဖြစ်သည်။ injection-guard middleware (`src/middleware/promptInjectionGuard.ts`) သည် caller ထိန်းချုပ်နိုင်သော disable list မပါဘဲ `evaluatePromptInjection()` ကို ခေါ်သည်။ ယခင်က အသုံးပြုခဲ့သော အလုပ်မလုပ်တော့သည့် `resolveDisabledGuardrails({ body })` call ကို [#16934](https://github.com/cheaper-inference/NexusAI/pull/16934) တွင် ဖယ်ရှားခဲ့သည်။ ထို့ကြောင့် `prompt-injection` ကို ပိတ်ထားသည့် request တစ်ခုသည် `block` mode တွင် ဆက်လက် reject လုပ်ခံရမည်ဖြစ်သည်။ ဤအပြုအမူသည် ဒီဇိုင်းအရ ဖြစ်သည်။ Disable channel များကို caller က ထိန်းချုပ်နိုင်သည် (request body၊ metadata၊ headers)။ ထို့ကြောင့် caller တစ်ဦးသည် operator က သတ်မှတ်ထားသော security control ကို ပိတ်နိုင်ခွင့် မရှိရပါ
-([#16413](https://github.com/cheaper-inference/NexusAI/issues/16413))။ [#16412](https://github.com/cheaper-inference/NexusAI/issues/16412) မှ header union သည် registry guardrail များထဲမှ မည်သည့် guardrail များကို ကျော်သွားမည်ဆိုသည်ကိုသာ ပြောင်းလဲစေပြီး middleware ကို client က bypass လုပ်နိုင်စေခြင်း မရှိပါ။ Key တစ်ခုချင်းစီနှင့် group တစ်ခုချင်းစီအလိုက် မဖြစ်မနေလိုက်နာရမည့် guardrail policies များကို v4 RFC [#16417](https://github.com/cheaper-inference/NexusAI/issues/16417) တွင် မှတ်တမ်းတင်ထားသည်။ [Coverage and limits](#coverage-and-limits) ကို ကြည့်ပါ။
+ပိတ်ထားသည့် list သည် **registry** ကိုသာ သက်ရောက်သည်။ Prompt-injection `block` mode သည် မဖြစ်မနေလိုက်နာရသော boundary တစ်ခုဖြစ်သည်။ injection-guard middleware (`src/middleware/promptInjectionGuard.ts`) သည် caller ထိန်းချုပ်နိုင်သော disable list မပါဘဲ `evaluatePromptInjection()` ကို ခေါ်သည်။ ယခင်က အသုံးပြုခဲ့သော အလုပ်မလုပ်တော့သည့် `resolveDisabledGuardrails({ body })` call ကို [#16934](https://github.com/kumarsumit68439-code/nexus-ai/pull/16934) တွင် ဖယ်ရှားခဲ့သည်။ ထို့ကြောင့် `prompt-injection` ကို ပိတ်ထားသည့် request တစ်ခုသည် `block` mode တွင် ဆက်လက် reject လုပ်ခံရမည်ဖြစ်သည်။ ဤအပြုအမူသည် ဒီဇိုင်းအရ ဖြစ်သည်။ Disable channel များကို caller က ထိန်းချုပ်နိုင်သည် (request body၊ metadata၊ headers)။ ထို့ကြောင့် caller တစ်ဦးသည် operator က သတ်မှတ်ထားသော security control ကို ပိတ်နိုင်ခွင့် မရှိရပါ
+([#16413](https://github.com/kumarsumit68439-code/nexus-ai/issues/16413))။ [#16412](https://github.com/kumarsumit68439-code/nexus-ai/issues/16412) မှ header union သည် registry guardrail များထဲမှ မည်သည့် guardrail များကို ကျော်သွားမည်ဆိုသည်ကိုသာ ပြောင်းလဲစေပြီး middleware ကို client က bypass လုပ်နိုင်စေခြင်း မရှိပါ။ Key တစ်ခုချင်းစီနှင့် group တစ်ခုချင်းစီအလိုက် မဖြစ်မနေလိုက်နာရမည့် guardrail policies များကို v4 RFC [#16417](https://github.com/kumarsumit68439-code/nexus-ai/issues/16417) တွင် မှတ်တမ်းတင်ထားသည်။ [Coverage and limits](#coverage-and-limits) ကို ကြည့်ပါ။
 
 ## လုပ်ဆောင်မှု အစီအစဉ်
 
@@ -790,14 +790,14 @@ Guardrail registry ကို chat pipeline ထဲတွင်သာ ချိတ
   `credential-masker` post-call မရှိသကဲ့သို့ post-call block လည်း မရှိပါ။ `PII_RESPONSE_SANITIZATION`
   ဖွင့်ထားသည့်အခါ streaming PII transform တစ်ခုတည်းသာ အကျုံးဝင်သည်။ Stream ပြုလုပ်ထားသော response တွင်
   credential တစ်ခု ပြန်လည်ပါလာပါက ၎င်းကို redacted လုပ်မည်မဟုတ်ပါ။
-- **Disable channel များနှင့် middleware အကြား ဆက်နွယ်မှု (ဒီဇိုင်းအရ):** middleware သည် caller က ထိန်းချုပ်နိုင်သော disable list တစ်ခုကို မပေးပို့ဘဲ `evaluatePromptInjection()` ကို ကိုယ်ပိုင်ခေါ်ဆိုမှုဖြင့် prompt injection ကို စစ်ဆေးသည်။ `block` mode သည် caller က ထိန်းချုပ်နိုင်သော disable များက ကျော်လွှား၍မရသည့် မဖြစ်မနေ boundary တစ်ခုဖြစ်ပြီး chat-family route များတွင်လည်း အကျုံးဝင်သည် ([#16413](https://github.com/cheaper-inference/NexusAI/issues/16413))။ `prompt-injection` ကို ပိတ်ခြင်းသည် registry guardrail ကိုသာ ကျော်သွားစေသည်။
+- **Disable channel များနှင့် middleware အကြား ဆက်နွယ်မှု (ဒီဇိုင်းအရ):** middleware သည် caller က ထိန်းချုပ်နိုင်သော disable list တစ်ခုကို မပေးပို့ဘဲ `evaluatePromptInjection()` ကို ကိုယ်ပိုင်ခေါ်ဆိုမှုဖြင့် prompt injection ကို စစ်ဆေးသည်။ `block` mode သည် caller က ထိန်းချုပ်နိုင်သော disable များက ကျော်လွှား၍မရသည့် မဖြစ်မနေ boundary တစ်ခုဖြစ်ပြီး chat-family route များတွင်လည်း အကျုံးဝင်သည် ([#16413](https://github.com/kumarsumit68439-code/nexus-ai/issues/16413))။ `prompt-injection` ကို ပိတ်ခြင်းသည် registry guardrail ကိုသာ ကျော်သွားစေသည်။
 
 ### Post-call မတိုင်မီ response ကို မည်သူက မြင်ရသနည်း
 
 Non-streaming လမ်းကြောင်းတွင် အစီအစဉ်မှာ — memory extraction → built-in tool
 execution → post-call guardrails → post-call block exit → semantic-cache store ဖြစ်သည်။
 
-- **Memory extraction** နှင့် **tool execution** တို့သည် post-call guardrail များက response ကို ပြန်လည်ရေးသားခြင်း သို့မဟုတ် block လုပ်ခြင်း မပြုမီ response ကို မြင်ရသည်။ [#16401](https://github.com/cheaper-inference/NexusAI/pull/16401) နောက်ပိုင်းတွင် `PII_RESPONSE_SANITIZATION` ဖွင့်ထားပါက memory extraction သည် ထုတ်ယူထားသောစာသားကို `sanitizePII` မှတစ်ဆင့် လုပ်ဆောင်သည် (streaming နှင့် non-streaming နှစ်မျိုးလုံးတွင်)။ သို့သော် နောက်ပိုင်းတွင် post-call က block လုပ်သည့် response တစ်ခုကိုပင် memory နှင့် tools များထံ ပေးပို့ပြီးဖြစ်နေသည်။
+- **Memory extraction** နှင့် **tool execution** တို့သည် post-call guardrail များက response ကို ပြန်လည်ရေးသားခြင်း သို့မဟုတ် block လုပ်ခြင်း မပြုမီ response ကို မြင်ရသည်။ [#16401](https://github.com/kumarsumit68439-code/nexus-ai/pull/16401) နောက်ပိုင်းတွင် `PII_RESPONSE_SANITIZATION` ဖွင့်ထားပါက memory extraction သည် ထုတ်ယူထားသောစာသားကို `sanitizePII` မှတစ်ဆင့် လုပ်ဆောင်သည် (streaming နှင့် non-streaming နှစ်မျိုးလုံးတွင်)။ သို့သော် နောက်ပိုင်းတွင် post-call က block လုပ်သည့် response တစ်ခုကိုပင် memory နှင့် tools များထံ ပေးပို့ပြီးဖြစ်နေသည်။
 - **Semantic cache** သည် post-call ပြီးနောက် response ကို သိမ်းဆည်းသဖြင့် ပြန်လည်ရေးသားထားသော response ကို သိမ်းဆည်းသည်။ Block လုပ်ထားသော response ကိုမူ cache လုပ်မည်မဟုတ်ပါ။ Cache entry များကို API key တစ်ခုချင်းစီအလိုက် သတ်မှတ်ထားသည်။
 
 ## ဖွဲ့စည်းမှု
@@ -913,7 +913,7 @@ Injection-guard (`createInjectionGuard` / `withInjectionGuard`) သည် အသ
 **Red-team (ညစဉ်၊ `nightly-llm-security.yml`):** `INJECTION_GUARD_MODE=block` တွင် route တစ်ခုချင်းစီက OWASP-LLM corpus ကို block လုပ်ကြောင်း promptfoo က အတည်ပြုသည်။ garak သည် probes များကို run လုပ်သည် (secret မရှိပါက ကျော်သွားသည်)။
 `moderations` ကိုလည်း တစ်သမတ်တည်းဖြစ်စေရန် ထည့်သွင်းထားသည်။ Block mode သည် မဖြစ်မနေလိုက်နာရမည့် boundary ဖြစ်သည်။ `evaluatePromptInjection()`
 သည် middleware က ၎င်းထံပေးပို့သော per-request disable list ကို လျစ်လျူရှုသောကြောင့်
-`disabledGuardrails` သည် route တစ်ခုကို ၎င်းမှ ကင်းလွတ်ခွင့်မပေးပါ ([#16413](https://github.com/cheaper-inference/NexusAI/issues/16413))။
+`disabledGuardrails` သည် route တစ်ခုကို ၎င်းမှ ကင်းလွတ်ခွင့်မပေးပါ ([#16413](https://github.com/kumarsumit68439-code/nexus-ai/issues/16413))။
 
 ညစဉ် workflow (`.github/workflows/nightly-llm-security.yml`, cron + manual
 dispatch) တွင် job နှစ်ခုရှိသည်-

@@ -140,7 +140,7 @@ Le preferenze configurate utilizzano il percorso automatico basato sull'account:
 
 ## Nomi combinati che corrispondono a un ID modello reale
 
-Una combo il cui `name` è identico all'id del modello semplice (ad esempio una combo denominata `gpt-5.5`) è un** modello intenzionale e supportato** , non è un bug: è il meccanismo per il fallback del provider per ID modello documentato in [#6940](https://github.com/cheaper-inference/NexusAI/issues/6940). Poiché la risoluzione della combo viene controllata prima della risoluzione del bare-model-id (`getComboForModel()` in `src/sse/services/model.ts`), una richiesta per il bare id `gpt-5.5` viene instradata attraverso le destinazioni della combo (ad esempio `acme-responses/gpt-5.5`, `backup-responses/gpt-5.5`) invece che direttamente a un singolo provider — questo riutilizza la precedenza combo-before-rewrite creata per [#3227/#3233](https://github.com/cheaper-inference/NexusAI/issues/3227) ed è testata con regressione da `tests/unit/responses-combo-resolution-3227.test.ts` e `tests/unit/combo-name-codex-responses-rewrite.test.ts`.
+Una combo il cui `name` è identico all'id del modello semplice (ad esempio una combo denominata `gpt-5.5`) è un** modello intenzionale e supportato** , non è un bug: è il meccanismo per il fallback del provider per ID modello documentato in [#6940](https://github.com/kumarsumit68439-code/nexus-ai/issues/6940). Poiché la risoluzione della combo viene controllata prima della risoluzione del bare-model-id (`getComboForModel()` in `src/sse/services/model.ts`), una richiesta per il bare id `gpt-5.5` viene instradata attraverso le destinazioni della combo (ad esempio `acme-responses/gpt-5.5`, `backup-responses/gpt-5.5`) invece che direttamente a un singolo provider — questo riutilizza la precedenza combo-before-rewrite creata per [#3227/#3233](https://github.com/kumarsumit68439-code/nexus-ai/issues/3227) ed è testata con regressione da `tests/unit/responses-combo-resolution-3227.test.ts` e `tests/unit/combo-name-codex-responses-rewrite.test.ts`.
 
 Creare o rinominare una combo con un nome che ombreggi un ID modello reale lo è** mai rifiutato** — farlo interromperebbe questo flusso di lavoro documentato. Invece (#8530), `POST /api/combos` e `PUT /api/combos/[id]` allegano un campo `warning` non bloccante alla risposta quando il (nuovo) nome entra in collisione con un ID modello reale:
 
@@ -170,7 +170,7 @@ Due trappole comuni:
 - **`auto` non usa le tue combo.** `auto`/`auto/*` crea il proprio pool di candidati a configurazione zero e consulta le combo persistenti solo se una combo è letteralmente denominata `auto` (non consigliato). Per instradare attraverso una combo, invia il suo nome esatto — non `auto`.
 - **`openrouter/auto` è un vero prodotto OpenRouter a pagamento** ("Auto Best Available"), non un alias NexusAI. È la singola voce del modello statico del registro OpenRouter (`open-sse/config/providers/registry/openrouter/index.ts`) e viene fatturata separatamente. Utilizza Impostazioni → Routing → Nascondi modelli a pagamento per escluderli dai pool `auto`.
 
-Vedi [#7992](https://github.com/cheaper-inference/NexusAI/issues/7992) e [#7111](https://github.com/cheaper-inference/NexusAI/issues/7111) per la confusione originale di questi documenti.
+Vedi [#7992](https://github.com/kumarsumit68439-code/nexus-ai/issues/7992) e [#7111](https://github.com/kumarsumit68439-code/nexus-ai/issues/7111) per la confusione originale di questi documenti.
 
 <a id="how-it-works-persisted-auto-combos"></a>
 

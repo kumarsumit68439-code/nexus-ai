@@ -977,7 +977,7 @@
       "notRequired": "Radar currently does not require a GitHub star.",
       "forgotten": "Radar star authorization cleared.",
       "not_starred": "We could not find your star yet. Star the repository, then check again.",
-      "recheckHint": "Visit https://github.com/cheaper-inference/NexusAI, then run nexusai radar star --recheck.",
+      "recheckHint": "Visit https://github.com/kumarsumit68439-code/nexus-ai, then run nexusai radar star --recheck.",
       "expired": "GitHub authorization expired. Run the command again.",
       "denied": "GitHub authorization was denied.",
       "tryLater": "Radar star verification is temporarily unavailable. Try again later.",

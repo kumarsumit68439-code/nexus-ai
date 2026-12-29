@@ -468,7 +468,7 @@ Kaks NexusAI vaikeseadet võivad vaikselt saboteerida mitmetunniseid Codex CLI s
 | Seanss jätkab kontode vahetamist / viipade vahemälu järjepidevus kaob pöörete vahel | Seansi afiinsus TTL on `0` (keelatud)                                   | `sessionAffinityTtlMs`   |
 | Ühendus katkeb mõtlemise keskel ilma kliendile suunatud viipata                     | Voo jõudeoleku valvekoer tulistas 10 minuti pärast ilma ülesvoolu osata | `STREAM_IDLE_TIMEOUT_MS` |
 
-Seotud arutelud: [#7126](https://github.com/cheaper-inference/NexusAI/discussions/7126) (pika ülesande langemine), [#5718](https://github.com/cheaper-inference/NexusAI/discussions/5718) (miks afiinsus on vaikimisi välja lülitatud). Jälgimine: [#7287](https://github.com/cheaper-inference/NexusAI/issues/7287).
+Seotud arutelud: [#7126](https://github.com/kumarsumit68439-code/nexus-ai/discussions/7126) (pika ülesande langemine), [#5718](https://github.com/kumarsumit68439-code/nexus-ai/discussions/5718) (miks afiinsus on vaikimisi välja lülitatud). Jälgimine: [#7287](https://github.com/kumarsumit68439-code/nexus-ai/issues/7287).
 
 ### 1. Seansi afiinsus — ühe vestluse kinnitamine ühele kontole
 

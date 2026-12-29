@@ -22,7 +22,7 @@ Thank you for your interest in contributing! This guide covers everything you ne
 ### โคลนและติดตั้ง
 
 ```bash
-git clone https://github.com/cheaper-inference/NexusAI.git
+git clone https://github.com/kumarsumit68439-code/nexus-ai.git
 cd NexusAI
 npm ci --ignore-scripts
 npm run setup:dev
@@ -408,7 +408,7 @@ docs/
 
 6. เปิด PR และเพิ่ม `Closes #<issue>` ในคำอธิบาย
 
-[รายงานการเปลี่ยนแปลงแผนบริการฟรี](https://github.com/cheaper-inference/NexusAI/issues/new?template=free_tier_change.yml) เมื่อเปิดใช้งานการเขียนปัญหา ตัวตรวจจับรายวันจะเปิดประเด็น `catalog-drift` ที่ใครๆ สามารถรับได้
+[รายงานการเปลี่ยนแปลงแผนบริการฟรี](https://github.com/kumarsumit68439-code/nexus-ai/issues/new?template=free_tier_change.yml) เมื่อเปิดใช้งานการเขียนปัญหา ตัวตรวจจับรายวันจะเปิดประเด็น `catalog-drift` ที่ใครๆ สามารถรับได้
 
 ---
 
@@ -446,4 +446,4 @@ docs/
 - **อ้างอิง API** : ดู [`docs/reference/API_REFERENCE.md`](docs/reference/API_REFERENCE.md)
 - **เอกสารความปลอดภัย** : [`docs/security/CLI_TOKEN.md`](docs/security/CLI_TOKEN.md), [`docs/security/ROUTE_GUARD_TIERS.md`](docs/security/ROUTE_GUARD_TIERS.md), [`docs/security/ERROR_SANITIZATION.md`](docs/security/ERROR_SANITIZATION.md), [`docs/security/PUBLIC_CREDS.md`](docs/security/PUBLIC_CREDS.md)
 - **เอกสารปฏิบัติการ** : [`docs/ops/SQLITE_RUNTIME.md`](docs/ops/SQLITE_RUNTIME.md)
-- **ปัญหา** : [github.com/cheaper-inference/NexusAI/issues](https://github.com/cheaper-inference/NexusAI/issues)
+- **ปัญหา** : [github.com/kumarsumit68439-code/nexus-ai/issues](https://github.com/kumarsumit68439-code/nexus-ai/issues)

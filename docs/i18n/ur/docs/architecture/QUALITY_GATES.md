@@ -593,7 +593,7 @@ base حل نہیں کیا جا سکا۔ Exit 2 کبھی بھی documentation div
   `-- --check` کے ساتھ یہ کچھ نہیں لکھتا اور جب کوئی فائل تبدیل ہونے والی ہو یا کسی managed value کو دستی
   ترمیم درکار ہو تو ایگزٹ 1 کرتا ہے (دونوں کی فہرست دیتا ہے)؛ infrastructure کی ناکامی پر ایگزٹ 2 ہوتا ہے۔
   `--json` نتیجہ JSON کے طور پر پرنٹ کرتا ہے۔ `docker-pulls` مرحلہ Docker Hub پر
-  `diegosouzapw/nexusai` اور `cheaperinference/nexusai` کے pull counts کا مجموعہ لیتا ہے اور formatted
+  `kumarsumit68439-code/nexusai` اور `kumarsumit68439-code/nexusai` کے pull counts کا مجموعہ لیتا ہے اور formatted
   badge کو `docs/badges/docker-pulls.json` میں لکھتا ہے۔ `--check` میں یہ مرحلہ چھوڑ دیا جاتا ہے، اور
   Docker Hub کی request ناکام ہونے پر refresh موجودہ badge فائل کو برقرار رکھتے ہوئے جاری رہتا ہے۔
 - `docs/reference/derived-facts.json` ان facts کا اسنیپ شاٹ ہے جو آخری refresh نے استعمال کیے تھے۔ اسے صرف
@@ -891,7 +891,7 @@ merges کو روکتا ہے۔ چھوڑی گئی measurement DRIFT رہتی ہے�
 اور item میں "not measured" رپورٹ ہوتا ہے۔
 
 ریلیز scope **repo state پڑھتا ہے، جو schedule پر تازہ کی جاتی ہے — ہر PR پر نہیں۔**
-`gh api repos/cheaper-inference/NexusAI/code-scanning/default-setup` یہ رپورٹ کرتا ہے:
+`gh api repos/kumarsumit68439-code/nexus-ai/code-scanning/default-setup` یہ رپورٹ کرتا ہے:
 `state: configured`, `schedule: weekly`: یہ GitHub کا default-setup scan ہے، ہر push کا
 تجزیہ نہیں۔ نتیجتاً، alerts کو FIX کرنے والا PR merge ہونے کے بعد ریلیز scope اگلے
 scheduled scan تک پرانی، زیادہ count پڑھتا رہتا ہے۔ کھلے PRs کو PR scope میں جانچا جاتا ہے،

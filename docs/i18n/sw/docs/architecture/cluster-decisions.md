@@ -4,7 +4,7 @@
 
 ---
 
-**Hali:** pendekezo (linasubiri ukaguzi wa @diegosouzapw)** Tarehe:** 2026-06-20** Marejeleo:** [#3932](https://github.com/cheaper-inference/NexusAI/issues/3932), PR #4381
+**Hali:** pendekezo (linasubiri ukaguzi wa @kumarsumit68439-code)** Tarehe:** 2026-06-20** Marejeleo:** [#3932](https://github.com/kumarsumit68439-code/nexus-ai/issues/3932), PR #4381
 
 ## Kwa ufupi
 

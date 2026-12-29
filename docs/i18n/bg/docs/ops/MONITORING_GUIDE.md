@@ -215,7 +215,7 @@ livenessProbe:
 
 **недей** точка kubelet** жизненост** в `/api/monitoring/health`. Този път върши реална работа DB/monitoring и ще даде фалшиво положителен резултат при натоварване.
 
-Свързани: [#10052](https://github.com/cheaper-inference/NexusAI/issues/10052) (сонди, докато цикълът на събитията е зает), [#9685](https://github.com/cheaper-inference/NexusAI/issues/9685) / [#10055](https://github.com/cheaper-inference/NexusAI/pull/10055) (свиня за ценообразуване по каталог), [#10117](https://github.com/cheaper-inference/NexusAI/issues/10117) (свиня за броене на символи за компресиране).
+Свързани: [#10052](https://github.com/kumarsumit68439-code/nexus-ai/issues/10052) (сонди, докато цикълът на събитията е зает), [#9685](https://github.com/kumarsumit68439-code/nexus-ai/issues/9685) / [#10055](https://github.com/kumarsumit68439-code/nexus-ai/pull/10055) (свиня за ценообразуване по каталог), [#10117](https://github.com/kumarsumit68439-code/nexus-ai/issues/10117) (свиня за броене на символи за компресиране).
 
 ### systemd watchdog (замразен цикъл на събития)
 

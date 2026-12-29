@@ -16,7 +16,7 @@ import { runCli } from "../../../scripts/merge-queue/cli.mjs";
 import { loadConfig } from "../../../scripts/merge-queue/config.mjs";
 import { sha } from "./helpers/fake-github.mjs";
 
-const BASE = "release/v3.8.56";
+const BASE = "release/v1.0.0";
 const NOW = "2026-12-06T15:00:00.000Z";
 const PLAN_DIR = "pipeline/prs/1-analyzed";
 const ORIGIN_MAIN = "refs/remotes/origin/main";
@@ -112,7 +112,7 @@ async function ready({ dir, common }, args, numbers = [11, 12], env = {}) {
     baseRefName: BASE,
     headRefOid: head(number),
     isCrossRepository: number !== 10,
-    author: { login: number === 10 ? "diegosouzapw" : "contributor" },
+    author: { login: number === 10 ? "kumarsumit68439-code" : "contributor" },
     mergeable: "MERGEABLE",
     mergeStateStatus: "CLEAN",
     changedFiles: files.length,

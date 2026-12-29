@@ -4,7 +4,7 @@
 
 ---
 
-**ସ୍ଥିତି:** ପ୍ରସ୍ତାବ (@diegosouzapw ସମୀକ୍ଷାକୁ ଅପେକ୍ଷା)** ତାରିଖ:** 2026-06-20** ରେଫର୍:** [#3932](https://github.com/cheaper-inference/NexusAI/issues/3932), PR #4381
+**ସ୍ଥିତି:** ପ୍ରସ୍ତାବ (@kumarsumit68439-code ସମୀକ୍ଷାକୁ ଅପେକ୍ଷା)** ତାରିଖ:** 2026-06-20** ରେଫର୍:** [#3932](https://github.com/kumarsumit68439-code/nexus-ai/issues/3932), PR #4381
 
 ## ସଂକ୍ଷେପରେ
 

@@ -22,7 +22,7 @@ Set peraturan "Memerlukan pagar hijau pada keluaran aktif" memerlukan `Gate / CI
 2. Buka satu permintaan tarik untuk cawangan kereta api. Sahkan PR itu dengan CI penuhnya sendiri pada hujung asas semasa. Periksa semula hujung pangkal dan kepala ahli yang diluluskan sebelum mendarat. Muat semula kereta api dan CI apabila calon yang disahkan bertukar.
 3. Daratkan PR kereta api dengan komit gabungan di bawah mod baris gilir yang berkenaan. Dalam mod langsung, kaedah pendaratan `merge-ff` baris gilir mengekalkan komitmen gabungan. Ketua ahli asal boleh dihubungi dari cawangan keluaran. GitHub menandakan ahli PRs sebagai digabungkan dan komit mengekalkan pengarangnya.
 
-Contoh awam ialah [PR #21071](https://github.com/cheaper-inference/NexusAI/pull/21071). Ia menggabungkan 18 ahli PRs dan mendarat dengan komit gabungan pada 2026-11-24.
+Contoh awam ialah [PR #21071](https://github.com/kumarsumit68439-code/nexus-ai/pull/21071). Ia menggabungkan 18 ahli PRs dan mendarat dengan komit gabungan pada 2026-11-24.
 
 Penyegerakan kembali dari `main` ke cawangan keluaran seterusnya juga tiba melalui komit gabungan. Memelihara keturunan `main` diperlukan untuk penyegerakan kemudian. Lihat [Pengasingan Worktree](WORKTREE_ISOLATION.md#sync-back-landings-are-merge-commits-never-squash).
 

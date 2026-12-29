@@ -10,7 +10,7 @@
 
 ```bash
 mkdir nexusai && cd nexusai
-BASE=https://raw.githubusercontent.com/cheaper-inference/NexusAI/v3.8.56
+BASE=https://raw.githubusercontent.com/kumarsumit68439-code/nexus-ai/v1.0.0
 curl -fsSLO "$BASE/docker-compose.selfhost.yml"
 curl -fsSLO "$BASE/.env.selfhost.example"
 cp .env.selfhost.example .env      # then edit the 2 lines marked "EDIT ME"
@@ -51,7 +51,7 @@ NexusAI சுயவிவரங்களுடன் கூடிய அதி�
 
 ```bash
 mkdir nexusai && cd nexusai
-BASE=https://raw.githubusercontent.com/cheaper-inference/NexusAI/v3.8.56
+BASE=https://raw.githubusercontent.com/kumarsumit68439-code/nexus-ai/v1.0.0
 curl -fsSLO "$BASE/docker-compose.selfhost.yml"
 curl -fsSLO "$BASE/.env.selfhost.example"
 cp .env.selfhost.example .env
@@ -84,7 +84,7 @@ docker logs nexusai | grep BOOTSTRAP
 docker compose -f docker-compose.selfhost.yml up -d
 ```
 
-`cheaperinference/nexusai:latest` (மல்டி-ஆர்ச் AMD64 + ARM64, ~ 530 MB சுருக்கப்பட்டது) மற்றும் `redis:8.8.5-alpine` ஆகியவற்றை இழுக்கிறது, இரண்டையும் தொடங்கி, ஆப்ஸ் பூட் ஆகும் முன் Redis ஆரோக்கியமாக இருக்கும் வரை காத்திருக்கிறது.
+`kumarsumit68439-code/nexusai:latest` (மல்டி-ஆர்ச் AMD64 + ARM64, ~ 530 MB சுருக்கப்பட்டது) மற்றும் `redis:8.8.5-alpine` ஆகியவற்றை இழுக்கிறது, இரண்டையும் தொடங்கி, ஆப்ஸ் பூட் ஆகும் முன் Redis ஆரோக்கியமாக இருக்கும் வரை காத்திருக்கிறது.
 
 ### படி 3 — சரிபார்க்கவும் (30 வி)
 
@@ -134,7 +134,7 @@ http://127.0.0.1:20128/v1
 
 ## கொள்கலனை அளவிடுதல்
 
-படம் பின்ஸ் `NEXUSAI_MEMORY_MB=1024`. டேஷ்போர்டு மற்றும் லைட் அரட்டைக்கு இது போதும்.** குறியீட்டு முகவர்கள்** (`POST /v1/responses` இலிருந்து Claude குறியீடு, Codex, Grok, …) சுருக்கத்தின் போது பல பெரிய சூழல் வரைபடங்களைத் தக்கவைத்து, ~ 12 GiB பழைய-இடத்தில் இரண்டு ஒன்றுடன் ஒன்று நீண்ட சூழல்களில் ( [#7849](https://github.com/cheaper-inference/NexusAI/issues/7849) ) V8 ஐ நிறுத்தலாம்.
+படம் பின்ஸ் `NEXUSAI_MEMORY_MB=1024`. டேஷ்போர்டு மற்றும் லைட் அரட்டைக்கு இது போதும்.** குறியீட்டு முகவர்கள்** (`POST /v1/responses` இலிருந்து Claude குறியீடு, Codex, Grok, …) சுருக்கத்தின் போது பல பெரிய சூழல் வரைபடங்களைத் தக்கவைத்து, ~ 12 GiB பழைய-இடத்தில் இரண்டு ஒன்றுடன் ஒன்று நீண்ட சூழல்களில் ( [#7849](https://github.com/kumarsumit68439-code/nexus-ai/issues/7849) ) V8 ஐ நிறுத்தலாம்.
 
 `.env.selfhost.example` முன்னிருப்பாக `NEXUSAI_MEMORY_MB=2048` — க்கு ஒரு பாதுகாப்பான தளம் ஒரு பயனர் இயங்கும் குறியீட்டு முகவர். நீங்கள் பல மாடல்களை இணையாக (ஃப்யூஷன் காம்போஸ்) விரும்பினால் அல்லது `FATAL ERROR: Reached heap limit` அழுத்தினால் அதை உயர்த்தவும்:
 
@@ -160,7 +160,7 @@ nexusai
 மூலத்திலிருந்து (வளர்ச்சி மட்டுமே — ஒரு வரிசைப்படுத்தும் பாதை அல்ல):
 
 ```bash
-git clone https://github.com/cheaper-inference/NexusAI.git
+git clone https://github.com/kumarsumit68439-code/nexus-ai.git
 cd NexusAI
 npm install
 npm run build && npm start

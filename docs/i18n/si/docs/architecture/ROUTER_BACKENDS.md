@@ -4,7 +4,7 @@
 
 ---
 
-> **තත්ත්වය:** පිළිගත් ·** සන්දර්භය:** [#5670](https://github.com/cheaper-inference/NexusAI/issues/5670), [#5603](https://github.com/cheaper-inference/NexusAI/issues/5603) ·** කොන්ත්රාත්තුව:** `domain/routing/routerBackends.ts` (ටයිප් කළ රෙජිස්ට්‍රි — කේතය [#5868](https://github.com/cheaper-inference/NexusAI/pull/5868) සමඟ ඉඩම්)
+> **තත්ත්වය:** පිළිගත් ·** සන්දර්භය:** [#5670](https://github.com/kumarsumit68439-code/nexus-ai/issues/5670), [#5603](https://github.com/kumarsumit68439-code/nexus-ai/issues/5603) ·** කොන්ත්රාත්තුව:** `domain/routing/routerBackends.ts` (ටයිප් කළ රෙජිස්ට්‍රි — කේතය [#5868](https://github.com/kumarsumit68439-code/nexus-ai/pull/5868) සමඟ ඉඩම්)
 
 මෙම ADR `ts` (දේශීය), `bifrost`, `cliproxy`, `9router`, සහ VibeProxy-අනුකූල එන්ජින් එකිනෙක සම්බන්ධ වන ආකාරය පහළ කරයි, එබැවින් දායකයින් වාස්තු විද්‍යාත්මකව වෙනස් වූ කරුණු දෙකක් පටලවා ගැනීම නවත්වයි. එය එම ආකෘතිය සඳහා සත්‍යයේ තනි මූලාශ්‍රය ලෙස රවුටරය-පසුපෙළ-රෙජිස්ට්‍රි කාර්යය මඟින් හඳුන්වා දුන් ටයිප් කළ රෙජිස්ට්‍රිය ලේඛනගත කරයි.
 
@@ -32,7 +32,7 @@ backend එකක් නොවේ. `bifrost` එහි ප්රතිවිර�
 
 ## රෙජිස්ට්‍රි — සත්‍යයේ තනි මූලාශ්‍රය
 
-`domain/routing/routerBackends.ts` කොන්ත්‍රාත්තුව ( [#5868](https://github.com/cheaper-inference/NexusAI/pull/5868) සමඟ ඇති කේතය) සෑම එන්ජිමක්ම එහි ජීවන චක්‍රය, හැකියාවන්, සේවා අනන්‍යතාවය, පෙරනිමි වරාය, සෞඛ්‍ය වින්‍යාසය සහ ටෙලිමෙට්‍රි සහාය සමඟ එක් වරක් ප්‍රකාශ කරයි. පාරිභෝගිකයින් එක් එක් පැති කාර් විශේෂ ආවරණයක් වෙනුවට `getRouterBackend(id)`, `listRouterBackends()`, සහ `listRouterBackendsByCapability(cap)` හරහා එන්ජින් දෙස බලයි.
+`domain/routing/routerBackends.ts` කොන්ත්‍රාත්තුව ( [#5868](https://github.com/kumarsumit68439-code/nexus-ai/pull/5868) සමඟ ඇති කේතය) සෑම එන්ජිමක්ම එහි ජීවන චක්‍රය, හැකියාවන්, සේවා අනන්‍යතාවය, පෙරනිමි වරාය, සෞඛ්‍ය වින්‍යාසය සහ ටෙලිමෙට්‍රි සහාය සමඟ එක් වරක් ප්‍රකාශ කරයි. පාරිභෝගිකයින් එක් එක් පැති කාර් විශේෂ ආවරණයක් වෙනුවට `getRouterBackend(id)`, `listRouterBackends()`, සහ `listRouterBackendsByCapability(cap)` හරහා එන්ජින් දෙස බලයි.
 
 | පසුපෙළ      | ජීවන චක්රය   | සේවාව (අක්ෂය A) | රිලේ පසුපෙළ (අක්ෂ B)   | සෞඛ්යය        | පෙරනිමි වරාය |
 | ----------- | ------------ | --------------- | ---------------------- | ------------- | ------------ |
@@ -42,7 +42,7 @@ backend එකක් නොවේ. `bifrost` එහි ප්රතිවිර�
 | `9router`   | `supervised` | `9router`       | — (සපයන්නා)            | `/api/health` | 20130        |
 | `vibeproxy` | `external`   | —               | — (සැපයුම්කරු ඇඩප්ටරය) | `/v1/models`  | —            |
 
-¹ Bifrost විසින් `supervised` කාවැද්දූ සේවාවක් වෙත ප්‍රවර්ධනය කිරීම (installable/startable සිට `/api/services/bifrost/`) [#5817](https://github.com/cheaper-inference/NexusAI/pull/5817) හි නිරීක්ෂණය කෙරේ; එය ඒකාබද්ධ වන තුරු, Bifrost `external` -only වේ ( `BIFROST_BASE_URL` හරහා පමණක් ළඟා විය හැක).
+¹ Bifrost විසින් `supervised` කාවැද්දූ සේවාවක් වෙත ප්‍රවර්ධනය කිරීම (installable/startable සිට `/api/services/bifrost/`) [#5817](https://github.com/kumarsumit68439-code/nexus-ai/pull/5817) හි නිරීක්ෂණය කෙරේ; එය ඒකාබද්ධ වන තුරු, Bifrost `external` -only වේ ( `BIFROST_BASE_URL` හරහා පමණක් ළඟා විය හැක).
 
 `capabilities` (`chat`, `responses`, `streaming`, `tools`, `vision`, `oauth-backed`, `dashboard-embed`, `model-sync`, `native-hot-path`) ඇමතුම් කරුවන්ට පෙරහන් කිරීමට ඉඩ දෙන්න, එක් එක් ID ශාඛා තදින් කේතනය කරනවාට වඩා එන්ජිමකට ඇත්ත වශයෙන්ම කළ හැකි දේ.
 
@@ -100,7 +100,7 @@ backend එකක් නොවේ. `bifrost` එහි ප්රතිවිර�
   - `ts` / post-fallback: ස්වදේශික `open-sse` translator/executor නල මාර්ගය.
 - **සිසිල් කිරීම:** `bifrostCooldown.ts` හි per-`baseUrl` අසාර්ථක සිසිල් කිරීම.
 
-තේරීම වේ** අද රිලේ මට්ටමින් සියල්ල හෝ කිසිවක් නැත** — `release/v3.8.43` මත එක්-සැපයුම්කරුවෙකු හෝ එක් ඉල්ලීමක් සඳහා එන්ජින් හුවමාරුවක් නොමැත. Bifrost හරහා මැනිෆෙස්ට්-සුදුසුකම් ලත් සැපයුම්කරුවන්ට පමණක් `auto` ගමන් කිරීමට ඉඩ සලසන සයිඩ්කාර්-මැනිෆෙස්ට් කාර්යය ( [#5869](https://github.com/cheaper-inference/NexusAI/pull/5869) මැනිෆෙස්ට් + [#5870](https://github.com/cheaper-inference/NexusAI/pull/5870) `shouldTryBifrostForRequest`) මඟින් එක් ඉල්ලීමකට ගේට්ටුව එක් කෙරේ.
+තේරීම වේ** අද රිලේ මට්ටමින් සියල්ල හෝ කිසිවක් නැත** — `release/v3.8.43` මත එක්-සැපයුම්කරුවෙකු හෝ එක් ඉල්ලීමක් සඳහා එන්ජින් හුවමාරුවක් නොමැත. Bifrost හරහා මැනිෆෙස්ට්-සුදුසුකම් ලත් සැපයුම්කරුවන්ට පමණක් `auto` ගමන් කිරීමට ඉඩ සලසන සයිඩ්කාර්-මැනිෆෙස්ට් කාර්යය ( [#5869](https://github.com/kumarsumit68439-code/nexus-ai/pull/5869) මැනිෆෙස්ට් + [#5870](https://github.com/kumarsumit68439-code/nexus-ai/pull/5870) `shouldTryBifrostForRequest`) මඟින් එක් ඉල්ලීමකට ගේට්ටුව එක් කෙරේ.
 
 ## උපකරණ පුවරු ඒකාබද්ධ කිරීම
 

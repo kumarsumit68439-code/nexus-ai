@@ -15,9 +15,9 @@
 #   (c) um e-mail explicitamente aposentado (`nexusai.legacyEmail`).
 #
 # Ativação — opcional e por máquina; sem ela o gate é inerte:
-#   git config --global nexusai.expectedName  "diegosouzapw"
-#   git config --global nexusai.expectedEmail "8016841+diegosouzapw@users.noreply.github.com"
-#   git config --global --add nexusai.legacyEmail "diegosouzapw@users.noreply.github.com"
+#   git config --global nexusai.expectedName  "kumarsumit68439-code"
+#   git config --global nexusai.expectedEmail "8016841+kumarsumit68439-code@users.noreply.github.com"
+#   git config --global --add nexusai.legacyEmail "kumarsumit68439-code@users.noreply.github.com"
 
 expected_name=$(git config --get nexusai.expectedName 2>/dev/null)
 expected_email=$(git config --get nexusai.expectedEmail 2>/dev/null)

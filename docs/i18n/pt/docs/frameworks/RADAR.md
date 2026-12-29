@@ -265,7 +265,7 @@ As promoções requerem `live` no cabeçalho e devolvem `wrong_tier` para qualqu
 
 O `GET /health` do feed reporta `starGate` com `mode` (`off` ou `enforce`) e `enforceAfter` (um carimbo de data/hora ou `null`). O acesso muda apenas quando o servidor de feed define `mode` como `enforce` e qualquer carimbo de data/hora `enforceAfter` foi atingido. Com `enforceAfter` definido para `null`, a aplicação começa imediatamente.
 
-Assim que a aplicação for iniciada, as atualizações de catálogo ao vivo, promoções, ofertas e Intel exigirão uma estrela no [repositório NexusAI GitHub](https://github.com/cheaper-inference/NexusAI). As páginas públicas, totais e metodologia do catálogo, referências e saúde do feed estão abertas sem estrela. O catálogo de lançamentos também continua disponível. Routing, `/v1/models` e `auto` utilizam o catálogo de lançamento.
+Assim que a aplicação for iniciada, as atualizações de catálogo ao vivo, promoções, ofertas e Intel exigirão uma estrela no [repositório NexusAI GitHub](https://github.com/kumarsumit68439-code/nexus-ai). As páginas públicas, totais e metodologia do catálogo, referências e saúde do feed estão abertas sem estrela. O catálogo de lançamentos também continua disponível. Routing, `/v1/models` e `auto` utilizam o catálogo de lançamento.
 
 ### Autorizar e verificar
 
@@ -449,7 +449,7 @@ Todos os endpoints do Radar requerem autenticação através do `isAuthenticated
 
 ### Como enviar um lead de promoção
 
-Utilize o [formulário de promoção do Radar no GitHub](https://github.com/cheaper-inference/NexusAI/issues/new?template=promotion_lead.yml) para nos informar sobre uma oferta de fornecedor. Introduza o nome do fornecedor, o link da oferta no seu próprio website e o que a oferta inclui. Se o fornecedor não tiver uma página de oferta, crie um link para a sua página inicial e explique onde viu a oferta nos detalhes.
+Utilize o [formulário de promoção do Radar no GitHub](https://github.com/kumarsumit68439-code/nexus-ai/issues/new?template=promotion_lead.yml) para nos informar sobre uma oferta de fornecedor. Introduza o nome do fornecedor, o link da oferta no seu próprio website e o que a oferta inclui. Se o fornecedor não tiver uma página de oferta, crie um link para a sua página inicial e explique onde viu a oferta nos detalhes.
 
 Adicione a data de fim, se souber, onde viu a oferta e um link de fonte separado, se tiver um. Conclua ambas as confirmações. A caixa de seleção de recompensas é opcional. Os campos do link de referência e dos termos do programa de referência são opcionais e públicos.
 

@@ -4,7 +4,7 @@
 
 ---
 
-> **Статус:** прието ·** Контекст:** [#5670](https://github.com/cheaper-inference/NexusAI/issues/5670), [#5603](https://github.com/cheaper-inference/NexusAI/issues/5603) ·** Договор:** `domain/routing/routerBackends.ts` (въведения — код на регистъра се приземява с [#5868](https://github.com/cheaper-inference/NexusAI/pull/5868) )
+> **Статус:** прието ·** Контекст:** [#5670](https://github.com/kumarsumit68439-code/nexus-ai/issues/5670), [#5603](https://github.com/kumarsumit68439-code/nexus-ai/issues/5603) ·** Договор:** `domain/routing/routerBackends.ts` (въведения — код на регистъра се приземява с [#5868](https://github.com/kumarsumit68439-code/nexus-ai/pull/5868) )
 
 Тази ADR описва как `ts` (натив), `bifrost`, `cliproxy`, `9router` и VibeProxy-съвместими двигатели се свързват един с друг, така че участниците да спрат да смесват две неща, които са архитектурно различни. Той документира въведения регистър, въведен от работата на рутер-бекенд-регистър като единствен източник на истина за този модел.
 
@@ -32,7 +32,7 @@
 
 ## Регистърът — единствен източник на истина
 
-Договорът `domain/routing/routerBackends.ts` (кодът се приземява с [#5868](https://github.com/cheaper-inference/NexusAI/pull/5868) ) декларира всеки двигател веднъж, с неговия жизнен цикъл, възможности, идентичност на услугата, порт по подразбиране, конфигурация за изправност и поддръжка на телеметрия. Потребителите търсят двигатели чрез `getRouterBackend(id)`, `listRouterBackends()` и `listRouterBackendsByCapability(cap)` вместо да поставят в специален корпус всеки кош.
+Договорът `domain/routing/routerBackends.ts` (кодът се приземява с [#5868](https://github.com/kumarsumit68439-code/nexus-ai/pull/5868) ) декларира всеки двигател веднъж, с неговия жизнен цикъл, възможности, идентичност на услугата, порт по подразбиране, конфигурация за изправност и поддръжка на телеметрия. Потребителите търсят двигатели чрез `getRouterBackend(id)`, `listRouterBackends()` и `listRouterBackendsByCapability(cap)` вместо да поставят в специален корпус всеки кош.
 
 | Бекенд      | Жизнен цикъл | Обслужване (ос A) | Задна част на реле (ос B) | здраве        | Порт по подразбиране |
 | ----------- | ------------ | ----------------- | ------------------------- | ------------- | -------------------- |
@@ -42,7 +42,7 @@
 | `9router`   | `supervised` | `9router`         | — (доставчик)             | `/api/health` | 20130                |
 | `vibeproxy` | `external`   | —                 | — (адаптер на доставчик)  | `/v1/models`  | —                    |
 
-¹ Повишаването на Bifrost до вградена услуга на `supervised` (installable/startable от `/api/services/bifrost/`) се проследява в [#5817](https://github.com/cheaper-inference/NexusAI/pull/5817) ; докато не се слее, Bifrost е `external` -only (достъпен единствено чрез `BIFROST_BASE_URL`).
+¹ Повишаването на Bifrost до вградена услуга на `supervised` (installable/startable от `/api/services/bifrost/`) се проследява в [#5817](https://github.com/kumarsumit68439-code/nexus-ai/pull/5817) ; докато не се слее, Bifrost е `external` -only (достъпен единствено чрез `BIFROST_BASE_URL`).
 
 `capabilities` (`chat`, `responses`, `streaming`, `tools`, `vision`, `oauth-backed`, `dashboard-embed`, `model-sync`, `native-hot-path`) позволяват на повикващите да филтрират по това, което машината действително може да направи, вместо да кодира твърдо разклонения за id.
 
@@ -83,7 +83,7 @@
   - `ts` / пост-резервно: естественият тръбопровод `open-sse` translator/executor.
 - **Време за изчакване:** per-`baseUrl` неизправност охлаждане в `bifrostCooldown.ts`.
 
-Изборът е** всичко или нищо на ниво щафета днес** — няма размяна на двигател на доставчик или на заявка на `release/v3.8.43`. Входът за заявка се добавя от работата на sidecar-manifest ( [#5869](https://github.com/cheaper-inference/NexusAI/pull/5869) manifest + [#5870](https://github.com/cheaper-inference/NexusAI/pull/5870) `shouldTryBifrostForRequest`), което позволява `auto` да маршрутизира само доставчици, които отговарят на условията за манифест, през Bifrost.
+Изборът е** всичко или нищо на ниво щафета днес** — няма размяна на двигател на доставчик или на заявка на `release/v3.8.43`. Входът за заявка се добавя от работата на sidecar-manifest ( [#5869](https://github.com/kumarsumit68439-code/nexus-ai/pull/5869) manifest + [#5870](https://github.com/kumarsumit68439-code/nexus-ai/pull/5870) `shouldTryBifrostForRequest`), което позволява `auto` да маршрутизира само доставчици, които отговарят на условията за манифест, през Bifrost.
 
 ## Интеграция с таблото
 

@@ -970,7 +970,7 @@
       "notRequired": "A radarhoz jelenleg nincs szükség GitHub csillagra.",
       "forgotten": "A radarcsillag engedélyezése törölve.",
       "not_starred": "Még nem találtuk a csillagodat. Csillagozza meg a tárolót, majd ellenőrizze újra.",
-      "recheckHint": "Látogassa meg https://github.com/cheaper-inference/NexusAI,, majd futtassa az nexusai radar star --recheck.",
+      "recheckHint": "Látogassa meg https://github.com/kumarsumit68439-code/nexus-ai,, majd futtassa az nexusai radar star --recheck.",
       "expired": "GitHub engedély lejárt. Futtassa újra a parancsot.",
       "denied": "GitHub engedélyt megtagadták.",
       "tryLater": "A radarcsillag-ellenőrzés átmenetileg nem érhető el. Próbálja újra később.",

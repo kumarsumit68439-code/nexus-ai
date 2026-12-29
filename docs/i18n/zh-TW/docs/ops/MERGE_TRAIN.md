@@ -22,7 +22,7 @@
 2. 為火車分支打開一個拉取請求。在当前基本提示上使用其自己的完整CI验证该PR 。著陸前重新檢查底座尖端和經批准的成員頭。当经过验证的候选者发生变化时，刷新列车及其CI 。
 3. 在適用的佇列模式下使用合併提交來登陸PR 。在即時模式下，佇列的`merge-ff`登陸方法會保留合併提交。原始成員頭可以從發布分支存取。 GitHub將成員PRs標記為已合併，並提交保留其作者。
 
-一個公共範例是[PR #21071](https://github.com/cheaper-inference/NexusAI/pull/21071) 。它合并了 18 位PRs成员，并于 2026 年 11 月 24 日进行了合并提交。
+一個公共範例是[PR #21071](https://github.com/kumarsumit68439-code/nexus-ai/pull/21071) 。它合并了 18 位PRs成员，并于 2026 年 11 月 24 日进行了合并提交。
 
 从`main`到下一个发布分支的同步也通过合并提交实现。稍後同步需要保留`main`祖先。請參閱[工作樹隔離](WORKTREE_ISOLATION.md#sync-back-landings-are-merge-commits-never-squash)。
 

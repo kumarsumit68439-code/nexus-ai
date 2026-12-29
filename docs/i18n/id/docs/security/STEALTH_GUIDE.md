@@ -194,7 +194,7 @@ Titik sentuh:
 
 - `open-sse/executors/antigravity.ts` — dibaca `process.env.ANTIGRAVITY_CREDITS`
 - pipa kredensial `src/lib/oauth/providers/antigravity.ts` —
-- Laporan kejadian asli: Diskusi [#1183](https://github.com/cheaper-inference/NexusAI/discussions/1183)
+- Laporan kejadian asli: Diskusi [#1183](https://github.com/kumarsumit68439-code/nexus-ai/discussions/1183)
 
 ### Sespan Go TLS opsional untuk profil `cli`
 

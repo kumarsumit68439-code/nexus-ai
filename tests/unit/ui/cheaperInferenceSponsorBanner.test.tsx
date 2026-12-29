@@ -1,7 +1,7 @@
 // @vitest-environment jsdom
 /**
  * CheaperInferenceSponsorBanner — render gate (localStorage dismissal), CTA
- * pointing at the real cheaperinference.com destination, and discreet
+ * pointing at the real kumarsumit68439-code.com destination, and discreet
  * partner-link note. Mirrors kimiSponsorBanner.test.tsx, minus the version gate
  * (this banner is a durable partnership, not a time-boxed offer).
  */
@@ -10,9 +10,9 @@ import { act } from "react";
 import { createRoot } from "react-dom/client";
 import { afterEach, beforeEach, describe, expect, it, vi } from "vitest";
 
-const STORAGE_KEY = "nexusai-cheaperinference-sponsor-banner-dismissed-v1";
-const DISMISS_EVENT = "nexusai:cheaperinference-sponsor-banner-dismissed";
-const CTA_URL = "https://cheaperinference.com/?utm_source=nexusai";
+const STORAGE_KEY = "nexusai-kumarsumit68439-code-sponsor-banner-dismissed-v1";
+const DISMISS_EVENT = "nexusai:kumarsumit68439-code-sponsor-banner-dismissed";
+const CTA_URL = "https://kumarsumit68439-code.com/?utm_source=nexusai";
 
 vi.mock("next-intl", () => ({ useTranslations: () => (k: string) => k }));
 vi.mock("@/shared/components/ProviderIcon", () => ({ default: () => null }));

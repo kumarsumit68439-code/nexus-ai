@@ -2,7 +2,7 @@
 
 ## wreq-js 3.2.0 native transport
 
-OmniRoute ships `wreq-js@3.2.0` and its platform-specific native bindings for browser-
+NexusAI ships `wreq-js@3.2.0` and its platform-specific native bindings for browser-
 fingerprinted HTTP transport. The npm package and all nine binding tarballs are tied by npm SLSA
 attestations to signed tag `v3.2.0` and immutable source commit
 [`0d52d5fa252841aeef34d4d063b1766a59612bf7`](https://github.com/sqdshguy/wreq-js/commit/0d52d5fa252841aeef34d4d063b1766a59612bf7).
@@ -178,7 +178,7 @@ in any underlying brand name, logo, or trademark.
 ## theSVG provider assets
 
 At release snapshot `091589089cd134a94df9f6cdab9ba562b2cefd18`, the fixed theSVG source contained 65 byte-exact
-provider matches. After the Deepgram brand update ([#23900](https://github.com/cheaper-inference/OmniRoute/issues/23900)),
+provider matches. After the Deepgram brand update ([#23900](https://github.com/kumarsumit68439-code/nexus-ai/issues/23900)),
 64 current provider SVGs remain byte-exact matches for `public/icons/<slug>/default.svg`
 in the theSVG repository at immutable commit
 [`7870bc1c5f657d9accbb7f96cc457b8dd3363ee8`](https://github.com/GLINCKER/thesvg/tree/7870bc1c5f657d9accbb7f96cc457b8dd3363ee8).
@@ -344,7 +344,7 @@ because its matching file has no entry or license claim in the fixed registry.
 
 ### Trademark and affiliation disclaimer
 
-All brand names, logos, and trademarks are the property of their respective owners. OmniRoute uses
+All brand names, logos, and trademarks are the property of their respective owners. NexusAI uses
 these assets nominatively to identify provider integrations. There is no affiliation, sponsorship,
 or endorsement by the respective owners. Copyright provenance and source license claims do not
 provide trademark clearance; users should follow each owner's official brand guidelines.

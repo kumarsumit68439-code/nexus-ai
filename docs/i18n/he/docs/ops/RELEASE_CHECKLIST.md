@@ -36,7 +36,7 @@ npm run test:e2e           # אופציונלי אך מומלץ
 
 `npm-publish.yml` מפרסם דרך** npm Trusted Publishing (OIDC)** כברירת מחדל: עבודת `stage-npm` (מתארח ב-github) מחליפה את ה-id-token של GitHub עבור אישור npm קצר מועד עבור אותה הפעלה — אין אסימון npm ארוך טווח בסודות המאגר, ללא הנחיה 2FA, מקור מצורף. זה הסנקציות לעקוף npm עכשיו כשאסימונים שמדלגים על 2FA יוצאים לפנסיה; הוא משחזר את הזרימה האוטומטית המלאה שהיה לפרויקט עד v3.8.48 תוך שמירה על ערבות WS1.3 (אסימון דלף לא יכול לפרסם לבד — אין אסימון).
 
-**הגדרה חד פעמית (בעלים):** חבילת npmjs.com → `nexusai` → הגדרות → _Trusted Publisher_ → GitHub: בעל `diegosouzapw`, repo `NexusAI`, זרימת עבודה `npm-publish.yml` (סביבה: אין). עד שזה קיים, השלב האוטומטי נכשל עם `ENEEDAUTH`: שליחה מחדש עם `publish_mode=staged` (למטה) או `direct`.
+**הגדרה חד פעמית (בעלים):** חבילת npmjs.com → `nexusai` → הגדרות → _Trusted Publisher_ → GitHub: בעל `kumarsumit68439-code`, repo `NexusAI`, זרימת עבודה `npm-publish.yml` (סביבה: אין). עד שזה קיים, השלב האוטומטי נכשל עם `ENEEDAUTH`: שליחה מחדש עם `publish_mode=staged` (למטה) או `direct`.
 
 שלח `npm-publish.yml` על השופט המועמד עם `dry_run=true` כדי לאמת את ה-tarball שלו ולהתקין מטריצה מבלי לפרסם. סיכום הריצה מתעד את ה- SHA-256.
 
@@ -59,9 +59,9 @@ npm run test:e2e           # אופציונלי אך מומלץ
 
 **Docker Hub `latest` (נדרש בכל פרסום SemVer יציב):** זרימת העבודה `docker-publish` חייבת לתייג** שְׁנֵיהֶם** `X.Y.Z` וכאשר `should-promote-latest.sh` מסכים זהו SemVer היציב הגבוה ביותר, `:latest` עם ה** אותו עיכול** . לאחר העבודה: Hub `latest` digest שווה ל- SemVer digest החדש ו- `last_updated` עבר. אל תשאיר `:latest` על מבנה ישן יותר בזמן שהערות שחרור מדברות על תיקונים שקיימים רק ב-git. חיבור התחלה מהירה השתמש `:latest`; GitOps צריך להמשיך להצמיד `X.Y.Z`. ראה [ערוצי שחרור Docker](../guides/DOCKER_GUIDE.md#release-channels) ו- #10317.
 
-**מאגר ארגוני Docker Hub (`cheaperinference/nexusai`):** Docker Hub לא יכול להעביר מאגר בין מרחבי שמות, אז `diegosouzapw/nexusai` שומר על היסטוריית המשיכה שלו וכל מהדורה, ועבודת `mirror-org-dockerhub` של `docker-publish` מעתיקה כל גרסה שפורסמה (ו- `:latest` כאשר היא מקודמת) מ- `ghcr.io/cheaper-inference/nexusai` למאגר הארגון. זה צריך את סודות `DOCKERHUB_ORG_USERNAME` / `DOCKERHUB_ORG_TOKEN` ; בלעדיהם העבודה נשארת ירוקה עם אזהרת "Docker Hub org mirror disped" והרישום האחרים מתפרסמים כרגיל. כדי לפרסם שם גרסה שפורסמה מאוחר יותר, הפעל** פעולות → שיקוף תמונת Docker ל- Docker Hub org → הפעל את זרימת העבודה** עם `version=X.Y.Z` (ו- `promote_latest` לגרסה היציבה הגבוהה ביותר): הוא מעתיק את התמונות הקיימות, ללא בנייה מחדש. הסקירה הכללית של Docker Hub של המאגר הזה מוגדרת באופן ידני: ה- API שעורכים אותו דוחים את אסימוני הגישה של הארגון. הדבק את התוכן של `deploy/dockerhub/README.md`, אותו קובץ שזרימת העבודה של הפרסום שולחת ל- `diegosouzapw/nexusai`.
+**מאגר ארגוני Docker Hub (`kumarsumit68439-code/nexusai`):** Docker Hub לא יכול להעביר מאגר בין מרחבי שמות, אז `kumarsumit68439-code/nexusai` שומר על היסטוריית המשיכה שלו וכל מהדורה, ועבודת `mirror-org-dockerhub` של `docker-publish` מעתיקה כל גרסה שפורסמה (ו- `:latest` כאשר היא מקודמת) מ- `ghcr.io/cheaper-inference/nexusai` למאגר הארגון. זה צריך את סודות `DOCKERHUB_ORG_USERNAME` / `DOCKERHUB_ORG_TOKEN` ; בלעדיהם העבודה נשארת ירוקה עם אזהרת "Docker Hub org mirror disped" והרישום האחרים מתפרסמים כרגיל. כדי לפרסם שם גרסה שפורסמה מאוחר יותר, הפעל** פעולות → שיקוף תמונת Docker ל- Docker Hub org → הפעל את זרימת העבודה** עם `version=X.Y.Z` (ו- `promote_latest` לגרסה היציבה הגבוהה ביותר): הוא מעתיק את התמונות הקיימות, ללא בנייה מחדש. הסקירה הכללית של Docker Hub של המאגר הזה מוגדרת באופן ידני: ה- API שעורכים אותו דוחים את אסימוני הגישה של הארגון. הדבק את התוכן של `deploy/dockerhub/README.md`, אותו קובץ שזרימת העבודה של הפרסום שולחת ל- `kumarsumit68439-code/nexusai`.
 
-אותו זרימת עבודה גם מעתיקה כל מהדורה לחבילת GHCR הוותיקה `ghcr.io/diegosouzapw/nexusai` עד 2027-06-30, כך שהתקנות שעדיין מוצמדות אליה ממשיכות להתעדכן; האינדקס שלו נושא תיאור "הועבר ל- `ghcr.io/cheaper-inference/nexusai`". הוא צריך את סוד `GHCR_LEGACY_TOKEN` (אסימון גישה אישי קלאסי של `diegosouzapw` עם `write:packages`); בלעדיו, העבודה מדלגת עם אזהרת "Legacy GHCR mirror disped".
+אותו זרימת עבודה גם מעתיקה כל מהדורה לחבילת GHCR הוותיקה `ghcr.io/kumarsumit68439-code/nexusai` עד 2027-06-30, כך שהתקנות שעדיין מוצמדות אליה ממשיכות להתעדכן; האינדקס שלו נושא תיאור "הועבר ל- `ghcr.io/cheaper-inference/nexusai`". הוא צריך את סוד `GHCR_LEGACY_TOKEN` (אסימון גישה אישי קלאסי של `kumarsumit68439-code` עם `write:packages`); בלעדיו, העבודה מדלגת עם אזהרת "Legacy GHCR mirror disped".
 
 ### תמונת מועמד לשחרור קפוא
 
@@ -71,7 +71,7 @@ npm run test:e2e           # אופציונלי אך מומלץ
 
 ברגע שזרימת העבודה מגיעה לענף ברירת המחדל, [זרימת העבודה של תמונת DigitalOcean Marketplace](../../.github/workflows/digitalocean-marketplace.yml) יכולה לעקוב אחר הצלחה** פרסם ב- Docker Hub** לרוץ לתג יציב. משתנה המאגר `DO_MARKETPLACE_AUTO` כברירת מחדל לשליחה ידנית רק כאשר אינו מוגדר או `off`. השתמש `build` עבור תמונת המצב ובדיקת עשן HTTPS או `submit` כדי לשלוח גם את תמונת המצב שנבדקה לבדיקה. מריץ אוטומטית גירסאות דילוג עם תמונת מצב קיימת.
 
-שלח ידנית עם גרסת המהדורה לבנייה מחדש. ברירת המחדל `submit=false` בונה ומבחני עשן; גם `submit=true` מגיש. שני הטריגרים דורשים תקצירים תואמים עבור תג השחרור ו- `cheaperinference/nexusai:latest`. עיין [בערכת התמונות](../../deploy/digitalocean/README.md) לקבלת אישורים ואימות רישום.
+שלח ידנית עם גרסת המהדורה לבנייה מחדש. ברירת המחדל `submit=false` בונה ומבחני עשן; גם `submit=true` מגיש. שני הטריגרים דורשים תקצירים תואמים עבור תג השחרור ו- `kumarsumit68439-code/nexusai:latest`. עיין [בערכת התמונות](../../deploy/digitalocean/README.md) לקבלת אישורים ואימות רישום.
 
 ## מסלול מהיר לתיקון חם (התווית `hotfix`)
 
@@ -384,19 +384,19 @@ npm run release:dry-run-lts-cut -- --from <3.9.0-tip> # pin the source commit
 
 ```bash
 # 1. Dry-run on the current tip with rehearsal parameters
-npm run release:dry-run-lts-cut -- --target-version 3.8.58 --previous-tag v3.8.57 \
+npm run release:dry-run-lts-cut -- --target-version 3.8.58 --previous-tag v1.0.0 \
   --advisory freeze,base-green
 
 # 2. Execute against a FORK remote (origin, or any remote whose URL is the canonical
 #    repository, is refused; every step asks for confirmation on the terminal)
 git remote add rehearsal https://github.com/<you>/NexusAI.git
 node scripts/release/dry-run-lts-cut.mjs --execute --remote rehearsal \
-  --target-version 3.8.58 --previous-tag v3.8.57 --advisory freeze,base-green
+  --target-version 3.8.58 --previous-tag v1.0.0 --advisory freeze,base-green
 
 # 3. Exercise the dormant workflows in the fork (workflow_dispatch where the dry-run
 #    reports a canonical-repository pin), then roll back
 node scripts/release/dry-run-lts-cut.mjs --execute --rollback --remote rehearsal \
-  --target-version 3.8.58 --previous-tag v3.8.57 --advisory freeze,base-green
+  --target-version 3.8.58 --previous-tag v1.0.0 --advisory freeze,base-green
 ```
 
 ה-Develop Bump commit נבנה עם git plumbing (לא נוגעים בעץ עובד) ונוגע באותם חמישה קבצים כמו commit של מחזור פתוח: `package.json`, `open-sse/package.json`, `electron/package.json`, `package-lock.json` ו- `docs/openapi.yaml`. קטע `[4.0.0]` CHANGELOG ומראות ה-i18n שלו נפתחים ב- `develop` לאחר מכן, לפני PR הראשון שלו. הסקריפט אף פעם לא משתנה npm dist-tags — חזרו על אלה על חבילת שריטה.
@@ -409,7 +409,7 @@ node scripts/release/dry-run-lts-cut.mjs --execute --rollback --remote rehearsal
 gh workflow run preview-artifact.yml -f pr_number=<N>   # or add the `preview-artifact` label
 gh run download <run-id> --name preview-artifact-pr<N>-<sha7> --dir preview
 cd preview && sha256sum -c SHA256SUMS
-gh attestation verify nexusai-*.tgz --repo cheaper-inference/NexusAI
+gh attestation verify nexusai-*.tgz --repo kumarsumit68439-code/nexus-ai
 npm install -g ./nexusai-*.tgz                          # preview install
 ```
 

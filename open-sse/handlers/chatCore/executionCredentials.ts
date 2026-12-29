@@ -141,7 +141,7 @@ function shouldSurfaceRequestTargetFormat(
     case "agentrouter":
       return targetFormat === FORMATS.OPENAI || targetFormat === FORMATS.OPENAI_RESPONSES;
     // Cheaper Inference uses the request-local format for its URL, headers, and body transform.
-    case "cheaperinference":
+    case "kumarsumit68439-code":
       return true;
     // GitHub Copilot's executor consults the static model registry, so it needs the
     // per-model override to route custom Codex models to the native /responses endpoint.

@@ -8,11 +8,11 @@
 # vale a união. Editar este arquivo é mais barato do que confiar na herança implícita.
 #
 # Última reconciliação: 2026-12-03, status `indexed` (239k nodes / 953k edges numa
-# worktree limpa da release/v3.8.55), `auto_index_limit=50000`, total indexado
+# worktree limpa da release/v1.0.0), `auto_index_limit=50000`, total indexado
 # ≈20.375 arquivos (folga 2,5×). Antes desta rodada: 1,1 milhão de nodes.
 #
 # Fontes cruzadas:
-#   - `codebase-memory-mcp cli index_status --project home-diegosouzapw-dev-proxys-NexusAI`
+#   - `codebase-memory-mcp cli index_status --project home-kumarsumit68439-code-dev-proxys-NexusAI`
 #     → `not_indexed.dirs` (9 numa worktree limpa) + `not_indexed.files` (501), todos
 #       `BY DESIGN`.
 #   - `.gitignore` deste repo (5.691 B) — fonte canônica secundária.
@@ -141,7 +141,7 @@ tests/golden-set/data/
 # Logs e saida de teste
 logs/*
 test_output.log
-home-diegosouzapw-dev-automacoes-*.txt
+home-kumarsumit68439-code-dev-automacoes-*.txt
 
 # ─────────────────────────────────────────────────────────────────────────────
 # 5. Diretorios do monorepo por subprojeto (nao fazem parte do app principal)

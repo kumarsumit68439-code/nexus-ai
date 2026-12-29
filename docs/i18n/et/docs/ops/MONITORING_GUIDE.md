@@ -215,7 +215,7 @@ livenessProbe:
 
 **Ärge tehke** punkt kubelet** elavus** `/api/monitoring/health` juures. See tee teeb tõelist DB/monitoring -tööd ja on koormuse all valepositiivne.
 
-Seotud: [#10052](https://github.com/cheaper-inference/NexusAI/issues/10052) (proovid, kui sündmuse tsükkel on hõivatud), [#9685](https://github.com/cheaper-inference/NexusAI/issues/9685) / [#10055](https://github.com/cheaper-inference/NexusAI/pull/10055) (kataloogi hinnakujundus), [#10117](https://github.com/cheaper-inference/NexusAI/issues/10117) (tihendamise lubade loendus).
+Seotud: [#10052](https://github.com/kumarsumit68439-code/nexus-ai/issues/10052) (proovid, kui sündmuse tsükkel on hõivatud), [#9685](https://github.com/kumarsumit68439-code/nexus-ai/issues/9685) / [#10055](https://github.com/kumarsumit68439-code/nexus-ai/pull/10055) (kataloogi hinnakujundus), [#10117](https://github.com/kumarsumit68439-code/nexus-ai/issues/10117) (tihendamise lubade loendus).
 
 ### systemd valvekoer (külmutatud sündmuse silmus)
 

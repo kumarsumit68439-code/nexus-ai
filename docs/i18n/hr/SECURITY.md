@@ -9,7 +9,7 @@
 Ako otkrijete sigurnosnu ranjivost u NexusAI, odgovorno je prijavite:
 
 1. **DO NOT** otvorite javni GitHub problem
-2. Koristite [GitHub sigurnosne savjete](https://github.com/cheaper-inference/NexusAI/security/advisories/new)
+2. Koristite [GitHub sigurnosne savjete](https://github.com/kumarsumit68439-code/nexus-ai/security/advisories/new)
 3. Uključite: opis, korake reprodukcije i potencijalni učinak
 
 ## Vremenski okvir odgovora
@@ -37,7 +37,7 @@ Nakon 3.8.59 sljedeća je verzija** 3.9.0** , koji otvara liniju dugoročne podr
 
 - **Što `stable/v3` prima:** ispravci grešaka, sigurnosne zakrpe i ažuriranja pružatelja usluga. Nove značajke idu na v4 kanal; LTS linija je stabilnost na prvom mjestu. `npm install nexusai` ( `latest` dist-tag) ostaje na v3 tijekom cijelog v4 ciklusa.
 - **Trajanje prozora:** `stable/v3` prima** sigurnosni popravci i kritične regresije za 12 mjeseci nakon rezanja 3.9.0 ili do 90 dana nakon objave v4.0.0 kao `latest` — što god je kasnije** . Rezultirajući datum završetka bilježi se u bilješkama o izdanju 3.9.0 i u [`ROADMAP.md`](../../../ROADMAP.md) kada dođe do prekida.
-- **Prijava ranjivosti u LTS liniji:** isti kanal kao i svaka druga verzija — privatno [GitHub sigurnosno savjetovanje](https://github.com/cheaper-inference/NexusAI/security/advisories/new), nikad javno pitanje. Recite koju ste verziju testirali (na primjer `3.9.2`); popravci slijeću na `stable/v3` i proslijeđeni su na v4.
+- **Prijava ranjivosti u LTS liniji:** isti kanal kao i svaka druga verzija — privatno [GitHub sigurnosno savjetovanje](https://github.com/kumarsumit68439-code/nexus-ai/security/advisories/new), nikad javno pitanje. Recite koju ste verziju testirali (na primjer `3.9.2`); popravci slijeću na `stable/v3` i proslijeđeni su na v4.
 - **Sigurnosna baza na LTS rezu:** izmjereno stanje skenera, zaštita rute i dokazi javne vjerodajnice bilježe se u [`docs/security/LTS_SECURITY_BASELINE.md`](../../security/LTS_SECURITY_BASELINE.md).
 
 ---
@@ -202,7 +202,7 @@ docker run -d \
   -e JWT_SECRET="$(openssl rand -base64 48)" \
   -e API_KEY_SECRET="$(openssl rand -hex 32)" \
   -e STORAGE_ENCRYPTION_KEY="$(openssl rand -hex 32)" \
-  cheaperinference/nexusai:latest
+  kumarsumit68439-code/nexusai:latest
 ```
 
 ---

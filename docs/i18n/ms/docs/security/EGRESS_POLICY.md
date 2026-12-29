@@ -55,7 +55,7 @@ export function parseProxyFamily(value: unknown): ProxyFamily {
 
 ## Mengapa Ia Wujud
 
-Diperkenalkan dalam PR [#3777](https://github.com/cheaper-inference/NexusAI/pull/3777). Masalah motivasi:
+Diperkenalkan dalam PR [#3777](https://github.com/kumarsumit68439-code/nexus-ai/pull/3777). Masalah motivasi:
 
 | Masalah                                           | Perkara yang dibetulkan oleh arahan itu                                                                                                                                                                                                                                                                                                                                                  |
 | ------------------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |

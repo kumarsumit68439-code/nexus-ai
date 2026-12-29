@@ -39,7 +39,7 @@ NexusAI доставя междуплатформено настолно при�
 | `electron-builder`     | `^26.18.0`                                                                     |
 | `electron-updater`     | `^6.8.11`                                                                      |
 | `better-sqlite3`       | root `^13.0.3` (Node-API изгражда предварително — без преизграждане Electron ) |
-| Версия на приложението | `3.8.56`                                                                       |
+| Версия на приложението | `1.0.0`                                                                       |
 | ID на приложението     | `online.nexusai.desktop`                                                     |
 | Име на продукта        | `NexusAI`                                                                    |
 
@@ -208,7 +208,7 @@ spawn(process.execPath, [serverScript], {
 
 ## Автоматична актуализация
 
-Използва `electron-updater` с доставчика GitHub (`cheaper-inference/NexusAI`).
+Използва `electron-updater` с доставчика GitHub (`kumarsumit68439-code/nexus-ai`).
 
 - `autoDownload = false`, `autoInstallOnAppQuit = true`
 - Събития, препратени към рендъра чрез `update-status` IPC: `checking`, `available`, `not-available`, `downloading` (с `percent`), `downloaded`, `error`
@@ -327,7 +327,7 @@ AppImage подписването не е задължително — set `LINU
 - `NexusAI-X.Y.Z-mac.dmg`, `NexusAI-X.Y.Z-arm64-mac.dmg` (macOS)
 - `NexusAI-X.Y.Z.AppImage`, `nexusai-desktop_X.Y.Z_amd64.deb` (Linux)
 
-Изданията се публикуват в GitHub Releases (`cheaper-inference/NexusAI`), където също `electron-updater` проверява за нови версии.
+Изданията се публикуват в GitHub Releases (`kumarsumit68439-code/nexus-ai`), където също `electron-updater` проверява за нови версии.
 
 ## Отстраняване на неизправности
 

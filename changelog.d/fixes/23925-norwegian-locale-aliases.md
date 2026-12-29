@@ -1,1 +1,1 @@
-- **fix(i18n):** Systems and browsers set to Norwegian Bokmål or Nynorsk (`nb`, `nn`) now get the Norwegian CLI and dashboard instead of English ([#23925](https://github.com/cheaper-inference/NexusAI/pull/23925))
+- **fix(i18n):** Systems and browsers set to Norwegian Bokmål or Nynorsk (`nb`, `nn`) now get the Norwegian CLI and dashboard instead of English ([#23925](https://github.com/kumarsumit68439-code/nexus-ai/pull/23925))

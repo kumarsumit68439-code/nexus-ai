@@ -4,7 +4,7 @@
 
 ---
 
-> **Trạng thái:** Đã chấp nhận ·** Bối cảnh:** [#5670](https://github.com/cheaper-inference/NexusAI/issues/5670), [#5603](https://github.com/cheaper-inference/NexusAI/issues/5603) ·** Hợp đồng:** `domain/routing/routerBackends.ts` (đăng ký đã nhập mã — có [#5868](https://github.com/cheaper-inference/NexusAI/pull/5868) )
+> **Trạng thái:** Đã chấp nhận ·** Bối cảnh:** [#5670](https://github.com/kumarsumit68439-code/nexus-ai/issues/5670), [#5603](https://github.com/kumarsumit68439-code/nexus-ai/issues/5603) ·** Hợp đồng:** `domain/routing/routerBackends.ts` (đăng ký đã nhập mã — có [#5868](https://github.com/kumarsumit68439-code/nexus-ai/pull/5868) )
 
 ADR này xác định mối liên hệ giữa các công cụ tương thích với `ts` (gốc), `bifrost`, `cliproxy`, `9router` và VibeProxy, vì vậy những người đóng góp ngừng kết hợp hai thứ khác biệt về mặt kiến trúc. Nó ghi lại sổ đăng ký đã đánh máy được giới thiệu bởi công việc đăng ký phụ trợ bộ định tuyến như là nguồn thông tin chính xác duy nhất cho mô hình đó.
 
@@ -25,7 +25,7 @@ Sai lầm cần tránh: coi "dịch vụ nhúng" và "backend định tuyến" l
 
 ## Cơ quan đăng ký — nguồn duy nhất của sự thật
 
-Hợp đồng `domain/routing/routerBackends.ts` (mã có [#5868](https://github.com/cheaper-inference/NexusAI/pull/5868) ) khai báo mọi công cụ một lần, với vòng đời, khả năng, nhận dạng dịch vụ, cổng mặc định, cấu hình tình trạng và hỗ trợ đo từ xa. Người tiêu dùng tra cứu động cơ thông qua `getRouterBackend(id)`, `listRouterBackends()` và `listRouterBackendsByCapability(cap)` thay vì vỏ đặc biệt cho mỗi sidecar.
+Hợp đồng `domain/routing/routerBackends.ts` (mã có [#5868](https://github.com/kumarsumit68439-code/nexus-ai/pull/5868) ) khai báo mọi công cụ một lần, với vòng đời, khả năng, nhận dạng dịch vụ, cổng mặc định, cấu hình tình trạng và hỗ trợ đo từ xa. Người tiêu dùng tra cứu động cơ thông qua `getRouterBackend(id)`, `listRouterBackends()` và `listRouterBackendsByCapability(cap)` thay vì vỏ đặc biệt cho mỗi sidecar.
 
 | Phần phụ trợ | Vòng đời     | Dịch vụ (trục A) | Phần phụ trợ rơle (trục B)     | Sức khỏe      | Cổng mặc định |
 | ------------ | ------------ | ---------------- | ------------------------------ | ------------- | ------------- |
@@ -35,7 +35,7 @@ Hợp đồng `domain/routing/routerBackends.ts` (mã có [#5868](https://github
 | `9router`    | `supervised` | `9router`        | — (nhà cung cấp)               | `/api/health` | 20130         |
 | `vibeproxy`  | `external`   | —                | — (bộ chuyển đổi nhà cung cấp) | `/v1/models`  | —             |
 
-¹ Quảng cáo của Biblast lên dịch vụ nhúng `supervised` (installable/startable từ `/api/services/bifrost/`) được theo dõi trong [#5817](https://github.com/cheaper-inference/NexusAI/pull/5817) ; cho đến khi hợp nhất, Biblast là `external` -only (chỉ có thể truy cập thông qua `BIFROST_BASE_URL`).
+¹ Quảng cáo của Biblast lên dịch vụ nhúng `supervised` (installable/startable từ `/api/services/bifrost/`) được theo dõi trong [#5817](https://github.com/kumarsumit68439-code/nexus-ai/pull/5817) ; cho đến khi hợp nhất, Biblast là `external` -only (chỉ có thể truy cập thông qua `BIFROST_BASE_URL`).
 
 `capabilities` (`chat`, `responses`, `streaming`, `tools`, `vision`, `oauth-backed`, `dashboard-embed`, `model-sync`, `native-hot-path`) cho phép người gọi lọc theo những gì một công cụ thực sự có thể làm thay vì mã hóa cứng các nhánh cho mỗi id.
 
@@ -93,7 +93,7 @@ Chỉ đường dẫn proxy chuyển tiếp `/api/v1/relay/chat/completions` ch�
   - `ts` /hậu dự phòng: đường dẫn `open-sse` translator/executor gốc.
 - **Thời gian hồi chiêu:** thời gian hồi chiêu lỗi per-`baseUrl` bằng `bifrostCooldown.ts`.
 
-Lựa chọn là** tất cả hoặc không có gì ở cấp độ chuyển tiếp ngày hôm nay** — không có trao đổi công cụ theo nhà cung cấp hoặc theo yêu cầu trên `release/v3.8.43`. Cổng theo yêu cầu đang được thêm vào bởi công việc sidecar-manifest ( [#5869](https://github.com/cheaper-inference/NexusAI/pull/5869) + [#5870](https://github.com/cheaper-inference/NexusAI/pull/5870) `shouldTryBifrostForRequest`), cho phép `auto` chỉ định tuyến các nhà cung cấp đủ điều kiện trong bảng kê khai thông qua Biblast.
+Lựa chọn là** tất cả hoặc không có gì ở cấp độ chuyển tiếp ngày hôm nay** — không có trao đổi công cụ theo nhà cung cấp hoặc theo yêu cầu trên `release/v3.8.43`. Cổng theo yêu cầu đang được thêm vào bởi công việc sidecar-manifest ( [#5869](https://github.com/kumarsumit68439-code/nexus-ai/pull/5869) + [#5870](https://github.com/kumarsumit68439-code/nexus-ai/pull/5870) `shouldTryBifrostForRequest`), cho phép `auto` chỉ định tuyến các nhà cung cấp đủ điều kiện trong bảng kê khai thông qua Biblast.
 
 ## Tích hợp dashboard
 

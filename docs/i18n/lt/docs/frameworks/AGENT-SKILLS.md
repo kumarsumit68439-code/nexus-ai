@@ -17,7 +17,7 @@ Kataloge yra** 45 Agento įgūdžiai** (23 REST API + 21 CLI + 1 konfigūravimo 
 - A** kanoninis ID** (`omni-auth`, `cli-serve` ir kt.)
 - A**SKILL.md** failas `skills/{id}/SKILL.md` su YAML frontmatter (`name`, `description`) + rich markdown body
 - **REST galiniai taškai** (API įgūdžiai) arba**CLI subkomandos** (CLI įgūdžius), gautus iš OpenAPI spec ir CLI registro
-- A**GitHub raw URL** tiesioginiam atsisiuntimui: `https://raw.githubusercontent.com/cheaper-inference/NexusAI/refs/heads/main/skills/{id}/SKILL.md`
+- A**GitHub raw URL** tiesioginiam atsisiuntimui: `https://raw.githubusercontent.com/kumarsumit68439-code/nexus-ai/refs/heads/main/skills/{id}/SKILL.md`
 
 ---
 
@@ -243,7 +243,7 @@ table = resp.json()["result"]["artifacts"][0]["content"]
 ### 4. Tiesioginis GitHub neapdorotas gavimas (nereikia serverio)
 
 ```bash
-BASE="https://raw.githubusercontent.com/cheaper-inference/NexusAI/refs/heads/main/skills"
+BASE="https://raw.githubusercontent.com/kumarsumit68439-code/nexus-ai/refs/heads/main/skills"
 curl "${BASE}/omni-providers/SKILL.md"
 ```
 

@@ -49,7 +49,7 @@ export function SkillPreviewPane({
 
   const handleCopyRawUrl = useCallback(async () => {
     if (!skillId) return;
-    const rawUrl = `https://raw.githubusercontent.com/cheaper-inference/NexusAI/refs/heads/main/skills/${skillId}/SKILL.md`;
+    const rawUrl = `https://raw.githubusercontent.com/kumarsumit68439-code/nexus-ai/refs/heads/main/skills/${skillId}/SKILL.md`;
     try {
       await navigator.clipboard.writeText(rawUrl);
     } catch {
@@ -58,7 +58,7 @@ export function SkillPreviewPane({
   }, [skillId]);
 
   const githubUrl = skillId
-    ? `https://github.com/cheaper-inference/NexusAI/blob/main/skills/${skillId}/SKILL.md`
+    ? `https://github.com/kumarsumit68439-code/nexus-ai/blob/main/skills/${skillId}/SKILL.md`
     : null;
 
   // Empty state

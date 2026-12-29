@@ -84,7 +84,7 @@ Pasovi na ravni bajtov omejujejo pomnilniško zahtevno pot razčlenjevanja/stisk
 
 ## 4. Enoprocesni dolgi `/v1/responses` (zdrava višina)
 
-[#10437](https://github.com/cheaper-inference/NexusAI/pull/10437) je dodal `tryAcquireHealthyHeadroom` tako da je druga strukturno težka zahteva sprejeta, ko je kopica pod `NEXUSAI_CHAT_ADMISSION_HEAP_SHED_RATIO`. Pot BYTE ki jo uporablja `admitChatRequest` (telesa ≥ `NEXUSAI_CHAT_LARGE_BODY_BYTES`, privzeto 256 KiB, vključno z `POST /v1/responses`), uporablja** enako** pobegniti.
+[#10437](https://github.com/kumarsumit68439-code/nexus-ai/pull/10437) je dodal `tryAcquireHealthyHeadroom` tako da je druga strukturno težka zahteva sprejeta, ko je kopica pod `NEXUSAI_CHAT_ADMISSION_HEAP_SHED_RATIO`. Pot BYTE ki jo uporablja `admitChatRequest` (telesa ≥ `NEXUSAI_CHAT_LARGE_BODY_BYTES`, privzeto 256 KiB, vključno z `POST /v1/responses`), uporablja** enako** pobegniti.
 
 To je podprto** enoprocesni** recept za več kot dva hkratna dolga SSE `/v1/responses`: povečajte primarni + zdrav prostor le toliko, kolikor dovoljujeta kopica in proračun v bajtu za celoten proces (`NEXUSAI_CHAT_MAX_INFLIGHT_BYTES` / #10110). Na desetine dolgih odjemalcev SSE (40–50) je tisto vprašanje proračuna pomnilnika, ne stroga omejitev izdelka »največ 2«. Kopica pod pritiskom se še vedno razprši z `503` ki ga je mogoče znova poskusiti, tako da se #7849 ne vrne.
 

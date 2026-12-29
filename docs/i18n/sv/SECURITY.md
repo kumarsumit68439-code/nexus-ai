@@ -9,7 +9,7 @@
 Om du upptäcker en säkerhetsbrist i NexusAI, vänligen rapportera det på ett ansvarsfullt sätt:
 
 1. **DO NOT** öppna ett offentligt GitHub problem
-2. Använd [GitHub Security Advisories](https://github.com/cheaper-inference/NexusAI/security/advisories/new)
+2. Använd [GitHub Security Advisories](https://github.com/kumarsumit68439-code/nexus-ai/security/advisories/new)
 3. Inkludera: beskrivning, reproduktionssteg och potentiell påverkan
 
 ## Tidsplan för hantering
@@ -37,7 +37,7 @@ Efter 3.8.59 är nästa version** 3.9.0** , som öppnar den långsiktiga support
 
 - **Vad `stable/v3` tar emot:** buggfixar, säkerhetskorrigeringar och leverantörsuppdateringar. Nya funktioner går till v4-kanalen; LTS linjen är stabilitet först. `npm install nexusai` ( `latest` dist-taggen) stannar på v3 under hela v4-cykeln.
 - **Fönsterlängd:** `stable/v3` tar emot** säkerhetskorrigeringar och kritiska regressioner i 12 månader efter 3.9.0-klippet, eller till 90 dagar efter att v4.0.0 har publicerats som `latest` — beroende på vilket som inträffar senare** . Det resulterande slutdatumet registreras i 3.9.0 release notes och i [`ROADMAP.md`](../../../ROADMAP.md) när klippet sker.
-- **Rapportera en sårbarhet i LTS raden:** samma kanal som alla andra versioner — en privat [GitHub säkerhetsrådgivning](https://github.com/cheaper-inference/NexusAI/security/advisories/new), aldrig ett offentligt problem. Säg vilken version du testade (till exempel `3.9.2`); fixar landar på `stable/v3` och vidareporteras till v4.
+- **Rapportera en sårbarhet i LTS raden:** samma kanal som alla andra versioner — en privat [GitHub säkerhetsrådgivning](https://github.com/kumarsumit68439-code/nexus-ai/security/advisories/new), aldrig ett offentligt problem. Säg vilken version du testade (till exempel `3.9.2`); fixar landar på `stable/v3` och vidareporteras till v4.
 - **Säkerhetsbaslinje vid LTS cut:** uppmätt skannertillstånd, ruttskyddsbevis och offentliga bevis registreras i [`docs/security/LTS_SECURITY_BASELINE.md`](../../security/LTS_SECURITY_BASELINE.md).
 
 ---
@@ -202,7 +202,7 @@ docker run -d \
   -e JWT_SECRET="$(openssl rand -base64 48)" \
   -e API_KEY_SECRET="$(openssl rand -hex 32)" \
   -e STORAGE_ENCRYPTION_KEY="$(openssl rand -hex 32)" \
-  cheaperinference/nexusai:latest
+  kumarsumit68439-code/nexusai:latest
 ```
 
 ---

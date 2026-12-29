@@ -89,7 +89,7 @@ flyctl version
 ### 4.1 Klónozza a kódot, és lépjen be a könyvtárba
 
 ```powershell
-git clone https://github.com/cheaper-inference/NexusAI.git
+git clone https://github.com/kumarsumit68439-code/nexus-ai.git
 cd NexusAI
 ```
 
@@ -293,7 +293,7 @@ A Fly automatikusan elvégzi a gépek folyamatos frissítését.
 
 ### 9.1 Az Upstream adattár frissítéseinek követése a Fork `fly.toml` megőrzése mellett
 
-Ha az aktuális tárhely egy elágazás, és szinkronizálni szeretné a frissítéseket az upstream `https://github.com/cheaper-inference/NexusAI`, kövesse az alábbi munkafolyamatot.
+Ha az aktuális tárhely egy elágazás, és szinkronizálni szeretné a frissítéseket az upstream `https://github.com/kumarsumit68439-code/nexus-ai`, kövesse az alábbi munkafolyamatot.
 
 Először ellenőrizze a távirányítókat:
 
@@ -309,7 +309,7 @@ Látnod kell legalább:
 Ha `upstream` nincs konfigurálva, adja hozzá:
 
 ```powershell
-git remote add upstream https://github.com/cheaper-inference/NexusAI.git
+git remote add upstream https://github.com/kumarsumit68439-code/nexus-ai.git
 ```
 
 Mielőtt szinkronizálna az upstream szolgáltatással, kérje le a legújabb véglegesítéseket és címkéket:

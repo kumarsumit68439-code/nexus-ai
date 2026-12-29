@@ -426,7 +426,7 @@ NexusAI 더 이상 필요하지 않은 경우 깔끔하게 제거할 수 있는 
 ### VPS 배포
 
 ```bash
-git clone https://github.com/cheaper-inference/NexusAI.git
+git clone https://github.com/kumarsumit68439-code/nexus-ai.git
 cd NexusAI && npm install && npm run build
 
 export JWT_SECRET="your-secure-secret-change-this"
@@ -508,8 +508,8 @@ depends="openssl"
 short_desc="Universal AI gateway with smart routing for multiple LLM providers"
 maintainer="zenobit <zenobit@disroot.org>"
 license="MIT"
-homepage="https://github.com/cheaper-inference/NexusAI"
-distfiles="https://github.com/cheaper-inference/NexusAI/archive/refs/tags/v${version}.tar.gz"
+homepage="https://github.com/kumarsumit68439-code/nexus-ai"
+distfiles="https://github.com/kumarsumit68439-code/nexus-ai/archive/refs/tags/v${version}.tar.gz"
 checksum=009400afee90a9f32599d8fe734145cfd84098140b7287990183dde45ae2245b
 system_accounts="_nexusai"
 nexusai_homedir="/var/lib/nexusai"

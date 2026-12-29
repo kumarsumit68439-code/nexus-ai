@@ -17,7 +17,7 @@
 - ಎ** ಅಂಗೀಕೃತ ID** (`omni-auth`, `cli-serve`, ಇತ್ಯಾದಿ.)
 - ಎ**SKILL.md** YAML ಫ್ರಂಟ್ಮ್ಯಾಟರ್ (`name`, `description`) + ರಿಚ್ ಮಾರ್ಕ್ಡೌನ್ ದೇಹದೊಂದಿಗೆ `skills/{id}/SKILL.md` ನಲ್ಲಿ ಫೈಲ್ ಮಾಡಿ
 - **REST ಅಂತಿಮ ಬಿಂದುಗಳು** (API ಕೌಶಲ್ಯಗಳು) ಅಥವಾ**CLI ಉಪಕಮಾಂಡ್ಗಳು** (CLI ಕೌಶಲ್ಯಗಳು) OpenAPI ಸ್ಪೆಕ್ ಮತ್ತು CLI ರಿಜಿಸ್ಟ್ರಿಯಿಂದ ಪಡೆಯಲಾಗಿದೆ
-- ಎ**GitHub ಕಚ್ಚಾ URL** ಲೈವ್ ತರಲು: `https://raw.githubusercontent.com/cheaper-inference/NexusAI/refs/heads/main/skills/{id}/SKILL.md`
+- ಎ**GitHub ಕಚ್ಚಾ URL** ಲೈವ್ ತರಲು: `https://raw.githubusercontent.com/kumarsumit68439-code/nexus-ai/refs/heads/main/skills/{id}/SKILL.md`
 
 ---
 
@@ -243,7 +243,7 @@ table = resp.json()["result"]["artifacts"][0]["content"]
 ### 4. ನೇರ GitHub ಕಚ್ಚಾ ಪಡೆಯುವಿಕೆ (ಯಾವುದೇ ಸರ್ವರ್ ಅಗತ್ಯವಿಲ್ಲ)
 
 ```bash
-BASE="https://raw.githubusercontent.com/cheaper-inference/NexusAI/refs/heads/main/skills"
+BASE="https://raw.githubusercontent.com/kumarsumit68439-code/nexus-ai/refs/heads/main/skills"
 curl "${BASE}/omni-providers/SKILL.md"
 ```
 

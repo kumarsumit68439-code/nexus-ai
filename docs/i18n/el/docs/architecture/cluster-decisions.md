@@ -4,7 +4,7 @@
 
 ---
 
-**Κατάσταση:** πρόταση (εν αναμονή της κριτικής @diegosouzapw)** Ημερομηνία:** 2026-06-20** Σχετ.:** [#3932](https://github.com/cheaper-inference/NexusAI/issues/3932), PR #4381
+**Κατάσταση:** πρόταση (εν αναμονή της κριτικής @kumarsumit68439-code)** Ημερομηνία:** 2026-06-20** Σχετ.:** [#3932](https://github.com/kumarsumit68439-code/nexus-ai/issues/3932), PR #4381
 
 ## TL;DR
 

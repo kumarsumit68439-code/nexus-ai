@@ -68,7 +68,7 @@ padà sí online fúnra rẹ̀.
 sílẹ̀ láàyè nígbà tí unit kan bá dúró tàbí tún bẹ̀rẹ̀ — build aláìní-olùtọ́jú náà
 máa ń bá a lọ ní jíjẹ RAM àti CPU láìsí job tí a so mọ́ ọn. Gbogbo unit NexusAI
 ní drop-in kan
-(`/etc/systemd/system/actions.runner.diegosouzapw-NexusAI.<name>.service.d/10-killmode.conf`)
+(`/etc/systemd/system/actions.runner.kumarsumit68439-code-NexusAI.<name>.service.d/10-killmode.conf`)
 pẹ̀lú `KillMode=mixed`: SIGTERM sí listener lákọ̀ọ́kọ́, lẹ́yìn náà SIGKILL sí gbogbo
 cgroup ní `TimeoutStop`. Yóò bẹ̀rẹ̀ sí í ṣiṣẹ́ nígbà tí unit náà bá tún bẹ̀rẹ̀ lẹ́ẹ̀kan
 sí i — tún **runner kan ṣoṣo** bẹ̀rẹ̀ lẹ́ẹ̀kan, nígbà tí kò bá ṣiṣẹ́ nìkan, kí àyẹ̀wò

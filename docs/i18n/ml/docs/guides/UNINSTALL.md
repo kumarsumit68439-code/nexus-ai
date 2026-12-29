@@ -71,7 +71,7 @@ claude -p "say hello"
 
 > NexusAI പ്രവർത്തിക്കുമ്പോൾ ആദ്യം [ക്ലയൻ്റ് കോൺഫിഗറേഷൻ പഴയപടിയാക്കുക](#revert-client-configuration).
 
-ഒരു ആഗോള npm ഇൻസ്റ്റാളിന് `nexusai uninstall` കമാൻഡ് ഉണ്ട് (v3.8.56 +). `nexusai` PM2 പ്രോസസ്സ് ഉണ്ടെങ്കിൽ അത് ഇല്ലാതാക്കുകയും ആഗോള npm പാക്കേജ് നീക്കം ചെയ്യുകയും ചെയ്യുന്നു. ഒരു സോഴ്സ് ചെക്ക്ഔട്ടിൽ നിന്ന്, അതേ അൺഇൻസ്റ്റാളർ `npm run uninstall`, `npm run uninstall:full` ആയി പ്രവർത്തിക്കുന്നു. `npm run uninstall` ആഗോള പാക്കേജ് ഒഴിവാക്കുന്നു, അതിനാൽ `npm uninstall -g nexusai` ഉപയോഗിച്ച് ഒന്ന് നീക്കം ചെയ്യുക.
+ഒരു ആഗോള npm ഇൻസ്റ്റാളിന് `nexusai uninstall` കമാൻഡ് ഉണ്ട് (v1.0.0 +). `nexusai` PM2 പ്രോസസ്സ് ഉണ്ടെങ്കിൽ അത് ഇല്ലാതാക്കുകയും ആഗോള npm പാക്കേജ് നീക്കം ചെയ്യുകയും ചെയ്യുന്നു. ഒരു സോഴ്സ് ചെക്ക്ഔട്ടിൽ നിന്ന്, അതേ അൺഇൻസ്റ്റാളർ `npm run uninstall`, `npm run uninstall:full` ആയി പ്രവർത്തിക്കുന്നു. `npm run uninstall` ആഗോള പാക്കേജ് ഒഴിവാക്കുന്നു, അതിനാൽ `npm uninstall -g nexusai` ഉപയോഗിച്ച് ഒന്ന് നീക്കം ചെയ്യുക.
 
 ### നിങ്ങളുടെ ഡാറ്റ സൂക്ഷിക്കുക
 
@@ -139,9 +139,9 @@ docker rm nexusai
 docker volume rm nexusai-data
 
 # (Optional) Remove the image
-docker rmi cheaperinference/nexusai:latest
+docker rmi kumarsumit68439-code/nexusai:latest
 # Older installs pulled the legacy name:
-docker rmi diegosouzapw/nexusai:latest
+docker rmi kumarsumit68439-code/nexusai:latest
 ```
 
 ### Docker രചിക്കുക

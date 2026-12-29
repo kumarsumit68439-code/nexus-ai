@@ -23,7 +23,7 @@
 
 services:
   nexusai:
-    image: cheaperinference/nexusai:latest
+    image: kumarsumit68439-code/nexusai:latest
     container_name: nexusai
     environment:
       - NEXUSAI_DIRECT_HEADERS_TIMEOUT_MS=${NEXUSAI_DIRECT_HEADERS_TIMEOUT_MS:-300000}

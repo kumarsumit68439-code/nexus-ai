@@ -42,10 +42,10 @@ it("shows the asterisk headline, the star invite, and the real figure in its not
       .closest("strong, [data-value-format]")
   ).toBeNull();
   expect(screen.getByRole("link", { name: "Unlock with GitHub" }).getAttribute("href")).toBe(
-    "https://github.com/cheaper-inference/NexusAI"
+    "https://github.com/kumarsumit68439-code/nexus-ai"
   );
   expect(screen.getByRole("link", { name: "How we count →" }).getAttribute("href")).toBe(
-    "https://github.com/cheaper-inference/NexusAI/blob/main/docs/reference/FREE_TIERS.md#how-we-count"
+    "https://github.com/kumarsumit68439-code/nexus-ai/blob/main/docs/reference/FREE_TIERS.md#how-we-count"
   );
   const details = container.querySelector("details");
   expect(details?.open).toBe(false);

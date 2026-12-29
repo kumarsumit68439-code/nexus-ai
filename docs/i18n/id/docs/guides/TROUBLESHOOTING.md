@@ -226,7 +226,7 @@ File yang ditandai adalah bagian stok dari dependensi sumber terbuka yang dinyat
      [System.IO.File]::ReadAllBytes("$PWD\NexusAI.Setup.<version>.exe"))
    [Convert]::ToBase64String($b)
    ```
-   Outputnya harus cocok `latest.yml` → `sha512`. Jika tidak, hapus file dan unduh ulang hanya dari [halaman rilis GitHub](https://github.com/cheaper-inference/NexusAI/releases).
+   Outputnya harus cocok `latest.yml` → `sha512`. Jika tidak, hapus file dan unduh ulang hanya dari [halaman rilis GitHub](https://github.com/kumarsumit68439-code/nexus-ai/releases).
 2. **Pulihkan + kecualikan** — memulihkan item yang dibatalkan dari karantina dan menambahkan pengecualian untuk `%LOCALAPPDATA%\Programs\NexusAI` (Pengaturan Kaspersky → → Ancaman dan Pengecualian), lalu instal ulang.
 3. **Laporkan positif palsu** — <https://opentip.kaspersky.com/>. Laporan FP yang dikirimkan pengguna benar-benar mempercepat proses pemberian izin.
 
@@ -410,7 +410,7 @@ lihat [`docs/guides/KIRO_SETUP.md`](./KIRO_SETUP.md).
 2. **Perbaikan permanen:** Bind ke IPv4 secara eksplisit dengan menggunakan `-p 127.0.0.1:20128:20128` dalam perintah `docker run` Anda:
    ```bash
    docker run -d --name nexusai --restart unless-stopped --stop-timeout 40 \
-     -p 127.0.0.1:20128:20128 -v nexusai-data:/app/data cheaperinference/nexusai:latest
+     -p 127.0.0.1:20128:20128 -v nexusai-data:/app/data kumarsumit68439-code/nexusai:latest
    ```
    Ini memaksa binding IPv4 dan juga mencegah proxy terekspos pada semua antarmuka host.
 
@@ -821,7 +821,7 @@ Gejala lebih lanjut:
 
 ## Masih Terjebak?
 
-- **Masalah GitHub** : [github.com/cheaper-inference/NexusAI/issues](https://github.com/cheaper-inference/NexusAI/issues)
+- **Masalah GitHub** : [github.com/kumarsumit68439-code/nexus-ai/issues](https://github.com/kumarsumit68439-code/nexus-ai/issues)
 - **Arsitektur** : Lihat [`docs/architecture/ARCHITECTURE.md`](../architecture/ARCHITECTURE.md) untuk detail internal
 - **Referensi API** : Lihat [`docs/reference/API_REFERENCE.md`](../reference/API_REFERENCE.md) untuk semua titik akhir
 - **Dasbor Kesehatan** : Memeriksa** Dasbor → Kesehatan** untuk status sistem waktu nyata

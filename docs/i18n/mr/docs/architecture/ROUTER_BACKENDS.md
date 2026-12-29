@@ -4,7 +4,7 @@
 
 ---
 
-> **स्थिती:** स्वीकारले ·** संदर्भ:** [#5670](https://github.com/cheaper-inference/NexusAI/issues/5670), [#5603](https://github.com/cheaper-inference/NexusAI/issues/5603) ·** करार:** `domain/routing/routerBackends.ts` (टाइप केलेली रजिस्ट्री — कोड [#5868](https://github.com/cheaper-inference/NexusAI/pull/5868) सह उतरते)
+> **स्थिती:** स्वीकारले ·** संदर्भ:** [#5670](https://github.com/kumarsumit68439-code/nexus-ai/issues/5670), [#5603](https://github.com/kumarsumit68439-code/nexus-ai/issues/5603) ·** करार:** `domain/routing/routerBackends.ts` (टाइप केलेली रजिस्ट्री — कोड [#5868](https://github.com/kumarsumit68439-code/nexus-ai/pull/5868) सह उतरते)
 
 हे ADR `ts` (नेटिव्ह), `bifrost`, `cliproxy`, `9router` आणि VibeProxy-सुसंगत इंजिन एकमेकांशी कसे संबंधित आहेत ते खाली पिन करते, म्हणून योगदानकर्ते दोन गोष्टी एकत्र करणे थांबवतात ज्या वास्तुशास्त्रीयदृष्ट्या वेगळ्या आहेत. हे राउटर-बॅकएंड-रेजिस्ट्री कार्याद्वारे सादर केलेल्या टाइप केलेल्या रजिस्ट्रीचे दस्तऐवज त्या मॉडेलसाठी सत्याचा एकल स्त्रोत म्हणून करते.
 
@@ -32,7 +32,7 @@
 
 ## रेजिस्ट्री — सत्याचा एकच स्त्रोत
 
-`domain/routing/routerBackends.ts` करार ( [#5868](https://github.com/cheaper-inference/NexusAI/pull/5868) सह कोड उतरतो) प्रत्येक इंजिनला त्याचे जीवनचक्र, क्षमता, सेवा ओळख, डीफॉल्ट पोर्ट, हेल्थ कॉन्फिगरेशन आणि टेलीमेट्री सपोर्टसह एकदाच घोषित करतो. ग्राहक प्रत्येक साइडकारला स्पेशल-केसिंगऐवजी `getRouterBackend(id)`, `listRouterBackends()` आणि `listRouterBackendsByCapability(cap)` द्वारे इंजिन पाहतात.
+`domain/routing/routerBackends.ts` करार ( [#5868](https://github.com/kumarsumit68439-code/nexus-ai/pull/5868) सह कोड उतरतो) प्रत्येक इंजिनला त्याचे जीवनचक्र, क्षमता, सेवा ओळख, डीफॉल्ट पोर्ट, हेल्थ कॉन्फिगरेशन आणि टेलीमेट्री सपोर्टसह एकदाच घोषित करतो. ग्राहक प्रत्येक साइडकारला स्पेशल-केसिंगऐवजी `getRouterBackend(id)`, `listRouterBackends()` आणि `listRouterBackendsByCapability(cap)` द्वारे इंजिन पाहतात.
 
 | बॅकएंड      | जीवनचक्र     | सेवा (अक्ष A) | रिले बॅकएंड (अक्ष B) | आरोग्य        | डीफॉल्ट पोर्ट |
 | ----------- | ------------ | ------------- | -------------------- | ------------- | ------------- |
@@ -42,7 +42,7 @@
 | `9router`   | `supervised` | `9router`     | — (प्रदाता)          | `/api/health` | 20130         |
 | `vibeproxy` | `external`   | —             | — (प्रदाता अडॅप्टर)  | `/v1/models`  | —             |
 
-¹ `supervised` एम्बेडेड सेवेसाठी बिफ्रॉस्टची जाहिरात ( `/api/services/bifrost/` वरून installable/startable ) [#5817](https://github.com/cheaper-inference/NexusAI/pull/5817) मध्ये ट्रॅक केली जाते; जोपर्यंत ते विलीन होत नाही तोपर्यंत, Bifrost हे `external` -only आहे (केवळ `BIFROST_BASE_URL` द्वारे पोहोचता येते).
+¹ `supervised` एम्बेडेड सेवेसाठी बिफ्रॉस्टची जाहिरात ( `/api/services/bifrost/` वरून installable/startable ) [#5817](https://github.com/kumarsumit68439-code/nexus-ai/pull/5817) मध्ये ट्रॅक केली जाते; जोपर्यंत ते विलीन होत नाही तोपर्यंत, Bifrost हे `external` -only आहे (केवळ `BIFROST_BASE_URL` द्वारे पोहोचता येते).
 
 `capabilities` (`chat`, `responses`, `streaming`, `tools`, `vision`, `oauth-backed`, `dashboard-embed`, `model-sync`, `native-hot-path`) कॉलरना हार्ड-कोडिंग प्रति-आयडी शाखांऐवजी इंजिन प्रत्यक्षात काय करू शकते ते फिल्टर करू देते.
 
@@ -100,7 +100,7 @@
   - `ts` / पोस्ट-फॉलबॅक: मूळ `open-sse` translator/executor पाइपलाइन.
 - **कूलडाउन:** `bifrostCooldown.ts` मध्ये per-`baseUrl` अपयश कूलडाउन.
 
-निवड आहे** आज रिले स्तरावर सर्व-किंवा काहीही नाही** — `release/v3.8.43` वर प्रति-प्रदाता किंवा प्रति-विनंती इंजिन स्वॅप नाही. प्रति-विनंती गेट साइडकार-मॅनिफेस्ट वर्क ( [#5869](https://github.com/cheaper-inference/NexusAI/pull/5869) मॅनिफेस्ट + [#5870](https://github.com/cheaper-inference/NexusAI/pull/5870) `shouldTryBifrostForRequest`) द्वारे जोडले जात आहे, जे Bifrost द्वारे `auto` मार्ग फक्त मॅनिफेस्ट-पात्र प्रदात्यांना करू देते.
+निवड आहे** आज रिले स्तरावर सर्व-किंवा काहीही नाही** — `release/v3.8.43` वर प्रति-प्रदाता किंवा प्रति-विनंती इंजिन स्वॅप नाही. प्रति-विनंती गेट साइडकार-मॅनिफेस्ट वर्क ( [#5869](https://github.com/kumarsumit68439-code/nexus-ai/pull/5869) मॅनिफेस्ट + [#5870](https://github.com/kumarsumit68439-code/nexus-ai/pull/5870) `shouldTryBifrostForRequest`) द्वारे जोडले जात आहे, जे Bifrost द्वारे `auto` मार्ग फक्त मॅनिफेस्ट-पात्र प्रदात्यांना करू देते.
 
 ## डॅशबोर्ड एकत्रीकरण
 

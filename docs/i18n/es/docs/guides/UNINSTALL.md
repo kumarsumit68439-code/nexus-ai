@@ -71,7 +71,7 @@ El código Claude debería responder utilizando la configuración restaurada. Si
 
 > Primero [revierta la configuración del cliente](#revert-client-configuration), mientras NexusAI todavía se está ejecutando.
 
-Una instalación global de npm tiene el comando `nexusai uninstall` (v3.8.56 +). Elimina el proceso `nexusai` PM2, si lo hay, y elimina el paquete npm global. Desde un pago de origen, el mismo desinstalador se ejecuta como `npm run uninstall` y `npm run uninstall:full`. `npm run uninstall` omite el paquete global, así que elimine uno con `npm uninstall -g nexusai`.
+Una instalación global de npm tiene el comando `nexusai uninstall` (v1.0.0 +). Elimina el proceso `nexusai` PM2, si lo hay, y elimina el paquete npm global. Desde un pago de origen, el mismo desinstalador se ejecuta como `npm run uninstall` y `npm run uninstall:full`. `npm run uninstall` omite el paquete global, así que elimine uno con `npm uninstall -g nexusai`.
 
 ### Mantenga sus datos
 
@@ -139,9 +139,9 @@ docker rm nexusai
 docker volume rm nexusai-data
 
 # (Optional) Remove the image
-docker rmi cheaperinference/nexusai:latest
+docker rmi kumarsumit68439-code/nexusai:latest
 # Older installs pulled the legacy name:
-docker rmi diegosouzapw/nexusai:latest
+docker rmi kumarsumit68439-code/nexusai:latest
 ```
 
 ### Docker componer

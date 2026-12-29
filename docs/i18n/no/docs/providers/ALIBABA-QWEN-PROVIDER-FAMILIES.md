@@ -4,7 +4,7 @@
 
 ---
 
-Dette dokumentet registrerer implementeringsbeslutningen for [Issue #7854](https://github.com/cheaper-inference/NexusAI/issues/7854). De offentlige produktene er representert som fire leverandørfamilier. Region er tilkoblingsdata, ikke et eget produkt.
+Dette dokumentet registrerer implementeringsbeslutningen for [Issue #7854](https://github.com/kumarsumit68439-code/nexus-ai/issues/7854). De offentlige produktene er representert som fire leverandørfamilier. Region er tilkoblingsdata, ikke et eget produkt.
 
 ## Beslutning
 

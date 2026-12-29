@@ -226,7 +226,7 @@ Avast اور AVG ایک ہیورسٹک چلاتے ہیں جو plain-text/Markdow
      [System.IO.File]::ReadAllBytes("$PWD\NexusAI.Setup.<version>.exe"))
    [Convert]::ToBase64String($b)
    ```
-   آؤٹ پٹ `latest.yml` → `sha512` سے مماثل ہونا چاہیے۔ اگر ایسا نہیں ہوتا ہے تو، فائل کو حذف کریں اور صرف [GitHub ریلیز صفحہ](https://github.com/cheaper-inference/NexusAI/releases) سے دوبارہ ڈاؤن لوڈ کریں۔
+   آؤٹ پٹ `latest.yml` → `sha512` سے مماثل ہونا چاہیے۔ اگر ایسا نہیں ہوتا ہے تو، فائل کو حذف کریں اور صرف [GitHub ریلیز صفحہ](https://github.com/kumarsumit68439-code/nexus-ai/releases) سے دوبارہ ڈاؤن لوڈ کریں۔
 2. **بحال + خارج** — رولڈ بیک آئٹمز کو قرنطینہ سے بحال کریں اور `%LOCALAPPDATA%\Programs\NexusAI` کے لیے ایک اخراج شامل کریں (Kaspersky → Settings → Threats and Exclusions)، پھر دوبارہ انسٹال کریں۔
 3. **غلط مثبت کی اطلاع دیں۔** — <https://opentip.kaspersky.com/> صارف کی طرف سے جمع کرائی گئی FP رپورٹس حقیقی طور پر اجازت دینے کی رفتار کو تیز کرتی ہیں۔
 
@@ -410,7 +410,7 @@ v3.8.0 سے شروع کرتے ہوئے، **Import Token**،
 2. **مستقل حل:** اپنی `docker run` کمانڈ میں `-p 127.0.0.1:20128:20128` استعمال کر کے واضح طور پر IPv4 سے بائنڈ کریں:
    ```bash
    docker run -d --name nexusai --restart unless-stopped --stop-timeout 40 \
-     -p 127.0.0.1:20128:20128 -v nexusai-data:/app/data cheaperinference/nexusai:latest
+     -p 127.0.0.1:20128:20128 -v nexusai-data:/app/data kumarsumit68439-code/nexusai:latest
    ```
    اس سے IPv4 بائنڈ لازمی ہو جاتا ہے اور پراکسی کو ہوسٹ کے تمام انٹرفیسز پر ظاہر ہونے سے بھی روکا جاتا ہے۔
 
@@ -814,7 +814,7 @@ nexusai serve --ready-timeout 180000
 
 ## ابھی تک پھنس گئے؟
 
-- **GitHub مسائل** : [github.com/cheaper-inference/NexusAI/issues](https://github.com/cheaper-inference/NexusAI/issues)
+- **GitHub مسائل** : [github.com/kumarsumit68439-code/nexus-ai/issues](https://github.com/kumarsumit68439-code/nexus-ai/issues)
 - **فن تعمیر** : اندرونی تفصیلات کے لیے [`docs/architecture/ARCHITECTURE.md`](../architecture/ARCHITECTURE.md) دیکھیں
 - **API حوالہ** : تمام اختتامی نقطوں کے لیے [`docs/reference/API_REFERENCE.md`](../reference/API_REFERENCE.md) دیکھیں
 - **ہیلتھ ڈیش بورڈ** : چیک کریں۔** ڈیش بورڈ → ہیلتھ** ریئل ٹائم سسٹم کی حیثیت کے لیے

@@ -89,7 +89,7 @@ flyctl version
 ### 4.1 குறியீட்டை குளோன் செய்து கோப்பகத்தை உள்ளிடவும்
 
 ```powershell
-git clone https://github.com/cheaper-inference/NexusAI.git
+git clone https://github.com/kumarsumit68439-code/nexus-ai.git
 cd NexusAI
 ```
 
@@ -293,7 +293,7 @@ flyctl secrets set KEY=value -a nexusai
 
 ### 9.1 உங்கள் ஃபோர்க்கின் `fly.toml` பாதுகாக்கும் போது அப்ஸ்ட்ரீம் களஞ்சிய புதுப்பிப்புகளைக் கண்காணித்தல்
 
-தற்போதைய களஞ்சியம் ஃபோர்க் மற்றும் நீங்கள் அப்ஸ்ட்ரீம் `https://github.com/cheaper-inference/NexusAI` இலிருந்து புதுப்பிப்புகளை ஒத்திசைக்க விரும்பினால், கீழே உள்ள பணிப்பாய்வுகளைப் பின்பற்றவும்.
+தற்போதைய களஞ்சியம் ஃபோர்க் மற்றும் நீங்கள் அப்ஸ்ட்ரீம் `https://github.com/kumarsumit68439-code/nexus-ai` இலிருந்து புதுப்பிப்புகளை ஒத்திசைக்க விரும்பினால், கீழே உள்ள பணிப்பாய்வுகளைப் பின்பற்றவும்.
 
 முதலில், உங்கள் ரிமோட்களை சரிபார்க்கவும்:
 
@@ -309,7 +309,7 @@ git remote -v
 `upstream` கட்டமைக்கப்படவில்லை என்றால், அதைச் சேர்க்கவும்:
 
 ```powershell
-git remote add upstream https://github.com/cheaper-inference/NexusAI.git
+git remote add upstream https://github.com/kumarsumit68439-code/nexus-ai.git
 ```
 
 அப்ஸ்ட்ரீமுடன் ஒத்திசைக்கும் முன், சமீபத்திய கமிட்கள் மற்றும் குறிச்சொற்களைப் பெறவும்:

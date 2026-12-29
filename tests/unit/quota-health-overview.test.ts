@@ -52,7 +52,7 @@ test("Cheaper Inference balance rows retain credit identity in the overview", ()
       credits_reserved: { remaining: 12.5, total: 0, remainingPercentage: 100, unlimited: true },
     },
   };
-  const quotas = parseQuotaData("cheaperinference", raw);
+  const quotas = parseQuotaData("kumarsumit68439-code", raw);
   assert.deepEqual(
     quotas.map(({ name, displayName, isCredits, creditCount }) => ({
       name,
@@ -66,7 +66,7 @@ test("Cheaper Inference balance rows retain credit identity in the overview", ()
     ]
   );
   assert.deepEqual(
-    project({ raw, quotas }, { ...connection, provider: "cheaperinference" }).cells,
+    project({ raw, quotas }, { ...connection, provider: "kumarsumit68439-code" }).cells,
     []
   );
 });

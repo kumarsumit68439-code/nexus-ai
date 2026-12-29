@@ -277,7 +277,7 @@ Ini berlaku sekali pada permulaan pertama selepas naik taraf. Gunakan `migrateLe
 
 ## Pasaran Proksi Percuma 1proksi
 
-> 🆕** Disumbangkan oleh [@oyi77](https://github.com/oyi77)** — PR [#1847](https://github.com/cheaper-inference/NexusAI/pull/1847) (Isu [#1788](https://github.com/cheaper-inference/NexusAI/issues/1788) )
+> 🆕** Disumbangkan oleh [@oyi77](https://github.com/oyi77)** — PR [#1847](https://github.com/kumarsumit68439-code/nexus-ai/pull/1847) (Isu [#1788](https://github.com/kumarsumit68439-code/nexus-ai/issues/1788) )
 
 NexusAI berintegrasi dengan** [1proksi](https://1proxy-api.aitradepulse.com)** platform komuniti untuk menyediakan akses kepada** beratus-ratus proksi percuma yang disahkan** dari seluruh dunia. Ini sesuai untuk pengguna yang tidak mempunyai infrastruktur proksi mereka sendiri.
 

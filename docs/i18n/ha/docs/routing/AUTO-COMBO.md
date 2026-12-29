@@ -140,7 +140,7 @@ Zaɓuɓɓukan da aka tsara suna amfani da hanyar sane da asusu: ba a aika mahall
 
 ## Sunayen Haɗaɗɗen Waɗanda Suka Yi Daidai da Id ɗin Samfura na Gaskiya
 
-Haɗin wanda `name` yayi daidai da ƙirar ƙira (misali haɗaɗɗen mai suna `gpt-5.5`) shine** na ganganci, tsarin tallafi** , ba kwaro ba: shine tsarin don kowane-model-id mai bada baya da aka rubuta a cikin [#6940](https://github.com/cheaper-inference/NexusAI/issues/6940). Domin ana duba ƙudurin haɗakarwa kafin ƙudurin bare-model-id (`getComboForModel()` a `src/sse/services/model.ts`), buƙatar da bare id `gpt-5.5` ana tura shi ta hanyar maƙasudin haɗin gwiwar (misali `acme-responses/gpt-5.5`, `backup-responses/gpt-5.5`) maimakon kai tsaye zuwa ga mai bayarwa guda ɗaya — wannan yana sake yin amfani da riga-kafin-kafin-sake rubutawa da aka gina don [#3227/#3233](https://github.com/cheaper-inference/NexusAI/issues/3227) `tests/unit/responses-combo-resolution-3227.test.ts` `tests/unit/combo-name-codex-responses-rewrite.test.ts`.
+Haɗin wanda `name` yayi daidai da ƙirar ƙira (misali haɗaɗɗen mai suna `gpt-5.5`) shine** na ganganci, tsarin tallafi** , ba kwaro ba: shine tsarin don kowane-model-id mai bada baya da aka rubuta a cikin [#6940](https://github.com/kumarsumit68439-code/nexus-ai/issues/6940). Domin ana duba ƙudurin haɗakarwa kafin ƙudurin bare-model-id (`getComboForModel()` a `src/sse/services/model.ts`), buƙatar da bare id `gpt-5.5` ana tura shi ta hanyar maƙasudin haɗin gwiwar (misali `acme-responses/gpt-5.5`, `backup-responses/gpt-5.5`) maimakon kai tsaye zuwa ga mai bayarwa guda ɗaya — wannan yana sake yin amfani da riga-kafin-kafin-sake rubutawa da aka gina don [#3227/#3233](https://github.com/kumarsumit68439-code/nexus-ai/issues/3227) `tests/unit/responses-combo-resolution-3227.test.ts` `tests/unit/combo-name-codex-responses-rewrite.test.ts`.
 
 Ƙirƙirar ko sake suna haɗin haɗin gwiwa zuwa sunan da ke inuwar ainihin ƙirar ƙira shine** taba kin yarda ba** — haka zai karya wannan daftarin aiki. Madadin haka (#8530), `POST /api/combos` da `PUT /api/combos/[id]` suna haɗa filin `warning` mara toshewa zuwa martani lokacin da (sabon) suna ya ci karo da ainihin ƙirar ƙira:
 
@@ -170,7 +170,7 @@ Matsalolin gama gari guda biyu:
 - **`auto` baya amfani da combos ɗin ku.** `auto`/`auto/*` yana gina nasa wurin zama na ɗan takara na sifili kuma yana tuntuɓar abubuwan da aka dage dagewa idan ana kiran haɗakarwa a zahiri `auto` (ba a ba da shawarar ba). Don hanya ta hanyar haɗin gwiwa, aika ainihin sunansa — ba `auto`.
 - **`openrouter/auto` samfurin OpenRouter ne na gaske da aka biya** ("Mafi kyawun samuwa ta atomatik"), ba sunan NexusAI ba. Shi ne madaidaicin ƙirar ƙira ɗaya na rajistar OpenRouter (`open-sse/config/providers/registry/openrouter/index.ts`) kuma ana cajin shi daban. Yi amfani da Saituna → Roting → Ɓoye samfurin da aka biya don keɓe shi daga wuraren tafki `auto`.
 
-Duba [#7992](https://github.com/cheaper-inference/NexusAI/issues/7992) da [#7111](https://github.com/cheaper-inference/NexusAI/issues/7111) don ainihin ruɗewar waɗannan takaddun.
+Duba [#7992](https://github.com/kumarsumit68439-code/nexus-ai/issues/7992) da [#7111](https://github.com/kumarsumit68439-code/nexus-ai/issues/7111) don ainihin ruɗewar waɗannan takaddun.
 
 <a id="how-it-works-persisted-auto-combos"></a>
 

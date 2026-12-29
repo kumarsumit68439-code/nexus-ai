@@ -4,7 +4,7 @@
 
 ---
 
-本文件记录了[Issue #7854](https://github.com/cheaper-inference/NexusAI/issues/7854)的实施决策。公共产品由四个提供者系列表示。区域是连接数据，而不是单独的产品。
+本文件记录了[Issue #7854](https://github.com/kumarsumit68439-code/nexus-ai/issues/7854)的实施决策。公共产品由四个提供者系列表示。区域是连接数据，而不是单独的产品。
 
 ## 决策
 

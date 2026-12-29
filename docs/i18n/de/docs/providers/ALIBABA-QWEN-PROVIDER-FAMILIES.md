@@ -4,7 +4,7 @@
 
 ---
 
-Dieses Dokument dokumentiert die Implementierungsentscheidung für [Issue #7854](https://github.com/cheaper-inference/NexusAI/issues/7854). Die öffentlichen Produkte werden als vier Anbieterfamilien dargestellt. Bei der Region handelt es sich um Verbindungsdaten, nicht um ein separates Produkt.
+Dieses Dokument dokumentiert die Implementierungsentscheidung für [Issue #7854](https://github.com/kumarsumit68439-code/nexus-ai/issues/7854). Die öffentlichen Produkte werden als vier Anbieterfamilien dargestellt. Bei der Region handelt es sich um Verbindungsdaten, nicht um ein separates Produkt.
 
 ## Entscheidung
 

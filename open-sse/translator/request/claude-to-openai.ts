@@ -169,7 +169,7 @@ function resolveOpenAIServiceTier(tier: unknown, credentials: unknown): string |
 export function claudeToOpenAIRequest(model, body, stream, credentials: unknown = null) {
   const routedProvider =
     credentials && typeof credentials === "object" ? (credentials as JsonRecord)._provider : null;
-  const preserveDocumentUrls = routedProvider === "cheaperinference" || routedProvider === "cinf";
+  const preserveDocumentUrls = routedProvider === "kumarsumit68439-code" || routedProvider === "cinf";
   // OpenRouter documents `cache_control` on tool objects and on a lone text part. The other
   // preserve providers (DashScope, Xiaomi) keep their existing shape: no change for them here.
   const openRouterMarkers = routedProvider === "openrouter";

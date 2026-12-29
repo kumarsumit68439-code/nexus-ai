@@ -4,7 +4,7 @@
 
 ---
 
-**స్థితి:** ప్రతిపాదన (@diegosouzapw సమీక్ష కోసం వేచి ఉంది)** తేదీ:** 2026-06-20** రెఫరెన్స్:** [#3932](https://github.com/cheaper-inference/NexusAI/issues/3932), PR #4381
+**స్థితి:** ప్రతిపాదన (@kumarsumit68439-code సమీక్ష కోసం వేచి ఉంది)** తేదీ:** 2026-06-20** రెఫరెన్స్:** [#3932](https://github.com/kumarsumit68439-code/nexus-ai/issues/3932), PR #4381
 
 ## సంక్షిప్తంగా
 

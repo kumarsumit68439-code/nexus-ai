@@ -63,8 +63,8 @@ imenovani predstavnik na mrežnom ili izvanmrežnom događaju.
 ## Ovrha
 
 Slučajevi zlostavljanja, uznemiravanja ili na neki drugi način neprihvatljivog ponašanja mogu se prijaviti vođama zajednice odgovornim za provedbu otvaranjem privatnog sigurnosnog savjetovališta na
-<https://github.com/cheaper-inference/NexusAI/security/advisories/new>
-ili slanjem e-pošte održavatelju na diegosouza.pw@outlook.com. Za sigurnosno osjetljive incidente pogledajte [`SECURITY.md`](SECURITY.md). Sve pritužbe bit će pregledane i istražene brzo i pošteno.
+<https://github.com/kumarsumit68439-code/nexus-ai/security/advisories/new>
+ili slanjem e-pošte održavatelju na sumitjilowa34@gmail.com. Za sigurnosno osjetljive incidente pogledajte [`SECURITY.md`](SECURITY.md). Sve pritužbe bit će pregledane i istražene brzo i pošteno.
 
 Svi čelnici zajednica dužni su poštivati privatnost i sigurnost prijavitelja svakog incidenta.
 

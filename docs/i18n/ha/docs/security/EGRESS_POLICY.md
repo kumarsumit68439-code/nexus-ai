@@ -55,7 +55,7 @@ export function parseProxyFamily(value: unknown): ProxyFamily {
 
 ## Me Yasa Yake
 
-Gabatarwa a cikin PR [#3777](https://github.com/cheaper-inference/NexusAI/pull/3777). Matsalolin motsa jiki:
+Gabatarwa a cikin PR [#3777](https://github.com/kumarsumit68439-code/nexus-ai/pull/3777). Matsalolin motsa jiki:
 
 | Matsala                              | Abin da umarnin ya gyara                                                                                                                                                                                                                                                                                                                                        |
 | ------------------------------------ | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |

@@ -89,7 +89,7 @@ combo（優先順位 / ラウンドロビン）と fusion は、1 つの親リ�
 
 ## 4. 1 プロセスの長い`/v1/responses` (健全なヘッドルーム)
 
-[#10437](https://github.com/cheaper-inference/NexusAI/pull/10437) `tryAcquireHealthyHeadroom`を追加したため、ヒープが`NEXUSAI_CHAT_ADMISSION_HEAP_SHED_RATIO`より下にある場合、構造的に重い 2 番目のリクエストが許可されます。 `admitChatRequest`によって使用されるBYTEパス (ボディ≥ `NEXUSAI_CHAT_LARGE_BODY_BYTES`、デフォルトは 256 KiB、 `POST /v1/responses`を含む) は、**同じ**逃げる。
+[#10437](https://github.com/kumarsumit68439-code/nexus-ai/pull/10437) `tryAcquireHealthyHeadroom`を追加したため、ヒープが`NEXUSAI_CHAT_ADMISSION_HEAP_SHED_RATIO`より下にある場合、構造的に重い 2 番目のリクエストが許可されます。 `admitChatRequest`によって使用されるBYTEパス (ボディ≥ `NEXUSAI_CHAT_LARGE_BODY_BYTES`、デフォルトは 256 KiB、 `POST /v1/responses`を含む) は、**同じ**逃げる。
 
 これがサポートされている**ワンプロセス**3 つ以上の同時 Long SSE `/v1/responses`のレシピ: ヒープとプロセス全体のインフライト バイト バジェット (`NEXUSAI_CHAT_MAX_INFLIGHT_BYTES` / #10110) が許す限り、プライマリ+の健全なヘッドルームを増やします。数十の長いSSEクライアント (40 ～ 50) はメモリ予算の問題であり、製品の厳密な「最大 2」制限ではありません。圧力をかけられたヒープは依然として再試行可能な`503`でシェッドされるため、 #7849戻りません。
 

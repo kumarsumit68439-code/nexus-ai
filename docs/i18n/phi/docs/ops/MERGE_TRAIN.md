@@ -22,7 +22,7 @@ Ang ruleset na "Require green gates on the active release" ay nangangailangan ng
 2. Buksan ang isang kahilingan sa paghila para sa sangay ng tren. I-validate PR na iyon gamit ang sarili nitong buong CI sa kasalukuyang base tip. Suriin muli ang base tip at ang mga naaprubahang pinuno ng miyembro bago lumapag. I-refresh ang tren at ang CI nito kapag nagbago ang napatunayang kandidato.
 3. Landin ang train PR gamit ang merge commit sa ilalim ng naaangkop na queue mode. Sa live mode, pinapanatili ng `merge-ff` landing method ng queue ang merge commits. Ang orihinal na mga pinuno ng miyembro ay maaaring maabot mula sa sangay ng paglabas. minarkahan ng GitHub ang miyembro PRs bilang pinagsama at pinapanatili ng mga commit ang kanilang mga may-akda.
 
-Ang isang pampublikong halimbawa ay [PR #21071](https://github.com/cheaper-inference/NexusAI/pull/21071). Pinagsama nito ang 18 miyembrong PRs at nakarating sa isang merge commit noong 2026-11-24.
+Ang isang pampublikong halimbawa ay [PR #21071](https://github.com/kumarsumit68439-code/nexus-ai/pull/21071). Pinagsama nito ang 18 miyembrong PRs at nakarating sa isang merge commit noong 2026-11-24.
 
 Ang isang sync-back mula `main` patungo sa susunod na release branch ay dumarating din sa pamamagitan ng isang merge commit. Ang pagpapanatili ng `main` ancestry ay kinakailangan para sa pag-sync-back sa ibang pagkakataon. Tingnan ang [Worktree Isolation](WORKTREE_ISOLATION.md#sync-back-landings-are-merge-commits-never-squash).
 

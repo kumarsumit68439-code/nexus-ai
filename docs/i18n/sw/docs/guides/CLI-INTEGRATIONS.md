@@ -242,7 +242,7 @@ Aina zote mbili huandika 5 dive moja** wasifu wa mwandishi** , na kila kiti `cla
 
 Ufunguo wa API umekabidhiwa 5 dive on** stdin** (`--api-key=-`), kwa hivyo haionekani kamwe katika pato la `ps`.
 
-Akielekeza wasifu kwenye NexusAI** kuchana** badala ya muundo mmoja ndio hupata mtoa huduma wa meli kushindwa: wakati mwisho wa msingi ulipoenda chini-chini katikati ya zamu katika mwendo uliorekodiwa [#11578](https://github.com/cheaper-inference/NexusAI/issues/11578), wakala alimaliza hatua zake zilizosalia kwenye njia mbadala na hakuwahi kuibua hitilafu.
+Akielekeza wasifu kwenye NexusAI** kuchana** badala ya muundo mmoja ndio hupata mtoa huduma wa meli kushindwa: wakati mwisho wa msingi ulipoenda chini-chini katikati ya zamu katika mwendo uliorekodiwa [#11578](https://github.com/kumarsumit68439-code/nexus-ai/issues/11578), wakala alimaliza hatua zake zilizosalia kwenye njia mbadala na hakuwahi kuibua hitilafu.
 
 ---
 

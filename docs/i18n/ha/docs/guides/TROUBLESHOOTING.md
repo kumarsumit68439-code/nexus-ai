@@ -219,7 +219,7 @@ Fayilolin da yake yi wa tutocin hannun jari ne na ayyanannu, tushen tushen tushe
      [System.IO.File]::ReadAllBytes("$PWD\NexusAI.Setup.<version>.exe"))
    [Convert]::ToBase64String($b)
    ```
-   Abin fitarwa dole ne ya dace da `latest.yml` → `sha512`. Idan ba haka ba, share fayil ɗin kuma sake zazzagewa kawai daga [shafin sakin GitHub](https://github.com/cheaper-inference/NexusAI/releases).
+   Abin fitarwa dole ne ya dace da `latest.yml` → `sha512`. Idan ba haka ba, share fayil ɗin kuma sake zazzagewa kawai daga [shafin sakin GitHub](https://github.com/kumarsumit68439-code/nexus-ai/releases).
 2. **Mayar da cire +** — yana dawo da abubuwan da aka birkice daga keɓe kuma ƙara keɓancewa don `%LOCALAPPDATA%\Programs\NexusAI` (Kaspersky → Saituna → Barazana da Cire), sannan sake sakawa.
 3. **Bayar da rahoton tabbataccen ƙarya** — <https://opentip.kaspersky.com/>. Rahoton FP da mai amfani ya ƙaddamar yana haɓaka lissafin izini da gaske.
 
@@ -403,7 +403,7 @@ duba [`docs/guides/KIRO_SETUP.md`](./KIRO_SETUP.md).
 2. **Gyara na dindindin:** Yi bind zuwa IPv4 kai tsaye ta amfani da `-p 127.0.0.1:20128:20128` a cikin umarnin `docker run` naka:
    ```bash
    docker run -d --name nexusai --restart unless-stopped --stop-timeout 40 \
-     -p 127.0.0.1:20128:20128 -v nexusai-data:/app/data cheaperinference/nexusai:latest
+     -p 127.0.0.1:20128:20128 -v nexusai-data:/app/data kumarsumit68439-code/nexusai:latest
    ```
    Wannan yana tilasta bind na IPv4 kuma yana hana fallasa proxy a kan dukkan interfaces na host.
 
@@ -808,7 +808,7 @@ Matrix na bincike don matsawa CCR (`ccr`) da kayan aikin `session-dedup`. Don ci
 
 ## Har yanzu Manne?
 
-- **GitHub Matsaloli** ku: [github.com/cheaper-inference/NexusAI/issues](https://github.com/cheaper-inference/NexusAI/issues)
+- **GitHub Matsaloli** ku: [github.com/kumarsumit68439-code/nexus-ai/issues](https://github.com/kumarsumit68439-code/nexus-ai/issues)
 - **Gine-gine** : Duba [`docs/architecture/ARCHITECTURE.md`](../architecture/ARCHITECTURE.md) don cikakkun bayanai na ciki
 - **API Reference** : Duba [`docs/reference/API_REFERENCE.md`](../reference/API_REFERENCE.md) don duk wuraren ƙarshe
 - **Dashboard Lafiya** : Duba** Dashboard → Lafiya** don yanayin tsarin lokaci na ainihi

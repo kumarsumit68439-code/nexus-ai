@@ -226,7 +226,7 @@ Soubory, které označí, jsou součástí deklarovaných závislostí s otevře
      [System.IO.File]::ReadAllBytes("$PWD\NexusAI.Setup.<version>.exe"))
    [Convert]::ToBase64String($b)
    ```
-   Výstup musí odpovídat `latest.yml` → `sha512`. Pokud se tak nestane, smažte soubor a znovu jej stáhněte pouze ze [stránky vydání GitHub](https://github.com/cheaper-inference/NexusAI/releases).
+   Výstup musí odpovídat `latest.yml` → `sha512`. Pokud se tak nestane, smažte soubor a znovu jej stáhněte pouze ze [stránky vydání GitHub](https://github.com/kumarsumit68439-code/nexus-ai/releases).
 2. **Obnovit vyloučení +** — obnoví vrácené položky z karantény a přidá vyloučení pro `%LOCALAPPDATA%\Programs\NexusAI` (Nastavení Kaspersky → → Hrozby a vyloučení), poté znovu nainstalujte.
 3. **Nahlaste falešně pozitivní výsledek** — <https://opentip.kaspersky.com/>. Zprávy FP odeslané uživateli skutečně urychlují zařazení na seznam povolených.
 
@@ -410,7 +410,7 @@ najdete v souboru [`docs/guides/KIRO_SETUP.md`](./KIRO_SETUP.md).
 2. **Trvalá oprava:** Navažte port explicitně na IPv4 pomocí `-p 127.0.0.1:20128:20128` v příkazu `docker run`:
    ```bash
    docker run -d --name nexusai --restart unless-stopped --stop-timeout 40 \
-     -p 127.0.0.1:20128:20128 -v nexusai-data:/app/data cheaperinference/nexusai:latest
+     -p 127.0.0.1:20128:20128 -v nexusai-data:/app/data kumarsumit68439-code/nexusai:latest
    ```
    Tím vynutíte vazbu na IPv4 a zároveň zabráníte zpřístupnění proxy na všech rozhraních hostitele.
 
@@ -816,7 +816,7 @@ Další příznaky:
 
 ## Stále se zasekl?
 
-- **Problémy GitHub** : [github.com/cheaper-inference/NexusAI/issues](https://github.com/cheaper-inference/NexusAI/issues)
+- **Problémy GitHub** : [github.com/kumarsumit68439-code/nexus-ai/issues](https://github.com/kumarsumit68439-code/nexus-ai/issues)
 - **Architektura** : Interní podrobnosti viz [`docs/architecture/ARCHITECTURE.md`](../architecture/ARCHITECTURE.md)
 - **API Reference** : Viz [`docs/reference/API_REFERENCE.md`](../reference/API_REFERENCE.md) pro všechny koncové body
 - **Zdraví Dashboard** : Zkontrolujte** Dashboard → Health** pro stav systému v reálném čase

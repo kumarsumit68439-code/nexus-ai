@@ -478,7 +478,7 @@ Chaguo-msingi mbili NexusAI zinaweza kuhujumu kimya vipindi Codex CLI saa nyingi
 | Kipindi kinaendelea kubadilisha akaunti / mwendelezo wa akiba ya haraka unapotea kati ya zamu | Uhusiano wa kipindi TTL ni `0` (umezimwa)                                          | `sessionAffinityTtlMs`   |
 | Muunganisho hupotea katikati ya hoja bila kidokezo kinachomkabili mteja                       | Tiririsha walinzi wavivu waliofukuzwa baada ya dakika 10 bila sehemu ya juu ya mto | `STREAM_IDLE_TIMEOUT_MS` |
 
-Majadiliano yanayohusiana: [#7126](https://github.com/cheaper-inference/NexusAI/discussions/7126) (matone marefu ya kazi), [#5718](https://github.com/cheaper-inference/NexusAI/discussions/5718) (kwa nini mshikamano umezimwa). Kufuatilia: [#7287](https://github.com/cheaper-inference/NexusAI/issues/7287).
+Majadiliano yanayohusiana: [#7126](https://github.com/kumarsumit68439-code/nexus-ai/discussions/7126) (matone marefu ya kazi), [#5718](https://github.com/kumarsumit68439-code/nexus-ai/discussions/5718) (kwa nini mshikamano umezimwa). Kufuatilia: [#7287](https://github.com/kumarsumit68439-code/nexus-ai/issues/7287).
 
 ### 1. Uhusiano wa kikao — bandika mazungumzo moja kwenye akaunti moja
 

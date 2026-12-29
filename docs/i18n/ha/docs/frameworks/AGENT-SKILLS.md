@@ -17,7 +17,7 @@ Katalojin ya ƙunshi** Ƙwararrun Wakilai 45** (23 REST API + 21 CLI + 1 daidait
 - A** canonical ID** (`omni-auth`, `cli-serve`, da dai sauransu)
 - A**SKILL.md** fayil a cikin `skills/{id}/SKILL.md` tare da YAML frontmatter (`name`, `description`) + mai cike da alamar alama
 - **REST karshen** (API basira) ko**CLI sub umarni** (ƙwararrun CLI ) waɗanda aka samo daga OpenAPI spec da rajistar CLI
-- A**GitHub raw URL** don kawowa kai tsaye: `https://raw.githubusercontent.com/cheaper-inference/NexusAI/refs/heads/main/skills/{id}/SKILL.md`
+- A**GitHub raw URL** don kawowa kai tsaye: `https://raw.githubusercontent.com/kumarsumit68439-code/nexus-ai/refs/heads/main/skills/{id}/SKILL.md`
 
 ---
 
@@ -243,7 +243,7 @@ table = resp.json()["result"]["artifacts"][0]["content"]
 ### 4. Direct GitHub raw fetch (babu uwar garken da ake buƙata)
 
 ```bash
-BASE="https://raw.githubusercontent.com/cheaper-inference/NexusAI/refs/heads/main/skills"
+BASE="https://raw.githubusercontent.com/kumarsumit68439-code/nexus-ai/refs/heads/main/skills"
 curl "${BASE}/omni-providers/SKILL.md"
 ```
 

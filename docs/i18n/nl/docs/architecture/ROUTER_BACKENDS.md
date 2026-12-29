@@ -4,7 +4,7 @@
 
 ---
 
-> **Status:** Geaccepteerd ·** Context:** [#5670](https://github.com/cheaper-inference/NexusAI/issues/5670), [#5603](https://github.com/cheaper-inference/NexusAI/issues/5603) ·** Contract:** `domain/routing/routerBackends.ts` (getypte — -registercode komt terecht bij [#5868](https://github.com/cheaper-inference/NexusAI/pull/5868) )
+> **Status:** Geaccepteerd ·** Context:** [#5670](https://github.com/kumarsumit68439-code/nexus-ai/issues/5670), [#5603](https://github.com/kumarsumit68439-code/nexus-ai/issues/5603) ·** Contract:** `domain/routing/routerBackends.ts` (getypte — -registercode komt terecht bij [#5868](https://github.com/kumarsumit68439-code/nexus-ai/pull/5868) )
 
 Deze ADR legt vast hoe `ts` (native), `bifrost`, `cliproxy`, `9router` en VibeProxy-compatibele motoren zich tot elkaar verhouden, zodat bijdragers stoppen met het samenvoegen van twee dingen die architectonisch verschillend zijn. Het documenteert het getypte register dat door het router-backend-registerwerk is geïntroduceerd als de enige bron van waarheid voor dat model.
 
@@ -32,7 +32,7 @@ uitsluitend `external` was.
 
 ## Het register — een enkele bron van waarheid
 
-Het `domain/routing/routerBackends.ts` contract (de code komt terecht bij [#5868](https://github.com/cheaper-inference/NexusAI/pull/5868) ) declareert elke engine één keer, met zijn levenscyclus, mogelijkheden, service-identiteit, standaardpoort, gezondheidsconfiguratie en telemetrie-ondersteuning. Consumenten zoeken motoren op via `getRouterBackend(id)`, `listRouterBackends()` en `listRouterBackendsByCapability(cap)` in plaats van elk zijspan een speciale behuizing te geven.
+Het `domain/routing/routerBackends.ts` contract (de code komt terecht bij [#5868](https://github.com/kumarsumit68439-code/nexus-ai/pull/5868) ) declareert elke engine één keer, met zijn levenscyclus, mogelijkheden, service-identiteit, standaardpoort, gezondheidsconfiguratie en telemetrie-ondersteuning. Consumenten zoeken motoren op via `getRouterBackend(id)`, `listRouterBackends()` en `listRouterBackendsByCapability(cap)` in plaats van elk zijspan een speciale behuizing te geven.
 
 | Achterkant  | Levenscyclus | Dienst (as A) | Relay-backend (as B) | Gezondheid    | Standaardpoort |
 | ----------- | ------------ | ------------- | -------------------- | ------------- | -------------- |
@@ -42,7 +42,7 @@ Het `domain/routing/routerBackends.ts` contract (de code komt terecht bij [#5868
 | `9router`   | `supervised` | `9router`     | — (aanbieder)        | `/api/health` | 20130          |
 | `vibeproxy` | `external`   | —             | — (provideradapter)  | `/v1/models`  | —              |
 
-¹ De promotie van Bifrost naar een ingebedde `supervised` -service (installable/startable van `/api/services/bifrost/`) wordt bijgehouden in [#5817](https://github.com/cheaper-inference/NexusAI/pull/5817) ; totdat het samenvoegt, is Bifrost `external` -only (uitsluitend bereikbaar via `BIFROST_BASE_URL`).
+¹ De promotie van Bifrost naar een ingebedde `supervised` -service (installable/startable van `/api/services/bifrost/`) wordt bijgehouden in [#5817](https://github.com/kumarsumit68439-code/nexus-ai/pull/5817) ; totdat het samenvoegt, is Bifrost `external` -only (uitsluitend bereikbaar via `BIFROST_BASE_URL`).
 
 `capabilities` (`chat`, `responses`, `streaming`, `tools`, `vision`, `oauth-backed`, `dashboard-embed`, `model-sync`, `native-hot-path`) laat bellers filteren op wat een engine feitelijk kan doen in plaats van per-id-vertakkingen hard te coderen.
 
@@ -100,7 +100,7 @@ Alleen het relay-proxypad `/api/v1/relay/chat/completions` selecteert een dispat
   - `ts` / post-fallback: de native `open-sse` translator/executor pijplijn.
 - **Afkoeling:** per `baseUrl` storing cooldown in `bifrostCooldown.ts`.
 
-Selectie is** alles-of-niets op estafetteniveau vandaag** — er is geen engine swap per provider of per verzoek op `release/v3.8.43`. De per-request-poort wordt toegevoegd door het sidecar-manifestwerk ( [#5869](https://github.com/cheaper-inference/NexusAI/pull/5869) manifest + [#5870](https://github.com/cheaper-inference/NexusAI/pull/5870) `shouldTryBifrostForRequest`), waardoor `auto` alleen providers die in aanmerking komen voor het manifest via Bifrost kan routeren.
+Selectie is** alles-of-niets op estafetteniveau vandaag** — er is geen engine swap per provider of per verzoek op `release/v3.8.43`. De per-request-poort wordt toegevoegd door het sidecar-manifestwerk ( [#5869](https://github.com/kumarsumit68439-code/nexus-ai/pull/5869) manifest + [#5870](https://github.com/kumarsumit68439-code/nexus-ai/pull/5870) `shouldTryBifrostForRequest`), waardoor `auto` alleen providers die in aanmerking komen voor het manifest via Bifrost kan routeren.
 
 ## Dashboardintegratie
 

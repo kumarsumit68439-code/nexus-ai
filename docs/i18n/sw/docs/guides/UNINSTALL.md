@@ -71,7 +71,7 @@ Claude Code inapaswa kujibu kwa kutumia usanidi uliorejeshwa. Ikiwa bado inaelek
 
 > [Rejesha usanidi wa mteja](#revert-client-configuration) kwanza, wakati NexusAI bado inafanya kazi.
 
-Usakinishaji wa npm wa kimataifa una `nexusai uninstall` amri (v3.8.56 +). Inafuta mchakato wa `nexusai` PM2, ikiwa kuna moja, na kuondoa kifurushi cha npm cha kimataifa. Kutoka kwa malipo ya chanzo, kiondoaji sawa kinafanya kazi kama `npm run uninstall` na `npm run uninstall:full`. `npm run uninstall` inaruka kifurushi cha kimataifa, kwa hivyo ondoa moja na `npm uninstall -g nexusai`.
+Usakinishaji wa npm wa kimataifa una `nexusai uninstall` amri (v1.0.0 +). Inafuta mchakato wa `nexusai` PM2, ikiwa kuna moja, na kuondoa kifurushi cha npm cha kimataifa. Kutoka kwa malipo ya chanzo, kiondoaji sawa kinafanya kazi kama `npm run uninstall` na `npm run uninstall:full`. `npm run uninstall` inaruka kifurushi cha kimataifa, kwa hivyo ondoa moja na `npm uninstall -g nexusai`.
 
 ### Weka Data yako
 
@@ -139,9 +139,9 @@ docker rm nexusai
 docker volume rm nexusai-data
 
 # (Optional) Remove the image
-docker rmi cheaperinference/nexusai:latest
+docker rmi kumarsumit68439-code/nexusai:latest
 # Older installs pulled the legacy name:
-docker rmi diegosouzapw/nexusai:latest
+docker rmi kumarsumit68439-code/nexusai:latest
 ```
 
 ### Docker Tunga

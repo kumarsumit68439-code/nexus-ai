@@ -150,7 +150,7 @@ function runScript(f: Fixture, env: Record<string, string> = {}) {
       PATH: `${path.join(f.stubDir, "bin")}:${process.env.PATH}`,
       GH_TOKEN: "stub",
       GITHUB_OUTPUT: output,
-      REPO: "cheaper-inference/NexusAI",
+      REPO: "kumarsumit68439-code/nexus-ai",
       BASE: "release/v1.0.0",
       LATEST_VERSION: "0.0.2",
       LATEST_COMMIT: f.latest,
@@ -484,7 +484,7 @@ function runStep(
     env: {
       PATH: `${bin}:${process.env.PATH}`,
       GH_TOKEN: "stub",
-      GITHUB_REPOSITORY: "cheaper-inference/NexusAI",
+      GITHUB_REPOSITORY: "kumarsumit68439-code/nexus-ai",
       GITHUB_SERVER_URL: "https://github.com",
       GITHUB_RUN_ID: "123",
       GITHUB_OUTPUT: output,

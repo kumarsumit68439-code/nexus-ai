@@ -209,28 +209,28 @@ Use `data[].id` as `model` field in requests. Combos appear with `owned_by:"comb
 
 | Capability             | Raw URL                                                                                           |
 | ---------------------- | ------------------------------------------------------------------------------------------------- |
-| Chat / code-gen        | https://raw.githubusercontent.com/cheaper-inference/NexusAI/main/skills/omni-inference/SKILL.md      |
-| Image generation       | https://raw.githubusercontent.com/cheaper-inference/NexusAI/main/skills/omni-inference/SKILL.md      |
-| Text-to-speech         | https://raw.githubusercontent.com/cheaper-inference/NexusAI/main/skills/omni-inference/SKILL.md      |
-| Speech-to-text         | https://raw.githubusercontent.com/cheaper-inference/NexusAI/main/skills/omni-inference/SKILL.md      |
-| Embeddings             | https://raw.githubusercontent.com/cheaper-inference/NexusAI/main/skills/omni-inference/SKILL.md      |
-| Web search             | https://raw.githubusercontent.com/cheaper-inference/NexusAI/main/skills/omni-inference/SKILL.md      |
-| Web fetch              | https://raw.githubusercontent.com/cheaper-inference/NexusAI/main/skills/omni-inference/SKILL.md      |
-| MCP server             | https://raw.githubusercontent.com/cheaper-inference/NexusAI/main/skills/omni-mcp/SKILL.md            |
-| A2A protocol           | https://raw.githubusercontent.com/cheaper-inference/NexusAI/main/skills/omni-agents-a2a/SKILL.md     |
-| Routing & combos       | https://raw.githubusercontent.com/cheaper-inference/NexusAI/main/skills/omni-combos-routing/SKILL.md |
-| Token compression      | https://raw.githubusercontent.com/cheaper-inference/NexusAI/main/skills/omni-compression/SKILL.md    |
-| Monitoring & health    | https://raw.githubusercontent.com/cheaper-inference/NexusAI/main/skills/omni-resilience/SKILL.md     |
+| Chat / code-gen        | https://raw.githubusercontent.com/kumarsumit68439-code/nexus-ai/main/skills/omni-inference/SKILL.md      |
+| Image generation       | https://raw.githubusercontent.com/kumarsumit68439-code/nexus-ai/main/skills/omni-inference/SKILL.md      |
+| Text-to-speech         | https://raw.githubusercontent.com/kumarsumit68439-code/nexus-ai/main/skills/omni-inference/SKILL.md      |
+| Speech-to-text         | https://raw.githubusercontent.com/kumarsumit68439-code/nexus-ai/main/skills/omni-inference/SKILL.md      |
+| Embeddings             | https://raw.githubusercontent.com/kumarsumit68439-code/nexus-ai/main/skills/omni-inference/SKILL.md      |
+| Web search             | https://raw.githubusercontent.com/kumarsumit68439-code/nexus-ai/main/skills/omni-inference/SKILL.md      |
+| Web fetch              | https://raw.githubusercontent.com/kumarsumit68439-code/nexus-ai/main/skills/omni-inference/SKILL.md      |
+| MCP server             | https://raw.githubusercontent.com/kumarsumit68439-code/nexus-ai/main/skills/omni-mcp/SKILL.md            |
+| A2A protocol           | https://raw.githubusercontent.com/kumarsumit68439-code/nexus-ai/main/skills/omni-agents-a2a/SKILL.md     |
+| Routing & combos       | https://raw.githubusercontent.com/kumarsumit68439-code/nexus-ai/main/skills/omni-combos-routing/SKILL.md |
+| Token compression      | https://raw.githubusercontent.com/kumarsumit68439-code/nexus-ai/main/skills/omni-compression/SKILL.md    |
+| Monitoring & health    | https://raw.githubusercontent.com/kumarsumit68439-code/nexus-ai/main/skills/omni-resilience/SKILL.md     |
 
 ## CLI skills (nexusai binary)
 
 | Capability                             | Raw URL                                                                                       |
 | -------------------------------------- | --------------------------------------------------------------------------------------------- |
-| CLI entry point                        | https://raw.githubusercontent.com/cheaper-inference/NexusAI/main/skills/cli-serve/SKILL.md       |
-| CLI admin & lifecycle                  | https://raw.githubusercontent.com/cheaper-inference/NexusAI/main/skills/cli-serve/SKILL.md       |
-| CLI providers & keys                   | https://raw.githubusercontent.com/cheaper-inference/NexusAI/main/skills/cli-providers/SKILL.md   |
-| CLI cloud agents (`nexusai cloud …`) | https://raw.githubusercontent.com/cheaper-inference/NexusAI/main/skills/cli-backup-sync/SKILL.md |
-| CLI evals & benchmarks                 | https://raw.githubusercontent.com/cheaper-inference/NexusAI/main/skills/cli-eval/SKILL.md        |
+| CLI entry point                        | https://raw.githubusercontent.com/kumarsumit68439-code/nexus-ai/main/skills/cli-serve/SKILL.md       |
+| CLI admin & lifecycle                  | https://raw.githubusercontent.com/kumarsumit68439-code/nexus-ai/main/skills/cli-serve/SKILL.md       |
+| CLI providers & keys                   | https://raw.githubusercontent.com/kumarsumit68439-code/nexus-ai/main/skills/cli-providers/SKILL.md   |
+| CLI cloud agents (`nexusai cloud …`) | https://raw.githubusercontent.com/kumarsumit68439-code/nexus-ai/main/skills/cli-backup-sync/SKILL.md |
+| CLI evals & benchmarks                 | https://raw.githubusercontent.com/kumarsumit68439-code/nexus-ai/main/skills/cli-eval/SKILL.md        |
 
 ## Errors
 

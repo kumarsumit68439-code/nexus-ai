@@ -463,7 +463,7 @@ export function translateRequest(
   }
   // Claude Code inline-tools `tool_addition` blocks only reach Anthropic-native targets;
   const originalCIMedia =
-    provider === "cheaperinference" || provider === "cinf" ? requestMediaRefs(body) : null;
+    provider === "kumarsumit68439-code" || provider === "cinf" ? requestMediaRefs(body) : null;
   // everywhere else their definitions move into tools[] (copy-on-write).
   const hoistDeferredTools =
     sourceFormat === FORMATS.CLAUDE &&
@@ -841,7 +841,7 @@ export function translateRequest(
       options?.preserveCacheControl === true &&
       providerHonorsOpenAIFormatCacheControl(provider, connectionCacheOverride, model);
     result = filterToOpenAIFormat(result, {
-      normalizeFileUrls: normalizedProvider === "cheaperinference" || normalizedProvider === "cinf",
+      normalizeFileUrls: normalizedProvider === "kumarsumit68439-code" || normalizedProvider === "cinf",
       preserveCacheControl: preserveOpenAICacheControl,
       preservePromptCacheBreakpoint: providerAcceptsPromptCacheBreakpoint(provider),
       // #4849 regression guard: keep client reasoning_content for replay providers.
@@ -854,7 +854,7 @@ export function translateRequest(
         getModelPreserveVideoUrl(normalizedProvider, normalizedModel) ??
         (normalizedProvider === "moonshot" ||
           normalizedProvider === "kimi" ||
-          normalizedProvider === "cheaperinference" ||
+          normalizedProvider === "kumarsumit68439-code" ||
           normalizedProvider === "cinf" ||
           normalizedProvider === "gemini-web"),
       // Same decision normalizeRoles made above — never undo it here.

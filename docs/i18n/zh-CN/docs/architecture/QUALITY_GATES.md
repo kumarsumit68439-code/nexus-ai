@@ -276,7 +276,7 @@ node scripts/quality/check-quality-ratchet.mjs --only coverage. --require-tighte
 其背后的命令：
 
 - `npm run facts`将每个派生数字打印为JSON (`scripts/release/facts.mjs`)。 `--key=code.mcpTools`打印一个值， `--snapshot`读取已提交的快照而不是实时树。当无法收集到事实时，退出2。
-- `npm run release:refresh-derived` (`scripts/release/refresh-derived.mjs`) 一次性重新计算派生文件，按以下顺序（ `--only=`的步骤 ID）： `provider-reference` (`docs/reference/PROVIDER_REFERENCE.md`)、 `facts` （快照）、 `docker-pulls`、 `numbers` （应用于文档的计数门重写计划，然后传送到它们的`docs/i18n/`镜像）、 `readme-diagrams`、 `skills` （生成`SKILL.md`）、 `e2e-timings` （跳过，直到树发送`syncE2eTimings`）、 `ui-keys` （修剪`en.json`删除的键，并且使用`--rewritten-since=<ref>` —默认`origin/main` —重新排队自上次发布以来重写的英文值；这些值由环境中或`.env` （`NEXUSAI_TRANSLATION_*`，仅读取这些键）或Google引擎中配置的后端在同一运行中进行转换。如果没有后端，它永远不会写入`__MISSING__`标记：发布配置文件失败，夜间跳过键， `--allow-untranslated`将它们写入目的）、 `llm-mirrors`和`verify-generated` （写入后，发布模式下的`check:generated-artifacts`和`check:agent-skills-sync`必须通过；在`--check`中跳过，当`--only`忽略它时；失败是退出 2）。 `changelog`步骤是选择加入的（`--with-changelog`，仅发布配置文件）。 `--profile=nightly`从不触及版本声明。使用`-- --check` ，当任何文件发生更改或托管值需要手动编辑（列出两者）时，它不会写入任何内容并退出 1；基础设施故障时退出 2。 `--json`将结果打印为JSON。 `docker-pulls`步骤将Docker Hub 上的`diegosouzapw/nexusai`和`cheaperinference/nexusai`的拉取计数相加，并将格式化的徽章写入`docs/badges/docker-pulls.json`。在`--check`中会跳过该步骤，如果Docker Hub 请求失败，则刷新将继续，并且任何现有徽章文件保持不变。
+- `npm run release:refresh-derived` (`scripts/release/refresh-derived.mjs`) 一次性重新计算派生文件，按以下顺序（ `--only=`的步骤 ID）： `provider-reference` (`docs/reference/PROVIDER_REFERENCE.md`)、 `facts` （快照）、 `docker-pulls`、 `numbers` （应用于文档的计数门重写计划，然后传送到它们的`docs/i18n/`镜像）、 `readme-diagrams`、 `skills` （生成`SKILL.md`）、 `e2e-timings` （跳过，直到树发送`syncE2eTimings`）、 `ui-keys` （修剪`en.json`删除的键，并且使用`--rewritten-since=<ref>` —默认`origin/main` —重新排队自上次发布以来重写的英文值；这些值由环境中或`.env` （`NEXUSAI_TRANSLATION_*`，仅读取这些键）或Google引擎中配置的后端在同一运行中进行转换。如果没有后端，它永远不会写入`__MISSING__`标记：发布配置文件失败，夜间跳过键， `--allow-untranslated`将它们写入目的）、 `llm-mirrors`和`verify-generated` （写入后，发布模式下的`check:generated-artifacts`和`check:agent-skills-sync`必须通过；在`--check`中跳过，当`--only`忽略它时；失败是退出 2）。 `changelog`步骤是选择加入的（`--with-changelog`，仅发布配置文件）。 `--profile=nightly`从不触及版本声明。使用`-- --check` ，当任何文件发生更改或托管值需要手动编辑（列出两者）时，它不会写入任何内容并退出 1；基础设施故障时退出 2。 `--json`将结果打印为JSON。 `docker-pulls`步骤将Docker Hub 上的`kumarsumit68439-code/nexusai`和`kumarsumit68439-code/nexusai`的拉取计数相加，并将格式化的徽章写入`docs/badges/docker-pulls.json`。在`--check`中会跳过该步骤，如果Docker Hub 请求失败，则刷新将继续，并且任何现有徽章文件保持不变。
 - `docs/reference/derived-facts.json`是上次刷新所使用的事实的快照。只有刷新才会写它。 README SVG生成器读取它，PR-time 单元测试将提交的文档和生成的文件与它进行比较— never 与实时代码。该套件的单一实时比较是`tests/unit/check-docs-counts-sync.test.ts`中的“发布刷新关闭循环”：根据实时事实，应用于内存中的刷新重写计划不会留下任何未报告的STRICT漂移，并且重新规划不会改变任何内容。
 
 要在本地重现（本地运行默认为`release`）：
@@ -491,7 +491,7 @@ git add quality-baseline.json
 `validate-release-green.mjs --codeql-hard`（默认关闭；由负责人决定）会将超过上限的已测量数量视为 HARD，从而打开阻止合并的 base-red 问题。跳过的测量仍会保持为 DRIFT。在 `nightly-release-green.yml` 中启用它还需要验证步骤具有 `security-events: read` 和 `GH_TOKEN`。如果缺少这些内容，速率检查会跳过，并且该项会报告“未测量”。
 
 发布范围读取的是**按计划刷新、而非按 PR 刷新的仓库状态**。
-`gh api repos/cheaper-inference/NexusAI/code-scanning/default-setup` 报告
+`gh api repos/kumarsumit68439-code/nexus-ai/code-scanning/default-setup` 报告
 `state: configured`、`schedule: weekly`：这是 GitHub 的默认设置扫描，而不是每次推送时的分析。其结果是：修复警报的 PR 合并后，发布范围仍会读取旧的、更高的数量，直到下一次计划扫描运行。开放的 PR 会在 PR 范围内进行评估，因此过时的发布数量不会再使它们变红。
 
 **手动刷新**：`gh workflow run codeql.yml --ref release/vX.Y.Z` 会重新运行

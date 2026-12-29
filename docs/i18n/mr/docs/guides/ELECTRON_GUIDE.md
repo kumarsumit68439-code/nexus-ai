@@ -39,7 +39,7 @@ NexusAI वर तयार केलेले क्रॉस-प्लॅट�
 | `electron-builder` | `^26.18.0`                                                              |
 | `electron-updater` | `^6.8.11`                                                               |
 | `better-sqlite3`   | रूट `^13.0.3` (नोड-एपीआय पूर्वनिर्मित — नाही Electron पुनर्बांधणी करते) |
-| ॲप आवृत्ती         | `3.8.56`                                                                |
+| ॲप आवृत्ती         | `1.0.0`                                                                |
 | ॲप आयडी            | `online.nexusai.desktop`                                              |
 | उत्पादनाचे नाव     | `NexusAI`                                                             |
 
@@ -208,7 +208,7 @@ spawn(process.execPath, [serverScript], {
 
 ## स्वयं-अद्यतन
 
-GitHub प्रदाता (`cheaper-inference/NexusAI`) सह `electron-updater` वापरते.
+GitHub प्रदाता (`kumarsumit68439-code/nexus-ai`) सह `electron-updater` वापरते.
 
 - `autoDownload = false`, `autoInstallOnAppQuit = true`
 - `update-status` IPC: `checking`, `available`, `not-available`, `downloading` ( `percent` सह), `downloaded`, `error` द्वारे प्रस्तुतकर्त्याकडे इव्हेंट अग्रेषित केले जातात
@@ -327,7 +327,7 @@ npm run electron:build:win
 - `NexusAI-X.Y.Z-mac.dmg`, `NexusAI-X.Y.Z-arm64-mac.dmg` (macOS)
 - `NexusAI-X.Y.Z.AppImage`, `nexusai-desktop_X.Y.Z_amd64.deb` (Linux)
 
-रिलीझ GitHub Releases (`cheaper-inference/NexusAI`) वर प्रकाशित केले जातात, जिथे `electron-updater` नवीन आवृत्त्या तपासते.
+रिलीझ GitHub Releases (`kumarsumit68439-code/nexus-ai`) वर प्रकाशित केले जातात, जिथे `electron-updater` नवीन आवृत्त्या तपासते.
 
 ## समस्यानिवारण
 

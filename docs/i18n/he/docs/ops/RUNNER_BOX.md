@@ -63,7 +63,7 @@ worker מדווח שהמשימה בוטלה, וה-listener חוזר למצב מ�
 ברירת המחדל של ה-runner,‏ `KillMode=process`, משאירה את
 `Runner.Worker → npm → next-build` פעילים כאשר יחידה מופסקת או מופעלת מחדש — בנייה יתומה
 ממשיכה לצרוך RAM ו-CPU ללא משימה משויכת. לכל יחידת NexusAI יש קובץ drop-in
-(`/etc/systemd/system/actions.runner.diegosouzapw-NexusAI.<name>.service.d/10-killmode.conf`)
+(`/etc/systemd/system/actions.runner.kumarsumit68439-code-NexusAI.<name>.service.d/10-killmode.conf`)
 עם `KillMode=mixed`:‏ SIGTERM נשלח תחילה ל-listener, ולאחר מכן SIGKILL לכל ה-cgroup בנקודת
 `TimeoutStop`. ההגדרה נכנסת לתוקף בהפעלה מחדש הבאה של היחידה — הפעילו מחדש **runner אחד
 בכל פעם, ורק כשהוא אינו פעיל**, כאשר בדיקת חוסר הפעילות וההפעלה מחדש נמצאות באותה פקודה.

@@ -17,7 +17,7 @@ Agent Skills เป็นไฟล์ SKILL.md ที่มีโครงสร
 - ก** ID ที่เป็นที่ยอมรับ** (`omni-auth`, `cli-serve` ฯลฯ )
 - ก**SKILL.md** ไฟล์ใน `skills/{id}/SKILL.md` พร้อมด้วย YAML frontmatter (`name`, `description`) + rich markdown body
 - **จุดสิ้นสุด REST** (ทักษะ API ) หรือ** คำสั่งย่อย CLI** (ทักษะ CLI ) มาจากข้อมูลจำเพาะ OpenAPI และรีจิสทรี CLI
-- ก**GitHub ดิบ URL** สำหรับการดึงข้อมูลสด: `https://raw.githubusercontent.com/cheaper-inference/NexusAI/refs/heads/main/skills/{id}/SKILL.md`
+- ก**GitHub ดิบ URL** สำหรับการดึงข้อมูลสด: `https://raw.githubusercontent.com/kumarsumit68439-code/nexus-ai/refs/heads/main/skills/{id}/SKILL.md`
 
 ---
 
@@ -243,7 +243,7 @@ table = resp.json()["result"]["artifacts"][0]["content"]
 ### 4. การดึงข้อมูลดิบ GitHub โดยตรง (ไม่ต้องใช้เซิร์ฟเวอร์)
 
 ```bash
-BASE="https://raw.githubusercontent.com/cheaper-inference/NexusAI/refs/heads/main/skills"
+BASE="https://raw.githubusercontent.com/kumarsumit68439-code/nexus-ai/refs/heads/main/skills"
 curl "${BASE}/omni-providers/SKILL.md"
 ```
 

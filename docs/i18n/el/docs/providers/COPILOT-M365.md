@@ -168,8 +168,8 @@ NexusAI σαρώνει το HAR για το Chathub WebSocket URL, εξάγει 
 
 ## Αναφορές
 
-- Θέμα: [#12779](https://github.com/cheaper-inference/NexusAI/issues/12779)
-- Συζήτηση: [#12756](https://github.com/cheaper-inference/NexusAI/discussions/12756)
+- Θέμα: [#12779](https://github.com/kumarsumit68439-code/nexus-ai/issues/12779)
+- Συζήτηση: [#12756](https://github.com/kumarsumit68439-code/nexus-ai/discussions/12756)
 - Πηγή: `src/shared/constants/providers/web-cookie.ts` (ορισμός παρόχου)
 - HAR εισαγωγή: `src/shared/utils/m365HarImport.ts`
 - Πεδία διαπιστευτηρίων: `src/shared/providers/webSessionCredentials.ts`

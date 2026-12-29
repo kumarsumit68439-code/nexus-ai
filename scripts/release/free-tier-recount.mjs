@@ -86,7 +86,7 @@ const EXTERNAL_SURFACES = [
   {
     surface: "GitHub description, topics, and homepage",
     check:
-      "gh repo view cheaper-inference/NexusAI --json description,repositoryTopics,homepageUrl",
+      "gh repo view kumarsumit68439-code/nexus-ai --json description,repositoryTopics,homepageUrl",
   },
   { surface: "Translation mirrors", check: "npm run i18n:check" },
   { surface: "Site", check: "site sync script in the site repository, after a published release" },

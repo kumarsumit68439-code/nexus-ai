@@ -10,7 +10,7 @@
 
 # NexusAI — Nemokamas AI šliuzas
 
-**Sukūrė [Diego Souza](https://github.com/diegosouzapw)**
+**Sukūrė [Sumit Jilowa](https://github.com/kumarsumit68439-code)**
 
 <img src="../../diagrams/readme-hero.svg" width="100%" alt="NexusAI — Niekada nenustokite programuoti. Kiekvienas DI įrankis → 541 teikėjas — daugiau nei 140 su nemokamu pasiūlymu — per vieną galinį tašką. Claude Code, Codex, Cursor, Cline, Copilot ir Antigravity į NEMOKAMĄ Claude / GPT / Gemini su automatiniu perjungimu. RTK + Caveman pakopinis glaudinimas sutaupo 15–95 % žetonų (~89 % vidutiniškai) — niekada nepasiekite limitų. 541 DI teikėjas · daugiau nei 140 su nemokamu pasiūlymu · 22 maršrutizavimo strategijos · pradėkite už 0 USD. ~11,8 mlrd. nemokamų žetonų per mėnesį, susumuojant kiekvieną katalogo eilutę, įskaitant pasibaigusius pasiūlymus"/>
 
@@ -31,19 +31,19 @@ NexusAI suteikia prieigą prie dešimčių DI teikėjų nemokamų planų per vie
 
 [![npm versija](https://img.shields.io/npm/v/nexusai?logo=npm&color=e5ac82&labelColor=20211c)](https://www.npmjs.com/package/nexusai)
 [![npm atsisiuntimai per mėnesį](https://img.shields.io/npm/dm/nexusai?label=npm%2Fmonth&logo=npm&color=e5ac82&labelColor=20211c)](https://www.npmjs.com/package/nexusai)
-[![Docker Hub](https://img.shields.io/docker/v/cheaperinference/nexusai?label=Docker%20Hub&logo=docker&color=e5ac82&labelColor=20211c)](https://hub.docker.com/r/cheaperinference/nexusai)
-[![Docker atsisiuntimai](https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2Fcheaper-inference%2FNexusAI%2FHEAD%2Fdocs%2Fbadges%2Fdocker-pulls.json&color=e5ac82&labelColor=20211c)](https://hub.docker.com/r/cheaperinference/nexusai)
-[![Naujausias leidimas](https://img.shields.io/github/v/release/cheaper-inference/NexusAI?label=latest%20release&logo=github&color=e5ac82&labelColor=20211c)](https://github.com/cheaper-inference/NexusAI/releases/latest)
-[![Leidimo išteklių atsisiuntimai](https://img.shields.io/github/downloads/cheaper-inference/NexusAI/total?style=flat&label=release%20asset%20downloads&logo=github&color=e5ac82&labelColor=20211c)](https://github.com/cheaper-inference/NexusAI/releases)
-[![Žvaigždutės](https://img.shields.io/github/stars/cheaper-inference/NexusAI?style=flat&logo=github&logoColor=white&label=Stars&color=e5ac82&labelColor=20211c)](https://github.com/cheaper-inference/NexusAI)
+[![Docker Hub](https://img.shields.io/docker/v/kumarsumit68439-code/nexusai?label=Docker%20Hub&logo=docker&color=e5ac82&labelColor=20211c)](https://hub.docker.com/r/kumarsumit68439-code/nexusai)
+[![Docker atsisiuntimai](https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2Fcheaper-inference%2FNexusAI%2FHEAD%2Fdocs%2Fbadges%2Fdocker-pulls.json&color=e5ac82&labelColor=20211c)](https://hub.docker.com/r/kumarsumit68439-code/nexusai)
+[![Naujausias leidimas](https://img.shields.io/github/v/release/kumarsumit68439-code/nexus-ai?label=latest%20release&logo=github&color=e5ac82&labelColor=20211c)](https://github.com/kumarsumit68439-code/nexus-ai/releases/latest)
+[![Leidimo išteklių atsisiuntimai](https://img.shields.io/github/downloads/kumarsumit68439-code/nexus-ai/total?style=flat&label=release%20asset%20downloads&logo=github&color=e5ac82&labelColor=20211c)](https://github.com/kumarsumit68439-code/nexus-ai/releases)
+[![Žvaigždutės](https://img.shields.io/github/stars/kumarsumit68439-code/nexus-ai?style=flat&logo=github&logoColor=white&label=Stars&color=e5ac82&labelColor=20211c)](https://github.com/kumarsumit68439-code/nexus-ai)
 [![Licencija: MIT](https://img.shields.io/badge/License-MIT-yellow.svg?style=flat-square&color=e5ac82&labelColor=20211c)](../../../LICENSE)
 
 <p align="center">
   <a href="https://www.npmjs.com/package/nexusai"><img src="../../assets/badges/npm.svg" height="48" alt="Įdiegti NexusAI naudojant npm"/></a>
-  <a href="https://hub.docker.com/r/cheaperinference/nexusai"><img src="../../assets/badges/docker.svg" height="48" alt="Paleisti NexusAI naudojant Docker"/></a>
-  <a href="https://github.com/cheaper-inference/NexusAI/releases/latest"><img src="../../assets/badges/macos.svg" height="48" alt="Atsisiųsti NexusAI, skirtą macOS"/></a>
-  <a href="https://github.com/cheaper-inference/NexusAI/releases/latest"><img src="../../assets/badges/windows.svg" height="48" alt="Atsisiųsti NexusAI, skirtą Windows"/></a>
-  <a href="https://github.com/cheaper-inference/NexusAI/releases/latest"><img src="../../assets/badges/linux.svg" height="48" alt="Atsisiųsti NexusAI, skirtą Linux"/></a>
+  <a href="https://hub.docker.com/r/kumarsumit68439-code/nexusai"><img src="../../assets/badges/docker.svg" height="48" alt="Paleisti NexusAI naudojant Docker"/></a>
+  <a href="https://github.com/kumarsumit68439-code/nexus-ai/releases/latest"><img src="../../assets/badges/macos.svg" height="48" alt="Atsisiųsti NexusAI, skirtą macOS"/></a>
+  <a href="https://github.com/kumarsumit68439-code/nexus-ai/releases/latest"><img src="../../assets/badges/windows.svg" height="48" alt="Atsisiųsti NexusAI, skirtą Windows"/></a>
+  <a href="https://github.com/kumarsumit68439-code/nexus-ai/releases/latest"><img src="../../assets/badges/linux.svg" height="48" alt="Atsisiųsti NexusAI, skirtą Linux"/></a>
 </p>
 
 <br/>
@@ -151,8 +151,8 @@ NexusAI suteikia prieigą prie dešimčių DI teikėjų nemokamų planų per vie
 
 **👋 Sekite prižiūrėtoją — pirmieji sužinokite apie naujus teikėjus, leidimus ir patarimus:**
 
-[![Sekite Diego LinkedIn](https://img.shields.io/badge/Follow_Diego_on-LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white&color=e5ac82&labelColor=20211c)](https://www.linkedin.com/in/diegosouzapw/)
-[![Sekite @diegosouzapw GitHub](https://img.shields.io/github/followers/diegosouzapw?style=for-the-badge&logo=github&logoColor=white&label=Follow%20on%20GitHub&color=e5ac82&labelColor=20211c)](https://github.com/diegosouzapw)
+[![Sekite Diego LinkedIn](https://img.shields.io/badge/Follow_Diego_on-LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white&color=e5ac82&labelColor=20211c)](https://www.linkedin.com/in/kumarsumit68439-code/)
+[![Sekite @kumarsumit68439-code GitHub](https://img.shields.io/github/followers/kumarsumit68439-code?style=for-the-badge&logo=github&logoColor=white&label=Follow%20on%20GitHub&color=e5ac82&labelColor=20211c)](https://github.com/kumarsumit68439-code)
 
 [![Discord](https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white&color=e5ac82&labelColor=20211c)](https://discord.gg/U47eFqAXCn)
 [![Telegram](https://img.shields.io/badge/Telegram-26A5E4?style=for-the-badge&logo=telegram&logoColor=white&color=e5ac82&labelColor=20211c)](https://t.me/nexusaiOficial)
@@ -162,10 +162,10 @@ NexusAI suteikia prieigą prie dešimčių DI teikėjų nemokamų planų per vie
 
 **Klausimai, patarimai apie teikėjus, veiksmų planas ir pagalba → [Discord](https://discord.gg/U47eFqAXCn) · [Telegram](https://t.me/nexusaiOficial) · WhatsApp [🌍 Globalus](https://chat.whatsapp.com/FvuCbrpZmQ6I85n2vW5QIC?s=cl&p=a&mlu=4) / [🇧🇷 Brazilija](https://chat.whatsapp.com/KWgatljAjmbELQory59Oti?s=cl&p=a&mlu=4) / [📢 Oficialus kanalas](https://whatsapp.com/channel/0029VbDwC7A3wtb5PN6a5t2R) / [Portalas](https://portal.sthub.com.br/communities/groups/st-hub/channels/Nexusai-World-8kRjmK)**
 
-[![Žvaigždutės](https://img.shields.io/github/stars/cheaper-inference/NexusAI?style=flat&logo=github&logoColor=white&label=Stars&color=e5ac82&labelColor=20211c)](https://github.com/cheaper-inference/NexusAI)
+[![Žvaigždutės](https://img.shields.io/github/stars/kumarsumit68439-code/nexus-ai?style=flat&logo=github&logoColor=white&label=Stars&color=e5ac82&labelColor=20211c)](https://github.com/kumarsumit68439-code/nexus-ai)
 <a href="https://trendshift.io/repositories/23589" target="_blank"><img src="https://trendshift.io/api/badge/repositories/23589" alt="cheaper-inference%2FNexusAI | Trendshift" style="width: 250px; height: 55px;" width="250" height="55"/></a>
-[![Žvaigždučių istorijos reitingas](https://api.star-history.com/badge?repo=cheaper-inference/NexusAI&theme=dark)](https://www.star-history.com/cheaper-inference/nexusai)
-[![olud.ai](https://olud.ai/badge.php?tool=diegosouzapw-nexusai)](https://olud.ai/project/diegosouzapw-nexusai.html)
+[![Žvaigždučių istorijos reitingas](https://api.star-history.com/badge?repo=kumarsumit68439-code/nexus-ai&theme=dark)](https://www.star-history.com/cheaper-inference/nexusai)
+[![olud.ai](https://olud.ai/badge.php?tool=kumarsumit68439-code-nexusai)](https://olud.ai/project/kumarsumit68439-code-nexusai.html)
 [![GitHub reitingas](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fwww.nexusai.online%2Fdata%2Franking-badges.json&query=%24.values.globalRank&label=GitHub%20rank&logo=github&logoColor=white&color=e5ac82&labelColor=20211c)](https://www.nexusai.online/community/#ranking)
 [![Atvirojo kodo LLM sąsajos](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fwww.nexusai.online%2Fdata%2Franking-badges.json&query=%24.values.nichePosition&label=Open-source%20LLM%20gateways&color=e5ac82&labelColor=20211c)](https://www.nexusai.online/community/#ranking)
 
@@ -179,7 +179,7 @@ NexusAI suteikia prieigą prie dešimčių DI teikėjų nemokamų planų per vie
 
 ## Gateway toliau auga
 
-<img src="../../diagrams/readme-lts-rail.svg" width="100%" alt="NexusAI leidimų kelias. Paruošimo laikotarpis: v3.8.50–v3.8.53 (registras, dekompozicija, begalvis režimas) ir v3.8.54 (leidimų infrastruktūra, paskutinis paruošiamasis leidimas). Tikrinimo laikotarpis, pirmiausia taisymai, o patobulinimai vis dar diegiami: v3.8.55 apibūdinimo testai ir ribos, v3.8.56 kanarų leidimas ir našumo bazinis matavimas, v3.8.57 saugumo ir atitikties patikra, v3.8.58 bandomasis 3.9.0 leidimo parengimas, v3.8.59 galutinis užšaldymas ir GO/NO-GO. Tada v3.9.0 LTS: stable/v3 šaka, o v4 pradedama develop šakoje. v3.8.60 nebus."/>
+<img src="../../diagrams/readme-lts-rail.svg" width="100%" alt="NexusAI leidimų kelias. Paruošimo laikotarpis: v3.8.50–v3.8.53 (registras, dekompozicija, begalvis režimas) ir v3.8.54 (leidimų infrastruktūra, paskutinis paruošiamasis leidimas). Tikrinimo laikotarpis, pirmiausia taisymai, o patobulinimai vis dar diegiami: v1.0.0 apibūdinimo testai ir ribos, v1.0.0 kanarų leidimas ir našumo bazinis matavimas, v1.0.0 saugumo ir atitikties patikra, v3.8.58 bandomasis 3.9.0 leidimo parengimas, v3.8.59 galutinis užšaldymas ir GO/NO-GO. Tada v3.9.0 LTS: stable/v3 šaka, o v4 pradedama develop šakoje. v3.8.60 nebus."/>
 
 <p align="center"><b><a href="../../../ROADMAP.md">Veiksmų planas</a></b> · <a href="../../ops/RELEASE_STRATEGY.md">Leidimų strategija</a> · <a href="../../ops/LTS_GO_NO_GO.md">LTS GO/NO-GO kontrolinis sąrašas</a> · <a href="SECURITY.md#lts-support-window-v39x">LTS palaikymo laikotarpis</a></p>
 
@@ -386,7 +386,7 @@ Uždrausti, pasibaigusio galiojimo ir kreditų nebeturintys ryšiai yra galinės
   </a>
 </p>
 
-> **Norite tapti atvirojo kodo draugu?** Tai įmonės, kurios remia atvirąjį kodą ir padeda „NexusAI“ veikti — viešai nurodome, kam panaudojamas kiekvienas jų skirtas žetonas. Susisiekite: [diegosouza.pw@outlook.com](mailto:diegosouza.pw@outlook.com)
+> **Norite tapti atvirojo kodo draugu?** Tai įmonės, kurios remia atvirąjį kodą ir padeda „NexusAI“ veikti — viešai nurodome, kam panaudojamas kiekvienas jų skirtas žetonas. Susisiekite: [sumitjilowa34@gmail.com](mailto:sumitjilowa34@gmail.com)
 
 <table>
   <tr>
@@ -408,16 +408,16 @@ Uždrausti, pasibaigusio galiojimo ir kreditų nebeturintys ryšiai yra galinės
   </tr>
   <tr>
     <td align="center" width="150">
-      <a href="https://cheaperinference.com/?utm_source=nexusai">
+      <a href="https://kumarsumit68439-code.com/?utm_source=nexusai">
         <img src="../../../public/providers/cli-generic.svg" width="64" alt="Cheaper Inference"/>
       </a>
-      <br/><b>Cheaper Inference</b><br/><sub>cheaperinference.com</sub><br/><br/>
+      <br/><b>Cheaper Inference</b><br/><sub>kumarsumit68439-code.com</sub><br/><br/>
       <img src="https://img.shields.io/badge/Open_Source_Friend-31f889?style=flat-square&labelColor=04170d" alt="Atvirojo kodo draugas"/>
     </td>
     <td>
       Dėkojame <b>Cheaper Inference</b>, „NexusAI“ atvirojo kodo draugui, už šio projekto rėmimą! Cheaper Inference yra pagal kainą reitinguojamas šliuzas, perparduodantis 42 pažangiausius modelius — Claude, GPT-5.x, Gemini, Kimi K3, GLM, DeepSeek, Grok ir MiniMax — per vieną su OpenAI suderinamą galinį tašką, nukreipiantis kiekvieną užklausą pigiausiam tinkamam teikėjui ir niekada netaikantis didesnės kainos nei modelio kūrėjo nurodyta kaina.
       <br/><br/>
-      <b>Visavertis palaikymas „NexusAI“:</b> Chat Completions, vietinis <code>/v1/responses</code> galinis taškas, vaizdai, įrankių iškvietimas ir 3 vaizdų modeliai (<code>grok-imagine</code>, <code>nano-banana-pro</code>, <code>nano-banana-2</code>, pasiekiami kaip <code>cheaperinference/&lt;model&gt;</code>). <a href="https://cheaperinference.com/?utm_source=nexusai"><b>Gaukite API raktą →</b></a>
+      <b>Visavertis palaikymas „NexusAI“:</b> Chat Completions, vietinis <code>/v1/responses</code> galinis taškas, vaizdai, įrankių iškvietimas ir 3 vaizdų modeliai (<code>grok-imagine</code>, <code>nano-banana-pro</code>, <code>nano-banana-2</code>, pasiekiami kaip <code>kumarsumit68439-code/&lt;model&gt;</code>). <a href="https://kumarsumit68439-code.com/?utm_source=nexusai"><b>Gaukite API raktą →</b></a>
     </td>
   </tr>
 </table>
@@ -464,11 +464,11 @@ Uždrausti, pasibaigusio galiojimo ir kreditų nebeturintys ryšiai yra galinės
 
 <table>
   <tr><th align="left">Būdas</th><th align="left">Geriausiai tinka</th><th align="left">Nuoroda</th></tr>
-  <tr><td nowrap><b>Pažymėti saugyklą žvaigždute</b></td><td>Nemokama ir padeda didinti matomumą</td><td><a href="https://github.com/cheaper-inference/NexusAI">Pažymėti „NexusAI“ žvaigždute</a></td></tr>
-  <tr><td nowrap><b>GitHub Sponsors</b></td><td>Vienkartiniam arba mėnesiniam rėmimui. Asmeninių paskyrų rėmimui platformos mokesčio nėra</td><td><a href="https://github.com/sponsors/diegosouzapw">github.com/sponsors/diegosouzapw</a></td></tr>
-  <tr><td nowrap><b>Ko-fi</b></td><td>Greitam vienkartiniam arbatpinigiui, aukotojui nereikia registruotis</td><td><a href="https://ko-fi.com/diegosouzapw">ko-fi.com/diegosouzapw</a></td></tr>
-  <tr><td nowrap><b>Buy Me a Coffee</b></td><td>Nedideliam, neformaliam gestui</td><td><a href="https://www.buymeacoffee.com/diegosouzapw">buymeacoffee.com/diegosouzapw</a></td></tr>
-  <tr><td nowrap><b>Liberapay</b></td><td>Pasikartojančiam rėmimui, platformą valdo ne pelno siekianti organizacija</td><td><a href="https://liberapay.com/diegosouzapw">liberapay.com/diegosouzapw</a></td></tr>
+  <tr><td nowrap><b>Pažymėti saugyklą žvaigždute</b></td><td>Nemokama ir padeda didinti matomumą</td><td><a href="https://github.com/kumarsumit68439-code/nexus-ai">Pažymėti „NexusAI“ žvaigždute</a></td></tr>
+  <tr><td nowrap><b>GitHub Sponsors</b></td><td>Vienkartiniam arba mėnesiniam rėmimui. Asmeninių paskyrų rėmimui platformos mokesčio nėra</td><td><a href="https://github.com/sponsors/kumarsumit68439-code">github.com/sponsors/kumarsumit68439-code</a></td></tr>
+  <tr><td nowrap><b>Ko-fi</b></td><td>Greitam vienkartiniam arbatpinigiui, aukotojui nereikia registruotis</td><td><a href="https://ko-fi.com/kumarsumit68439-code">ko-fi.com/kumarsumit68439-code</a></td></tr>
+  <tr><td nowrap><b>Buy Me a Coffee</b></td><td>Nedideliam, neformaliam gestui</td><td><a href="https://www.buymeacoffee.com/kumarsumit68439-code">buymeacoffee.com/kumarsumit68439-code</a></td></tr>
+  <tr><td nowrap><b>Liberapay</b></td><td>Pasikartojančiam rėmimui, platformą valdo ne pelno siekianti organizacija</td><td><a href="https://liberapay.com/kumarsumit68439-code">liberapay.com/kumarsumit68439-code</a></td></tr>
   <tr><td nowrap><b>Open Collective</b><br/><sub>įmonėms, sąskaitoms faktūroms</sub></td><td>Netrukus bus galima naudotis: kolektyvas laukia fiskalinio administratoriaus patvirtinimo ir kol kas nepriima įnašų</td><td><a href="https://opencollective.com/nexusai">opencollective.com/nexusai</a></td></tr>
   <tr><td nowrap><b>PIX</b> (Brazilija)</td><td>Momentinis, be mokesčių</td><td>Raktas ir QR kodas pateikti toliau</td></tr>
   <tr><td nowrap><b>Kriptovaliutos</b></td><td>BTC, ETH, USDT-TRC20, USDC-Solana (Monero netrukus)</td><td>Adresai pateikti toliau</td></tr>
@@ -506,7 +506,7 @@ Raktas (atsitiktinis): `5d865059-bc44-483a-962d-43ceb80126eb`
 > [!IMPORTANT]
 > Siųskite kiekvieną monetą tik nurodytu tinklu. Perdavus netinkamu tinklu, lėšos gali būti prarastos.
 
-Radote klaidą arba turite atsiliepimų? Atidarykite [diskusiją](https://github.com/cheaper-inference/NexusAI/discussions).
+Radote klaidą arba turite atsiliepimų? Atidarykite [diskusiją](https://github.com/kumarsumit68439-code/nexus-ai/discussions).
 
 <br/>
 
@@ -528,53 +528,53 @@ Pirmiau pateikti skaičiai gaunami iš katalogo, pateikto kartu su šiuo leidimu
 
 <a id="v3856"></a>
 
-### v3.8.56 (2026-12-24)
+### v1.0.0 (2026-12-24)
 
-Naujausias leidimas. [Leidimo pastabos](https://github.com/cheaper-inference/NexusAI/releases/tag/v3.8.56).
+Naujausias leidimas. [Leidimo pastabos](https://github.com/kumarsumit68439-code/nexus-ai/releases/tag/v1.0.0).
 
-- **Biudžeto taisyklės.** Nustatykite išlaidų limitus kiekvienam asmeniui pagal API rakto grupes, naudodami bendrus fondus ir asmenines išimtis. Kol nesukursite taisyklės, niekas nesikeis. [Biudžeto taisyklės](../../guides/BUDGET_RULES.md) · [PR #22334](https://github.com/cheaper-inference/NexusAI/pull/22334)
-- **Claude 5.6 modeliai.** Claude Opus 5.6 ir Claude Sonnet 5.6 pasiekiami per Anthropic, Claude Code, Amazon Bedrock ir Vertex AI. Numatytieji modeliai nesikeičia. [PR #23794](https://github.com/cheaper-inference/NexusAI/pull/23794)
-- **Nuolatinis samprotavimas.** Įjunkite „Persistent“ režimą naudodami `/v1/responses`, skirtą Codex app-server ir OpenAI API rakto ryšiams, kad viena užklausa galėtų tęsti samprotavimą iki 24 valandų. Šioje versijoje naudokite srautinį perdavimą. [PR #23118](https://github.com/cheaper-inference/NexusAI/pull/23118)
-- **Oh My Pi.** Nustatykite ir paleiskite `omp` iš CLI, o valdymo skydelyje pasirinkite modelį kiekvienam jo vaidmeniui. [CLI integracijos](docs/guides/CLI-INTEGRATIONS.md) · [PR #12816](https://github.com/cheaper-inference/NexusAI/pull/12816)
-- **Paieška ir OCR.** Naudokite DeepSeek Search ir Fetch API arba siųskite dokumentus į OCR.space, LlamaParse, Datalab, Unstructured ir Nutrient. [Paieškos įrankių studija](docs/frameworks/SEARCH_TOOLS_STUDIO.md#deepseek-search-and-fetch) · [PR #22790](https://github.com/cheaper-inference/NexusAI/pull/22790)
-- **Kalba ir vietiniai modeliai.** Teksto vertimas į kalbą papildytas Azure AI Speech, Vercel AI Gateway ir vietiniu Ollama. Jan, KoboldCpp, GPT4All, SGLang ir TabbyAPI prisijungia kaip vietinės pokalbių vykdymo aplinkos. [PR #18786](https://github.com/cheaper-inference/NexusAI/pull/18786) · [PR #22465](https://github.com/cheaper-inference/NexusAI/pull/22465)
-- **Operacijos.** Webhook nurodo paskyrą, kuriai nepavyko autentifikuotis. Kai serveriui trūksta išteklių, foninės užklausos atmetamos anksčiau nei interaktyviosios. [Webhook](docs/frameworks/WEBHOOKS.md#connectionauth_failed) · [PR #22647](https://github.com/cheaper-inference/NexusAI/pull/22647)
+- **Biudžeto taisyklės.** Nustatykite išlaidų limitus kiekvienam asmeniui pagal API rakto grupes, naudodami bendrus fondus ir asmenines išimtis. Kol nesukursite taisyklės, niekas nesikeis. [Biudžeto taisyklės](../../guides/BUDGET_RULES.md) · [PR #22334](https://github.com/kumarsumit68439-code/nexus-ai/pull/22334)
+- **Claude 5.6 modeliai.** Claude Opus 5.6 ir Claude Sonnet 5.6 pasiekiami per Anthropic, Claude Code, Amazon Bedrock ir Vertex AI. Numatytieji modeliai nesikeičia. [PR #23794](https://github.com/kumarsumit68439-code/nexus-ai/pull/23794)
+- **Nuolatinis samprotavimas.** Įjunkite „Persistent“ režimą naudodami `/v1/responses`, skirtą Codex app-server ir OpenAI API rakto ryšiams, kad viena užklausa galėtų tęsti samprotavimą iki 24 valandų. Šioje versijoje naudokite srautinį perdavimą. [PR #23118](https://github.com/kumarsumit68439-code/nexus-ai/pull/23118)
+- **Oh My Pi.** Nustatykite ir paleiskite `omp` iš CLI, o valdymo skydelyje pasirinkite modelį kiekvienam jo vaidmeniui. [CLI integracijos](docs/guides/CLI-INTEGRATIONS.md) · [PR #12816](https://github.com/kumarsumit68439-code/nexus-ai/pull/12816)
+- **Paieška ir OCR.** Naudokite DeepSeek Search ir Fetch API arba siųskite dokumentus į OCR.space, LlamaParse, Datalab, Unstructured ir Nutrient. [Paieškos įrankių studija](docs/frameworks/SEARCH_TOOLS_STUDIO.md#deepseek-search-and-fetch) · [PR #22790](https://github.com/kumarsumit68439-code/nexus-ai/pull/22790)
+- **Kalba ir vietiniai modeliai.** Teksto vertimas į kalbą papildytas Azure AI Speech, Vercel AI Gateway ir vietiniu Ollama. Jan, KoboldCpp, GPT4All, SGLang ir TabbyAPI prisijungia kaip vietinės pokalbių vykdymo aplinkos. [PR #18786](https://github.com/kumarsumit68439-code/nexus-ai/pull/18786) · [PR #22465](https://github.com/kumarsumit68439-code/nexus-ai/pull/22465)
+- **Operacijos.** Webhook nurodo paskyrą, kuriai nepavyko autentifikuotis. Kai serveriui trūksta išteklių, foninės užklausos atmetamos anksčiau nei interaktyviosios. [Webhook](docs/frameworks/WEBHOOKS.md#connectionauth_failed) · [PR #22647](https://github.com/kumarsumit68439-code/nexus-ai/pull/22647)
 
 <a id="v3855"></a>
 
-### v3.8.55 (2026-12-06)
+### v1.0.0 (2026-12-06)
 
-`nexusai launch`, skirta programavimo įrankiams, išlaidų ir žetonų limitai kiekvienam API raktui, pasirinktinis prisijungimas naudojant prieigos raktą, pasirenkamas kvotų puslapis raktų turėtojams, pagal laiką sudaromi derinių tvarkaraščiai ir „Radar“, kuriam nebereikia rėmėjo rakto. [Leidimo pastabos](https://github.com/cheaper-inference/NexusAI/releases/tag/v3.8.55).
+`nexusai launch`, skirta programavimo įrankiams, išlaidų ir žetonų limitai kiekvienam API raktui, pasirinktinis prisijungimas naudojant prieigos raktą, pasirenkamas kvotų puslapis raktų turėtojams, pagal laiką sudaromi derinių tvarkaraščiai ir „Radar“, kuriam nebereikia rėmėjo rakto. [Leidimo pastabos](https://github.com/kumarsumit68439-code/nexus-ai/releases/tag/v1.0.0).
 
 <a id="v3854"></a>
 
 ### v3.8.54 (2026-11-17)
 
-Paskyros nuostatos, skirtos „Auto“ deriniams, strategijos `expiry-first` ir `jev`, deriniai pagal galinį tašką, pakartotinai naudojamos API raktų strategijos ir prisijungimas naudojant „ChatGPT“ arba „Microsoft 365 Copilot“. [Leidimo pastabos](https://github.com/cheaper-inference/NexusAI/releases/tag/v3.8.54).
+Paskyros nuostatos, skirtos „Auto“ deriniams, strategijos `expiry-first` ir `jev`, deriniai pagal galinį tašką, pakartotinai naudojamos API raktų strategijos ir prisijungimas naudojant „ChatGPT“ arba „Microsoft 365 Copilot“. [Leidimo pastabos](https://github.com/kumarsumit68439-code/nexus-ai/releases/tag/v3.8.54).
 
 <a id="v3853"></a>
 
 ### v3.8.53 (2026-11-06)
 
-Pertvarkyta valdymo skydinė, komandos išlaidų centrai, Entra ID prieigai prie API, dviejų veiksnių valdymo skydinės prisijungimas ir Kubernetes manifestai. [Leidimo pastabos](https://github.com/cheaper-inference/NexusAI/releases/tag/v3.8.53).
+Pertvarkyta valdymo skydinė, komandos išlaidų centrai, Entra ID prieigai prie API, dviejų veiksnių valdymo skydinės prisijungimas ir Kubernetes manifestai. [Leidimo pastabos](https://github.com/kumarsumit68439-code/nexus-ai/releases/tag/v3.8.53).
 
 <a id="v3852"></a>
 
 ### v3.8.52 (2026-10-19)
 
-Begalvis režimas, modelių aptikimo filtrai, kiekvieno rakto modelio prisegimas, Nadir maršrutizatorius ir LLMLingua glaudinimo šalutinis procesas. [Leidimo pastabos](https://github.com/cheaper-inference/NexusAI/releases/tag/v3.8.52).
+Begalvis režimas, modelių aptikimo filtrai, kiekvieno rakto modelio prisegimas, Nadir maršrutizatorius ir LLMLingua glaudinimo šalutinis procesas. [Leidimo pastabos](https://github.com/kumarsumit68439-code/nexus-ai/releases/tag/v3.8.52).
 
 <a id="v3851"></a>
 
 ### v3.8.51 (2026-09-30)
 
-Pirmenybinis prenumeratos maršrutizavimas, `quota-weighted` strategija, orkestravimo valdymo skydinė, išplėstas kalbų palaikymas ir OpenCode v2 papildinys. [Leidimo pastabos](https://github.com/cheaper-inference/NexusAI/releases/tag/v3.8.51).
+Pirmenybinis prenumeratos maršrutizavimas, `quota-weighted` strategija, orkestravimo valdymo skydinė, išplėstas kalbų palaikymas ir OpenCode v2 papildinys. [Leidimo pastabos](https://github.com/kumarsumit68439-code/nexus-ai/releases/tag/v3.8.51).
 
 <a id="v3850"></a>
 
 ### v3.8.50 (2026-08-26)
 
-Modality Bridge, pasirenkamas Radar katalogas, OmniConductor parko delegavimas ir palaikymas, skirtas darbalaukio programai prijungti prie veikiančio serverio. [Leidimo pastabos](https://github.com/cheaper-inference/NexusAI/releases/tag/v3.8.50).
+Modality Bridge, pasirenkamas Radar katalogas, OmniConductor parko delegavimas ir palaikymas, skirtas darbalaukio programai prijungti prie veikiančio serverio. [Leidimo pastabos](https://github.com/kumarsumit68439-code/nexus-ai/releases/tag/v3.8.50).
 
 Visus pakeitimus rasite faile [CHANGELOG.md](CHANGELOG.md), o planuojamus darbus – faile [ROADMAP.md](../../../ROADMAP.md).
 
@@ -825,9 +825,9 @@ Teikėjų limitai ir tinkamumo sąlygos keičiasi; prieš pasikliaudami kvota pa
 
 <p align="center">
   <a href="https://www.npmjs.com/package/nexusai"><img src="https://img.shields.io/npm/dm/nexusai?logo=npm&label=npm%20downloads&color=e5ac82&labelColor=20211c" alt="npm atsisiuntimai per mėnesį"/></a>
-  <a href="https://hub.docker.com/r/cheaperinference/nexusai"><img src="https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2Fcheaper-inference%2FNexusAI%2FHEAD%2Fdocs%2Fbadges%2Fdocker-pulls.json&color=e5ac82&labelColor=20211c" alt="Bendras diegosouzapw/nexusai ir cheaperinference/nexusai Docker atvaizdų atsisiuntimų skaičius"/></a>
-  <a href="https://github.com/cheaper-inference/NexusAI/releases"><img src="https://img.shields.io/github/downloads/cheaper-inference/NexusAI/total?logo=github&label=release%20asset%20downloads&color=e5ac82&labelColor=20211c" alt="GitHub leidimų išteklių atsisiuntimai"/></a>
-  <a href="https://open-vsx.org/extension/diegosouzapw/omnicopilot"><img src="https://img.shields.io/open-vsx/v/diegosouzapw/omnicopilot?label=OmniCopilot%20on%20Open%20VSX&color=e5ac82&labelColor=20211c" alt="OmniCopilot versija Open VSX"/></a>
+  <a href="https://hub.docker.com/r/kumarsumit68439-code/nexusai"><img src="https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2Fcheaper-inference%2FNexusAI%2FHEAD%2Fdocs%2Fbadges%2Fdocker-pulls.json&color=e5ac82&labelColor=20211c" alt="Bendras kumarsumit68439-code/nexusai ir kumarsumit68439-code/nexusai Docker atvaizdų atsisiuntimų skaičius"/></a>
+  <a href="https://github.com/kumarsumit68439-code/nexus-ai/releases"><img src="https://img.shields.io/github/downloads/kumarsumit68439-code/nexus-ai/total?logo=github&label=release%20asset%20downloads&color=e5ac82&labelColor=20211c" alt="GitHub leidimų išteklių atsisiuntimai"/></a>
+  <a href="https://open-vsx.org/extension/kumarsumit68439-code/omnicopilot"><img src="https://img.shields.io/open-vsx/v/kumarsumit68439-code/omnicopilot?label=OmniCopilot%20on%20Open%20VSX&color=e5ac82&labelColor=20211c" alt="OmniCopilot versija Open VSX"/></a>
   <a href="https://github.com/zoispag/nexusai-tray/releases"><img src="https://img.shields.io/github/downloads/zoispag/nexusai-tray/total?logo=apple&label=NexusAITray%20downloads&color=e5ac82&labelColor=20211c" alt="NexusAITray DMG atsisiuntimai"/></a>
 </p>
 
@@ -836,10 +836,10 @@ Teikėjų limitai ir tinkamumo sąlygos keičiasi; prieš pasikliaudami kvota pa
 <table>
   <tr><th align="left">Platforma</th><th align="left">Diegimas</th><th align="left">Pastabos</th></tr>
   <tr><td align="left" nowrap><b>npm (Node.js)</b></td><td align="left" nowrap><code>npm install -g --ignore-scripts --include=optional nexusai</code> → <code>nexusai</code></td><td align="left">Windows, macOS ir Linux. Node.js <code>&gt;=22.22.2 &lt;23</code> arba <code>&gt;=24 &lt;27</code></td></tr>
-  <tr><td align="left" nowrap><b>Docker</b></td><td align="left"><code>docker run -d -p 20128:20128 -v nexusai-data:/app/data cheaperinference/nexusai:latest</code></td><td align="left"><code>linux/amd64</code> ir <code>linux/arm64</code>. Ankstesni atvaizdai ir <code>next</code> kanalas lieka adresu <code>diegosouzapw/nexusai</code></td></tr>
+  <tr><td align="left" nowrap><b>Docker</b></td><td align="left"><code>docker run -d -p 20128:20128 -v nexusai-data:/app/data kumarsumit68439-code/nexusai:latest</code></td><td align="left"><code>linux/amd64</code> ir <code>linux/arm64</code>. Ankstesni atvaizdai ir <code>next</code> kanalas lieka adresu <code>kumarsumit68439-code/nexusai</code></td></tr>
   <tr><td align="left" nowrap><b>Podman</b></td><td align="left" nowrap><code>podman compose</code> arba Quadlet</td><td align="left">Paruošti vienetai pateikiami adresu <a href="../../../contrib/podman/README.md"><code>contrib/podman</code></a></td></tr>
   <tr><td align="left" nowrap><b>Be sąsajos veikiantis serveris / VPS</b></td><td align="left" nowrap><code>nexusai serve --headless</code></td><td align="left">Tik API, valdymo skydas išjungtas. Sustiprintas Compose paketas pateikiamas adresu <a href="../../../contrib/vps/README.md"><code>contrib/vps</code></a></td></tr>
-  <tr><td align="left" nowrap><b>Darbalaukio programa (Electron)</b></td><td align="left" nowrap><a href="https://github.com/cheaper-inference/NexusAI/releases/latest">Atsisiųsti iš leidimų puslapio</a></td><td align="left">Windows <code>.exe</code>, macOS <code>.dmg</code> (Intel ir Apple Silicon), Linux <code>.AppImage</code> ir <code>.deb</code> (x64 ir arm64)</td></tr>
+  <tr><td align="left" nowrap><b>Darbalaukio programa (Electron)</b></td><td align="left" nowrap><a href="https://github.com/kumarsumit68439-code/nexus-ai/releases/latest">Atsisiųsti iš leidimų puslapio</a></td><td align="left">Windows <code>.exe</code>, macOS <code>.dmg</code> (Intel ir Apple Silicon), Linux <code>.AppImage</code> ir <code>.deb</code> (x64 ir arm64)</td></tr>
   <tr><td align="left" nowrap><b>Sistemos dėklas iš CLI</b></td><td align="left" nowrap><code>nexusai serve --tray</code></td><td align="left">macOS, Windows ir grafinė Linux aplinka. Dėklo meniu atveria valdymo skydą ir žurnalus, įjungia arba išjungia automatinį paleidimą, sustabdo serverį</td></tr>
   <tr><td align="left" nowrap><b>macOS meniu juosta (NexusAITray)</b></td><td align="left" nowrap><code>brew install --cask zoispag/tap/nexusai-tray</code></td><td align="left">Bendruomenės programa. Prižiūri serverį ir automatiškai jį atnaujina. Apple Silicon, macOS 13+. <a href="#nexusaitray">Daugiau informacijos toliau</a></td></tr>
   <tr><td align="left" nowrap><b>Linux dėklas (nexusai-tray-linux)</b></td><td align="left" nowrap><a href="https://github.com/Susanthakuri92/nexusai-tray-linux">Įdiegti iš jo saugyklos</a></td><td align="left">Bendruomenės programa. „KDE Plasma 6“ valdiklis ir Qt dėklo programa, skirta „GNOME“, „XFCE“ bei plytelinėms langų tvarkyklėms. Prižiūri serverį ir rodo kvotas bei žurnalus. Autorius ją išbandė naudodamas „KDE Plasma 6“</td></tr>
@@ -866,14 +866,14 @@ Surinkta 2026-12-23.
 | Rodiklis                                     |   Skaičius | Apimtis                                                                                                                     |
 | -------------------------------------------- | ---------: | --------------------------------------------------------------------------------------------------------------------------- |
 | npm atsisiuntimai per pastarąsias 30 dienų   |   249,000+ | `nexusai`, 30 dienų iki surinkimo datos                                                                                   |
-| Docker ištraukimai, abu atvaizdai            | 2,688,000+ | `diegosouzapw/nexusai` ir `cheaperinference/nexusai`, nuo 2026 m. vasario                                               |
+| Docker ištraukimai, abu atvaizdai            | 2,688,000+ | `kumarsumit68439-code/nexusai` ir `kumarsumit68439-code/nexusai`, nuo 2026 m. vasario                                               |
 | Visi „GitHub“ leidimų išteklių atsisiuntimai |   775,000+ | Diegimo programos ir naujinimo manifestai, šaltinio archyvai, SBOM bei pasirenkami paketai                                  |
 | „Discord“ nariai                             |      2,578 | Projekto „Discord“ serverio nariai                                                                                          |
 | „Telegram“ nariai                            |      2,414 | Projekto „Telegram“ grupės nariai                                                                                           |
 | „WhatsApp“ sekėjai                           |        379 | Projekto „WhatsApp“ kanalo sekėjai                                                                                          |
 | npm atsisiuntimai nuo pirmojo paskelbimo     | 1,450,000+ | `nexusai`, 2026 m. vasario 14 d. – lapkričio 15 d.                                                                        |
-| Docker ištraukimai, istorinis atvaizdas      |  2,167,893 | `diegosouzapw/nexusai`, 2026 m. vasaris – lapkričio 29 d.                                                                 |
-| Docker ištraukimai, organizacijos atvaizdas  |      7,906 | `cheaperinference/nexusai`, oficialus atvaizdas, 2026 m. lapkričio 16–29 d.                                               |
+| Docker ištraukimai, istorinis atvaizdas      |  2,167,893 | `kumarsumit68439-code/nexusai`, 2026 m. vasaris – lapkričio 29 d.                                                                 |
+| Docker ištraukimai, organizacijos atvaizdas  |      7,906 | `kumarsumit68439-code/nexusai`, oficialus atvaizdas, 2026 m. lapkričio 16–29 d.                                               |
 | Darbalaukio diegimo programų atsisiuntimai   |   201,000+ | Leidimo ištekliai, besibaigiantys `.exe`, `.dmg`, `.AppImage` arba `.deb`, 283 leidimai, 2026 m. lapkričio 16 d. duomenimis |
 | „OmniCopilot“, VS Code Marketplace           |    54,400+ | Marketplace `install` statistika, 2026 m. gruodžio 2 d. duomenimis                                                          |
 | „OmniCopilot“, Open VSX                      |    23,800+ | Open VSX `downloadCount`, 2026 m. gruodžio 2 d. duomenimis                                                                  |
@@ -897,8 +897,8 @@ Surinkta 2026-12-23.
 
 <table>
   <tr><th align="left">Parduotuvė</th><th align="left">Įdiegti</th><th align="left">Rengyklės</th><th align="right">2026 m. gruodžio 2 d. momentinė kopija</th></tr>
-  <tr><td align="left" nowrap><b>VS Code Marketplace</b></td><td align="left"><a href="https://marketplace.visualstudio.com/items?itemName=diegosouzapw.omnicopilot">diegosouzapw.omnicopilot</a></td><td align="left">VS Code stabili versija ir Insiders</td><td align="right">54,400+ įdiegimų</td></tr>
-  <tr><td align="left" nowrap><b>Open VSX Registry</b></td><td align="left"><a href="https://open-vsx.org/extension/diegosouzapw/omnicopilot">diegosouzapw/omnicopilot</a></td><td align="left">Cursor, Windsurf, VSCodium, Theia, code-server, Gitpod, Antigravity, Kiro</td><td align="right">23,800+ atsisiuntimų</td></tr>
+  <tr><td align="left" nowrap><b>VS Code Marketplace</b></td><td align="left"><a href="https://marketplace.visualstudio.com/items?itemName=kumarsumit68439-code.omnicopilot">kumarsumit68439-code.omnicopilot</a></td><td align="left">VS Code stabili versija ir Insiders</td><td align="right">54,400+ įdiegimų</td></tr>
+  <tr><td align="left" nowrap><b>Open VSX Registry</b></td><td align="left"><a href="https://open-vsx.org/extension/kumarsumit68439-code/omnicopilot">kumarsumit68439-code/omnicopilot</a></td><td align="left">Cursor, Windsurf, VSCodium, Theia, code-server, Gitpod, Antigravity, Kiro</td><td align="right">23,800+ atsisiuntimų</td></tr>
 </table>
 
 <sub>Dabartinis leidimas abiejose parduotuvėse: <b>1.5.5</b> (paskelbtas 2026 m. gruodžio 13 d.). Marketplace įdiegimai ir Open VSX atsisiuntimai yra skirtingi rodikliai ir nesumuojami. Kad modeliai būtų rodomi, šakutė turi įgyvendinti VS Code pokalbių teikėjo API.</sub>
@@ -1257,7 +1257,7 @@ Naudokite juos tik su klientais, kurie negali pridėti `Authorization: Bearer ..
 
 ```bash
 docker run -d --name nexusai --restart unless-stopped --stop-timeout 40 \
-  -p 127.0.0.1:20128:20128 -v nexusai-data:/app/data cheaperinference/nexusai:latest
+  -p 127.0.0.1:20128:20128 -v nexusai-data:/app/data kumarsumit68439-code/nexusai:latest
 ```
 
 `:latest` seka aukščiausią **paskelbtą** stabilią SemVer versiją. Ji neseka git `main`. GitOps aplinkoje naudokite `:X.Y.Z`. Žr. [Docker leidimų kanalai](docs/guides/DOCKER_GUIDE.md#release-channels). Atvaizdas nustato **`NEXUSAI_MEMORY_MB=1024`**. To pakanka skydeliui ir nesudėtingam pokalbiui. **Kodavimo agentams** (`POST /v1/responses` iš Claude Code, Codex, Grok, …) reikia gerokai didesnės V8 atminties, kitaip procesas patiria `FATAL ERROR` ties maždaug 12 GiB, kai vienu metu vykdomi du persidengiantys ilgi kontekstai. Nustatykite didesnę konteinerio atmintį nei heap dydis (vietiniai buferiai yra už V8 ribų):
@@ -1271,13 +1271,13 @@ docker run -d --name nexusai --restart unless-stopped --stop-timeout 40 \
 ```bash
 docker run -d --name nexusai --restart unless-stopped --stop-timeout 40 \
   -e NEXUSAI_MEMORY_MB=8192 --memory=10g \
-  -p 127.0.0.1:20128:20128 -v nexusai-data:/app/data cheaperinference/nexusai:latest
+  -p 127.0.0.1:20128:20128 -v nexusai-data:/app/data kumarsumit68439-code/nexusai:latest
 ```
 
 Visa lentelė: [Docker vadovas — vykdymo RAM](docs/guides/DOCKER_GUIDE.md#runtime-ram-for-coding-agents).
 
-> **Išankstinio leidimo Docker kanalas:** `diegosouzapw/nexusai:next` ir
-> `diegosouzapw/nexusai:next-web` seka dabartinę numatytąją `release/v*`
+> **Išankstinio leidimo Docker kanalas:** `kumarsumit68439-code/nexusai:next` ir
+> `kumarsumit68439-code/nexusai:next-web` seka dabartinę numatytąją `release/v*`
 > šaką. Šios keičiamos žymos skirtos tik neišleistiems pataisymams testuoti ir
 > **nepalaikomos gamybinėje aplinkoje**. Žr.
 > [Docker leidimų kanalai](docs/guides/DOCKER_GUIDE.md#release-channels).
@@ -1435,7 +1435,7 @@ Kūrėjų pavadinimai ir antraštės yra jų pačių. Kai kurie žada daugiau, n
 
 ### Jei sukūrėte vaizdo įrašą
 
-**Sukūrėte vaizdo įrašą apie NexusAI?** Atidarykite [užklausą](https://github.com/cheaper-inference/NexusAI/issues/new) arba [diskusiją](https://github.com/cheaper-inference/NexusAI/discussions) su nuoroda, ir mes jį čia pridėsime.
+**Sukūrėte vaizdo įrašą apie NexusAI?** Atidarykite [užklausą](https://github.com/kumarsumit68439-code/nexus-ai/issues/new) arba [diskusiją](https://github.com/kumarsumit68439-code/nexus-ai/discussions) su nuoroda, ir mes jį čia pridėsime.
 
 <br/>
 
@@ -1451,18 +1451,18 @@ Kūrėjų pavadinimai ir antraštės yra jų pačių. Kai kurie žada daugiau, n
 
 | Kanalas                                         | Kur / kaip                                                                                                                       |
 | ----------------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------- |
-| 💼 **LinkedIn** — sekite prižiūrėtoją           | [linkedin.com/in/diegosouzapw](https://www.linkedin.com/in/diegosouzapw/)                                                        |
-| 🐙 **GitHub** — sekite naujienas ir patarimus   | [@diegosouzapw](https://github.com/diegosouzapw)                                                                                 |
+| 💼 **LinkedIn** — sekite prižiūrėtoją           | [linkedin.com/in/kumarsumit68439-code](https://www.linkedin.com/in/kumarsumit68439-code/)                                                        |
+| 🐙 **GitHub** — sekite naujienas ir patarimus   | [@kumarsumit68439-code](https://github.com/kumarsumit68439-code)                                                                                 |
 | 💬 **Discord**                                  | [discord.gg/U47eFqAXCn](https://discord.gg/U47eFqAXCn)                                                                           |
 | ✈️ **Telegram**                                 | [t.me/nexusaiOficial](https://t.me/nexusaiOficial)                                                                           |
 | 🟢 **WhatsApp — 🌍 Globalus**                   | [prisijungti prie grupės](https://chat.whatsapp.com/FvuCbrpZmQ6I85n2vW5QIC?s=cl&p=a&mlu=4)                                       |
 | 🟢 **WhatsApp — 🇧🇷 Brazilija**                  | [įeiti į grupę](https://chat.whatsapp.com/KWgatljAjmbELQory59Oti?s=cl&p=a&mlu=4)                                                 |
 | 🌍 **Svetainė**                                 | [nexusai.online](https://nexusai.online)                                                                                     |
 | 🌍 **🌍StHub NexusAI bendruomenė (nemokama)** | [sthub portalas](https://portal.sthub.com.br/communities/groups/st-hub/channels/Nexusai-World-8kRjmK)                          |
-| 📦 **Pirminis kodas**                           | [github.com/cheaper-inference/NexusAI](https://github.com/cheaper-inference/NexusAI)                                         |
-| 🐛 **Pranešti apie klaidą**                     | [atidaryti užklausą](https://github.com/cheaper-inference/NexusAI/issues) — pridėkite `npm run system-info` išvestį            |
+| 📦 **Pirminis kodas**                           | [github.com/kumarsumit68439-code/nexus-ai](https://github.com/kumarsumit68439-code/nexus-ai)                                         |
+| 🐛 **Pranešti apie klaidą**                     | [atidaryti užklausą](https://github.com/kumarsumit68439-code/nexus-ai/issues) — pridėkite `npm run system-info` išvestį            |
 | 🤝 **Prisidėti**                                | [CONTRIBUTING.md](CONTRIBUTING.md) · [Šakojimo ir leidimo modelis](docs/ops/BRANCHING_MODEL.md) · pasirinkite `good first issue` |
-| 💚 **Paremti projektą**                         | [Būdai paremti ↑](#-support-nexusai) · [GitHub Sponsors](https://github.com/sponsors/diegosouzapw)                             |
+| 💚 **Paremti projektą**                         | [Būdai paremti ↑](#-support-nexusai) · [GitHub Sponsors](https://github.com/sponsors/kumarsumit68439-code)                             |
 
 </div>
 
@@ -1475,7 +1475,7 @@ Kūrėjų pavadinimai ir antraštės yra jų pačių. Kai kurie žada daugiau, n
 
 ## Technologijų stekas
 
-Su kuo sukurta „NexusAI“, kaip deklaruojama [`package.json`](../../../package.json) faile, esančiame `release/v3.8.56`.
+Su kuo sukurta „NexusAI“, kaip deklaruojama [`package.json`](../../../package.json) faile, esančiame `release/v1.0.0`.
 
 <table>
   <tr><th align="left">Sluoksnis</th><th align="left">Technologija</th></tr>
@@ -1495,7 +1495,7 @@ Su kuo sukurta „NexusAI“, kaip deklaruojama [`package.json`](../../../packag
   <tr><td nowrap><b>Testavimas</b></td><td>Node.js testų vykdyklė + Vitest + Playwright — daugiau nei 9 500 testų failų faile <code>tests/</code> (vienetiniai, integraciniai, E2E, saugos ir ekosistemos testai)</td></tr>
   <tr><td nowrap><b>Platformos</b></td><td>npm („Windows“ / „macOS“ / „Linux“) · Docker (linux/amd64, linux/arm64) · Kubernetes (Kustomize + Helm) · darbalaukis (Electron) · Android (Termux) · PWA</td></tr>
   <tr><td nowrap><b>CI/CD</b></td><td>GitHub Actions — npm publikavimas per Trusted Publishing (OIDC) ir Docker Hub atvaizdai išleidžiant versiją</td></tr>
-  <tr><td nowrap><b>Nuorodos</b></td><td><a href="https://nexusai.online">Svetainė</a> · <a href="https://www.npmjs.com/package/nexusai">npm</a> · <a href="https://hub.docker.com/r/cheaperinference/nexusai">Docker Hub</a></td></tr>
+  <tr><td nowrap><b>Nuorodos</b></td><td><a href="https://nexusai.online">Svetainė</a> · <a href="https://www.npmjs.com/package/nexusai">npm</a> · <a href="https://hub.docker.com/r/kumarsumit68439-code/nexusai">Docker Hub</a></td></tr>
 </table>
 
 <br/>
@@ -2203,7 +2203,7 @@ Nuoširdžiai dėkojame žmonėms, kurie finansuoja NexusAI iš savo kišenės �
 
 <sub>Vieši GitHub Sponsors rėmėjai pakartotinai patikrinti 2026-11-17 naudojant GitHub Sponsors GraphQL API: iš viso 17 rėmėjų yra 13 viešų rėmimų (4 aktyvūs, 9 buvę). GitHub <code>isActive</code> būsena nustato pirmiau pateiktas aktyvumo žymas; buvę vieši vienkartiniai rėmėjai ir toliau minimi padėkoje, o privatūs rėmėjai lieka anonimiški. Ko-fi, Buy Me a Coffee, Liberapay, PIX ir kriptovaliutų aukos nepateikiamos, nes neturi viešo rėmėjo įrašo.</sub>
 
-<b><a href="https://github.com/sponsors/diegosouzapw">💖 Tapkite rėmėju →</a></b> — kiekvienas euras padeda NexusAI išlikti nemokamam ir nepriklausomam.
+<b><a href="https://github.com/sponsors/kumarsumit68439-code">💖 Tapkite rėmėju →</a></b> — kiekvienas euras padeda NexusAI išlikti nemokamam ir nepriklausomam.
 
 </div>
 
@@ -2217,7 +2217,7 @@ Nuoširdžiai dėkojame žmonėms, kurie finansuoja NexusAI iš savo kišenės �
 
 </div>
 
-[![Contributors](https://contrib.rocks/image?repo=cheaper-inference/NexusAI&max=1317&columns=20&anon=1)](https://github.com/cheaper-inference/NexusAI/graphs/contributors)
+[![Contributors](https://contrib.rocks/image?repo=kumarsumit68439-code/nexus-ai&max=1317&columns=20&anon=1)](https://github.com/kumarsumit68439-code/nexus-ai/graphs/contributors)
 
 <sub>Audituota 2026-11-17, ties <code>release/v3.8.54</code> įrašu <code>a9539085bd</code> (13 520 įrašų, visa istorija): <b>1 317 normalizuotų žmonių Git tapatybių</b> — 943 nurodyti kaip įrašų autoriai (įskaitant prižiūrėtoją), o 374 paminėti tik aiškiose <code>Co-authored-by</code> priekabose. Surašant taikomas <code>.mailmap</code>, el. pašto adresai lyginami neatsižvelgiant į raidžių registrą, skaitiniai ir paprasti GitHub noreply adresai sujungiami tik tada, kai juose užkoduotas tas pats naudotojo vardas, pašalinamos 138 botų, agentų, paslaugų ir vietos rezervavimo tapatybės bei priekabų reikšmės, kurios nėra el. pašto adresai, o įprasti el. pašto adresai nesujungiami vien todėl, kad sutampa jų rodomi vardai. Ankstesnis skaičius (1 074 ties <code>1c7135e0fb</code>) buvo apskaičiuotas pagal istoriją, kurioje buvo tik 7 972 iš 12 041 to įrašo įrašų; pakartotinai pritaikius šį metodą visai <code>1c7135e0fb</code> istorijai gaunamas 1 235 skaičius, todėl padidėjimą nuo tada lėmė nauji pagalbininkai, o ne negriežtesnis metodas. Aukščiau pateiktas vaizdas sugeneruotas naudojant GitHub Contributors API (944 tapatybės) ir jame pavaizduota mažiau veidų nei Git surašyme.</sub>
 
@@ -2254,9 +2254,9 @@ gh release create "v${VERSION}" --title "v${VERSION}" --generate-notes
 
 <a href="https://www.star-history.com/?repos=cheaper-inference%2FNexusAI&type=date&legend=top-left">
  <picture>
-   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=cheaper-inference/NexusAI&type=date&theme=dark&legend=top-left" />
-   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=cheaper-inference/NexusAI&type=date&legend=top-left" />
-   <img alt="Žvaigždučių istorijos diagrama" src="https://api.star-history.com/chart?repos=cheaper-inference/NexusAI&type=date&legend=top-left" />
+   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=kumarsumit68439-code/nexus-ai&type=date&theme=dark&legend=top-left" />
+   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=kumarsumit68439-code/nexus-ai&type=date&legend=top-left" />
+   <img alt="Žvaigždučių istorijos diagrama" src="https://api.star-history.com/chart?repos=kumarsumit68439-code/nexus-ai&type=date&legend=top-left" />
  </picture>
 </a>
 
@@ -2268,11 +2268,11 @@ gh release create "v${VERSION}" --title "v${VERSION}" --generate-notes
 
 ## StarMapper
 
-<a href="https://starmapper.bruniaux.com/diegosouzapw/nexusai">
+<a href="https://starmapper.bruniaux.com/kumarsumit68439-code/nexusai">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://starmapper.bruniaux.com/api/map-image/diegosouzapw/nexusai?theme=dark" />
-    <source media="(prefers-color-scheme: light)" srcset="https://starmapper.bruniaux.com/api/map-image/diegosouzapw/nexusai?theme=light" />
-    <img alt="StarMapper" src="https://starmapper.bruniaux.com/api/map-image/diegosouzapw/nexusai" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://starmapper.bruniaux.com/api/map-image/kumarsumit68439-code/nexusai?theme=dark" />
+    <source media="(prefers-color-scheme: light)" srcset="https://starmapper.bruniaux.com/api/map-image/kumarsumit68439-code/nexusai?theme=light" />
+    <img alt="StarMapper" src="https://starmapper.bruniaux.com/api/map-image/kumarsumit68439-code/nexusai" />
   </picture>
 </a>
 </div>
@@ -2416,7 +2416,7 @@ MIT licencija – išsamią informaciją rasite [LICENSE](../../../LICENSE).
 
 **[⬆ Grįžti į viršų](#nexusai--the-free-ai-gateway)** · Sukurta ❤️ atvirojo kodo DI bendruomenei.
 
-<sub>Sukūrė <a href="https://github.com/diegosouzapw">Diego Souza</a> · NexusAI v3.8.57 · Node ≥22.22.2 · MIT licencija · <a href="https://nexusai.online">nexusai.online</a></sub>
+<sub>Sukūrė <a href="https://github.com/kumarsumit68439-code">Sumit Jilowa</a> · NexusAI v1.0.0 · Node ≥22.22.2 · MIT licencija · <a href="https://nexusai.online">nexusai.online</a></sub>
 
 </div>
 <!-- GitHub Discussions įjungta bendruomenės klausimams ir atsakymams -->

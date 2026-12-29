@@ -32,7 +32,7 @@ test.after(async () => {
   fs.rmSync(dataDir, { recursive: true, force: true, maxRetries: 5, retryDelay: 100 });
 });
 
-const providerUrl = "https://api.cheaperinference.com/v1/models";
+const providerUrl = "https://api.kumarsumit68439-code.com/v1/models";
 const PAGINATION_CAP = 20;
 const upstream = [
   { id: "fixture-chat", supported_endpoints: ["/v1/chat/completions"] },
@@ -117,7 +117,7 @@ function mockProviderAndSyncNetwork() {
 test("live discovery and model sync reconcile policy exclusions without exposing IDs by default", async () => {
   await settings.updateSettings({ requireLogin: false });
   const primary = await db.createProviderConnection({
-    provider: "cheaperinference",
+    provider: "kumarsumit68439-code",
     authType: "apikey",
     name: "First fixture account",
     apiKey: "fixture-discovery-key",
@@ -126,7 +126,7 @@ test("live discovery and model sync reconcile policy exclusions without exposing
     providerSpecificData: { autoFetchModels: true },
   });
   const second = await db.createProviderConnection({
-    provider: "cheaperinference",
+    provider: "kumarsumit68439-code",
     authType: "apikey",
     name: "Second fixture account",
     apiKey: "fixture-other-upstream-key",

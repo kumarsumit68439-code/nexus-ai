@@ -17,7 +17,7 @@
 - ఎ** కానానికల్ ID** (`omni-auth`, `cli-serve`, మొదలైనవి)
 - ఎ**SKILL.md** YAML ఫ్రంట్మాటర్ (`name`, `description`) + రిచ్ మార్క్డౌన్ బాడీతో `skills/{id}/SKILL.md` లో ఫైల్ చేయండి
 - **REST ముగింపు పాయింట్లు** (API నైపుణ్యాలు) లేదా**CLI ఉపకమాండ్లు** (CLI నైపుణ్యాలు) OpenAPI స్పెక్ మరియు CLI రిజిస్ట్రీ నుండి తీసుకోబడ్డాయి
-- ఎ**GitHub ముడి URL** ప్రత్యక్షంగా పొందడం కోసం: `https://raw.githubusercontent.com/cheaper-inference/NexusAI/refs/heads/main/skills/{id}/SKILL.md`
+- ఎ**GitHub ముడి URL** ప్రత్యక్షంగా పొందడం కోసం: `https://raw.githubusercontent.com/kumarsumit68439-code/nexus-ai/refs/heads/main/skills/{id}/SKILL.md`
 
 ---
 
@@ -243,7 +243,7 @@ table = resp.json()["result"]["artifacts"][0]["content"]
 ### 4. డైరెక్ట్ GitHub ముడి పొందడం (సర్వర్ అవసరం లేదు)
 
 ```bash
-BASE="https://raw.githubusercontent.com/cheaper-inference/NexusAI/refs/heads/main/skills"
+BASE="https://raw.githubusercontent.com/kumarsumit68439-code/nexus-ai/refs/heads/main/skills"
 curl "${BASE}/omni-providers/SKILL.md"
 ```
 

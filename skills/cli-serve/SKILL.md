@@ -166,10 +166,10 @@ nexusai doctor
 
 | Capability                         | Skill                                                                                         |
 | ---------------------------------- | --------------------------------------------------------------------------------------------- |
-| Backup & restore                   | https://raw.githubusercontent.com/cheaper-inference/NexusAI/main/skills/cli-backup-sync/SKILL.md |
-| Provider & key management          | https://raw.githubusercontent.com/cheaper-inference/NexusAI/main/skills/cli-providers/SKILL.md   |
-| Cloud agents (`nexusai cloud …`) | https://raw.githubusercontent.com/cheaper-inference/NexusAI/main/skills/cli-backup-sync/SKILL.md |
-| Evals & benchmarking               | https://raw.githubusercontent.com/cheaper-inference/NexusAI/main/skills/cli-eval/SKILL.md        |
+| Backup & restore                   | https://raw.githubusercontent.com/kumarsumit68439-code/nexus-ai/main/skills/cli-backup-sync/SKILL.md |
+| Provider & key management          | https://raw.githubusercontent.com/kumarsumit68439-code/nexus-ai/main/skills/cli-providers/SKILL.md   |
+| Cloud agents (`nexusai cloud …`) | https://raw.githubusercontent.com/kumarsumit68439-code/nexus-ai/main/skills/cli-backup-sync/SKILL.md |
+| Evals & benchmarking               | https://raw.githubusercontent.com/kumarsumit68439-code/nexus-ai/main/skills/cli-eval/SKILL.md        |
 
 ### Errors
 

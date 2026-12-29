@@ -172,7 +172,7 @@ Please submit an appeal to continue using this product.
 
 - `open-sse/executors/antigravity.ts` — 는 `process.env.ANTIGRAVITY_CREDITS` 읽습니다.
 - `src/lib/oauth/providers/antigravity.ts` — 자격 증명 배관
-- 사건 보고서 원본: 토론 [#1183](https://github.com/cheaper-inference/NexusAI/discussions/1183)
+- 사건 보고서 원본: 토론 [#1183](https://github.com/kumarsumit68439-code/nexus-ai/discussions/1183)
 
 ### `cli` 프로필에 대한 선택적인 Go TLS 사이드카
 

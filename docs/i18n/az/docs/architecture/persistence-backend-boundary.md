@@ -5,7 +5,7 @@
 ---
 
 - **Vəziyyət:** Təklif olunan — iş vaxtı işə başlamazdan əvvəl baxıcının təsdiqini tələb edir
-- **İzləmə problemi:** [#8075](https://github.com/cheaper-inference/NexusAI/issues/8075)
+- **İzləmə problemi:** [#8075](https://github.com/kumarsumit68439-code/nexus-ai/issues/8075)
 - **Əhatə dairəsi:** Yalnız davamlılıq arxitekturası; bu qərar xarici verilənlər bazası əlavə etmir və ya seçmir
 
 ## Kontekst

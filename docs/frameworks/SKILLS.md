@@ -135,7 +135,7 @@ On a non-streaming request, what happens after the model calls an injected skill
 - **Flag off (default).** NexusAI runs the skill and adds the result to the response, as described in [Tool Call Interception](#tool-call-interception), but it does not call the model again, so the model never sees the result. On Chat Completions the response still ends with the model's tool call (`finish_reason: "tool_calls"`) and carries the output in `tool_results`. To continue, the client has to send the result back itself.
 - **Flag on.** For Chat Completions (`/v1/chat/completions`) and Anthropic Messages (`/v1/messages`), NexusAI sends the skill results back to the model and returns the model's next answer (`src/lib/skills/serverOwnedToolLoop.ts`). It makes at most 3 follow-up calls (`MAX_FOLLOW_UPS`) within a 120-second budget (`LOOP_BUDGET_MS`). The loop stops early, and the response carries the skill results gathered so far, when the model also calls a tool the client declared, when the tool output reaches its size limit, or when the follow-up count or the time budget runs out.
 
-The loop runs only for those two APIs. It never runs for streaming requests or for the Responses API (`/v1/responses`), whatever the flag says (`open-sse/handlers/chatCore/serverOwnedToolLoopGate.ts`). Running it on streaming requests is tracked in [#22478](https://github.com/cheaper-inference/NexusAI/issues/22478).
+The loop runs only for those two APIs. It never runs for streaming requests or for the Responses API (`/v1/responses`), whatever the flag says (`open-sse/handlers/chatCore/serverOwnedToolLoopGate.ts`). Running it on streaming requests is tracked in [#22478](https://github.com/kumarsumit68439-code/nexus-ai/issues/22478).
 
 ---
 

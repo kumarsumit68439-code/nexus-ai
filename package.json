@@ -1,7 +1,7 @@
 {
   "name": "nexusai",
-  "version": "3.8.57",
-  "description": "NexusAI by Cheaper Inference. Created by Diego Souza. Unified AI router, MIT, self-hosted, free.",
+  "version": "1.0.0",
+  "description": "NexusAI by Cheaper Inference. Created by Sumit Jilowa. Unified AI router, MIT, self-hosted, free.",
   "type": "module",
   "bin": {
     "nexusai": "bin/nexusai.mjs",
@@ -95,10 +95,10 @@
     "auto-fallback"
   ],
   "license": "MIT",
-  "author": "Diego Souza (https://github.com/diegosouzapw)",
+  "author": "Sumit Jilowa (https://github.com/kumarsumit68439-code)",
   "repository": {
     "type": "git",
-    "url": "https://github.com/cheaper-inference/NexusAI"
+    "url": "https://github.com/kumarsumit68439-code/nexus-ai"
   },
   "homepage": "https://nexusai.online",
   "scripts": {

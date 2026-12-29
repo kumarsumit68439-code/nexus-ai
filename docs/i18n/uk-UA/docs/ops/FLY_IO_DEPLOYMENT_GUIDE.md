@@ -89,7 +89,7 @@ flyctl version
 ### 4.1 Скопіюйте код і увійдіть до каталогу
 
 ```powershell
-git clone https://github.com/cheaper-inference/NexusAI.git
+git clone https://github.com/kumarsumit68439-code/nexus-ai.git
 cd NexusAI
 ```
 
@@ -293,7 +293,7 @@ Fly автоматично виконуватиме послідовне оно�
 
 ### 9.1 Відстеження оновлень вихідного сховища зі збереженням `fly.toml` вашого форка
 
-Якщо поточне сховище є розгалуженням і ви хочете синхронізувати оновлення з попереднього `https://github.com/cheaper-inference/NexusAI`, виконайте наведений нижче робочий процес.
+Якщо поточне сховище є розгалуженням і ви хочете синхронізувати оновлення з попереднього `https://github.com/kumarsumit68439-code/nexus-ai`, виконайте наведений нижче робочий процес.
 
 Спочатку перевірте свої пульти:
 
@@ -309,7 +309,7 @@ git remote -v
 Якщо `upstream` не налаштовано, додайте його:
 
 ```powershell
-git remote add upstream https://github.com/cheaper-inference/NexusAI.git
+git remote add upstream https://github.com/kumarsumit68439-code/nexus-ai.git
 ```
 
 Перед синхронізацією з upstream отримайте останні коміти та теги:

@@ -8,13 +8,13 @@
 
 |                                  |                                                                                                                                 |
 | -------------------------------- | ------------------------------------------------------------------------------------------------------------------------------- |
-| **Telepítés (VS kód)**           | [Piactér → `diegosouzapw.omnicopilot`](https://marketplace.visualstudio.com/items?itemName=diegosouzapw.omnicopilot)            |
-| **Telepítés (Nyissa meg a VSX)** | [Open VSX](https://open-vsx.org/extension/diegosouzapw/omnicopilot) — requires compatible language-model provider and chat APIs |
+| **Telepítés (VS kód)**           | [Piactér → `kumarsumit68439-code.omnicopilot`](https://marketplace.visualstudio.com/items?itemName=kumarsumit68439-code.omnicopilot)            |
+| **Telepítés (Nyissa meg a VSX)** | [Open VSX](https://open-vsx.org/extension/kumarsumit68439-code/omnicopilot) — requires compatible language-model provider and chat APIs |
 | **Forrás / problémák**           | [github.com/cheaper-inference/OmniCopilot](https://github.com/cheaper-inference/OmniCopilot) (MIT)                              |
 | **Megköveteli**                  | VS Code 1.104 + (1.122 +, ha GitHub bejelentkezés vagy Copilot terv nélkül használhatod)                                        |
 | **Jelenlegi kiadás**             | OmniCopilot v1.5.5 mindkét boltban (megjelenés: 2026-12-13)                                                                     |
 
-Pillanatkép tárolása bekapcsolva** 2026-12-02 (13:25 UTC)** , jelenlegi kiadás:** 54 469 Marketplace-telepítés** és** 23 856 nyílt VSX letöltés** . Ezek különböző bolti mutatók, nem pedig kombinált felhasználók száma. Források: [Marketplace](https://marketplace.visualstudio.com/items?itemName=diegosouzapw.omnicopilot) és [Open VSX API](https://open-vsx.org/api/diegosouzapw/omnicopilot/latest).
+Pillanatkép tárolása bekapcsolva** 2026-12-02 (13:25 UTC)** , jelenlegi kiadás:** 54 469 Marketplace-telepítés** és** 23 856 nyílt VSX letöltés** . Ezek különböző bolti mutatók, nem pedig kombinált felhasználók száma. Források: [Marketplace](https://marketplace.visualstudio.com/items?itemName=kumarsumit68439-code.omnicopilot) és [Open VSX API](https://open-vsx.org/api/kumarsumit68439-code/omnicopilot/latest).
 
 A nyílt VSX elérhetősége önmagában nem biztosítja a kompatibilitást az adott beállításjegyzéket használó összes szerkesztővel. Ellenőrizze a szerkesztő csevegési és nyelvi modelljének API támogatását.
 
@@ -90,7 +90,7 @@ npm start
 | `npm install -g nexusai` | A közzétett csomag egy előre elkészített — csomagot szállít a forrásból                                                           |
 | Docker kép                 | `docker build --build-arg DASHBOARD_ALLOW_EMBED=vscode -t nexusai:embed .` — a Docker Hubon előre beépített kép nem beágyazható |
 
-Beágyazott build nélkül az oldal megtagadja a keretezést, a kiterjesztés észleli, hogy a válaszfejlécekből, és visszakerül a külső böngészőbe, — semmi sem törik meg, és ezt egyszer ki is mondja. Lásd [`ENVIRONMENT.md`](../reference/ENVIRONMENT.md) és [#10273](https://github.com/cheaper-inference/NexusAI/issues/10273) kiadás.
+Beágyazott build nélkül az oldal megtagadja a keretezést, a kiterjesztés észleli, hogy a válaszfejlécekből, és visszakerül a külső böngészőbe, — semmi sem törik meg, és ezt egyszer ki is mondja. Lásd [`ENVIRONMENT.md`](../reference/ENVIRONMENT.md) és [#10273](https://github.com/kumarsumit68439-code/nexus-ai/issues/10273) kiadás.
 
 ---
 

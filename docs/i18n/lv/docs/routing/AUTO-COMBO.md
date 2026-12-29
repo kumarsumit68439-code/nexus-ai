@@ -140,7 +140,7 @@ Konfigurētajās preferencēs tiek izmantots kontam atbilstošs automātiskais c
 
 ## Kombinētie nosaukumi, kas atbilst reālam modeļa ID
 
-Kombinācija, kuras `name` ir identisks tukšam modeļa ID (piemēram, kombinācija ar nosaukumu `gpt-5.5`), ir** tīšs, atbalstīts modelis** , nevis kļūda: tas ir katra modeļa ID nodrošinātāja atkāpšanās mehānisms, kas dokumentēts [#6940](https://github.com/cheaper-inference/NexusAI/issues/6940). Tā kā kombinētā izšķirtspēja tiek pārbaudīta pirms tukšā modeļa ID izšķirtspējas (`getComboForModel()` in `src/sse/services/model.ts`), tukšā id `gpt-5.5` pieprasījums tiek novirzīts caur kombinācijas mērķiem (piemēram, `acme-responses/gpt-5.5`, `backup-responses/gpt-5.5`), nevis tieši uz vienu nodrošinātāju — tas atkārtoti izmanto kombināciju pirms pārrakstīšanas prioritātes un [/#3233 ir izveidota ar /#3227](https://github.com/cheaper-inference/NexusAI/issues/3227) `tests/unit/responses-combo-resolution-3227.test.ts` `tests/unit/combo-name-codex-responses-rewrite.test.ts`.
+Kombinācija, kuras `name` ir identisks tukšam modeļa ID (piemēram, kombinācija ar nosaukumu `gpt-5.5`), ir** tīšs, atbalstīts modelis** , nevis kļūda: tas ir katra modeļa ID nodrošinātāja atkāpšanās mehānisms, kas dokumentēts [#6940](https://github.com/kumarsumit68439-code/nexus-ai/issues/6940). Tā kā kombinētā izšķirtspēja tiek pārbaudīta pirms tukšā modeļa ID izšķirtspējas (`getComboForModel()` in `src/sse/services/model.ts`), tukšā id `gpt-5.5` pieprasījums tiek novirzīts caur kombinācijas mērķiem (piemēram, `acme-responses/gpt-5.5`, `backup-responses/gpt-5.5`), nevis tieši uz vienu nodrošinātāju — tas atkārtoti izmanto kombināciju pirms pārrakstīšanas prioritātes un [/#3233 ir izveidota ar /#3227](https://github.com/kumarsumit68439-code/nexus-ai/issues/3227) `tests/unit/responses-combo-resolution-3227.test.ts` `tests/unit/combo-name-codex-responses-rewrite.test.ts`.
 
 Kombinācijas izveide vai pārdēvēšana uz nosaukumu, kas aizēno reālu modeļa ID** nekad nav noraidīts** — šādi izjauktu šo dokumentēto darbplūsmu. Tā vietā (#8530), `POST /api/combos` un `PUT /api/combos/[id]` atbildei pievieno nebloķējošu `warning` lauku, kad (jaunais) nosaukums saduras ar reālu modeļa ID:
 
@@ -170,7 +170,7 @@ Divas izplatītas nepilnības:
 - **`auto` neizmanto jūsu kombinācijas.** `auto`/`auto/*` izveido savu nulles konfigurācijas kandidātu kopu un apskata pastāvīgās kombinācijas tikai tad, ja kombinācija ir burtiski nosaukta par `auto` (nav ieteicams). Lai maršrutētu kombināciju, nosūtiet tās precīzu nosaukumu — nevis `auto`.
 - **`openrouter/auto` ir īsts apmaksāts OpenRouter produkts** (“Automātiski labākais pieejamais”), nevis NexusAI aizstājvārds. Tas ir viens statiskā modeļa ieraksts OpenRouter reģistrā (`open-sse/config/providers/registry/openrouter/index.ts`), un par to tiek iekasēta atsevišķa maksa. Izmantojiet Iestatījumi → Maršrutēšana → Paslēpt maksas modeļus, lai izslēgtu to no `auto` pūliem.
 
-Skatiet [#7992](https://github.com/cheaper-inference/NexusAI/issues/7992) un [#7111](https://github.com/cheaper-inference/NexusAI/issues/7111) sākotnējo neskaidrību šajos dokumentos.
+Skatiet [#7992](https://github.com/kumarsumit68439-code/nexus-ai/issues/7992) un [#7111](https://github.com/kumarsumit68439-code/nexus-ai/issues/7111) sākotnējo neskaidrību šajos dokumentos.
 
 <a id="how-it-works-persisted-auto-combos"></a>
 

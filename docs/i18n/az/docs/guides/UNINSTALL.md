@@ -71,7 +71,7 @@ Claude Kodu bərpa edilmiş konfiqurasiyadan istifadə edərək cavab verməlidi
 
 > NexusAI hələ də işləyərkən ilk olaraq [müştəri konfiqurasiyasını geri qaytarın](#revert-client-configuration).
 
-Qlobal npm quraşdırması `nexusai uninstall` əmrinə malikdir (v3.8.56 +). Əgər varsa, `nexusai` PM2 prosesini silir və qlobal npm paketini silir. Mənbə yoxlamasından eyni silici `npm run uninstall` və `npm run uninstall:full` kimi işləyir. `npm run uninstall` qlobal paketi atlayır, ona görə də `npm uninstall -g nexusai` ilə birini çıxarın.
+Qlobal npm quraşdırması `nexusai uninstall` əmrinə malikdir (v1.0.0 +). Əgər varsa, `nexusai` PM2 prosesini silir və qlobal npm paketini silir. Mənbə yoxlamasından eyni silici `npm run uninstall` və `npm run uninstall:full` kimi işləyir. `npm run uninstall` qlobal paketi atlayır, ona görə də `npm uninstall -g nexusai` ilə birini çıxarın.
 
 ### Məlumatlarınızı Saxlayın
 
@@ -139,9 +139,9 @@ docker rm nexusai
 docker volume rm nexusai-data
 
 # (Optional) Remove the image
-docker rmi cheaperinference/nexusai:latest
+docker rmi kumarsumit68439-code/nexusai:latest
 # Older installs pulled the legacy name:
-docker rmi diegosouzapw/nexusai:latest
+docker rmi kumarsumit68439-code/nexusai:latest
 ```
 
 ### Docker Yarat

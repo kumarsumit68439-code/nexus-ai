@@ -364,7 +364,7 @@ the [Features Gallery](./FEATURES.md).
 
 Provider Limits can show the Cheaper Inference account's available and reserved USD amounts.
 
-1. Open [Cheaper Inference API Keys](https://api.cheaperinference.com/dashboard/keys) and edit the existing key used by NexusAI.
+1. Open [Cheaper Inference API Keys](https://api.kumarsumit68439-code.com/dashboard/keys) and edit the existing key used by NexusAI.
 2. Enable **Read account data** (`account:read`) and save. Keep **Run inference** enabled if this key also serves model requests.
 3. In NexusAI, open **Provider Quota → Provider Limits** and refresh **Cheaper Inference**. If the provider issued a replacement key value, update the saved provider connection before refreshing.
 

@@ -539,7 +539,7 @@ test("a base without a state file, or a missing state branch, has an empty archi
   const { gh, save } = await setup(t);
   assert.deepEqual((await readArchive({ gh, base: BASE, since: "2026-11-20" })).events, []);
   await save([event("2026-11-20T10:00:00.000Z")], "2026-11-20T10:00:05.000Z");
-  const other = await readArchive({ gh, base: "release/v3.8.55", since: "2026-11-20" });
+  const other = await readArchive({ gh, base: "release/v1.0.0", since: "2026-11-20" });
   assert.deepEqual(other, { events: [], snapshots: 0, warnings: [] });
 });
 
@@ -652,7 +652,7 @@ test("history --archive refuses a wrong call before any request", async (t) => {
 test("history --archive without --base and several bases with a state asks for --base", async (t) => {
   const { clock, fake, gh, save } = await setup(t);
   await save([event("2026-11-20T10:00:00.000Z")], "2026-11-20T10:00:05.000Z");
-  const other = "release/v3.8.55";
+  const other = "release/v1.0.0";
   clock.now = "2026-11-20T10:01:00.000Z";
   const second = createStateStore({ gh, now: () => clock.now });
   const loaded = await second.load(other);

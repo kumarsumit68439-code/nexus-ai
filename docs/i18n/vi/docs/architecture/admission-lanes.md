@@ -91,7 +91,7 @@ và được hệ thống 2 thực thi sau khi tính năng tùy chọn này đư
 
 ## 4. `/v1/responses` dài một quy trình (khoảng trống lành mạnh)
 
-[#10437](https://github.com/cheaper-inference/NexusAI/pull/10437) đã thêm `tryAcquireHealthyHeadroom` để yêu cầu nặng về cấu trúc thứ hai được chấp nhận khi vùng heap ở dưới `NEXUSAI_CHAT_ADMISSION_HEAP_SHED_RATIO`. Đường dẫn BYTE được `admitChatRequest` sử dụng (các phần thân ≥ `NEXUSAI_CHAT_LARGE_BODY_BYTES`, mặc định 256 KiB, bao gồm `POST /v1/responses`) sử dụng** như nhau** bỏ trốn.
+[#10437](https://github.com/kumarsumit68439-code/nexus-ai/pull/10437) đã thêm `tryAcquireHealthyHeadroom` để yêu cầu nặng về cấu trúc thứ hai được chấp nhận khi vùng heap ở dưới `NEXUSAI_CHAT_ADMISSION_HEAP_SHED_RATIO`. Đường dẫn BYTE được `admitChatRequest` sử dụng (các phần thân ≥ `NEXUSAI_CHAT_LARGE_BODY_BYTES`, mặc định 256 KiB, bao gồm `POST /v1/responses`) sử dụng** như nhau** bỏ trốn.
 
 Đây là sự hỗ trợ** một quá trình** công thức cho nhiều hơn hai SSE `/v1/responses` dài đồng thời : chỉ tăng khoảng trống + khỏe mạnh chính trong phạm vi heap và ngân sách byte trên toàn quy trình (`NEXUSAI_CHAT_MAX_INFLIGHT_BYTES` / #10110) cho phép. Hàng chục máy khách SSE dài (40–50) là câu hỏi về ngân sách bộ nhớ, không phải là giới hạn sản phẩm “tối đa 2” cứng. Một đống bị nén vẫn bị loại bỏ với `503` có thể thử lại nên #7849 không quay trở lại.
 

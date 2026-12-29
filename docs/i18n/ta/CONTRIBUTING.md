@@ -22,7 +22,7 @@ Thank you for your interest in contributing! This guide covers everything you ne
 ### குளோன் & நிறுவவும்
 
 ```bash
-git clone https://github.com/cheaper-inference/NexusAI.git
+git clone https://github.com/kumarsumit68439-code/nexus-ai.git
 cd NexusAI
 npm ci --ignore-scripts
 npm run setup:dev
@@ -408,7 +408,7 @@ OAuth நற்சான்றுகளை `src/lib/oauth/constants/oauth.ts`-�
 
 6. PR ஐ திறந்து அதன் விளக்கத்தில் `Closes #<issue>` சேர்க்கவும்.
 
-[இலவசத் திட்டத்தில் மாற்றத்தைப் புகாரளிக்கவும்](https://github.com/cheaper-inference/NexusAI/issues/new?template=free_tier_change.yml). சிக்கல் எழுதுதல் இயக்கப்பட்டால், தினசரி கண்டுபிடிப்பான் `catalog-drift` சிக்கல்களைத் திறக்கும், அது எவரும் எடுக்கலாம்.
+[இலவசத் திட்டத்தில் மாற்றத்தைப் புகாரளிக்கவும்](https://github.com/kumarsumit68439-code/nexus-ai/issues/new?template=free_tier_change.yml). சிக்கல் எழுதுதல் இயக்கப்பட்டால், தினசரி கண்டுபிடிப்பான் `catalog-drift` சிக்கல்களைத் திறக்கும், அது எவரும் எடுக்கலாம்.
 
 ---
 
@@ -447,4 +447,4 @@ VPS deployment-களுக்கு, `npm run build` அல்லாமல் `
 - **API குறிப்பு** : [`docs/reference/API_REFERENCE.md`](docs/reference/API_REFERENCE.md) பார்க்கவும்
 - **பாதுகாப்பு ஆவணங்கள்** : [`docs/security/CLI_TOKEN.md`](docs/security/CLI_TOKEN.md), [`docs/security/ROUTE_GUARD_TIERS.md`](docs/security/ROUTE_GUARD_TIERS.md), [`docs/security/ERROR_SANITIZATION.md`](docs/security/ERROR_SANITIZATION.md), [`docs/security/PUBLIC_CREDS.md`](docs/security/PUBLIC_CREDS.md)
 - **Ops ஆவணங்கள்** : [`docs/ops/SQLITE_RUNTIME.md`](docs/ops/SQLITE_RUNTIME.md)
-- **சிக்கல்கள்** : [github.com/cheaper-inference/NexusAI/issues](https://github.com/cheaper-inference/NexusAI/issues)
+- **சிக்கல்கள்** : [github.com/kumarsumit68439-code/nexus-ai/issues](https://github.com/kumarsumit68439-code/nexus-ai/issues)

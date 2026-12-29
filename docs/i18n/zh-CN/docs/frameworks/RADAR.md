@@ -261,7 +261,7 @@ Feed 主机会回答这些请求。只需要目录。
 
 feed 的`GET /health`报告`starGate`和`mode` （`off`或`enforce`）和`enforceAfter` （时间戳或`null`）。仅当 feed 服务器将`mode`设置为`enforce`并且已达到任何`enforceAfter`时间戳时，访问才会更改。将`enforceAfter`设置为`null`后，立即开始执行。
 
-一旦强制执行开始，实时目录更新、促销、优惠和英特尔都需要在[NexusAI GitHub存储库](https://github.com/cheaper-inference/NexusAI)上加星。公共页面、目录总数和方法、推荐和饲料健康是开放的，没有星级。发布目录也仍然可用。路由、 `/v1/models`和`auto`使用发布目录。
+一旦强制执行开始，实时目录更新、促销、优惠和英特尔都需要在[NexusAI GitHub存储库](https://github.com/kumarsumit68439-code/nexus-ai)上加星。公共页面、目录总数和方法、推荐和饲料健康是开放的，没有星级。发布目录也仍然可用。路由、 `/v1/models`和`auto`使用发布目录。
 
 ### 授权并验证
 
@@ -416,7 +416,7 @@ MCP 客户端可以通过 `nexusai_radar_catalog`（`read:radar`）读取相同�
 
 ### 如何发送促销线索
 
-使用[GitHub上的 Radar 促销潜在客户表格](https://github.com/cheaper-inference/NexusAI/issues/new?template=promotion_lead.yml)向我们介绍提供者的报价。输入提供者名称、其网站上的优惠链接以及优惠包含的内容。如果提供者没有优惠页面，请链接到其主页并详细说明您在哪里看到优惠。
+使用[GitHub上的 Radar 促销潜在客户表格](https://github.com/kumarsumit68439-code/nexus-ai/issues/new?template=promotion_lead.yml)向我们介绍提供者的报价。输入提供者名称、其网站上的优惠链接以及优惠包含的内容。如果提供者没有优惠页面，请链接到其主页并详细说明您在哪里看到优惠。
 
 添加结束日期（如果您知道）、您在哪里看到优惠以及单独的源链接（如果您有）。完成两项确认。奖励复选框是可选的。推荐链接和推荐计划条款字段都是可选且公开的。
 

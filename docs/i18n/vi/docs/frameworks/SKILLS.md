@@ -133,7 +133,7 @@ Các kỹ năng và công cụ bộ nhớ tích hợp chỉ được đưa vào 
 - **Tắt cờ (mặc định).** NexusAI chạy kỹ năng và thêm kết quả vào phản hồi, như được mô tả trong [Tool Call Interception](#tool-call-interception), nhưng nó không gọi lại mô hình nên mô hình không bao giờ nhìn thấy kết quả. Khi hoàn thành trò chuyện, phản hồi vẫn kết thúc bằng lệnh gọi công cụ của mô hình (`finish_reason: "tool_calls"`) và mang đầu ra ở `tool_results`. Để tiếp tục, khách hàng phải gửi lại kết quả.
 - **Gắn cờ.** Đối với Tin nhắn hoàn thành trò chuyện (`/v1/chat/completions`) và Anthropic (`/v1/messages`), NexusAI sẽ gửi kết quả kỹ năng trở lại mô hình và trả về câu trả lời tiếp theo của mô hình (`src/lib/skills/serverOwnedToolLoop.ts`). Nó thực hiện tối đa 3 cuộc gọi tiếp theo (`MAX_FOLLOW_UPS`) trong ngân sách 120 giây (`LOOP_BUDGET_MS`). Vòng lặp dừng sớm và phản hồi mang kết quả kỹ năng đã thu thập được cho đến nay, khi mô hình cũng gọi một công cụ mà khách hàng đã khai báo, khi đầu ra của công cụ đạt đến giới hạn kích thước của nó hoặc khi hết số lượng theo dõi hoặc hết ngân sách thời gian.
 
-Vòng lặp chỉ chạy cho hai APIs đó. Nó không bao giờ chạy cho các yêu cầu phát trực tuyến hoặc cho Phản hồi API (`/v1/responses`), bất kể cờ nói gì (`open-sse/handlers/chatCore/serverOwnedToolLoopGate.ts`). Việc chạy nó theo yêu cầu phát trực tuyến được theo dõi trong [#22478](https://github.com/cheaper-inference/NexusAI/issues/22478).
+Vòng lặp chỉ chạy cho hai APIs đó. Nó không bao giờ chạy cho các yêu cầu phát trực tuyến hoặc cho Phản hồi API (`/v1/responses`), bất kể cờ nói gì (`open-sse/handlers/chatCore/serverOwnedToolLoopGate.ts`). Việc chạy nó theo yêu cầu phát trực tuyến được theo dõi trong [#22478](https://github.com/kumarsumit68439-code/nexus-ai/issues/22478).
 
 ---
 

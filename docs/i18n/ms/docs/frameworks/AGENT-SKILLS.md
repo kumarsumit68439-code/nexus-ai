@@ -17,7 +17,7 @@ Katalog mengandungi** 45 Kemahiran Ejen** (23 REST API + 21 CLI + 1 aliran kerja
 - A** ID berkanun** (`omni-auth`, `cli-serve`, dsb.)
 - A**SKILL.md** fail dalam `skills/{id}/SKILL.md` dengan YAML frontmatter (`name`, `description`) badan penurunan harga kaya +
 - **titik akhir REST** ( kemahiran API ) atau** subperintah CLI** ( kemahiran CLI ) yang diperoleh daripada daftar OpenAPI spec dan CLI
-- A**GitHub mentah URL** untuk pengambilan langsung: `https://raw.githubusercontent.com/cheaper-inference/NexusAI/refs/heads/main/skills/{id}/SKILL.md`
+- A**GitHub mentah URL** untuk pengambilan langsung: `https://raw.githubusercontent.com/kumarsumit68439-code/nexus-ai/refs/heads/main/skills/{id}/SKILL.md`
 
 ---
 
@@ -243,7 +243,7 @@ table = resp.json()["result"]["artifacts"][0]["content"]
 ### 4. Ambil langsung GitHub mentah (tiada pelayan diperlukan)
 
 ```bash
-BASE="https://raw.githubusercontent.com/cheaper-inference/NexusAI/refs/heads/main/skills"
+BASE="https://raw.githubusercontent.com/kumarsumit68439-code/nexus-ai/refs/heads/main/skills"
 curl "${BASE}/omni-providers/SKILL.md"
 ```
 

@@ -142,7 +142,7 @@ so‘zsiz, 2-tizim tomonidan esa ixtiyoriy yoqish faollashtirilgach ta’minlana
 
 ## 4. Bir jarayonli uzoq `/v1/responses` (sog'lom bosh xonasi)
 
-[#10437](https://github.com/cheaper-inference/NexusAI/pull/10437) `tryAcquireHealthyHeadroom` qo'shdi, shuning uchun to'p `NEXUSAI_CHAT_ADMISSION_HEAP_SHED_RATIO` past bo'lganda ikkinchi tizimli og'ir so'rov qabul qilinadi. `admitChatRequest` tomonidan ishlatiladigan BYTE yo‘li (jismlar ≥ `NEXUSAI_CHAT_LARGE_BODY_BYTES`, standart 256 KiB, shu jumladan `POST /v1/responses`)** bir xil** qochish.
+[#10437](https://github.com/kumarsumit68439-code/nexus-ai/pull/10437) `tryAcquireHealthyHeadroom` qo'shdi, shuning uchun to'p `NEXUSAI_CHAT_ADMISSION_HEAP_SHED_RATIO` past bo'lganda ikkinchi tizimli og'ir so'rov qabul qilinadi. `admitChatRequest` tomonidan ishlatiladigan BYTE yo‘li (jismlar ≥ `NEXUSAI_CHAT_LARGE_BODY_BYTES`, standart 256 KiB, shu jumladan `POST /v1/responses`)** bir xil** qochish.
 
 Bu qo'llab-quvvatlanadi** bir jarayon** Bir vaqtning o'zida ikkitadan ortiq uzun SSE `/v1/responses` uchun retsept: birlamchi + sog'lom bo'sh joyni faqat yig'indi va jarayon bo'ylab parvoz bayti byudjeti (`NEXUSAI_CHAT_MAX_INFLIGHT_BYTES` / #10110) imkoni boricha ko'taring. O'nlab uzoq SSE mijozlari (40–50) - bu xotira byudjeti masalasi, bu qattiq "maksimal 2" mahsulot chegarasi emas. Bosimdagi to'p hali ham qayta urinib ko'riladigan `503` bilan to'kiladi, shuning uchun #7849 qaytmaydi.
 

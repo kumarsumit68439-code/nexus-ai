@@ -188,7 +188,7 @@ test("non-authoritative (stale) live catalog: no missing flags, runtime fails op
 });
 
 test("a generated Claude effort variant is admitted through its authoritative live base", async () => {
-  const provider = "cheaperinference";
+  const provider = "kumarsumit68439-code";
   const base = "claude-haiku-4.5";
   const variant = `${base}-high`;
   await seedConnection([], undefined, provider);
@@ -218,7 +218,7 @@ test("a generated Claude effort variant is admitted through its authoritative li
 });
 
 test("only chat-verified Cheaper Inference batch ids are admitted, even with a stale catalog", async () => {
-  const provider = "cheaperinference";
+  const provider = "kumarsumit68439-code";
   const batchOnly = "fixture-batch";
   const chatVerified = "fixture-chat-batch";
   await seedConnection(

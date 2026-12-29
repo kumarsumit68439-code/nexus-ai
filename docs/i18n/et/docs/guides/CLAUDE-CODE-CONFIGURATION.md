@@ -71,7 +71,7 @@ Töökataloog erineb masinate vahel, seega võib sama hoidla kuvada erinevatel t
 | Päis                       | Väärtus                                                                       |
 | -------------------------- | ----------------------------------------------------------------------------- |
 | `x-nexusai-project`      | Projekti nimi, nt `nexusai`                                                 |
-| `x-nexusai-project-repo` | Normaliseeritud kaugjuhtimispult, nt `github.com/cheaper-inference/NexusAI` |
+| `x-nexusai-project-repo` | Normaliseeritud kaugjuhtimispult, nt `github.com/kumarsumit68439-code/nexus-ai` |
 
 Mõlemat loetakse ainult omistamiseks; neid ei edastata kunagi ülesvoolu pakkujale.
 

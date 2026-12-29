@@ -244,7 +244,7 @@ Cả hai biểu mẫu đều viết một 5dive** hồ sơ xác thực** , và m
 
 Chìa khóa API được giao cho 5dive vào** stdin** (`--api-key=-`), vì vậy nó không bao giờ xuất hiện trong đầu ra `ps`.
 
-Trỏ hồ sơ vào một NexusAI** kết hợp** thay vì một mô hình duy nhất khiến nhà cung cấp nhóm chuyển đổi dự phòng: khi điểm cuối chính gặp khó khăn giữa chừng trong quá trình chạy được ghi trên [#11578](https://github.com/cheaper-inference/NexusAI/issues/11578), tác nhân đã hoàn thành các bước còn lại của mình trong dự phòng và không bao giờ xuất hiện tình trạng ngừng hoạt động.
+Trỏ hồ sơ vào một NexusAI** kết hợp** thay vì một mô hình duy nhất khiến nhà cung cấp nhóm chuyển đổi dự phòng: khi điểm cuối chính gặp khó khăn giữa chừng trong quá trình chạy được ghi trên [#11578](https://github.com/kumarsumit68439-code/nexus-ai/issues/11578), tác nhân đã hoàn thành các bước còn lại của mình trong dự phòng và không bao giờ xuất hiện tình trạng ngừng hoạt động.
 
 ---
 

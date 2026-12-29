@@ -66,7 +66,7 @@ rapporteert de taak als geannuleerd en de listener komt vanzelf weer online.
 De standaardinstelling `KillMode=process` van de runner laat `Runner.Worker → npm → next-build`
 actief wanneer een unit wordt gestopt of opnieuw wordt gestart — een verweesde build blijft RAM en
 CPU verbruiken zonder gekoppelde taak. Elke NexusAI-unit bevat een drop-inconfiguratie
-(`/etc/systemd/system/actions.runner.diegosouzapw-NexusAI.<name>.service.d/10-killmode.conf`)
+(`/etc/systemd/system/actions.runner.kumarsumit68439-code-NexusAI.<name>.service.d/10-killmode.conf`)
 met `KillMode=mixed`: eerst SIGTERM naar de listener en daarna SIGKILL naar de volledige cgroup bij
 `TimeoutStop`. Dit wordt van kracht wanneer de unit de volgende keer opnieuw wordt gestart — start
 **één runner tegelijk opnieuw, alleen wanneer deze niet actief is**, met de controle op inactiviteit

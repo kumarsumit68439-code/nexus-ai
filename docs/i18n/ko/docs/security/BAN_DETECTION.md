@@ -36,7 +36,7 @@ this service has been disabled in this account                  (Antigravity)
 
 Google Cloud Code / Antigravity 이를 `403 VALIDATION_REQUIRED` 로 반환합니다. 그것은** 일시적이고 할당량이 꽉 찬 정상적인 계정에서 발생합니다.** — 라이브 배포(2026-09-25, `proxy_logs`)에서 측정되었습니다. 하나의 Antigravity 연결은 10분 내에 403 중 33개를 반환하고 `active` 유지한 반면, 17개 창 모두에서 할당량의 100%를 보유한 형제 연결은 영구적으로 금지되었습니다.** 하나의** 하나. 유일한 차이점은 어떤 시도가 제공되었는지였습니다.
 
-터미널 일치는 `permanent: true` (1년 쿨다운, 자동 복구되지 않음)인 반면 운영자는 브라우저에서 확인 프롬프트를 지우기 때문에 구별이 중요합니다. 금지 목록에 문구를 유지하면 `accountDeactivated` — 먼저 평가되어 [#868](https://github.com/cheaper-inference/NexusAI/pull/868) 및 [#6452](https://github.com/cheaper-inference/NexusAI/pull/6452) 의 Gemini Code Assist에 추가된 프로젝트 경로 복구가 절대 실행될 수 없기 때문에 `classifyProviderError` 의 복구 가능한 클라우드 코드 403 분기에 이 문구에 도달할 수 없습니다.
+터미널 일치는 `permanent: true` (1년 쿨다운, 자동 복구되지 않음)인 반면 운영자는 브라우저에서 확인 프롬프트를 지우기 때문에 구별이 중요합니다. 금지 목록에 문구를 유지하면 `accountDeactivated` — 먼저 평가되어 [#868](https://github.com/kumarsumit68439-code/nexus-ai/pull/868) 및 [#6452](https://github.com/kumarsumit68439-code/nexus-ai/pull/6452) 의 Gemini Code Assist에 추가된 프로젝트 경로 복구가 절대 실행될 수 없기 때문에 `classifyProviderError` 의 복구 가능한 클라우드 코드 403 분기에 이 문구에 도달할 수 없습니다.
 
 인접한 3개,** 분리된** 신호 테이블은 금지된 키워드 감지의 일부가 _아닙니다_:
 

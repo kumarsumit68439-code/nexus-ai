@@ -477,7 +477,7 @@ codex debug models --bundled       # बन्डल गरिएको मो�
 | सत्रले खाताहरू स्विच गरिरहन्छ / प्रम्प्ट-क्यास निरन्तरता पालोहरू बीच हराएको छ | सत्र सम्बद्धता TTL `0` हो (असक्षम)                                       | `sessionAffinityTtlMs`   |
 | जडान कुनै क्लाइन्ट-फेसिङ प्रम्प्ट बिना मध्य-तर्कको मृत्यु हुन्छ               | स्ट्रिम निष्क्रिय वाचडगलाई 10 मिनेट पछि कुनै अपस्ट्रिम भाग बिना निकालियो | `STREAM_IDLE_TIMEOUT_MS` |
 
-सम्बन्धित छलफलहरू: [#7126](https://github.com/cheaper-inference/NexusAI/discussions/7126) (लामो टास्क ड्रपहरू), [#5718](https://github.com/cheaper-inference/NexusAI/discussions/5718) (किन सम्बद्धता पूर्वनिर्धारित बन्द)। ट्र्याकिङ: [#7287](https://github.com/cheaper-inference/NexusAI/issues/7287) ।
+सम्बन्धित छलफलहरू: [#7126](https://github.com/kumarsumit68439-code/nexus-ai/discussions/7126) (लामो टास्क ड्रपहरू), [#5718](https://github.com/kumarsumit68439-code/nexus-ai/discussions/5718) (किन सम्बद्धता पूर्वनिर्धारित बन्द)। ट्र्याकिङ: [#7287](https://github.com/kumarsumit68439-code/nexus-ai/issues/7287) ।
 
 ### 1. सत्र सम्बद्धता — एक खातामा एउटा कुराकानी पिन गर्नुहोस्
 

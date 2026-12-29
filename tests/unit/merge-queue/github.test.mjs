@@ -135,13 +135,13 @@ test("normalizeTimelineEvent trusts server time, never commit dates", () => {
   assert.deepEqual(
     normalizeTimelineEvent({
       event: "labeled",
-      actor: { login: "diegosouzapw" },
+      actor: { login: "kumarsumit68439-code" },
       created_at: "2026-11-13T10:00:00Z",
       label: { name: "omni-queue", color: "fff" },
     }),
     {
       event: "labeled",
-      actor: "diegosouzapw",
+      actor: "kumarsumit68439-code",
       createdAt: "2026-11-13T10:00:00Z",
       label: "omni-queue",
     }
@@ -599,7 +599,7 @@ test("labels round-trip through the timeline with the server actor", async (t) =
     { event: "committed", actor: null, createdAt: null, sha: sha("c1") },
     {
       event: "labeled",
-      actor: "diegosouzapw",
+      actor: "kumarsumit68439-code",
       createdAt: "2026-11-13T10:00:00Z",
       label: "omni-queue",
     },
@@ -622,7 +622,7 @@ test("commentOnce posts once per key and appends the hidden marker", async (t) =
   const comments = await gh.listIssueComments(12);
   assert.equal(comments.length, 2);
   assert.equal(comments[0].body, `Hello\n\n${commentMarker("not-approver")}`);
-  assert.equal(comments[0].author, "diegosouzapw");
+  assert.equal(comments[0].author, "kumarsumit68439-code");
   await assert.rejects(gh.commentOnce(12, "bad key!", "x"), /unsafe comment key/);
 });
 
@@ -670,7 +670,7 @@ test("statuses come back newest first and descriptions are capped at 140 chars",
   await gh.createCommitStatus(head, {
     state: "success",
     context: "omni-queue/approval",
-    description: "approved by diegosouzapw",
+    description: "approved by kumarsumit68439-code",
   });
   clock = "2026-11-13T10:01:00Z";
   await gh.createCommitStatus(head, {
@@ -1035,7 +1035,7 @@ test("listDirectory lists the children of a directory, [] when absent", async (t
     branch: "omni-queue-state",
     files: {
       "state/release-v3.8.54.json": "{}",
-      "state/release-v3.8.55.json": "{}",
+      "state/release-v1.0.0.json": "{}",
       "state/archive/old.json": "{}",
       "README.md": "x",
     },
@@ -1046,7 +1046,7 @@ test("listDirectory lists the children of a directory, [] when absent", async (t
     [
       ["archive", "dir", "state/archive"],
       ["release-v3.8.54.json", "file", "state/release-v3.8.54.json"],
-      ["release-v3.8.55.json", "file", "state/release-v3.8.55.json"],
+      ["release-v1.0.0.json", "file", "state/release-v1.0.0.json"],
     ]
   );
   assert.match(entries[1].sha, /^[0-9a-f]{40}$/);

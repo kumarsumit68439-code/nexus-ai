@@ -10,7 +10,7 @@
 
 ```bash
 mkdir nexusai && cd nexusai
-BASE=https://raw.githubusercontent.com/cheaper-inference/NexusAI/v3.8.56
+BASE=https://raw.githubusercontent.com/kumarsumit68439-code/nexus-ai/v1.0.0
 curl -fsSLO "$BASE/docker-compose.selfhost.yml"
 curl -fsSLO "$BASE/.env.selfhost.example"
 cp .env.selfhost.example .env      # then edit the 2 lines marked "EDIT ME"
@@ -51,7 +51,7 @@ NexusAI پروفائلز کے ساتھ ایک نفیس `docker-compose.yml` بھ
 
 ```bash
 mkdir nexusai && cd nexusai
-BASE=https://raw.githubusercontent.com/cheaper-inference/NexusAI/v3.8.56
+BASE=https://raw.githubusercontent.com/kumarsumit68439-code/nexus-ai/v1.0.0
 curl -fsSLO "$BASE/docker-compose.selfhost.yml"
 curl -fsSLO "$BASE/.env.selfhost.example"
 cp .env.selfhost.example .env
@@ -84,7 +84,7 @@ docker logs nexusai | grep BOOTSTRAP
 docker compose -f docker-compose.selfhost.yml up -d
 ```
 
-`cheaperinference/nexusai:latest` (ملٹی آرک AMD64 + ARM64، ~ 530 MB کمپریسڈ) اور `redis:8.8.5-alpine` کو کھینچتا ہے، دونوں کو شروع کرتا ہے، اور ایپ کے بوٹ ہونے سے پہلے Redis صحت مند ہونے کا انتظار کرتا ہے۔
+`kumarsumit68439-code/nexusai:latest` (ملٹی آرک AMD64 + ARM64، ~ 530 MB کمپریسڈ) اور `redis:8.8.5-alpine` کو کھینچتا ہے، دونوں کو شروع کرتا ہے، اور ایپ کے بوٹ ہونے سے پہلے Redis صحت مند ہونے کا انتظار کرتا ہے۔
 
 ### مرحلہ 3 — تصدیق کریں (30 سیکنڈ)
 
@@ -134,7 +134,7 @@ http://127.0.0.1:20128/v1
 
 ## کنٹینر کا سائز کرنا
 
-تصویر `NEXUSAI_MEMORY_MB=1024` پن کرتی ہے۔ یہ ڈیش بورڈ اور لائٹ چیٹ کے لیے کافی ہے۔** کوڈنگ ایجنٹس** (`POST /v1/responses` سے Claude Code, Codex, Grok, …) کمپریشن کے دوران متعدد بڑے سیاق و سباق کے گراف کو برقرار رکھتا ہے اور V8 کو ~ 12 GiB پرانی جگہ پر دو اوور لیپنگ طویل سیاق و سباق ( [#7849](https://github.com/cheaper-inference/NexusAI/issues/7849) ) کے تحت روک سکتا ہے۔
+تصویر `NEXUSAI_MEMORY_MB=1024` پن کرتی ہے۔ یہ ڈیش بورڈ اور لائٹ چیٹ کے لیے کافی ہے۔** کوڈنگ ایجنٹس** (`POST /v1/responses` سے Claude Code, Codex, Grok, …) کمپریشن کے دوران متعدد بڑے سیاق و سباق کے گراف کو برقرار رکھتا ہے اور V8 کو ~ 12 GiB پرانی جگہ پر دو اوور لیپنگ طویل سیاق و سباق ( [#7849](https://github.com/kumarsumit68439-code/nexus-ai/issues/7849) ) کے تحت روک سکتا ہے۔
 
 `.env.selfhost.example` پہلے سے طے شدہ `NEXUSAI_MEMORY_MB=2048` — کوڈنگ ایجنٹ چلانے والے واحد صارف کے لیے ایک محفوظ منزل ہے۔ اگر آپ متوازی (فیوژن کومبوز) میں بہت سے ماڈلز کو پسند کرتے ہیں یا `FATAL ERROR: Reached heap limit` مارتے ہیں تو اسے بڑھائیں۔
 
@@ -160,7 +160,7 @@ nexusai
 ماخذ سے (صرف ترقی — تعیناتی کا راستہ نہیں):
 
 ```bash
-git clone https://github.com/cheaper-inference/NexusAI.git
+git clone https://github.com/kumarsumit68439-code/nexus-ai.git
 cd NexusAI
 npm install
 npm run build && npm start

@@ -22,7 +22,7 @@ Regelsættet "Kræv grønne porte på den aktive udgivelse" kræver grønne `Gat
 2. Åbn én pull-anmodning for toggrenen. Valider den PR med sin egen fulde CI på den aktuelle basisspids. Kontroller basisspidsen og de godkendte elementhoveder igen før landing. Opdater toget og dets CI når den validerede kandidat ændres.
 3. Land toget PR med en merge commit under den gældende køtilstand. I live-tilstand bevarer køens `merge-ff` landingsmetode sammenfletningsforpligtelserne. De originale medlemshoveder bliver tilgængelige fra udløsergrenen. GitHub markerer medlemmet PRs som fusioneret, og commits bevarer deres forfattere.
 
-Et offentligt eksempel er [PR #21071](https://github.com/cheaper-inference/NexusAI/pull/21071). Det kombinerede 18 medlemmer PRs og landede med en fusionsforpligtelse 2026-11-24.
+Et offentligt eksempel er [PR #21071](https://github.com/kumarsumit68439-code/nexus-ai/pull/21071). Det kombinerede 18 medlemmer PRs og landede med en fusionsforpligtelse 2026-11-24.
 
 En sync-back fra `main` til den næste udgivelsesgren lander også gennem en merge commit. Bevarelse af `main` herkomst er påkrævet for senere sync-backs. Se [Worktree Isolation](WORKTREE_ISOLATION.md#sync-back-landings-are-merge-commits-never-squash).
 

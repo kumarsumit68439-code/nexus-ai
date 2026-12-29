@@ -4,7 +4,7 @@
 
 ---
 
-**Status:** forslag (venter på anmeldelse av @diegosouzapw)** Dato:** 2026-06-20** Refs:** [#3932](https://github.com/cheaper-inference/NexusAI/issues/3932), PR #4381
+**Status:** forslag (venter på anmeldelse av @kumarsumit68439-code)** Dato:** 2026-06-20** Refs:** [#3932](https://github.com/kumarsumit68439-code/nexus-ai/issues/3932), PR #4381
 
 ## Kort fortalt
 

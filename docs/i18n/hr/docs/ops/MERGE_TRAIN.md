@@ -22,7 +22,7 @@ Skup pravila "Zahtijevaj zelena vrata na aktivnom izdanju" zahtijeva zelene `Gat
 2. Otvorite jedan zahtjev za povlačenje za granu vlaka. Potvrdite taj PR s vlastitim punim CI na trenutnom vrhu baze. Ponovno provjerite vrh baze i odobrene glave članova prije slijetanja. Osvježite vlak i njegov CI kada se validirani kandidat promijeni.
 3. Spustite vlak PR s predajom spajanja u primjenjivom načinu čekanja. U načinu rada uživo, `merge-ff` metoda slijetanja reda čekanja čuva predaje spajanja. Izvorne glave članova postaju dostupne iz grane izdanja. GitHub označava člana PRs kao spojenog i urezivanja zadržavaju svoje autore.
 
-Javni primjer je [PR #21071](https://github.com/cheaper-inference/NexusAI/pull/21071). Kombinirao je 18 članova PRs i završio s obvezom spajanja 2026-11-24.
+Javni primjer je [PR #21071](https://github.com/kumarsumit68439-code/nexus-ai/pull/21071). Kombinirao je 18 članova PRs i završio s obvezom spajanja 2026-11-24.
 
 Povratak sinkronizacije sa `main` na sljedeću granu izdanja također dolazi kroz predaju spajanja. Očuvanje `main` porijekla potrebno je za kasnije sinkronizacije. Pogledajte [Izolacija radnog stabla](WORKTREE_ISOLATION.md#sync-back-landings-are-merge-commits-never-squash).
 

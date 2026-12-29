@@ -33,7 +33,7 @@ UPDATE provider_connections
 SET is_active = 0,
     test_status = 'unavailable',
     error_code = 'PROVIDER_REMOVED',
-    last_error = 'Provider integration retired from NexusAI v3.8.56',
+    last_error = 'Provider integration retired from NexusAI v1.0.0',
     last_error_type = 'provider_removed',
     last_error_source = 'migration:retire-tencent-aistudio-web',
     last_error_at = datetime('now'),
@@ -44,7 +44,7 @@ WHERE lower(trim(provider, char(9,10,11,12,13,32,160,5760,8192,8193,8194,8195,81
     is_active IS NOT 0
     OR test_status IS NOT 'unavailable'
     OR error_code IS NOT 'PROVIDER_REMOVED'
-    OR last_error IS NOT 'Provider integration retired from NexusAI v3.8.56'
+    OR last_error IS NOT 'Provider integration retired from NexusAI v1.0.0'
     OR last_error_type IS NOT 'provider_removed'
     OR last_error_source IS NOT 'migration:retire-tencent-aistudio-web'
     OR last_error_at IS NULL
@@ -63,7 +63,7 @@ BEGIN
   SET is_active = 0,
       test_status = 'unavailable',
       error_code = 'PROVIDER_REMOVED',
-      last_error = 'Provider integration retired from NexusAI v3.8.56',
+      last_error = 'Provider integration retired from NexusAI v1.0.0',
       last_error_type = 'provider_removed',
       last_error_source = 'migration:retire-tencent-aistudio-web',
       last_error_at = datetime('now'),
@@ -73,7 +73,7 @@ BEGIN
       is_active IS NOT 0
       OR test_status IS NOT 'unavailable'
       OR error_code IS NOT 'PROVIDER_REMOVED'
-      OR last_error IS NOT 'Provider integration retired from NexusAI v3.8.56'
+      OR last_error IS NOT 'Provider integration retired from NexusAI v1.0.0'
       OR last_error_type IS NOT 'provider_removed'
       OR last_error_source IS NOT 'migration:retire-tencent-aistudio-web'
       OR last_error_at IS NULL
@@ -97,7 +97,7 @@ BEGIN
   SET is_active = 0,
       test_status = 'unavailable',
       error_code = 'PROVIDER_REMOVED',
-      last_error = 'Provider integration retired from NexusAI v3.8.56',
+      last_error = 'Provider integration retired from NexusAI v1.0.0',
       last_error_type = 'provider_removed',
       last_error_source = 'migration:retire-tencent-aistudio-web',
       last_error_at = datetime('now'),
@@ -107,7 +107,7 @@ BEGIN
       is_active IS NOT 0
       OR test_status IS NOT 'unavailable'
       OR error_code IS NOT 'PROVIDER_REMOVED'
-      OR last_error IS NOT 'Provider integration retired from NexusAI v3.8.56'
+      OR last_error IS NOT 'Provider integration retired from NexusAI v1.0.0'
       OR last_error_type IS NOT 'provider_removed'
       OR last_error_source IS NOT 'migration:retire-tencent-aistudio-web'
       OR last_error_at IS NULL

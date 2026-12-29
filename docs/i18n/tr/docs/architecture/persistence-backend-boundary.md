@@ -5,7 +5,7 @@
 ---
 
 - **Durum:** Önerilen — çalışma zamanı çalışması başlamadan önce bakımcının onayını gerektirir
-- **Takip sorunu:** [#8075](https://github.com/cheaper-inference/NexusAI/issues/8075)
+- **Takip sorunu:** [#8075](https://github.com/kumarsumit68439-code/nexus-ai/issues/8075)
 - **Kapsam:** Yalnızca kalıcılık mimarisi; bu karar harici bir veritabanı eklemez veya seçmez
 
 ## Bağlam

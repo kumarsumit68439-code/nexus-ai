@@ -5777,8 +5777,8 @@ function bless(h, overrides = {}) {
     action: "bless",
     sha: BLESS_SHA,
     reason: "hotfix",
-    actor: "diegosouzapw",
-    triggeringActor: "diegosouzapw",
+    actor: "kumarsumit68439-code",
+    triggeringActor: "kumarsumit68439-code",
     ...overrides,
   });
 }
@@ -5797,7 +5797,7 @@ test("bless: an approver's dispatch writes the land status and records manual-bl
         {
           state: "success",
           context: "omni-queue/land",
-          description: "manual bless by @diegosouzapw: hotfix",
+          description: "manual bless by @kumarsumit68439-code: hotfix",
           targetUrl: RUN_URL,
         },
       ],
@@ -5807,7 +5807,7 @@ test("bless: an approver's dispatch writes the land status and records manual-bl
   assert.deepEqual(types(state), ["manual-bless"]);
   const event = state.history[0];
   assert.equal(event.sha, BLESS_SHA);
-  assert.equal(event.detail, "by @diegosouzapw: hotfix");
+  assert.equal(event.detail, "by @kumarsumit68439-code: hotfix");
   assert.equal(event.url, RUN_URL, "the run that wrote the status");
   assert.equal(stateWrites(h).length, 1, "the bless is saved");
   assert.deepEqual(h.world.composeCalls, [], "no batch is composed");
@@ -5822,7 +5822,7 @@ test("bless: the approver match ignores case, the description is cut to 140 char
   const reason = `base repair after a broken sync-back ${"x".repeat(200)}`;
   await bless(h, {
     actor: "DiegoSouzaPW",
-    triggeringActor: "diegosouzapw",
+    triggeringActor: "kumarsumit68439-code",
     reason: `  ${reason}\n`,
   });
   const [call] = statusCalls(h);
@@ -5837,17 +5837,17 @@ test("bless: the approver match ignores case, the description is cut to 140 char
 
 test("bless: an approver re-running another approver's dispatch names both", async () => {
   const h = createHarness({ mode: "live" });
-  h.config.approvers = ["diegosouzapw", "second-approver"];
+  h.config.approvers = ["kumarsumit68439-code", "second-approver"];
   h.gh.commits.add(BLESS_SHA);
-  await bless(h, { actor: "second-approver", triggeringActor: "diegosouzapw" });
+  await bless(h, { actor: "second-approver", triggeringActor: "kumarsumit68439-code" });
   const [call] = statusCalls(h);
   assert.equal(
     call.args[1].description,
-    "manual bless by @second-approver (re-run by @diegosouzapw): hotfix"
+    "manual bless by @second-approver (re-run by @kumarsumit68439-code): hotfix"
   );
   assert.equal(
     (await h.state()).history[0].detail,
-    "by @second-approver (re-run by @diegosouzapw): hotfix"
+    "by @second-approver (re-run by @kumarsumit68439-code): hotfix"
   );
 });
 
@@ -5895,12 +5895,12 @@ test("bless: refused for a non-approver, a malformed sha and a sha GitHub does n
     ["no triggering actor", { triggeringActor: "" }, /bless refused: no triggering actor/],
     [
       "an approver re-running a non-approver's dispatch",
-      { actor: "mallory", triggeringActor: "diegosouzapw" },
+      { actor: "mallory", triggeringActor: "kumarsumit68439-code" },
       /bless refused: @mallory is not an approver/,
     ],
     [
       "a non-approver re-running an approver's dispatch",
-      { actor: "diegosouzapw", triggeringActor: "mallory" },
+      { actor: "kumarsumit68439-code", triggeringActor: "mallory" },
       /bless refused: @mallory is not an approver/,
     ],
     ["a malformed sha", { sha: "abc123" }, /bless refused: .*not a full 40-hex commit SHA/],
@@ -5940,7 +5940,7 @@ test("main: a bless needs both GITHUB_ACTOR and GITHUB_TRIGGERING_ACTOR to be ap
     GITHUB_REPOSITORY: fake.repository,
     GITHUB_API_URL: fake.url,
     RUNNER_TEMP: runnerTemp,
-    GITHUB_ACTOR: "diegosouzapw",
+    GITHUB_ACTOR: "kumarsumit68439-code",
     GITHUB_TRIGGERING_ACTOR: "mallory", // re-run by someone else: the re-runner is who asks
   };
   const argv = ["--base", base, "--action", "bless", "--sha", sha, "--reason", "hotfix"];
@@ -5957,14 +5957,14 @@ test("main: a bless needs both GITHUB_ACTOR and GITHUB_TRIGGERING_ACTOR to be ap
 
   const unknown = fakeSha("not-in-the-repository");
   const unknownArgv = argv.map((a) => (a === sha ? unknown : a));
-  assert.equal(await main(unknownArgv, { ...env, GITHUB_TRIGGERING_ACTOR: "diegosouzapw" }), 1);
+  assert.equal(await main(unknownArgv, { ...env, GITHUB_TRIGGERING_ACTOR: "kumarsumit68439-code" }), 1);
   assert.match(errors.join("\n"), /bless refused: commit [0-9a-f]{12}/);
   assert.equal(stateOf(), null);
 
   // An approver re-running the failed run of a non-approver's dispatch is refused too: the
   // inputs (sha, reason) are still the original dispatcher's.
   assert.equal(
-    await main(argv, { ...env, GITHUB_ACTOR: "mallory", GITHUB_TRIGGERING_ACTOR: "diegosouzapw" }),
+    await main(argv, { ...env, GITHUB_ACTOR: "mallory", GITHUB_TRIGGERING_ACTOR: "kumarsumit68439-code" }),
     1
   );
   assert.match(errors.at(-1), /bless refused: @mallory is not an approver/);
@@ -5973,27 +5973,27 @@ test("main: a bless needs both GITHUB_ACTOR and GITHUB_TRIGGERING_ACTOR to be ap
 
   // Either variable missing: refused, never a fallback to the other one.
   const { GITHUB_TRIGGERING_ACTOR: _t, ...noTriggering } = env;
-  assert.equal(await main(argv, { ...noTriggering, GITHUB_ACTOR: "diegosouzapw" }), 1);
+  assert.equal(await main(argv, { ...noTriggering, GITHUB_ACTOR: "kumarsumit68439-code" }), 1);
   assert.match(errors.at(-1), /bless refused: no triggering actor/);
   const { GITHUB_ACTOR: _a, ...noActor } = env;
-  assert.equal(await main(argv, { ...noActor, GITHUB_TRIGGERING_ACTOR: "diegosouzapw" }), 1);
+  assert.equal(await main(argv, { ...noActor, GITHUB_TRIGGERING_ACTOR: "kumarsumit68439-code" }), 1);
   assert.match(errors.at(-1), /bless refused: no actor \(GITHUB_ACTOR\)/);
   assert.equal(fake.statuses.get(sha), undefined, "no status written");
   assert.equal(stateOf(), null);
   assert.ok(!fake.requests.some((r) => r.method !== "GET"), "the refusals wrote nothing");
 
   // The same approver dispatched and (re-)ran it: accepted.
-  const plain = { ...env, GITHUB_TRIGGERING_ACTOR: "diegosouzapw" };
+  const plain = { ...env, GITHUB_TRIGGERING_ACTOR: "kumarsumit68439-code" };
   assert.equal(await main(argv, plain), 0, errors.join("\n"));
   const [status] = fake.statuses.get(sha);
   assert.equal(status.context, "omni-queue/land");
   assert.equal(status.state, "success");
-  assert.equal(status.description, "manual bless by @diegosouzapw: hotfix");
+  assert.equal(status.description, "manual bless by @kumarsumit68439-code: hotfix");
   assert.equal(status.creator.login, "omni-queue[bot]", "written by the App");
   const state = stateOf();
   assert.deepEqual(
     state.history.map((e) => [e.type, e.sha, e.detail]),
-    [["manual-bless", sha, "by @diegosouzapw: hotfix"]]
+    [["manual-bless", sha, "by @kumarsumit68439-code: hotfix"]]
   );
 });
 
@@ -7337,7 +7337,7 @@ test("three ticks that throw before the end of run(): one queue-stalled event an
   assert.equal(comments.length, 1);
   assert.ok(comments[0].body.includes(commentMarker(`stalled:${since}`)));
   assert.ok(comments[0].body.includes("@octo-approver @second-approver"));
-  assert.ok(!comments[0].body.includes("diegosouzapw"));
+  assert.ok(!comments[0].body.includes("kumarsumit68439-code"));
 
   assert.equal(state.failedTicks, 3);
   assert.equal(state.failedSince, since);

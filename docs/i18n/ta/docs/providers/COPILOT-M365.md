@@ -168,8 +168,8 @@ Microsoft ஒன்றைத் திரும்பப் பெறும்�
 
 ## குறிப்புகள்
 
-- வெளியீடு: [#12779](https://github.com/cheaper-inference/NexusAI/issues/12779)
-- கலந்துரையாடல்: [#12756](https://github.com/cheaper-inference/NexusAI/discussions/12756)
+- வெளியீடு: [#12779](https://github.com/kumarsumit68439-code/nexus-ai/issues/12779)
+- கலந்துரையாடல்: [#12756](https://github.com/kumarsumit68439-code/nexus-ai/discussions/12756)
 - ஆதாரம்: `src/shared/constants/providers/web-cookie.ts` (வழங்குபவர் வரையறை)
 - HAR இறக்குமதி: `src/shared/utils/m365HarImport.ts`
 - நற்சான்றிதழ் புலங்கள்: `src/shared/providers/webSessionCredentials.ts`

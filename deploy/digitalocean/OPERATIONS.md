@@ -54,7 +54,7 @@ public URLs in the environment file, then restarts Caddy and NexusAI.
   upstream credentials go to the endpoint of the provider selected for the
   request. The kit's only preset is DigitalOcean. Add Cheaper Inference in the
   dashboard if you want to use that hosted provider. Requests routed there go to
-  `https://api.cheaperinference.com`.
+  `https://api.kumarsumit68439-code.com`.
 
 Caddy also contacts Let's Encrypt for TLS, and the upgrade command pulls images
 from the configured container registries.
@@ -71,7 +71,7 @@ For example, see [Ollama's hardware documentation](https://docs.ollama.com/gpu).
 - The Droplet owner operates the Droplet and manages its secrets, backups, and upgrades.
 - DigitalOcean operates the underlying infrastructure and Serverless Inference.
 - The NexusAI project ships the image and the Marketplace kit. Report
-  NexusAI problems through [the project's GitHub issues](https://github.com/cheaper-inference/NexusAI/issues).
+  NexusAI problems through [the project's GitHub issues](https://github.com/kumarsumit68439-code/nexus-ai/issues).
 
 ## Costs
 
@@ -233,13 +233,13 @@ connections under **Providers**.
 ## Upgrade
 
 Run `/opt/update-nexusai.sh` as root after making a backup. Unless `NEXUSAI_IMAGE` is set
-in `/opt/nexusai/.env`, the Compose file uses `cheaperinference/nexusai:latest`, so an
+in `/opt/nexusai/.env`, the Compose file uses `kumarsumit68439-code/nexusai:latest`, so an
 upgrade without a tag moves to whatever `latest` is at that moment. Pass a version tag, for
 example `/opt/update-nexusai.sh 3.8.55`, to pin the version. It runs these steps.
 
 1. Checks that `/opt/nexusai/.env` exists. With no argument it leaves the image
    setting as-is. With a tag argument, it sets `NEXUSAI_IMAGE` in that file to
-   the `cheaperinference/nexusai` image with the supplied tag.
+   the `kumarsumit68439-code/nexusai` image with the supplied tag.
 2. Runs `/opt/nexusai/run.sh upgrade`. The wrapper rejects an environment file
    with setup placeholders, pulls the configured Compose images, and runs
    `docker compose up -d --wait` with the kit's Compose file and environment.

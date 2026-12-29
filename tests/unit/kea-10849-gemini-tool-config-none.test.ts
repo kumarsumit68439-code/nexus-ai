@@ -22,7 +22,7 @@ const base = {
 test("KEA-10849: functionCallingConfig.mode NONE becomes tool_choice none", () => {
   const out = convertGeminiToInternal(
     { ...base, toolConfig: { functionCallingConfig: { mode: "NONE" } } },
-    "cheaperinference/gemini-3.1-flash-lite",
+    "kumarsumit68439-code/gemini-3.1-flash-lite",
     false
   ) as { tool_choice?: unknown };
   assert.equal(out.tool_choice, "none");
@@ -34,7 +34,7 @@ test("KEA-10849: mode ANY with one allowed function forces that function", () =>
       ...base,
       toolConfig: { functionCallingConfig: { mode: "ANY", allowedFunctionNames: ["get_weather"] } },
     },
-    "cheaperinference/gemini-3.1-flash-lite",
+    "kumarsumit68439-code/gemini-3.1-flash-lite",
     false
   ) as { tool_choice?: unknown };
   assert.deepEqual(out.tool_choice, { type: "function", function: { name: "get_weather" } });
@@ -47,7 +47,7 @@ test("KEA-10849: AUTO and unrestricted ANY set the corresponding tool choice", (
   ]) {
     const out = convertGeminiToInternal(
       { ...base, toolConfig: { functionCallingConfig: { mode } } },
-      "cheaperinference/gemini-3.1-flash-lite",
+      "kumarsumit68439-code/gemini-3.1-flash-lite",
       false
     );
     assert.equal(out.tool_choice, expected);
@@ -64,7 +64,7 @@ test("KEA-10849: mode ANY with multiple allowed functions filters the tool list"
         functionCallingConfig: { mode: "ANY", allowedFunctionNames: ["get_weather", "search"] },
       },
     },
-    "cheaperinference/gemini-3.1-flash-lite",
+    "kumarsumit68439-code/gemini-3.1-flash-lite",
     false
   );
 

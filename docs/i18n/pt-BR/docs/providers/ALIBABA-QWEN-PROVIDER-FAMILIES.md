@@ -4,7 +4,7 @@
 
 ---
 
-Este documento registra a decisão de implementação da [Edição #7854](https://github.com/cheaper-inference/NexusAI/issues/7854). Os produtos públicos são representados como quatro famílias fornecedoras. Região são dados de conexão, não um produto separado.
+Este documento registra a decisão de implementação da [Edição #7854](https://github.com/kumarsumit68439-code/nexus-ai/issues/7854). Os produtos públicos são representados como quatro famílias fornecedoras. Região são dados de conexão, não um produto separado.
 
 ## Decisão
 

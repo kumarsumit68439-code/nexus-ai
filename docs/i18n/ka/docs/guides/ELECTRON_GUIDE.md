@@ -39,7 +39,7 @@ NexusAI აგზავნის პლატფორმაზე დაფუ�
 | `electron-builder`   | `^26.18.0`                                                               |
 | `electron-updater`   | `^6.8.11`                                                                |
 | `better-sqlite3`     | root `^13.0.3` (Node-API წინასწარ აშენებს — არა Electron რეკონსტრუქციას) |
-| აპლიკაციის ვერსია    | `3.8.56`                                                                 |
+| აპლიკაციის ვერსია    | `1.0.0`                                                                 |
 | აპლიკაციის ID        | `online.nexusai.desktop`                                               |
 | პროდუქტის დასახელება | `NexusAI`                                                              |
 
@@ -208,7 +208,7 @@ spawn(process.execPath, [serverScript], {
 
 ## ავტომატური განახლება
 
-იყენებს `electron-updater` GitHub პროვაიდერთან (`cheaper-inference/NexusAI`).
+იყენებს `electron-updater` GitHub პროვაიდერთან (`kumarsumit68439-code/nexus-ai`).
 
 - `autoDownload = false`, `autoInstallOnAppQuit = true`
 - მოვლენები გადაგზავნილი რენდერისთვის `update-status` IPC მეშვეობით: `checking`, `available`, `not-available`, `downloading` ( `percent`), `downloaded`, `error`
@@ -327,7 +327,7 @@ AppImage ხელმოწერა არის სურვილისამ
 - `NexusAI-X.Y.Z-mac.dmg`, `NexusAI-X.Y.Z-arm64-mac.dmg` (macOS)
 - `NexusAI-X.Y.Z.AppImage`, `nexusai-desktop_X.Y.Z_amd64.deb` (Linux)
 
-რელიზები ქვეყნდება GitHub Releases-ში (`cheaper-inference/NexusAI`), სადაც `electron-updater` ამოწმებს ახალ ვერსიებს.
+რელიზები ქვეყნდება GitHub Releases-ში (`kumarsumit68439-code/nexus-ai`), სადაც `electron-updater` ამოწმებს ახალ ვერსიებს.
 
 ## პრობლემების მოგვარება
 

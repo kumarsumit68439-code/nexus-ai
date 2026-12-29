@@ -215,7 +215,7 @@ livenessProbe:
 
 **อย่า** พอยต์คูเบเล็ต** ความมีชีวิตชีวา** ที่ `/api/monitoring/health` เส้นทางนั้นใช้งานได้จริง DB/monitoring และจะเป็นผลบวกลวงเมื่อโหลด
 
-ที่เกี่ยวข้อง: [#10052](https://github.com/cheaper-inference/NexusAI/issues/10052) (โพรบในขณะที่ลูปเหตุการณ์ไม่ว่าง), [#9685](https://github.com/cheaper-inference/NexusAI/issues/9685) / [#10055](https://github.com/cheaper-inference/NexusAI/pull/10055) (หมูกำหนดราคาแคตตาล็อก), [#10117](https://github.com/cheaper-inference/NexusAI/issues/10117) (หมูนับโทเค็นการบีบอัด)
+ที่เกี่ยวข้อง: [#10052](https://github.com/kumarsumit68439-code/nexus-ai/issues/10052) (โพรบในขณะที่ลูปเหตุการณ์ไม่ว่าง), [#9685](https://github.com/kumarsumit68439-code/nexus-ai/issues/9685) / [#10055](https://github.com/kumarsumit68439-code/nexus-ai/pull/10055) (หมูกำหนดราคาแคตตาล็อก), [#10117](https://github.com/kumarsumit68439-code/nexus-ai/issues/10117) (หมูนับโทเค็นการบีบอัด)
 
 ### systemd watchdog (วนซ้ำเหตุการณ์แช่แข็ง)
 

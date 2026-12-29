@@ -21,15 +21,15 @@ npm install -g nexusai
 ### Nhọrọ B: Docker
 
 ```bash
-docker run -d --name nexusai -p 20128:20128 cheaperinference/nexusai:latest
+docker run -d --name nexusai -p 20128:20128 kumarsumit68439-code/nexusai:latest
 ```
 
-`:latest` bụ nke kachasị elu** bipụtara** SemVer kwụsiri ike. Ọ na-eme** ọ bụghị** egwu git `main`. Pin `cheaperinference/nexusai:X.Y.Z` maka GitOps. Hụ [mkpado onyonyo / ọwa mwepụta](../guides/DOCKER_GUIDE.md#release-channels).
+`:latest` bụ nke kachasị elu** bipụtara** SemVer kwụsiri ike. Ọ na-eme** ọ bụghị** egwu git `main`. Pin `kumarsumit68439-code/nexusai:X.Y.Z` maka GitOps. Hụ [mkpado onyonyo / ọwa mwepụta](../guides/DOCKER_GUIDE.md#release-channels).
 
 ### Nhọrọ C: Site na Isi Iyi
 
 ```bash
-git clone https://github.com/cheaper-inference/NexusAI.git
+git clone https://github.com/kumarsumit68439-code/nexus-ai.git
 cd NexusAI
 npm install
 npm run dev
@@ -164,4 +164,4 @@ NexusAI na-amafere ndị provider dara ada na-akpaghị aka ma nwalee nke na-eso
 
 - **[Nchọpụta nsogbu](../guides/TROUBLESHOOTING.md)** — Nsogbu na ndozi
 - **[Discord](https://discord.gg/U47eFqAXCn)** nkwado obodo —
-- **[GitHub](https://github.com/cheaper-inference/NexusAI/issues)** — Kpọọ ahụhụ
+- **[GitHub](https://github.com/kumarsumit68439-code/nexus-ai/issues)** — Kpọọ ahụhụ

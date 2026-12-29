@@ -66,7 +66,7 @@ See the full OpenAPI specification at `GET /api/openapi/spec` or `docs/openapi.y
 
 # NexusAI — Monitoring & Health
 
-Requires `NEXUSAI_URL` and `NEXUSAI_KEY`. See [entry-point SKILL](https://raw.githubusercontent.com/cheaper-inference/NexusAI/main/skills/omni-auth/SKILL.md) for setup.
+Requires `NEXUSAI_URL` and `NEXUSAI_KEY`. See [entry-point SKILL](https://raw.githubusercontent.com/kumarsumit68439-code/nexus-ai/main/skills/omni-auth/SKILL.md) for setup.
 
 ## System health
 

@@ -9,7 +9,7 @@ import {
   CI_WIRE_BODY_BYTES,
 } from "../../open-sse/utils/ciPayloadTransport.ts";
 
-const url = "https://api.cheaperinference.com/v1/responses";
+const url = "https://api.kumarsumit68439-code.com/v1/responses";
 const init = (body: string, signal?: AbortSignal): RequestInit => ({
   method: "POST",
   body,
@@ -211,7 +211,7 @@ test("a malformed reservation still deletes its validated upload ID", async () =
     sendCIPayload(url, init(largeBody()), async (target, options) => {
       if (target.endsWith("/payload-uploads")) return Response.json({ id, part_bytes: 123 });
       assert.equal(options.method, "DELETE");
-      assert.equal(target, `https://api.cheaperinference.com/v1/payload-uploads/${id}`);
+      assert.equal(target, `https://api.kumarsumit68439-code.com/v1/payload-uploads/${id}`);
       deleted++;
       return new Response(null, { status: 204 });
     }),

@@ -63,7 +63,7 @@ worker melaporkan job sebagai dibatalkan dan listener kembali online dengan send
 `KillMode=process` bawaan runner membiarkan `Runner.Worker → npm → next-build`
 tetap berjalan saat unit dihentikan atau dimulai ulang — build yatim terus menghabiskan RAM dan
 CPU tanpa job yang terpasang. Setiap unit NexusAI memiliki drop-in
-(`/etc/systemd/system/actions.runner.diegosouzapw-NexusAI.<name>.service.d/10-killmode.conf`)
+(`/etc/systemd/system/actions.runner.kumarsumit68439-code-NexusAI.<name>.service.d/10-killmode.conf`)
 dengan `KillMode=mixed`: SIGTERM dikirim terlebih dahulu ke listener, lalu SIGKILL ke seluruh cgroup saat
 `TimeoutStop`. Pengaturan ini berlaku pada saat unit dimulai ulang berikutnya — mulai ulang **satu runner dalam
 satu waktu, hanya ketika idle**, dengan pemeriksaan kondisi idle dan perintah mulai ulang dalam perintah yang sama.

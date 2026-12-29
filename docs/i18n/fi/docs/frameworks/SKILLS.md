@@ -133,7 +133,7 @@ Ei-suoratoistopyynnössä se, mitä tapahtuu sen jälkeen, kun malli kutsuu lis�
 - **Lippu pois päältä (oletus).** NexusAI suorittaa taidon ja lisää tuloksen vastaukseen, kuten on kuvattu kohdassa [Tool Call Interception](#tool-call-interception), mutta se ei kutsu mallia uudelleen, joten malli ei koskaan näe tulosta. Chat Completions -viestissä vastaus päättyy silti mallin työkalukutsuun (`finish_reason: "tool_calls"`) ja välittää tulosteen muodossa `tool_results`. Jatkaakseen asiakkaan on lähetettävä tulos itse takaisin.
 - **Lippu päällä.** Chat Completions (`/v1/chat/completions`) ja Anthropic Messages (`/v1/messages`) kohdalla NexusAI lähettää taitotulokset takaisin mallille ja palauttaa mallin seuraavan vastauksen (`src/lib/skills/serverOwnedToolLoop.ts`). Se soittaa enintään 3 jatkopuhelua (`MAX_FOLLOW_UPS`) 120 sekunnin budjetin (`LOOP_BUDGET_MS`) sisällä. Silmukka pysähtyy aikaisin ja vastaus kantaa tähän mennessä kerätyt taitotulokset, kun malli myös kutsuu asiakkaan ilmoittamaa työkalua, kun työkalun tuotos saavuttaa kokorajansa tai kun seurantamäärä tai aikabudjetti loppuu.
 
-Silmukka toimii vain näille kahdelle APIs. Se ei koskaan suorita suoratoistopyyntöjä tai vastauksia API (`/v1/responses`), mitä lippu sanoo (`open-sse/handlers/chatCore/serverOwnedToolLoopGate.ts`). Sen suorittamista suoratoistopyynnöissä seurataan [#22478](https://github.com/cheaper-inference/NexusAI/issues/22478) -muodossa.
+Silmukka toimii vain näille kahdelle APIs. Se ei koskaan suorita suoratoistopyyntöjä tai vastauksia API (`/v1/responses`), mitä lippu sanoo (`open-sse/handlers/chatCore/serverOwnedToolLoopGate.ts`). Sen suorittamista suoratoistopyynnöissä seurataan [#22478](https://github.com/kumarsumit68439-code/nexus-ai/issues/22478) -muodossa.
 
 ---
 

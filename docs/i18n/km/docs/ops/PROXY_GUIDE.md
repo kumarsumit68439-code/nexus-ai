@@ -276,7 +276,7 @@ Legacy key_value store → proxy_registry + proxy_assignments
 
 ## 1proxy ទីផ្សារប្រូកស៊ីឥតគិតថ្លៃ
 
-> 🆕** រួមចំណែកដោយ [@oyi77](https://github.com/oyi77)** — PR [#1847](https://github.com/cheaper-inference/NexusAI/pull/1847) (បញ្ហា [#1788](https://github.com/cheaper-inference/NexusAI/issues/1788) )
+> 🆕** រួមចំណែកដោយ [@oyi77](https://github.com/oyi77)** — PR [#1847](https://github.com/kumarsumit68439-code/nexus-ai/pull/1847) (បញ្ហា [#1788](https://github.com/kumarsumit68439-code/nexus-ai/issues/1788) )
 
 NexusAI រួមបញ្ចូលជាមួយ** [ប្រូកស៊ី 1](https://1proxy-api.aitradepulse.com)** វេទិកាសហគមន៍ដើម្បីផ្តល់សិទ្ធិចូលប្រើ** ប្រូកស៊ីដែលមានសុពលភាពរាប់រយឥតគិតថ្លៃ** ពីជុំវិញពិភពលោក។ នេះគឺល្អឥតខ្ចោះសម្រាប់អ្នកប្រើប្រាស់ដែលមិនមានហេដ្ឋារចនាសម្ព័ន្ធប្រូកស៊ីផ្ទាល់ខ្លួនរបស់ពួកគេ។
 

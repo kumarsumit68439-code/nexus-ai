@@ -47,7 +47,7 @@ docker run -d --name nexusai \
   -p 20128:20128 \
   -v nexusai-data:/app/data \
   -e ENABLE_CC_COMPATIBLE_PROVIDER=true \
-  cheaperinference/nexusai:latest
+  kumarsumit68439-code/nexusai:latest
 ```
 
 Qayta ishga tushirilgach, boshqaruv panelida mavjud OpenAI bilan mos va Anthropic bilan mos jarayonlarga qo‘shimcha ravishda **Claude Code bilan mos provayder qo‘shish** opsiyasi paydo bo‘ladi.

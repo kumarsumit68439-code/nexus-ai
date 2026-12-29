@@ -5,7 +5,7 @@
 ---
 
 - **Olek:** Pakutud — nõuab enne käitusaja töö alustamist hooldaja kinnitust
-- **Jälgimisprobleem:** [#8075](https://github.com/cheaper-inference/NexusAI/issues/8075)
+- **Jälgimisprobleem:** [#8075](https://github.com/kumarsumit68439-code/nexus-ai/issues/8075)
 - **Ulatus:** Ainult püsivusarhitektuur; see otsus ei lisa ega vali välist andmebaasi
 
 ## Kontekst

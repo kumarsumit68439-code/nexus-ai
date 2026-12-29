@@ -63,8 +63,8 @@ predstavnika na spletnem ali dogodku v živo.
 ## Izvrševanje
 
 Primere zlorabe, nadlegovanja ali kako drugače nesprejemljivega vedenja lahko prijavite vodjem skupnosti, ki so odgovorni za uveljavljanje, tako da odprete zasebno varnostno svetovanje na
-<https://github.com/cheaper-inference/NexusAI/security/advisories/new>
-ali tako, da vzdrževalcu pošljete e-pošto na diegosouza.pw@outlook.com. Za varnostno občutljive incidente glejte [`SECURITY.md`](SECURITY.md). Vse pritožbe bodo pregledane in preiskane hitro in pošteno.
+<https://github.com/kumarsumit68439-code/nexus-ai/security/advisories/new>
+ali tako, da vzdrževalcu pošljete e-pošto na sumitjilowa34@gmail.com. Za varnostno občutljive incidente glejte [`SECURITY.md`](SECURITY.md). Vse pritožbe bodo pregledane in preiskane hitro in pošteno.
 
 Vsi voditelji skupnosti so dolžni spoštovati zasebnost in varnost prijavitelja kakršnega koli incidenta.
 

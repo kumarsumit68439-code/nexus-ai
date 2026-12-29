@@ -185,7 +185,7 @@ Puutepunktid:
 
 - `open-sse/executors/antigravity.ts` — `process.env.ANTIGRAVITY_CREDITS`
 - `src/lib/oauth/providers/antigravity.ts` — mandaadi torustik
-- Algne vahejuhtumiaruanne: Discussion [#1183](https://github.com/cheaper-inference/NexusAI/discussions/1183)
+- Algne vahejuhtumiaruanne: Discussion [#1183](https://github.com/kumarsumit68439-code/nexus-ai/discussions/1183)
 
 ### Valikuline Go TLS külgkorv `cli` profiili jaoks
 

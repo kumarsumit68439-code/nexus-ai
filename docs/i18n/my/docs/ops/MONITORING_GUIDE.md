@@ -215,7 +215,7 @@ livenessProbe:
 
 **မလုပ်ပါနှင့်** kubelet အမှတ်** အသက်ရှင်မှု** `/api/monitoring/health` မှာ ထိုလမ်းကြောင်းသည် real DB/monitoring အလုပ်ဖြစ်ပြီး false-positive သည် load အောက်တွင် ရှိနေသည်။
 
-ဆက်စပ်မှု- [#10052](https://github.com/cheaper-inference/NexusAI/issues/10052) (ဖြစ်ရပ်ကွင်းဆက်အလုပ်များနေချိန်တွင် စုံစမ်းစစ်ဆေးမှုများ)၊ [#9685](https://github.com/cheaper-inference/NexusAI/issues/9685) / [#10055](https://github.com/cheaper-inference/NexusAI/pull/10055) (ကတ်တလောက်စျေးနှုန်းချို့ယွင်းချက်)၊ [#10117](https://github.com/cheaper-inference/NexusAI/issues/10117) (ချုံ့ထားသော တိုကင်-ရေတွက်ခြင်း hog)။
+ဆက်စပ်မှု- [#10052](https://github.com/kumarsumit68439-code/nexus-ai/issues/10052) (ဖြစ်ရပ်ကွင်းဆက်အလုပ်များနေချိန်တွင် စုံစမ်းစစ်ဆေးမှုများ)၊ [#9685](https://github.com/kumarsumit68439-code/nexus-ai/issues/9685) / [#10055](https://github.com/kumarsumit68439-code/nexus-ai/pull/10055) (ကတ်တလောက်စျေးနှုန်းချို့ယွင်းချက်)၊ [#10117](https://github.com/kumarsumit68439-code/nexus-ai/issues/10117) (ချုံ့ထားသော တိုကင်-ရေတွက်ခြင်း hog)။
 
 ### စနစ်ဖြင့် စောင့်ကြည့်စစ်ဆေးခြင်း (အေးစက်နေသော ဖြစ်ရပ်ကွင်းဆက်)
 

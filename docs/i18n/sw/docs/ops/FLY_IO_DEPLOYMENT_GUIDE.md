@@ -89,7 +89,7 @@ flyctl version
 ### 4.1 Funga Kanuni na Uingize Saraka
 
 ```powershell
-git clone https://github.com/cheaper-inference/NexusAI.git
+git clone https://github.com/kumarsumit68439-code/nexus-ai.git
 cd NexusAI
 ```
 
@@ -293,7 +293,7 @@ Fly itafanya usasishaji wa mashine kiotomatiki.
 
 ### 9.1 Kufuatilia Usasisho wa Hazina ya Juu Huku Ukihifadhi `fly.toml` za Fork Yako
 
-Ikiwa hazina ya sasa ni uma na unataka kusasisha masasisho kutoka kwenye mkondo wa juu `https://github.com/cheaper-inference/NexusAI`, fuata mtiririko wa kazi ulio hapa chini.
+Ikiwa hazina ya sasa ni uma na unataka kusasisha masasisho kutoka kwenye mkondo wa juu `https://github.com/kumarsumit68439-code/nexus-ai`, fuata mtiririko wa kazi ulio hapa chini.
 
 Kwanza, thibitisha vidhibiti vyako vya mbali:
 
@@ -309,7 +309,7 @@ Unapaswa kuona angalau:
 Ikiwa `upstream` haijasanidiwa, ongeza:
 
 ```powershell
-git remote add upstream https://github.com/cheaper-inference/NexusAI.git
+git remote add upstream https://github.com/kumarsumit68439-code/nexus-ai.git
 ```
 
 Kabla ya kusawazisha na mkondo wa juu, leta ahadi na lebo za hivi punde:

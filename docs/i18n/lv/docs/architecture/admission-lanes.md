@@ -124,7 +124,7 @@ neizraisa 503 citai sesijai”) bez nosacījumiem nodrošina 1. sistēma, bet 2.
 
 ## 4. Viena procesa ilgs `/v1/responses` (veselīgs augstums)
 
-[#10437](https://github.com/cheaper-inference/NexusAI/pull/10437) pievienoja `tryAcquireHealthyHeadroom`, tāpēc tiek pieņemts otrs strukturāli smags pieprasījums, ja kaudze ir zem `NEXUSAI_CHAT_ADMISSION_HEAP_SHED_RATIO`. BYTE ceļš, ko izmanto `admitChatRequest` (ķermeņi ≥ `NEXUSAI_CHAT_LARGE_BODY_BYTES`, noklusējuma 256 KiB, ieskaitot `POST /v1/responses`), izmanto** tas pats** bēgt.
+[#10437](https://github.com/kumarsumit68439-code/nexus-ai/pull/10437) pievienoja `tryAcquireHealthyHeadroom`, tāpēc tiek pieņemts otrs strukturāli smags pieprasījums, ja kaudze ir zem `NEXUSAI_CHAT_ADMISSION_HEAP_SHED_RATIO`. BYTE ceļš, ko izmanto `admitChatRequest` (ķermeņi ≥ `NEXUSAI_CHAT_LARGE_BODY_BYTES`, noklusējuma 256 KiB, ieskaitot `POST /v1/responses`), izmanto** tas pats** bēgt.
 
 Tas ir atbalstītais** viens process** recepte vairāk nekā diviem vienlaikus gariem SSE `/v1/responses`: paaugstiniet primāro + veselīgo augstumu tikai tik tālu, cik to atļauj kaudze un procesa mēroga lidojuma baitu budžets (`NEXUSAI_CHAT_MAX_INFLIGHT_BYTES` / #10110). Desmitiem garo SSE klientu (40–50) ir atmiņas budžeta jautājums, nevis stingrs produkta ierobežojums “maksimums 2”. Spiediena kaudze joprojām izplūst ar atkārtoti izmēģināmu `503`, tāpēc #7849 neatgriežas.
 

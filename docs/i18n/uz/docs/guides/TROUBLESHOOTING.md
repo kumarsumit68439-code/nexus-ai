@@ -226,7 +226,7 @@ U belgilagan fayllar ish stoli ilovasi bilan birlashtirilgan e'lon qilingan, och
      [System.IO.File]::ReadAllBytes("$PWD\NexusAI.Setup.<version>.exe"))
    [Convert]::ToBase64String($b)
    ```
-   Chiqish `latest.yml` → `sha512` mos kelishi kerak. Agar shunday bo'lmasa, faylni o'chiring va faqat [GitHub relizlar sahifasidan](https://github.com/cheaper-inference/NexusAI/releases) qayta yuklab oling.
+   Chiqish `latest.yml` → `sha512` mos kelishi kerak. Agar shunday bo'lmasa, faylni o'chiring va faqat [GitHub relizlar sahifasidan](https://github.com/kumarsumit68439-code/nexus-ai/releases) qayta yuklab oling.
 2. **Qayta tiklash + istisno** — qaytarib olingan narsalarni karantindan tiklang va `%LOCALAPPDATA%\Programs\NexusAI` uchun istisno qo‘shing (Kaspersky → Settings → Threats and Exclusions), so‘ng qayta o‘rnating.
 3. **Noto'g'ri pozitiv haqida xabar bering** — <https://opentip.kaspersky.com/>. Foydalanuvchi tomonidan taqdim etilgan FP hisobotlari ruxsat etilgan ro'yxatni tezlashtiradi.
 
@@ -410,7 +410,7 @@ To‘liq tafsilotlar va ikkita Kiro hisobini yonma-yon qo‘shish bo‘yicha bos
 2. **Doimiy tuzatish:** `docker run` buyrugʻida `-p 127.0.0.1:20128:20128` dan foydalanib, IPv4 manziliga aniq bogʻlang:
    ```bash
    docker run -d --name nexusai --restart unless-stopped --stop-timeout 40 \
-     -p 127.0.0.1:20128:20128 -v nexusai-data:/app/data cheaperinference/nexusai:latest
+     -p 127.0.0.1:20128:20128 -v nexusai-data:/app/data kumarsumit68439-code/nexusai:latest
    ```
    Bu IPv4 bogʻlanishini majburlaydi va proksining xostdagi barcha interfeyslarda ochiq boʻlishiga ham yoʻl qoʻymaydi.
 
@@ -815,7 +815,7 @@ Ko'proq alomatlar:
 
 ## Hali ham qotib qoldingizmi?
 
-- **GitHub muammolari** : [github.com/cheaper-inference/NexusAI/issues](https://github.com/cheaper-inference/NexusAI/issues)
+- **GitHub muammolari** : [github.com/kumarsumit68439-code/nexus-ai/issues](https://github.com/kumarsumit68439-code/nexus-ai/issues)
 - **Arxitektura** : Ichki tafsilotlar uchun [`docs/architecture/ARCHITECTURE.md`](../architecture/ARCHITECTURE.md) qarang
 - **API havolasi** : Barcha oxirgi nuqtalar uchun [`docs/reference/API_REFERENCE.md`](../reference/API_REFERENCE.md) qarang
 - **Salomatlik boshqaruv paneli** : Tekshiring** Boshqarish paneli → Health** real vaqtda tizim holati uchun

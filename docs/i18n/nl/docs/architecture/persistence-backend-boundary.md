@@ -5,7 +5,7 @@
 ---
 
 - **Status:** Voorgestelde — vereist goedkeuring van de beheerder voordat het runtime-werk begint
-- **Trackingprobleem:** [#8075](https://github.com/cheaper-inference/NexusAI/issues/8075)
+- **Trackingprobleem:** [#8075](https://github.com/kumarsumit68439-code/nexus-ai/issues/8075)
 - **Domein:** Alleen persistentiearchitectuur; bij deze beslissing wordt geen externe database toegevoegd of geselecteerd
 
 ## Context

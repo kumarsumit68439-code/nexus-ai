@@ -10,7 +10,7 @@
 
 ```bash
 mkdir nexusai && cd nexusai
-BASE=https://raw.githubusercontent.com/cheaper-inference/NexusAI/v3.8.56
+BASE=https://raw.githubusercontent.com/kumarsumit68439-code/nexus-ai/v1.0.0
 curl -fsSLO "$BASE/docker-compose.selfhost.yml"
 curl -fsSLO "$BASE/.env.selfhost.example"
 cp .env.selfhost.example .env      # then edit the 2 lines marked "EDIT ME"
@@ -51,7 +51,7 @@ Laden Sie die beiden Self-Host-Dateien in ein leeres Verzeichnis herunter, hefte
 
 ```bash
 mkdir nexusai && cd nexusai
-BASE=https://raw.githubusercontent.com/cheaper-inference/NexusAI/v3.8.56
+BASE=https://raw.githubusercontent.com/kumarsumit68439-code/nexus-ai/v1.0.0
 curl -fsSLO "$BASE/docker-compose.selfhost.yml"
 curl -fsSLO "$BASE/.env.selfhost.example"
 cp .env.selfhost.example .env
@@ -84,7 +84,7 @@ Die anderen Variablen (`DASHBOARD_PORT`, `API_PORT`, `LIVE_WS_PORT`, `NEXUSAI_ME
 docker compose -f docker-compose.selfhost.yml up -d
 ```
 
-Ruft `cheaperinference/nexusai:latest` (multi-arch AMD64 + ARM64, ~ 530 MB komprimiert) und `redis:8.8.5-alpine`, startet beide und wartet, bis Redis fehlerfrei ist, bevor die App startet.
+Ruft `kumarsumit68439-code/nexusai:latest` (multi-arch AMD64 + ARM64, ~ 530 MB komprimiert) und `redis:8.8.5-alpine`, startet beide und wartet, bis Redis fehlerfrei ist, bevor die App startet.
 
 ### Schritt 3 — Verify (30 s)
 
@@ -134,7 +134,7 @@ Informationen zur Anbieterauswahl finden Sie im [Free Tiers Guide.](./FREE-TIERS
 
 ## Dimensionierung des Behälters
 
-Das Bild steckt `NEXUSAI_MEMORY_MB=1024` fest. Das reicht für das Dashboard und den Light-Chat.** Kodiermittel** (`POST /v1/responses` aus Claude Code, Codex, Grok, …) behalten während der Komprimierung mehrere große Kontextdiagramme bei und können V8 bei ~ 12 GiB old-space unter zwei überlappenden langen Kontexten ( [#7849](https://github.com/cheaper-inference/NexusAI/issues/7849) ) abbrechen.
+Das Bild steckt `NEXUSAI_MEMORY_MB=1024` fest. Das reicht für das Dashboard und den Light-Chat.** Kodiermittel** (`POST /v1/responses` aus Claude Code, Codex, Grok, …) behalten während der Komprimierung mehrere große Kontextdiagramme bei und können V8 bei ~ 12 GiB old-space unter zwei überlappenden langen Kontexten ( [#7849](https://github.com/kumarsumit68439-code/nexus-ai/issues/7849) ) abbrechen.
 
 `.env.selfhost.example` ist standardmäßig `NEXUSAI_MEMORY_MB=2048` — ein sicherer Boden für einen einzelnen Benutzer, der Codierungsagenten ausführt. Erhöhen Sie den Wert, wenn Sie viele Modelle parallel auffächern (Fusionskombinationen) oder `FATAL ERROR: Reached heap limit` drücken:
 
@@ -160,7 +160,7 @@ Dadurch wird der eigenständige Next.js -Server direkt auf Ihrem Host an denselb
 Aus der Quelle (nur Entwicklung — kein Bereitstellungspfad):
 
 ```bash
-git clone https://github.com/cheaper-inference/NexusAI.git
+git clone https://github.com/kumarsumit68439-code/nexus-ai.git
 cd NexusAI
 npm install
 npm run build && npm start

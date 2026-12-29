@@ -21,15 +21,15 @@ npm install -g nexusai
 ### Zabin B: Docker
 
 ```bash
-docker run -d --name nexusai -p 20128:20128 cheaperinference/nexusai:latest
+docker run -d --name nexusai -p 20128:20128 kumarsumit68439-code/nexusai:latest
 ```
 
-`:latest` shine mafi girma** aka buga** tsayayye SemVer. Yana yi** ba** track git `main`. Pin `cheaperinference/nexusai:X.Y.Z` don GitOps. Duba [Tags Hoto / Tashoshi na Saki](../guides/DOCKER_GUIDE.md#release-channels).
+`:latest` shine mafi girma** aka buga** tsayayye SemVer. Yana yi** ba** track git `main`. Pin `kumarsumit68439-code/nexusai:X.Y.Z` don GitOps. Duba [Tags Hoto / Tashoshi na Saki](../guides/DOCKER_GUIDE.md#release-channels).
 
 ### Zabin C: Daga Tushen
 
 ```bash
-git clone https://github.com/cheaper-inference/NexusAI.git
+git clone https://github.com/kumarsumit68439-code/nexus-ai.git
 cd NexusAI
 npm install
 npm run dev
@@ -164,4 +164,4 @@ NexusAI yana tsallake masu samarwar da suka gaza ta atomatik sannan ya gwada na 
 
 - **[Shirya matsala](../guides/TROUBLESHOOTING.md)** — Matsalolin gama gari da gyare-gyare
 - **[Discord](https://discord.gg/U47eFqAXCn)** — goyon bayan al'umma
-- **[GitHub Matsaloli](https://github.com/cheaper-inference/NexusAI/issues)** — Rahoton kwari
+- **[GitHub Matsaloli](https://github.com/kumarsumit68439-code/nexus-ai/issues)** — Rahoton kwari

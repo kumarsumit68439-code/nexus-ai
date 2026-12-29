@@ -55,7 +55,7 @@ export function parseProxyFamily(value: unknown): ProxyFamily {
 
 ## Nima uchun mavjud
 
-PR [#3777](https://github.com/cheaper-inference/NexusAI/pull/3777) da kiritilgan. Rag'batlantiruvchi muammolar:
+PR [#3777](https://github.com/kumarsumit68439-code/nexus-ai/pull/3777) da kiritilgan. Rag'batlantiruvchi muammolar:
 
 | Muammo                                             | Direktiv nimani tuzatadi                                                                                                                                                                                                                                                                                                                                        |
 | -------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |

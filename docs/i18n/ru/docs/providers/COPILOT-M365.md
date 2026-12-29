@@ -168,8 +168,8 @@ NexusAI сканирует HAR на предмет Chathub WebSocket URL, изв
 
 ## Ссылки
 
-- Проблема: [#12779](https://github.com/cheaper-inference/NexusAI/issues/12779)
-- Обсуждение: [#12756](https://github.com/cheaper-inference/NexusAI/discussions/12756)
+- Проблема: [#12779](https://github.com/kumarsumit68439-code/nexus-ai/issues/12779)
+- Обсуждение: [#12756](https://github.com/kumarsumit68439-code/nexus-ai/discussions/12756)
 - Источник: `src/shared/constants/providers/web-cookie.ts` (определение поставщика)
 - импорт HAR : `src/shared/utils/m365HarImport.ts`
 - Поля учетных данных: `src/shared/providers/webSessionCredentials.ts`

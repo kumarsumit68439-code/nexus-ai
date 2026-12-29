@@ -321,8 +321,8 @@ test("the shipped config lands as the owner with the noreply identity", () => {
     mode: "merge-ff",
     actor: "owner",
     identity: {
-      name: "diegosouzapw",
-      email: "8016841+diegosouzapw@users.noreply.github.com",
+      name: "kumarsumit68439-code",
+      email: "8016841+kumarsumit68439-code@users.noreply.github.com",
     },
     statusContext: "omni-queue/land",
     signing: "ssh",
@@ -511,7 +511,7 @@ test("owner decisions D-Q1..D-Q3 and the live mode are pinned", () => {
   assert.notEqual(raw.label, "queue", "must not collide with the retired Mergify label");
   assert.equal(raw.mode, "live");
   assert.deepEqual(validateConfig(raw).errors, [], "the shipped config validates");
-  assert.deepEqual(raw.approvers, ["diegosouzapw"]);
+  assert.deepEqual(raw.approvers, ["kumarsumit68439-code"]);
 });
 
 test("prChecksRequired: the three PR gates shipped; default []; distinct non-empty names", () => {
@@ -882,7 +882,7 @@ const MUTATIONS = {
   "null approver": (c) => (c.approvers = [null]),
   "numeric approver": (c) => (c.approvers = [123]),
   "boolean approver": (c) => (c.approvers = [true]),
-  "valid approver next to a null one": (c) => (c.approvers = ["diegosouzapw", null]),
+  "valid approver next to a null one": (c) => (c.approvers = ["kumarsumit68439-code", null]),
   "numeric block label": (c) => (c.blockLabels = [123]),
   "uppercase app slug": (c) => (c.appSlug = "Omni"),
   "unanchored bases": (c) => (c.bases = "release/.*"),

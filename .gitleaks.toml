@@ -132,7 +132,7 @@
       # CheaperInference sponsor banner localStorage key (upstream #11196 /
       # eb5797370). Same UI-identifier pattern as the kimi banner above, not a
       # credential; the generic-api-key rule flags the long hyphenated string.
-      '''nexusai-cheaperinference-sponsor-banner-dismissed-v\d+''',
+      '''nexusai-kumarsumit68439-code-sponsor-banner-dismissed-v\d+''',
       '''SunbreakWebUI1''',
       # Uzbek dashboard catalog (#13727, src/i18n/messages/uz.json `outputTokenDesc`):
       # "Yakunlash/javob tokenlari" = "completion/response tokens". The rule reads the

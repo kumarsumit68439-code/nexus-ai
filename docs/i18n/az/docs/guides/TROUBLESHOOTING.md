@@ -220,7 +220,7 @@ Onun işarələdiyi fayllar masaüstü proqramla birləşdirilmiş elan edilmiş
      [System.IO.File]::ReadAllBytes("$PWD\NexusAI.Setup.<version>.exe"))
    [Convert]::ToBase64String($b)
    ```
-   Çıxış `latest.yml` → `sha512` ilə uyğun olmalıdır. Əgər belə deyilsə, faylı silin və yalnız [GitHub buraxılışlar səhifəsindən](https://github.com/cheaper-inference/NexusAI/releases) yenidən yükləyin.
+   Çıxış `latest.yml` → `sha512` ilə uyğun olmalıdır. Əgər belə deyilsə, faylı silin və yalnız [GitHub buraxılışlar səhifəsindən](https://github.com/kumarsumit68439-code/nexus-ai/releases) yenidən yükləyin.
 2. **+ istisna bərpa edin** — geri qaytarılmış elementləri karantindən bərpa edin və `%LOCALAPPDATA%\Programs\NexusAI` (Kaspersky → Parametrləri → Təhdidlər və İstisnalar) üçün istisna əlavə edin, sonra yenidən quraşdırın.
 3. **Yanlış müsbəti bildirin** — <https://opentip.kaspersky.com/>. İstifadəçi tərəfindən təqdim edilən FP hesabatları icazəli siyahıları həqiqətən sürətləndirir.
 
@@ -404,7 +404,7 @@ Təcridi təmin etmək üçün köhnə bağlantını İdarə paneli → Provayde
 2. **Daimi həll:** `docker run` əmrinizdə `-p 127.0.0.1:20128:20128` istifadə edərək açıq şəkildə IPv4 ünvanına bağlayın:
    ```bash
    docker run -d --name nexusai --restart unless-stopped --stop-timeout 40 \
-     -p 127.0.0.1:20128:20128 -v nexusai-data:/app/data cheaperinference/nexusai:latest
+     -p 127.0.0.1:20128:20128 -v nexusai-data:/app/data kumarsumit68439-code/nexusai:latest
    ```
    Bu, IPv4 ünvanına bağlanmanı məcburi edir və həmçinin proksinin hostun bütün interfeyslərində əlçatan olmasının qarşısını alır.
 
@@ -808,7 +808,7 @@ Daha çox simptomlar:
 
 ## Hələ də yapışmısınız?
 
-- **GitHub Məsələləri** : [github.com/cheaper-inference/NexusAI/issues](https://github.com/cheaper-inference/NexusAI/issues)
+- **GitHub Məsələləri** : [github.com/kumarsumit68439-code/nexus-ai/issues](https://github.com/kumarsumit68439-code/nexus-ai/issues)
 - **Memarlıq** : Daxili təfərrüatlar üçün [`docs/architecture/ARCHITECTURE.md`](../architecture/ARCHITECTURE.md) baxın
 - **API İstinad** : Bütün son nöqtələr üçün [`docs/reference/API_REFERENCE.md`](../reference/API_REFERENCE.md) baxın
 - **Sağlamlıq Paneli** : Yoxlayın** Dashboard → Health** real vaxt sistem statusu üçün

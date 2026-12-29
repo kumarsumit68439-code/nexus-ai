@@ -40,12 +40,12 @@
   "author": "NexusAI contributors",
   "repository": {
     "type": "git",
-    "url": "https://github.com/cheaper-inference/NexusAI.git",
+    "url": "https://github.com/kumarsumit68439-code/nexus-ai.git",
     "directory": "@nexusai/opencode-plugin-v2"
   },
-  "homepage": "https://github.com/cheaper-inference/NexusAI/tree/main/%40nexusai/opencode-plugin-v2#readme",
+  "homepage": "https://github.com/kumarsumit68439-code/nexus-ai/tree/main/%40nexusai/opencode-plugin-v2#readme",
   "bugs": {
-    "url": "https://github.com/cheaper-inference/NexusAI/issues"
+    "url": "https://github.com/kumarsumit68439-code/nexus-ai/issues"
   },
   "keywords": [
     "nexusai",

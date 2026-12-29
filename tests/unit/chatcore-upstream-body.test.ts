@@ -122,7 +122,7 @@ test("Cheaper Inference Messages adds no thinking from a catalog default effort"
   const prepared = await prepareUpstreamBody({
     translatedBody: { max_tokens: 2000, temperature: 0.3 },
     modelToCall: model,
-    provider: "cheaperinference",
+    provider: "kumarsumit68439-code",
     targetFormat: FORMATS.CLAUDE,
     credentials: null,
     originModel: model,
@@ -141,7 +141,7 @@ test("Cheaper Inference Messages adds no thinking from a model-spec default effo
   const prepared = await prepareUpstreamBody({
     translatedBody: { max_tokens: 4096 },
     modelToCall: model,
-    provider: "cheaperinference",
+    provider: "kumarsumit68439-code",
     targetFormat: FORMATS.CLAUDE,
     credentials: null,
     originModel: model,
@@ -157,7 +157,7 @@ test("Cheaper Inference Messages still turns an effort-variant id into adaptive 
   const prepared = await prepareUpstreamBody({
     translatedBody: { max_tokens: 2000, temperature: 0.3 },
     modelToCall: model,
-    provider: "cheaperinference",
+    provider: "kumarsumit68439-code",
     targetFormat: FORMATS.CLAUDE,
     credentials: null,
     originModel: model,
@@ -176,7 +176,7 @@ test("Cheaper Inference Messages respects explicit reasoning and forced tool cho
   const model = "claude-sonnet-4.6";
   const options = {
     modelToCall: model,
-    provider: "cheaperinference",
+    provider: "kumarsumit68439-code",
     targetFormat: FORMATS.CLAUDE,
     credentials: null,
     originModel: model,
@@ -357,7 +357,7 @@ for (const choice of [
       const out = await prepareUpstreamBody({
         translatedBody: source,
         modelToCall: model,
-        provider: "cheaperinference",
+        provider: "kumarsumit68439-code",
         targetFormat: "openai",
         credentials: null,
         originModel: model,

@@ -226,7 +226,7 @@ NexusAIን ከDocker ምስል የሚያስኬዱ ከሆነ፣ Chromiumን እ�
      [System.IO.File]::ReadAllBytes("$PWD\NexusAI.Setup.<version>.exe"))
    [Convert]::ToBase64String($b)
    ```
-   ውጤቱ `latest.yml` → `sha512` ጋር መመሳሰል አለበት። ካልሆነ ፋይሉን ይሰርዙ እና ከ [GitHub መልቀቂያ ገጽ](https://github.com/cheaper-inference/NexusAI/releases) ብቻ ያውርዱ።
+   ውጤቱ `latest.yml` → `sha512` ጋር መመሳሰል አለበት። ካልሆነ ፋይሉን ይሰርዙ እና ከ [GitHub መልቀቂያ ገጽ](https://github.com/kumarsumit68439-code/nexus-ai/releases) ብቻ ያውርዱ።
 2. **የማያካትት + ወደነበረበት መልስ** — ከኳራንታይን ወደ ኋላ የተጠቀለሉትን እቃዎች ወደነበሩበት ይመልሱ እና ለ `%LOCALAPPDATA%\Programs\NexusAI` (Kaspersky → Settings → ዛቻ እና ማግለያዎች) አግላይ ይጨምሩ እና ከዚያ እንደገና ይጫኑ።
 3. **የውሸት አወንታዊውን ሪፖርት አድርግ** — <https://opentip.kaspersky.com/>. በተጠቃሚ የቀረቡ FP ሪፖርቶች የፍቃድ ዝርዝርን ያፋጥኑታል።
 
@@ -410,7 +410,7 @@ NexusAI ቶከኖችን በራስ-ሰር ያድሳል። ችግሮቹ ከቀጠ�
 2. **ቋሚ መፍትሔ፦** በ`docker run` ትዕዛዝዎ ውስጥ `-p 127.0.0.1:20128:20128` በመጠቀም IPv4ን በግልጽ bind ያድርጉ፦
    ```bash
    docker run -d --name nexusai --restart unless-stopped --stop-timeout 40 \
-     -p 127.0.0.1:20128:20128 -v nexusai-data:/app/data cheaperinference/nexusai:latest
+     -p 127.0.0.1:20128:20128 -v nexusai-data:/app/data kumarsumit68439-code/nexusai:latest
    ```
    ይህ IPv4 bindን ያስገድዳል፣ እንዲሁም proxyው በሁሉም የhost interfaces ላይ እንዳይጋለጥ ያደርጋል።
 
@@ -813,7 +813,7 @@ nexusai serve --ready-timeout 180000
 
 ## አሁንም ተጣብቋል?
 
-- **GitHub ጉዳዮች** : [github.com/cheaper-inference/NexusAI/issues](https://github.com/cheaper-inference/NexusAI/issues)
+- **GitHub ጉዳዮች** : [github.com/kumarsumit68439-code/nexus-ai/issues](https://github.com/kumarsumit68439-code/nexus-ai/issues)
 - **አርክቴክቸር** ለውስጣዊ ዝርዝሮች [`docs/architecture/ARCHITECTURE.md`](../architecture/ARCHITECTURE.md) ይመልከቱ
 - **API ማጣቀሻ** ለሁሉም የመጨረሻ ነጥቦች [`docs/reference/API_REFERENCE.md`](../reference/API_REFERENCE.md) ይመልከቱ
 - **የጤና ዳሽቦርድ** : አረጋግጥ** ዳሽቦርድ → ጤና** ለእውነተኛ ጊዜ የስርዓት ሁኔታ

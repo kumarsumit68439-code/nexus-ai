@@ -17,9 +17,9 @@ const batch = { id: "fixture-chat-batch", supported_endpoints: ["/v4/ai/batch/st
 const image = { id: "fixture-image", supported_endpoints: ["POST /v1/images/generations"] };
 
 test("Cheaper Inference discovery keeps synchronous, legacy and image rows with their upstream metadata", () => {
-  const config = deriveConfigFromRegistryModelsUrl("cheaperinference");
+  const config = deriveConfigFromRegistryModelsUrl("kumarsumit68439-code");
   assert.ok(config);
-  assert.equal(config.url, "https://api.cheaperinference.com/v1/models");
+  assert.equal(config.url, "https://api.kumarsumit68439-code.com/v1/models");
   assert.deepEqual(
     config.parseResponse({
       object: "list",
@@ -99,21 +99,21 @@ test("generic discovery only reconciles arrays observed in upstream pages", asyn
 });
 
 test("Cheaper Inference image rows are imported for images, never as chat targets", async () => {
-  const config = deriveConfigFromRegistryModelsUrl("cheaperinference");
+  const config = deriveConfigFromRegistryModelsUrl("kumarsumit68439-code");
   assert.ok(config);
   const { normalizeDiscoveredModels } =
     await import("../../src/lib/providerModels/modelDiscovery.ts");
   const { isChatSelectableModel } = await import("../../open-sse/services/modelEndpointPolicy.ts");
   const discovered = normalizeDiscoveredModels(
     config.parseResponse({ object: "list", data: [chat, image] }),
-    "cheaperinference"
+    "kumarsumit68439-code"
   ) as Array<{ id: string; supportedEndpoints?: string[] }>;
   const imageRow = discovered.find((model) => model.id === "fixture-image");
   const chatRow = discovered.find((model) => model.id === "fixture-chat");
   assert.ok(imageRow);
   assert.ok(chatRow);
-  assert.equal(isChatSelectableModel("cheaperinference", imageRow), false);
-  assert.equal(isChatSelectableModel("cheaperinference", chatRow), true);
+  assert.equal(isChatSelectableModel("kumarsumit68439-code", imageRow), false);
+  assert.equal(isChatSelectableModel("kumarsumit68439-code", chatRow), true);
 });
 
 test("Cheaper Inference keeps a batch-suffixed id when fresh discovery allows it", async () => {
@@ -128,8 +128,8 @@ test("Cheaper Inference keeps a batch-suffixed id when fresh discovery allows it
   const { normalizeSyncedAvailableModels } = await import("../../src/lib/db/models/synced.ts");
   const parsed = config.parseResponse({ models: [...permitted, batch] });
   const synced = normalizeSyncedAvailableModels(
-    normalizeDiscoveredModels(parsed, "cheaperinference"),
-    "cheaperinference"
+    normalizeDiscoveredModels(parsed, "kumarsumit68439-code"),
+    "kumarsumit68439-code"
   );
   assert.deepEqual(
     synced.map((model) => model.id),
@@ -152,7 +152,7 @@ test("Cheaper Inference hides previously synced batch rows from the public catal
 
     await updateSettings({ requireLogin: false });
     const connection = await createProviderConnection({
-      provider: "cheaperinference",
+      provider: "kumarsumit68439-code",
       name: "Cheaper Inference fixture",
       authType: "apikey",
       apiKey: "fixture-key",
@@ -160,7 +160,7 @@ test("Cheaper Inference hides previously synced batch rows from the public catal
       testStatus: "active",
     });
     assert.ok(typeof connection?.id === "string");
-    await replaceSyncedAvailableModelsForConnection("cheaperinference", connection.id, [
+    await replaceSyncedAvailableModelsForConnection("kumarsumit68439-code", connection.id, [
       { id: chat.id, name: chat.name },
     ]);
     getDbInstance()
@@ -172,17 +172,17 @@ test("Cheaper Inference hides previously synced batch rows from the public catal
           { id: chat.id, name: chat.name },
           { id: batch.id, name: "Old synced batch row" },
         ]),
-        `cheaperinference:${connection.id}`
+        `kumarsumit68439-code:${connection.id}`
       );
     await addCustomModel(
-      "cheaperinference",
+      "kumarsumit68439-code",
       "fixture-custom-batch",
       "Old imported batch",
       "imported"
     );
-    await addCustomModel("cheaperinference", "fixture-custom-chat", "Fixture custom chat");
-    await setModelAlias("fixture-batch-alias", "cheaperinference/fixture-alias-batch");
-    await setModelAlias("fixture-chat-alias", `cheaperinference/${chat.id}`);
+    await addCustomModel("kumarsumit68439-code", "fixture-custom-chat", "Fixture custom chat");
+    await setModelAlias("fixture-batch-alias", "kumarsumit68439-code/fixture-alias-batch");
+    await setModelAlias("fixture-chat-alias", `kumarsumit68439-code/${chat.id}`);
 
     const catalog = await getUnifiedModelsResponse(new Request("http://localhost/api/v1/models"));
     const picker = await getPickerModels(new Request("http://localhost/api/provider-models"));
@@ -192,15 +192,15 @@ test("Cheaper Inference hides previously synced batch rows from the public catal
     assert.equal(aliases.status, 200);
     const catalogBody = (await catalog.json()) as { data: Array<{ id: string }> };
     const pickerBody = (await picker.json()) as {
-      models: { cheaperinference: Array<{ id: string }> };
+      models: { kumarsumit68439-code: Array<{ id: string }> };
     };
     const aliasesBody = (await aliases.json()) as { aliases: Record<string, string> };
     const catalogIds = catalogBody.data.map((model) => model.id);
-    const pickerIds = pickerBody.models.cheaperinference.map((model) => model.id);
+    const pickerIds = pickerBody.models.kumarsumit68439-code.map((model) => model.id);
 
     assert.ok(catalogIds.includes(`cinf/${chat.id}`));
     assert.ok(pickerIds.includes("fixture-custom-chat"));
-    assert.equal(aliasesBody.aliases["fixture-chat-alias"], `cheaperinference/${chat.id}`);
+    assert.equal(aliasesBody.aliases["fixture-chat-alias"], `kumarsumit68439-code/${chat.id}`);
     assert.deepEqual(
       {
         catalog: catalogIds.filter((id) => id.includes("/fixture-") && id.endsWith("-batch")),

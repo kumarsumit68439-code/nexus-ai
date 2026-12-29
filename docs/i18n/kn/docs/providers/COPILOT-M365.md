@@ -168,8 +168,8 @@ Microsoft ಒಂದನ್ನು ಹಿಂತಿರುಗಿಸಿದಾಗ ಸ�
 
 ## ಉಲ್ಲೇಖಗಳು
 
-- ಸಂಚಿಕೆ: [#12779](https://github.com/cheaper-inference/NexusAI/issues/12779)
-- ಚರ್ಚೆ: [#12756](https://github.com/cheaper-inference/NexusAI/discussions/12756)
+- ಸಂಚಿಕೆ: [#12779](https://github.com/kumarsumit68439-code/nexus-ai/issues/12779)
+- ಚರ್ಚೆ: [#12756](https://github.com/kumarsumit68439-code/nexus-ai/discussions/12756)
 - ಮೂಲ: `src/shared/constants/providers/web-cookie.ts` (ಒದಗಿಸುವವರ ವ್ಯಾಖ್ಯಾನ)
 - HAR ಆಮದು: `src/shared/utils/m365HarImport.ts`
 - ರುಜುವಾತು ಕ್ಷೇತ್ರಗಳು: `src/shared/providers/webSessionCredentials.ts`

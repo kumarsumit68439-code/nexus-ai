@@ -36,7 +36,7 @@ export const NOISE_HANDLES = new Set([
   "types",
 ]);
 
-const MAINTAINER = "diegosouzapw";
+const MAINTAINER = "kumarsumit68439-code";
 
 /** Extract the `## [version]` … up to the next `## [` section body (exclusive of the next header). */
 export function extractVersionSection(changelog, version) {

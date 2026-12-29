@@ -22,7 +22,7 @@ Thank you for your interest in contributing! This guide covers everything you ne
 ### क्लोन एवं इंस्टाल करें
 
 ```bash
-git clone https://github.com/cheaper-inference/NexusAI.git
+git clone https://github.com/kumarsumit68439-code/nexus-ai.git
 cd NexusAI
 npm ci --ignore-scripts
 npm run setup:dev
@@ -407,7 +407,7 @@ OAuth क्रेडेंशियल्स को `src/lib/oauth/constants/oa
 
 6. PR खोलें और उसके विवरण में `Closes #<issue>` जोड़ें।
 
-[निःशुल्क योजना में परिवर्तन की रिपोर्ट करें](https://github.com/cheaper-inference/NexusAI/issues/new?template=free_tier_change.yml) । जब समस्या लेखन सक्षम होता है, तो दैनिक डिटेक्टर `catalog-drift` मुद्दों को खोलता है जिसे कोई भी उठा सकता है।
+[निःशुल्क योजना में परिवर्तन की रिपोर्ट करें](https://github.com/kumarsumit68439-code/nexus-ai/issues/new?template=free_tier_change.yml) । जब समस्या लेखन सक्षम होता है, तो दैनिक डिटेक्टर `catalog-drift` मुद्दों को खोलता है जिसे कोई भी उठा सकता है।
 
 ---
 
@@ -446,4 +446,4 @@ VPS डिप्लॉयमेंट के लिए, `npm run build` के �
 - **API संदर्भ** : [`docs/reference/API_REFERENCE.md`](docs/reference/API_REFERENCE.md) देखें
 - **सुरक्षा दस्तावेज़** : [`docs/security/CLI_TOKEN.md`](docs/security/CLI_TOKEN.md), [`docs/security/ROUTE_GUARD_TIERS.md`](docs/security/ROUTE_GUARD_TIERS.md), [`docs/security/ERROR_SANITIZATION.md`](docs/security/ERROR_SANITIZATION.md), [`docs/security/PUBLIC_CREDS.md`](docs/security/PUBLIC_CREDS.md)
 - **ऑप्स डॉक्स** : [`docs/ops/SQLITE_RUNTIME.md`](docs/ops/SQLITE_RUNTIME.md)
-- **समस्याएँ** : [github.com/cheaper-inference/NexusAI/issues](https://github.com/cheaper-inference/NexusAI/issues)
+- **समस्याएँ** : [github.com/kumarsumit68439-code/nexus-ai/issues](https://github.com/kumarsumit68439-code/nexus-ai/issues)

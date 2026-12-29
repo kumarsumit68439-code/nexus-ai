@@ -482,7 +482,7 @@ Kaksi NexusAI oletusasetusta voivat hiljaisesti sabotoida usean tunnin Codex CLI
 | Istunto vaihtaa tiliä jatkuvasti / kehotteen välimuistin jatkuvuus katkeaa kierrosten välillä | Istunnon affiniteetti TTL on `0` (pois käytöstä)                                  | `sessionAffinityTtlMs`   |
 | Yhteys katkeaa kesken päättelyn ilman asiakaskohtaista kehotetta                              | Virran tyhjäkäynnillä vahtikoira ammuttiin 10 minuutin kuluttua ilman vastavirtaa | `STREAM_IDLE_TIMEOUT_MS` |
 
-Aiheeseen liittyvät keskustelut: [#7126](https://github.com/cheaper-inference/NexusAI/discussions/7126) (pitkien tehtävien pudotukset), [#5718](https://github.com/cheaper-inference/NexusAI/discussions/5718) (miksi affiniteetti ei ole käytössä). Seuranta: [#7287](https://github.com/cheaper-inference/NexusAI/issues/7287).
+Aiheeseen liittyvät keskustelut: [#7126](https://github.com/kumarsumit68439-code/nexus-ai/discussions/7126) (pitkien tehtävien pudotukset), [#5718](https://github.com/kumarsumit68439-code/nexus-ai/discussions/5718) (miksi affiniteetti ei ole käytössä). Seuranta: [#7287](https://github.com/kumarsumit68439-code/nexus-ai/issues/7287).
 
 ### 1. Session affinity — kiinnitä yksi keskustelu yhdelle tilille
 

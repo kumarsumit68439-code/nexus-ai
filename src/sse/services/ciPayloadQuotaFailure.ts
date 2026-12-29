@@ -5,7 +5,7 @@ export function isCIPayloadQuotaFailure(
   code: string | null | undefined
 ): boolean {
   return (
-    (provider === "cheaperinference" || provider === "cinf") &&
+    (provider === "kumarsumit68439-code" || provider === "cinf") &&
     status === 429 &&
     code === "payload_upload_quota"
   );

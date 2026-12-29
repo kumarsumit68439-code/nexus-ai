@@ -630,7 +630,7 @@ export default function CompressionPanel() {
             </h3>
             <p className="text-sm text-text-muted">{t("compressionDesc")}</p>
             <a
-              href="https://github.com/cheaper-inference/NexusAI/blob/main/docs/compression/COMPRESSION_GUIDE.md"
+              href="https://github.com/kumarsumit68439-code/nexus-ai/blob/main/docs/compression/COMPRESSION_GUIDE.md"
               target="_blank"
               rel="noopener noreferrer"
               data-testid="compression-guide-link"

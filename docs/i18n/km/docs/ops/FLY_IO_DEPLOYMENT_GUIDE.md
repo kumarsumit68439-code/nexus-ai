@@ -89,7 +89,7 @@ flyctl version
 ### 4.1 ក្លូនកូដ ហើយបញ្ចូលថត
 
 ```powershell
-git clone https://github.com/cheaper-inference/NexusAI.git
+git clone https://github.com/kumarsumit68439-code/nexus-ai.git
 cd NexusAI
 ```
 
@@ -293,7 +293,7 @@ Fly នឹងធ្វើបច្ចុប្បន្នភាពម៉ាស�
 
 ### 9.1 តាមដានការអាប់ដេតឃ្លាំងខាងលើ ខណៈពេលដែលរក្សា `fly.toml` របស់ Fork របស់អ្នក។
 
-ប្រសិនបើឃ្លាំងបច្ចុប្បន្នគឺជាសមមួយ ហើយអ្នកចង់ធ្វើសមកាលកម្មបច្ចុប្បន្នភាពពី `https://github.com/cheaper-inference/NexusAI` ខាងលើ សូមអនុវត្តតាមលំហូរការងារខាងក្រោម។
+ប្រសិនបើឃ្លាំងបច្ចុប្បន្នគឺជាសមមួយ ហើយអ្នកចង់ធ្វើសមកាលកម្មបច្ចុប្បន្នភាពពី `https://github.com/kumarsumit68439-code/nexus-ai` ខាងលើ សូមអនុវត្តតាមលំហូរការងារខាងក្រោម។
 
 ដំបូង ផ្ទៀងផ្ទាត់ឧបករណ៍បញ្ជាពីចម្ងាយរបស់អ្នក៖
 
@@ -309,7 +309,7 @@ git remote -v
 ប្រសិនបើ `upstream` មិនត្រូវបានកំណត់រចនាសម្ព័ន្ធ សូមបន្ថែមវា៖
 
 ```powershell
-git remote add upstream https://github.com/cheaper-inference/NexusAI.git
+git remote add upstream https://github.com/kumarsumit68439-code/nexus-ai.git
 ```
 
 មុនពេលធ្វើសមកាលកម្មជាមួយនឹងចរន្តឡើង សូមទៅយកការសន្យានិងស្លាកចុងក្រោយបង្អស់៖

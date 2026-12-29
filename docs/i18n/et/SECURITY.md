@@ -9,7 +9,7 @@
 Kui avastate rakenduses NexusAI turvaauku, teavitage sellest vastutustundlikult:
 
 1. **DO NOT** avage avalik GitHub probleem
-2. Kasutage [GitHub turvanõuandeid](https://github.com/cheaper-inference/NexusAI/security/advisories/new)
+2. Kasutage [GitHub turvanõuandeid](https://github.com/kumarsumit68439-code/nexus-ai/security/advisories/new)
 3. Kaasake: kirjeldus, reprodutseerimise etapid ja võimalik mõju
 
 ## Reageerimise ajakava
@@ -37,7 +37,7 @@ Pärast 3.8.59 on järgmine versioon** 3.9.0** , mis avab `stable/v3` harul pika
 
 - **Mida `stable/v3` saab:** veaparandused, turvapaigad ja teenusepakkuja värskendused. Uued funktsioonid lähevad v4 kanalile; LTS rida on stabiilsuse esikohal. `npm install nexusai` ( `latest` dist-silt) jääb versioonile v3 kogu v4 tsükli vältel.
 - **Akna kestus:** `stable/v3` saab** turvaparandused ja kriitilised regressioonid 12 kuu jooksul pärast versiooni 3.9.0 lõikamist või kuni 90 päeva pärast v4.0.0 avaldamist `latest` — olenevalt sellest, kumb on hilisem** . Saadud lõppkuupäev salvestatakse versiooni 3.9.0 väljalaskemärkustesse ja [`ROADMAP.md`](../../../ROADMAP.md), kui lõikamine toimub.
-- **LTS rea haavatavusest teatamine:** sama kanal mis iga teine versioon — privaatne [GitHub turvanõuanne](https://github.com/cheaper-inference/NexusAI/security/advisories/new), mitte kunagi avalik probleem. Öelge, millist versiooni testisite (näiteks `3.9.2`); parandused maanduvad `stable/v3` ja on edasiportitud versioonile v4.
+- **LTS rea haavatavusest teatamine:** sama kanal mis iga teine versioon — privaatne [GitHub turvanõuanne](https://github.com/kumarsumit68439-code/nexus-ai/security/advisories/new), mitte kunagi avalik probleem. Öelge, millist versiooni testisite (näiteks `3.9.2`); parandused maanduvad `stable/v3` ja on edasiportitud versioonile v4.
 - **Turvalisuse lähtejoon LTS lõikes:** mõõdetud skanneri olek, marsruudivalve ja avaliku volikirja tõendid salvestatakse [`docs/security/LTS_SECURITY_BASELINE.md`](../../security/LTS_SECURITY_BASELINE.md).
 
 ---
@@ -202,7 +202,7 @@ docker run -d \
   -e JWT_SECRET="$(openssl rand -base64 48)" \
   -e API_KEY_SECRET="$(openssl rand -hex 32)" \
   -e STORAGE_ENCRYPTION_KEY="$(openssl rand -hex 32)" \
-  cheaperinference/nexusai:latest
+  kumarsumit68439-code/nexusai:latest
 ```
 
 ---

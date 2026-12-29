@@ -275,7 +275,7 @@ Legacy key_value store → proxy_registry + proxy_assignments
 
 ## 1ప్రాక్సీ ఉచిత ప్రాక్సీ మార్కెట్ప్లేస్
 
-> 🆕** [@oyi77](https://github.com/oyi77) ద్వారా అందించబడింది** — PR [#1847](https://github.com/cheaper-inference/NexusAI/pull/1847) (ఇష్యూ [#1788](https://github.com/cheaper-inference/NexusAI/issues/1788) )
+> 🆕** [@oyi77](https://github.com/oyi77) ద్వారా అందించబడింది** — PR [#1847](https://github.com/kumarsumit68439-code/nexus-ai/pull/1847) (ఇష్యూ [#1788](https://github.com/kumarsumit68439-code/nexus-ai/issues/1788) )
 
 NexusAI తో కలిసిపోతుంది** [1ప్రాక్సీ](https://1proxy-api.aitradepulse.com)** యాక్సెస్ అందించడానికి కమ్యూనిటీ వేదిక** వందల కొద్దీ ఉచిత, ధృవీకరించబడిన ప్రాక్సీలు** ప్రపంచం నలుమూలల నుండి. సొంత ప్రాక్సీ మౌలిక సదుపాయాలు లేని వినియోగదారులకు ఇది సరైనది.
 

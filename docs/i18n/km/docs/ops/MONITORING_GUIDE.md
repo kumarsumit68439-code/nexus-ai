@@ -215,7 +215,7 @@ livenessProbe:
 
 **កុំ** ចំណុច kubelet** ភាពរស់រវើក** នៅ `/api/monitoring/health`។ ផ្លូវនោះដំណើរការ DB/monitoring ពិតប្រាកដ ហើយនឹង false-positive នៅក្រោមបន្ទុក។
 
-ពាក់ព័ន្ធ៖ [#10052](https://github.com/cheaper-inference/NexusAI/issues/10052) (ការស៊ើបអង្កេតខណៈពេលដែលរង្វិលជុំព្រឹត្តិការណ៍រវល់), [#9685](https://github.com/cheaper-inference/NexusAI/issues/9685) / [#10055](https://github.com/cheaper-inference/NexusAI/pull/10055) (តម្លៃកាតាឡុកជ្រូក), [#10117](https://github.com/cheaper-inference/NexusAI/issues/10117) (ការបង្ហាប់សញ្ញា-រាប់ hog) ។
+ពាក់ព័ន្ធ៖ [#10052](https://github.com/kumarsumit68439-code/nexus-ai/issues/10052) (ការស៊ើបអង្កេតខណៈពេលដែលរង្វិលជុំព្រឹត្តិការណ៍រវល់), [#9685](https://github.com/kumarsumit68439-code/nexus-ai/issues/9685) / [#10055](https://github.com/kumarsumit68439-code/nexus-ai/pull/10055) (តម្លៃកាតាឡុកជ្រូក), [#10117](https://github.com/kumarsumit68439-code/nexus-ai/issues/10117) (ការបង្ហាប់សញ្ញា-រាប់ hog) ។
 
 ### systemd watchdog (រង្វិលជុំព្រឹត្តិការណ៍ដែលបង្កក)
 

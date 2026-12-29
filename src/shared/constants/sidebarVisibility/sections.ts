@@ -821,7 +821,7 @@ const HELP_ITEMS: readonly SidebarItemDefinition[] = [
   },
   {
     id: "issues",
-    href: "https://github.com/cheaper-inference/NexusAI/issues",
+    href: "https://github.com/kumarsumit68439-code/nexus-ai/issues",
     i18nKey: "issues",
     subtitleKey: "issuesSubtitle",
     icon: "bug_report",

@@ -276,7 +276,7 @@ Wannan yana faruwa sau ɗaya a farawa na farko bayan haɓakawa. Yi amfani da `mi
 
 ## 1 Wakili Kyautar Kasuwa
 
-> 🆕** [@oyi77](https://github.com/oyi77) ne ya bayar da gudunmawa** — PR [#1847](https://github.com/cheaper-inference/NexusAI/pull/1847) (Batun [#1788](https://github.com/cheaper-inference/NexusAI/issues/1788) )
+> 🆕** [@oyi77](https://github.com/oyi77) ne ya bayar da gudunmawa** — PR [#1847](https://github.com/kumarsumit68439-code/nexus-ai/pull/1847) (Batun [#1788](https://github.com/kumarsumit68439-code/nexus-ai/issues/1788) )
 
 NexusAI hadewa da** [1 wakili](https://1proxy-api.aitradepulse.com)** dandalin al'umma don samar da dama ga** ɗaruruwan kyauta, ingantattun wakilai** daga ko'ina cikin duniya. Wannan cikakke ne ga masu amfani waɗanda ba su da nasu kayan aikin wakili.
 

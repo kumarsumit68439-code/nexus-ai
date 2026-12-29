@@ -66,7 +66,7 @@ listener নিজে থেকেই আবার online হয়ে যায
 Runner-এর ডিফল্ট `KillMode=process` কোনো unit stop বা restart করা হলে
 `Runner.Worker → npm → next-build` চালু রেখে দেয় — কোনো job সংযুক্ত না থাকা অবস্থায়
 একটি orphan build RAM এবং CPU ব্যবহার করতে থাকে। প্রতিটি NexusAI unit-এ
-(`/etc/systemd/system/actions.runner.diegosouzapw-NexusAI.<name>.service.d/10-killmode.conf`)
+(`/etc/systemd/system/actions.runner.kumarsumit68439-code-NexusAI.<name>.service.d/10-killmode.conf`)
 পাথে `KillMode=mixed`-সহ একটি drop-in রয়েছে: প্রথমে listener-কে SIGTERM পাঠায়,
 এরপর `TimeoutStop`-এ পুরো cgroup-কে SIGKILL পাঠায়। এটি unit-এর পরবর্তী restart-এ
 কার্যকর হয় — **একবারে একটি runner, এবং শুধু সেটি idle থাকলেই** restart করুন; idle

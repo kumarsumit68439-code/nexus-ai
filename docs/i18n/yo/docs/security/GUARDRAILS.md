@@ -439,13 +439,13 @@ Awọn asare mejeeji pada `{ blocked, payload|response, results, guardrail?, mes
 4. Akọsori `x-nexusai-disabled-guardrails`
 5. Legacy akọsori `x-disabled-guardrails`
 
-Gbogbo awọn ikanni marun ni a dapọ, awọn akọle meji pẹlu: fifiranṣẹ mejeeji `x-nexusai-disabled-guardrails` ati `x-disabled-guardrails` fo iṣọkan ti awọn atokọ wọn, ati akọsori igbalode ti o ṣofo ko tun fi ohun-ini pamọ mọ ( [#16412](https://github.com/cheaper-inference/NexusAI/issues/16412), ti o wa titi ni [#16805](https://github.com/cheaper-inference/NexusAI/pull/16805) ).
+Gbogbo awọn ikanni marun ni a dapọ, awọn akọle meji pẹlu: fifiranṣẹ mejeeji `x-nexusai-disabled-guardrails` ati `x-disabled-guardrails` fo iṣọkan ti awọn atokọ wọn, ati akọsori igbalode ti o ṣofo ko tun fi ohun-ini pamọ mọ ( [#16412](https://github.com/kumarsumit68439-code/nexus-ai/issues/16412), ti o wa titi ni [#16805](https://github.com/kumarsumit68439-code/nexus-ai/pull/16805) ).
 
 Awọn iye le jẹ awọn akojọpọ awọn okun tabi okun ti o ya sọtọ komama; Awọn orukọ ti wa ni gige ati deede si kekere kebab-case (`pii_masker` → `pii-masker`), ati awọn titẹ sii ofo ti wa ni silẹ. Abajade ti kọja nipasẹ `context.disabledGuardrails` si iforukọsilẹ, eyiti o fo awọn ẹṣọ ti o baamu (`skipped: true` ni `results`).
 
 Ni ipo `block` yiyan oniṣẹ bori: `prompt-injection` ti lọ silẹ lati awọn ikanni 2 si 5, awọn ti ibeere le kun. Bi ohunkohun ṣe tọju ikanni 1 loni, ko si iyasọtọ fun bọtini API : olupin ti o nilo ọkan nlo ipo `warn` tabi `log`. Ni awọn ipo wọnyẹn, ati fun gbogbo iṣọṣọ miiran, awọn ikanni ṣiṣẹ bi a ti ṣalaye loke.
 
-Akojọ alaabo nikan ni ipa lori** iforukọsilẹ** . Ipo `block` abẹrẹ-kiakia jẹ aala ti o jẹ dandan: awọn abẹrẹ-guard middleware (`src/middleware/promptInjectionGuard.ts`) awọn ipe `evaluatePromptInjection()` laisi atokọ iṣakoso olupe eyikeyi (ipe `resolveDisabledGuardrails({ body })` ti o ku ti o lo lati ṣe ni a yọkuro ni [#16934](https://github.com/cheaper-inference/NexusAI/pull/16934) ), nitorinaa ibeere ti o mu `prompt-injection` jẹ ṣi kọ ni ipo `block`. Eyi jẹ nipasẹ apẹrẹ. Awọn ikanni alaabo naa jẹ iṣakoso olupe (ara ibeere, metadata, awọn akọle), ati pe olupe ko gbọdọ ni anfani lati pa iṣakoso aabo ti oluṣeto ṣeto ( [#16413](https://github.com/cheaper-inference/NexusAI/issues/16413) ). Ẹgbẹ akọsori lati [#16412](https://github.com/cheaper-inference/NexusAI/issues/16412) yipada nikan eyiti awọn iṣọṣọ iforukọsilẹ ti fo; ko jẹ ki onibara fori awọn middleware. Dandan bọtini fun-kọọkan ati fun ẹgbẹ-ẹgbẹ awọn ilana itọpa ni a tọpinpin ni v4 RFC [#16417](https://github.com/cheaper-inference/NexusAI/issues/16417). Wo [Ibori ati awọn opin](#coverage-and-limits).
+Akojọ alaabo nikan ni ipa lori** iforukọsilẹ** . Ipo `block` abẹrẹ-kiakia jẹ aala ti o jẹ dandan: awọn abẹrẹ-guard middleware (`src/middleware/promptInjectionGuard.ts`) awọn ipe `evaluatePromptInjection()` laisi atokọ iṣakoso olupe eyikeyi (ipe `resolveDisabledGuardrails({ body })` ti o ku ti o lo lati ṣe ni a yọkuro ni [#16934](https://github.com/kumarsumit68439-code/nexus-ai/pull/16934) ), nitorinaa ibeere ti o mu `prompt-injection` jẹ ṣi kọ ni ipo `block`. Eyi jẹ nipasẹ apẹrẹ. Awọn ikanni alaabo naa jẹ iṣakoso olupe (ara ibeere, metadata, awọn akọle), ati pe olupe ko gbọdọ ni anfani lati pa iṣakoso aabo ti oluṣeto ṣeto ( [#16413](https://github.com/kumarsumit68439-code/nexus-ai/issues/16413) ). Ẹgbẹ akọsori lati [#16412](https://github.com/kumarsumit68439-code/nexus-ai/issues/16412) yipada nikan eyiti awọn iṣọṣọ iforukọsilẹ ti fo; ko jẹ ki onibara fori awọn middleware. Dandan bọtini fun-kọọkan ati fun ẹgbẹ-ẹgbẹ awọn ilana itọpa ni a tọpinpin ni v4 RFC [#16417](https://github.com/kumarsumit68439-code/nexus-ai/issues/16417). Wo [Ibori ati awọn opin](#coverage-and-limits).
 
 ## Ilana ipaniyan
 
@@ -480,13 +480,13 @@ Iforukọsilẹ guardrail ti wa ni ti firanṣẹ sinu opo gigun ti epo iwiregbe
 
 - **Media, awọn ifibọ ati awọn ipa ọna data** (`/v1/images/*`, `/v1/embeddings`, `/v1/audio/*`, `/v1/videos/generations`, `/v1/music/generations`, `/v1/rerank`, `/v1/search`, `/v1/moderations`) ma de ibi iforukọsilẹ. Ko si masking PII, boju-ẹri ijẹrisi tabi afara modality nṣiṣẹ nibẹ. Ayẹwo wọn kanṣoṣo ni ohun-ini abẹrẹ-ẹṣọ arin.
 - **Awọn idahun ṣiṣan** gba ko si ranse si-ipe guardrails: ko `pii-masker` tabi `credential-masker` ipe-ipe, ko si si ranse si-ipe. Iyipada PII ṣiṣanwọle nikan kan (nigbati `PII_RESPONSE_SANITIZATION` wa ni titan). Ijẹrisi iwoyi pada ni esi ṣiṣan ko ni tunṣe.
-- **Pa awọn ikanni ṣiṣẹ laiṣe agbedemeji (nipasẹ apẹrẹ):** middleware ṣe iṣiro abẹrẹ kiakia pẹlu ipe tirẹ si `evaluatePromptInjection()`, laisi gbigbe eyikeyi atokọ ti iṣakoso olupe ṣiṣẹ. Ipo `block` jẹ aala dandan ti awọn alaabo iṣakoso olupe ko le fori, pẹlu lori awọn ipa-ọna ẹbi iwiregbe ( [#16413](https://github.com/cheaper-inference/NexusAI/issues/16413) ). Pipa `prompt-injection` kuro nikan ni ẹṣọ iforukọsilẹ.
+- **Pa awọn ikanni ṣiṣẹ laiṣe agbedemeji (nipasẹ apẹrẹ):** middleware ṣe iṣiro abẹrẹ kiakia pẹlu ipe tirẹ si `evaluatePromptInjection()`, laisi gbigbe eyikeyi atokọ ti iṣakoso olupe ṣiṣẹ. Ipo `block` jẹ aala dandan ti awọn alaabo iṣakoso olupe ko le fori, pẹlu lori awọn ipa-ọna ẹbi iwiregbe ( [#16413](https://github.com/kumarsumit68439-code/nexus-ai/issues/16413) ). Pipa `prompt-injection` kuro nikan ni ẹṣọ iforukọsilẹ.
 
 ### Kini ri esi ṣaaju ipe lẹhin-ipe
 
 Lori ọna ti kii ṣe ṣiṣanwọle aṣẹ naa jẹ: isediwon iranti → ti a ṣe sinu ipaniyan ohun elo → awọn ẹṣọ ipe-ifiweranṣẹ → ifiweranṣẹ-ipe Àkọsílẹ jade → ile-itaja kaṣe semantic.
 
-- **Iyọkuro iranti** ati** ipaniyan irinṣẹ** wo idahun ṣaaju ki awọn oluṣọ-ipe lẹhin le tun kọ tabi dina. Niwon [#16401](https://github.com/cheaper-inference/NexusAI/pull/16401), isediwon iranti nṣiṣẹ ọrọ ti a fa jade nipasẹ `sanitizePII` nigba ti `PII_RESPONSE_SANITIZATION` wa ni titan (mejeeji ṣiṣanwọle ati ti kii ṣe ṣiṣanwọle), ṣugbọn idahun ti awọn ohun amorindun lẹhin-ipe nigbamii ti tun funni si iranti ati awọn irinṣẹ.
+- **Iyọkuro iranti** ati** ipaniyan irinṣẹ** wo idahun ṣaaju ki awọn oluṣọ-ipe lẹhin le tun kọ tabi dina. Niwon [#16401](https://github.com/kumarsumit68439-code/nexus-ai/pull/16401), isediwon iranti nṣiṣẹ ọrọ ti a fa jade nipasẹ `sanitizePII` nigba ti `PII_RESPONSE_SANITIZATION` wa ni titan (mejeeji ṣiṣanwọle ati ti kii ṣe ṣiṣanwọle), ṣugbọn idahun ti awọn ohun amorindun lẹhin-ipe nigbamii ti tun funni si iranti ati awọn irinṣẹ.
 - **Kaṣe atunmọ** tọju idahun lẹhin ipe lẹhin-ipe, nitorinaa o tọju esi ti a tun kọ, ati pe idahun ti dina ko ni fipamọ rara. Awọn titẹ sii kaṣe jẹ bọtini fun bọtini API.
 
 ## Iṣeto ni
@@ -578,7 +578,7 @@ Oluso abẹrẹ (`createInjectionGuard` / `withInjectionGuard`) ni wiwa gbogbo a
 
 Iyọkuro ọrọ (`extractMessageContents`) ni wiwa `messages`/`input`/`prompt`/`query` + `documents`/`instructions`/`system`. Awọn abajade irinṣẹ ni a ka ni awọn ọna kika ibeere mẹta: Wiregbe awọn ifiranṣẹ `role: "tool"`, awọn bulọọki `tool_result` Claude, ati awọn nkan Idahun (aaye `output` ti awọn ohun `*_output`, `mcp_call`, `file_search_call`, `code_interpreter_call`; wo `src/shared/utils/responsesToolOutput.ts`).
 
-**Ẹgbẹ-pupa (oru, `nightly-llm-security.yml`):** Quickfoo ṣe idaniloju pe ipa-ọna kọọkan n dina fun OWASP-LLM corpus ni `INJECTION_GUARD_MODE=block`; garak nṣiṣẹ wadi (skips lai ìkọkọ). `moderations` wa ninu fun aitasera. Ipo dina jẹ ala ti o jẹ dandan: `evaluatePromptInjection()` kọju si ibeere-kọọkan mu atokọ ti agbedemeji kọja rẹ, nitorinaa `disabledGuardrails` ṣe** kii ṣe** yọkuro ipa-ọna lati ọdọ rẹ ( [#16413](https://github.com/cheaper-inference/NexusAI/issues/16413) ).
+**Ẹgbẹ-pupa (oru, `nightly-llm-security.yml`):** Quickfoo ṣe idaniloju pe ipa-ọna kọọkan n dina fun OWASP-LLM corpus ni `INJECTION_GUARD_MODE=block`; garak nṣiṣẹ wadi (skips lai ìkọkọ). `moderations` wa ninu fun aitasera. Ipo dina jẹ ala ti o jẹ dandan: `evaluatePromptInjection()` kọju si ibeere-kọọkan mu atokọ ti agbedemeji kọja rẹ, nitorinaa `disabledGuardrails` ṣe** kii ṣe** yọkuro ipa-ọna lati ọdọ rẹ ( [#16413](https://github.com/kumarsumit68439-code/nexus-ai/issues/16413) ).
 
 Ṣiṣan iṣẹ alẹ (`.github/workflows/nightly-llm-security.yml`, cron + Afowoyi fifiranṣẹ) ni awọn iṣẹ meji:
 

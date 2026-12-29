@@ -226,7 +226,7 @@ npx playwright install chromium
      [System.IO.File]::ReadAllBytes("$PWD\NexusAI.Setup.<version>.exe"))
    [Convert]::ToBase64String($b)
    ```
-   Излаз мора одговарати `latest.yml` → `sha512`. Ако није, избришите датотеку и поново је преузмите само са [странице GitHub издања](https://github.com/cheaper-inference/NexusAI/releases).
+   Излаз мора одговарати `latest.yml` → `sha512`. Ако није, избришите датотеку и поново је преузмите само са [странице GitHub издања](https://github.com/kumarsumit68439-code/nexus-ai/releases).
 2. **Врати + екцлуде** — врати враћене ставке из карантина и додај искључење за `%LOCALAPPDATA%\Programs\NexusAI` (Касперски → подешавања → Претње и изузеци), а затим поново инсталирај.
 3. **Пријавите лажно позитиван резултат** — <https://opentip.kaspersky.com/>. FP извештаји које су послали корисници заиста убрзавају списак дозвољених.
 
@@ -410,7 +410,7 @@ NexusAI аутоматски освежава токене. Ако се проб
 2. **Трајно решење:** Експлицитно повежите порт са IPv4 адресом тако што ћете користити `-p 127.0.0.1:20128:20128` у команди `docker run`:
    ```bash
    docker run -d --name nexusai --restart unless-stopped --stop-timeout 40 \
-     -p 127.0.0.1:20128:20128 -v nexusai-data:/app/data cheaperinference/nexusai:latest
+     -p 127.0.0.1:20128:20128 -v nexusai-data:/app/data kumarsumit68439-code/nexusai:latest
    ```
    Ово намеће повезивање са IPv4 адресом и уједно спречава излагање проксија на свим интерфејсима хоста.
 
@@ -812,7 +812,7 @@ Za potpune detalje o `NEXUSAI_READY_TIMEOUT_MS` pogledajte [`docs/reference/ENVI
 
 ## Стилл Стуцк?
 
-- **GitHub Иссуес** : [github.com/cheaper-inference/NexusAI/issues](https://github.com/cheaper-inference/NexusAI/issues)
+- **GitHub Иссуес** : [github.com/kumarsumit68439-code/nexus-ai/issues](https://github.com/kumarsumit68439-code/nexus-ai/issues)
 - **Архитектура** : Погледајте [`docs/architecture/ARCHITECTURE.md`](../architecture/ARCHITECTURE.md) за интерне детаље
 - **API Референце** : Погледајте [`docs/reference/API_REFERENCE.md`](../reference/API_REFERENCE.md) за све крајње тачке
 - **Хеалтх Дасхбоард** : Проверите** Контролна табла → Хеалтх** за статус система у реалном времену

@@ -275,7 +275,7 @@ Legacy key_value store → proxy_registry + proxy_assignments
 
 ## 1 پراکسی فری پراکسی مارکیٹ پلیس
 
-> 🆕** تعاون کردہ بذریعہ [@oyi77](https://github.com/oyi77)** — PR [#1847](https://github.com/cheaper-inference/NexusAI/pull/1847) (مسئلہ [#1788](https://github.com/cheaper-inference/NexusAI/issues/1788) )
+> 🆕** تعاون کردہ بذریعہ [@oyi77](https://github.com/oyi77)** — PR [#1847](https://github.com/kumarsumit68439-code/nexus-ai/pull/1847) (مسئلہ [#1788](https://github.com/kumarsumit68439-code/nexus-ai/issues/1788) )
 
 NexusAI کے ساتھ ضم ہوتا ہے۔** [1 پراکسی](https://1proxy-api.aitradepulse.com)** تک رسائی فراہم کرنے کے لیے کمیونٹی پلیٹ فارم** سینکڑوں مفت، توثیق شدہ پراکسیز** دنیا بھر سے یہ ان صارفین کے لیے بہترین ہے جن کا اپنا پراکسی انفراسٹرکچر نہیں ہے۔
 

@@ -4,7 +4,7 @@
 
 ---
 
-**Stádas:** togra (ag feitheamh le léirmheas @diegosouzapw)** Dáta:** 2026-06-20** Tag:** [#3932](https://github.com/cheaper-inference/NexusAI/issues/3932), PR #4381
+**Stádas:** togra (ag feitheamh le léirmheas @kumarsumit68439-code)** Dáta:** 2026-06-20** Tag:** [#3932](https://github.com/kumarsumit68439-code/nexus-ai/issues/3932), PR #4381
 
 ## Achoimre
 

@@ -39,7 +39,7 @@ docker run -d \
   --stop-timeout 40 \
   -p 20128:20128 \
   -v nexusai-data:/app/data \
-  cheaperinference/nexusai:latest
+  kumarsumit68439-code/nexusai:latest
 ```
 
 ## Se souborem prostředí
@@ -55,7 +55,7 @@ docker run -d \
   --env-file .env \
   -p 20128:20128 \
   -v nexusai-data:/app/data \
-  cheaperinference/nexusai:latest
+  kumarsumit68439-code/nexusai:latest
 ```
 
 ## Docker Compose
@@ -322,7 +322,7 @@ Chování paměti v Docker:
 
 ### Runtime RAM pro kódovací agenty
 
-Výchozí hodnota 1 GiB Docker je podlaha dashboard/light-chat, nikoli produkční velikost. Dlouhá těla `POST /v1/responses` (stovky zpráv, desítky nástrojů) uchovávají během komprese více grafů v paměti. Dva překrývající se požadavky ~ 3 MiB / ~ 750k-tokenů přerušily V8 v** 12 GiB** old-space (`FATAL ERROR: Reached heap limit`) a také zasáhl 16 GiB cgroup OOM. Viz [#7849](https://github.com/cheaper-inference/NexusAI/issues/7849).
+Výchozí hodnota 1 GiB Docker je podlaha dashboard/light-chat, nikoli produkční velikost. Dlouhá těla `POST /v1/responses` (stovky zpráv, desítky nástrojů) uchovávají během komprese více grafů v paměti. Dva překrývající se požadavky ~ 3 MiB / ~ 750k-tokenů přerušily V8 v** 12 GiB** old-space (`FATAL ERROR: Reached heap limit`) a také zasáhl 16 GiB cgroup OOM. Viz [#7849](https://github.com/kumarsumit68439-code/nexus-ai/issues/7849).
 
 Velikost** cgroup `--memory` nad haldou** Nativní vyrovnávací paměti —, SQLite a kompresní meziprodukty jsou umístěny mimo V8.
 
@@ -338,7 +338,7 @@ Velikost** cgroup `--memory` nad haldou** Nativní vyrovnávací paměti —, SQ
 ```bash
 docker run -d --name nexusai --restart unless-stopped --stop-timeout 40 \
   -e NEXUSAI_MEMORY_MB=8192 --memory=10g \
-  -p 127.0.0.1:20128:20128 -v nexusai-data:/app/data cheaperinference/nexusai:latest
+  -p 127.0.0.1:20128:20128 -v nexusai-data:/app/data kumarsumit68439-code/nexusai:latest
 ```
 
 ## Kritické proměnné prostředí
@@ -384,12 +384,12 @@ docker compose --profile base up -d --build
 
 ### Předem vytvořený kořenový obraz + runtime subpath
 
-Publikované obrázky `cheaperinference/nexusai:*` jsou vytvořeny pro kořen domény. Stále můžete nastavit `NEXUSAI_BASE_PATH` za běhu; kontejner opraví balíček jednou při spuštění. Spárujte jej s odpovídajícím veřejným původem:
+Publikované obrázky `kumarsumit68439-code/nexusai:*` jsou vytvořeny pro kořen domény. Stále můžete nastavit `NEXUSAI_BASE_PATH` za běhu; kontejner opraví balíček jednou při spuštění. Spárujte jej s odpovídajícím veřejným původem:
 
 ```yaml
 services:
   nexusai:
-    image: cheaperinference/nexusai:latest
+    image: kumarsumit68439-code/nexusai:latest
     environment:
       NEXUSAI_BASE_PATH: /nexusai
       NEXT_PUBLIC_BASE_URL: https://myhostname.example.com/nexusai
@@ -416,7 +416,7 @@ NexusAI lze bezpečně vystavit pomocí automatického SSL provizorního systém
 ```yaml
 services:
   nexusai:
-    image: cheaperinference/nexusai:latest
+    image: kumarsumit68439-code/nexusai:latest
     container_name: nexusai
     restart: unless-stopped
     volumes:
@@ -463,10 +463,10 @@ Panely tunelů endpointů (Cloudflare, Tailscale, ngrok) lze zobrazit nebo skrý
 
 | Obraz                        | Štítek   | Velikost              | Popis                                                       |
 | ---------------------------- | -------- | --------------------- | ----------------------------------------------------------- |
-| `cheaperinference/nexusai` | `latest` | ~ 530 MB komprimovaný | Nejvyšší** zveřejněno** stabilní SemVer (nikoli git `main`) |
-| `cheaperinference/nexusai` | `3.8.54` | ~ 530 MB komprimovaný | Připněte tuto třídu značky pro GitOps                       |
+| `kumarsumit68439-code/nexusai` | `latest` | ~ 530 MB komprimovaný | Nejvyšší** zveřejněno** stabilní SemVer (nikoli git `main`) |
+| `kumarsumit68439-code/nexusai` | `3.8.54` | ~ 530 MB komprimovaný | Připněte tuto třídu značky pro GitOps                       |
 
-Stejné obrázky jsou publikovány do tří úložišť se stejnými přehledy podle architektury: `cheaperinference/nexusai` (Docker Hub, organizace Cheaper Inference, od 3.8.53 dále), `ghcr.io/cheaper-inference/nexusai` a starší verze `diegosouzapw/nexusai`, která uchovává svou historii stahování a stále přijímá každé vydání. Stávající nasazení `diegosouzapw/nexusai` se neustále aktualizují; přepnutí názvu obrázku je volitelné. Níže uvedený kanál předběžné verze `:next` / `:next-web` je publikován pouze pro `diegosouzapw/nexusai` a GHCR.
+Stejné obrázky jsou publikovány do tří úložišť se stejnými přehledy podle architektury: `kumarsumit68439-code/nexusai` (Docker Hub, organizace Cheaper Inference, od 3.8.53 dále), `ghcr.io/cheaper-inference/nexusai` a starší verze `kumarsumit68439-code/nexusai`, která uchovává svou historii stahování a stále přijímá každé vydání. Stávající nasazení `kumarsumit68439-code/nexusai` se neustále aktualizují; přepnutí názvu obrázku je volitelné. Níže uvedený kanál předběžné verze `:next` / `:next-web` je publikován pouze pro `kumarsumit68439-code/nexusai` a GHCR.
 
 Multiplatformní manifest: `linux/amd64` + `linux/arm64` nativní (Apple Silicon, AWS Graviton, Raspberry Pi). Docker vybere odpovídající architekturu automaticky; předejte `--platform linux/amd64` pokud potřebujete vynutit emulaci AMD64 na hostitelích ARM.
 
@@ -501,8 +501,8 @@ Pokud tyto poskytovatele používáte, vytáhněte značku `-web` kanálu, na kt
 Kanál `next` je přestavěn při každém push na aktuální výchozí větev `release/v*` a je publikován pro AMD64 i ARM64. Starší větve údržby jej nemohou přepsat. Kanál poskytuje stahovatelný obraz pro opravy, které se sloučily do větve aktivního vydání před tím, než bude vyříznut další stabilní tag.
 
 ```bash
-docker pull diegosouzapw/nexusai:next
-docker pull diegosouzapw/nexusai:next-web
+docker pull kumarsumit68439-code/nexusai:next
+docker pull kumarsumit68439-code/nexusai:next-web
 ```
 
 Pro Docker Compose přepište značku obrázku používanou vybraným profilem, poté vytáhněte a znovu vytvořte službu:
@@ -510,7 +510,7 @@ Pro Docker Compose přepište značku obrázku používanou vybraným profilem, 
 ```yaml
 services:
   nexusai:
-    image: diegosouzapw/nexusai:next
+    image: kumarsumit68439-code/nexusai:next
 ```
 
 ```bash
@@ -523,14 +523,14 @@ docker compose up -d
 `next` je plovoucí kanál předběžné verze. Může se změnit při každém stisknutí na větev aktivního uvolnění a je** není podporováno pro produkční použití** . Připněte přehled obrázku při vyhodnocování konkrétního sestavení:
 
 ```bash
-docker pull diegosouzapw/nexusai:next
-docker image inspect diegosouzapw/nexusai:next --format '{{index .RepoDigests 0}}'
+docker pull kumarsumit68439-code/nexusai:next
+docker image inspect kumarsumit68439-code/nexusai:next --format '{{index .RepoDigests 0}}'
 ```
 
 Před testováním zálohujte datový svazek NexusAI nebo datový adresář připojený k vazbě. Chcete-li se vrátit zpět, obnovte dříve používanou stabilní verzi nebo výtah a znovu vytvořte kontejner:
 
 ```bash
-docker pull cheaperinference/nexusai:<stable-version>
+docker pull kumarsumit68439-code/nexusai:<stable-version>
 docker compose up -d
 ```
 
@@ -667,7 +667,7 @@ spec:
 
 `preStop` sleep umožňuje kube zahodit koncové body služby před SIGTERM tak** nový** provoz přestane narážet na proces umírání. `/v1/responses` SSE za letu je vyčerpán až na `SHUTDOWN_TIMEOUT_MS` (výchozí 30 s) prostřednictvím pronájmů vstupného s vysokou gramáží (#11015). Nové požadavky, které se stále dostanou do procesu, získají `503` + `Retry-After: 5`. Mezera Znovu vytvořit prázdný koncový bod, dokud není náhrada připravena, zůstává tvrdým výpadkem — což je topologie SQLite, nikoli chybná konfigurace sondy.
 
-Externí Postgres / multi-writer HA je** ne** dokumentovaná dráha akcií. Pokud potřebujete HA, ponechte si jednu repliku nebo spusťte topologii, kterou projekt testoval a zdokumentoval samostatně. Práce Postgres/MySQL žije v [#8075](https://github.com/cheaper-inference/NexusAI/issues/8075). Do té doby je to jediný podporovaný způsob množení** velký** Kapacita `/v1/responses` je N nezávislých procesů (další sekce), nikoli `replicas > 1` na jednom svazku.
+Externí Postgres / multi-writer HA je** ne** dokumentovaná dráha akcií. Pokud potřebujete HA, ponechte si jednu repliku nebo spusťte topologii, kterou projekt testoval a zdokumentoval samostatně. Práce Postgres/MySQL žije v [#8075](https://github.com/kumarsumit68439-code/nexus-ai/issues/8075). Do té doby je to jediný podporovaný způsob množení** velký** Kapacita `/v1/responses` je N nezávislých procesů (další sekce), nikoli `replicas > 1` na jednom svazku.
 
 ## Scale-out: N nezávislých procesů
 
@@ -677,11 +677,11 @@ Kopie jednoho účtu Codex nesmí nezávisle spotřebovat jeho jednorázový obn
 
 Pasivní instance znovu načte připojení, když je potřeba obnovení, a přijme pouze jiný, nevypršený přístupový token. V opačném případě je obnovení zakázáno, aniž by vypršela platnost nebo se deaktivovalo připojení nebo započítávalo selhání nástroje pro obnovení. Skutečná selhání autentizace proti proudu stále používají normální účtování selhání, exponenciální ochlazení a normální chybu klienta; deaktivace účtu zůstává trvalá. Synchronizujte otočené tokeny vlastníka před vypršením platnosti přístupových tokenů (výchozí proaktivní obnovovací interval je pět minut) nebo znovu naimportujte auth soubor Codex. Pasivní importy ukládají dodané tokeny, aniž by je ověřovaly na koncovém bodu tokenu. Ruční obnova dashboard/API vrátí `409 refresh_disabled`; nová přihlášení OAuth jsou nezměněna. Viz [reference prostředí](../reference/ENVIRONMENT.md#passive-codex-token-refresh).
 
-Jeden proces uzlu je** jedna hromada V8** . Dva překrývající se ~ 3 MiB / ~ 750k-token kódovací agent `POST /v1/responses` (RTK + Caveman) přeruší, že se nahromadí na ~ 12 Gi (`FATAL ERROR: Reached heap limit`) a mohou OOM cgroup 16 Gi. Viz [#7849](https://github.com/cheaper-inference/NexusAI/issues/7849). To měření je a** paměť-rozpočet** varování, nejde o produkt hard-max dvou souběžných dlouhých `/v1/responses`. Příjem těžkého chatu je brán automaticky odvozeným příjmovým bajtovým rozpočtem (`NEXUSAI_CHAT_MAX_INFLIGHT_BYTES`, `src/shared/middleware/admissionBudget.ts`) dimenzovaným ze stejného stropu V8/cgroup — který jej přepíše směrem nahoru (nebo nastavením staršího omezení počtu požadavků `NEXUSAI_CHAT_MAX_HEAVY_IN_FLIGHT` ) u již tak velkého procesu znovu zavádí přerušení. Malé chaty, `/healthz`, `/v1/models` a MCP jsou** ne** v té čepici.
+Jeden proces uzlu je** jedna hromada V8** . Dva překrývající se ~ 3 MiB / ~ 750k-token kódovací agent `POST /v1/responses` (RTK + Caveman) přeruší, že se nahromadí na ~ 12 Gi (`FATAL ERROR: Reached heap limit`) a mohou OOM cgroup 16 Gi. Viz [#7849](https://github.com/kumarsumit68439-code/nexus-ai/issues/7849). To měření je a** paměť-rozpočet** varování, nejde o produkt hard-max dvou souběžných dlouhých `/v1/responses`. Příjem těžkého chatu je brán automaticky odvozeným příjmovým bajtovým rozpočtem (`NEXUSAI_CHAT_MAX_INFLIGHT_BYTES`, `src/shared/middleware/admissionBudget.ts`) dimenzovaným ze stejného stropu V8/cgroup — který jej přepíše směrem nahoru (nebo nastavením staršího omezení počtu požadavků `NEXUSAI_CHAT_MAX_HEAVY_IN_FLIGHT` ) u již tak velkého procesu znovu zavádí přerušení. Malé chaty, `/healthz`, `/v1/models` a MCP jsou** ne** v té čepici.
 
 ### Jeden proces: více než dvě dlouhé `/v1/responses`
 
-A** zdravý** proces (hromada pod `NEXUSAI_CHAT_ADMISSION_HEAP_SHED_RATIO`, výchozí `0.75`)** květen** spusťte více než dva souběžné dlouhé `POST /v1/responses` když je pro celý procesový letový bajtový rozpočet (`NEXUSAI_CHAT_MAX_INFLIGHT_BYTES` / #10110) stále místo. Těla se `NEXUSAI_CHAT_LARGE_BODY_BYTES` nebo nad ním (výchozí 256 KiB) si berou stejný pronájem těžké váhy jako strukturně náročné požadavky a používají stejný [#10437](https://github.com/cheaper-inference/NexusAI/pull/10437) `tryAcquireHealthyHeadroom` escape (`NEXUSAI_CHAT_ADMISSION_HEALTHY_HEADROOM`). Desítky souběžných long SSE klientů (operátoři často potřebují 40–50) je a** paměť-rozpočet** otázka — velikost haldy + primary/headroom sloty + `NEXUSAI_CHAT_MAX_INFLIGHT_BYTES` — není pevný limit produktu „max 2“. Natlakovaná hromada se stále shazuje s opakovatelným `503` takže #7849 se nevrací.
+A** zdravý** proces (hromada pod `NEXUSAI_CHAT_ADMISSION_HEAP_SHED_RATIO`, výchozí `0.75`)** květen** spusťte více než dva souběžné dlouhé `POST /v1/responses` když je pro celý procesový letový bajtový rozpočet (`NEXUSAI_CHAT_MAX_INFLIGHT_BYTES` / #10110) stále místo. Těla se `NEXUSAI_CHAT_LARGE_BODY_BYTES` nebo nad ním (výchozí 256 KiB) si berou stejný pronájem těžké váhy jako strukturně náročné požadavky a používají stejný [#10437](https://github.com/kumarsumit68439-code/nexus-ai/pull/10437) `tryAcquireHealthyHeadroom` escape (`NEXUSAI_CHAT_ADMISSION_HEALTHY_HEADROOM`). Desítky souběžných long SSE klientů (operátoři často potřebují 40–50) je a** paměť-rozpočet** otázka — velikost haldy + primary/headroom sloty + `NEXUSAI_CHAT_MAX_INFLIGHT_BYTES` — není pevný limit produktu „max 2“. Natlakovaná hromada se stále shazuje s opakovatelným `503` takže #7849 se nevrací.
 
 Na** množit hromady** (nezávislé staré prostory V8)** dnes** :
 
@@ -702,7 +702,7 @@ Vytvořte náčrt (dvě hromady, dva svazky — ne `deploy.replicas: 2`):
 ```yaml
 services:
   nexusai-a:
-    image: diegosouzapw/nexusai:3.8.49
+    image: kumarsumit68439-code/nexusai:3.8.49
     environment:
       DATA_DIR: /app/data
       NEXUSAI_MEMORY_MB: "12288"
@@ -711,7 +711,7 @@ services:
     volumes: [nexusai-a-data:/app/data]
     ports: ["20128:20128"]
   nexusai-b:
-    image: diegosouzapw/nexusai:3.8.49
+    image: kumarsumit68439-code/nexusai:3.8.49
     environment:
       DATA_DIR: /app/data
       NEXUSAI_MEMORY_MB: "12288"
@@ -724,7 +724,7 @@ volumes:
   nexusai-b-data:
 ```
 
-Hustota během procesu (komprese izolátu HTTP ) je [#11023](https://github.com/cheaper-inference/NexusAI/issues/11023). Jeden logický cluster ve sdíleném trvalém stavu je [#8075](https://github.com/cheaper-inference/NexusAI/issues/8075).
+Hustota během procesu (komprese izolátu HTTP ) je [#11023](https://github.com/kumarsumit68439-code/nexus-ai/issues/11023). Jeden logický cluster ve sdíleném trvalém stavu je [#8075](https://github.com/kumarsumit68439-code/nexus-ai/issues/8075).
 
 ## Gemini regionální chyby uvnitř Docker
 
@@ -747,7 +747,7 @@ Nahraďte `nexusai` službou, kterou provozujete (například `nexusai-web`). Ty
 
 ### Alternativa na úrovni hostitele: fungující zásady IPv6 a resolveru
 
-Reportér [#12762](https://github.com/cheaper-inference/NexusAI/issues/12762) obnovil přístup v jejich prostředí povolením kontejneru IPv6 a změnou výběru adresy glibc. Považujte to za alternativu specifickou pro prostředí. Před úpravou předvoleb resolveru potvrďte fungující hostitel IPv6, kontejner egress/routing a pravidla brány firewall. Soukromá adresa ULA sama o sobě nezakládá veřejné připojení IPv6.
+Reportér [#12762](https://github.com/kumarsumit68439-code/nexus-ai/issues/12762) obnovil přístup v jejich prostředí povolením kontejneru IPv6 a změnou výběru adresy glibc. Považujte to za alternativu specifickou pro prostředí. Před úpravou předvoleb resolveru potvrďte fungující hostitel IPv6, kontejner egress/routing a pravidla brány firewall. Soukromá adresa ULA sama o sobě nezakládá veřejné připojení IPv6.
 
 U služeb již připojených k výchozí síti Compose tento fragment umožňuje IPv6 v této síti; ponechat si zbytek služby, porty, svazky a konfiguraci:
 

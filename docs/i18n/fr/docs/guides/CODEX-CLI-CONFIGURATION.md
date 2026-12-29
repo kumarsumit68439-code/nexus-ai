@@ -478,7 +478,7 @@ Deux valeurs par défaut NexusAI peuvent saboter silencieusement des sessions Co
 | La session continue de changer de compte / la continuité du cache d'invite est perdue entre les tours | L'affinité de session TTL est `0` (désactivée)                                             | `sessionAffinityTtlMs`   |
 | La connexion s'interrompt en cours de raisonnement sans invite destinée au client                     | Le chien de garde inactif du flux s'est déclenché après 10 minutes sans fragment en amont. | `STREAM_IDLE_TIMEOUT_MS` |
 
-Discussions connexes : [#7126](https://github.com/cheaper-inference/NexusAI/discussions/7126) (longues tâches supprimées), [#5718](https://github.com/cheaper-inference/NexusAI/discussions/5718) (pourquoi l'affinité est désactivée par défaut). Suivi : [#7287](https://github.com/cheaper-inference/NexusAI/issues/7287).
+Discussions connexes : [#7126](https://github.com/kumarsumit68439-code/nexus-ai/discussions/7126) (longues tâches supprimées), [#5718](https://github.com/kumarsumit68439-code/nexus-ai/discussions/5718) (pourquoi l'affinité est désactivée par défaut). Suivi : [#7287](https://github.com/kumarsumit68439-code/nexus-ai/issues/7287).
 
 ### 1. L'affinité de session — épingle une conversation sur un compte
 

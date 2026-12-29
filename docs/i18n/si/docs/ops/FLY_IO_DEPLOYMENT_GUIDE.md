@@ -89,7 +89,7 @@ flyctl version
 ### 4.1 කේතය ක්ලෝන කර නාමාවලිය ඇතුල් කරන්න
 
 ```powershell
-git clone https://github.com/cheaper-inference/NexusAI.git
+git clone https://github.com/kumarsumit68439-code/nexus-ai.git
 cd NexusAI
 ```
 
@@ -293,7 +293,7 @@ Fly විසින් ස්වයංක්‍රීයව යන්ත්‍�
 
 ### 9.1 ඔබගේ Fork's `fly.toml` සංරක්ෂණය කරමින් Upstream Repository Updates නිරීක්ෂණය කිරීම
 
-වත්මන් ගබඩාව දෙබලක නම් සහ ඔබට upstream `https://github.com/cheaper-inference/NexusAI` වෙතින් යාවත්කාලීන සමමුහුර්ත කිරීමට අවශ්‍ය නම්, පහත කාර්ය ප්‍රවාහය අනුගමනය කරන්න.
+වත්මන් ගබඩාව දෙබලක නම් සහ ඔබට upstream `https://github.com/kumarsumit68439-code/nexus-ai` වෙතින් යාවත්කාලීන සමමුහුර්ත කිරීමට අවශ්‍ය නම්, පහත කාර්ය ප්‍රවාහය අනුගමනය කරන්න.
 
 පළමුව, ඔබගේ දුරස්ථ පාලකය තහවුරු කරන්න:
 
@@ -309,7 +309,7 @@ git remote -v
 `upstream` වින්‍යාස කර නොමැති නම්, එය එක් කරන්න:
 
 ```powershell
-git remote add upstream https://github.com/cheaper-inference/NexusAI.git
+git remote add upstream https://github.com/kumarsumit68439-code/nexus-ai.git
 ```
 
 upstream සමඟ සමමුහුර්ත කිරීමට පෙර, නවතම කැපවීම් සහ ටැග් ලබා ගන්න:

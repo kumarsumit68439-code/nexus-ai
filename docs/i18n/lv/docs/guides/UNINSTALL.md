@@ -71,7 +71,7 @@ Claude kodam ir jāreaģē, izmantojot atjaunoto konfigurāciju. Ja tas joprojā
 
 > Vispirms [atjaunojiet klienta konfigurāciju](#revert-client-configuration), kamēr NexusAI joprojām darbojas.
 
-Globālajai npm instalēšanai ir komanda `nexusai uninstall` (v3.8.56 +). Tas izdzēš `nexusai` PM2 procesu, ja tāds ir, un noņem globālo npm pakotni. No avota kases darbojas tas pats atinstalētājs kā `npm run uninstall` un `npm run uninstall:full`. `npm run uninstall` izlaiž globālo pakotni, tāpēc noņemiet vienu ar `npm uninstall -g nexusai`.
+Globālajai npm instalēšanai ir komanda `nexusai uninstall` (v1.0.0 +). Tas izdzēš `nexusai` PM2 procesu, ja tāds ir, un noņem globālo npm pakotni. No avota kases darbojas tas pats atinstalētājs kā `npm run uninstall` un `npm run uninstall:full`. `npm run uninstall` izlaiž globālo pakotni, tāpēc noņemiet vienu ar `npm uninstall -g nexusai`.
 
 ### Saglabājiet savus datus
 
@@ -139,9 +139,9 @@ docker rm nexusai
 docker volume rm nexusai-data
 
 # (Optional) Remove the image
-docker rmi cheaperinference/nexusai:latest
+docker rmi kumarsumit68439-code/nexusai:latest
 # Older installs pulled the legacy name:
-docker rmi diegosouzapw/nexusai:latest
+docker rmi kumarsumit68439-code/nexusai:latest
 ```
 
 ### Docker Rakstīt

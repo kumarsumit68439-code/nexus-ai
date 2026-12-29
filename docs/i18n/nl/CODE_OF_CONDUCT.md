@@ -56,8 +56,8 @@ vertegenwoordiger tijdens een online- of offline-evenement.
 ## Handhaving
 
 Gevallen van beledigend, intimiderend of anderszins onaanvaardbaar gedrag kunnen worden gemeld aan de gemeenschapsleiders die verantwoordelijk zijn voor de handhaving door een particulier beveiligingsadvies te openen op
-<https://github.com/cheaper-inference/NexusAI/security/advisories/new>
-of door de beheerder een e-mail te sturen op diegosouza.pw@outlook.com. Voor veiligheidsgevoelige incidenten, zie [`SECURITY.md`](SECURITY.md). Alle klachten zullen snel en eerlijk worden beoordeeld en onderzocht.
+<https://github.com/kumarsumit68439-code/nexus-ai/security/advisories/new>
+of door de beheerder een e-mail te sturen op sumitjilowa34@gmail.com. Voor veiligheidsgevoelige incidenten, zie [`SECURITY.md`](SECURITY.md). Alle klachten zullen snel en eerlijk worden beoordeeld en onderzocht.
 
 Alle gemeenschapsleiders zijn verplicht de privacy en veiligheid van de melder van elk incident te respecteren.
 

@@ -8,13 +8,13 @@
 
 |                          |                                                                                                                            |
 | ------------------------ | -------------------------------------------------------------------------------------------------------------------------- |
-| **Installer (VS -kode)** | [Markedsplass → `diegosouzapw.omnicopilot`](https://marketplace.visualstudio.com/items?itemName=diegosouzapw.omnicopilot)  |
-| **Installer (Åpne VSX)** | [Open VSX](https://open-vsx.org/extension/diegosouzapw/omnicopilot) — krever kompatibel språkmodellleverandør og chat APIs |
+| **Installer (VS -kode)** | [Markedsplass → `kumarsumit68439-code.omnicopilot`](https://marketplace.visualstudio.com/items?itemName=kumarsumit68439-code.omnicopilot)  |
+| **Installer (Åpne VSX)** | [Open VSX](https://open-vsx.org/extension/kumarsumit68439-code/omnicopilot) — krever kompatibel språkmodellleverandør og chat APIs |
 | **Kilde / problemer**    | [github.com/cheaper-inference/OmniCopilot](https://github.com/cheaper-inference/OmniCopilot) (MIT)                         |
 | **Krever**               | VS kode 1.104 + (1.122 + for å bruke den uten en GitHub -pålogging eller Copilot plan)                                     |
 | **Nåværende utgivelse**  | OmniCopilot v1.5.5 i begge butikkene (utgitt 2026-12-13)                                                                   |
 
-Lagre øyeblikksbilde på** 2026-12-02 (13:25 UTC)** , gjeldende utgivelse:** 54 469 Marketplace-installasjoner** og** 23 856 Åpne VSX nedlastinger** . Dette er forskjellige butikkberegninger, ikke et kombinert antall brukere. Kilder: [Marketplace](https://marketplace.visualstudio.com/items?itemName=diegosouzapw.omnicopilot) og [Open VSX API](https://open-vsx.org/api/diegosouzapw/omnicopilot/latest).
+Lagre øyeblikksbilde på** 2026-12-02 (13:25 UTC)** , gjeldende utgivelse:** 54 469 Marketplace-installasjoner** og** 23 856 Åpne VSX nedlastinger** . Dette er forskjellige butikkberegninger, ikke et kombinert antall brukere. Kilder: [Marketplace](https://marketplace.visualstudio.com/items?itemName=kumarsumit68439-code.omnicopilot) og [Open VSX API](https://open-vsx.org/api/kumarsumit68439-code/omnicopilot/latest).
 
 Åpen VSX tilgjengelighet etablerer ikke i seg selv kompatibilitet med alle redaktører som bruker det registeret. Sjekk redaktørens chat og støtte for språkmodellen API.
 
@@ -90,7 +90,7 @@ npm start
 | `npm install -g nexusai` | Den publiserte pakken sender en forhåndsbygget — pakke fra kilden i stedet                                                             |
 | Docker bilde               | `docker build --build-arg DASHBOARD_ALLOW_EMBED=vscode -t nexusai:embed .` — det forhåndsbygde bildet på Docker Hub er ikke innebygd |
 
-Uten en innebygd-aktivert build nekter siden å ramme, utvidelsen oppdager at fra svarhodene og faller tilbake til den eksterne nettleseren — går ingenting i stykker, og den sier det en gang. Se [`ENVIRONMENT.md`](../reference/ENVIRONMENT.md) og utsted [#10273](https://github.com/cheaper-inference/NexusAI/issues/10273).
+Uten en innebygd-aktivert build nekter siden å ramme, utvidelsen oppdager at fra svarhodene og faller tilbake til den eksterne nettleseren — går ingenting i stykker, og den sier det en gang. Se [`ENVIRONMENT.md`](../reference/ENVIRONMENT.md) og utsted [#10273](https://github.com/kumarsumit68439-code/nexus-ai/issues/10273).
 
 ---
 

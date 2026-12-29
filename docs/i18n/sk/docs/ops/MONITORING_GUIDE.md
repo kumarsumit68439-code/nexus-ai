@@ -215,7 +215,7 @@ livenessProbe:
 
 **nie** bodový kubelet** živosť** pri `/api/monitoring/health`. Táto cesta skutočne funguje DB/monitoring a pri zaťažení bude falošne pozitívna.
 
-Súvisiace: [#10052](https://github.com/cheaper-inference/NexusAI/issues/10052) (sondy, kým je slučka udalostí zaneprázdnená), [#9685](https://github.com/cheaper-inference/NexusAI/issues/9685) / [#10055](https://github.com/cheaper-inference/NexusAI/pull/10055) (katalógové oceňovanie), [#10117](https://github.com/cheaper-inference/NexusAI/issues/10117) (svinstvo na počítanie kompresných tokenov).
+Súvisiace: [#10052](https://github.com/kumarsumit68439-code/nexus-ai/issues/10052) (sondy, kým je slučka udalostí zaneprázdnená), [#9685](https://github.com/kumarsumit68439-code/nexus-ai/issues/9685) / [#10055](https://github.com/kumarsumit68439-code/nexus-ai/pull/10055) (katalógové oceňovanie), [#10117](https://github.com/kumarsumit68439-code/nexus-ai/issues/10117) (svinstvo na počítanie kompresných tokenov).
 
 ### systemd watchdog (zamrznutá slučka udalostí)
 

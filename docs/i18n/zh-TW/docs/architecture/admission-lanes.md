@@ -49,7 +49,7 @@ Combo（優先順序／循環）和 fusion 會在一個父請求下扇出至 N �
 
 ## 4.單一進程長`/v1/responses` （healthy-headroom）
 
-[#10437](https://github.com/cheaper-inference/NexusAI/pull/10437)添加了`tryAcquireHealthyHeadroom`因此當堆低於`NEXUSAI_CHAT_ADMISSION_HEAP_SHED_RATIO`時，會允許第二個結構繁重的請求。 `admitChatRequest`使用的BYTE路徑（主體≥ `NEXUSAI_CHAT_LARGE_BODY_BYTES`，預設 256 KiB，包括`POST /v1/responses`）使用**相同的**逃脫。
+[#10437](https://github.com/kumarsumit68439-code/nexus-ai/pull/10437)添加了`tryAcquireHealthyHeadroom`因此當堆低於`NEXUSAI_CHAT_ADMISSION_HEAP_SHED_RATIO`時，會允許第二個結構繁重的請求。 `admitChatRequest`使用的BYTE路徑（主體≥ `NEXUSAI_CHAT_LARGE_BODY_BYTES`，預設 256 KiB，包括`POST /v1/responses`）使用**相同的**逃脫。
 
 這是支持的**單一過程**兩個以上並發長SSE `/v1/responses`的秘訣：僅在堆和進程範圍內的飛行位元組預算 (`NEXUSAI_CHAT_MAX_INFLIGHT_BYTES` / #10110) 允許的範圍內提高主+健康空間。數十個長SSE客戶端 (40-50) 是記憶體預算問題，而不是嚴格的「最大 2」產品限制。受壓堆仍然會因可重試的`503`而脫落，因此#7849不會返回。
 

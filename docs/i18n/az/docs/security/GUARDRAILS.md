@@ -756,7 +756,7 @@ Hər beş kanal, o cümlədən iki başlıq birləşdirilir: həm
 `x-nexusai-disabled-guardrails`, həm də `x-disabled-guardrails` göndərildikdə,
 onların siyahılarının birləşməsi ötürülür və boş müasir başlıq artıq köhnə başlığı
 gizlətmir
-([#16412](https://github.com/cheaper-inference/NexusAI/issues/16412), [#16805](https://github.com/cheaper-inference/NexusAI/pull/16805) ilə düzəldilib).
+([#16412](https://github.com/kumarsumit68439-code/nexus-ai/issues/16412), [#16805](https://github.com/kumarsumit68439-code/nexus-ai/pull/16805) ilə düzəldilib).
 
 Dəyərlər sətirlərdən ibarət massiv və ya vergüllə ayrılmış sətir ola bilər; adların
 ətrafındakı boşluqlar silinir və onlar kiçik hərflərlə kebab-case formatına
@@ -771,13 +771,13 @@ rejimi məcburi sərhəddir: inyeksiyadan qorunma middleware-i
 (`src/middleware/promptInjectionGuard.ts`) hər hansı çağıran tərəfindən idarə olunan
 deaktiv etmə siyahısı olmadan `evaluatePromptInjection()` çağırır (əvvəllər etdiyi
 və artıq silinmiş lazımsız `resolveDisabledGuardrails({ body })` çağırışı
-[#16934](https://github.com/cheaper-inference/NexusAI/pull/16934) ilə aradan qaldırılıb). Buna görə
+[#16934](https://github.com/kumarsumit68439-code/nexus-ai/pull/16934) ilə aradan qaldırılıb). Buna görə
 `prompt-injection`-ı deaktiv edən sorğu `block` rejimində yenə də rədd edilir. Bu,
 qəsdən belə dizayn edilib. Deaktiv etmə kanalları çağıran tərəfindən idarə olunur
 (sorğu gövdəsi, metadata, başlıqlar) və çağıran operatorun təyin etdiyi təhlükəsizlik
 nəzarətini söndürə bilməməlidir
-([#16413](https://github.com/cheaper-inference/NexusAI/issues/16413)). [#16412](https://github.com/cheaper-inference/NexusAI/issues/16412)-dəki başlıqların birləşdirilməsi yalnız hansı reyestr qoruyucu mexanizmlərinin ötürüldüyünü dəyişir; müştəriyə middleware-i yan keçməyə imkan vermir. Açar və qrup üzrə məcburi qoruyucu mexanizm siyasətləri v4 RFC-də izlənilir
-[#16417](https://github.com/cheaper-inference/NexusAI/issues/16417).
+([#16413](https://github.com/kumarsumit68439-code/nexus-ai/issues/16413)). [#16412](https://github.com/kumarsumit68439-code/nexus-ai/issues/16412)-dəki başlıqların birləşdirilməsi yalnız hansı reyestr qoruyucu mexanizmlərinin ötürüldüyünü dəyişir; müştəriyə middleware-i yan keçməyə imkan vermir. Açar və qrup üzrə məcburi qoruyucu mexanizm siyasətləri v4 RFC-də izlənilir
+[#16417](https://github.com/kumarsumit68439-code/nexus-ai/issues/16417).
 Bax: [Əhatə dairəsi və məhdudiyyətlər](#coverage-and-limits).
 
 ## İcra sırası
@@ -834,7 +834,7 @@ sabitlənib; davranış dəyişdikdə həmin testləri məqsədli şəkildə yen
   tərəfin idarə etdiyi heç bir deaktivasiya siyahısını ötürmür. `block` rejimi
   çağıran tərəfin idarə etdiyi deaktivasiya vasitələrinin yan keçə bilmədiyi
   məcburi sərhəddir; buna çat ailəsi route-ları da daxildir
-  ([#16413](https://github.com/cheaper-inference/NexusAI/issues/16413)).
+  ([#16413](https://github.com/kumarsumit68439-code/nexus-ai/issues/16413)).
   `prompt-injection` deaktiv edildikdə yalnız reyestrin qoruyucu qaydası ötürülür.
 
 ### Post-call-dan əvvəl cavabı görənlər
@@ -843,7 +843,7 @@ Axınsız yol üzrə ardıcıllıq belədir: memory extraction → daxili tool i
 post-call qoruyucu qaydaları → post-call blok çıxışı → semantic-cache yadda saxlaması.
 
 - **Memory extraction** və **tool icrası** post-call qoruyucu qaydaları cavabı
-  yenidən yaza və ya bloklaya bilməzdən əvvəl cavabı görür. [#16401](https://github.com/cheaper-inference/NexusAI/pull/16401)-dən
+  yenidən yaza və ya bloklaya bilməzdən əvvəl cavabı görür. [#16401](https://github.com/kumarsumit68439-code/nexus-ai/pull/16401)-dən
   etibarən, `PII_RESPONSE_SANITIZATION` aktiv olduqda memory extraction çıxarılan
   mətni `sanitizePII` vasitəsilə emal edir (həm axınla, həm də axınsız
   rejimlərdə), lakin sonradan post-call mərhələsində bloklanan cavab yenə də
@@ -958,7 +958,7 @@ Mətn çıxarma (`extractMessageContents`) `messages`/`input`/`prompt`/`query` +
 **Red-team (gecəlik, `nightly-llm-security.yml`):** promptfoo `INJECTION_GUARD_MODE=block` rejimində hər bir marşrutun OWASP-LLM korpusunu blokladığını təsdiqləyir; garak yoxlamalar icra edir (gizli açar olmadan ötürülür).
 `moderations` ardıcıllıq üçün daxil edilib. Blok rejimi məcburi sərhəddir: `evaluatePromptInjection()`
 middleware-in ona ötürdüyü hər sorğu üzrə deaktivasiya siyahısını nəzərə almır, buna görə `disabledGuardrails`
-marşrutu bundan istisna etmir ([#16413](https://github.com/cheaper-inference/NexusAI/issues/16413)).
+marşrutu bundan istisna etmir ([#16413](https://github.com/kumarsumit68439-code/nexus-ai/issues/16413)).
 
 Gecəlik iş axınının (`.github/workflows/nightly-llm-security.yml`, cron + manual
 dispatch) iki işi var:

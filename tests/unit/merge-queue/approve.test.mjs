@@ -24,7 +24,7 @@ const HEAD = sha("head-1");
 function labelEvent({
   action = "labeled",
   label = "omni-queue",
-  sender = "diegosouzapw",
+  sender = "kumarsumit68439-code",
   base = "release/v3.8.54",
   head = HEAD,
   number = 5,
@@ -72,13 +72,13 @@ test("an approver's queue label writes a success status on the exact head", asyn
   const result = await handle(labelEvent(), "pull_request_target", {
     runUrl: "https://github.com/acme/widget/actions/runs/77",
   });
-  assert.deepEqual(result, { action: "approved", kind: "queue", sha: HEAD, actor: "diegosouzapw" });
+  assert.deepEqual(result, { action: "approved", kind: "queue", sha: HEAD, actor: "kumarsumit68439-code" });
   const statuses = fake.statuses.get(HEAD);
   assert.equal(statuses.length, 1);
   assert.equal(statuses[0].state, "success");
   assert.equal(statuses[0].context, APPROVAL_CONTEXTS.queue);
   assert.equal(statuses[0].context, "omni-queue/approval");
-  assert.equal(statuses[0].description, "approved by diegosouzapw");
+  assert.equal(statuses[0].description, "approved by kumarsumit68439-code");
   assert.equal(statuses[0].target_url, "https://github.com/acme/widget/actions/runs/77");
   assert.equal(statuses[0].creator.login, "omni-queue[bot]");
   assert.equal(fake.comments.get(5), undefined, "no comment for an approver");
@@ -110,10 +110,10 @@ test("enabled class approval writes success on the event head when its token mat
   attachTokens(fake, [token]);
   fake.pulls.get(5).head.sha = OTHER_HEAD;
   const result = await handle(labelEvent(), undefined, { config: enabledConfig });
-  assert.deepEqual(result, { action: "approved", kind: "queue", sha: HEAD, actor: "diegosouzapw" });
+  assert.deepEqual(result, { action: "approved", kind: "queue", sha: HEAD, actor: "kumarsumit68439-code" });
   const status = fake.statuses.get(HEAD)[0];
   assert.equal(status.state, "success");
-  assert.equal(status.description, "approved by diegosouzapw (class)");
+  assert.equal(status.description, "approved by kumarsumit68439-code (class)");
   assert.equal(fake.statuses.has(OTHER_HEAD), false);
   assert.equal(fake.repoLabels.has(token), false);
   assert.deepEqual(
@@ -142,7 +142,7 @@ for (const tokens of [[tokenFor(OTHER_HEAD)], [tokenFor(HEAD), tokenFor(OTHER_HE
         action: "rejected-class-head",
         kind: "queue",
         sha: HEAD,
-        actor: "diegosouzapw",
+        actor: "kumarsumit68439-code",
       });
       assert.equal(fake.statuses.size, 0);
       for (const token of tokens) assert.equal(fake.repoLabels.has(token), false);
@@ -350,7 +350,7 @@ test("off, absent and on without tokens all take the base approval path", async 
       action: "approved",
       kind: "queue",
       sha: HEAD,
-      actor: "diegosouzapw",
+      actor: "kumarsumit68439-code",
     });
     assert.deepEqual(
       fake.requests.slice(offset).map(({ method, path, body }) => [method, path, body]),
@@ -362,7 +362,7 @@ test("off, absent and on without tokens all take the base approval path", async 
           {
             state: "success",
             context: APPROVAL_CONTEXTS.queue,
-            description: "approved by diegosouzapw",
+            description: "approved by kumarsumit68439-code",
           },
         ],
       ]
@@ -402,7 +402,7 @@ test("the protected-approved label writes the protected context", async (t) => {
     action: "approved",
     kind: "protected",
     sha: HEAD,
-    actor: "diegosouzapw",
+    actor: "kumarsumit68439-code",
   });
   assert.equal(fake.statuses.get(HEAD)[0].context, "omni-queue/protected-approval");
   assert.equal(fake.statuses.get(HEAD)[0].state, "success");
@@ -419,7 +419,7 @@ test("a non-approver's label writes no status and comments once", async (t) => {
   assert.equal(comments.length, 1, "comment-once per PR");
   assert.ok(comments[0].body.includes(commentMarker("not-approver")));
   assert.match(comments[0].body, /`omni-queue` label was applied by `mallory`/);
-  assert.match(comments[0].body, /`diegosouzapw`/);
+  assert.match(comments[0].body, /`kumarsumit68439-code`/);
   assert.ok(!/@mallory/.test(comments[0].body), "the comment does not ping the actor");
 });
 

@@ -242,7 +242,7 @@ nexusai setup-5dive --model failover-demo --auth-profile nexusai --agent worker1
 
 API ቁልፉ ለ5ዳይቭ በር ተሰጥቷል።** stdin** (`--api-key=-`)፣ ስለዚህ በ `ps` ውፅዓት ውስጥ በጭራሽ አይታይም።
 
-መገለጫውን በ NexusAI መጠቆም** ጥምር** ከአንድ ሞዴል ይልቅ የበረራ አቅራቢውን ውድቀት የሚያመጣው፡ ዋናው የመጨረሻ ነጥብ በ [#11578](https://github.com/cheaper-inference/NexusAI/issues/11578) ላይ በተመዘገበው ሩጫ አጋማሽ ላይ ጠንክሮ ሲወርድ፣ ወኪሉ የቀረውን እርምጃ በመውደቁ ላይ አጠናቀቀ እና መቋረጡን በጭራሽ አላመጣም።
+መገለጫውን በ NexusAI መጠቆም** ጥምር** ከአንድ ሞዴል ይልቅ የበረራ አቅራቢውን ውድቀት የሚያመጣው፡ ዋናው የመጨረሻ ነጥብ በ [#11578](https://github.com/kumarsumit68439-code/nexus-ai/issues/11578) ላይ በተመዘገበው ሩጫ አጋማሽ ላይ ጠንክሮ ሲወርድ፣ ወኪሉ የቀረውን እርምጃ በመውደቁ ላይ አጠናቀቀ እና መቋረጡን በጭራሽ አላመጣም።
 
 ---
 

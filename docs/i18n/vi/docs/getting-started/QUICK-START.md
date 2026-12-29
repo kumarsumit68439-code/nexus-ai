@@ -21,15 +21,15 @@ npm install -g nexusai
 ### Tùy chọn B: Docker
 
 ```bash
-docker run -d --name nexusai -p 20128:20128 cheaperinference/nexusai:latest
+docker run -d --name nexusai -p 20128:20128 kumarsumit68439-code/nexusai:latest
 ```
 
-`:latest` là cao nhất** được xuất bản** SemVer ổn định. Nó có** không** theo dõi git `main`. Ghim `cheaperinference/nexusai:X.Y.Z` cho GitOps. Xem [Thẻ hình ảnh / Kênh phát hành](../guides/DOCKER_GUIDE.md#release-channels).
+`:latest` là cao nhất** được xuất bản** SemVer ổn định. Nó có** không** theo dõi git `main`. Ghim `kumarsumit68439-code/nexusai:X.Y.Z` cho GitOps. Xem [Thẻ hình ảnh / Kênh phát hành](../guides/DOCKER_GUIDE.md#release-channels).
 
 ### Tùy chọn C: Từ nguồn
 
 ```bash
-git clone https://github.com/cheaper-inference/NexusAI.git
+git clone https://github.com/kumarsumit68439-code/nexus-ai.git
 cd NexusAI
 npm install
 npm run dev
@@ -164,4 +164,4 @@ NexusAI tự động bỏ qua các nhà cung cấp gặp lỗi và thử nhà cu
 
 - **[Khắc phục sự cố](../guides/TROUBLESHOOTING.md)** — Các vấn đề thường gặp và cách khắc phục
 - **[Discord](https://discord.gg/U47eFqAXCn)** Hỗ trợ cộng đồng —
-- **[vấn đề về GitHub](https://github.com/cheaper-inference/NexusAI/issues)** — Báo cáo lỗi
+- **[vấn đề về GitHub](https://github.com/kumarsumit68439-code/nexus-ai/issues)** — Báo cáo lỗi

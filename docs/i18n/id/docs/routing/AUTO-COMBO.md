@@ -140,7 +140,7 @@ Preferensi yang dikonfigurasi menggunakan jalur Otomatis yang sadar akun: cache 
 
 ## Nama Kombo yang Cocok dengan Id Model Asli
 
-Kombo yang `name` identik dengan id model kosong (misalnya kombo bernama `gpt-5.5`) adalah an** pola yang disengaja dan didukung** , bukan bug: ini adalah mekanisme fallback penyedia per-model-id yang didokumentasikan dalam [#6940](https://github.com/cheaper-inference/NexusAI/issues/6940). Karena resolusi kombo diperiksa sebelum resolusi bare-model-id (`getComboForModel()` di `src/sse/services/model.ts`), permintaan untuk id telanjang `gpt-5.5` dirutekan melalui target kombo (misalnya `acme-responses/gpt-5.5`, `backup-responses/gpt-5.5`) alih-alih langsung ke penyedia tunggal — ini menggunakan kembali prioritas kombo-sebelum-penulisan ulang yang dibuat untuk [#3227/#3233](https://github.com/cheaper-inference/NexusAI/issues/3227) dan diuji regresi oleh `tests/unit/responses-combo-resolution-3227.test.ts` dan `tests/unit/combo-name-codex-responses-rewrite.test.ts`.
+Kombo yang `name` identik dengan id model kosong (misalnya kombo bernama `gpt-5.5`) adalah an** pola yang disengaja dan didukung** , bukan bug: ini adalah mekanisme fallback penyedia per-model-id yang didokumentasikan dalam [#6940](https://github.com/kumarsumit68439-code/nexus-ai/issues/6940). Karena resolusi kombo diperiksa sebelum resolusi bare-model-id (`getComboForModel()` di `src/sse/services/model.ts`), permintaan untuk id telanjang `gpt-5.5` dirutekan melalui target kombo (misalnya `acme-responses/gpt-5.5`, `backup-responses/gpt-5.5`) alih-alih langsung ke penyedia tunggal — ini menggunakan kembali prioritas kombo-sebelum-penulisan ulang yang dibuat untuk [#3227/#3233](https://github.com/kumarsumit68439-code/nexus-ai/issues/3227) dan diuji regresi oleh `tests/unit/responses-combo-resolution-3227.test.ts` dan `tests/unit/combo-name-codex-responses-rewrite.test.ts`.
 
 Membuat atau mengganti nama kombo menjadi nama yang membayangi id model sebenarnya** tidak pernah ditolak** — melakukan hal itu akan merusak alur kerja yang terdokumentasi ini. Sebagai gantinya (#8530), `POST /api/combos` dan `PUT /api/combos/[id]` melampirkan bidang `warning` non-pemblokiran ke respons ketika nama (baru) bertabrakan dengan id model sebenarnya:
 
@@ -170,7 +170,7 @@ Dua kesalahan umum:
 - **`auto` tidak menggunakan kombo Anda.** `auto`/`auto/*` membangun kumpulan kandidat tanpa konfigurasinya sendiri dan hanya berkonsultasi dengan kombo yang ada jika kombo secara harfiah bernama `auto` (tidak disarankan). Untuk merutekan melalui kombo, kirimkan nama persisnya — bukan `auto`.
 - **`openrouter/auto` adalah produk OpenRouter berbayar nyata** ("Tersedia Otomatis Terbaik"), bukan alias NexusAI. Ini adalah entri model statis tunggal dari registri OpenRouter (`open-sse/config/providers/registry/openrouter/index.ts`) dan ditagih secara terpisah. Gunakan Pengaturan → Perutean → Sembunyikan model berbayar untuk mengecualikannya dari kumpulan `auto`.
 
-Lihat [#7992](https://github.com/cheaper-inference/NexusAI/issues/7992) dan [#7111](https://github.com/cheaper-inference/NexusAI/issues/7111) untuk mengetahui kebingungan asli dokumen ini.
+Lihat [#7992](https://github.com/kumarsumit68439-code/nexus-ai/issues/7992) dan [#7111](https://github.com/kumarsumit68439-code/nexus-ai/issues/7111) untuk mengetahui kebingungan asli dokumen ini.
 
 <a id="how-it-works-persisted-auto-combos"></a>
 

@@ -1,1 +1,1 @@
-- **chore(lint):** Remove the obsolete Adobe Firefly unused-variable suppression so strict local lint passes ([#24264](https://github.com/cheaper-inference/NexusAI/pull/24264)) — thanks @fabioKoruja00
+- **chore(lint):** Remove the obsolete Adobe Firefly unused-variable suppression so strict local lint passes ([#24264](https://github.com/kumarsumit68439-code/nexus-ai/pull/24264)) — thanks @fabioKoruja00

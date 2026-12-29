@@ -125,7 +125,7 @@ NexusAI मा फरक दायरा भएका **दुई** प्रक
 
 ## 4. एक-प्रक्रिया लामो `/v1/responses` (स्वस्थ-हेडरूम)
 
-[#10437](https://github.com/cheaper-inference/NexusAI/pull/10437) `tryAcquireHealthyHeadroom` थप्यो त्यसैले हिप `NEXUSAI_CHAT_ADMISSION_HEAP_SHED_RATIO` भन्दा तल हुँदा दोस्रो संरचनात्मक-भारी अनुरोध स्वीकार गरिन्छ। `admitChatRequest` द्वारा प्रयोग गरिएको BYTE मार्ग (body ≥ `NEXUSAI_CHAT_LARGE_BODY_BYTES`, पूर्वनिर्धारित 256 KiB, `POST /v1/responses` सहित) प्रयोग गर्दछ।** समान** पलायन
+[#10437](https://github.com/kumarsumit68439-code/nexus-ai/pull/10437) `tryAcquireHealthyHeadroom` थप्यो त्यसैले हिप `NEXUSAI_CHAT_ADMISSION_HEAP_SHED_RATIO` भन्दा तल हुँदा दोस्रो संरचनात्मक-भारी अनुरोध स्वीकार गरिन्छ। `admitChatRequest` द्वारा प्रयोग गरिएको BYTE मार्ग (body ≥ `NEXUSAI_CHAT_LARGE_BODY_BYTES`, पूर्वनिर्धारित 256 KiB, `POST /v1/responses` सहित) प्रयोग गर्दछ।** समान** पलायन
 
 यो समर्थित छ** एक-प्रक्रिया** दुई भन्दा बढी समवर्ती लामो SSE `/v1/responses` को लागि नुस्खा: प्राथमिक + स्वस्थ-हेडरूम केवल हिप र प्रक्रिया-चौडा इनफ्लाइट-बाइट बजेट (`NEXUSAI_CHAT_MAX_INFLIGHT_BYTES` / #10110) ले अनुमति दिएसम्म बढाउनुहोस्। दसौं लामो SSE ग्राहकहरू (40-50) त्यो मेमोरी-बजेट प्रश्न हो, कडा "अधिकतम 2" उत्पादन सीमा होइन। एक दबाइको थुप्रो अझै पनि पुन: प्रयास गर्न मिल्ने `503` सँग बग्छ त्यसैले #7849 फिर्ता हुँदैन।
 

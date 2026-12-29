@@ -970,7 +970,7 @@
       "notRequired": "Radar bħalissa ma jeħtieġx stilla GitHub.",
       "forgotten": "L-awtorizzazzjoni tal-istilla tar-radar ġiet approvata.",
       "not_starred": "Għadna ma stajniex insibu l-istilla tiegħek. Star-repożitorju, imbagħad iċċekkja mill-ġdid.",
-      "recheckHint": "Żur https://github.com/cheaper-inference/NexusAI, imbagħad run nexusai radar star --recheck.",
+      "recheckHint": "Żur https://github.com/kumarsumit68439-code/nexus-ai, imbagħad run nexusai radar star --recheck.",
       "expired": "GitHub awtorizzazzjoni skadiet. Mexxi l-kmand mill-ġdid.",
       "denied": "GitHub awtorizzazzjoni ġiet miċħuda.",
       "tryLater": "Il-verifika tal-istilla tar-radar mhix disponibbli temporanjament. Erġa' pprova aktar tard.",

@@ -89,7 +89,7 @@ flyctl version
 ### 4.1 Клонирајте код и унесите именик
 
 ```powershell
-git clone https://github.com/cheaper-inference/NexusAI.git
+git clone https://github.com/kumarsumit68439-code/nexus-ai.git
 cd NexusAI
 ```
 
@@ -293,7 +293,7 @@ flyctl secrets set KEY=value -a nexusai
 
 ### 9.1 Праћење ажурирања упстреам репозиторија уз очување `fly.toml` ваше виљушке
 
-Ако је тренутно спремиште форк и желите да синхронизујете ажурирања из упстреам `https://github.com/cheaper-inference/NexusAI`, пратите доњи ток посла.
+Ако је тренутно спремиште форк и желите да синхронизујете ажурирања из упстреам `https://github.com/kumarsumit68439-code/nexus-ai`, пратите доњи ток посла.
 
 Прво проверите своје даљинске управљаче:
 
@@ -309,7 +309,7 @@ git remote -v
 Ако `upstream` није конфигурисан, додајте га:
 
 ```powershell
-git remote add upstream https://github.com/cheaper-inference/NexusAI.git
+git remote add upstream https://github.com/kumarsumit68439-code/nexus-ai.git
 ```
 
 Пре синхронизације са упстреам-ом, преузмите најновије урезивање и ознаке:

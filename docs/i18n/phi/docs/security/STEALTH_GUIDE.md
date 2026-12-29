@@ -172,7 +172,7 @@ Mga touch point:
 
 - `open-sse/executors/antigravity.ts` — nagbabasa ng `process.env.ANTIGRAVITY_CREDITS`
 - `src/lib/oauth/providers/antigravity.ts` — credential plumbing
-- Orihinal na ulat ng insidente: Talakayan [#1183](https://github.com/cheaper-inference/NexusAI/discussions/1183)
+- Orihinal na ulat ng insidente: Talakayan [#1183](https://github.com/kumarsumit68439-code/nexus-ai/discussions/1183)
 
 ### Opsyonal Go TLS sidecar para sa `cli` profile
 

@@ -140,7 +140,7 @@ Auto-scoring selects best provider/model per request
 
 ## Комбинована имена која одговарају стварном ИД-у модела
 
-Комбинација чији је `name` идентичан ИД-у голог модела (нпр. комбинација под називом `gpt-5.5`) је** намерни, подржани образац** , није грешка: то је механизам за замену провајдера по моделу ИД документован у [#6940](https://github.com/cheaper-inference/NexusAI/issues/6940). Пошто се комбинована резолуција проверава пре резолуције ИД-а голог модела (`getComboForModel()` у `src/sse/services/model.ts`), захтев за голим ИД-ом `gpt-5.5` се усмерава кроз циљеве комбинације (нпр. `acme-responses/gpt-5.5`, `backup-responses/gpt-5.5`) уместо директно до једног провајдера — ово поново користи цомбо-бефоре-реврите приоритет [/#3233 изграђен за #3227,](https://github.com/cheaper-inference/NexusAI/issues/3227) а `tests/unit/combo-name-codex-responses-rewrite.test.ts` `tests/unit/responses-combo-resolution-3227.test.ts`.
+Комбинација чији је `name` идентичан ИД-у голог модела (нпр. комбинација под називом `gpt-5.5`) је** намерни, подржани образац** , није грешка: то је механизам за замену провајдера по моделу ИД документован у [#6940](https://github.com/kumarsumit68439-code/nexus-ai/issues/6940). Пошто се комбинована резолуција проверава пре резолуције ИД-а голог модела (`getComboForModel()` у `src/sse/services/model.ts`), захтев за голим ИД-ом `gpt-5.5` се усмерава кроз циљеве комбинације (нпр. `acme-responses/gpt-5.5`, `backup-responses/gpt-5.5`) уместо директно до једног провајдера — ово поново користи цомбо-бефоре-реврите приоритет [/#3233 изграђен за #3227,](https://github.com/kumarsumit68439-code/nexus-ai/issues/3227) а `tests/unit/combo-name-codex-responses-rewrite.test.ts` `tests/unit/responses-combo-resolution-3227.test.ts`.
 
 Креирање или преименовање комбинације у име које засењује прави ИД модела** никад одбијена** — то би прекинуло овај документовани ток посла. Уместо (#8530), `POST /api/combos` и `PUT /api/combos/[id]` прилажу неблокирајуће `warning` поље одговору када се (ново) име сукоби са стварним ИД-ом модела:
 
@@ -170,7 +170,7 @@ curl -X POST http://localhost:20128/v1/chat/completions \
 - **`auto` не користи ваше комбинације.** `auto`/`auto/*` прави сопствени скуп кандидата са нултом конфигурацијом и консултује трајне комбинације само ако је комбинација буквално названа `auto` (не препоручује се). За рутирање кроз комбинацију, пошаљите њено тачно име — не `auto`.
 - **`openrouter/auto` је стварно плаћени OpenRouter производ** („Аутоматско најбоље доступно“), а не NexusAI алиас. То је јединствени статички модел уноса OpenRouter регистра (`open-sse/config/providers/registry/openrouter/index.ts`) и посебно се наплаћује. Користите Подешавања → Роутинг → Сакриј плаћене моделе да бисте га искључили из `auto` скупова.
 
-Погледајте [#7992](https://github.com/cheaper-inference/NexusAI/issues/7992) и [#7111](https://github.com/cheaper-inference/NexusAI/issues/7111) за оригиналну конфузију у овим документима.
+Погледајте [#7992](https://github.com/kumarsumit68439-code/nexus-ai/issues/7992) и [#7111](https://github.com/kumarsumit68439-code/nexus-ai/issues/7111) за оригиналну конфузију у овим документима.
 
 <a id="how-it-works-persisted-auto-combos"></a>
 

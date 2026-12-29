@@ -27,7 +27,7 @@ UI/UX, i18n, CLI, database, සහ build/deploy වෙනස්කම් ඒව�
 ### ක්ලෝන කර ස්ථාපනය කරන්න
 
 ```bash
-git clone https://github.com/cheaper-inference/NexusAI.git
+git clone https://github.com/kumarsumit68439-code/nexus-ai.git
 cd NexusAI
 npm ci --ignore-scripts
 npm run setup:dev
@@ -413,7 +413,7 @@ docs/
 
 6. PR විවෘත කර එහි විස්තරයට `Closes #<issue>` එක් කරන්න.
 
-[නොමිලේ සැලසුමකට වෙනසක් වාර්තා කරන්න](https://github.com/cheaper-inference/NexusAI/issues/new?template=free_tier_change.yml). ගැටළු ලිවීම සක්‍රීය කළ විට, දෛනික අනාවරකය ඕනෑම කෙනෙකුට ලබා ගත හැකි `catalog-drift` ගැටළු විවෘත කරයි.
+[නොමිලේ සැලසුමකට වෙනසක් වාර්තා කරන්න](https://github.com/kumarsumit68439-code/nexus-ai/issues/new?template=free_tier_change.yml). ගැටළු ලිවීම සක්‍රීය කළ විට, දෛනික අනාවරකය ඕනෑම කෙනෙකුට ලබා ගත හැකි `catalog-drift` ගැටළු විවෘත කරයි.
 
 ---
 
@@ -452,4 +452,4 @@ VPS යෙදවීම් සඳහා, `npm run build` වෙනුවට `npm 
 - **API යොමුව** : [`docs/reference/API_REFERENCE.md`](docs/reference/API_REFERENCE.md) බලන්න
 - **ආරක්ෂක ලේඛන** : [`docs/security/CLI_TOKEN.md`](docs/security/CLI_TOKEN.md), [`docs/security/ROUTE_GUARD_TIERS.md`](docs/security/ROUTE_GUARD_TIERS.md), [`docs/security/ERROR_SANITIZATION.md`](docs/security/ERROR_SANITIZATION.md), [`docs/security/PUBLIC_CREDS.md`](docs/security/PUBLIC_CREDS.md)
 - **Ops ලේඛන** : [`docs/ops/SQLITE_RUNTIME.md`](docs/ops/SQLITE_RUNTIME.md)
-- **ගැටළු** : [github.com/cheaper-inference/NexusAI/issues](https://github.com/cheaper-inference/NexusAI/issues)
+- **ගැටළු** : [github.com/kumarsumit68439-code/nexus-ai/issues](https://github.com/kumarsumit68439-code/nexus-ai/issues)

@@ -218,7 +218,7 @@ test("a red base check records its failed advisory job too", async () => {
 // ───────────────────────────── the field's shape ─────────────────────────────
 
 const withEvent = (event) => ({
-  ...initialState("release/v3.8.55", NOW),
+  ...initialState("release/v1.0.0", NOW),
   history: [{ at: NOW, batchId: "b1", ...event }],
 });
 

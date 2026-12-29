@@ -63,7 +63,7 @@ nexusai/інші). Exit 1 = потрібна увага; перегляньте 
 Стандартний для раннера параметр `KillMode=process` залишає `Runner.Worker → npm → next-build`
 працювати після зупинення або перезапуску юніта — осиротіла збірка продовжує споживати оперативну пам’ять і
 ресурси CPU без прив’язаного завдання. Кожен юніт NexusAI має drop-in-файл
-(`/etc/systemd/system/actions.runner.diegosouzapw-NexusAI.<name>.service.d/10-killmode.conf`)
+(`/etc/systemd/system/actions.runner.kumarsumit68439-code-NexusAI.<name>.service.d/10-killmode.conf`)
 з `KillMode=mixed`: спочатку SIGTERM надсилається слухачу, а після
 `TimeoutStop` — SIGKILL усій cgroup. Налаштування набуває чинності під час наступного перезапуску юніта — перезапускайте **по одному раннеру
 за раз і лише коли він неактивний**, виконуючи перевірку неактивності та перезапуск однією командою.

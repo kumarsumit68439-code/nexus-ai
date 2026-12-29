@@ -226,7 +226,7 @@ Datoteke koje označava su dio deklariranih ovisnosti otvorenog koda u paketu s 
      [System.IO.File]::ReadAllBytes("$PWD\NexusAI.Setup.<version>.exe"))
    [Convert]::ToBase64String($b)
    ```
-   Izlaz mora odgovarati `latest.yml` → `sha512`. Ako nije, izbrišite datoteku i ponovo je preuzmite samo sa [stranice GitHub izdanja](https://github.com/cheaper-inference/NexusAI/releases).
+   Izlaz mora odgovarati `latest.yml` → `sha512`. Ako nije, izbrišite datoteku i ponovo je preuzmite samo sa [stranice GitHub izdanja](https://github.com/kumarsumit68439-code/nexus-ai/releases).
 2. **Vrati + exclude** — vrati vraćene stavke iz karantina i dodaj isključenje za `%LOCALAPPDATA%\Programs\NexusAI` (Kaspersky → postavke → Pretnje i izuzeci), a zatim ponovo instaliraj.
 3. **Prijavite lažno pozitivan** — <https://opentip.kaspersky.com/>. FP izvještaji koje su podnijeli korisnici istinski ubrzavaju popis dozvoljenih.
 
@@ -410,7 +410,7 @@ pogledajte [`docs/guides/KIRO_SETUP.md`](./KIRO_SETUP.md).
 2. **Trajno rješenje:** Eksplicitno vežite na IPv4 koristeći `-p 127.0.0.1:20128:20128` u svojoj `docker run` naredbi:
    ```bash
    docker run -d --name nexusai --restart unless-stopped --stop-timeout 40 \
-     -p 127.0.0.1:20128:20128 -v nexusai-data:/app/data cheaperinference/nexusai:latest
+     -p 127.0.0.1:20128:20128 -v nexusai-data:/app/data kumarsumit68439-code/nexusai:latest
    ```
    Ovo prisiljava IPv4 vezivanje i također sprječava izlaganje proxyja na svim interfejsima hosta.
 
@@ -811,7 +811,7 @@ Više simptoma:
 
 ## Still Stuck?
 
-- **GitHub Issues** : [github.com/cheaper-inference/NexusAI/issues](https://github.com/cheaper-inference/NexusAI/issues)
+- **GitHub Issues** : [github.com/kumarsumit68439-code/nexus-ai/issues](https://github.com/kumarsumit68439-code/nexus-ai/issues)
 - **Arhitektura** : Pogledajte [`docs/architecture/ARCHITECTURE.md`](../architecture/ARCHITECTURE.md) za interne detalje
 - **API Reference** : Pogledajte [`docs/reference/API_REFERENCE.md`](../reference/API_REFERENCE.md) za sve krajnje tačke
 - **Health Dashboard** : Provjerite** Kontrolna tabla → Health** za status sistema u realnom vremenu

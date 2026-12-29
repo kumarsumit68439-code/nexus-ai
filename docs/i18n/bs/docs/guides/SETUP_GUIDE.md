@@ -347,10 +347,10 @@ depends="openssl"
 short_desc="Universal AI gateway with smart routing for multiple LLM providers"
 maintainer="zenobit <zenobit@disroot.org>"
 license="MIT"
-homepage="https://github.com/cheaper-inference/NexusAI"
-distfiles="https://github.com/cheaper-inference/NexusAI/archive/refs/tags/v${version}.tar.gz"
+homepage="https://github.com/kumarsumit68439-code/nexus-ai"
+distfiles="https://github.com/kumarsumit68439-code/nexus-ai/archive/refs/tags/v${version}.tar.gz"
 # Regenerate the checksum for each release with:
-#   curl -L -o /tmp/nexusai.tar.gz "https://github.com/cheaper-inference/NexusAI/archive/refs/tags/v${version}.tar.gz" && sha256sum /tmp/nexusai.tar.gz
+#   curl -L -o /tmp/nexusai.tar.gz "https://github.com/kumarsumit68439-code/nexus-ai/archive/refs/tags/v${version}.tar.gz" && sha256sum /tmp/nexusai.tar.gz
 checksum=PLACEHOLDER_REGENERATE_PER_RELEASE
 system_accounts="_nexusai"
 nexusai_homedir="/var/lib/nexusai"

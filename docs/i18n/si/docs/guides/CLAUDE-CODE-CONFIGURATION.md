@@ -71,7 +71,7 @@ Codex (`<environment_context><cwd>`) සහ OpenCode (`x-opencode-session`) එ�
 | ශීර්ෂකය                    | වටිනාකම                                                                |
 | -------------------------- | ---------------------------------------------------------------------- |
 | `x-nexusai-project`      | ව්‍යාපෘතියේ නම, උදා: `nexusai`                                       |
-| `x-nexusai-project-repo` | සාමාන්‍යකරණය කළ දුරස්ථය, උදා: `github.com/cheaper-inference/NexusAI` |
+| `x-nexusai-project-repo` | සාමාන්‍යකරණය කළ දුරස්ථය, උදා: `github.com/kumarsumit68439-code/nexus-ai` |
 
 දෙකම කියවන්නේ ආරෝපණය සඳහා පමණි; ඒවා කිසිවිටෙක උඩුගං බලා සපයන්නා වෙත යොමු නොකෙරේ.
 

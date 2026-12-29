@@ -171,13 +171,13 @@ Konfigurisane postavke koriste automatsku putanju svjesnu naloga: nevezani konte
 Kombinacija čiji je `name` identičan osnovnom ID-u modela (npr. kombinacija nazvana
 `gpt-5.5`) predstavlja **namjerno podržan obrazac**, a ne grešku: to je mehanizam za
 rezervni izbor pružaoca po ID-u modela, dokumentovan u
-[#6940](https://github.com/cheaper-inference/NexusAI/issues/6940). Budući da se
+[#6940](https://github.com/kumarsumit68439-code/nexus-ai/issues/6940). Budući da se
 rezolucija kombinacije provjerava prije rezolucije osnovnog ID-a modela
 (`getComboForModel()` u `src/sse/services/model.ts`), zahtjev za osnovni ID
 `gpt-5.5` usmjerava se kroz ciljeve kombinacije (npr.
 `acme-responses/gpt-5.5`, `backup-responses/gpt-5.5`), umjesto direktno jednom
 pružaocu — ovo ponovo koristi prioritet kombinacije prije prepisivanja izgrađen za
-[#3227/#3233](https://github.com/cheaper-inference/NexusAI/issues/3227), a
+[#3227/#3233](https://github.com/kumarsumit68439-code/nexus-ai/issues/3227), a
 regresijski testovi se nalaze u `tests/unit/responses-combo-resolution-3227.test.ts` i
 `tests/unit/combo-name-codex-responses-rewrite.test.ts`.
 
@@ -217,7 +217,7 @@ Dvije česte zamke:
 - **`auto` ne koristi vaše combo-e.** `auto`/`auto/*` pravi vlastiti skup kandidata bez konfiguracije i konsultuje sačuvane combo-e samo ako je combo doslovno nazvan `auto` (što se ne preporučuje). Da biste usmjeravanje izvršili kroz combo, pošaljite njegov tačan naziv — ne `auto`.
 - **`openrouter/auto` je stvarni plaćeni proizvod OpenRoutera** („Auto Best Available“), a ne NexusAI pseudonim. To je jedini statički unos modela u OpenRouter registru (`open-sse/config/providers/registry/openrouter/index.ts`) i naplaćuje se zasebno. Koristite Postavke → Usmjeravanje → Sakrij plaćene modele da biste ga isključili iz `auto` skupova.
 
-Pogledajte [#7992](https://github.com/cheaper-inference/NexusAI/issues/7992) i [#7111](https://github.com/cheaper-inference/NexusAI/issues/7111) za prvobitnu zabunu koju ovaj dokument razjašnjava.
+Pogledajte [#7992](https://github.com/kumarsumit68439-code/nexus-ai/issues/7992) i [#7111](https://github.com/kumarsumit68439-code/nexus-ai/issues/7111) za prvobitnu zabunu koju ovaj dokument razjašnjava.
 
 <a id="how-it-works-persisted-auto-combos"></a>
 

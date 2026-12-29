@@ -168,8 +168,8 @@ Gbaa mbọ hụ na agbanyere `copilot-m365-web`** Dashboard → ndị na-enye** 
 
 ## Ntụaka
 
-- Isi okwu: [#12779](https://github.com/cheaper-inference/NexusAI/issues/12779)
-- Mkparịta ụka: [#12756](https://github.com/cheaper-inference/NexusAI/discussions/12756)
+- Isi okwu: [#12779](https://github.com/kumarsumit68439-code/nexus-ai/issues/12779)
+- Mkparịta ụka: [#12756](https://github.com/kumarsumit68439-code/nexus-ai/discussions/12756)
 - Isi mmalite: `src/shared/constants/providers/web-cookie.ts` (nkọwa onye na-eweta)
 - mbubata HAR : `src/shared/utils/m365HarImport.ts`
 - Ogige nzere: `src/shared/providers/webSessionCredentials.ts`

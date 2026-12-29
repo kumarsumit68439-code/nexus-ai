@@ -39,7 +39,7 @@ docker run -d \
   --stop-timeout 40 \
   -p 20128:20128 \
   -v nexusai-data:/app/data \
-  cheaperinference/nexusai:latest
+  kumarsumit68439-code/nexusai:latest
 ```
 
 ## वातावरण फाइल संग
@@ -55,7 +55,7 @@ docker run -d \
   --env-file .env \
   -p 20128:20128 \
   -v nexusai-data:/app/data \
-  cheaperinference/nexusai:latest
+  kumarsumit68439-code/nexusai:latest
 ```
 
 ## Docker Compose
@@ -322,7 +322,7 @@ Docker मा मेमोरी व्यवहार:
 
 ### कोडिङ एजेन्टहरूको लागि रनटाइम RAM
 
-1 GiB Docker पूर्वनिर्धारित एक dashboard/light-chat फ्लोर हो, उत्पादन आकार होइन। लामो `POST /v1/responses` बडीहरू (सयौं सन्देशहरू, दशौं उपकरणहरू) कम्प्रेसनको समयमा धेरै इन-मेमोरी ग्राफहरू राख्छन्। दुई ओभरल्यापिङ ~ 3 MiB / ~ 750k-टोकन अनुरोधहरूले V8 लाई a मा रद्द गरेको छ।** 12 GiB** पुरानो-स्पेस (`FATAL ERROR: Reached heap limit`) र 16 GiB cgroup OOM पनि हिट गर्नुहोस्। [#7849](https://github.com/cheaper-inference/NexusAI/issues/7849) हेर्नुहोस्।
+1 GiB Docker पूर्वनिर्धारित एक dashboard/light-chat फ्लोर हो, उत्पादन आकार होइन। लामो `POST /v1/responses` बडीहरू (सयौं सन्देशहरू, दशौं उपकरणहरू) कम्प्रेसनको समयमा धेरै इन-मेमोरी ग्राफहरू राख्छन्। दुई ओभरल्यापिङ ~ 3 MiB / ~ 750k-टोकन अनुरोधहरूले V8 लाई a मा रद्द गरेको छ।** 12 GiB** पुरानो-स्पेस (`FATAL ERROR: Reached heap limit`) र 16 GiB cgroup OOM पनि हिट गर्नुहोस्। [#7849](https://github.com/kumarsumit68439-code/nexus-ai/issues/7849) हेर्नुहोस्।
 
 साइज** cgroup `--memory` ढेर माथि** — नेटिभ बफरहरू, SQLite, र कम्प्रेसन मध्यवर्तीहरू V8 बाहिर बस्छन्।
 
@@ -338,7 +338,7 @@ Docker मा मेमोरी व्यवहार:
 ```bash
 docker run -d --name nexusai --restart unless-stopped --stop-timeout 40 \
   -e NEXUSAI_MEMORY_MB=8192 --memory=10g \
-  -p 127.0.0.1:20128:20128 -v nexusai-data:/app/data cheaperinference/nexusai:latest
+  -p 127.0.0.1:20128:20128 -v nexusai-data:/app/data kumarsumit68439-code/nexusai:latest
 ```
 
 ## महत्त्वपूर्ण वातावरणीय चरहरू
@@ -384,12 +384,12 @@ docker compose --profile base up -d --build
 
 ### पूर्व-निर्मित रूट छवि + रनटाइम सबपाथ
 
-प्रकाशित `cheaperinference/nexusai:*` छविहरू डोमेन रूटको लागि बनाइएका छन्। तपाइँ अझै पनि रनटाइम मा `NEXUSAI_BASE_PATH` सेट गर्न सक्नुहुन्छ; कन्टेनरले स्टार्टअपमा एक पटक बन्डललाई प्याच गर्दछ। मिल्दो सार्वजनिक उत्पत्तिसँग जोड्नुहोस्:
+प्रकाशित `kumarsumit68439-code/nexusai:*` छविहरू डोमेन रूटको लागि बनाइएका छन्। तपाइँ अझै पनि रनटाइम मा `NEXUSAI_BASE_PATH` सेट गर्न सक्नुहुन्छ; कन्टेनरले स्टार्टअपमा एक पटक बन्डललाई प्याच गर्दछ। मिल्दो सार्वजनिक उत्पत्तिसँग जोड्नुहोस्:
 
 ```yaml
 services:
   nexusai:
-    image: cheaperinference/nexusai:latest
+    image: kumarsumit68439-code/nexusai:latest
     environment:
       NEXUSAI_BASE_PATH: /nexusai
       NEXT_PUBLIC_BASE_URL: https://myhostname.example.com/nexusai
@@ -416,7 +416,7 @@ NexusAI सुरक्षित रूपमा Caddy को स्वचाल
 ```yaml
 services:
   nexusai:
-    image: cheaperinference/nexusai:latest
+    image: kumarsumit68439-code/nexusai:latest
     container_name: nexusai
     restart: unless-stopped
     volumes:
@@ -463,10 +463,10 @@ Docker डिप्लोयमेन्टका लागि ड्यास�
 
 | छवि                          | ट्याग     | साइज           | विवरण                                           |
 | ---------------------------- | -------- | -------------- | ----------------------------------------------- |
-| `cheaperinference/nexusai` | `latest` | ~ 530 MB संकुचित | उच्चतम** प्रकाशित** स्थिर SemVer (git `main` होइन) |
-| `cheaperinference/nexusai` | `3.8.54` | ~ 530 MB संकुचित | GitOps को लागि यो वर्गको ट्याग पिन गर्नुहोस्         |
+| `kumarsumit68439-code/nexusai` | `latest` | ~ 530 MB संकुचित | उच्चतम** प्रकाशित** स्थिर SemVer (git `main` होइन) |
+| `kumarsumit68439-code/nexusai` | `3.8.54` | ~ 530 MB संकुचित | GitOps को लागि यो वर्गको ट्याग पिन गर्नुहोस्         |
 
-एउटै छविहरू तीन भण्डारहरूमा प्रकाशित हुन्छन्, समान प्रति-आर्किटेक्चर डाइजेस्टको साथ: `cheaperinference/nexusai` (Docker हब, सस्तो अनुमान संगठन, 3.8.53 मा), `ghcr.io/cheaper-inference/nexusai` र लिगेसी `diegosouzapw/nexusai`, जसले यसको पुल इतिहास राख्छ र अझै पनि प्रत्येक रिलीज प्राप्त गर्दछ। अवस्थित `diegosouzapw/nexusai` परिनियोजनहरू अद्यावधिक गरिरहन्छन्; छवि नाम परिवर्तन वैकल्पिक छ। तलको `:next` / `:next-web` पूर्व-रिलीज च्यानल `diegosouzapw/nexusai` र GHCR मा मात्र प्रकाशित छ।
+एउटै छविहरू तीन भण्डारहरूमा प्रकाशित हुन्छन्, समान प्रति-आर्किटेक्चर डाइजेस्टको साथ: `kumarsumit68439-code/nexusai` (Docker हब, सस्तो अनुमान संगठन, 3.8.53 मा), `ghcr.io/cheaper-inference/nexusai` र लिगेसी `kumarsumit68439-code/nexusai`, जसले यसको पुल इतिहास राख्छ र अझै पनि प्रत्येक रिलीज प्राप्त गर्दछ। अवस्थित `kumarsumit68439-code/nexusai` परिनियोजनहरू अद्यावधिक गरिरहन्छन्; छवि नाम परिवर्तन वैकल्पिक छ। तलको `:next` / `:next-web` पूर्व-रिलीज च्यानल `kumarsumit68439-code/nexusai` र GHCR मा मात्र प्रकाशित छ।
 
 बहु-प्लेटफर्म म्यानिफेस्ट: `linux/amd64` + `linux/arm64` नेटिभ (Apple Silicon, AWS Graviton, Raspberry Pi)। Docker मिल्दो वास्तुकला स्वचालित रूपमा चयन गर्दछ; यदि तपाईलाई ARM होस्टहरूमा AMD64 इमुलेशन जबरजस्ती गर्न आवश्यक छ भने `--platform linux/amd64` पास गर्नुहोस्।
 
@@ -501,8 +501,8 @@ NexusAI स्थिर रिलीजहरू, सक्रिय रिल�
 `next` च्यानल हालको पूर्वनिर्धारित `release/v*` शाखामा प्रत्येक धक्कामा पुन: निर्माण गरिन्छ र AMD64 र ARM64 दुवैका लागि प्रकाशित हुन्छ। पुरानो मर्मत शाखाहरूले यसलाई अधिलेखन गर्न सक्दैन। च्यानलले अर्को स्थिर ट्याग काट्नु अघि सक्रिय रिलीज शाखामा मर्ज भएका समाधानहरूको लागि तान्न मिल्ने छवि प्रदान गर्दछ।
 
 ```bash
-docker pull diegosouzapw/nexusai:next
-docker pull diegosouzapw/nexusai:next-web
+docker pull kumarsumit68439-code/nexusai:next
+docker pull kumarsumit68439-code/nexusai:next-web
 ```
 
 Docker रचनाको लागि, चयन गरिएको प्रोफाइलद्वारा प्रयोग गरिएको छवि ट्यागलाई ओभरराइड गर्नुहोस्, त्यसपछि सेवालाई तान्नुहोस् र पुन: सिर्जना गर्नुहोस्:
@@ -510,7 +510,7 @@ Docker रचनाको लागि, चयन गरिएको प्र�
 ```yaml
 services:
   nexusai:
-    image: diegosouzapw/nexusai:next
+    image: kumarsumit68439-code/nexusai:next
 ```
 
 ```bash
@@ -523,14 +523,14 @@ docker compose up -d
 `next` एक फ्लोटिंग पूर्व-रिलीज च्यानल हो। यो सक्रिय रिलीज शाखामा कुनै पनि धक्का मा परिवर्तन हुन सक्छ र छ** उत्पादन प्रयोगको लागि समर्थित छैन** । विशिष्ट निर्माण मूल्याङ्कन गर्दा छवि डाइजेस्ट पिन गर्नुहोस्:
 
 ```bash
-docker pull diegosouzapw/nexusai:next
-docker image inspect diegosouzapw/nexusai:next --format '{{index .RepoDigests 0}}'
+docker pull kumarsumit68439-code/nexusai:next
+docker image inspect kumarsumit68439-code/nexusai:next --format '{{index .RepoDigests 0}}'
 ```
 
 परीक्षण गर्नु अघि, NexusAI डाटा भोल्युम वा बाइन्ड-माउन्ट गरिएको डाटा डाइरेक्टरी ब्याकअप गर्नुहोस्। रोल ब्याक गर्न, पहिले प्रयोग गरिएको स्थिर संस्करण पुनर्स्थापना गर्नुहोस् वा डाइजेस्ट गर्नुहोस् र कन्टेनर पुन: सिर्जना गर्नुहोस्:
 
 ```bash
-docker pull cheaperinference/nexusai:<stable-version>
+docker pull kumarsumit68439-code/nexusai:<stable-version>
 docker compose up -d
 ```
 
@@ -655,7 +655,7 @@ spec:
 
 `preStop` sleep ले kube लाई SIGTERM अघि सेवा अन्त्य बिन्दुहरू छोड्न दिन्छ** नयाँ** ट्राफिकले मृत्यु प्रक्रियालाई हिट गर्न रोक्छ। इन-फ्लाइट `/v1/responses` SSE हेवीवेट भर्ना पट्टाहरू (#11015) मार्फत `SHUTDOWN_TIMEOUT_MS` (पूर्वनिर्धारित 30s) सम्म निकालिन्छ। नयाँ अनुरोधहरू जुन अझै प्रक्रियामा पुग्छन् `503` + `Retry-After: 5` प्राप्त गर्नुहोस्। प्रतिस्थापन तयार नभएसम्म खाली-अन्तबिन्दु अन्तराल पुन: सिर्जना गर्नुहोस् हार्ड आउटेज — रहन्छ जुन SQLite टोपोलोजी हो, प्रोब गलत कन्फिगरेसन होइन।
 
-बाह्य Postgres / बहु-लेखक HA हो** होइन** एक दस्तावेज स्टक मार्ग। यदि तपाइँलाई HA चाहिन्छ भने, एकल प्रतिकृति राख्नुहोस् वा परियोजनाले परीक्षण गरेको र छुट्टै दस्तावेजीकरण गरेको टोपोलोजी चलाउनुहोस्। Postgres/MySQL काम [#8075](https://github.com/cheaper-inference/NexusAI/issues/8075) मा रहन्छ। त्यो जहाज सम्म, गुणन गर्न एक मात्र समर्थित तरिका** ठूलो** `/v1/responses` क्षमता N स्वतन्त्र प्रक्रियाहरू (अर्को खण्ड) हो, एक भोल्युममा `replicas > 1` होइन।
+बाह्य Postgres / बहु-लेखक HA हो** होइन** एक दस्तावेज स्टक मार्ग। यदि तपाइँलाई HA चाहिन्छ भने, एकल प्रतिकृति राख्नुहोस् वा परियोजनाले परीक्षण गरेको र छुट्टै दस्तावेजीकरण गरेको टोपोलोजी चलाउनुहोस्। Postgres/MySQL काम [#8075](https://github.com/kumarsumit68439-code/nexus-ai/issues/8075) मा रहन्छ। त्यो जहाज सम्म, गुणन गर्न एक मात्र समर्थित तरिका** ठूलो** `/v1/responses` क्षमता N स्वतन्त्र प्रक्रियाहरू (अर्को खण्ड) हो, एक भोल्युममा `replicas > 1` होइन।
 
 ## स्केल-आउट: N स्वतन्त्र प्रक्रियाहरू
 
@@ -665,11 +665,11 @@ spec:
 
 निष्क्रिय उदाहरणले पुन:ताजा आवश्यक हुँदा जडान पुन: पढ्छ र फरक, अप्रत्याशित पहुँच टोकन मात्र अपनाउछ। अन्यथा जडानको म्याद समाप्त वा निष्क्रिय नगरीकन वा रिफ्रेस-ब्रेकर असफलताको गणना नगरी रिफ्रेस असक्षम गरिएको छ। वास्तविक अपस्ट्रीम प्रमाणीकरण विफलताहरूले अझै पनि सामान्य विफलता लेखा, घातीय कूलडाउन र सामान्य ग्राहक त्रुटि प्रयोग गर्दछ; खाता निष्क्रियता स्थायी रहन्छ। पहुँच टोकनहरूको म्याद समाप्त हुनु अघि मालिकको घुमाइएको टोकनहरू सिंक्रोनाइज गर्नुहोस् (पूर्वनिर्धारित सक्रिय रिफ्रेस लिड पाँच मिनेट हो), वा Codex प्रमाणीकरण फाइल पुन: आयात गर्नुहोस्। निष्क्रिय आयातहरूले टोकन अन्तिम बिन्दुमा प्रमाणीकरण नगरी आपूर्ति टोकनहरू भण्डारण गर्दछ। म्यानुअल dashboard/API रिफ्रेसले `409 refresh_disabled` फर्काउँछ; नयाँ OAuth लगइनहरू अपरिवर्तित छन्। [वातावरण सन्दर्भ](../reference/ENVIRONMENT.md#passive-codex-token-refresh) हेर्नुहोस्।
 
-एक नोड प्रक्रिया हो** एउटा V8 हिप** । दुई ओभरल्यापिङ ~ 3 MiB / ~ 750k-टोकन कोडिङ-एजेन्ट `POST /v1/responses` (RTK + Caveman) ले त्यो ढेर ~ 12 Gi (`FATAL ERROR: Reached heap limit`) मा रद्द गर्छ र 16 Gi cgroup OOM गर्न सक्छ। [#7849](https://github.com/cheaper-inference/NexusAI/issues/7849) हेर्नुहोस्। त्यो मापन ए** मेमोरी-बजेट** चेतावनी, दुई समवर्ती लामो `/v1/responses` को उत्पादन हार्ड-अधिकतम होइन। हेवीवेट च्याट प्रवेशलाई पहिले नै आकारको प्रक्रियामा उही V8/cgroup छत — बाट ओभरराइड गर्दै (वा लिगेसी `NEXUSAI_CHAT_MAX_HEAVY_IN_FLIGHT` अनुरोध-गणना क्याप सेट गर्दै) बाट आकारको स्वत: व्युत्पन्न इन्जेस्ट बाइट बजेट (`NEXUSAI_CHAT_MAX_INFLIGHT_BYTES`, `src/shared/middleware/admissionBudget.ts`) द्वारा गेट गरिएको छ। सानो च्याटहरू, `/healthz`, `/v1/models`, र MCP हुन्** होइन** त्यो टोपी मा।
+एक नोड प्रक्रिया हो** एउटा V8 हिप** । दुई ओभरल्यापिङ ~ 3 MiB / ~ 750k-टोकन कोडिङ-एजेन्ट `POST /v1/responses` (RTK + Caveman) ले त्यो ढेर ~ 12 Gi (`FATAL ERROR: Reached heap limit`) मा रद्द गर्छ र 16 Gi cgroup OOM गर्न सक्छ। [#7849](https://github.com/kumarsumit68439-code/nexus-ai/issues/7849) हेर्नुहोस्। त्यो मापन ए** मेमोरी-बजेट** चेतावनी, दुई समवर्ती लामो `/v1/responses` को उत्पादन हार्ड-अधिकतम होइन। हेवीवेट च्याट प्रवेशलाई पहिले नै आकारको प्रक्रियामा उही V8/cgroup छत — बाट ओभरराइड गर्दै (वा लिगेसी `NEXUSAI_CHAT_MAX_HEAVY_IN_FLIGHT` अनुरोध-गणना क्याप सेट गर्दै) बाट आकारको स्वत: व्युत्पन्न इन्जेस्ट बाइट बजेट (`NEXUSAI_CHAT_MAX_INFLIGHT_BYTES`, `src/shared/middleware/admissionBudget.ts`) द्वारा गेट गरिएको छ। सानो च्याटहरू, `/healthz`, `/v1/models`, र MCP हुन्** होइन** त्यो टोपी मा।
 
 ### एक-प्रक्रिया: दुई भन्दा बढी लामो `/v1/responses`
 
-ए** स्वस्थ** प्रक्रिया ( `NEXUSAI_CHAT_ADMISSION_HEAP_SHED_RATIO` तलको ढेर, पूर्वनिर्धारित `0.75`)** हुन सक्छ** प्रक्रिया-वाइड इनफ्लाइट-बाइट बजेट (`NEXUSAI_CHAT_MAX_INFLIGHT_BYTES` / #10110) अझै कोठा हुँदा दुई भन्दा बढी समवर्ती लामो `POST /v1/responses` चलाउनुहोस्। `NEXUSAI_CHAT_LARGE_BODY_BYTES` (पूर्वनिर्धारित 256 KiB) मा वा माथिका निकायहरूले संरचना-भारी अनुरोधहरूको रूपमा उही हेवीवेट लीज लिन्छन् र उही [#10437](https://github.com/cheaper-inference/NexusAI/pull/10437) `tryAcquireHealthyHeadroom` एस्केप (`NEXUSAI_CHAT_ADMISSION_HEALTHY_HEADROOM`) प्रयोग गर्छन्। दशौं समवर्ती लामो SSE क्लाइन्टहरू (अपरेटरहरूलाई प्राय: 40-50 चाहिन्छ) हो** मेमोरी-बजेट** प्रश्न — आकार ढेर + primary/headroom स्लट + `NEXUSAI_CHAT_MAX_INFLIGHT_BYTES` — कडा "अधिकतम 2" उत्पादन सीमा होइन। एक दबाइको हिप अझै पनि पुन: प्रयास गर्न मिल्ने `503` सँग सेड हुन्छ त्यसैले #7849 फिर्ता हुँदैन।
+ए** स्वस्थ** प्रक्रिया ( `NEXUSAI_CHAT_ADMISSION_HEAP_SHED_RATIO` तलको ढेर, पूर्वनिर्धारित `0.75`)** हुन सक्छ** प्रक्रिया-वाइड इनफ्लाइट-बाइट बजेट (`NEXUSAI_CHAT_MAX_INFLIGHT_BYTES` / #10110) अझै कोठा हुँदा दुई भन्दा बढी समवर्ती लामो `POST /v1/responses` चलाउनुहोस्। `NEXUSAI_CHAT_LARGE_BODY_BYTES` (पूर्वनिर्धारित 256 KiB) मा वा माथिका निकायहरूले संरचना-भारी अनुरोधहरूको रूपमा उही हेवीवेट लीज लिन्छन् र उही [#10437](https://github.com/kumarsumit68439-code/nexus-ai/pull/10437) `tryAcquireHealthyHeadroom` एस्केप (`NEXUSAI_CHAT_ADMISSION_HEALTHY_HEADROOM`) प्रयोग गर्छन्। दशौं समवर्ती लामो SSE क्लाइन्टहरू (अपरेटरहरूलाई प्राय: 40-50 चाहिन्छ) हो** मेमोरी-बजेट** प्रश्न — आकार ढेर + primary/headroom स्लट + `NEXUSAI_CHAT_MAX_INFLIGHT_BYTES` — कडा "अधिकतम 2" उत्पादन सीमा होइन। एक दबाइको हिप अझै पनि पुन: प्रयास गर्न मिल्ने `503` सँग सेड हुन्छ त्यसैले #7849 फिर्ता हुँदैन।
 
 को** हिपहरू गुणा गर्नुहोस्** (स्वतन्त्र V8 पुराना-स्थानहरू)** आज** :
 
@@ -690,7 +690,7 @@ spec:
 ```yaml
 services:
   nexusai-a:
-    image: diegosouzapw/nexusai:3.8.49
+    image: kumarsumit68439-code/nexusai:3.8.49
     environment:
       DATA_DIR: /app/data
       NEXUSAI_MEMORY_MB: "12288"
@@ -699,7 +699,7 @@ services:
     volumes: [nexusai-a-data:/app/data]
     ports: ["20128:20128"]
   nexusai-b:
-    image: diegosouzapw/nexusai:3.8.49
+    image: kumarsumit68439-code/nexusai:3.8.49
     environment:
       DATA_DIR: /app/data
       NEXUSAI_MEMORY_MB: "12288"
@@ -712,7 +712,7 @@ volumes:
   nexusai-b-data:
 ```
 
-इन-प्रक्रिया घनत्व ( HTTP आइसोलेट बन्द कम्प्रेसन) [#11023](https://github.com/cheaper-inference/NexusAI/issues/11023) हो। साझा टिकाऊ अवस्था मा एक तार्किक क्लस्टर [#8075](https://github.com/cheaper-inference/NexusAI/issues/8075) हो।
+इन-प्रक्रिया घनत्व ( HTTP आइसोलेट बन्द कम्प्रेसन) [#11023](https://github.com/kumarsumit68439-code/nexus-ai/issues/11023) हो। साझा टिकाऊ अवस्था मा एक तार्किक क्लस्टर [#8075](https://github.com/kumarsumit68439-code/nexus-ai/issues/8075) हो।
 
 ## Gemini Docker भित्र क्षेत्रीय त्रुटिहरू
 
@@ -735,7 +735,7 @@ docker compose exec nexusai node -e 'require("node:dns").lookup("generativelangu
 
 ### होस्ट-स्तर वैकल्पिक: काम गर्ने IPv6 र समाधानकर्ता नीति
 
-[#12762](https://github.com/cheaper-inference/NexusAI/issues/12762) को रिपोर्टरले कन्टेनर IPv6 सक्षम गरेर र glibc ठेगाना चयन परिवर्तन गरेर उनीहरूको वातावरणमा पहुँच पुनर्स्थापित गर्यो। यसलाई वातावरण-विशिष्ट विकल्पको रूपमा व्यवहार गर्नुहोस्। रिजोल्भर प्राथमिकताहरू समायोजन गर्नु अघि काम गर्ने होस्ट IPv6, कन्टेनर egress/routing र फायरवाल नियमहरू पुष्टि गर्नुहोस्। एक निजी ULA ठेगाना आफैले सार्वजनिक IPv6 जडान स्थापित गर्दैन।
+[#12762](https://github.com/kumarsumit68439-code/nexus-ai/issues/12762) को रिपोर्टरले कन्टेनर IPv6 सक्षम गरेर र glibc ठेगाना चयन परिवर्तन गरेर उनीहरूको वातावरणमा पहुँच पुनर्स्थापित गर्यो। यसलाई वातावरण-विशिष्ट विकल्पको रूपमा व्यवहार गर्नुहोस्। रिजोल्भर प्राथमिकताहरू समायोजन गर्नु अघि काम गर्ने होस्ट IPv6, कन्टेनर egress/routing र फायरवाल नियमहरू पुष्टि गर्नुहोस्। एक निजी ULA ठेगाना आफैले सार्वजनिक IPv6 जडान स्थापित गर्दैन।
 
 कम्पोजको पूर्वनिर्धारित नेटवर्कमा पहिले नै संलग्न गरिएका सेवाहरूको लागि, यो टुक्राले त्यो नेटवर्कमा IPv6 सक्षम गर्दछ; तपाईंको बाँकी सेवा, पोर्ट, भोल्युम र कन्फिगरेसन कायम राख्नुहोस्:
 

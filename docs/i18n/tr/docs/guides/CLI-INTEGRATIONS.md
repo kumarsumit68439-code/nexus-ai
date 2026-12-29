@@ -242,7 +242,7 @@ Her iki form da bir 5dive yazar** kimlik doğrulama profili** ve bu profile bağ
 
 API anahtarı 5dive'a teslim edildi** standart** (`--api-key=-`), bu nedenle `ps` çıktısında hiçbir zaman görünmez.
 
-Profili bir NexusAI doğrultma** karma** Filo sağlayıcının yük devretmesine neden olan şey tek bir model yerine: [#11578](https://github.com/cheaper-inference/NexusAI/issues/11578) kaydedilen çalıştırmanın ortasında birincil uç nokta sert bir şekilde çöktüğünde, aracı geri dönüşte kalan adımlarını tamamladı ve kesintiyi asla yüzeye çıkarmadı.
+Profili bir NexusAI doğrultma** karma** Filo sağlayıcının yük devretmesine neden olan şey tek bir model yerine: [#11578](https://github.com/kumarsumit68439-code/nexus-ai/issues/11578) kaydedilen çalıştırmanın ortasında birincil uç nokta sert bir şekilde çöktüğünde, aracı geri dönüşte kalan adımlarını tamamladı ve kesintiyi asla yüzeye çıkarmadı.
 
 ---
 

@@ -920,8 +920,8 @@ duplikációmentes listáját. Öt csatorna létezik, amelyeket az alábbi sorre
 
 Mind az öt csatorna egyesítésre kerül, a két fejlécet is beleértve: ha az
 `x-nexusai-disabled-guardrails` és az `x-disabled-guardrails` fejlécet is elküldik, akkor a rendszer a listáik unióját hagyja ki, és egy üres modern fejléc többé nem rejti el a korábbi fejlécet
-([#16412](https://github.com/cheaper-inference/NexusAI/issues/16412), javítva itt:
-[#16805](https://github.com/cheaper-inference/NexusAI/pull/16805)).
+([#16412](https://github.com/kumarsumit68439-code/nexus-ai/issues/16412), javítva itt:
+[#16805](https://github.com/kumarsumit68439-code/nexus-ai/pull/16805)).
 
 Az értékek lehetnek karakterláncokat tartalmazó tömbök vagy vesszővel elválasztott karakterláncok; a nevek levágásra kerülnek,
 és kisbetűs kebab-case formára normalizálódnak (`pii_masker` → `pii-masker`), az üres elemek pedig törlődnek. Az eredmény a
@@ -934,15 +934,15 @@ A letiltási lista csak a **registryre** van hatással. A promptinjektálás `bl
 a promptinjektálást védő middleware (`src/middleware/promptInjectionGuard.ts`) a
 `evaluatePromptInjection()` függvényt a hívó által vezérelt letiltási lista nélkül hívja meg (az általa korábban használt, fölösleges
 `resolveDisabledGuardrails({ body })` hívást eltávolították itt:
-[#16934](https://github.com/cheaper-inference/NexusAI/pull/16934)), ezért egy olyan kérés, amely letiltja a
+[#16934](https://github.com/kumarsumit68439-code/nexus-ai/pull/16934)), ezért egy olyan kérés, amely letiltja a
 `prompt-injection` guardrailt, `block` módban továbbra is elutasításra kerül. Ez szándékos. A letiltási csatornákat a hívó
 vezérli (kérés törzse, metaadatok, fejlécek), és a hívó nem kapcsolhat ki egy olyan biztonsági vezérlőt, amelyet az üzemeltető
 beállított
-([#16413](https://github.com/cheaper-inference/NexusAI/issues/16413)). A
-[#16412](https://github.com/cheaper-inference/NexusAI/issues/16412) által bevezetett fejlécunió csak azt módosítja,
+([#16413](https://github.com/kumarsumit68439-code/nexus-ai/issues/16413)). A
+[#16412](https://github.com/kumarsumit68439-code/nexus-ai/issues/16412) által bevezetett fejlécunió csak azt módosítja,
 hogy mely registry-guardrailek kerülnek kihagyásra; nem teszi lehetővé, hogy az ügyfél megkerülje a middleware-t. A kötelező,
 kulcsonkénti és csoportonkénti guardrail-házirendeket a v4-es RFC követi nyomon:
-[#16417](https://github.com/cheaper-inference/NexusAI/issues/16417).
+[#16417](https://github.com/kumarsumit68439-code/nexus-ai/issues/16417).
 Lásd: [Lefedettség és korlátok](#coverage-and-limits).
 
 ## Végrehajtási sorrend
@@ -998,7 +998,7 @@ megváltozásakor ezeket a teszteket szándékosan kell frissíteni.
   saját `evaluatePromptInjection()` hívásával értékeli a promptinjekciót, és nem ad át
   hívó által vezérelt letiltási listát. A `block` mód kötelező határ, amelyet a hívó által
   vezérelt letiltások nem kerülhetnek meg, beleértve a csevegési útvonalakat is
-  ([#16413](https://github.com/cheaper-inference/NexusAI/issues/16413)). A
+  ([#16413](https://github.com/kumarsumit68439-code/nexus-ai/issues/16413)). A
   `prompt-injection` letiltása csak a regiszter védőkorlátját hagyja ki.
 
 ### Mi látja a választ a post-call feldolgozás előtt
@@ -1009,7 +1009,7 @@ gyorsítótárba mentés.
 
 - A **memória kinyerése** és az **eszközök végrehajtása** még azelőtt látja a választ,
   hogy a post-call védőkorlátok átírhatnák vagy blokkolhatnák azt. A
-  [#16401](https://github.com/cheaper-inference/NexusAI/pull/16401) óta a memória
+  [#16401](https://github.com/kumarsumit68439-code/nexus-ai/pull/16401) óta a memória
   kinyerése az `PII_RESPONSE_SANITIZATION` bekapcsolt állapotában a kinyert szöveget
   átadja a `sanitizePII` számára (streamelt és nem streamelt esetben egyaránt), azonban
   azt a választ, amelyet a post-call később blokkol, a memória és az eszközök így is
@@ -1123,7 +1123,7 @@ A szövegkivonás (`extractMessageContents`) `messages`/`input`/`prompt`/`query`
 az OWASP-LLM korpuszt `INJECTION_GUARD_MODE=block` módban; a garak teszteket futtat (titkos kulcs nélkül kihagyja).
 A `moderations` az egységesség miatt szerepel. A blokkolási mód kötelező határ: az `evaluatePromptInjection()`
 figyelmen kívül hagyja a middleware által átadott kérésenkénti letiltási listát, ezért a
-`disabledGuardrails` nem mentesít egyetlen útvonalat sem ez alól ([#16413](https://github.com/cheaper-inference/NexusAI/issues/16413)).
+`disabledGuardrails` nem mentesít egyetlen útvonalat sem ez alól ([#16413](https://github.com/kumarsumit68439-code/nexus-ai/issues/16413)).
 
 Az éjszakai munkafolyamat (`.github/workflows/nightly-llm-security.yml`, cron és manuális
 indítás) két feladatot tartalmaz:

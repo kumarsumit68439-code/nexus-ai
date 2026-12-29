@@ -192,7 +192,7 @@ Awọn aaye ifọwọkan:
 
 - `open-sse/executors/antigravity.ts` — `process.env.ANTIGRAVITY_CREDITS`
 - `src/lib/oauth/providers/antigravity.ts` — ẹrí Plumbing
-- Iroyin iṣẹlẹ atilẹba: ijiroro [#1183](https://github.com/cheaper-inference/NexusAI/discussions/1183)
+- Iroyin iṣẹlẹ atilẹba: ijiroro [#1183](https://github.com/kumarsumit68439-code/nexus-ai/discussions/1183)
 
 ### Iyan Go TLS sidecar fun profaili `cli`
 

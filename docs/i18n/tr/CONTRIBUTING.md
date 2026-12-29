@@ -27,7 +27,7 @@ kapsamı ve uzlaştırma adımlarıyla eşleştirir.
 ### Klonla ve Yükle
 
 ```bash
-git clone https://github.com/cheaper-inference/NexusAI.git
+git clone https://github.com/kumarsumit68439-code/nexus-ai.git
 cd NexusAI
 npm ci --ignore-scripts
 npm run setup:dev
@@ -408,7 +408,7 @@ Model tanımlarını `open-sse/config/providerRegistry.ts` dosyasına ekleyin.
 
 6. PR açın ve açıklamasına `Closes #<issue>` ekleyin.
 
-[Ücretsiz planda yapılan bir değişikliği bildirin](https://github.com/cheaper-inference/NexusAI/issues/new?template=free_tier_change.yml). Sorun yazma etkinleştirildiğinde, günlük algılayıcı herkesin alabileceği `catalog-drift` sorunlarını açar.
+[Ücretsiz planda yapılan bir değişikliği bildirin](https://github.com/kumarsumit68439-code/nexus-ai/issues/new?template=free_tier_change.yml). Sorun yazma etkinleştirildiğinde, günlük algılayıcı herkesin alabileceği `catalog-drift` sorunlarını açar.
 
 ---
 
@@ -447,4 +447,4 @@ Ardından `dist/` dizinini uzak `app/` dizinine rsync ile aktaran `/deploy-vps-*
 - **API Referansı** : Bkz [`docs/reference/API_REFERENCE.md`](docs/reference/API_REFERENCE.md)
 - **Güvenlik belgeleri** : [`docs/security/CLI_TOKEN.md`](docs/security/CLI_TOKEN.md), [`docs/security/ROUTE_GUARD_TIERS.md`](docs/security/ROUTE_GUARD_TIERS.md), [`docs/security/ERROR_SANITIZATION.md`](docs/security/ERROR_SANITIZATION.md), [`docs/security/PUBLIC_CREDS.md`](docs/security/PUBLIC_CREDS.md)
 - **İşlem belgeleri** : [`docs/ops/SQLITE_RUNTIME.md`](docs/ops/SQLITE_RUNTIME.md)
-- **Sorunlar** : [github.com/cheaper-inference/NexusAI/issues](https://github.com/cheaper-inference/NexusAI/issues)
+- **Sorunlar** : [github.com/kumarsumit68439-code/nexus-ai/issues](https://github.com/kumarsumit68439-code/nexus-ai/issues)

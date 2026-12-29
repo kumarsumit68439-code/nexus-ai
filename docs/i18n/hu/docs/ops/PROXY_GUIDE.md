@@ -276,7 +276,7 @@ Ez egyszer történik meg a frissítés utáni első indításkor. Használja `m
 
 ## 1proxy Ingyenes proxy piactér
 
-> 🆕** Közreműködött: [@oyi77](https://github.com/oyi77)** — PR [#1847](https://github.com/cheaper-inference/NexusAI/pull/1847) ( [#1788](https://github.com/cheaper-inference/NexusAI/issues/1788) probléma)
+> 🆕** Közreműködött: [@oyi77](https://github.com/oyi77)** — PR [#1847](https://github.com/kumarsumit68439-code/nexus-ai/pull/1847) ( [#1788](https://github.com/kumarsumit68439-code/nexus-ai/issues/1788) probléma)
 
 NexusAI integrálódik a** [1 proxy](https://1proxy-api.aitradepulse.com)** közösségi platform, amelyhez hozzáférést biztosít** több száz ingyenes, ellenőrzött proxy** a világ minden tájáról. Ez tökéletes azoknak a felhasználóknak, akik nem rendelkeznek saját proxy infrastruktúrával.
 

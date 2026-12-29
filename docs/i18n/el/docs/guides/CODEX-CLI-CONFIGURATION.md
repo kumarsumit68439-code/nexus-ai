@@ -480,7 +480,7 @@ codex debug models --bundled       # παράθεση του ενσωματωμ�
 | Η περίοδος λειτουργίας συνεχίζει να αλλάζει λογαριασμούς / Η συνέχεια της προσωρινής μνήμης προτροπής χάνεται μεταξύ των στροφών | Η συνάφεια συνεδρίας TTL είναι `0` (απενεργοποιημένη)                            | `sessionAffinityTtlMs`   |
 | Η σύνδεση σβήνει στη μέση του συλλογισμού χωρίς καμία προτροπή προς τον πελάτη                                                   | Ο φύλακας σε αδράνεια ροής ενεργοποιήθηκε μετά από 10 λεπτά χωρίς τεμάχιο ανάντη | `STREAM_IDLE_TIMEOUT_MS` |
 
-Σχετικές συζητήσεις: [#7126](https://github.com/cheaper-inference/NexusAI/discussions/7126) (μακροχρόνιες πτώσεις εργασιών), [#5718](https://github.com/cheaper-inference/NexusAI/discussions/5718) (γιατί η συνάφεια απενεργοποιείται από προεπιλογή). Παρακολούθηση: [#7287](https://github.com/cheaper-inference/NexusAI/issues/7287).
+Σχετικές συζητήσεις: [#7126](https://github.com/kumarsumit68439-code/nexus-ai/discussions/7126) (μακροχρόνιες πτώσεις εργασιών), [#5718](https://github.com/kumarsumit68439-code/nexus-ai/discussions/5718) (γιατί η συνάφεια απενεργοποιείται από προεπιλογή). Παρακολούθηση: [#7287](https://github.com/kumarsumit68439-code/nexus-ai/issues/7287).
 
 ### 1. Συνάφεια συνεδρίας — καρφιτσώστε μία συνομιλία σε έναν λογαριασμό
 

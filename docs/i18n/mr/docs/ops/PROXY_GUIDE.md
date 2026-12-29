@@ -275,7 +275,7 @@ Legacy key_value store → proxy_registry + proxy_assignments
 
 ## 1प्रॉक्सी फ्री प्रॉक्सी मार्केटप्लेस
 
-> 🆕** [@oyi77](https://github.com/oyi77) द्वारे योगदान दिले** — PR [#1847](https://github.com/cheaper-inference/NexusAI/pull/1847) (अंक [#1788](https://github.com/cheaper-inference/NexusAI/issues/1788) )
+> 🆕** [@oyi77](https://github.com/oyi77) द्वारे योगदान दिले** — PR [#1847](https://github.com/kumarsumit68439-code/nexus-ai/pull/1847) (अंक [#1788](https://github.com/kumarsumit68439-code/nexus-ai/issues/1788) )
 
 NexusAI सह समाकलित होते** [1 प्रॉक्सी](https://1proxy-api.aitradepulse.com)** प्रवेश प्रदान करण्यासाठी समुदाय मंच** शेकडो विनामूल्य, प्रमाणित प्रॉक्सी** जगभरातून. ज्या वापरकर्त्यांची स्वतःची प्रॉक्सी इन्फ्रास्ट्रक्चर नाही त्यांच्यासाठी हे योग्य आहे.
 

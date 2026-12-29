@@ -36,7 +36,7 @@ npm run test:e2e           # na zaɓi ne amma ana ba da shawara
 
 `npm-publish.yml` buga ta** npm Amintaccen Bugawa (OIDC)** ta tsohuwa: aikin `stage-npm` (github-hosted) yana musanya alamar GitHub's id-token don ɗan gajeren lokacin npm don wannan gudu — babu alamar npm mai tsayi a cikin sirrin ma'ajiyar, babu saurin 2FA, tabbatarwa a haɗe. Wato ketare takunkumin npm yanzu da alamun da suka tsallake 2FA ke yin ritaya; yana mayar da cikakken atomatik kwarara aikin yana da har zuwa v3.8.48 yayin da yake kiyaye garantin WS1.3 (alamar da aka leke ba za ta iya buga shi kaɗai ba — babu alama).
 
-**Saitin lokaci ɗaya (mai shi):** npmjs.com → kunshin `nexusai` → Saitunan → _Trusted Publisher_ → GitHub: mai shi `diegosouzapw`, repo `NexusAI`, aikin aiki `npm-publish.yml` (muhalli: babu). Har sai wannan ya wanzu, matakin atomatik ya kasa tare da `ENEEDAUTH`: sake aikawa da `publish_mode=staged` (a ƙasa) ko `direct`.
+**Saitin lokaci ɗaya (mai shi):** npmjs.com → kunshin `nexusai` → Saitunan → _Trusted Publisher_ → GitHub: mai shi `kumarsumit68439-code`, repo `NexusAI`, aikin aiki `npm-publish.yml` (muhalli: babu). Har sai wannan ya wanzu, matakin atomatik ya kasa tare da `ENEEDAUTH`: sake aikawa da `publish_mode=staged` (a ƙasa) ko `direct`.
 
 Aika `npm-publish.yml` akan ɗan takara ref tare da `dry_run=true` don inganta kwal ɗinsa da shigar da matrix ba tare da bugawa ba. Ƙaddamar da gudu ta rubuta SHA-256.
 
@@ -59,9 +59,9 @@ Gudun aiki na npm-buga ba ya bugawa kai tsaye: yana yin takalmin ƙwallon ƙwall
 
 **Docker Hub `latest` (da ake buƙata akan kowane tsayayyen SemVer ):** aikin `docker-publish` dole ne ya sanya alama** duka biyu** `X.Y.Z` kuma, lokacin da `should-promote-latest.sh` ya yarda wannan shine mafi girman tsayayyen SemVer, `:latest` tare da** iri guda** . Bayan aikin: Hub `latest` narkewa yayi daidai da sabon narkar SemVer kuma `last_updated` ya motsa. Kar a bar `:latest` akan ginin da aka dade yayin sakin bayanan suna magana game da gyare-gyare waɗanda kawai ke kan git. Rubuta saurin farawa amfani da `:latest`; GitOps ya kamata ya ci gaba da pinning `X.Y.Z`. Duba [tashoshin sakin Docker](../guides/DOCKER_GUIDE.md#release-channels) da #10317.
 
-**ma'ajiyar kungiyar Docker Hub (`cheaperinference/nexusai`):** Docker Hub ba zai iya matsar da ma'aji tsakanin wuraren suna ba, don haka `diegosouzapw/nexusai` yana adana tarihin ja da kowane saki, da aikin `mirror-org-dockerhub` na `docker-publish` kowace sigar da aka fitar (da `:latest` lokacin da aka haɓaka) daga `ghcr.io/cheaper-inference/nexusai` zuwa ma'ajiyar kungiya. Yana buƙatar asirin `DOCKERHUB_ORG_USERNAME` / `DOCKERHUB_ORG_TOKEN` ; ba tare da su ba aikin yana tsayawa kore tare da "Docker Hub org madubi ya tsallake" gargadi kuma sauran rajista suna bugawa akai-akai. Don buga sigar da aka saki a can daga baya, gudu** Ayyukan → Mirror Docker hoto zuwa Docker Hub org → Gudun aikin aiki** tare da `version=X.Y.Z` (da `promote_latest` don mafi girman siga): yana kwafin hotunan da ake dasu, babu sake ginawa. An saita wannan bayyani na Docker Hub da hannu: API da ke gyara shi yana watsi da Alamar Samun Ƙungiya. Manna abubuwan da ke cikin `deploy/dockerhub/README.md`, fayil iri ɗaya da buguwar aikin ke aika zuwa `diegosouzapw/nexusai`.
+**ma'ajiyar kungiyar Docker Hub (`kumarsumit68439-code/nexusai`):** Docker Hub ba zai iya matsar da ma'aji tsakanin wuraren suna ba, don haka `kumarsumit68439-code/nexusai` yana adana tarihin ja da kowane saki, da aikin `mirror-org-dockerhub` na `docker-publish` kowace sigar da aka fitar (da `:latest` lokacin da aka haɓaka) daga `ghcr.io/cheaper-inference/nexusai` zuwa ma'ajiyar kungiya. Yana buƙatar asirin `DOCKERHUB_ORG_USERNAME` / `DOCKERHUB_ORG_TOKEN` ; ba tare da su ba aikin yana tsayawa kore tare da "Docker Hub org madubi ya tsallake" gargadi kuma sauran rajista suna bugawa akai-akai. Don buga sigar da aka saki a can daga baya, gudu** Ayyukan → Mirror Docker hoto zuwa Docker Hub org → Gudun aikin aiki** tare da `version=X.Y.Z` (da `promote_latest` don mafi girman siga): yana kwafin hotunan da ake dasu, babu sake ginawa. An saita wannan bayyani na Docker Hub da hannu: API da ke gyara shi yana watsi da Alamar Samun Ƙungiya. Manna abubuwan da ke cikin `deploy/dockerhub/README.md`, fayil iri ɗaya da buguwar aikin ke aika zuwa `kumarsumit68439-code/nexusai`.
 
-Gudun aiki iri ɗaya kuma yana kwafin kowane saki zuwa gadar GHCR kunshin `ghcr.io/diegosouzapw/nexusai` har zuwa 2027-06-30, don haka shigar da har yanzu yana rataye shi a ci gaba da sabuntawa; Fihirisar sa tana ɗauke da bayanin "motsawa zuwa `ghcr.io/cheaper-inference/nexusai`". Yana buƙatar sirrin `GHCR_LEGACY_TOKEN` (alamar samun dama ta sirri na `diegosouzapw` tare da `write:packages`); ba tare da shi ba aikin ya tsallake tare da gargadin "Legacy GHCR madubi ya tsallake".
+Gudun aiki iri ɗaya kuma yana kwafin kowane saki zuwa gadar GHCR kunshin `ghcr.io/kumarsumit68439-code/nexusai` har zuwa 2027-06-30, don haka shigar da har yanzu yana rataye shi a ci gaba da sabuntawa; Fihirisar sa tana ɗauke da bayanin "motsawa zuwa `ghcr.io/cheaper-inference/nexusai`". Yana buƙatar sirrin `GHCR_LEGACY_TOKEN` (alamar samun dama ta sirri na `kumarsumit68439-code` tare da `write:packages`); ba tare da shi ba aikin ya tsallake tare da gargadin "Legacy GHCR madubi ya tsallake".
 
 ### Hoton ɗan takara don sakin daskararre
 
@@ -71,7 +71,7 @@ Gudun aiki iri ɗaya kuma yana kwafin kowane saki zuwa gadar GHCR kunshin `ghcr.
 
 Da zarar aikin aiki ya kai tsohon reshe, [DigitalOcean aikin hoton Kasuwar](../../.github/workflows/digitalocean-marketplace.yml) na iya bin nasara** Buga zuwa Docker Hub** gudu don tsayayye tag. Madaidaicin ma'adanar `DO_MARKETPLACE_AUTO` yana yin kuskure zuwa aikawa da hannu kawai lokacin da aka cire ko `off`. Yi amfani da `build` don hoton hoto da gwajin hayaki HTTPS ko `submit` don aika hoton da aka gwada don bita. Yana gudana ta atomatik tsallake nau'ikan tare da hoto mai gudana.
 
-Aika da hannu tare da sigar saki don sake ginawa. Tsohuwar `submit=false` tana ginawa da gwajin hayaki; `submit=true` kuma sallama. Duk abubuwan da ke haifar da motsi suna buƙatar daidaitawa na narkewa don alamar sakin da `cheaperinference/nexusai:latest`. Duba [kit ɗin hoto](../../deploy/digitalocean/README.md) don takaddun shaida da tabbatar da jeri.
+Aika da hannu tare da sigar saki don sake ginawa. Tsohuwar `submit=false` tana ginawa da gwajin hayaki; `submit=true` kuma sallama. Duk abubuwan da ke haifar da motsi suna buƙatar daidaitawa na narkewa don alamar sakin da `kumarsumit68439-code/nexusai:latest`. Duba [kit ɗin hoto](../../deploy/digitalocean/README.md) don takaddun shaida da tabbatar da jeri.
 
 ## Hanyar Gaggawa ta Hotfix (lakabi `hotfix`)
 
@@ -385,19 +385,19 @@ Gudu bushe bushewar yanke na ainihi yayin daskarewar sakin 3.9.0 har yanzu yana 
 
 ```bash
 # 1. Dry-run on the current tip with rehearsal parameters
-npm run release:dry-run-lts-cut -- --target-version 3.8.58 --previous-tag v3.8.57 \
+npm run release:dry-run-lts-cut -- --target-version 3.8.58 --previous-tag v1.0.0 \
   --advisory freeze,base-green
 
 # 2. Execute against a FORK remote (origin, or any remote whose URL is the canonical
 #    repository, is refused; every step asks for confirmation on the terminal)
 git remote add rehearsal https://github.com/<you>/NexusAI.git
 node scripts/release/dry-run-lts-cut.mjs --execute --remote rehearsal \
-  --target-version 3.8.58 --previous-tag v3.8.57 --advisory freeze,base-green
+  --target-version 3.8.58 --previous-tag v1.0.0 --advisory freeze,base-green
 
 # 3. Exercise the dormant workflows in the fork (workflow_dispatch where the dry-run
 #    reports a canonical-repository pin), then roll back
 node scripts/release/dry-run-lts-cut.mjs --execute --rollback --remote rehearsal \
-  --target-version 3.8.58 --previous-tag v3.8.57 --advisory freeze,base-green
+  --target-version 3.8.58 --previous-tag v1.0.0 --advisory freeze,base-green
 ```
 
 An gina ƙaƙƙarfan ƙaddamarwa tare da git plumbing (ba a taɓa bishiyar mai aiki ba) kuma yana cin karo da fayiloli guda biyar kamar buɗaɗɗen sake zagayowar: `package.json`, `open-sse/package.json`, `electron/package.json`, `package-lock.json` da `docs/openapi.yaml`. Ana buɗe sashen `[4.0.0]` CHANGELOG da madubinsa i18n akan `develop` daga baya, kafin PR na farko. Rubutun baya canza npm dist-tags — sake gwada waɗanda ke kan fakitin karce.
@@ -410,7 +410,7 @@ An gina ƙaƙƙarfan ƙaddamarwa tare da git plumbing (ba a taɓa bishiyar mai a
 gh workflow run preview-artifact.yml -f pr_number=<N>   # or add the `preview-artifact` label
 gh run download <run-id> --name preview-artifact-pr<N>-<sha7> --dir preview
 cd preview && sha256sum -c SHA256SUMS
-gh attestation verify nexusai-*.tgz --repo cheaper-inference/NexusAI
+gh attestation verify nexusai-*.tgz --repo kumarsumit68439-code/nexus-ai
 npm install -g ./nexusai-*.tgz                          # preview install
 ```
 

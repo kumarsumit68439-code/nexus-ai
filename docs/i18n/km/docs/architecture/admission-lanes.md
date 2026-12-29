@@ -84,7 +84,7 @@ lane កម្រិត byte កំណត់ព្រំដែនសម្រា
 
 ## 4. ដំណើរការតែមួយរយៈពេលវែង `/v1/responses` (healthy-headroom)
 
-[#10437](https://github.com/cheaper-inference/NexusAI/pull/10437) បានបន្ថែម `tryAcquireHealthyHeadroom` ដូច្នេះសំណើដែលមានរចនាសម្ព័ន្ធធ្ងន់ទីពីរត្រូវបានទទួលយកនៅពេលដែល heap ខាងក្រោម `NEXUSAI_CHAT_ADMISSION_HEAP_SHED_RATIO`។ ផ្លូវ BYTE ដែលប្រើដោយ `admitChatRequest` (តួ ≥ `NEXUSAI_CHAT_LARGE_BODY_BYTES` លំនាំដើម 256 KiB រួមទាំង `POST /v1/responses`) ប្រើ** ដូចគ្នា** រត់គេចខ្លួន។
+[#10437](https://github.com/kumarsumit68439-code/nexus-ai/pull/10437) បានបន្ថែម `tryAcquireHealthyHeadroom` ដូច្នេះសំណើដែលមានរចនាសម្ព័ន្ធធ្ងន់ទីពីរត្រូវបានទទួលយកនៅពេលដែល heap ខាងក្រោម `NEXUSAI_CHAT_ADMISSION_HEAP_SHED_RATIO`។ ផ្លូវ BYTE ដែលប្រើដោយ `admitChatRequest` (តួ ≥ `NEXUSAI_CHAT_LARGE_BODY_BYTES` លំនាំដើម 256 KiB រួមទាំង `POST /v1/responses`) ប្រើ** ដូចគ្នា** រត់គេចខ្លួន។
 
 នេះគឺជាការគាំទ្រ** ដំណើរការតែមួយ** រូបមន្តសម្រាប់ SSE `/v1/responses` យូរជាងពីរស្របគ្នា : បង្កើន + បឋមដែលមានសុខភាពល្អ - headroom តែនៅឆ្ងាយដូច heap និងដំណើរការទាំងមូល inflight-byte budget (`NEXUSAI_CHAT_MAX_INFLIGHT_BYTES` / #10110) អនុញ្ញាត។ អតិថិជន SSE រាប់សិបនាក់ (40–50) គឺជាសំណួរនៃការចងចាំថវិកា មិនមែនជាដែនកំណត់ផលិតផល "អតិបរមា 2" រឹងនោះទេ។ គំនរសម្ពាធនៅតែស្រក់ជាមួយ `503` ដែលអាចសាកល្បងបាន ដូច្នេះ #7849 មិនត្រឡប់មកវិញទេ។
 

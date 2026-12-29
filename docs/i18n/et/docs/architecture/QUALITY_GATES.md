@@ -523,7 +523,7 @@ Selle taga olevad käsud:
   jätab selle välja, jäetakse see vahele; tõrke korral on väljumiskood 2). Samm
   `changelog` on lubatud valikuliselt (`--with-changelog`, ainult release-profiilis). `--profile=nightly`
   ei puuduta kunagi versiooniväidet. Koos `-- --check`-iga ei kirjutata midagi ning väljutakse koodiga 1, kui mõni fail muutuks või hallatav väärtus vajaks käsitsi muutmist (loetletakse mõlemad); taristu tõrke korral on väljumiskood 2. `--json` kuvab tulemuse JSON-vormingus. Samm `docker-pulls` liidab
-  Docker Hubis olevate `diegosouzapw/nexusai` ja `cheaperinference/nexusai` tõmbamiste arvud ning kirjutab
+  Docker Hubis olevate `kumarsumit68439-code/nexusai` ja `kumarsumit68439-code/nexusai` tõmbamiste arvud ning kirjutab
   vormindatud märgise faili `docs/badges/docker-pulls.json`. `--check` korral jäetakse samm vahele ja
   värskendamine jätkub olemasoleva märgisefailiga muutmata kujul, kui Docker Hubi päring ebaõnnestub.
 - `docs/reference/derived-facts.json` on viimati kasutatud faktide värskenduse hetktõmmis. Seda kirjutab ainult värskendus. README SVG-generaatorid loevad seda ja PR-i ajal võrdlevad ühiktestid kinnitatud dokumentatsiooni ning genereeritud faile sellega — mitte aktiivse koodiga. Komplekti ainus aktiivse koodi võrdlus on „väljalaske värskendus sulgeb tsükli“ failis
@@ -851,7 +851,7 @@ base-red-probleemi. Vahele jäetud mõõtmine jääb DRIFT-olekusse. Selle sisse
 `GH_TOKEN`. Ilma nendeta jäetakse ratchet vahele ja üksus teatab "not measured".
 
 Väljalaske ulatus loeb **hoidla olekut, mida värskendatakse ajakava alusel, mitte iga PR-i korral.**
-`gh api repos/cheaper-inference/NexusAI/code-scanning/default-setup` tagastab
+`gh api repos/kumarsumit68439-code/nexus-ai/code-scanning/default-setup` tagastab
 `state: configured`, `schedule: weekly`: see on GitHubi vaikeseadistuse skannimine, mitte iga push'i
 analüüs. Tagajärg: pärast hoiatusi PARANDAVA PR-i liitmist loeb väljalaske ulatus endiselt vana,
 suuremat arvu, kuni käivitatakse järgmine ajastatud skannimine. Avatud PR-e hinnatakse PR-i

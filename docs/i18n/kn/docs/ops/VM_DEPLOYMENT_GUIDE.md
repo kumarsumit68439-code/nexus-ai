@@ -133,7 +133,7 @@ EOF
 ### 2.3 ಕಂಟೇನರ್ ಅನ್ನು ಪ್ರಾರಂಭಿಸಿ
 
 ```bash
-docker pull cheaperinference/nexusai:latest
+docker pull kumarsumit68439-code/nexusai:latest
 
 docker run -d \
   --name nexusai \
@@ -141,7 +141,7 @@ docker run -d \
   --env-file /opt/nexusai/.env \
   -p 20128:20128 \
   -v nexusai-data:/app/data \
-  cheaperinference/nexusai:latest
+  kumarsumit68439-code/nexusai:latest
 ```
 
 ### 2.4 ಅದು ಚಾಲನೆಯಲ್ಲಿದೆಯೇ ಎಂದು ಪರಿಶೀಲಿಸಿ
@@ -298,13 +298,13 @@ curl -sI https://llms.seudominio.com/health
 ### ಹೊಸ ಆವೃತ್ತಿಗೆ ಅಪ್ಗ್ರೇಡ್ ಮಾಡಿ
 
 ```bash
-docker pull cheaperinference/nexusai:latest
+docker pull kumarsumit68439-code/nexusai:latest
 docker stop nexusai && docker rm nexusai
 docker run -d --name nexusai --restart unless-stopped \
   --env-file /opt/nexusai/.env \
   -p 20128:20128 \
   -v nexusai-data:/app/data \
-  cheaperinference/nexusai:latest
+  kumarsumit68439-code/nexusai:latest
 ```
 
 ### ಲಾಗ್ಗಳನ್ನು ವೀಕ್ಷಿಸಿ

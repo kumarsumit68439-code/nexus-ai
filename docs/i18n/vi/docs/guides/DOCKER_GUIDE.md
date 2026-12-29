@@ -39,7 +39,7 @@ docker run -d \
   --stop-timeout 40 \
   -p 20128:20128 \
   -v nexusai-data:/app/data \
-  cheaperinference/nexusai:latest
+  kumarsumit68439-code/nexusai:latest
 ```
 
 ## Với tệp môi trường
@@ -55,7 +55,7 @@ docker run -d \
   --env-file .env \
   -p 20128:20128 \
   -v nexusai-data:/app/data \
-  cheaperinference/nexusai:latest
+  kumarsumit68439-code/nexusai:latest
 ```
 
 ## Docker Compose
@@ -322,7 +322,7 @@ Hành vi bộ nhớ trong Docker:
 
 ### Thời gian chạy RAM cho các tác nhân mã hóa
 
-Mặc định 1 GiB Docker là sàn dashboard/light-chat, không phải quy mô sản xuất. Phần thân `POST /v1/responses` dài (hàng trăm tin nhắn, hàng chục công cụ) giữ lại nhiều biểu đồ trong bộ nhớ trong quá trình nén. Hai yêu cầu mã thông báo ~ 3 MiB / ~ 750k chồng chéo đã hủy bỏ V8 tại một** 12 GiB** không gian cũ (`FATAL ERROR: Reached heap limit`) và cũng đạt 16 GiB cgroup OOM. Xem [#7849](https://github.com/cheaper-inference/NexusAI/issues/7849).
+Mặc định 1 GiB Docker là sàn dashboard/light-chat, không phải quy mô sản xuất. Phần thân `POST /v1/responses` dài (hàng trăm tin nhắn, hàng chục công cụ) giữ lại nhiều biểu đồ trong bộ nhớ trong quá trình nén. Hai yêu cầu mã thông báo ~ 3 MiB / ~ 750k chồng chéo đã hủy bỏ V8 tại một** 12 GiB** không gian cũ (`FATAL ERROR: Reached heap limit`) và cũng đạt 16 GiB cgroup OOM. Xem [#7849](https://github.com/kumarsumit68439-code/nexus-ai/issues/7849).
 
 Kích cỡ** cgroup `--memory` phía trên heap** bộ đệm gốc —, SQLite và các trung gian nén nằm bên ngoài V8.
 
@@ -338,7 +338,7 @@ Kích cỡ** cgroup `--memory` phía trên heap** bộ đệm gốc —, SQLite 
 ```bash
 docker run -d --name nexusai --restart unless-stopped --stop-timeout 40 \
   -e NEXUSAI_MEMORY_MB=8192 --memory=10g \
-  -p 127.0.0.1:20128:20128 -v nexusai-data:/app/data cheaperinference/nexusai:latest
+  -p 127.0.0.1:20128:20128 -v nexusai-data:/app/data kumarsumit68439-code/nexusai:latest
 ```
 
 ## Các biến môi trường quan trọng
@@ -384,12 +384,12 @@ docker compose --profile base up -d --build
 
 ### Đường dẫn con thời gian chạy + hình ảnh gốc dựng sẵn
 
-Hình ảnh `cheaperinference/nexusai:*` đã xuất bản được xây dựng cho miền gốc. Bạn vẫn có thể đặt `NEXUSAI_BASE_PATH` khi chạy; vùng chứa sẽ vá gói đó một lần khi khởi động. Ghép nối nó với nguồn gốc công khai phù hợp:
+Hình ảnh `kumarsumit68439-code/nexusai:*` đã xuất bản được xây dựng cho miền gốc. Bạn vẫn có thể đặt `NEXUSAI_BASE_PATH` khi chạy; vùng chứa sẽ vá gói đó một lần khi khởi động. Ghép nối nó với nguồn gốc công khai phù hợp:
 
 ```yaml
 services:
   nexusai:
-    image: cheaperinference/nexusai:latest
+    image: kumarsumit68439-code/nexusai:latest
     environment:
       NEXUSAI_BASE_PATH: /nexusai
       NEXT_PUBLIC_BASE_URL: https://myhostname.example.com/nexusai
@@ -416,7 +416,7 @@ NexusAI có thể được hiển thị một cách an toàn bằng cách sử d
 ```yaml
 services:
   nexusai:
-    image: cheaperinference/nexusai:latest
+    image: kumarsumit68439-code/nexusai:latest
     container_name: nexusai
     restart: unless-stopped
     volumes:
@@ -463,10 +463,10 @@ Các bảng tunnel endpoint (Cloudflare, Tailscale, ngrok) có thể được hi
 
 | Hình ảnh                     | Nhãn     | Kích cỡ           | Sự miêu tả                                                        |
 | ---------------------------- | -------- | ----------------- | ----------------------------------------------------------------- |
-| `cheaperinference/nexusai` | `latest` | ~ 530 MB được nén | Cao nhất** được xuất bản** SemVer ổn định (không phải git `main`) |
-| `cheaperinference/nexusai` | `3.8.54` | ~ 530 MB được nén | Ghim lớp thẻ này cho GitOps                                       |
+| `kumarsumit68439-code/nexusai` | `latest` | ~ 530 MB được nén | Cao nhất** được xuất bản** SemVer ổn định (không phải git `main`) |
+| `kumarsumit68439-code/nexusai` | `3.8.54` | ~ 530 MB được nén | Ghim lớp thẻ này cho GitOps                                       |
 
-Các hình ảnh tương tự được xuất bản lên ba kho lưu trữ, với cùng một bản tóm tắt cho mỗi kiến trúc: `cheaperinference/nexusai` (Docker Hub, tổ chức Suy luận rẻ hơn, từ 3.8.53 trở đi), `ghcr.io/cheaper-inference/nexusai` và `diegosouzapw/nexusai` kế thừa, lưu giữ lịch sử kéo của nó và vẫn nhận được mọi bản phát hành. Triển khai `diegosouzapw/nexusai` hiện tại tiếp tục cập nhật; chuyển đổi tên hình ảnh là tùy chọn. Kênh phát hành trước `:next` / `:next-web` bên dưới chỉ được xuất bản lên `diegosouzapw/nexusai` và GHCR.
+Các hình ảnh tương tự được xuất bản lên ba kho lưu trữ, với cùng một bản tóm tắt cho mỗi kiến trúc: `kumarsumit68439-code/nexusai` (Docker Hub, tổ chức Suy luận rẻ hơn, từ 3.8.53 trở đi), `ghcr.io/cheaper-inference/nexusai` và `kumarsumit68439-code/nexusai` kế thừa, lưu giữ lịch sử kéo của nó và vẫn nhận được mọi bản phát hành. Triển khai `kumarsumit68439-code/nexusai` hiện tại tiếp tục cập nhật; chuyển đổi tên hình ảnh là tùy chọn. Kênh phát hành trước `:next` / `:next-web` bên dưới chỉ được xuất bản lên `kumarsumit68439-code/nexusai` và GHCR.
 
 Bảng kê khai đa nền tảng: `linux/amd64` + `linux/arm64` bản địa (Apple Silicon, AWS Graviton, Raspberry Pi). Docker tự động chọn kiến trúc phù hợp; vượt qua `--platform linux/amd64` nếu bạn cần buộc mô phỏng AMD64 trên máy chủ ARM.
 
@@ -501,8 +501,8 @@ Nếu bạn sử dụng các nhà cung cấp đó, hãy kéo thẻ `-web` của 
 Kênh `next` được xây dựng lại sau mỗi lần đẩy tới nhánh `release/v*` mặc định hiện tại và được xuất bản cho cả AMD64 và ARM64. Các nhánh bảo trì cũ hơn không thể ghi đè lên nó. Kênh này cung cấp hình ảnh có thể kéo được cho các bản sửa lỗi đã hợp nhất vào nhánh phát hành đang hoạt động trước khi cắt thẻ ổn định tiếp theo.
 
 ```bash
-docker pull diegosouzapw/nexusai:next
-docker pull diegosouzapw/nexusai:next-web
+docker pull kumarsumit68439-code/nexusai:next
+docker pull kumarsumit68439-code/nexusai:next-web
 ```
 
 Đối với Docker Compose, ghi đè thẻ hình ảnh được cấu hình đã chọn sử dụng, sau đó kéo và tạo lại dịch vụ:
@@ -510,7 +510,7 @@ docker pull diegosouzapw/nexusai:next-web
 ```yaml
 services:
   nexusai:
-    image: diegosouzapw/nexusai:next
+    image: kumarsumit68439-code/nexusai:next
 ```
 
 ```bash
@@ -523,14 +523,14 @@ docker compose up -d
 `next` là kênh phát hành trước nổi. Nó có thể thay đổi khi có bất kỳ lần đẩy nào tới nhánh phát hành đang hoạt động và được** không được hỗ trợ cho việc sử dụng sản xuất** . Ghim thông báo hình ảnh trong khi đánh giá một bản dựng cụ thể:
 
 ```bash
-docker pull diegosouzapw/nexusai:next
-docker image inspect diegosouzapw/nexusai:next --format '{{index .RepoDigests 0}}'
+docker pull kumarsumit68439-code/nexusai:next
+docker image inspect kumarsumit68439-code/nexusai:next --format '{{index .RepoDigests 0}}'
 ```
 
 Trước khi kiểm tra, hãy sao lưu khối lượng dữ liệu NexusAI hoặc thư mục dữ liệu được gắn kết. Để quay lại, hãy khôi phục phiên bản ổn định đã sử dụng trước đó hoặc phân tích và tạo lại vùng chứa:
 
 ```bash
-docker pull cheaperinference/nexusai:<stable-version>
+docker pull kumarsumit68439-code/nexusai:<stable-version>
 docker compose up -d
 ```
 
@@ -657,7 +657,7 @@ spec:
 
 `preStop` sleep cho phép kube bỏ điểm cuối dịch vụ trước SIGTERM vậy** mới** giao thông dừng lại quá trình hấp hối. `/v1/responses` SSE trên chuyến bay được rút hết tới `SHUTDOWN_TIMEOUT_MS` (mặc định là 30 giây) thông qua hợp đồng thuê nhập học hạng nặng (#11015). Các yêu cầu mới vẫn đạt được quy trình sẽ nhận được `503` + `Retry-After: 5`. Khoảng trống điểm cuối trống cho đến khi thay thế sẵn sàng vẫn là một — ngừng hoạt động cứng, đó là cấu trúc liên kết SQLite, không phải là cấu hình sai thăm dò.
 
-Postgres bên ngoài / HA nhiều người viết là** không** một đường dẫn chứng khoán được ghi lại. Nếu bạn cần HA, hãy giữ một bản sao duy nhất hoặc chạy cấu trúc liên kết mà dự án đã kiểm tra và ghi lại riêng biệt. Công việc Postgres/MySQL tồn tại trong [#8075](https://github.com/cheaper-inference/NexusAI/issues/8075). Cho đến khi tàu được vận chuyển, cách duy nhất được hỗ trợ để nhân lên** lớn** dung lượng `/v1/responses` là N quy trình độc lập (phần tiếp theo), không phải `replicas > 1` trên một ổ đĩa.
+Postgres bên ngoài / HA nhiều người viết là** không** một đường dẫn chứng khoán được ghi lại. Nếu bạn cần HA, hãy giữ một bản sao duy nhất hoặc chạy cấu trúc liên kết mà dự án đã kiểm tra và ghi lại riêng biệt. Công việc Postgres/MySQL tồn tại trong [#8075](https://github.com/kumarsumit68439-code/nexus-ai/issues/8075). Cho đến khi tàu được vận chuyển, cách duy nhất được hỗ trợ để nhân lên** lớn** dung lượng `/v1/responses` là N quy trình độc lập (phần tiếp theo), không phải `replicas > 1` trên một ổ đĩa.
 
 ## Mở rộng quy mô: N quy trình độc lập
 
@@ -667,11 +667,11 @@ Bản sao của một tài khoản Codex không được sử dụng độc lậ
 
 Phiên bản thụ động đọc lại kết nối khi cần làm mới và chỉ chấp nhận một mã thông báo truy cập khác, chưa hết hạn. Nếu không, việc làm mới sẽ bị vô hiệu hóa mà không hết hạn hoặc hủy kích hoạt kết nối hoặc tính lỗi ngắt làm mới. Lỗi xác thực ngược dòng thực sự vẫn sử dụng tính toán lỗi thông thường, thời gian hồi chiêu theo cấp số nhân và lỗi máy khách thông thường; việc vô hiệu hóa tài khoản vẫn còn vĩnh viễn. Đồng bộ hóa mã thông báo đã xoay vòng của chủ sở hữu trước khi mã thông báo truy cập hết hạn (thời gian làm mới chủ động mặc định là năm phút) hoặc nhập lại tệp xác thực Codex. Nhập thụ động lưu trữ mã thông báo được cung cấp mà không xác thực chúng tại điểm cuối mã thông báo. Làm mới dashboard/API thủ công trả về `409 refresh_disabled`; thông tin đăng nhập OAuth mới không thay đổi. Xem [tài liệu tham khảo môi trường](../reference/ENVIRONMENT.md#passive-codex-token-refresh).
 
-Quá trình một nút là** một đống V8** . Hai ~ 3 MiB / ~ 750k-token mã hóa-agent `POST /v1/responses` (RTK + Caveman) chồng chéo hủy bỏ đống đó ở ~ 12 Gi (`FATAL ERROR: Reached heap limit`) và có thể OOM a 16 Gi cgroup. Xem [#7849](https://github.com/cheaper-inference/NexusAI/issues/7849). Phép đo đó là một** ngân sách bộ nhớ** cảnh báo, không phải là sản phẩm cứng-max của hai `/v1/responses` dài đồng thời. Quyền truy cập trò chuyện hạng nặng được kiểm soát bởi ngân sách byte nhập vào có nguồn gốc tự động (`NEXUSAI_CHAT_MAX_INFLIGHT_BYTES`, `src/shared/middleware/admissionBudget.ts`) có kích thước từ cùng mức V8/cgroup trần — ghi đè lên trên (hoặc đặt giới hạn số lượng yêu cầu `NEXUSAI_CHAT_MAX_HEAVY_IN_FLIGHT` cũ) trên một quy trình đã có kích thước sẵn sẽ giới thiệu lại việc hủy bỏ. Các cuộc trò chuyện nhỏ, `/healthz`, `/v1/models` và MCP là** không** trong chiếc mũ đó.
+Quá trình một nút là** một đống V8** . Hai ~ 3 MiB / ~ 750k-token mã hóa-agent `POST /v1/responses` (RTK + Caveman) chồng chéo hủy bỏ đống đó ở ~ 12 Gi (`FATAL ERROR: Reached heap limit`) và có thể OOM a 16 Gi cgroup. Xem [#7849](https://github.com/kumarsumit68439-code/nexus-ai/issues/7849). Phép đo đó là một** ngân sách bộ nhớ** cảnh báo, không phải là sản phẩm cứng-max của hai `/v1/responses` dài đồng thời. Quyền truy cập trò chuyện hạng nặng được kiểm soát bởi ngân sách byte nhập vào có nguồn gốc tự động (`NEXUSAI_CHAT_MAX_INFLIGHT_BYTES`, `src/shared/middleware/admissionBudget.ts`) có kích thước từ cùng mức V8/cgroup trần — ghi đè lên trên (hoặc đặt giới hạn số lượng yêu cầu `NEXUSAI_CHAT_MAX_HEAVY_IN_FLIGHT` cũ) trên một quy trình đã có kích thước sẵn sẽ giới thiệu lại việc hủy bỏ. Các cuộc trò chuyện nhỏ, `/healthz`, `/v1/models` và MCP là** không** trong chiếc mũ đó.
 
 ### Một quy trình: nhiều hơn hai `/v1/responses` dài
 
-MỘT** khỏe mạnh** quá trình (đống bên dưới `NEXUSAI_CHAT_ADMISSION_HEAP_SHED_RATIO`, `0.75` mặc định )** có thể** chạy nhiều hơn hai `POST /v1/responses` dài đồng thời khi ngân sách byte trong toàn bộ quy trình (`NEXUSAI_CHAT_MAX_INFLIGHT_BYTES` / #10110) vẫn còn chỗ. Các nội dung bằng hoặc cao hơn `NEXUSAI_CHAT_LARGE_BODY_BYTES` (mặc định 256 KiB) nhận cùng mức thuê hạng nặng như các yêu cầu nặng về cấu trúc và sử dụng cùng một lối thoát [#10437](https://github.com/cheaper-inference/NexusAI/pull/10437) `tryAcquireHealthyHeadroom` (`NEXUSAI_CHAT_ADMISSION_HEALTHY_HEADROOM`). Hàng chục máy khách SSE dài đồng thời (người vận hành thường cần 40–50) là một** ngân sách bộ nhớ** câu hỏi — size heap + primary/headroom slot + `NEXUSAI_CHAT_MAX_INFLIGHT_BYTES` — không phải là giới hạn sản phẩm cứng “tối đa 2”. Một đống bị áp lực vẫn bị loại bỏ với `503` có thể thử lại nên #7849 không quay trở lại.
+MỘT** khỏe mạnh** quá trình (đống bên dưới `NEXUSAI_CHAT_ADMISSION_HEAP_SHED_RATIO`, `0.75` mặc định )** có thể** chạy nhiều hơn hai `POST /v1/responses` dài đồng thời khi ngân sách byte trong toàn bộ quy trình (`NEXUSAI_CHAT_MAX_INFLIGHT_BYTES` / #10110) vẫn còn chỗ. Các nội dung bằng hoặc cao hơn `NEXUSAI_CHAT_LARGE_BODY_BYTES` (mặc định 256 KiB) nhận cùng mức thuê hạng nặng như các yêu cầu nặng về cấu trúc và sử dụng cùng một lối thoát [#10437](https://github.com/kumarsumit68439-code/nexus-ai/pull/10437) `tryAcquireHealthyHeadroom` (`NEXUSAI_CHAT_ADMISSION_HEALTHY_HEADROOM`). Hàng chục máy khách SSE dài đồng thời (người vận hành thường cần 40–50) là một** ngân sách bộ nhớ** câu hỏi — size heap + primary/headroom slot + `NEXUSAI_CHAT_MAX_INFLIGHT_BYTES` — không phải là giới hạn sản phẩm cứng “tối đa 2”. Một đống bị áp lực vẫn bị loại bỏ với `503` có thể thử lại nên #7849 không quay trở lại.
 
 ĐẾN** nhân đống** (không gian cũ V8 độc lập)** Hôm nay** :
 
@@ -692,7 +692,7 @@ Soạn thảo bản phác thảo (hai đống, hai tập — không phải `depl
 ```yaml
 services:
   nexusai-a:
-    image: diegosouzapw/nexusai:3.8.49
+    image: kumarsumit68439-code/nexusai:3.8.49
     environment:
       DATA_DIR: /app/data
       NEXUSAI_MEMORY_MB: "12288"
@@ -701,7 +701,7 @@ services:
     volumes: [nexusai-a-data:/app/data]
     ports: ["20128:20128"]
   nexusai-b:
-    image: diegosouzapw/nexusai:3.8.49
+    image: kumarsumit68439-code/nexusai:3.8.49
     environment:
       DATA_DIR: /app/data
       NEXUSAI_MEMORY_MB: "12288"
@@ -714,7 +714,7 @@ volumes:
   nexusai-b-data:
 ```
 
-Mật độ trong quá trình (nén tách HTTP ) là [#11023](https://github.com/cheaper-inference/NexusAI/issues/11023). Một cụm logic ở trạng thái bền được chia sẻ là [#8075](https://github.com/cheaper-inference/NexusAI/issues/8075).
+Mật độ trong quá trình (nén tách HTTP ) là [#11023](https://github.com/kumarsumit68439-code/nexus-ai/issues/11023). Một cụm logic ở trạng thái bền được chia sẻ là [#8075](https://github.com/kumarsumit68439-code/nexus-ai/issues/8075).
 
 ## lỗi khu vực Gemini bên trong Docker
 
@@ -737,7 +737,7 @@ Thay thế `nexusai` bằng dịch vụ bạn chạy (ví dụ `nexusai-web`). C
 
 ### Thay thế cấp máy chủ: chính sách IPv6 và trình phân giải đang hoạt động
 
-Người báo cáo của [#12762](https://github.com/cheaper-inference/NexusAI/issues/12762) đã khôi phục quyền truy cập trong môi trường của họ bằng cách bật IPv6 vùng chứa và thay đổi lựa chọn địa chỉ glibc. Hãy coi đây là một giải pháp thay thế dành riêng cho môi trường. Xác nhận các quy tắc tường IPv6, egress/routing và tường lửa của máy chủ đang hoạt động trước khi điều chỉnh các tùy chọn của trình phân giải. Bản thân địa chỉ ULA riêng không thiết lập kết nối IPv6 công khai.
+Người báo cáo của [#12762](https://github.com/kumarsumit68439-code/nexus-ai/issues/12762) đã khôi phục quyền truy cập trong môi trường của họ bằng cách bật IPv6 vùng chứa và thay đổi lựa chọn địa chỉ glibc. Hãy coi đây là một giải pháp thay thế dành riêng cho môi trường. Xác nhận các quy tắc tường IPv6, egress/routing và tường lửa của máy chủ đang hoạt động trước khi điều chỉnh các tùy chọn của trình phân giải. Bản thân địa chỉ ULA riêng không thiết lập kết nối IPv6 công khai.
 
 Đối với các dịch vụ đã được gắn vào mạng mặc định của Compose, đoạn này sẽ bật IPv6 trên mạng đó; giữ lại phần còn lại của dịch vụ, cổng, khối lượng và cấu hình của bạn:
 

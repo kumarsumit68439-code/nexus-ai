@@ -291,7 +291,7 @@ Promoties vereisen `live` in de header en retourneren `wrong_tier` voor elke and
 
 De `GET /health` van de feed rapporteert `starGate` met `mode` (`off` of `enforce`) en `enforceAfter` (een tijdstempel of `null`). Toegang verandert alleen wanneer de feedserver `mode` instelt op `enforce` en een eventuele `enforceAfter` tijdstempel is bereikt. Als `enforceAfter` is ingesteld op `null`, wordt de handhaving onmiddellijk gestart.
 
-Zodra de handhaving begint, vereisen live catalogusupdates, promoties, aanbiedingen en Intel een ster in de [NexusAI GitHub repository](https://github.com/cheaper-inference/NexusAI). De openbare pagina's, catalogustotalen en -methodologie, verwijzingen en feedgezondheid zijn zonder ster geopend. Ook de releasecatalogus blijft beschikbaar. Routing, `/v1/models` en `auto` gebruiken de releasecatalogus.
+Zodra de handhaving begint, vereisen live catalogusupdates, promoties, aanbiedingen en Intel een ster in de [NexusAI GitHub repository](https://github.com/kumarsumit68439-code/nexus-ai). De openbare pagina's, catalogustotalen en -methodologie, verwijzingen en feedgezondheid zijn zonder ster geopend. Ook de releasecatalogus blijft beschikbaar. Routing, `/v1/models` en `auto` gebruiken de releasecatalogus.
 
 ### Autoriseren en verifiëren
 
@@ -436,7 +436,7 @@ Alle Radar-eindpunten vereisen authenticatie via `isAuthenticated()` (`src/share
 
 ### Hoe u een promotielead verzendt
 
-Gebruik het [Radar-promotieleadformulier op GitHub](https://github.com/cheaper-inference/NexusAI/issues/new?template=promotion_lead.yml) om ons te informeren over een aanbieding van een aanbieder. Voer de naam van de aanbieder in, de aanbiedingslink op de eigen site en wat de aanbieding inhoudt. Als de aanbieder geen aanbiedingspagina heeft, link dan naar de startpagina en leg in de details uit waar u de aanbieding hebt gezien.
+Gebruik het [Radar-promotieleadformulier op GitHub](https://github.com/kumarsumit68439-code/nexus-ai/issues/new?template=promotion_lead.yml) om ons te informeren over een aanbieding van een aanbieder. Voer de naam van de aanbieder in, de aanbiedingslink op de eigen site en wat de aanbieding inhoudt. Als de aanbieder geen aanbiedingspagina heeft, link dan naar de startpagina en leg in de details uit waar u de aanbieding hebt gezien.
 
 Voeg de einddatum toe als je die weet, waar je de aanbieding hebt gezien, en een aparte bronlink als je die hebt. Vul beide bevestigingen in. Het beloningsvakje is optioneel. De velden voor de verwijzingslink en de voorwaarden van het verwijzingsprogramma zijn zowel optioneel als openbaar.
 

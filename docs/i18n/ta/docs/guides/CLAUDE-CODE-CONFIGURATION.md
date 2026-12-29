@@ -71,7 +71,7 @@ Codex (`<environment_context><cwd>`) மற்றும் OpenCode (`x-opencode
 | தலைப்பு                    | மதிப்பு                                                                |
 | -------------------------- | ---------------------------------------------------------------------- |
 | `x-nexusai-project`      | திட்டத்தின் பெயர், எ.கா. `nexusai`                                   |
-| `x-nexusai-project-repo` | இயல்பாக்கப்பட்ட ரிமோட், எ.கா. `github.com/cheaper-inference/NexusAI` |
+| `x-nexusai-project-repo` | இயல்பாக்கப்பட்ட ரிமோட், எ.கா. `github.com/kumarsumit68439-code/nexus-ai` |
 
 இரண்டும் கற்பிதத்திற்காக மட்டுமே படிக்கப்படுகின்றன; அவை ஒருபோதும் அப்ஸ்ட்ரீம் வழங்குநருக்கு அனுப்பப்படுவதில்லை.
 

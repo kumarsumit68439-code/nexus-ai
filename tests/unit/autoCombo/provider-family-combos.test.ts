@@ -414,11 +414,11 @@ describe("additional auto-routing families (#13214)", () => {
   });
 
   it("auto/claude-opus pool contains only *opus* models (#15675 repro)", async () => {
-    // Reproduces the issue: a connected cheaperinference serving aion-3.0 must
+    // Reproduces the issue: a connected kumarsumit68439-code serving aion-3.0 must
     // NOT be routable through auto/claude-opus, while its real claude-opus-*
     // catalog models legitimately are.
     await providersDb.createProviderConnection({
-      provider: "cheaperinference",
+      provider: "kumarsumit68439-code",
       authType: "apikey",
       name: "CheaperInference",
       apiKey: "sk-test-cinf",

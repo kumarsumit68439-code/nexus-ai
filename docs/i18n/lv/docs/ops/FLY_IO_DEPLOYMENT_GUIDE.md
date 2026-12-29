@@ -89,7 +89,7 @@ flyctl version
 ### 4.1. Klonējiet kodu un ievadiet direktoriju
 
 ```powershell
-git clone https://github.com/cheaper-inference/NexusAI.git
+git clone https://github.com/kumarsumit68439-code/nexus-ai.git
 cd NexusAI
 ```
 
@@ -293,7 +293,7 @@ Fly automātiski veiks nepārtrauktu iekārtu atjaunināšanu.
 
 ### 9.1. Augšupstraumes krātuves atjauninājumu izsekošana, vienlaikus saglabājot Fork `fly.toml`
 
-Ja pašreizējā krātuve ir dakša un vēlaties sinhronizēt atjauninājumus no iepriekšējā `https://github.com/cheaper-inference/NexusAI`, izpildiet tālāk norādīto darbplūsmu.
+Ja pašreizējā krātuve ir dakša un vēlaties sinhronizēt atjauninājumus no iepriekšējā `https://github.com/kumarsumit68439-code/nexus-ai`, izpildiet tālāk norādīto darbplūsmu.
 
 Vispirms pārbaudiet tālvadības pultis:
 
@@ -309,7 +309,7 @@ Jums vajadzētu redzēt vismaz:
 Ja `upstream` nav konfigurēts, pievienojiet to:
 
 ```powershell
-git remote add upstream https://github.com/cheaper-inference/NexusAI.git
+git remote add upstream https://github.com/kumarsumit68439-code/nexus-ai.git
 ```
 
 Pirms sinhronizēšanas ar augšējo straumi, iegūstiet jaunākās saistības un tagus:

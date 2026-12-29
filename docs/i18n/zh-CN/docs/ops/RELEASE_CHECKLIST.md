@@ -36,7 +36,7 @@ npm run test:e2e           # 可选，但建议运行
 
 `npm-publish.yml`发布通过**npm 可信发布 (OIDC)**默认情况下： `stage-npm`作业（github 托管）将GitHub的 id-token 交换为运行—短期 npm 凭证，存储库机密中没有长期存在的 npm 令牌，没有 2FA 提示，附有出处。这就是绕过 npm 制裁，因为跳过 2FA 的代币正在被淘汰；它恢复了项目在 v3.8.48 之前的全自动流程，同时保持WS1.3 保证（泄漏的令牌无法单独发布—没有令牌）。
 
-**一次性设置（所有者）：** npmjs.com →包`nexusai` →设置→ _Trusted Publisher_ → GitHub：所有者`diegosouzapw`、存储库`NexusAI`、工作流程`npm-publish.yml` （环境：无）。在此之前，自动步骤将失败并显示`ENEEDAUTH`：使用`publish_mode=staged` （如下）或`direct`重新调度。
+**一次性设置（所有者）：** npmjs.com →包`nexusai` →设置→ _Trusted Publisher_ → GitHub：所有者`kumarsumit68439-code`、存储库`NexusAI`、工作流程`npm-publish.yml` （环境：无）。在此之前，自动步骤将失败并显示`ENEEDAUTH`：使用`publish_mode=staged` （如下）或`direct`重新调度。
 
 使用`dry_run=true`在候选引用上调度`npm-publish.yml`以验证其 tarball 并安装矩阵而不发布。运行摘要记录SHA-256。
 
@@ -59,9 +59,9 @@ npm-publish 工作流程不再直接发布：它启动打包的 tarball (`check:
 
 **Docker Hub `latest` （每个稳定的SemVer发布都需要）：** `docker-publish`工作流程必须标记**两个都**`X.Y.Z`和，当`should-promote-latest.sh`同意时，这是最高稳定的SemVer， `:latest`与**相同的摘要**。作业完成后：Hub `latest`摘要等于新的SemVer摘要，并且`last_updated`已移动。当发行说明谈论仅存在于 git 上的修复时，不要将`:latest`保留在较旧的版本上。使用`:latest`编写快速入门； GitOps应该继续固定`X.Y.Z`。参见[Docker发布渠道](../guides/DOCKER_GUIDE.md#release-channels)和#10317。
 
-**Docker Hub组织存储库（`cheaperinference/nexusai`）：** Docker Hub 无法在命名空间之间移动存储库，因此`diegosouzapw/nexusai`保留其拉取历史记录和每个版本，并且`docker-publish`的`mirror-org-dockerhub`作业将每个发布版本（以及升级时的`:latest` ）从`ghcr.io/cheaper-inference/nexusai`到组织存储库。它需要`DOCKERHUB_ORG_USERNAME` / `DOCKERHUB_ORG_TOKEN`秘密；如果没有它们，作业将保持绿色，并显示“Docker Hub org 镜像已跳过”警告，并且其他注册表正常发布。要稍后在那里发布发布版本，请运行**操作→将Docker映像镜像到Docker Hub org →运行工作流程**使用`version=X.Y.Z` （和`promote_latest`为最高稳定版本）：它复制现有映像，无需重建。该存储库的Docker中心概述是手动设置的：编辑它的API拒绝组织访问令牌。粘贴`deploy/dockerhub/README.md`的内容，与发布工作流发送到`diegosouzapw/nexusai`文件相同。
+**Docker Hub组织存储库（`kumarsumit68439-code/nexusai`）：** Docker Hub 无法在命名空间之间移动存储库，因此`kumarsumit68439-code/nexusai`保留其拉取历史记录和每个版本，并且`docker-publish`的`mirror-org-dockerhub`作业将每个发布版本（以及升级时的`:latest` ）从`ghcr.io/cheaper-inference/nexusai`到组织存储库。它需要`DOCKERHUB_ORG_USERNAME` / `DOCKERHUB_ORG_TOKEN`秘密；如果没有它们，作业将保持绿色，并显示“Docker Hub org 镜像已跳过”警告，并且其他注册表正常发布。要稍后在那里发布发布版本，请运行**操作→将Docker映像镜像到Docker Hub org →运行工作流程**使用`version=X.Y.Z` （和`promote_latest`为最高稳定版本）：它复制现有映像，无需重建。该存储库的Docker中心概述是手动设置的：编辑它的API拒绝组织访问令牌。粘贴`deploy/dockerhub/README.md`的内容，与发布工作流发送到`kumarsumit68439-code/nexusai`文件相同。
 
-相同的工作流程还将每个版本复制到旧版GHCR包`ghcr.io/diegosouzapw/nexusai`直到 2027 年 6 月 30 日，因此安装仍然固定在它不断更新；其索引带有“移至`ghcr.io/cheaper-inference/nexusai`”的描述。它需要`GHCR_LEGACY_TOKEN`秘密（ `diegosouzapw`和`write:packages`的经典个人访问令牌）；如果没有它，该作业将跳过并显示“Legacy GHCR ”警告。
+相同的工作流程还将每个版本复制到旧版GHCR包`ghcr.io/kumarsumit68439-code/nexusai`直到 2027 年 6 月 30 日，因此安装仍然固定在它不断更新；其索引带有“移至`ghcr.io/cheaper-inference/nexusai`”的描述。它需要`GHCR_LEGACY_TOKEN`秘密（ `kumarsumit68439-code`和`write:packages`的经典个人访问令牌）；如果没有它，该作业将跳过并显示“Legacy GHCR ”警告。
 
 ### 冻结版本的候选图像
 
@@ -71,7 +71,7 @@ npm-publish 工作流程不再直接发布：它启动打包的 tarball (`check:
 
 一旦工作流程到达默认分支， [DigitalOcean Marketplace 镜像工作流程](../../.github/workflows/digitalocean-marketplace.yml)就可以成功执行**发布到Docker Hub**运行以获得稳定的标签。仅当未设置或`off`时，存储库变量`DO_MARKETPLACE_AUTO`默认为手动调度。使用`build`进行快照，使用HTTPS冒烟测试或`submit`发送测试快照以供审核。自动运行跳过具有现有快照的版本。
 
-手动调度发布版本以进行重建。默认的`submit=false`构建和冒烟测试； `submit=true`也提交。两个触发器都需要发布标签和`cheaperinference/nexusai:latest`的匹配摘要。请参阅[图像套件](../../deploy/digitalocean/README.md)以了解凭据和列表验证。
+手动调度发布版本以进行重建。默认的`submit=false`构建和冒烟测试； `submit=true`也提交。两个触发器都需要发布标签和`kumarsumit68439-code/nexusai:latest`的匹配摘要。请参阅[图像套件](../../deploy/digitalocean/README.md)以了解凭据和列表验证。
 
 ## 热修复快速通道（标签 `hotfix`）
 
@@ -385,19 +385,19 @@ npm run release:dry-run-lts-cut -- --from <3.9.0-tip> # pin the source commit
 
 ```bash
 # 1. Dry-run on the current tip with rehearsal parameters
-npm run release:dry-run-lts-cut -- --target-version 3.8.58 --previous-tag v3.8.57 \
+npm run release:dry-run-lts-cut -- --target-version 3.8.58 --previous-tag v1.0.0 \
   --advisory freeze,base-green
 
 # 2. Execute against a FORK remote (origin, or any remote whose URL is the canonical
 #    repository, is refused; every step asks for confirmation on the terminal)
 git remote add rehearsal https://github.com/<you>/NexusAI.git
 node scripts/release/dry-run-lts-cut.mjs --execute --remote rehearsal \
-  --target-version 3.8.58 --previous-tag v3.8.57 --advisory freeze,base-green
+  --target-version 3.8.58 --previous-tag v1.0.0 --advisory freeze,base-green
 
 # 3. Exercise the dormant workflows in the fork (workflow_dispatch where the dry-run
 #    reports a canonical-repository pin), then roll back
 node scripts/release/dry-run-lts-cut.mjs --execute --rollback --remote rehearsal \
-  --target-version 3.8.58 --previous-tag v3.8.57 --advisory freeze,base-green
+  --target-version 3.8.58 --previous-tag v1.0.0 --advisory freeze,base-green
 ```
 
 开发碰撞提交是使用 git 管道构建的（不触及任何工作树），并碰撞与循环开放提交相同的五个文件： `package.json`、 `open-sse/package.json`、 `electron/package.json`、 `package-lock.json`和`docs/openapi.yaml`。之后，在第一个PR之前， `[4.0.0]` CHANGELOG部分及其 i18n 镜像在`develop`上打开。该脚本永远不会更改 npm dist-tags —在临时包上排练这些内容。
@@ -410,7 +410,7 @@ node scripts/release/dry-run-lts-cut.mjs --execute --rollback --remote rehearsal
 gh workflow run preview-artifact.yml -f pr_number=<N>   # or add the `preview-artifact` label
 gh run download <run-id> --name preview-artifact-pr<N>-<sha7> --dir preview
 cd preview && sha256sum -c SHA256SUMS
-gh attestation verify nexusai-*.tgz --repo cheaper-inference/NexusAI
+gh attestation verify nexusai-*.tgz --repo kumarsumit68439-code/nexus-ai
 npm install -g ./nexusai-*.tgz                          # preview install
 ```
 

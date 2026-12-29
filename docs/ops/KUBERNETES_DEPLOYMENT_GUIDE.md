@@ -41,7 +41,7 @@ the same volume corrupt the database. Everything below follows from that:
 
 If you need more capacity, run **N independent releases**, each with its own PVC
 — see [Scale-out](#scale-out) below. Multi-writer HA is tracked upstream in
-[#8075](https://github.com/cheaper-inference/NexusAI/issues/8075) and is not a
+[#8075](https://github.com/kumarsumit68439-code/nexus-ai/issues/8075) and is not a
 supported path today.
 
 ---
@@ -394,11 +394,11 @@ Helm:
 
 ```bash
 # Kustomize: pin a real tag rather than relying on :latest. This changes only the image
-kubectl -n nexusai set image deploy/nexusai nexusai=cheaperinference/nexusai:3.8.56
+kubectl -n nexusai set image deploy/nexusai nexusai=kumarsumit68439-code/nexusai:1.0.0
 
 # Helm (--reuse-values keeps your prior values and does NOT merge new chart defaults)
 helm upgrade nexusai deploy/helm/nexusai -n nexusai --reuse-values \
-  --set image.tag=3.8.56 \
+  --set image.tag=1.0.0 \
   --set config.requireApiKey=true \
   --set containerSecurityContext.readOnlyRootFilesystem=true
 ```
@@ -533,7 +533,7 @@ you care about.
 
 Until this release both Kustomize overlays listed `ingress.yaml` under
 `resources`, so `kubectl apply -k` published `/` through an Ingress on a fresh
-install. That is what [#21008](https://github.com/cheaper-inference/NexusAI/issues/21008)
+install. That is what [#21008](https://github.com/kumarsumit68439-code/nexus-ai/issues/21008)
 described: a keyless, internet-reachable `/v1`. The key is now required
 (§"API key enforcement" below), and the Ingress has moved to an opt-in
 component.
@@ -632,7 +632,7 @@ second writer can corrupt the database, and the volume also holds tokens in plai
 plane is small — provider connections, keys, combos are hundreds of rows — but
 `conversation_turn_nodes` and `agentic_conversations` currently have no retention
 path and grow with traffic (a reported ~190 MB/day under agentic load). Until
-[#12453](https://github.com/cheaper-inference/NexusAI/issues/12453) lands, treat the
+[#12453](https://github.com/kumarsumit68439-code/nexus-ai/issues/12453) lands, treat the
 PVC as sized by your retention window, and watch actual growth before trusting
 the 10Gi/20Gi defaults here.
 
@@ -664,7 +664,7 @@ the database behind. Delete it deliberately.
 
 One Node process is one V8 heap. Two overlapping large `/v1/responses` requests
 (~3 MiB / ~750k tokens) can abort a heap at ~12 GiB — see
-[#7849](https://github.com/cheaper-inference/NexusAI/issues/7849).
+[#7849](https://github.com/kumarsumit68439-code/nexus-ai/issues/7849).
 
 | Workload                 | requests     | limits   | `config.maxOldSpaceSizeMb` |
 | ------------------------ | ------------ | -------- | -------------------------- |

@@ -4,7 +4,7 @@
 
 ---
 
-**Stare:** propunere (se așteaptă revizuirea @diegosouzapw)** Data:** 2026-06-20** Refs:** [#3932](https://github.com/cheaper-inference/NexusAI/issues/3932), PR #4381
+**Stare:** propunere (se așteaptă revizuirea @kumarsumit68439-code)** Data:** 2026-06-20** Refs:** [#3932](https://github.com/kumarsumit68439-code/nexus-ai/issues/3932), PR #4381
 
 ## Pe scurt
 

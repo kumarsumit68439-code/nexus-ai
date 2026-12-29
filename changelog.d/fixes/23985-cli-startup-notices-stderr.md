@@ -1,1 +1,1 @@
-- **fix(cli):** startup notices (loaded `.env` files, a generated storage key, migrated Electron secrets) go to stderr, so `--output json` prints only JSON on stdout ([#23985](https://github.com/cheaper-inference/NexusAI/pull/23985)) — thanks @adityabrabb
+- **fix(cli):** startup notices (loaded `.env` files, a generated storage key, migrated Electron secrets) go to stderr, so `--output json` prints only JSON on stdout ([#23985](https://github.com/kumarsumit68439-code/nexus-ai/pull/23985)) — thanks @adityabrabb

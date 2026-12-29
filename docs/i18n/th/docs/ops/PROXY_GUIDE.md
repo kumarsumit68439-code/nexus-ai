@@ -276,7 +276,7 @@ Legacy key_value store → proxy_registry + proxy_assignments
 
 ## 1proxy ตลาดพร็อกซีฟรี
 
-> 🆕** สนับสนุนโดย [@oyi77](https://github.com/oyi77)** — PR [#1847](https://github.com/cheaper-inference/NexusAI/pull/1847) (ฉบับ [#1788](https://github.com/cheaper-inference/NexusAI/issues/1788) )
+> 🆕** สนับสนุนโดย [@oyi77](https://github.com/oyi77)** — PR [#1847](https://github.com/kumarsumit68439-code/nexus-ai/pull/1847) (ฉบับ [#1788](https://github.com/kumarsumit68439-code/nexus-ai/issues/1788) )
 
 NexusAI ทำงานร่วมกับ** [1พรอกซี](https://1proxy-api.aitradepulse.com)** แพลตฟอร์มชุมชนเพื่อให้เข้าถึงได้** พรอกซีฟรีที่ผ่านการตรวจสอบแล้วหลายร้อยรายการ** จากทั่วโลก เหมาะสำหรับผู้ใช้ที่ไม่มีโครงสร้างพื้นฐานพร็อกซีเป็นของตัวเอง
 

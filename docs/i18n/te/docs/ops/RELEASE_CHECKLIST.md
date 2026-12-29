@@ -38,7 +38,7 @@ npm run test:e2e           # ఐచ్ఛికం, కానీ సిఫార
 
 `npm-publish.yml` ద్వారా ప్రచురిస్తుంది** npm విశ్వసనీయ ప్రచురణ (OIDC)** డిఫాల్ట్గా: `stage-npm` జాబ్ (github-హోస్ట్ చేయబడినది) GitHub యొక్క id-టోకెన్ని స్వల్పకాలిక npm క్రెడెన్షియల్ కోసం మార్పిడి చేస్తుంది ఆ రన్ — రిపోజిటరీ రహస్యాలలో దీర్ఘకాలిక npm టోకెన్ లేదు, 2FA ప్రాంప్ట్ లేదు, ఆధారాలు జోడించబడలేదు. అది ఇప్పుడు 2FAని దాటవేసే టోకెన్లు విరమించబడుతున్న బైపాస్ npm ఆంక్షలు; ఇది WS1.3 గ్యారెంటీని ఉంచుతూ ప్రాజెక్ట్ v3.8.48 వరకు ఉన్న పూర్తి ఆటోమేటిక్ ఫ్లోని పునరుద్ధరిస్తుంది (లీకైన టోకెన్ — మాత్రమే ప్రచురించబడదు టోకెన్ లేదు).
 
-**వన్-టైమ్ సెటప్ (యజమాని):** npmjs.com → ప్యాకేజీ `nexusai` → సెట్టింగ్లు → _Trusted Publisher_ → GitHub: యజమాని `diegosouzapw`, రెపో `NexusAI`, వర్క్ఫ్లో `npm-publish.yml` (పర్యావరణం: ఏదీ లేదు). అది ఉనికిలో ఉన్నంత వరకు, స్వయంచాలక దశ `ENEEDAUTH` తో విఫలమవుతుంది: `publish_mode=staged` (క్రింద) లేదా `direct` తో మళ్లీ పంపండి.
+**వన్-టైమ్ సెటప్ (యజమాని):** npmjs.com → ప్యాకేజీ `nexusai` → సెట్టింగ్లు → _Trusted Publisher_ → GitHub: యజమాని `kumarsumit68439-code`, రెపో `NexusAI`, వర్క్ఫ్లో `npm-publish.yml` (పర్యావరణం: ఏదీ లేదు). అది ఉనికిలో ఉన్నంత వరకు, స్వయంచాలక దశ `ENEEDAUTH` తో విఫలమవుతుంది: `publish_mode=staged` (క్రింద) లేదా `direct` తో మళ్లీ పంపండి.
 
 దాని టార్బాల్ను ధృవీకరించడానికి మరియు ప్రచురించకుండా మ్యాట్రిక్స్ను ఇన్స్టాల్ చేయడానికి `dry_run=true` తో అభ్యర్థి రెఫ్పై `npm-publish.yml` పంపండి. రన్ సారాంశం SHA-256 ని రికార్డ్ చేస్తుంది.
 
@@ -61,9 +61,9 @@ npm-publish వర్క్ఫ్లో ఇకపై నేరుగా ప్�
 
 **Docker Hub `latest` (ప్రతి స్థిరమైన SemVer ప్రచురణపై అవసరం):** `docker-publish` వర్క్ఫ్లో తప్పనిసరిగా ట్యాగ్ చేయాలి** రెండూ** `X.Y.Z` మరియు, `should-promote-latest.sh` అంగీకరించినప్పుడు ఇది అత్యధిక స్థిరమైన SemVer, `:latest` తో** అదే డైజెస్ట్** . ఉద్యోగం తర్వాత: Hub `latest` డైజెస్ట్ కొత్త SemVer డైజెస్ట్ మరియు `last_updated` తరలించబడింది. `:latest` పాత బిల్డ్లో ఉంచవద్దు, అయితే విడుదల గమనికలు gitలో మాత్రమే ఉన్న పరిష్కారాల గురించి మాట్లాడతాయి. క్విక్స్టార్ట్లను కంపోజ్ చేయండి `:latest`; GitOps `X.Y.Z` ని పిన్ చేస్తూనే ఉండాలి. [Docker విడుదల ఛానెల్లు](../guides/DOCKER_GUIDE.md#release-channels) మరియు #10317 చూడండి.
 
-**Docker హబ్ ఆర్గనైజేషన్ రిపోజిటరీ (`cheaperinference/nexusai`):** Docker Hub నేమ్స్పేస్ల మధ్య రిపోజిటరీని తరలించదు, కాబట్టి `diegosouzapw/nexusai` దాని పుల్ హిస్టరీని మరియు ప్రతి రిలీజ్ని ఉంచుతుంది మరియు `docker-publish` యొక్క `mirror-org-dockerhub` జాబ్ విడుదలైన ప్రతి వెర్షన్ను (మరియు `:latest` ప్రమోట్ చేసినప్పుడు) `ghcr.io/cheaper-inference/nexusai` నుండి సంస్థ రిపోజిటరీకి కాపీ చేస్తుంది. దీనికి `DOCKERHUB_ORG_USERNAME` / `DOCKERHUB_ORG_TOKEN` రహస్యాలు అవసరం; అవి లేకుండా "Docker Hub org మిర్రర్ స్కిప్డ్" హెచ్చరికతో ఉద్యోగం ఆకుపచ్చగా ఉంటుంది మరియు ఇతర రిజిస్ట్రీలు సాధారణంగా ప్రచురించబడతాయి. విడుదలైన సంస్కరణను అక్కడ తర్వాత ప్రచురించడానికి, అమలు చేయండి** చర్యలు → Docker చిత్రాన్ని Docker Hub org → రన్ వర్క్ఫ్లోకు ప్రతిబింబిస్తాయి** `version=X.Y.Z` తో (మరియు అత్యధిక స్థిరమైన సంస్కరణ కోసం `promote_latest` ): ఇది ఇప్పటికే ఉన్న చిత్రాలను కాపీ చేస్తుంది, పునర్నిర్మాణం లేదు. ఆ రిపోజిటరీ యొక్క Docker హబ్ అవలోకనం చేతితో సెట్ చేయబడింది: దీన్ని సవరించే API సంస్థ యాక్సెస్ టోకెన్లను తిరస్కరిస్తుంది. `deploy/dockerhub/README.md` యొక్క కంటెంట్లను అతికించండి, అదే ఫైల్ పబ్లిష్ వర్క్ఫ్లో `diegosouzapw/nexusai` కు పంపుతుంది.
+**Docker హబ్ ఆర్గనైజేషన్ రిపోజిటరీ (`kumarsumit68439-code/nexusai`):** Docker Hub నేమ్స్పేస్ల మధ్య రిపోజిటరీని తరలించదు, కాబట్టి `kumarsumit68439-code/nexusai` దాని పుల్ హిస్టరీని మరియు ప్రతి రిలీజ్ని ఉంచుతుంది మరియు `docker-publish` యొక్క `mirror-org-dockerhub` జాబ్ విడుదలైన ప్రతి వెర్షన్ను (మరియు `:latest` ప్రమోట్ చేసినప్పుడు) `ghcr.io/cheaper-inference/nexusai` నుండి సంస్థ రిపోజిటరీకి కాపీ చేస్తుంది. దీనికి `DOCKERHUB_ORG_USERNAME` / `DOCKERHUB_ORG_TOKEN` రహస్యాలు అవసరం; అవి లేకుండా "Docker Hub org మిర్రర్ స్కిప్డ్" హెచ్చరికతో ఉద్యోగం ఆకుపచ్చగా ఉంటుంది మరియు ఇతర రిజిస్ట్రీలు సాధారణంగా ప్రచురించబడతాయి. విడుదలైన సంస్కరణను అక్కడ తర్వాత ప్రచురించడానికి, అమలు చేయండి** చర్యలు → Docker చిత్రాన్ని Docker Hub org → రన్ వర్క్ఫ్లోకు ప్రతిబింబిస్తాయి** `version=X.Y.Z` తో (మరియు అత్యధిక స్థిరమైన సంస్కరణ కోసం `promote_latest` ): ఇది ఇప్పటికే ఉన్న చిత్రాలను కాపీ చేస్తుంది, పునర్నిర్మాణం లేదు. ఆ రిపోజిటరీ యొక్క Docker హబ్ అవలోకనం చేతితో సెట్ చేయబడింది: దీన్ని సవరించే API సంస్థ యాక్సెస్ టోకెన్లను తిరస్కరిస్తుంది. `deploy/dockerhub/README.md` యొక్క కంటెంట్లను అతికించండి, అదే ఫైల్ పబ్లిష్ వర్క్ఫ్లో `kumarsumit68439-code/nexusai` కు పంపుతుంది.
 
-అదే వర్క్ఫ్లో ప్రతి విడుదలను 2027-06-30 వరకు లెగసీ GHCR ప్యాకేజీ `ghcr.io/diegosouzapw/nexusai` కి కాపీ చేస్తుంది, కాబట్టి ఇన్స్టాల్లు ఇప్పటికీ దానికి పిన్ చేసినవి అప్డేట్ అవుతూ ఉంటాయి; దాని సూచిక " `ghcr.io/cheaper-inference/nexusai` కి తరలించబడింది" వివరణను కలిగి ఉంటుంది. దీనికి `GHCR_LEGACY_TOKEN` రహస్యం అవసరం ( `write:packages` తో `diegosouzapw` యొక్క క్లాసిక్ వ్యక్తిగత యాక్సెస్ టోకెన్ ); అది లేకుండా "లెగసీ GHCR మిర్రర్ స్కిప్డ్" హెచ్చరికతో జాబ్ స్కిప్ అవుతుంది.
+అదే వర్క్ఫ్లో ప్రతి విడుదలను 2027-06-30 వరకు లెగసీ GHCR ప్యాకేజీ `ghcr.io/kumarsumit68439-code/nexusai` కి కాపీ చేస్తుంది, కాబట్టి ఇన్స్టాల్లు ఇప్పటికీ దానికి పిన్ చేసినవి అప్డేట్ అవుతూ ఉంటాయి; దాని సూచిక " `ghcr.io/cheaper-inference/nexusai` కి తరలించబడింది" వివరణను కలిగి ఉంటుంది. దీనికి `GHCR_LEGACY_TOKEN` రహస్యం అవసరం ( `write:packages` తో `kumarsumit68439-code` యొక్క క్లాసిక్ వ్యక్తిగత యాక్సెస్ టోకెన్ ); అది లేకుండా "లెగసీ GHCR మిర్రర్ స్కిప్డ్" హెచ్చరికతో జాబ్ స్కిప్ అవుతుంది.
 
 ### స్తంభింపచేసిన విడుదల కోసం అభ్యర్థి చిత్రం
 
@@ -73,7 +73,7 @@ npm-publish వర్క్ఫ్లో ఇకపై నేరుగా ప్�
 
 వర్క్ఫ్లో డిఫాల్ట్ బ్రాంచ్కి చేరుకున్న తర్వాత, [DigitalOcean మార్కెట్ప్లేస్ ఇమేజ్ వర్క్ఫ్లో](../../.github/workflows/digitalocean-marketplace.yml) విజయవంతంగా అనుసరించవచ్చు** Docker హబ్లో ప్రచురించండి** స్థిరమైన ట్యాగ్ కోసం అమలు చేయండి. రిపోజిటరీ వేరియబుల్ `DO_MARKETPLACE_AUTO` సెట్ చేయని లేదా `off` ఉన్నప్పుడు మాత్రమే మాన్యువల్ డిస్పాచ్కి డిఫాల్ట్ అవుతుంది. స్నాప్షాట్ మరియు HTTPS పొగ పరీక్ష కోసం `build` ఉపయోగించండి లేదా పరీక్షించిన స్నాప్షాట్ను సమీక్ష కోసం పంపడానికి `submit` ఉపయోగించండి. ఇప్పటికే ఉన్న స్నాప్షాట్తో స్వయంచాలక పరుగులు సంస్కరణలను దాటవేయండి.
 
-పునర్నిర్మించడానికి విడుదల సంస్కరణతో మాన్యువల్గా పంపండి. డిఫాల్ట్ `submit=false` బిల్డ్లు మరియు పొగ-పరీక్షలు; `submit=true` కూడా సమర్పిస్తుంది. రెండు ట్రిగ్గర్లకు విడుదల ట్యాగ్ మరియు `cheaperinference/nexusai:latest` కోసం సరిపోలే డైజెస్ట్లు అవసరం. ఆధారాలు మరియు జాబితా ధృవీకరణ కోసం [చిత్ర కిట్ని](../../deploy/digitalocean/README.md) చూడండి.
+పునర్నిర్మించడానికి విడుదల సంస్కరణతో మాన్యువల్గా పంపండి. డిఫాల్ట్ `submit=false` బిల్డ్లు మరియు పొగ-పరీక్షలు; `submit=true` కూడా సమర్పిస్తుంది. రెండు ట్రిగ్గర్లకు విడుదల ట్యాగ్ మరియు `kumarsumit68439-code/nexusai:latest` కోసం సరిపోలే డైజెస్ట్లు అవసరం. ఆధారాలు మరియు జాబితా ధృవీకరణ కోసం [చిత్ర కిట్ని](../../deploy/digitalocean/README.md) చూడండి.
 
 ## హాట్ఫిక్స్ ఫాస్ట్-లేన్ (లేబుల్ `hotfix`)
 
@@ -403,19 +403,19 @@ Phase 12c freezeను ఎత్తే ముందు branches సృష్ట�
 
 ```bash
 # 1. రిహార్సల్ పారామీటర్లతో ప్రస్తుత tipపై dry-run
-npm run release:dry-run-lts-cut -- --target-version 3.8.58 --previous-tag v3.8.57 \
+npm run release:dry-run-lts-cut -- --target-version 3.8.58 --previous-tag v1.0.0 \
   --advisory freeze,base-green
 
 # 2. FORK remoteకు వ్యతిరేకంగా అమలు చేయండి (origin, లేదా canonical
 #    repository URL కలిగిన ఏ remote అయినా తిరస్కరించబడుతుంది; ప్రతి దశ terminalలో నిర్ధారణ అడుగుతుంది)
 git remote add rehearsal https://github.com/<you>/NexusAI.git
 node scripts/release/dry-run-lts-cut.mjs --execute --remote rehearsal \
-  --target-version 3.8.58 --previous-tag v3.8.57 --advisory freeze,base-green
+  --target-version 3.8.58 --previous-tag v1.0.0 --advisory freeze,base-green
 
 # 3. ఫోర్క్లో dormant workflowsను అమలు చేసి పరీక్షించండి (dry-run canonical-repository
 #    pinను నివేదించిన చోట workflow_dispatch), తర్వాత rollback చేయండి
 node scripts/release/dry-run-lts-cut.mjs --execute --rollback --remote rehearsal \
-  --target-version 3.8.58 --previous-tag v3.8.57 --advisory freeze,base-green
+  --target-version 3.8.58 --previous-tag v1.0.0 --advisory freeze,base-green
 ```
 
 develop bump commit git plumbingతో రూపొందించబడుతుంది (working treeను తాకదు), మరియు cycle-open commitలో
@@ -433,7 +433,7 @@ PRకు ముందు. స్క్రిప్ట్ npm dist-tagsను ఎ
 gh workflow run preview-artifact.yml -f pr_number=<N>   # లేదా `preview-artifact` labelను జోడించండి
 gh run download <run-id> --name preview-artifact-pr<N>-<sha7> --dir preview
 cd preview && sha256sum -c SHA256SUMS
-gh attestation verify nexusai-*.tgz --repo cheaper-inference/NexusAI
+gh attestation verify nexusai-*.tgz --repo kumarsumit68439-code/nexus-ai
 npm install -g ./nexusai-*.tgz                          # ప్రివ్యూ ఇన్స్టాల్
 ```
 

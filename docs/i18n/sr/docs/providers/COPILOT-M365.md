@@ -168,8 +168,8 @@ NexusAI скенира HAR за Цхатхуб WebSocket URL, издваја `ac
 
 ## Референце
 
-- Издање: [#12779](https://github.com/cheaper-inference/NexusAI/issues/12779)
-- Дискусија: [#12756](https://github.com/cheaper-inference/NexusAI/discussions/12756)
+- Издање: [#12779](https://github.com/kumarsumit68439-code/nexus-ai/issues/12779)
+- Дискусија: [#12756](https://github.com/kumarsumit68439-code/nexus-ai/discussions/12756)
 - Извор: `src/shared/constants/providers/web-cookie.ts` (дефиниција провајдера)
 - HAR импорт: `src/shared/utils/m365HarImport.ts`
 - Поља акредитива: `src/shared/providers/webSessionCredentials.ts`

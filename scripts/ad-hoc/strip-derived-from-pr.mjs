@@ -34,7 +34,7 @@ import { fileURLToPath } from "node:url";
 import { realpathSync } from "node:fs";
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..", "..");
-const REPO = "cheaper-inference/NexusAI";
+const REPO = "kumarsumit68439-code/nexus-ai";
 const NS = "refs/derived-strip";
 
 // --- pure planning ------------------------------------------------------------------------------

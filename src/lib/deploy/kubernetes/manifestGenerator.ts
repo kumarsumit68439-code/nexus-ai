@@ -350,7 +350,7 @@ export function defaultSpec(target: DeployTargetKind): DeploySpec {
     namespace: "nexusai",
     releaseName: "nexusai",
     image: {
-      repository: "cheaperinference/nexusai",
+      repository: "kumarsumit68439-code/nexusai",
       tag: "latest",
       pullPolicy: "IfNotPresent" as const,
     },

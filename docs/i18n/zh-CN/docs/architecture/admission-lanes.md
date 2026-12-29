@@ -49,7 +49,7 @@ Combo（优先级/轮询）和 fusion 会在一个父请求下扇出 N 个模型
 
 ## 4.单进程长`/v1/responses` （healthy-headroom）
 
-[#10437](https://github.com/cheaper-inference/NexusAI/pull/10437)添加了`tryAcquireHealthyHeadroom`因此当堆低于`NEXUSAI_CHAT_ADMISSION_HEAP_SHED_RATIO`时，会允许第二个结构繁重的请求。 `admitChatRequest`使用的BYTE路径（主体≥ `NEXUSAI_CHAT_LARGE_BODY_BYTES`，默认 256 KiB，包括`POST /v1/responses`）使用**相同的**逃脱。
+[#10437](https://github.com/kumarsumit68439-code/nexus-ai/pull/10437)添加了`tryAcquireHealthyHeadroom`因此当堆低于`NEXUSAI_CHAT_ADMISSION_HEAP_SHED_RATIO`时，会允许第二个结构繁重的请求。 `admitChatRequest`使用的BYTE路径（主体≥ `NEXUSAI_CHAT_LARGE_BODY_BYTES`，默认 256 KiB，包括`POST /v1/responses`）使用**相同的**逃脱。
 
 这是支持的**单一过程**两个以上并发长SSE `/v1/responses`的秘诀：仅在堆和进程范围内的飞行字节预算 (`NEXUSAI_CHAT_MAX_INFLIGHT_BYTES` / #10110) 允许的范围内提高主+健康空间。数十个长SSE客户端 (40-50) 是内存预算问题，而不是严格的“最大 2”产品限制。受压堆仍然会因可重试的`503`而脱落，因此#7849不会返回。
 

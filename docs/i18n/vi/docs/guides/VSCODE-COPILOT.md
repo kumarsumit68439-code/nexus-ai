@@ -8,13 +8,13 @@
 
 |                            |                                                                                                                                          |
 | -------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------- |
-| **Cài đặt (Mã VS )**       | [Chợ → `diegosouzapw.omnicopilot`](https://marketplace.visualstudio.com/items?itemName=diegosouzapw.omnicopilot)                         |
-| **Cài đặt (Mở VSX)**       | [Mở VSX](https://open-vsx.org/extension/diegosouzapw/omnicopilot) — yêu cầu nhà cung cấp mô hình ngôn ngữ tương thích và trò chuyện APIs |
+| **Cài đặt (Mã VS )**       | [Chợ → `kumarsumit68439-code.omnicopilot`](https://marketplace.visualstudio.com/items?itemName=kumarsumit68439-code.omnicopilot)                         |
+| **Cài đặt (Mở VSX)**       | [Mở VSX](https://open-vsx.org/extension/kumarsumit68439-code/omnicopilot) — yêu cầu nhà cung cấp mô hình ngôn ngữ tương thích và trò chuyện APIs |
 | **Nguồn/vấn đề**           | [github.com/cheaper-inference/OmniCopilot](https://github.com/cheaper-inference/OmniCopilot) (MIT)                                       |
 | **Yêu cầu**                | Mã VS 1.104 + (1.122 + để sử dụng mà không cần đăng nhập GitHub hoặc gói Copilot )                                                       |
 | **Bản phát hành hiện tại** | OmniCopilot v1.5.5 trên cả hai cửa hàng (phát hành 13-12-2026)                                                                           |
 
-Lưu trữ ảnh chụp nhanh trên** 2026-12-02 (13:25 UTC)** , bản phát hành hiện tại:** 54.469 lượt cài đặt trên Marketplace** Và** 23.856 lượt tải VSX mở** . Đây là các số liệu khác nhau của cửa hàng, không phải là số lượng người dùng kết hợp. Nguồn: [Marketplace](https://marketplace.visualstudio.com/items?itemName=diegosouzapw.omnicopilot) và [Open VSX API](https://open-vsx.org/api/diegosouzapw/omnicopilot/latest).
+Lưu trữ ảnh chụp nhanh trên** 2026-12-02 (13:25 UTC)** , bản phát hành hiện tại:** 54.469 lượt cài đặt trên Marketplace** Và** 23.856 lượt tải VSX mở** . Đây là các số liệu khác nhau của cửa hàng, không phải là số lượng người dùng kết hợp. Nguồn: [Marketplace](https://marketplace.visualstudio.com/items?itemName=kumarsumit68439-code.omnicopilot) và [Open VSX API](https://open-vsx.org/api/kumarsumit68439-code/omnicopilot/latest).
 
 Tính khả dụng VSX mở tự nó không thiết lập khả năng tương thích với mọi trình soạn thảo sử dụng sổ đăng ký đó. Kiểm tra phần trò chuyện của người chỉnh sửa và hỗ trợ API mô hình ngôn ngữ.
 
@@ -90,7 +90,7 @@ npm start
 | `npm install -g nexusai` | Thay vào đó, gói đã xuất bản sẽ gửi một gói — xây dựng sẵn từ nguồn                                                                         |
 | hình ảnh Docker            | `docker build --build-arg DASHBOARD_ALLOW_EMBED=vscode -t nexusai:embed .` — hình ảnh dựng sẵn trên Docker Hub không được kích hoạt nhúng |
 
-Nếu không có bản dựng hỗ trợ nhúng, trang sẽ từ chối đóng khung, tiện ích mở rộng sẽ phát hiện điều đó từ tiêu đề phản hồi và quay trở lại trình duyệt bên ngoài —, không có gì bị hỏng và nó sẽ thông báo như vậy một lần. Xem [`ENVIRONMENT.md`](../reference/ENVIRONMENT.md) và phát hành [#10273](https://github.com/cheaper-inference/NexusAI/issues/10273).
+Nếu không có bản dựng hỗ trợ nhúng, trang sẽ từ chối đóng khung, tiện ích mở rộng sẽ phát hiện điều đó từ tiêu đề phản hồi và quay trở lại trình duyệt bên ngoài —, không có gì bị hỏng và nó sẽ thông báo như vậy một lần. Xem [`ENVIRONMENT.md`](../reference/ENVIRONMENT.md) và phát hành [#10273](https://github.com/kumarsumit68439-code/nexus-ai/issues/10273).
 
 ---
 

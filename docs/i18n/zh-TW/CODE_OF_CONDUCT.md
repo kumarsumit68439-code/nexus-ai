@@ -41,8 +41,8 @@
 ## 執行
 
 如有辱罵、騷擾或其他不可接受的行為，可透過以下地址向負責執行的社區領導報告私人安全諮詢：
-<https://github.com/cheaper-inference/NexusAI/security/advisories/new>
-或發送電子郵件至 diegosouza.pw@outlook.com 給維護者。對於安全敏感事件，請參閱[`SECURITY.md`](SECURITY.md) 。所有投訴都將得到及時、公正的審查和調查。
+<https://github.com/kumarsumit68439-code/nexus-ai/security/advisories/new>
+或發送電子郵件至 sumitjilowa34@gmail.com 給維護者。對於安全敏感事件，請參閱[`SECURITY.md`](SECURITY.md) 。所有投訴都將得到及時、公正的審查和調查。
 
 所有社區領導者都有義務尊重任何事件報告者的隱私和安全。
 

@@ -32,7 +32,7 @@ for (const [model, defaultThinkingEffort] of [
   ["claude-opus-5-5", undefined],
 ] as const) {
   test(`Claude-format default effort adds no thinking for the sponsor or a peer: ${model}`, async () => {
-    const sponsor = await prepareFor("cheaperinference", model, defaultThinkingEffort);
+    const sponsor = await prepareFor("kumarsumit68439-code", model, defaultThinkingEffort);
     const peer = await prepareFor(SYNTHETIC_PROVIDER_ID, model, defaultThinkingEffort);
     const anthropic = await prepareFor("anthropic", model, defaultThinkingEffort);
     assert.deepEqual(sponsor, peer);

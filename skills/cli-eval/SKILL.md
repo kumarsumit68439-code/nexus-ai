@@ -155,7 +155,7 @@ nexusai simulate [prompt]
 
 # NexusAI — CLI Evals
 
-Requires the `nexusai` CLI. See [CLI entry-point skill](https://raw.githubusercontent.com/cheaper-inference/NexusAI/main/skills/cli-serve/SKILL.md) for install + global flags.
+Requires the `nexusai` CLI. See [CLI entry-point skill](https://raw.githubusercontent.com/kumarsumit68439-code/nexus-ai/main/skills/cli-serve/SKILL.md) for install + global flags.
 
 ## What are evals?
 

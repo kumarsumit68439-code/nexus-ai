@@ -109,7 +109,7 @@ See the full OpenAPI specification at `GET /api/openapi/spec` or `docs/openapi.y
 
 # NexusAI — MCP Server
 
-Requires `NEXUSAI_URL` and `NEXUSAI_KEY`. See [entry-point SKILL](https://raw.githubusercontent.com/cheaper-inference/NexusAI/main/skills/omni-auth/SKILL.md) for setup.
+Requires `NEXUSAI_URL` and `NEXUSAI_KEY`. See [entry-point SKILL](https://raw.githubusercontent.com/kumarsumit68439-code/nexus-ai/main/skills/omni-auth/SKILL.md) for setup.
 
 ## Transports
 
@@ -175,5 +175,5 @@ without one, the `NEXUSAI_MCP_SCOPES` env var applies.
 
 ## Reference
 
-Full docs: https://github.com/cheaper-inference/NexusAI/blob/main/docs/frameworks/MCP-SERVER.md
+Full docs: https://github.com/kumarsumit68439-code/nexus-ai/blob/main/docs/frameworks/MCP-SERVER.md
 <!-- skill:custom-end -->

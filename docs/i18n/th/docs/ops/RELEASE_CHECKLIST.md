@@ -36,7 +36,7 @@ npm run test:e2e           # ไม่บังคับ แต่แนะน�
 
 `npm-publish.yml` เผยแพร่ผ่าน** สำนักพิมพ์ที่เชื่อถือได้ NPM (OIDC)** โดยค่าเริ่มต้น: งาน `stage-npm` (โฮสต์โดย github) แลกเปลี่ยน id-token ของ GitHub สำหรับข้อมูลรับรอง npm ที่มีอายุสั้นสำหรับการรันนั้น — ไม่มีโทเค็น npm ที่มีอายุยาวนานในความลับของพื้นที่เก็บข้อมูล ไม่มีพรอมต์ 2FA และแนบแหล่งที่มา นั่นคือการเลี่ยงการคว่ำบาตร npm ในขณะนี้ซึ่งโทเค็นที่ข้าม 2FA กำลังจะถูกยกเลิก โดยจะคืนค่าโฟลว์อัตโนมัติเต็มรูปแบบที่โปรเจ็กต์มีสูงถึง v3.8.48 ในขณะที่ยังคงรับประกัน WS1.3 (โทเค็นที่รั่วไหลไม่สามารถเผยแพร่เพียงอย่างเดียว — ได้ เนื่องจากไม่มีโทเค็น)
 
-**การตั้งค่าครั้งเดียว (เจ้าของ):** npmjs.com แพ็คเกจ → `nexusai` การตั้งค่า → → ผู้เผยแพร่ที่เชื่อถือได้_ → GitHub: เจ้าของ `diegosouzapw`, repo `NexusAI`, เวิร์กโฟลว์ `npm-publish.yml` (สภาพแวดล้อม: ไม่มี) ขั้นตอนอัตโนมัติจะล้มเหลวด้วย `ENEEDAUTH`: re-dispatch ด้วย `publish_mode=staged` (ด้านล่าง) หรือ `direct` จนกว่าจะมีอยู่
+**การตั้งค่าครั้งเดียว (เจ้าของ):** npmjs.com แพ็คเกจ → `nexusai` การตั้งค่า → → ผู้เผยแพร่ที่เชื่อถือได้_ → GitHub: เจ้าของ `kumarsumit68439-code`, repo `NexusAI`, เวิร์กโฟลว์ `npm-publish.yml` (สภาพแวดล้อม: ไม่มี) ขั้นตอนอัตโนมัติจะล้มเหลวด้วย `ENEEDAUTH`: re-dispatch ด้วย `publish_mode=staged` (ด้านล่าง) หรือ `direct` จนกว่าจะมีอยู่
 
 ส่ง `npm-publish.yml` ไปยังการอ้างอิงผู้สมัครด้วย `dry_run=true` เพื่อตรวจสอบ tarball และติดตั้งเมทริกซ์โดยไม่ต้องเผยแพร่ สรุปการรันจะบันทึก SHA-256
 
@@ -59,9 +59,9 @@ npm run test:e2e           # ไม่บังคับ แต่แนะน�
 
 **Docker Hub `latest` (จำเป็นสำหรับการเผยแพร่ SemVer ที่เสถียรทุกรายการ):** เวิร์กโฟลว์ `docker-publish` ต้องติดแท็ก** ทั้งคู่** `X.Y.Z` และเมื่อ `should-promote-latest.sh` เห็นด้วย นี่คือความเสถียรสูงสุด SemVer, `:latest` ด้วย** ย่อยเดียวกัน** . หลังเลิกงาน: Hub `latest` digest เท่ากับ SemVer digest ใหม่และ `last_updated` ถูกย้าย อย่าทิ้ง `:latest` ไว้บนบิลด์เก่า ในขณะที่บันทึกประจำรุ่นพูดถึงการแก้ไขที่มีอยู่บน git เท่านั้น เขียนการเริ่มต้นอย่างรวดเร็วใช้ `:latest`; GitOps ควรปักหมุด `X.Y.Z` ต่อไป ดู [ช่องทางการเผยแพร่Docker](../guides/DOCKER_GUIDE.md#release-channels) และ #10317
 
-**พื้นที่เก็บข้อมูลองค์กร Docker Hub (`cheaperinference/nexusai`):** Docker Hub ไม่สามารถย้ายที่เก็บระหว่างเนมสเปซได้ ดังนั้น `diegosouzapw/nexusai` จะเก็บประวัติการดึงและทุกรีลีส และงาน `mirror-org-dockerhub` ของ `docker-publish` จะคัดลอกแต่ละเวอร์ชันที่เผยแพร่ (และ `:latest` เมื่อเลื่อนระดับ) จาก `ghcr.io/cheaper-inference/nexusai` ไปยังที่เก็บขององค์กร ต้องการความลับ `DOCKERHUB_ORG_USERNAME` / `DOCKERHUB_ORG_TOKEN` หากไม่มีงานเหล่านั้น งานยังคงเป็นสีเขียวโดยมีคำเตือน "Docker Hub org mirror ข้าม" และรีจิสทรีอื่นๆ จะเผยแพร่ตามปกติ หากต้องการเผยแพร่เวอร์ชันที่เผยแพร่ในภายหลัง ให้เรียกใช้** การดำเนินการ → Mirror อิมเมจ Docker ไปยัง Docker Hub org → Run เวิร์กโฟลว์** ด้วย `version=X.Y.Z` (และ `promote_latest` สำหรับเวอร์ชันเสถียรสูงสุด): จะคัดลอกรูปภาพที่มีอยู่ ไม่มีการสร้างใหม่ ภาพรวม Docker Hub ของที่เก็บนั้นได้รับการตั้งค่าด้วยตนเอง: API ที่แก้ไขจะปฏิเสธโทเค็นการเข้าถึงองค์กร วางเนื้อหาของ `deploy/dockerhub/README.md` ซึ่งเป็นไฟล์เดียวกับที่เวิร์กโฟลว์การเผยแพร่ส่งไปที่ `diegosouzapw/nexusai`
+**พื้นที่เก็บข้อมูลองค์กร Docker Hub (`kumarsumit68439-code/nexusai`):** Docker Hub ไม่สามารถย้ายที่เก็บระหว่างเนมสเปซได้ ดังนั้น `kumarsumit68439-code/nexusai` จะเก็บประวัติการดึงและทุกรีลีส และงาน `mirror-org-dockerhub` ของ `docker-publish` จะคัดลอกแต่ละเวอร์ชันที่เผยแพร่ (และ `:latest` เมื่อเลื่อนระดับ) จาก `ghcr.io/cheaper-inference/nexusai` ไปยังที่เก็บขององค์กร ต้องการความลับ `DOCKERHUB_ORG_USERNAME` / `DOCKERHUB_ORG_TOKEN` หากไม่มีงานเหล่านั้น งานยังคงเป็นสีเขียวโดยมีคำเตือน "Docker Hub org mirror ข้าม" และรีจิสทรีอื่นๆ จะเผยแพร่ตามปกติ หากต้องการเผยแพร่เวอร์ชันที่เผยแพร่ในภายหลัง ให้เรียกใช้** การดำเนินการ → Mirror อิมเมจ Docker ไปยัง Docker Hub org → Run เวิร์กโฟลว์** ด้วย `version=X.Y.Z` (และ `promote_latest` สำหรับเวอร์ชันเสถียรสูงสุด): จะคัดลอกรูปภาพที่มีอยู่ ไม่มีการสร้างใหม่ ภาพรวม Docker Hub ของที่เก็บนั้นได้รับการตั้งค่าด้วยตนเอง: API ที่แก้ไขจะปฏิเสธโทเค็นการเข้าถึงองค์กร วางเนื้อหาของ `deploy/dockerhub/README.md` ซึ่งเป็นไฟล์เดียวกับที่เวิร์กโฟลว์การเผยแพร่ส่งไปที่ `kumarsumit68439-code/nexusai`
 
-ขั้นตอนการทำงานเดียวกันนี้ยังคัดลอกทุกรีลีสไปยังแพ็คเกจ GHCR ดั้งเดิม `ghcr.io/diegosouzapw/nexusai` จนถึงวันที่ 30-06-2027 ดังนั้นการติดตั้งยังคงถูกปักหมุดไว้เพื่อให้อัปเดตอยู่เสมอ ดัชนีมีคำอธิบาย "moved to `ghcr.io/cheaper-inference/nexusai`" ต้องการความลับ `GHCR_LEGACY_TOKEN` (โทเค็นการเข้าถึงส่วนบุคคลแบบคลาสสิกของ `diegosouzapw` ด้วย `write:packages`); หากไม่มีงานนั้นก็จะข้ามไปพร้อมกับคำเตือน "Legacy GHCR มิเรอร์ข้าม"
+ขั้นตอนการทำงานเดียวกันนี้ยังคัดลอกทุกรีลีสไปยังแพ็คเกจ GHCR ดั้งเดิม `ghcr.io/kumarsumit68439-code/nexusai` จนถึงวันที่ 30-06-2027 ดังนั้นการติดตั้งยังคงถูกปักหมุดไว้เพื่อให้อัปเดตอยู่เสมอ ดัชนีมีคำอธิบาย "moved to `ghcr.io/cheaper-inference/nexusai`" ต้องการความลับ `GHCR_LEGACY_TOKEN` (โทเค็นการเข้าถึงส่วนบุคคลแบบคลาสสิกของ `kumarsumit68439-code` ด้วย `write:packages`); หากไม่มีงานนั้นก็จะข้ามไปพร้อมกับคำเตือน "Legacy GHCR มิเรอร์ข้าม"
 
 ### ภาพผู้สมัครสำหรับการเปิดตัวแบบแช่แข็ง
 
@@ -71,7 +71,7 @@ npm run test:e2e           # ไม่บังคับ แต่แนะน�
 
 เมื่อเวิร์กโฟลว์ถึงสาขาเริ่มต้น [เวิร์กโฟลว์รูปภาพ DigitalOcean Marketplace](../../.github/workflows/digitalocean-marketplace.yml) ก็สามารถดำเนินการได้สำเร็จ** เผยแพร่ไปยัง Docker Hub** เรียกใช้แท็กที่เสถียร ตัวแปรที่เก็บ `DO_MARKETPLACE_AUTO` มีค่าเริ่มต้นเป็นการจัดส่งแบบแมนนวลเฉพาะเมื่อไม่ได้ตั้งค่าหรือ `off` ใช้ `build` สำหรับสแน็ปช็อตและการทดสอบควัน HTTPS หรือ `submit` เพื่อส่งสแนปชอตที่ทดสอบเพื่อตรวจสอบด้วย รันเวอร์ชันข้ามอัตโนมัติด้วยสแน็ปช็อตที่มีอยู่
 
-จัดส่งด้วยตนเองพร้อมกับเวอร์ชันที่วางจำหน่ายเพื่อสร้างใหม่ ค่าเริ่มต้นของ `submit=false` บิลด์และการทดสอบควัน `submit=true` ก็ส่งเช่นกัน ทริกเกอร์ทั้งสองต้องการไดเจสต์ที่ตรงกันสำหรับแท็ก release และ `cheaperinference/nexusai:latest` ดู [ชุดรูปภาพ](../../deploy/digitalocean/README.md) สำหรับข้อมูลรับรองและการยืนยันรายการ
+จัดส่งด้วยตนเองพร้อมกับเวอร์ชันที่วางจำหน่ายเพื่อสร้างใหม่ ค่าเริ่มต้นของ `submit=false` บิลด์และการทดสอบควัน `submit=true` ก็ส่งเช่นกัน ทริกเกอร์ทั้งสองต้องการไดเจสต์ที่ตรงกันสำหรับแท็ก release และ `kumarsumit68439-code/nexusai:latest` ดู [ชุดรูปภาพ](../../deploy/digitalocean/README.md) สำหรับข้อมูลรับรองและการยืนยันรายการ
 
 ## ช่องทางด่วนสำหรับ Hotfix (ป้ายกำกับ `hotfix`)
 
@@ -385,19 +385,19 @@ npm run release:dry-run-lts-cut -- --from <3.9.0-tip> # pin the source commit
 
 ```bash
 # 1. Dry-run on the current tip with rehearsal parameters
-npm run release:dry-run-lts-cut -- --target-version 3.8.58 --previous-tag v3.8.57 \
+npm run release:dry-run-lts-cut -- --target-version 3.8.58 --previous-tag v1.0.0 \
   --advisory freeze,base-green
 
 # 2. Execute against a FORK remote (origin, or any remote whose URL is the canonical
 #    repository, is refused; every step asks for confirmation on the terminal)
 git remote add rehearsal https://github.com/<you>/NexusAI.git
 node scripts/release/dry-run-lts-cut.mjs --execute --remote rehearsal \
-  --target-version 3.8.58 --previous-tag v3.8.57 --advisory freeze,base-green
+  --target-version 3.8.58 --previous-tag v1.0.0 --advisory freeze,base-green
 
 # 3. Exercise the dormant workflows in the fork (workflow_dispatch where the dry-run
 #    reports a canonical-repository pin), then roll back
 node scripts/release/dry-run-lts-cut.mjs --execute --rollback --remote rehearsal \
-  --target-version 3.8.58 --previous-tag v3.8.57 --advisory freeze,base-green
+  --target-version 3.8.58 --previous-tag v1.0.0 --advisory freeze,base-green
 ```
 
 การพัฒนา bump commit ถูกสร้างขึ้นด้วย git plumbing (ไม่มีการแตะแผนผังการทำงาน) และกระแทกไฟล์ทั้ง 5 ไฟล์เหมือนกับ commit-open commit: `package.json`, `open-sse/package.json`, `electron/package.json`, `package-lock.json` และ `docs/openapi.yaml` หลังจากนั้น ส่วน `[4.0.0]` CHANGELOG และกระจก i18n จะถูกเปิดบน `develop` ก่อน PR แรก สคริปต์ไม่เคยเปลี่ยน npm dist-tags — ซักซ้อมสิ่งเหล่านั้นบนแพ็คเกจเริ่มต้น
@@ -410,7 +410,7 @@ node scripts/release/dry-run-lts-cut.mjs --execute --rollback --remote rehearsal
 gh workflow run preview-artifact.yml -f pr_number=<N>   # or add the `preview-artifact` label
 gh run download <run-id> --name preview-artifact-pr<N>-<sha7> --dir preview
 cd preview && sha256sum -c SHA256SUMS
-gh attestation verify nexusai-*.tgz --repo cheaper-inference/NexusAI
+gh attestation verify nexusai-*.tgz --repo kumarsumit68439-code/nexus-ai
 npm install -g ./nexusai-*.tgz                          # preview install
 ```
 

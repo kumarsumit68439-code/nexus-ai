@@ -8,13 +8,13 @@
 
 |                          |                                                                                                                          |
 | ------------------------ | ------------------------------------------------------------------------------------------------------------------------ |
-| **ਇੰਸਟਾਲ ਕਰੋ (VS ਕੋਡ)**  | [ਬਾਜ਼ਾਰ → `diegosouzapw.omnicopilot`](https://marketplace.visualstudio.com/items?itemName=diegosouzapw.omnicopilot)      |
-| **ਇੰਸਟਾਲ ਕਰੋ (ਓਪਨ VSX)** | [ਓਪਨ VSX](https://open-vsx.org/extension/diegosouzapw/omnicopilot) — ਲਈ ਅਨੁਕੂਲ ਭਾਸ਼ਾ-ਮਾਡਲ ਪ੍ਰਦਾਤਾ ਅਤੇ ਚੈਟ APIs ਦੀ ਲੋੜ ਹੈ |
+| **ਇੰਸਟਾਲ ਕਰੋ (VS ਕੋਡ)**  | [ਬਾਜ਼ਾਰ → `kumarsumit68439-code.omnicopilot`](https://marketplace.visualstudio.com/items?itemName=kumarsumit68439-code.omnicopilot)      |
+| **ਇੰਸਟਾਲ ਕਰੋ (ਓਪਨ VSX)** | [ਓਪਨ VSX](https://open-vsx.org/extension/kumarsumit68439-code/omnicopilot) — ਲਈ ਅਨੁਕੂਲ ਭਾਸ਼ਾ-ਮਾਡਲ ਪ੍ਰਦਾਤਾ ਅਤੇ ਚੈਟ APIs ਦੀ ਲੋੜ ਹੈ |
 | **ਸਰੋਤ / ਮੁੱਦੇ**         | [github.com/cheaper-inference/OmniCopilot](https://github.com/cheaper-inference/OmniCopilot) (MIT)                       |
 | **ਦੀ ਲੋੜ ਹੈ**            | VS ਕੋਡ 1.104 + (ਇੱਕ GitHub ਸਾਈਨ-ਇਨ ਜਾਂ Copilot ਯੋਜਨਾ ਤੋਂ ਬਿਨਾਂ ਇਸਨੂੰ ਵਰਤਣ ਲਈ 1.122 + )                                   |
 | **ਮੌਜੂਦਾ ਰੀਲੀਜ਼**        | ਦੋਵਾਂ ਸਟੋਰਾਂ 'ਤੇOmniCopilot v1.5.5 (2026-12-13 ਨੂੰ ਜਾਰੀ)                                                                 |
 
-ਸਟੋਰ ਸਨੈਪਸ਼ਾਟ ਚਾਲੂ ਕਰੋ** 2026-12-02 (13:25 UTC)** , ਮੌਜੂਦਾ ਰੀਲੀਜ਼:** 54,469 ਮਾਰਕਿਟਪਲੇਸ ਸਥਾਪਨਾਵਾਂ** ਅਤੇ** 23,856 ਓਪਨ VSX ਡਾਊਨਲੋਡ** . ਇਹ ਵੱਖ-ਵੱਖ ਸਟੋਰ ਮੈਟ੍ਰਿਕਸ ਹਨ, ਨਾ ਕਿ ਸੰਯੁਕਤ ਉਪਭੋਗਤਾ ਗਿਣਤੀ। ਸਰੋਤ: [ਮਾਰਕੀਟਪਲੇਸ](https://marketplace.visualstudio.com/items?itemName=diegosouzapw.omnicopilot) ਅਤੇ [ਓਪਨ VSX API](https://open-vsx.org/api/diegosouzapw/omnicopilot/latest).
+ਸਟੋਰ ਸਨੈਪਸ਼ਾਟ ਚਾਲੂ ਕਰੋ** 2026-12-02 (13:25 UTC)** , ਮੌਜੂਦਾ ਰੀਲੀਜ਼:** 54,469 ਮਾਰਕਿਟਪਲੇਸ ਸਥਾਪਨਾਵਾਂ** ਅਤੇ** 23,856 ਓਪਨ VSX ਡਾਊਨਲੋਡ** . ਇਹ ਵੱਖ-ਵੱਖ ਸਟੋਰ ਮੈਟ੍ਰਿਕਸ ਹਨ, ਨਾ ਕਿ ਸੰਯੁਕਤ ਉਪਭੋਗਤਾ ਗਿਣਤੀ। ਸਰੋਤ: [ਮਾਰਕੀਟਪਲੇਸ](https://marketplace.visualstudio.com/items?itemName=kumarsumit68439-code.omnicopilot) ਅਤੇ [ਓਪਨ VSX API](https://open-vsx.org/api/kumarsumit68439-code/omnicopilot/latest).
 
 ਓਪਨ VSX ਉਪਲਬਧਤਾ ਉਸ ਰਜਿਸਟਰੀ ਦੀ ਵਰਤੋਂ ਕਰਦੇ ਹੋਏ ਹਰੇਕ ਸੰਪਾਦਕ ਨਾਲ ਅਨੁਕੂਲਤਾ ਸਥਾਪਤ ਨਹੀਂ ਕਰਦੀ ਹੈ। ਸੰਪਾਦਕ ਦੀ ਚੈਟ ਅਤੇ ਭਾਸ਼ਾ-ਮਾਡਲ API ਸਮਰਥਨ ਦੀ ਜਾਂਚ ਕਰੋ।
 
@@ -90,7 +90,7 @@ npm start
 | `npm install -g nexusai` | ਪ੍ਰਕਾਸ਼ਿਤ ਪੈਕੇਜ ਇਸ ਦੀ ਬਜਾਏ ਸਰੋਤ ਤੋਂ ਇੱਕ ਪ੍ਰੀਬਿਲਟ ਬੰਡਲ — ਬਿਲਡ ਭੇਜਦਾ ਹੈ                                                              |
 | Docker ਚਿੱਤਰ               | `docker build --build-arg DASHBOARD_ALLOW_EMBED=vscode -t nexusai:embed .` — Docker ਹੱਬ 'ਤੇ ਪੂਰਵ-ਬਿਲਟ ਚਿੱਤਰ ਏਮਬੇਡ-ਸਮਰਥਿਤ ਨਹੀਂ ਹੈ |
 
-ਬਿਨਾਂ ਏਮਬੇਡ-ਸਮਰਥਿਤ ਬਿਲਡ ਪੇਜ ਨੂੰ ਫਰੇਮ ਕਰਨ ਤੋਂ ਇਨਕਾਰ ਕਰਦਾ ਹੈ, ਐਕਸਟੈਂਸ਼ਨ ਖੋਜਦਾ ਹੈ ਕਿ ਜਵਾਬ ਸਿਰਲੇਖਾਂ ਤੋਂ ਅਤੇ ਬਾਹਰੀ ਬ੍ਰਾਊਜ਼ਰ 'ਤੇ ਵਾਪਸ ਆ ਜਾਂਦਾ ਹੈ — ਕੁਝ ਵੀ ਨਹੀਂ ਟੁੱਟਦਾ, ਅਤੇ ਇਹ ਇੱਕ ਵਾਰ ਅਜਿਹਾ ਕਹਿੰਦਾ ਹੈ। [`ENVIRONMENT.md`](../reference/ENVIRONMENT.md) ਦੇਖੋ ਅਤੇ [#10273](https://github.com/cheaper-inference/NexusAI/issues/10273) ਜਾਰੀ ਕਰੋ।
+ਬਿਨਾਂ ਏਮਬੇਡ-ਸਮਰਥਿਤ ਬਿਲਡ ਪੇਜ ਨੂੰ ਫਰੇਮ ਕਰਨ ਤੋਂ ਇਨਕਾਰ ਕਰਦਾ ਹੈ, ਐਕਸਟੈਂਸ਼ਨ ਖੋਜਦਾ ਹੈ ਕਿ ਜਵਾਬ ਸਿਰਲੇਖਾਂ ਤੋਂ ਅਤੇ ਬਾਹਰੀ ਬ੍ਰਾਊਜ਼ਰ 'ਤੇ ਵਾਪਸ ਆ ਜਾਂਦਾ ਹੈ — ਕੁਝ ਵੀ ਨਹੀਂ ਟੁੱਟਦਾ, ਅਤੇ ਇਹ ਇੱਕ ਵਾਰ ਅਜਿਹਾ ਕਹਿੰਦਾ ਹੈ। [`ENVIRONMENT.md`](../reference/ENVIRONMENT.md) ਦੇਖੋ ਅਤੇ [#10273](https://github.com/kumarsumit68439-code/nexus-ai/issues/10273) ਜਾਰੀ ਕਰੋ।
 
 ---
 

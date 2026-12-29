@@ -17,7 +17,7 @@
 // PR into the release branch; it never merges that PR (the owner lands it as a merge commit).
 // The `chore/derived-` prefix is what lets the PR carry derived files and translation mirrors:
 // scripts/check/check-pr-derived-paths.mjs only accepts them from a branch that matches a
-// `writers` glob of config/quality/derived-paths/*.json (v3.8.55 rejected chore/sync-back-main-*).
+// `writers` glob of config/quality/derived-paths/*.json (v1.0.0 rejected chore/sync-back-main-*).
 //
 // Idempotent: safe to re-run after resolving any conflicts it could not
 // auto-resolve (it detects an in-progress merge in its worktree and resumes), and
@@ -63,7 +63,7 @@ export function parseSyncArgs(argv) {
 // `chore/derived-*` is a writer glob of every derived-paths family (baselines, generated,
 // translation), so the sync-back PR may carry their files next to the merged code.
 const SYNC_BACK_BRANCH_PREFIX = "chore/derived-sync-back-main-";
-// The name used up to v3.8.55; the derived-paths gate rejects it. Only still recognised.
+// The name used up to v1.0.0; the derived-paths gate rejects it. Only still recognised.
 const LEGACY_SYNC_BACK_BRANCH_PREFIX = "chore/sync-back-main-";
 
 function mainShaPrefix(mainSha) {
@@ -78,7 +78,7 @@ export function syncBackBranchName(mainSha) {
   return `${SYNC_BACK_BRANCH_PREFIX}${mainShaPrefix(mainSha)}`;
 }
 
-/** Pure: the side branch name used before v3.8.56 (read only, never pushed to). */
+/** Pure: the side branch name used before v1.0.0 (read only, never pushed to). */
 export function legacySyncBackBranchName(mainSha) {
   return `${LEGACY_SYNC_BACK_BRANCH_PREFIX}${mainShaPrefix(mainSha)}`;
 }
@@ -99,7 +99,7 @@ export function findPublishedSideBranch(mainSha, existsOnOrigin) {
 /** Pure: what to tell the operator when the side branch exists only under the legacy name. */
 export function legacySideBranchAdvice({ legacy, current, prUrl }) {
   return [
-    `[sync-next-cycle] origin/${legacy} was published by an older run under the pre-v3.8.56 name.`,
+    `[sync-next-cycle] origin/${legacy} was published by an older run under the pre-v1.0.0 name.`,
     `The derived-paths gate refuses a PR from that name when it carries derived files or translation mirrors, so no second PR is opened from it.`,
     prUrl ? `Open PR from the old name (close it after the new one is open): ${prUrl}` : "",
     `To move to the current name (same commit, no force), then re-run this script:`,
@@ -506,7 +506,7 @@ function main() {
       process.exit(1);
     }
     // Idempotent: this main commit's side branch is already on origin → reuse it
-    // (under the current name, or the pre-v3.8.56 one: see legacySideBranchAdvice).
+    // (under the current name, or the pre-v1.0.0 one: see legacySideBranchAdvice).
     const action = decidePublishedSideBranch({
       mainSha,
       side: SIDE,

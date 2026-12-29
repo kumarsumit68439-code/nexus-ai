@@ -38,7 +38,7 @@ npm run test:e2e           # वैकल्पिक, तर सिफारि
 
 `npm-publish.yml` मार्फत प्रकाशित** npm विश्वसनीय प्रकाशन (OIDC)** पूर्वनिर्धारित रूपमा: `stage-npm` कार्य (github-hosted) ले GitHub को id-token लाई छोटो अवधिको npm क्रेडेन्सियलको लागि साटासाट गर्दछ जुन — को लागि भण्डारण गोप्यमा लामो समयसम्म रहने npm टोकन छैन, कुनै 2FA प्रम्प्ट, प्रोभेन्सन संलग्न छैन। त्यो बाइपास एनपीएम प्रतिबन्धहरू हो जुन 2FA छोड्ने टोकनहरू सेवानिवृत्त भइरहेका छन्; यसले WS1.3 ग्यारेन्टी राख्दै परियोजनाको v3.8.48 सम्मको पूर्ण स्वचालित प्रवाहलाई पुनर्स्थापित गर्दछ (एक लीक टोकनले मात्र — प्रकाशित गर्न सक्दैन त्यहाँ कुनै टोकन छैन)।
 
-**एक पटक सेटअप (मालिक):** npmjs.com → प्याकेज `nexusai` → सेटिङहरू → _Trusted Publisher_ → GitHub: मालिक `diegosouzapw`, repo `NexusAI`, कार्यप्रवाह `npm-publish.yml` (वातावरण: कुनै पनि छैन)। त्यो अवस्थित नभएसम्म, स्वचालित चरण `ENEEDAUTH`: `publish_mode=staged` (तल) वा `direct` सँग पुन: प्रेषण असफल हुन्छ।
+**एक पटक सेटअप (मालिक):** npmjs.com → प्याकेज `nexusai` → सेटिङहरू → _Trusted Publisher_ → GitHub: मालिक `kumarsumit68439-code`, repo `NexusAI`, कार्यप्रवाह `npm-publish.yml` (वातावरण: कुनै पनि छैन)। त्यो अवस्थित नभएसम्म, स्वचालित चरण `ENEEDAUTH`: `publish_mode=staged` (तल) वा `direct` सँग पुन: प्रेषण असफल हुन्छ।
 
 उम्मेदवार रेफमा `npm-publish.yml` पठाउनुहोस् `dry_run=true` सँग यसको टारबल प्रमाणित गर्न र प्रकाशन बिना म्याट्रिक्स स्थापना गर्नुहोस्। रन सारांशले SHA-256 रेकर्ड गर्दछ।
 
@@ -61,9 +61,9 @@ npm-प्रकाशित कार्यप्रवाह अब सीध�
 
 **Docker हब `latest` (हरेक स्थिर SemVer प्रकाशनमा आवश्यक):** `docker-publish` कार्यप्रवाह ट्याग गर्नुपर्छ** दुबै** `X.Y.Z` र, जब `should-promote-latest.sh` सहमत हुन्छ यो उच्चतम स्थिर SemVer हो, `:latest` सँग** एउटै डाइजेस्ट** । काम पछि: हब `latest` डाइजेस्ट नयाँ SemVer डाइजेस्ट र `last_updated` सारियो। `:latest` पुरानो बिल्डमा नछोड्नुहोस् जबकि रिलीज नोटहरूले git मा अवस्थित फिक्सहरूको बारेमा कुरा गर्दछ। कम्पोज क्विकस्टार्टहरू `:latest` प्रयोग गर्नुहोस्; GitOps `X.Y.Z` पिन गरिरहनु पर्छ। [Docker रिलीज च्यानलहरू](../guides/DOCKER_GUIDE.md#release-channels) र #10317 हेर्नुहोस्।
 
-**Docker हब संगठन भण्डार (`cheaperinference/nexusai`):** Docker हबले नेमस्पेसहरू बीचको भण्डार सार्न सक्दैन, त्यसैले `diegosouzapw/nexusai` यसको पुल इतिहास र प्रत्येक रिलीज राख्छ, र `docker-publish` को `mirror-org-dockerhub` कार्यले `ghcr.io/cheaper-inference/nexusai` बाट संगठन भण्डारमा प्रत्येक जारी संस्करण (र `:latest` प्रवर्द्धन गर्दा) प्रतिलिपि गर्दछ। यसलाई `DOCKERHUB_ORG_USERNAME` / `DOCKERHUB_ORG_TOKEN` रहस्य चाहिन्छ; तिनीहरू बिना "Docker Hub org mirror skipped" चेतावनीको साथ काम हरियो रहन्छ र अन्य दर्ताहरू सामान्य रूपमा प्रकाशित हुन्छन्। त्यहाँ पछि जारी संस्करण प्रकाशित गर्न, चलाउनुहोस्** कार्यहरू → मिरर Docker छवि Docker हब org → रन कार्यप्रवाहमा** `version=X.Y.Z` (र उच्च स्थिर संस्करणको लागि `promote_latest` ): यसले अवस्थित छविहरू प्रतिलिपि गर्दछ, कुनै पुन: निर्माण हुँदैन। त्यो भण्डारको Docker हब सिंहावलोकन हातले सेट गरिएको छ: API जसले यसलाई सम्पादन गर्दछ संगठन पहुँच टोकनहरू अस्वीकार गर्दछ। `deploy/dockerhub/README.md` को सामग्री टाँस्नुहोस्, उही फाइल प्रकाशित कार्यप्रवाहले `diegosouzapw/nexusai` लाई पठाउँछ।
+**Docker हब संगठन भण्डार (`kumarsumit68439-code/nexusai`):** Docker हबले नेमस्पेसहरू बीचको भण्डार सार्न सक्दैन, त्यसैले `kumarsumit68439-code/nexusai` यसको पुल इतिहास र प्रत्येक रिलीज राख्छ, र `docker-publish` को `mirror-org-dockerhub` कार्यले `ghcr.io/cheaper-inference/nexusai` बाट संगठन भण्डारमा प्रत्येक जारी संस्करण (र `:latest` प्रवर्द्धन गर्दा) प्रतिलिपि गर्दछ। यसलाई `DOCKERHUB_ORG_USERNAME` / `DOCKERHUB_ORG_TOKEN` रहस्य चाहिन्छ; तिनीहरू बिना "Docker Hub org mirror skipped" चेतावनीको साथ काम हरियो रहन्छ र अन्य दर्ताहरू सामान्य रूपमा प्रकाशित हुन्छन्। त्यहाँ पछि जारी संस्करण प्रकाशित गर्न, चलाउनुहोस्** कार्यहरू → मिरर Docker छवि Docker हब org → रन कार्यप्रवाहमा** `version=X.Y.Z` (र उच्च स्थिर संस्करणको लागि `promote_latest` ): यसले अवस्थित छविहरू प्रतिलिपि गर्दछ, कुनै पुन: निर्माण हुँदैन। त्यो भण्डारको Docker हब सिंहावलोकन हातले सेट गरिएको छ: API जसले यसलाई सम्पादन गर्दछ संगठन पहुँच टोकनहरू अस्वीकार गर्दछ। `deploy/dockerhub/README.md` को सामग्री टाँस्नुहोस्, उही फाइल प्रकाशित कार्यप्रवाहले `kumarsumit68439-code/nexusai` लाई पठाउँछ।
 
-उही कार्यप्रवाहले 2027-06-30 सम्म विरासत GHCR प्याकेज `ghcr.io/diegosouzapw/nexusai` मा प्रत्येक रिलीज प्रतिलिपि गर्दछ, त्यसैले यसमा पिन गरिएका स्थापनाहरू अद्यावधिक गरिरहन्छन्; यसको अनुक्रमणिकाले " `ghcr.io/cheaper-inference/nexusai` मा सारिएको" वर्णन राख्छ। यसलाई `GHCR_LEGACY_TOKEN` गोप्य चाहिन्छ ( `write:packages` सँग `diegosouzapw` को क्लासिक व्यक्तिगत पहुँच टोकन); यो बिना "लेगेसी GHCR मिरर स्किप गरिएको" चेतावनीको साथ काम छोड्छ।
+उही कार्यप्रवाहले 2027-06-30 सम्म विरासत GHCR प्याकेज `ghcr.io/kumarsumit68439-code/nexusai` मा प्रत्येक रिलीज प्रतिलिपि गर्दछ, त्यसैले यसमा पिन गरिएका स्थापनाहरू अद्यावधिक गरिरहन्छन्; यसको अनुक्रमणिकाले " `ghcr.io/cheaper-inference/nexusai` मा सारिएको" वर्णन राख्छ। यसलाई `GHCR_LEGACY_TOKEN` गोप्य चाहिन्छ ( `write:packages` सँग `kumarsumit68439-code` को क्लासिक व्यक्तिगत पहुँच टोकन); यो बिना "लेगेसी GHCR मिरर स्किप गरिएको" चेतावनीको साथ काम छोड्छ।
 
 ### जमेको रिलीजको लागि उम्मेदवार छवि
 
@@ -73,7 +73,7 @@ npm-प्रकाशित कार्यप्रवाह अब सीध�
 
 एक पटक कार्यप्रवाह पूर्वनिर्धारित शाखामा पुगेपछि, [DigitalOcean मार्केटप्लेस छवि कार्यप्रवाह](../../.github/workflows/digitalocean-marketplace.yml) सफल हुन सक्छ** Docker हबमा प्रकाशित गर्नुहोस्** एक स्थिर ट्याग को लागी चलाउनुहोस्। रिपोजिटरी चल `DO_MARKETPLACE_AUTO` म्यानुअल डिस्प्याचमा पूर्वनिर्धारित हुन्छ जब सेट नगरिएको वा `off`। स्न्यापसटको लागि `build` प्रयोग गर्नुहोस् र HTTPS धुवाँ परीक्षण वा `submit` पनि समीक्षाको लागि परीक्षण गरिएको स्न्यापसट पठाउनुहोस्। अवस्थित स्न्यापसटको साथ स्वचालित रन स्किप संस्करणहरू।
 
-पुन: निर्माण गर्न रिलीज संस्करणको साथ म्यानुअल रूपमा पठाउनुहोस्। पूर्वनिर्धारित `submit=false` निर्माण र धुवाँ-परीक्षण; `submit=true` पनि पेश गर्दछ। दुबै ट्रिगरहरूलाई रिलीज ट्याग र `cheaperinference/nexusai:latest` को लागि मिल्दो डाइजेस्ट चाहिन्छ। प्रमाणहरू र सूची प्रमाणीकरणको लागि [छवि किट](../../deploy/digitalocean/README.md) हेर्नुहोस्।
+पुन: निर्माण गर्न रिलीज संस्करणको साथ म्यानुअल रूपमा पठाउनुहोस्। पूर्वनिर्धारित `submit=false` निर्माण र धुवाँ-परीक्षण; `submit=true` पनि पेश गर्दछ। दुबै ट्रिगरहरूलाई रिलीज ट्याग र `kumarsumit68439-code/nexusai:latest` को लागि मिल्दो डाइजेस्ट चाहिन्छ। प्रमाणहरू र सूची प्रमाणीकरणको लागि [छवि किट](../../deploy/digitalocean/README.md) हेर्नुहोस्।
 
 ## Hotfix Fast-Lane (लेबल `hotfix`)
 
@@ -404,7 +404,7 @@ gated रहन्छन् वा canonical repository मा pinned हुन�
 
 ```bash
 # 1. पूर्वाभ्यासका प्यारामिटरहरूसहित हालको टिपमा Dry-run
-npm run release:dry-run-lts-cut -- --target-version 3.8.58 --previous-tag v3.8.57 \
+npm run release:dry-run-lts-cut -- --target-version 3.8.58 --previous-tag v1.0.0 \
   --advisory freeze,base-green
 
 # 2. FORK remote विरुद्ध कार्यान्वयन गर्नुहोस् (origin, वा canonical
@@ -412,12 +412,12 @@ npm run release:dry-run-lts-cut -- --target-version 3.8.58 --previous-tag v3.8.5
 #    पुष्टिकरण माग्छ)
 git remote add rehearsal https://github.com/<you>/NexusAI.git
 node scripts/release/dry-run-lts-cut.mjs --execute --remote rehearsal \
-  --target-version 3.8.58 --previous-tag v3.8.57 --advisory freeze,base-green
+  --target-version 3.8.58 --previous-tag v1.0.0 --advisory freeze,base-green
 
 # 3. फोर्कमा dormant workflows परीक्षण गर्नुहोस् (dry-run ले canonical-repository
 #    pin रिपोर्ट गरेको ठाउँमा workflow_dispatch), त्यसपछि rollback गर्नुहोस्
 node scripts/release/dry-run-lts-cut.mjs --execute --rollback --remote rehearsal \
-  --target-version 3.8.58 --previous-tag v3.8.57 --advisory freeze,base-green
+  --target-version 3.8.58 --previous-tag v1.0.0 --advisory freeze,base-green
 ```
 
 develop bump commit git plumbing प्रयोग गरेर बनाइन्छ (working tree मा कुनै परिवर्तन गरिँदैन)
@@ -437,7 +437,7 @@ publish गरिँदैन।
 gh workflow run preview-artifact.yml -f pr_number=<N>   # वा `preview-artifact` label थप्नुहोस्
 gh run download <run-id> --name preview-artifact-pr<N>-<sha7> --dir preview
 cd preview && sha256sum -c SHA256SUMS
-gh attestation verify nexusai-*.tgz --repo cheaper-inference/NexusAI
+gh attestation verify nexusai-*.tgz --repo kumarsumit68439-code/nexus-ai
 npm install -g ./nexusai-*.tgz                          # preview install
 ```
 

@@ -73,7 +73,7 @@ test("gpt-transcribe gets no language field when the client names none", async (
   assert.equal(form.has("keywords[]"), false);
 });
 
-for (const model of ["openai/whisper-1", "cheaperinference/gpt-transcribe"]) {
+for (const model of ["openai/whisper-1", "kumarsumit68439-code/gpt-transcribe"]) {
   test(`${model} keeps the single language field`, async (t) => {
     const form = await sentForm(t, model, [
       ["language", "pt"],

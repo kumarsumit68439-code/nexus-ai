@@ -275,7 +275,7 @@ Dit gebeurt één keer bij de eerste keer opstarten na de upgrade. Gebruik `migr
 
 ## 1proxy Gratis proxymarktplaats
 
-> 🆕** Bijgedragen door [@oyi77](https://github.com/oyi77)** — PR [#1847](https://github.com/cheaper-inference/NexusAI/pull/1847) (probleem [#1788](https://github.com/cheaper-inference/NexusAI/issues/1788) )
+> 🆕** Bijgedragen door [@oyi77](https://github.com/oyi77)** — PR [#1847](https://github.com/kumarsumit68439-code/nexus-ai/pull/1847) (probleem [#1788](https://github.com/kumarsumit68439-code/nexus-ai/issues/1788) )
 
 NexusAI integreert met de** [1proxy](https://1proxy-api.aitradepulse.com)** communityplatform waartoe toegang kan worden verleend** honderden gratis, gevalideerde proxy's** van over de hele wereld. Dit is perfect voor gebruikers die niet over een eigen proxy-infrastructuur beschikken.
 

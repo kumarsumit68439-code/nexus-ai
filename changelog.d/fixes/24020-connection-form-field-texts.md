@@ -1,1 +1,1 @@
-- **fix(dashboard):** The connection form now says what the tag group, routing tags, excluded models, custom User-Agent and console API key fields take, instead of showing the names of their translation keys ([#24020](https://github.com/cheaper-inference/NexusAI/pull/24020))
+- **fix(dashboard):** The connection form now says what the tag group, routing tags, excluded models, custom User-Agent and console API key fields take, instead of showing the names of their translation keys ([#24020](https://github.com/kumarsumit68439-code/nexus-ai/pull/24020))

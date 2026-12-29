@@ -5,7 +5,7 @@
 ---
 
 - **Statut:** — proposé nécessite l'approbation du responsable avant le début du travail d'exécution
-- **Problème de suivi :** [#8075](https://github.com/cheaper-inference/NexusAI/issues/8075)
+- **Problème de suivi :** [#8075](https://github.com/kumarsumit68439-code/nexus-ai/issues/8075)
 - **Portée:** Architecture de persistance uniquement ; cette décision n'ajoute ni ne sélectionne de base de données externe
 
 ## Contexte

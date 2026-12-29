@@ -22,7 +22,7 @@ L'ensemble de règles « Exiger des portes vertes sur la version active » né
 2. Ouvrez une pull request pour la branche train. Validez ce PR avec son propre CI complet sur la pointe de base actuelle. Revérifiez la pointe de la base et les têtes de membre approuvées avant l'atterrissage. Actualisez le train et son CI lorsque le candidat validé change.
 3. Atterrissez le train PR avec une validation de fusion dans le mode de file d'attente applicable. En mode live, la méthode d'atterrissage `merge-ff` de la file d'attente préserve les validations de fusion. Les têtes de membres d'origine deviennent accessibles depuis la branche de publication. GitHub marque le membre PRs comme fusionné et les commits conservent leurs auteurs.
 
-Un exemple public est [PR #21071](https://github.com/cheaper-inference/NexusAI/pull/21071). Il a combiné 18 membres PRs et a atterri avec un engagement de fusion le 2026-11-24.
+Un exemple public est [PR #21071](https://github.com/kumarsumit68439-code/nexus-ai/pull/21071). Il a combiné 18 membres PRs et a atterri avec un engagement de fusion le 2026-11-24.
 
 Une synchronisation de `main` vers la branche de version suivante atterrit également via une validation de fusion. La préservation de l'ascendance `main` est requise pour les synchronisations ultérieures. Voir [Isolement de l'arbre de travail](WORKTREE_ISOLATION.md#sync-back-landings-are-merge-commits-never-squash).
 

@@ -215,7 +215,7 @@ livenessProbe:
 
 **නෑ** ලක්ෂ්යය kubelet** සජීවී බව** `/api/monitoring/health`. එම මාර්ගය සැබෑ DB/monitoring ක්‍රියා කරන අතර බර යටතේ ව්‍යාජ-ධනාත්මක වනු ඇත.
 
-ආශ්රිත: [#10052](https://github.com/cheaper-inference/NexusAI/issues/10052) (සිදුවීම් ලූපය කාර්යබහුල වන විට පරීක්ෂණ), [#9685](https://github.com/cheaper-inference/NexusAI/issues/9685) / [#10055](https://github.com/cheaper-inference/NexusAI/pull/10055) (නාමාවලි මිල හොග්), [#10117](https://github.com/cheaper-inference/NexusAI/issues/10117) (සම්පීඩන ටෝකන-ගණන හොග්).
+ආශ්රිත: [#10052](https://github.com/kumarsumit68439-code/nexus-ai/issues/10052) (සිදුවීම් ලූපය කාර්යබහුල වන විට පරීක්ෂණ), [#9685](https://github.com/kumarsumit68439-code/nexus-ai/issues/9685) / [#10055](https://github.com/kumarsumit68439-code/nexus-ai/pull/10055) (නාමාවලි මිල හොග්), [#10117](https://github.com/kumarsumit68439-code/nexus-ai/issues/10117) (සම්පීඩන ටෝකන-ගණන හොග්).
 
 ### systemd මුරකරු (ශීත කළ සිදුවීම් ලූපය)
 

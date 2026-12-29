@@ -37,7 +37,7 @@ npm run test:e2e           # ବୈକଳ୍ପିକ, କିନ୍ତୁ ସୁ
 
 `npm-publish.yml` ମାଧ୍ୟମରେ ପ୍ରକାଶ କରେ।** npm ବିଶ୍ୱସ୍ତ ପ୍ରକାଶନ (OIDC)** ଡିଫଲ୍ଟ ଭାବରେ: `stage-npm` କାର୍ଯ୍ୟ (ଗିଥବ୍-ହୋଷ୍ଟ) GitHub ର id- ଟୋକେନ୍ କୁ ସ୍ୱଳ୍ପ ସମୟର npm ପ୍ରମାଣପତ୍ର ପାଇଁ ବିନିମୟ କରେ — ରେପୋଜିଟୋରୀ ରହସ୍ୟରେ ଦୀର୍ଘସ୍ଥାୟୀ npm ଟୋକେନ୍ ନାହିଁ, 2FA ପ୍ରମ୍ପ୍ଟ, ପ୍ରୋଭାନ୍ସ ସଂଲଗ୍ନ ହୋଇନାହିଁ। ତାହା ହେଉଛି ବାଇପାସ୍ npm ପ୍ରତିବନ୍ଧକ ବର୍ତ୍ତମାନ 2FA ଛାଡିଥିବା ଟୋକେନ୍ ଗୁଡିକ ଅବସରପ୍ରାପ୍ତ; WS1.3 ଗ୍ୟାରେଣ୍ଟି ରଖିବାବେଳେ ଏହା ପ୍ରକଳ୍ପର ସମ୍ପୂର୍ଣ୍ଣ ସ୍ୱୟଂଚାଳିତ ପ୍ରବାହକୁ ପୁନ ores ସ୍ଥାପନ କରିଥାଏ —
 
-**ଗୋଟିଏ ଥର ସେଟଅପ୍ (ମାଲିକ):** npmjs.com → ପ୍ୟାକେଜ୍ `nexusai` → ସେଟିଂସମୂହ → ବିଶ୍ୱସ୍ତ ପ୍ରକାଶକ_ → GitHub: ମାଲିକ `diegosouzapw`, ରେପୋ `NexusAI`, କାର୍ଯ୍ୟ ପ୍ରବାହ `npm-publish.yml` (ପରିବେଶ: କିଛି ନୁହେଁ)। ଯେପର୍ଯ୍ୟନ୍ତ ତାହା ବିଦ୍ୟମାନ ନାହିଁ, ସ୍ୱୟଂଚାଳିତ ପଦକ୍ଷେପ `ENEEDAUTH` ସହିତ ବିଫଳ ହୁଏ: `publish_mode=staged` (ତଳେ) କିମ୍ବା `direct` ସହିତ ପୁନ - ପଠାନ୍ତୁ।
+**ଗୋଟିଏ ଥର ସେଟଅପ୍ (ମାଲିକ):** npmjs.com → ପ୍ୟାକେଜ୍ `nexusai` → ସେଟିଂସମୂହ → ବିଶ୍ୱସ୍ତ ପ୍ରକାଶକ_ → GitHub: ମାଲିକ `kumarsumit68439-code`, ରେପୋ `NexusAI`, କାର୍ଯ୍ୟ ପ୍ରବାହ `npm-publish.yml` (ପରିବେଶ: କିଛି ନୁହେଁ)। ଯେପର୍ଯ୍ୟନ୍ତ ତାହା ବିଦ୍ୟମାନ ନାହିଁ, ସ୍ୱୟଂଚାଳିତ ପଦକ୍ଷେପ `ENEEDAUTH` ସହିତ ବିଫଳ ହୁଏ: `publish_mode=staged` (ତଳେ) କିମ୍ବା `direct` ସହିତ ପୁନ - ପଠାନ୍ତୁ।
 
 ଏହାର ଟାରବଲ୍ ବ valid ଧ କରିବାକୁ ଏବଂ ପ୍ରକାଶନ ବିନା ମ୍ୟାଟ୍ରିକ୍ସ ସଂସ୍ଥାପନ କରିବାକୁ `dry_run=true` ସହିତ ପ୍ରାର୍ଥୀ ରେଫ୍ ଉପରେ `npm-publish.yml` ପଠାନ୍ତୁ। ରନ୍ ସାରାଂଶ SHA-256 ରେକର୍ଡ କରେ।
 
@@ -60,9 +60,9 @@ Npm- ପ୍ରକାଶନ କାର୍ଯ୍ୟ ପ୍ରବାହ ଆଉ ସ�
 
 **Docker ହବ୍ `latest` (ପ୍ରତ୍ୟେକ ସ୍ଥିର SemVer ପ୍ରକାଶନରେ ଆବଶ୍ୟକ):** `docker-publish` ୱାର୍କଫ୍ଲୋ ନିଶ୍ଚିତ ଭାବରେ ଟ୍ୟାଗ୍ କରିବ।** ଉଭୟ** `X.Y.Z` ଏବଂ, ଯେତେବେଳେ `should-promote-latest.sh` ରାଜି ହୁଏ ଏହା ହେଉଛି ସର୍ବୋଚ୍ଚ ସ୍ଥିର SemVer, `:latest` ସହିତ।** ସମାନ ହଜମ** । ଚାକିରି ପରେ: ହବ୍ `latest` digest ନୂତନ SemVer digest ସହିତ ସମାନ ଏବଂ `last_updated` ଘୁଞ୍ଚିଗଲା। `:latest` ଏକ ପୁରୁଣା ବିଲ୍ଡରେ ଛାଡନ୍ତୁ ନାହିଁ ଯେତେବେଳେ ରିଲିଜ୍ ନୋଟଗୁଡିକ ଫିକ୍ସ ବିଷୟରେ କଥାବାର୍ତ୍ତା କରେ ଯାହା କେବଳ git ରେ ବିଦ୍ୟମାନ। `:latest` ବ୍ୟବହାର କରୁଥିବା ଦ୍ରୁତ ଗତିରେ ରଚନା କରନ୍ତୁ; GitOps `X.Y.Z` ପିନ୍ କରିବା ଉଚିତ୍। [Docker ରିଲିଜ୍ ଚ୍ୟାନେଲ](../guides/DOCKER_GUIDE.md#release-channels) ଏବଂ #10317 ଦେଖନ୍ତୁ।
 
-**Docker ହବ୍ ସଂଗଠନ ସଂଗ୍ରହାଳୟ (`cheaperinference/nexusai`):** Docker ହବ୍ ନାମ ସ୍ଥାନଗୁଡ଼ିକ ମଧ୍ୟରେ ଏକ ସଂଗ୍ରହାଳୟ ଘୁଞ୍ଚାଇ ପାରିବ ନାହିଁ, ତେଣୁ `diegosouzapw/nexusai` ଏହାର ଟାଣ ଇତିହାସ ଏବଂ ପ୍ରତ୍ୟେକ ପ୍ରକାଶନକୁ ରଖେ, ଏବଂ `docker-publish` ର `mirror-org-dockerhub` କାର୍ଯ୍ୟ ପ୍ରତ୍ୟେକ ପ୍ରକାଶିତ ସଂସ୍କରଣକୁ (ଏବଂ ପଦୋନ୍ନତି ସମୟରେ `:latest` ) `ghcr.io/cheaper-inference/nexusai` ରୁ ସଂଗଠନ ସଂଗ୍ରହାଳୟକୁ କପି କରିଥାଏ। ଏହା `DOCKERHUB_ORG_USERNAME` / `DOCKERHUB_ORG_TOKEN` ରହସ୍ୟ ଆବଶ୍ୟକ କରେ; ସେମାନଙ୍କ ବିନା କାର୍ଯ୍ୟ ଏକ "Docker ହବ୍ ଅର୍ଗ ମିରର୍ ସ୍କିପ୍" ଚେତାବନୀ ସହିତ ସବୁଜ ରହେ ଏବଂ ଅନ୍ୟ ରେଜିଷ୍ଟ୍ରିଗୁଡିକ ସାଧାରଣ ଭାବରେ ପ୍ରକାଶ କରେ। ପରେ ସେଠାରେ ଏକ ପ୍ରକାଶିତ ସଂସ୍କରଣ ପ୍ରକାଶ କରିବାକୁ, ଚଲାନ୍ତୁ।** କାର୍ଯ୍ୟଗୁଡ଼ିକ → ଦର୍ପଣ Docker ପ୍ରତିଛବି Docker ହବ୍ org → କାର୍ଯ୍ୟଧାରା ଚଲାନ୍ତୁ।** `version=X.Y.Z` ସହିତ (ଏବଂ ସର୍ବୋଚ୍ଚ ସ୍ଥିର ସଂସ୍କରଣ ପାଇଁ `promote_latest` ): ଏହା ବିଦ୍ୟମାନ ପ୍ରତିଛବିଗୁଡ଼ିକୁ ନକଲ କରେ, ପୁନ build ନିର୍ମାଣ ନାହିଁ। ସେହି ସଂଗ୍ରହାଳୟର Docker ହବ୍ ପୂର୍ବାବଲୋକନ ହାତରେ ସେଟ୍ ହୋଇଛି: ଏହାକୁ ସଂପାଦନ କରୁଥିବା API ସଂଗଠନ ଆକ୍ସେସ୍ ଟୋକେନ୍ଗୁଡ଼ିକୁ ପ୍ରତ୍ୟାଖ୍ୟାନ କରେ। `deploy/dockerhub/README.md` ର ବିଷୟବସ୍ତୁ ଲେପନ କରନ୍ତୁ, ସମାନ ଫାଇଲ୍ ପ୍ରକାଶନ କାର୍ଯ୍ୟ ପ୍ରବାହ `diegosouzapw/nexusai` କୁ ପଠାଏ।
+**Docker ହବ୍ ସଂଗଠନ ସଂଗ୍ରହାଳୟ (`kumarsumit68439-code/nexusai`):** Docker ହବ୍ ନାମ ସ୍ଥାନଗୁଡ଼ିକ ମଧ୍ୟରେ ଏକ ସଂଗ୍ରହାଳୟ ଘୁଞ୍ଚାଇ ପାରିବ ନାହିଁ, ତେଣୁ `kumarsumit68439-code/nexusai` ଏହାର ଟାଣ ଇତିହାସ ଏବଂ ପ୍ରତ୍ୟେକ ପ୍ରକାଶନକୁ ରଖେ, ଏବଂ `docker-publish` ର `mirror-org-dockerhub` କାର୍ଯ୍ୟ ପ୍ରତ୍ୟେକ ପ୍ରକାଶିତ ସଂସ୍କରଣକୁ (ଏବଂ ପଦୋନ୍ନତି ସମୟରେ `:latest` ) `ghcr.io/cheaper-inference/nexusai` ରୁ ସଂଗଠନ ସଂଗ୍ରହାଳୟକୁ କପି କରିଥାଏ। ଏହା `DOCKERHUB_ORG_USERNAME` / `DOCKERHUB_ORG_TOKEN` ରହସ୍ୟ ଆବଶ୍ୟକ କରେ; ସେମାନଙ୍କ ବିନା କାର୍ଯ୍ୟ ଏକ "Docker ହବ୍ ଅର୍ଗ ମିରର୍ ସ୍କିପ୍" ଚେତାବନୀ ସହିତ ସବୁଜ ରହେ ଏବଂ ଅନ୍ୟ ରେଜିଷ୍ଟ୍ରିଗୁଡିକ ସାଧାରଣ ଭାବରେ ପ୍ରକାଶ କରେ। ପରେ ସେଠାରେ ଏକ ପ୍ରକାଶିତ ସଂସ୍କରଣ ପ୍ରକାଶ କରିବାକୁ, ଚଲାନ୍ତୁ।** କାର୍ଯ୍ୟଗୁଡ଼ିକ → ଦର୍ପଣ Docker ପ୍ରତିଛବି Docker ହବ୍ org → କାର୍ଯ୍ୟଧାରା ଚଲାନ୍ତୁ।** `version=X.Y.Z` ସହିତ (ଏବଂ ସର୍ବୋଚ୍ଚ ସ୍ଥିର ସଂସ୍କରଣ ପାଇଁ `promote_latest` ): ଏହା ବିଦ୍ୟମାନ ପ୍ରତିଛବିଗୁଡ଼ିକୁ ନକଲ କରେ, ପୁନ build ନିର୍ମାଣ ନାହିଁ। ସେହି ସଂଗ୍ରହାଳୟର Docker ହବ୍ ପୂର୍ବାବଲୋକନ ହାତରେ ସେଟ୍ ହୋଇଛି: ଏହାକୁ ସଂପାଦନ କରୁଥିବା API ସଂଗଠନ ଆକ୍ସେସ୍ ଟୋକେନ୍ଗୁଡ଼ିକୁ ପ୍ରତ୍ୟାଖ୍ୟାନ କରେ। `deploy/dockerhub/README.md` ର ବିଷୟବସ୍ତୁ ଲେପନ କରନ୍ତୁ, ସମାନ ଫାଇଲ୍ ପ୍ରକାଶନ କାର୍ଯ୍ୟ ପ୍ରବାହ `kumarsumit68439-code/nexusai` କୁ ପଠାଏ।
 
-ସମାନ କାର୍ଯ୍ୟ ପ୍ରବାହ ମଧ୍ୟ 2027-06-30 ପର୍ଯ୍ୟନ୍ତ ଉତ୍ତରାଧିକାରୀ GHCR ପ୍ୟାକେଜ୍ `ghcr.io/diegosouzapw/nexusai` କୁ ପ୍ରତ୍ୟେକ ପ୍ରକାଶନକୁ କପି କରିଥାଏ, ତେଣୁ ଏହାକୁ ଅଦ୍ୟତନ କରିବା ପାଇଁ ଏପର୍ଯ୍ୟନ୍ତ ସଂସ୍ଥାପିତ ହୋଇଛି; ଏହାର ସୂଚକାଙ୍କ ଏକ " `ghcr.io/cheaper-inference/nexusai` କୁ ସ୍ଥାନାନ୍ତରିତ" ବର୍ଣ୍ଣନା ବହନ କରେ। ଏହା `GHCR_LEGACY_TOKEN` ଗୁପ୍ତ ଆବଶ୍ୟକ କରେ ( `write:packages` ସହିତ `diegosouzapw` ର ଏକ କ୍ଲାସିକ୍ ବ୍ୟକ୍ତିଗତ ପ୍ରବେଶ ଟୋକନ୍); ଏହା ବିନା ଚାକିରି ଏକ "ଲିଗେସୀ GHCR ଦର୍ପଣ ସ୍କିପ୍" ଚେତାବନୀ ସହିତ ଛାଡିଦିଏ।
+ସମାନ କାର୍ଯ୍ୟ ପ୍ରବାହ ମଧ୍ୟ 2027-06-30 ପର୍ଯ୍ୟନ୍ତ ଉତ୍ତରାଧିକାରୀ GHCR ପ୍ୟାକେଜ୍ `ghcr.io/kumarsumit68439-code/nexusai` କୁ ପ୍ରତ୍ୟେକ ପ୍ରକାଶନକୁ କପି କରିଥାଏ, ତେଣୁ ଏହାକୁ ଅଦ୍ୟତନ କରିବା ପାଇଁ ଏପର୍ଯ୍ୟନ୍ତ ସଂସ୍ଥାପିତ ହୋଇଛି; ଏହାର ସୂଚକାଙ୍କ ଏକ " `ghcr.io/cheaper-inference/nexusai` କୁ ସ୍ଥାନାନ୍ତରିତ" ବର୍ଣ୍ଣନା ବହନ କରେ। ଏହା `GHCR_LEGACY_TOKEN` ଗୁପ୍ତ ଆବଶ୍ୟକ କରେ ( `write:packages` ସହିତ `kumarsumit68439-code` ର ଏକ କ୍ଲାସିକ୍ ବ୍ୟକ୍ତିଗତ ପ୍ରବେଶ ଟୋକନ୍); ଏହା ବିନା ଚାକିରି ଏକ "ଲିଗେସୀ GHCR ଦର୍ପଣ ସ୍କିପ୍" ଚେତାବନୀ ସହିତ ଛାଡିଦିଏ।
 
 ### ଏକ ଫ୍ରିଜ୍ ରିଲିଜ୍ ପାଇଁ ପ୍ରାର୍ଥୀ ପ୍ରତିଛବି।
 
@@ -72,7 +72,7 @@ Npm- ପ୍ରକାଶନ କାର୍ଯ୍ୟ ପ୍ରବାହ ଆଉ ସ�
 
 ଥରେ ୱାର୍କଫ୍ଲୋ ଡିଫଲ୍ଟ ଶାଖାରେ ପହଞ୍ଚିବା ପରେ, [DigitalOcean ମାର୍କେଟପ୍ଲେସ୍ ଇମେଜ୍ ୱାର୍କଫ୍ଲୋ](../../.github/workflows/digitalocean-marketplace.yml) ଏକ ସଫଳ ଅନୁସରଣ କରିପାରିବ।** Docker ହବ୍ କୁ ପ୍ରକାଶ କରନ୍ତୁ।** ଏକ ସ୍ଥିର ଟ୍ୟାଗ୍ ପାଇଁ ଚଲାନ୍ତୁ। ରେପୋଜିଟୋରୀ ଭେରିଏବଲ୍ `DO_MARKETPLACE_AUTO` କେବଳ ମାନୁଆଲ ପଠାଇବା ପାଇଁ ଡିଫଲ୍ଟ ହୋଇଥାଏ ଯେତେବେଳେ ସେଟ କିମ୍ବା `off`। ସମୀକ୍ଷା ପାଇଁ ପରୀକ୍ଷିତ ସ୍ନାପସଟ୍ ପଠାଇବା ପାଇଁ ସ୍ନାପସଟ୍ ଏବଂ HTTPS ଧୂଆଁ ପରୀକ୍ଷା କିମ୍ବା `submit` ପାଇଁ `build` ବ୍ୟବହାର କରନ୍ତୁ। ଏକ ବିଦ୍ୟମାନ ସ୍ନାପସଟ୍ ସହିତ ସ୍ୱୟଂଚାଳିତ ଭାବରେ ସ୍କିପ୍ ସଂସ୍କରଣଗୁଡିକ ଚଲାଇଥାଏ।
 
-ପୁନ build ନିର୍ମାଣ ପାଇଁ ପ୍ରକାଶନ ସଂସ୍କରଣ ସହିତ ମାନୁଆଲ ପଠାନ୍ତୁ। ଡିଫଲ୍ଟ `submit=false` ନିର୍ମାଣ ଏବଂ ଧୂଆଁ-ପରୀକ୍ଷଣ; `submit=true` ମଧ୍ୟ ଦାଖଲ କରେ। ରିଲିଜ୍ ଟ୍ୟାଗ୍ ଏବଂ `cheaperinference/nexusai:latest` ପାଇଁ ଉଭୟ ଟ୍ରିଗରଗୁଡିକ ମେଳ ଖାଇବାକୁ ଆବଶ୍ୟକ କରନ୍ତି। ପରିଚୟପତ୍ର ଏବଂ ତାଲିକା ଯାଞ୍ଚ ପାଇଁ [ପ୍ରତିଛବି କିଟ୍](../../deploy/digitalocean/README.md) ଦେଖନ୍ତୁ।
+ପୁନ build ନିର୍ମାଣ ପାଇଁ ପ୍ରକାଶନ ସଂସ୍କରଣ ସହିତ ମାନୁଆଲ ପଠାନ୍ତୁ। ଡିଫଲ୍ଟ `submit=false` ନିର୍ମାଣ ଏବଂ ଧୂଆଁ-ପରୀକ୍ଷଣ; `submit=true` ମଧ୍ୟ ଦାଖଲ କରେ। ରିଲିଜ୍ ଟ୍ୟାଗ୍ ଏବଂ `kumarsumit68439-code/nexusai:latest` ପାଇଁ ଉଭୟ ଟ୍ରିଗରଗୁଡିକ ମେଳ ଖାଇବାକୁ ଆବଶ୍ୟକ କରନ୍ତି। ପରିଚୟପତ୍ର ଏବଂ ତାଲିକା ଯାଞ୍ଚ ପାଇଁ [ପ୍ରତିଛବି କିଟ୍](../../deploy/digitalocean/README.md) ଦେଖନ୍ତୁ।
 
 ## ହଟଫିକ୍ସ ଫାଷ୍ଟ-ଲେନ୍ (ଲେବଲ୍ `hotfix`)
 
@@ -399,19 +399,19 @@ tag ଅଛି, `package.json` ଲକ୍ଷ୍ୟ ସଂସ୍କରଣ ଅଟେ
 
 ```bash
 # 1. ପୁନଃଅଭ୍ୟାସ ପାରାମିଟର୍ ସହିତ ବର୍ତ୍ତମାନର tip ଉପରେ Dry-run
-npm run release:dry-run-lts-cut -- --target-version 3.8.58 --previous-tag v3.8.57 \
+npm run release:dry-run-lts-cut -- --target-version 3.8.58 --previous-tag v1.0.0 \
   --advisory freeze,base-green
 
 # 2. ଏକ FORK remote ବିପକ୍ଷରେ execute କରନ୍ତୁ (origin, କିମ୍ବା ଯେକୌଣସି remote ଯାହାର URL canonical
 #    repository ଅଟେ, ତାହାକୁ ପ୍ରତ୍ୟାଖ୍ୟାନ କରାଯାଏ; ପ୍ରତ୍ୟେକ ପଦକ୍ଷେପ terminal ରେ ନିଶ୍ଚିତକରଣ ମାଗେ)
 git remote add rehearsal https://github.com/<you>/NexusAI.git
 node scripts/release/dry-run-lts-cut.mjs --execute --remote rehearsal \
-  --target-version 3.8.58 --previous-tag v3.8.57 --advisory freeze,base-green
+  --target-version 3.8.58 --previous-tag v1.0.0 --advisory freeze,base-green
 
 # 3. fork ରେ dormant workflows ଚଲାନ୍ତୁ (ଯେଉଁଠାରେ dry-run canonical-repository pin ରିପୋର୍ଟ କରେ,
 #    ସେଠାରେ workflow_dispatch), ତାପରେ rollback କରନ୍ତୁ
 node scripts/release/dry-run-lts-cut.mjs --execute --rollback --remote rehearsal \
-  --target-version 3.8.58 --previous-tag v3.8.57 --advisory freeze,base-green
+  --target-version 3.8.58 --previous-tag v1.0.0 --advisory freeze,base-green
 ```
 
 develop bump commit git plumbing ଦ୍ୱାରା ନିର୍ମିତ ହୁଏ (working tree କୁ ସ୍ପର୍ଶ କରାଯାଏ ନାହିଁ) ଏବଂ cycle-open commit ଭଳି ସେହି ପାଞ୍ଚଟି ଫାଇଲ୍କୁ bump କରେ: `package.json`, `open-sse/package.json`,
@@ -427,7 +427,7 @@ PR ପୂର୍ବରୁ। ସ୍କ୍ରିପ୍ଟ npm dist-tags କେବ�
 gh workflow run preview-artifact.yml -f pr_number=<N>   # କିମ୍ବା `preview-artifact` label ଯୋଡ଼ନ୍ତୁ
 gh run download <run-id> --name preview-artifact-pr<N>-<sha7> --dir preview
 cd preview && sha256sum -c SHA256SUMS
-gh attestation verify nexusai-*.tgz --repo cheaper-inference/NexusAI
+gh attestation verify nexusai-*.tgz --repo kumarsumit68439-code/nexus-ai
 npm install -g ./nexusai-*.tgz                          # preview install
 ```
 

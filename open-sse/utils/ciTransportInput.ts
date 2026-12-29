@@ -6,7 +6,7 @@
  * Keep these formats fail-closed until their actual transport is verified.
  */
 export function ciTransportSupportsInput(provider: string, model: string, kind: string): boolean {
-  if (provider !== "cinf" && provider !== "cheaperinference") return true;
+  if (provider !== "cinf" && provider !== "kumarsumit68439-code") return true;
   if (kind === "audio") return model === "gemini-4-argon" || model === "gemini-3.7-flash";
   if (kind !== "pdf" && kind !== "video") return true;
   return model === "gemini-4-argon";

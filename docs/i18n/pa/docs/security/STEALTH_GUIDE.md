@@ -202,7 +202,7 @@ Please submit an appeal to continue using this product.
 
 - `open-sse/executors/antigravity.ts` — `process.env.ANTIGRAVITY_CREDITS` ਪੜ੍ਹਦਾ ਹੈ
 - `src/lib/oauth/providers/antigravity.ts` — ਕ੍ਰੈਡੈਂਸ਼ੀਅਲ ਪਲੰਬਿੰਗ
-- ਅਸਲ ਘਟਨਾ ਦੀ ਰਿਪੋਰਟ: ਚਰਚਾ [#1183](https://github.com/cheaper-inference/NexusAI/discussions/1183)
+- ਅਸਲ ਘਟਨਾ ਦੀ ਰਿਪੋਰਟ: ਚਰਚਾ [#1183](https://github.com/kumarsumit68439-code/nexus-ai/discussions/1183)
 
 ### `cli` ਪ੍ਰੋਫਾਈਲ ਲਈ ਵਿਕਲਪਿਕ Go TLS ਸਾਈਡਕਾਰ
 

@@ -476,7 +476,7 @@ codex debug models --bundled       # 以 JSON 列出內建模型目錄
 | 會話不斷切換帳戶/提示-輪次之間快取連續性遺失 | 會話親和性TTL是`0` （已停用）            | `sessionAffinityTtlMs`   |
 | 連線在推理過程中中斷，沒有面向客戶端的提示   | 流空閒看門狗在 10 分鐘後觸發，沒有上游塊 | `STREAM_IDLE_TIMEOUT_MS` |
 
-相關討論： [#7126](https://github.com/cheaper-inference/NexusAI/discussions/7126) （長任務掉落）、 [#5718](https://github.com/cheaper-inference/NexusAI/discussions/5718) （為什麼affinity預設為關閉）。追蹤： [#7287](https://github.com/cheaper-inference/NexusAI/issues/7287).
+相關討論： [#7126](https://github.com/kumarsumit68439-code/nexus-ai/discussions/7126) （長任務掉落）、 [#5718](https://github.com/kumarsumit68439-code/nexus-ai/discussions/5718) （為什麼affinity預設為關閉）。追蹤： [#7287](https://github.com/kumarsumit68439-code/nexus-ai/issues/7287).
 
 ### 1. 會話親和性—將一個會話固定在一個帳戶
 

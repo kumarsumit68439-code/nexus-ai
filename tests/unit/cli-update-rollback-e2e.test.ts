@@ -84,7 +84,7 @@ test(
     try {
       startOldServer(env);
       assert.equal(await waitForPing(env.port), true);
-      const { plan, state } = await runUpdate(env, "3.8.56", 10_000);
+      const { plan, state } = await runUpdate(env, "1.0.0", 10_000);
       assert.equal(state.status, "rolled-back", JSON.stringify(state));
       assert.equal(state.runningVersion, "3.8.54");
       assert.equal(state.reason, "target-not-ready");
@@ -103,7 +103,7 @@ test(
       const opDir = tx.operationDir(env.dataDir, plan.operationId);
       assert.equal(
         fs.readFileSync(path.join(opDir, "candidate-data", "storage.sqlite"), "utf8"),
-        "MIGRATED-BY-3.8.56"
+        "MIGRATED-BY-1.0.0"
       );
       assert.equal(await waitForLockRelease(env.dataDir), true, "lock released");
       assert.equal(tx.isLockHeld(env.dataDir), false, "lock released");
@@ -121,7 +121,7 @@ test(
     try {
       startOldServer(env);
       assert.equal(await waitForPing(env.port), true);
-      const { state } = await runUpdate(env, "3.8.57", 10_000);
+      const { state } = await runUpdate(env, "1.0.0", 10_000);
       assert.equal(state.status, "rolled-back", JSON.stringify(state));
       assert.equal(state.reason, "install-failed");
       assert.equal(version(env), "3.8.54");

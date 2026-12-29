@@ -17,7 +17,7 @@ Ang katalogo ay naglalaman ng** 45 Mga Kasanayan sa Ahente** (23 REST API + 21 C
 - A** kanonikal ID** (`omni-auth`, `cli-serve`, atbp.)
 - A**SKILL.md** file sa `skills/{id}/SKILL.md` na may YAML frontmatter (`name`, `description`) + rich markdown body
 - **REST mga endpoint** (API kasanayan) o**CLI subcommand** (CLI skills) na nagmula sa OpenAPI spec at CLI registry
-- A**GitHub raw URL** para sa live na pagkuha: `https://raw.githubusercontent.com/cheaper-inference/NexusAI/refs/heads/main/skills/{id}/SKILL.md`
+- A**GitHub raw URL** para sa live na pagkuha: `https://raw.githubusercontent.com/kumarsumit68439-code/nexus-ai/refs/heads/main/skills/{id}/SKILL.md`
 
 ---
 
@@ -243,7 +243,7 @@ table = resp.json()["result"]["artifacts"][0]["content"]
 ### 4. Direktang GitHub raw fetch (walang server na kailangan)
 
 ```bash
-BASE="https://raw.githubusercontent.com/cheaper-inference/NexusAI/refs/heads/main/skills"
+BASE="https://raw.githubusercontent.com/kumarsumit68439-code/nexus-ai/refs/heads/main/skills"
 curl "${BASE}/omni-providers/SKILL.md"
 ```
 

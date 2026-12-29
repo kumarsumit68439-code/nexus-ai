@@ -33,7 +33,7 @@ docker buildx imagetools inspect ghcr.io/cheaper-inference/nexusai:<version> --f
 docker buildx imagetools inspect ghcr.io/cheaper-inference/nexusai:<version> --format '{{ json .Provenance }}'
 ```
 
-Tās pašas komandas darbojas ar `-web`, `-bun` un `-web-bun` tagu sufiksiem un `diegosouzapw/nexusai` attēlu Docker Hub.
+Tās pašas komandas darbojas ar `-web`, `-bun` un `-web-bun` tagu sufiksiem un `kumarsumit68439-code/nexusai` attēlu Docker Hub.
 
 ## ⚠️ CVE Novirze (bloķējošie osv/Trivy vārti)
 

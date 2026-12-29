@@ -193,7 +193,7 @@ Pointí tadhaill:
 
 - `open-sse/executors/antigravity.ts` — léann `process.env.ANTIGRAVITY_CREDITS`
 - pluiméireacht inchreidte `src/lib/oauth/providers/antigravity.ts` —
-- Tuairisc bhunaidh teagmhais: Plé [#1183](https://github.com/cheaper-inference/NexusAI/discussions/1183)
+- Tuairisc bhunaidh teagmhais: Plé [#1183](https://github.com/kumarsumit68439-code/nexus-ai/discussions/1183)
 
 ### Roghnach Go TLS sidecar don phróifíl `cli`
 

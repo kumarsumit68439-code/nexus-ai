@@ -215,7 +215,7 @@ livenessProbe:
 
 **வேண்டாம்** புள்ளி kubelet** உயிரோட்டம்** `/api/monitoring/health`. அந்த பாதை உண்மையான DB/monitoring வேலையைச் செய்கிறது மற்றும் சுமையின் கீழ் தவறான நேர்மறையாக இருக்கும்.
 
-தொடர்புடையது: [#10052](https://github.com/cheaper-inference/NexusAI/issues/10052) (நிகழ்வு லூப் பிஸியாக இருக்கும்போது ஆய்வுகள்), [#9685](https://github.com/cheaper-inference/NexusAI/issues/9685) / [#10055](https://github.com/cheaper-inference/NexusAI/pull/10055) (பட்டியல் விலைப் பன்றி), [#10117](https://github.com/cheaper-inference/NexusAI/issues/10117) (கம்ப்ரஷன் டோக்கன்-கவுண்ட் ஹாக்).
+தொடர்புடையது: [#10052](https://github.com/kumarsumit68439-code/nexus-ai/issues/10052) (நிகழ்வு லூப் பிஸியாக இருக்கும்போது ஆய்வுகள்), [#9685](https://github.com/kumarsumit68439-code/nexus-ai/issues/9685) / [#10055](https://github.com/kumarsumit68439-code/nexus-ai/pull/10055) (பட்டியல் விலைப் பன்றி), [#10117](https://github.com/kumarsumit68439-code/nexus-ai/issues/10117) (கம்ப்ரஷன் டோக்கன்-கவுண்ட் ஹாக்).
 
 ### systemd watchdog (உறைந்த நிகழ்வு வளையம்)
 

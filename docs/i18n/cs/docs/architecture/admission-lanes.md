@@ -92,7 +92,7 @@ povolení této možnosti.
 
 ## 4. Jednoprocesová dlouhá `/v1/responses` (zdravý prostor)
 
-[#10437](https://github.com/cheaper-inference/NexusAI/pull/10437) přidal `tryAcquireHealthyHeadroom` takže je přijat druhý strukturálně náročný požadavek, když je halda pod `NEXUSAI_CHAT_ADMISSION_HEAP_SHED_RATIO`. Cesta BYTE používaná `admitChatRequest` (těla ≥ `NEXUSAI_CHAT_LARGE_BODY_BYTES`, výchozí 256 KiB, včetně `POST /v1/responses`) používá** stejný** uniknout.
+[#10437](https://github.com/kumarsumit68439-code/nexus-ai/pull/10437) přidal `tryAcquireHealthyHeadroom` takže je přijat druhý strukturálně náročný požadavek, když je halda pod `NEXUSAI_CHAT_ADMISSION_HEAP_SHED_RATIO`. Cesta BYTE používaná `admitChatRequest` (těla ≥ `NEXUSAI_CHAT_LARGE_BODY_BYTES`, výchozí 256 KiB, včetně `POST /v1/responses`) používá** stejný** uniknout.
 
 Toto je podporované** jednoprocesní** recept na více než dvě souběžné dlouhé SSE `/v1/responses`: zvýšit primární + zdravou výšku pouze do té míry, jak to dovolí halda a rozpočet na celý proces (`NEXUSAI_CHAT_MAX_INFLIGHT_BYTES` / #10110). Desítky dlouhých klientů SSE (40–50) jsou otázkou rozpočtu paměti, nikoli pevným limitem produktu „max 2“. Natlakovaná hromada se stále zbavuje opakovatelného `503`, takže #7849 se nevrací.
 

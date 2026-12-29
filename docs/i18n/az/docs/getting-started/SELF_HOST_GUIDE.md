@@ -10,7 +10,7 @@
 
 ```bash
 mkdir nexusai && cd nexusai
-BASE=https://raw.githubusercontent.com/cheaper-inference/NexusAI/v3.8.56
+BASE=https://raw.githubusercontent.com/kumarsumit68439-code/nexus-ai/v1.0.0
 curl -fsSLO "$BASE/docker-compose.selfhost.yml"
 curl -fsSLO "$BASE/.env.selfhost.example"
 cp .env.selfhost.example .env      # then edit the 2 lines marked "EDIT ME"
@@ -51,7 +51,7 @@ Buraxılış etiketinə bərkidilmiş iki öz-özünə host faylını boş qovlu
 
 ```bash
 mkdir nexusai && cd nexusai
-BASE=https://raw.githubusercontent.com/cheaper-inference/NexusAI/v3.8.56
+BASE=https://raw.githubusercontent.com/kumarsumit68439-code/nexus-ai/v1.0.0
 curl -fsSLO "$BASE/docker-compose.selfhost.yml"
 curl -fsSLO "$BASE/.env.selfhost.example"
 cp .env.selfhost.example .env
@@ -84,7 +84,7 @@ Digər dəyişənlərin (`DASHBOARD_PORT`, `API_PORT`, `LIVE_WS_PORT`, `NEXUSAI_
 docker compose -f docker-compose.selfhost.yml up -d
 ```
 
-`cheaperinference/nexusai:latest` (çox arx AMD64 + ARM64, ~ 530 MB sıxılmış) və `redis:8.8.5-alpine` çəkir, hər ikisini işə salır və proqram işə düşməzdən əvvəl Redis sağlam olmasını gözləyir.
+`kumarsumit68439-code/nexusai:latest` (çox arx AMD64 + ARM64, ~ 530 MB sıxılmış) və `redis:8.8.5-alpine` çəkir, hər ikisini işə salır və proqram işə düşməzdən əvvəl Redis sağlam olmasını gözləyir.
 
 ### Addım 3 — Doğrulama (30 s)
 
@@ -134,7 +134,7 @@ Provayder seçimi üçün [Pulsuz Tiers Bələdçisinə](./FREE-TIERS-GUIDE.md) 
 
 ## Konteynerin ölçüsünü təyin etmək
 
-Şəkil `NEXUSAI_MEMORY_MB=1024` sancaqlar. Bu, tablosuna və yüngül söhbət üçün kifayətdir.** Kodlaşdırma agentləri** (`POST /v1/responses` from Claude Code, Codex, Grok, …) sıxılma zamanı çoxsaylı böyük kontekst qrafiklərini saxlayır və iki üst-üstə düşən uzun kontekst ( [#7849](https://github.com/cheaper-inference/NexusAI/issues/7849) ) altında ~ 12 GiB köhnə boşluqda V8-i dayandıra bilər.
+Şəkil `NEXUSAI_MEMORY_MB=1024` sancaqlar. Bu, tablosuna və yüngül söhbət üçün kifayətdir.** Kodlaşdırma agentləri** (`POST /v1/responses` from Claude Code, Codex, Grok, …) sıxılma zamanı çoxsaylı böyük kontekst qrafiklərini saxlayır və iki üst-üstə düşən uzun kontekst ( [#7849](https://github.com/kumarsumit68439-code/nexus-ai/issues/7849) ) altında ~ 12 GiB köhnə boşluqda V8-i dayandıra bilər.
 
 `.env.selfhost.example` defolt olaraq `NEXUSAI_MEMORY_MB=2048` — kodlaşdırma agentləri ilə işləyən bir istifadəçi üçün təhlükəsiz mərtəbədir. Paralel olaraq bir çox modeli (füzyon kombinləri) çıxarırsınızsa və ya `FATAL ERROR: Reached heap limit` vurursanız, onu qaldırın:
 
@@ -160,7 +160,7 @@ Bu, Next.js müstəqil serverini birbaşa hostunuzda, eyni portlarda işlədir. 
 Mənbədən (yalnız inkişaf — yerləşdirmə yolu deyil):
 
 ```bash
-git clone https://github.com/cheaper-inference/NexusAI.git
+git clone https://github.com/kumarsumit68439-code/nexus-ai.git
 cd NexusAI
 npm install
 npm run build && npm start

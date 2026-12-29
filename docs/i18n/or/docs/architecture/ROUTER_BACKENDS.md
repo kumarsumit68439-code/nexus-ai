@@ -4,7 +4,7 @@
 
 ---
 
-> **ସ୍ଥିତି:** ଗ୍ରହଣ କରାଯାଇଛି ·** ପ୍ରସଙ୍ଗ:** [#5670](https://github.com/cheaper-inference/NexusAI/issues/5670), [#5603](https://github.com/cheaper-inference/NexusAI/issues/5603) ·** ଚୁକ୍ତିନାମା:** `domain/routing/routerBackends.ts` (ଟାଇପ୍ ହୋଇଥିବା ରେଜିଷ୍ଟ୍ରି — କୋଡ୍ [#5868](https://github.com/cheaper-inference/NexusAI/pull/5868) ସହିତ ଜମି)
+> **ସ୍ଥିତି:** ଗ୍ରହଣ କରାଯାଇଛି ·** ପ୍ରସଙ୍ଗ:** [#5670](https://github.com/kumarsumit68439-code/nexus-ai/issues/5670), [#5603](https://github.com/kumarsumit68439-code/nexus-ai/issues/5603) ·** ଚୁକ୍ତିନାମା:** `domain/routing/routerBackends.ts` (ଟାଇପ୍ ହୋଇଥିବା ରେଜିଷ୍ଟ୍ରି — କୋଡ୍ [#5868](https://github.com/kumarsumit68439-code/nexus-ai/pull/5868) ସହିତ ଜମି)
 
 ଏହି ADR କିପରି `ts` (ଦେଶୀ), `bifrost`, `cliproxy`, `9router`, ଏବଂ VibeProxy- ସୁସଙ୍ଗତ ଇଞ୍ଜିନ୍ ପରସ୍ପର ସହିତ ଜଡିତ ହୁଏ, ତେଣୁ ଅବଦାନକାରୀମାନେ ଦୁଇଟି ଜିନିଷକୁ ଏକତ୍ର କରିବା ବନ୍ଦ କରନ୍ତି ଯାହା ସ୍ଥାପତ୍ୟଗତ ଭାବରେ ଭିନ୍ନ। ଏହା ସେହି ମଡେଲ ପାଇଁ ସତ୍ୟର ଏକକ ଉତ୍ସ ଭାବରେ ରାଉଟର-ବ୍ୟାକେଣ୍ଡ-ରେଜିଷ୍ଟ୍ରି କାର୍ଯ୍ୟ ଦ୍ୱାରା ଉପସ୍ଥାପିତ ଟାଇପ୍ ହୋଇଥିବା ରେଜିଷ୍ଟ୍ରିକୁ ଡକ୍ୟୁମେଣ୍ଟ୍ କରେ।
 
@@ -32,7 +32,7 @@
 
 ## ରେଜିଷ୍ଟ୍ରି — ସତ୍ୟର ଏକକ ଉତ୍ସ।
 
-`domain/routing/routerBackends.ts` ଚୁକ୍ତି ( [#5868](https://github.com/cheaper-inference/NexusAI/pull/5868) ସହିତ କୋଡ୍ ଲ୍ୟାଣ୍ଡ) ପ୍ରତ୍ୟେକ ଇଞ୍ଜିନକୁ ଥରେ ଘୋଷଣା କରେ, ଏହାର ଜୀବନଚକ୍ର, ସାମର୍ଥ୍ୟ, ସେବା ପରିଚୟ, ଡିଫଲ୍ଟ ପୋର୍ଟ, ସ୍ୱାସ୍ଥ୍ୟ ବିନ୍ୟାସ ଏବଂ ଟେଲିମେଟ୍ରି ସମର୍ଥନ ସହିତ। ଗ୍ରାହକମାନେ ପ୍ରତ୍ୟେକ ସାଇଡେକାର୍କୁ ସ୍ୱତନ୍ତ୍ର-କେସିଙ୍ଗ୍ ପରିବର୍ତ୍ତେ `getRouterBackend(id)`, `listRouterBackends()`, ଏବଂ `listRouterBackendsByCapability(cap)` ମାଧ୍ୟମରେ ଇଞ୍ଜିନ ଦେଖନ୍ତି।
+`domain/routing/routerBackends.ts` ଚୁକ୍ତି ( [#5868](https://github.com/kumarsumit68439-code/nexus-ai/pull/5868) ସହିତ କୋଡ୍ ଲ୍ୟାଣ୍ଡ) ପ୍ରତ୍ୟେକ ଇଞ୍ଜିନକୁ ଥରେ ଘୋଷଣା କରେ, ଏହାର ଜୀବନଚକ୍ର, ସାମର୍ଥ୍ୟ, ସେବା ପରିଚୟ, ଡିଫଲ୍ଟ ପୋର୍ଟ, ସ୍ୱାସ୍ଥ୍ୟ ବିନ୍ୟାସ ଏବଂ ଟେଲିମେଟ୍ରି ସମର୍ଥନ ସହିତ। ଗ୍ରାହକମାନେ ପ୍ରତ୍ୟେକ ସାଇଡେକାର୍କୁ ସ୍ୱତନ୍ତ୍ର-କେସିଙ୍ଗ୍ ପରିବର୍ତ୍ତେ `getRouterBackend(id)`, `listRouterBackends()`, ଏବଂ `listRouterBackendsByCapability(cap)` ମାଧ୍ୟମରେ ଇଞ୍ଜିନ ଦେଖନ୍ତି।
 
 | ବ୍ୟାକେଣ୍ଡ୍। | ଜୀବନଚକ୍ର     | ସେବା (ଅକ୍ଷ A) | ରିଲେ ବ୍ୟାକେଣ୍ଡ୍ (ଅକ୍ଷ B) | ସ୍ୱାସ୍ଥ୍ୟ     | ଡିଫଲ୍ଟ ପୋର୍ଟ |
 | ----------- | ------------ | ------------- | ------------------------ | ------------- | ------------ |
@@ -42,7 +42,7 @@
 | `9router`   | `supervised` | `9router`     | — (ପ୍ରଦାନକାରୀ)           | `/api/health` | 20130        |
 | `vibeproxy` | `external`   | —             | — (ପ୍ରଦାନକାରୀ ଆଡାପ୍ଟର)   | `/v1/models`  | —            |
 
-`supervised` ଏମ୍ବେଡ୍ ସର୍ଭିସ୍ ( `/api/services/bifrost/` ରୁinstallable/startable ) କୁ ବିଫ୍ରୋଷ୍ଟର ପଦୋନ୍ନତି [#5817](https://github.com/cheaper-inference/NexusAI/pull/5817) ରେ ଟ୍ରାକ୍ ହୋଇଛି। ଏହା ମିଶ୍ରିତ ନହେବା ପର୍ଯ୍ୟନ୍ତ, ବିଫ୍ରୋଷ୍ଟ ହେଉଛି `external` -only (କେବଳ `BIFROST_BASE_URL` ମାଧ୍ୟମରେ ପହଞ୍ଚିପାରିବ)।
+`supervised` ଏମ୍ବେଡ୍ ସର୍ଭିସ୍ ( `/api/services/bifrost/` ରୁinstallable/startable ) କୁ ବିଫ୍ରୋଷ୍ଟର ପଦୋନ୍ନତି [#5817](https://github.com/kumarsumit68439-code/nexus-ai/pull/5817) ରେ ଟ୍ରାକ୍ ହୋଇଛି। ଏହା ମିଶ୍ରିତ ନହେବା ପର୍ଯ୍ୟନ୍ତ, ବିଫ୍ରୋଷ୍ଟ ହେଉଛି `external` -only (କେବଳ `BIFROST_BASE_URL` ମାଧ୍ୟମରେ ପହଞ୍ଚିପାରିବ)।
 
 `capabilities` `chat` `responses` `streaming` `tools` `vision` `oauth-backed` `dashboard-embed` `model-sync` `native-hot-path`
 
@@ -100,7 +100,7 @@
   - `ts` / ପରବର୍ତ୍ତୀ ପତନ: ଦେଶୀ `open-sse` translator/executor ପାଇପଲାଇନ।
 - **କୁଲଡାଉନ୍:** `bifrostCooldown.ts` ରେ per-`baseUrl` ବିଫଳତା କୁଲଡାଉନ୍।
 
-ଚୟନ ହେଉଛି।** ଆଜି ରିଲେ ସ୍ତରରେ ସମସ୍ତ-କିମ୍ବା-କିଛି ନୁହେଁ।** — `release/v3.8.43` ରେ ପ୍ରତି-ପ୍ରଦାନକାରୀ କିମ୍ବା ପ୍ରତି-ଅନୁରୋଧ ଇଞ୍ଜିନ୍ ସ୍ୱାପ୍ ନାହିଁ। ସାଇଡେକାର୍-ମନିଫେଷ୍ଟ୍ କାର୍ଯ୍ୟ ( [#5869](https://github.com/cheaper-inference/NexusAI/pull/5869) ମନିଫେଷ୍ଟ୍ + [#5870](https://github.com/cheaper-inference/NexusAI/pull/5870) `shouldTryBifrostForRequest`) ଦ୍ୱାରା ପ୍ରତି-ଅନୁରୋଧ ଗେଟ୍ ଯୋଡାଯାଉଛି, ଯାହାକି `auto` ମାର୍ଗକୁ କେବଳ ବିଫ୍ରୋଷ୍ଟ ମାଧ୍ୟମରେ ମନିଫେଷ୍ଟ-ଯୋଗ୍ୟ ପ୍ରଦାନକାରୀଙ୍କୁ ଦେଇଥାଏ।
+ଚୟନ ହେଉଛି।** ଆଜି ରିଲେ ସ୍ତରରେ ସମସ୍ତ-କିମ୍ବା-କିଛି ନୁହେଁ।** — `release/v3.8.43` ରେ ପ୍ରତି-ପ୍ରଦାନକାରୀ କିମ୍ବା ପ୍ରତି-ଅନୁରୋଧ ଇଞ୍ଜିନ୍ ସ୍ୱାପ୍ ନାହିଁ। ସାଇଡେକାର୍-ମନିଫେଷ୍ଟ୍ କାର୍ଯ୍ୟ ( [#5869](https://github.com/kumarsumit68439-code/nexus-ai/pull/5869) ମନିଫେଷ୍ଟ୍ + [#5870](https://github.com/kumarsumit68439-code/nexus-ai/pull/5870) `shouldTryBifrostForRequest`) ଦ୍ୱାରା ପ୍ରତି-ଅନୁରୋଧ ଗେଟ୍ ଯୋଡାଯାଉଛି, ଯାହାକି `auto` ମାର୍ଗକୁ କେବଳ ବିଫ୍ରୋଷ୍ଟ ମାଧ୍ୟମରେ ମନିଫେଷ୍ଟ-ଯୋଗ୍ୟ ପ୍ରଦାନକାରୀଙ୍କୁ ଦେଇଥାଏ।
 
 ## ଡ୍ୟାସବୋର୍ଡ ସମନ୍ୱୟ
 

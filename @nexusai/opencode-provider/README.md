@@ -4,7 +4,7 @@
 >
 > This package writes a **static** `provider.nexusai` block to `opencode.json` from a hardcoded default model list, so it **drifts behind your live NexusAI catalog** — adding a model in NexusAI won't show up in OpenCode until you re-run the generator, and OpenCode Desktop/Web only surfaces a subset of the static models.
 >
-> **`@nexusai/opencode-plugin`** solves this by fetching `GET /v1/models` from your NexusAI instance at OpenCode startup, so the model list is always live (see [#3419](https://github.com/cheaper-inference/NexusAI/issues/3419)). It is now the recommended path.
+> **`@nexusai/opencode-plugin`** solves this by fetching `GET /v1/models` from your NexusAI instance at OpenCode startup, so the model list is always live (see [#3419](https://github.com/kumarsumit68439-code/nexus-ai/issues/3419)). It is now the recommended path.
 >
 > **One-line migration** — replace the static `provider.nexusai` block in `opencode.json` with a single plugin entry:
 >
@@ -18,7 +18,7 @@
 >
 > This package is **not removed** and still works for static/offline config generation, but it is no longer actively recommended and won't track new models automatically.
 
-Helper for connecting [OpenCode](https://opencode.ai) to a running [NexusAI](https://github.com/cheaper-inference/NexusAI) AI gateway.
+Helper for connecting [OpenCode](https://opencode.ai) to a running [NexusAI](https://github.com/kumarsumit68439-code/nexus-ai) AI gateway.
 
 The package emits a **schema-valid entry** for `opencode.json` (`https://opencode.ai/config.json`) that delegates the actual runtime to [`@ai-sdk/openai-compatible`](https://www.npmjs.com/package/@ai-sdk/openai-compatible). It does not ship any new HTTP client — NexusAI already exposes an OpenAI-compatible surface, and OpenCode already speaks it through the AI SDK.
 
@@ -147,7 +147,7 @@ Duplicates and empty strings are dropped automatically, and order is preserved.
 
 ## Related
 
-- [NexusAI](https://github.com/cheaper-inference/NexusAI) — the AI gateway this plugin targets.
+- [NexusAI](https://github.com/kumarsumit68439-code/nexus-ai) — the AI gateway this plugin targets.
 - [OpenCode](https://opencode.ai) — the agentic CLI consumer.
 - [`@ai-sdk/openai-compatible`](https://www.npmjs.com/package/@ai-sdk/openai-compatible) — the runtime delegate that actually speaks HTTP.
 

@@ -215,7 +215,7 @@ livenessProbe:
 
 **Ná déan** cúilín pointe** beocht** ag `/api/monitoring/health`. Déanann an cosán sin fíor-obair DB/monitoring agus beidh sé bréagach-dearfach faoi ualach.
 
-Gaolmhar: [#10052](https://github.com/cheaper-inference/NexusAI/issues/10052) (probes cé go bhfuil an lúb imeacht gnóthach), [#9685](https://github.com/cheaper-inference/NexusAI/issues/9685) / [#10055](https://github.com/cheaper-inference/NexusAI/pull/10055) (muc praghsála catalóige), [#10117](https://github.com/cheaper-inference/NexusAI/issues/10117) (muc comhbhrú chomhartha-áireamh).
+Gaolmhar: [#10052](https://github.com/kumarsumit68439-code/nexus-ai/issues/10052) (probes cé go bhfuil an lúb imeacht gnóthach), [#9685](https://github.com/kumarsumit68439-code/nexus-ai/issues/9685) / [#10055](https://github.com/kumarsumit68439-code/nexus-ai/pull/10055) (muc praghsála catalóige), [#10117](https://github.com/kumarsumit68439-code/nexus-ai/issues/10117) (muc comhbhrú chomhartha-áireamh).
 
 ### faire córasd (lúb imeachtaí reoite)
 

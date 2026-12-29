@@ -244,7 +244,7 @@ Abi formos rašo po vieną 5 nardymą** Auth profilis** , ir kiekviena prie to p
 
 API raktas įteikiamas 5dive on** stdin** (`--api-key=-`), todėl jis niekada nerodomas `ps` išvestyje.
 
-Profilio nukreipimas į NexusAI** derinys** o ne vienas modelis yra tai, kas užtikrina transporto priemonių parko teikėjo pertrūkį: kai pagrindinis galutinis taškas smarkiai sumažėjo [#11578](https://github.com/cheaper-inference/NexusAI/issues/11578) įrašyto veikimo posūkio viduryje, agentas baigė likusius veiksmus ir niekada nepastebėjo gedimo.
+Profilio nukreipimas į NexusAI** derinys** o ne vienas modelis yra tai, kas užtikrina transporto priemonių parko teikėjo pertrūkį: kai pagrindinis galutinis taškas smarkiai sumažėjo [#11578](https://github.com/kumarsumit68439-code/nexus-ai/issues/11578) įrašyto veikimo posūkio viduryje, agentas baigė likusius veiksmus ir niekada nepastebėjo gedimo.
 
 ---
 

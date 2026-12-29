@@ -53,7 +53,7 @@ merge မလုပ်မီ ပုံမှန်အားဖြင့် target
 သင်လိုချင်သော အကိုင်းအခက်ကို ပေါင်းစည်းနိုင်သည်ဟု မယူဆမီ အဖွင့်အအေးခံမှုကို စစ်ဆေးပါ။
 
 ```bash
-gh issue list --repo cheaper-inference/NexusAI --label release-freeze --state open
+gh issue list --repo kumarsumit68439-code/nexus-ai --label release-freeze --state open
 ```
 
 ပေါင်းစပ်စက်ပြင်များ (ပိုင်ရှင် `queue` အညွှန်း → ပေါင်းစည်းခြင်း) ကို [MERGE_TRAIN.md](./MERGE_TRAIN.md) ဖြင့် မှတ်တမ်းတင်ထားပါသည်။

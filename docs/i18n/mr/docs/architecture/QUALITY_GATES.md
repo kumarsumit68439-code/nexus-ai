@@ -579,8 +579,8 @@ environment दुरुस्त करा.
   कधीही आवृत्तीचा दावा बदलत नाही. `-- --check` सह ते काहीही लिहित नाही आणि कोणतीही फाइल
   बदलणार असल्यास किंवा व्यवस्थापित मूल्याला मॅन्युअल संपादन आवश्यक असल्यास एक्झिट 1 देते
   (दोन्हींची सूची देऊन); पायाभूत सुविधांच्या अपयशासाठी एक्झिट 2. `--json` परिणाम JSON म्हणून
-  प्रिंट करते. `docker-pulls` स्टेप Docker Hub वरील `diegosouzapw/nexusai` आणि
-  `cheaperinference/nexusai` यांच्या पुल काउंट्सची बेरीज करते आणि फॉरमॅट केलेला बॅज
+  प्रिंट करते. `docker-pulls` स्टेप Docker Hub वरील `kumarsumit68439-code/nexusai` आणि
+  `kumarsumit68439-code/nexusai` यांच्या पुल काउंट्सची बेरीज करते आणि फॉरमॅट केलेला बॅज
   `docs/badges/docker-pulls.json` मध्ये लिहिते. `--check` मध्ये ही स्टेप वगळली जाते आणि
   Docker Hub विनंती अयशस्वी झाल्यास विद्यमान बॅज फाइल तशीच ठेवून रिफ्रेश पुढे सुरू राहते.
 - `docs/reference/derived-facts.json` हा शेवटच्या रिफ्रेशने वापरलेल्या तथ्यांचा स्नॅपशॉट आहे. तो फक्त
@@ -905,7 +905,7 @@ ceiling पेक्षा वरची मोजलेली संख्या
 "not measured" नोंदवते.
 
 रिलीज व्याप्ती **प्रति PR नव्हे, तर वेळापत्रकानुसार रिफ्रेश केलेली repo state वाचते.**
-`gh api repos/cheaper-inference/NexusAI/code-scanning/default-setup` हे
+`gh api repos/kumarsumit68439-code/nexus-ai/code-scanning/default-setup` हे
 `state: configured`, `schedule: weekly` दाखवते: प्रति-push विश्लेषण नव्हे, तर GitHub चे
 default-setup scan. याचा परिणाम असा की अलर्ट **FIXES** करणारा PR merge झाल्यानंतरही,
 पुढील scheduled scan होईपर्यंत रिलीज व्याप्ती जुनी, अधिक असलेली संख्या वाचत राहते.

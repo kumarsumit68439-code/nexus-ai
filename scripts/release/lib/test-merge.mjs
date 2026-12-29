@@ -3,7 +3,7 @@
 // GitHub's test merge of a PR (refs/pull/<n>/merge): the commit its `pull_request` runs check out,
 // so its first parent says which base that CI runs on. Used by scripts/release/rehome-open-prs.mjs.
 //
-// Two facts to know before retargeting a PR (measured on 2026-12-24, v3.8.56 -> v3.8.57):
+// Two facts to know before retargeting a PR (measured on 2026-12-24, v1.0.0 -> v1.0.0):
 //
 //   1. Retargeting a PR does not rebuild its test merge. GitHub rebuilds it on a push to the PR,
 //      when the merge base of the two branches changes, or when it is older than 12 hours:

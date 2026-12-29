@@ -4,7 +4,7 @@
 
 ---
 
-**Estado:** propuesta (en espera de revisión de @diegosouzapw)** Fecha:** 2026-06-20** Árbitros:** [#3932](https://github.com/cheaper-inference/NexusAI/issues/3932), PR #4381
+**Estado:** propuesta (en espera de revisión de @kumarsumit68439-code)** Fecha:** 2026-06-20** Árbitros:** [#3932](https://github.com/kumarsumit68439-code/nexus-ai/issues/3932), PR #4381
 
 ## Resumen
 

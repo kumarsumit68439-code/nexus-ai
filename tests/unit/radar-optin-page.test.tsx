@@ -4,7 +4,7 @@ import React, { act } from "react";
 import { createRoot, type Root } from "react-dom/client";
 import { afterEach, beforeEach, describe, expect, it, vi } from "vitest";
 
-const inviteLink = 'a[href="https://github.com/cheaper-inference/NexusAI"]';
+const inviteLink = 'a[href="https://github.com/kumarsumit68439-code/nexus-ai"]';
 
 const { notFoundMock, translationMock } = vi.hoisted(() => ({
   notFoundMock: vi.fn(),
